@@ -1,0 +1,10 @@
+{1}{¡Alto!  ¿Qué asuntos te traen a las cavernas del Clan Rueda?  ¡Habla!}{¡Alto!  ¿Qué asuntos te traen a las cavernas del Clan Rueda?  ¡Habla!}{}{}{}{}
+{2}{Vengo con graves noticias...[Le cuentas tu historia al guardia.]}{}{5}{}{7}{}
+{4}{¡Noticias malas! [Le cuentas tu historia al guardia.]}{}{-4}{}{7}{}
+{7}{Comprendo.  Ciertamente son unas muy malas noticias.  Tienes que hablar con el Rey Piedra Tronante. Su casa está justo al nordeste de aquí, pasando por el pasadizo del centro. Habla con él, y él sabrá qué hacer..}{Comprendo.  Ciertamente son unas muy malas noticias.  Tienes que hablar con el Rey Piedra Tronante. Su casa está justo al nordeste de aquí, pasando por el pasadizo del centro. Habla con él, y él sabrá qué hacer..}{}{}{}{}
+{8}{Gracias... Lo haré.}{}{5}{pa 6410}{-5}{lf1 1}
+{9}{Gracias... Lo haré.}{}{5}{pa -6410}{0}{lf1 1}
+{10}{¡Va-len!}{}{-4}{pa 6410}{-5}{lf1 1}
+{11}{¡Va-len!}{}{-4}{pa -6410}{0}{lf1 1}
+{13}{Puedes recorrer libremente las cavernas.  Eres bienvenido entre los enanos del Clan Rueda.}{Puedes recorrer libremente las cavernas.  Eres bienvenida entre los enanos del Clan Rueda.}{}{}{}{}
+

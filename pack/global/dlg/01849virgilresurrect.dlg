@@ -1,0 +1,17 @@
+{1}{¡Por los dioses! ¡He muerto!  ¡Te doy las gracias por resucitarme!   ¡No estoy preparado para enfrentarme a la muerte aún...!}{¡Por los dioses! ¡He muerto!  ¡Te doy las gracias por resucitarme!   ¡No estoy preparado para enfrentarme a la muerte aún...!}{}{1}{}{ }
+{2}{En realidad no hace falta ni mencionarlo. ¿Querrías unirte de nuevo a mí?}{}{5}{}{15}{lf30 1, jo 0 10}
+{3}{Tú unir.}{}{-4}{}{15}{lf30 1, jo 0 10}
+{9}{E:}{}{1}{}{0}{lf30 1 }
+{10}{Pues claro. No tenías ni que preguntar siquiera.}{Pues claro. No tenías ni que preguntar siquiera.}{}{2}{}{ }
+{11}{E:}{}{1}{}{-9}{ }
+{14}{}{}{}{}{}{ }
+{15}{¿Habrá algo más?}{¿Habrá algo más?}{}{3}{}{ }
+{16}{N:}{}{1}{}{0}{ }
+{20}{¡Aaaah! ¡Libérame de esta tortura por favor!}{¡Aaaah! ¡Libérame de esta tortura por favor!}{}{4}{}{ }
+{25}{Hola otra vez, señor.  ¿En qué puedo serviros?}{Hola otra vez, señora.  ¿En qué puedo serviros?}{}{5}{}{ }
+{26}{¿Te unirías otra vez a mí, Virgil?}{}{5}{}{15}{jo 0 10}
+{27}{Tú unir.}{}{-4}{}{15}{jo 0 10}
+{33}{E:}{}{1}{}{0}{ }
+{34}{Muchas gracias por resucitarme, amigo mío...}{Muchas gracias por resucitarme, amiga mía...}{}{6}{}{ }
+
+

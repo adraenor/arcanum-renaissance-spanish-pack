@@ -1,0 +1,118 @@
+{1}{Yo sé quién sois.  [El hombre que está ante ti es delgado, fuerte, con lobunos ojos grises.  Porta una daga en su cinturón.]}{Yo sé quién sois.   [El hombre que está ante ti es delgado, fuerte, con lobunos ojos grises.  Porta una daga en su cinturón.]}{}{}{}{gf2600 1}
+{2}{¿Perdonad?  ¿De qué habláis?}{}{5}{}{-4}{}
+{3}{Eh... ¿Lu qué?}{}{-4}{}{-4}{}
+{5}{¿Qué queréis decir?  Estáis en el centro del poblado de los Elfos Oscuros, y aquí no hay nadie que no debiera estar donde está.  Así que, ¿por qué no habría de saber quién sois...?}{¿Qué queréis decir?  Estáis en el centro del poblado de los Elfos Oscuros, y aquí no hay nadie que no debiera estar donde está.  Así que, ¿por qué no habría de saber quién sois...?}{}{}{}{}
+{6}{Sí, por supuesto señor.  Lo siento mucho, señor...}{}{5}{}{17}{}
+{7}{Apartaos de mi camino, forastero.  Tengo cosas que hacer...}{}{5}{}{23}{}
+{8}{Tengo que irme, de verdad...}{}{5}{}{26}{}
+{9}{Eh...}{}{-4}{}{29}{}
+{11}{[El hombre se ríe.]  Portáis el amuleto de la Mano de los Moloqueos.  ¿Es que no mostráis ningún respeto hacia vuestro amo?}{[El hombre se ríe.]  Portáis el amuleto de la Mano de los Moloqueos.  ¿Es que no mostráis ningún respeto hacia vuestro amo?}{}{}{}{}
+{12}{Sí, por supuesto señor.  Lo siento, señor...}{}{5}{}{17}{}
+{13}{Yo no tengo amos.  Es evidente que no sabéis nada de nada acerca de las tradiciones de la Mano de los Moloqueos...}{}{5}{}{23}{}
+{14}{En verdad he de marchar...}{}{5}{}{26}{}
+{15}{Eh...}{}{-4}{}{29}{}
+{17}{Ya es demasiado tarde para eso. ¿Es que creéis que la Mano no conoce a los suyos?   O... [Te mira fijamente.] ¿Que no reconoce a su víctima?}{Ya es demasiado tarde para eso. ¿Es que creéis que la Mano no conoce a los suyos?   O... [Te mira fijamente.] ¿Que no reconoce a su víctima?}{}{}{}{}
+{21}{Bien. Vos sabéis quién soy yo.  ¿Y quién sois vos?}{}{5}{}{32}{}
+{23}{¡Ja ja ja ja!   ¡Valiente intento amigo mío!  Yo habría hecho lo mismo, de encontrarme en vuestra situación.  [Su cara permanece inalterable.]  Y ya sabía que mi estratagema no había funcionado.  ¿En verdad creíais que la Mano no reconocería a su presa?  Os hemos estado buscando desde hace mucho tiempo, forastero...}{¡Ja ja ja ja!   ¡Valiente intento amiga mía!  Yo habría hecho lo mismo, de encontrarme en vuestra situación.  [Su cara permanece inalterable.]  Y ya sabía que mi estratagema no había funcionado.  ¿En verdad creíais que la Mano no reconocería a su presa?  Os hemos estado buscando desde hace mucho tiempo, forastera...}{}{}{}{}
+{24}{Bien. Vos sabéis quién soy yo.  ¿Y quién sois vos?}{}{5}{}{32}{}
+{26}{No, me temo que eso no es posible, amigo mío.  Os dije que sé quién sois, y lo sé..  ¿Creíais que la Mano de los Moloqueos no reconocería a su presa si ésta pasara justo por delante de ella?}{No, me temo que eso no es posible, amiga mía.  Os dije que sé quién sois, y lo sé..  ¿Creíais que la Mano de los Moloqueos no reconocería a su presa si ésta pasara justo por delante de ella?}{}{}{}{}
+{27}{Bien. Vos sabéis quién soy yo.  ¿Y quién sois vos?}{}{5}{}{32}{}
+{29}{Entiendo.  Sois un poco lento, ¿no, amigo mío?  Quizás tengo que ser un poco más conciso. Yo pertenezco a la Mano de los Moloqueos.  Y vos sois a quién hemos estado buscando.  Y ahora os habéis entregado a nosotros...}{Entiendo.  Sois un poco lenta, ¿no, amiga mía?  Quizás tengo que ser un poco más conciso. Yo pertenezco a la Mano de los Moloqueos.  Y vos sois a quién hemos estado buscando.  Y ahora os habéis entregado a nosotros...}{}{}{}{}
+{30}{Eh...¿Quién tú?}{}{-4}{}{32}{}
+{32}{[Hace una ligera reverencia.]  Soy Gideon Laier, Espada Suprema de la Mano de los Moloqueos.  Os he estado buscando desde hace tiempo.  Y aquí estáis, echándoos en mis brazos.  Muy interesante, en efecto...}{[Hace una ligera reverencia.]  Soy Gideon Laier, Espada Suprema de la Mano de los Moloqueos.  Os he estado buscando desde hace tiempo.  Y aquí estáis, echándoos en mis brazos.  Muy interesante, en efecto...}{}{}{}{}
+{33}{Sí, así es.  Siento curiosidad... ¿Por qué quiere matarme la Mano de los Moloqueos?}{}{5}{}{43}{}
+{34}{Encuentro interesante que sólo seáis un chivo expiatorio para los Elfos Oscuros...}{}{5}{}{39}{re -5}
+{35}{No me importa.  Fuera de mi camino, o convertiré a este sitio en un baño de sangre...}{}{5}{}{}{co, fl 80}
+{36}{Eh, ¿por qué tú querer matarme?}{}{-4}{}{43}{}
+{37}{Yo creer que matarte y ya.  Yo aplastar tu cabeza...}{}{-4}{}{}{co, fl 80}
+{39}{[Se ríe, pero sus ojos delatan su ira.]  La Mano no sirve a nadie, forastero.  Los Elfos Oscuros son nuestros patrones más habituales y nada más.  Os sugiero que midáis vuestras palabras... }{[Se ríe, pero sus ojos delatan su ira.]  La Mano no sirve a nadie, forastera.  Los Elfos Oscuros son nuestros patrones más habituales y nada más.  Os sugiero que midáis vuestras palabras... }{}{}{}{}
+{40}{Bien.  Pero, ¿por qué está intentando matarme la Mano de los Moloqueos?}{}{5}{}{43}{}
+{41}{Os sugiero que empuñéis esa daga, cobarde...}{}{5}{}{}{co, fl 80}
+{43}{¿Y por qué no?  Nosotros somos asesinos, amigo mío.  Hemos sido contratados para mataros.  ¿Es necesario añadir algo más?}{¿Y por qué no?  Nosotros somos asesinos, amiga mía.  Hemos sido contratados para mataros.  ¿Es necesario añadir algo más?}{}{}{}{}
+{44}{¿Pero por qué?  ¿Qué he hecho?}{}{5}{}{49}{}
+{45}{Sí.  Estaréis diciendo vuestras últimas oraciones en un momento...}{}{5}{}{}{co, fl 80}
+{46}{¿Por qué?  ¿Qué hacer yo mal?}{}{-4}{}{49}{}
+{47}{Tú tonto.  Yo matar tú ya.}{}{-4}{}{}{co, fl 80}
+{49}{Desgraciadamente, no habéis hecho nada en absoluto.  El contrato original era para un enano llamado Stennar Tajador de Roca, que estaba suplantando a un gnomo cuando embarcó en el IFS Céfiro.  Vos hablasteis con el enano, y eso os involucró en sus asuntos.  Os hemos estado persiguiendo desde entonces...}{Desgraciadamente, no habéis hecho nada en absoluto.  El contrato original era para un enano llamado Stennar Tajador de Roca, que estaba suplantando a un gnomo cuando embarcó en el IFS Céfiro.  Vos hablasteis con el enano, y eso os involucró en sus asuntos.  Os hemos estado persiguiendo desde entonces...}{}{}{}{}
+{50}{¿Y por qué querían los Elfos Oscuros matar a Stennar Tajador de Roca...?}{}{5}{}{64}{}
+{51}{Así que simplemente yo estaba en el sitio incorrecto en el momento equivocado...}{}{5}{}{55}{}
+{52}{Bien, tu búsqueda ha concluido, cretino..  Prepárate para morir...}{}{5}{}{}{co, fl 80}
+{53}{¿Tú saber por qué Elfos Oscuros querer matar enano?}{}{-4}{}{64}{}
+{55}{Eso parece, sí.}{Eso parece, sí.}{}{}{}{}
+{56}{Bien, la Mano es chapucera.  No tendré ningún problema con vuestros penosos asesinos.}{}{5}{}{60}{re -5}
+{57}{¿Y todavía no os habéis preguntado por qué los Elfos Oscuros querían a Stennar muerto?}{}{5}{}{64}{}
+{60}{[Gideon esboza una sonrisa.]  Tal vez os gustaría intentarlo conmigo, entonces...}{[Gideon esboza una sonrisa.]  Tal vez os gustaría intentarlo conmigo, entonces...}{}{}{}{lf3 1}
+{61}{Cuando estéis listo...}{}{5}{}{}{co, fl 80}
+{62}{¿Y por qué querían los Elfos Oscuros matar a Stennar Tajador de Roca...?}{}{5}{}{64}{}
+{64}{Eso a mí no me importa.  En La Mano somos asesinos.  Ofrecemos un servicio que ejecutamos a la perfección, y se nos paga por ese servicio una vez completamos nuestro contrato.  Nada más importa, amigo mío.  La Mano no tiene ni conciencia ni moralidad.  Somos muerte.  Esa muerte que ahora llega hasta vos...}{Eso a mí no me importa.  En La Mano somos asesinos.  Ofrecemos un servicio que ejecutamos a la perfección, y se nos paga por ese servicio una vez completamos nuestro contrato.  Nada más importa, amiga mía.  La Mano no tiene ni conciencia ni moralidad.  Somos muerte.  Esa muerte que ahora llega hasta vos...}{}{}{}{}
+{65}{La Mano no siempre ha sido así...}{}{5}{gf2309 1}{82}{lf1 1}
+{66}{Comprendo.  ¿En la Mano sois fieles a Arronax, entonces?}{}{5}{gf2309 0}{124}{}
+{67}{Encuentro eso terriblemente divertido.  Yo he matado a todos y cada uno de vuestros incompetentes asesinos...}{}{5}{lf3 0}{75}{}
+{68}{Sí.  La muerte y yo somos camaradas desde hace mucho tiempo.  Permitidme que os la presente...}{}{5}{}{}{co, fl 80}
+{69}{Asín... uh... hmmm...}{}{-4}{}{71}{}
+{71}{Esto es una pérdida de tiempo.  Adiós, mi torpe amigo.  Por si sirve de algo, fuisteis un buen oponente.  Pero esperad un momento... vos nunca me dijisteis qué estabais haciendo aquí.  ¿Qué posible razón podía haber para que estuvierais AQUÍ?}{Esto es una pérdida de tiempo.  Adiós, mi torpe amiga.  Por si sirve de algo, fuisteis una buena oponente.  Pero esperad un momento... vos nunca me dijisteis qué estabais haciendo aquí.  ¿Qué posible razón podía haber para que estuvierais AQUÍ?}{}{}{}{}
+{72}{Eh... ¡Arronax intentar matar mí!  ¡Elfos Oscuros ayudar él!}{}{-4}{}{124}{}
+{73}{Eh... Yo no decir a tú.  Matar tú en su lugar...}{}{-4}{}{}{co, fl 80}
+{75}{[Gideon esboza una sonrisa.]  Tal vez os gustaría intentarlo CONMIGO, entonces...}{[Gideon esboza una sonrisa.]  Tal vez os gustaría intentarlo CONMIGO, entonces...}{}{}{}{}
+{76}{No, pero me sorprenden mucho vuestras fidelidades. La Mano ha cambiado mucho...}{}{5}{gf2309 1}{82}{}
+{77}{Quizás más tarde.  ¿Cuándo empezó la Mano a servir a Arronax?}{}{5}{gf2309 0}{124}{}
+{78}{Cuando estéis listo...}{}{5}{}{}{co, fl 80}
+{80}{Sí.  Ésta es la mejor manera...}{Sí.  Ésta es la mejor manera...}{}{}{}{}
+{82}{[Te dirige una penetrante mirada.]  ¿Y qué podríais saber vos de la Mano, forastero?  Hemos sido asesinos durante más de mil años.  Nuestro historial es inmaculado, nuestras técnicas, las de los más antiguos maestros.  Vos, de nosotros, no sabéis nada de nada...}{[Te dirige una penetrante mirada.]  ¿Y qué podríais saber vos de la Mano, forastera?  Hemos sido asesinos durante más de mil años.  Nuestro historial es inmaculado, nuestras técnicas, las de los más antiguos maestros.  Vos, de nosotros, no sabéis nada de nada...}{}{}{}{}
+{83}{Yo conozco a la Derian-Ka, Gideon.  Y sé porqué la Mano la abandonó...}{}{5}{}{85}{}
+{85}{¿Qué?  ¿Cómo pudisteis...?  ¡Vos no sabéis nada!  ¡Unos cuantos detalles sin importancia...! ¡un nombre antiguo...!  ¡No tenéis ni idea de lo que estáis hablando!}{¿Qué?  ¿Cómo pudisteis...?  ¡Vos no sabéis nada!  ¡Unos cuantos detalles sin importancia...! ¡un nombre antiguo...!  ¡No tenéis ni idea de lo que estáis hablando!}{}{}{}{}
+{86}{Sí, Gideon.  Yo lo sé.  [Le hablas del libro que Joachim te envió.]}{}{5}{}{88}{}
+{88}{[Está un buen rato en silencio.]  Entonces, conocéis nuestra historia.  Seguramente, puede que seáis la única persona viva ajena a la Mano que sabe estas cosas.  Que una vez sirviéramos a unos fines tan absolutamente maléficos es una vergüenza para nosotros...}{[Está un buen rato en silencio.]  Entonces, conocéis nuestra historia.  Seguramente, puede que seáis la única persona viva ajena a la Mano que sabe estas cosas.  Que una vez sirviéramos a unos fines tan absolutamente maléficos es una vergüenza para nosotros...}{}{}{}{}
+{89}{¿Por qué estaba la Mano tan avergonzada?}{}{5}{}{91}{}
+{91}{¿Os hacéis una idea de qué tipo de monstruo era Kerghan el Terrible? Él descubrió todas las artes nigrománticas oscuras.  Solía experimentar con almas vivas, matándolas, y volviéndolas a alzar de la muerte.  La Derian-Ka fue su prodigio maligno, y nosotros estuvimos a su servicio incondicionalmente durante 500 años.  Nunca supimos lo que Kerghan había hecho...}{¿Os hacéis una idea de qué tipo de monstruo era Kerghan el Terrible? Él descubrió todas las artes nigrománticas oscuras.  Solía experimentar con almas vivas, matándolas, y volviéndolas a alzar de la muerte.  La Derian-Ka fueron su prodigio maligno, y nosotros estuvimos a su servicio incondicionalmente durante 500 años.  Nunca supimos lo que Kerghan había hecho...}{}{}{}{}
+{92}{Y entonces vuestro líder, Trellian, encontró algo...}{}{5}{}{94}{}
+{94}{Sí... Se dijo que encontró los escritos de Kerghan, que describían con todo detalle los experimentos que solía realizar con sus víctimas.  Eso provocó en Trelian una gran repugnancia y desesperación.  Juró destruir a la Derian-Ka, sin importar el precio...}{Sí... Se dijo que encontró los escritos de Kerghan, que describían con todo detalle los experimentos que solía realizar con sus víctimas.  Eso provocó en Trelian una gran repugnancia y desesperación.  Juró destruir a la Derian-Ka, sin importar el precio...}{}{}{}{}
+{95}{Esperad un momento.  De hecho puede que yo tenga el diario de Kerghan...}{}{5}{in 5244, gf2382 1}{99}{}
+{96}{Creo que leí el diario de Kerghan...}{}{5}{ni 5244, gf2382 1}{99}{}
+{97}{Y todavía seguís aquí, cometiendo los mismos errores una y otra vez...}{}{5}{}{121}{}
+{99}{¿Qué?  ¿Dónde lo encontrasteis...?}{¿Qué?  ¿Dónde lo encontrasteis...?}{}{}{}{}
+{100}{Estaba en las cavernas del Clan Cortarroca... [Se lo cuentas.]}{}{5}{}{102}{re +5}
+{102}{Que interesante.  Parece que sabéis muchas cosas. [Gideon parece molesto.] Decidme... ¿Qué estáis haciendo aquí?  ¿Qué os trae a la aldea de los Elfos Oscuros?  Podría parecer el último lugar en donde querríais estar...}{Que interesante.  Parece que sabéis muchas cosas. [Gideon parece molesto.] Decidme... ¿Qué estáis haciendo aquí?  ¿Qué os trae a la aldea de los Elfos Oscuros?  Podría parecer el último lugar en donde querríais estar...}{}{}{}{}
+{103}{Es una larga historia... [Se la cuentas.]}{}{5}{}{115}{re +5}
+{104}{Eso no tiene importancia.  Pero VOS estáis cometiendo el mismo error que antes...}{}{5}{}{121}{}
+{105}{Eso no es de vuestra incumbencia, Laier.  Y vos tenéis que responder por muchas cosas...}{}{5}{}{111}{re -5}
+{106}{Lo siento pero tengo que irme, de verdad...}{}{5}{}{108}{}
+{108}{[Gideon piensa un momento.  Luego asiente.]  Bien.  Podéis iros si queréis.  Investigaré sobre todo lo que me habéis dicho.  Si mentís, entonces moriréis.  Y si decís la verdad, bueno, puede que muráis de todas formas.  Adiós...}{[Gideon piensa un momento.  Luego asiente.]  Bien.  Podéis iros si queréis.  Investigaré sobre todo lo que me habéis dicho.  Si mentís, entonces moriréis.  Y si decís la verdad, bueno, puede que muráis de todas formas.  Adiós...}{}{}{}{}
+{109}{E:}{}{1}{}{0}{}
+{111}{[Frunce el ceño.]  Admito que puedo haber estado equivocado, pero no me presionéis, amigo.  Una palabra mía, y estaríais muerto antes incluso de escucharla. ¿Ha quedado lo bastante claro?}{[Frunce el ceño.]  Admito que puedo haber estado equivocado, pero no me presionéis, amiga mía.  Una palabra mía, y estaríais muerta antes incluso de escucharla. ¿Ha quedado lo bastante claro?}{}{}{}{}
+{112}{Os pido perdón por ello.  Pero vos ESTÁIS cometiendo el mismo error que antes...}{}{5}{}{121}{}
+{113}{Tus amenazas me hacen reír.  Prepárate para morir, asesino...}{}{1}{}{}{co, fl 80}
+{115}{Entonces... Arronax está volviendo, y parece que los Elfos Oscuros están ayudándole a hacerlo.  [Sus ojos centellean de ira.]  Y una vez más, la Mano está siendo utilizada con fines malignos.  Esto no volverá a pasar.  [Lanza una mirada a la casa de M'in Gorad.]  Y por lo que a vos respecta, lo lamento profundamente. La Mano no volverá a molestaros...}{Entonces... Arronax está volviendo, y parece que los Elfos Oscuros están ayudándole a hacerlo.  [Sus ojos centellean de ira.]  Y una vez más, la Mano está siendo utilizada con fines malignos.  Esto no volverá a pasar.  [Lanza una mirada hacia la casa de M'in Gorad.]  Y por lo que a vos respecta, lo lamento profundamente. La Mano no volverá a molestaros...}{}{}{}{rp 1024, gf2476 1, gf2626 0}
+{116}{Gracias, Gideon...}{}{5}{pa 6614}{142}{}
+{117}{Gracias, Gideon...}{}{5}{pa -6614}{148}{}
+{118}{¡Gracias, Gideon!}{}{-4}{pa 6614}{142}{}
+{119}{¡Gracias, Gideon!}{}{-4}{pa -6614}{148}{}
+{121}{¿Qué?  ¿Qué queréis decir?}{¿Qué?  ¿Qué queréis decir?}{}{}{}{}
+{122}{Si pensabais que Kerghan era malo, ¿qué pensáis de Arronax?}{}{5}{}{124}{}
+{124}{¿Arronax?  ¿Qué diablos tiene que ver Arronax con esto?}{¿Arronax?  ¿Qué diablos tiene que ver Arronax con esto?}{}{}{}{}
+{125}{Está volviendo.   Los Elfos Oscuros están involucrados... [Se lo cuentas todo.]}{}{5}{lf1 1}{138}{}
+{126}{Está volviendo.   Los Elfos Oscuros están involucrados... [Se lo cuentas todo.]}{}{5}{lf1 0}{129}{}
+{127}{Eh... ¡Él volver! [Se lo cuentas todo.]}{}{-4}{}{129}{}
+{129}{Interesante. [Puedes observar que Gideon no parece muy seguro de creerte.]  Parece que quizás tenga algunas cosas que investigar.  [Lanza una mirada a la casa de M'in Gorad.]  Y respecto a vos, aún no tengo claro lo que haré...}{Interesante. [Puedes observar que Gideon no parece muy seguro de creerte.]  Parece que quizás tenga algunas cosas que investigar.  [Lanza una mirada a la casa de M'in Gorad.]  Y respecto a vos, aún no tengo claro lo que haré...}{}{}{}{}
+{130}{Creédme, estáis trabajando para el bando equivocado, Gideon...}{}{5}{}{135}{}
+{131}{Yo sí puedo decirte lo que haré contigo, cobarde...}{}{5}{}{}{co, fl 80}
+{132}{¿Tú dejar yo vivir quizás...?}{}{-4}{}{135}{}
+{133}{Tú gritar cuando yo arrancar tu cabeza...}{}{-4}{}{}{co, fl 80}
+{135}{Quizás.  [Piensa por un momento.]  Hoy no voy a mataros  Veré si hay algo cierto en lo que habéis dicho.  Si no hay nada... Pronto estaréis muerto.  Y si es cierto, bueno, puede que acabéis muerto también.  Os concedo hoy y sólo hoy.  Adiós...}{Quizás.  [Piensa por un momento.]  Hoy no voy a mataros  Veré si hay algo cierto en lo que habéis dicho.  Si no hay nada... Pronto estaréis muerta.  Y si es cierto, bueno, puede que acabéis muerta también.  Os concedo hoy y sólo hoy.  Adiós... }{}{}{}{}
+{136}{E:}{}{1}{}{-18}{lf2 1}
+{138}{Entiendo.  [Los ojos de Gideon centellean de ira.]  Hemos sido engañados, una vez más.  Alguien responderá por esto, a su debido tiempo.  [Lanza una mirada a la casa de M'in Gorad.]  Y por lo que a vos respecta, lo lamento profundamente. La Mano no volverá a molestaros...}{Entiendo.  [Los ojos de Gideon centellean de ira.]  Hemos sido engañados, una vez más.  Alguien responderá por esto, a su debido tiempo.  [Lanza una mirada a la casa de M'in Gorad.]  Y por lo que a vos respecta, lo lamento profundamente. La Mano no volverá a molestaros...}{}{}{}{rp 1024, gf2476 1, gf2626 0}
+{139}{Gracias, Gideon...}{}{5}{pa 6614}{142}{}
+{140}{Gracias, Gideon...}{}{5}{pa -6614}{148}{}
+{142}{Y vos, Vollinger... habéis concluido vuestra misión.  Podéis volver a vuestras obligaciones anteriores...}{Y vos, Vollinger... habéis concluido vuestra misión.  Podéis volver a vuestras obligaciones anteriores...}{}{}{}{}
+{143}{¿Qué?  ¡Vollinger!  ¿Tú eres de la Mano de los Moloqueos?}{}{5}{}{-6}{}
+{145}{¿...Si se os permitiría viajar con nuestro amigo?  Yo también estaba pensando en ello.  Sí... Podéis permanecer a su lado el tiempo que él estime necesario.  Es lo menos que la Mano puede hacer por los problemas que os ha causado...}{¿...Si se os permitiría viajar con nuestra amiga?  Yo también estaba pensando en ello.  Sí... Podéis permanecer a su lado el tiempo que ella estime necesario.  Es lo menos que la Mano puede hacer por los problemas que os ha causado...}{}{}{}{}
+{146}{Gracias.  Supongo que mejor prosigo mi camino...}{}{5}{}{148}{}
+{148}{Buena suerte... no nos volveremos a ver.  [Mira a su alrededor, furtivamente.]  Os recomiendo que salgáis de aquí tan pronto como terminéis vuestros asuntos...}{Buena suerte... no nos volveremos a ver.  [Mira a su alrededor, furtivamente.]  Os recomiendo que salgáis de aquí tan pronto como terminéis vuestros asuntos...}{}{}{}{}
+{149}{Adiós, Gideon...}{}{5}{}{-18}{lf3 1}
+{151}{Nuestra conversación ha acabado...}{Nuestra conversación ha acabado...}{}{}{}{}
+{152}{La Mano no volverá a molestaros, amigo mío...}{La Mano no volverá a molestaros, amiga mía...}{}{}{}{}
+{153}{}{}{}{}{}{}
+{154}{}{}{}{}{}{}
+{155}{}{}{}{}{}{}
+{156}{}{}{}{}{}{}
+

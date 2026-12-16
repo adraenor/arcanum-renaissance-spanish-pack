@@ -1,0 +1,65 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Hola, señor. ¿Podría saber quién sois?}{}{5}{me 0, re 41}{27}{}
+{3}{Hola, Norian. ¿Tenéis un momento?}{}{5}{me 1, re 41}{67}{}
+{4}{¡Señor! ¿Por qué esas duras palabras? ¡Apenas nos conocemos!}{}{5}{me 0, re -40}{11}{}
+{5}{¡Norian! ¿He hecho algo para ofenderos?}{}{5}{me 1, re -40}{11}{}
+{7}{¡Hola! ¿Quién tú?}{}{-4}{me 0}{27}{}
+{8}{¡Hola Norian! ¿Tú hablar con yo...?}{}{-4}{me 1}{67}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{Trato con toda clase de tipos en esta prisión, muchacho... Pero tú sí que me estás haciendo irritar...}{Trato con toda clase de tipos en esta prisión, muchacha... Pero tú sí que me estás haciendo irritar...}{}{}{}{}
+{12}{Norian... Sé que existe alguna forma en la que podamos resolver esto...}{}{5}{}{23}{re +10}
+{13}{Esas palabras van a acortar tu estancia aquí...}{}{5}{}{16}{re -5}
+{14}{E:}{}{5}{}{0}{}
+{16}{¿Qué? [Da un paso hacia ti, echando chispas por los ojos.]  En la Isla, es mejor que una persona esté lista para respaldar sus palabras. ¿Estás buscando pelea, muchacho...?}{¿Qué? [Da un paso hacia ti, echando chispas por los ojos.]  En la Isla, es mejor que una persona esté lista para respaldar sus palabras. ¿Estás buscando pelea, muchacha...?}{}{}{}{}
+{17}{Esperad, no quiero crear problemas...}{}{5}{}{23}{re +10}
+{18}{Éstas son las últimas palabras que diréis...}{}{5}{}{}{co, fl 21}
+{19}{E:}{}{5}{}{0}{}
+{21}{Que así sea, muchacho. La Isla es un lugar implacable...}{Que así sea, muchacha. La Isla es un lugar implacable...}{}{}{}{}
+{23}{[Norian frunce el entrecejo, después lo reconsidera.]  Sí... no hay razón para que las cosas se pongan feas. De todas formas al jefe de aquí no le gusta que la gente luche fuera de los fosos... quizá podamos hablar después de todo...}{[Norian frunce el entrecejo, después lo reconsidera.]  Sí... no hay razón para que las cosas se pongan feas. De todas formas al jefe de aquí no le gusta que la gente luche fuera de los fosos... quizá podamos hablar después de todo...}{}{}{}{}
+{24}{Muy bien. ¿Qué es lo que hacéis por aquí, Norian?}{}{5}{}{33}{re +5}
+{25}{E:}{}{5}{}{0}{}
+{27}{Aquí en la Isla me llaman Norian. Ni más, ni menos...}{Aquí en la Isla me llaman Norian. Ni más, ni menos...}{}{}{}{}
+{28}{Saludos. ¿Qué es lo que hacéis aquí, Norian?}{}{5}{}{33}{}
+{30}{¡Hola! ¿Qué hacer tú aquí en isla?}{}{-4}{}{33}{}
+{31}{E:}{}{1}{}{0}{}
+{33}{Intentar mantenerme al margen, principalmente. Cuando no estoy haciendo eso, elaboro un poco de licor casero de patata. Las patatas son tal vez la única cosa que se cultiva en esta isla olvidada de dios...}{Intentar mantenerme al margen, principalmente. Cuando no estoy haciendo eso, elaboro un poco de licor casero de patata. Las patatas son tal vez la única cosa que se cultiva en esta isla olvidada de dios...}{}{}{}{}
+{34}{Entiendo. Debe haber una fuerte demanda de bebidas alcohólicas, por aquí...}{}{5}{}{37}{}
+{35}{Uff... ¿Gente beber mucho aquí, uh?}{}{-4}{}{37}{}
+{37}{Así es, muchacho. No hay mucho más que hacer para pasar el rato. Y bien popular que me hace por aquí... La mayoría de los hombres vienen aquí cuando tienen algo que comerciar. Hablando de esto... [Te mira con detenimiento, pensativo.]...Podría tener un trabajo para ti, si estás buscando trabajar...}{Así es, muchacha. No hay mucho más que hacer para pasar el rato. Y bien popular que me hace por aquí... La mayoría de los hombres vienen aquí cuando tienen algo que comerciar. Hablando de esto... [Te mira con detenimiento, pensativo.]...Podría tener una tarea para ti, si buscas trabajo...}{}{}{}{}
+{38}{¿De qué clase de trabajo habláis, Norian?}{}{5}{}{43}{}
+{39}{Uh... ¿Qué trabajo?}{}{-4}{}{43}{}
+{43}{No es un trabajo difícil. Comercio con un viejo llamado Maximillian que vive fuera, en los páramos, más allá de las murallas del pueblo. El Viejo Max no es un mal tipo, pero es peligroso... ¿Sabes lo que quiero decir? Le debo un licor casero de patata desde hace dos semanas, pero con todos los hombres desapareciendo, tengo miedo de salir a llevárselo...}{No es un trabajo difícil. Comercio con un viejo llamado Maximillian que vive fuera, en los páramos, más allá de las murallas del pueblo. El Viejo Max no es un mal tipo, pero es peligroso... ¿Sabes lo que quiero decir? Le debo un licor casero de patata desde hace dos semanas, pero con todos los hombres desapareciendo, tengo miedo de salir a llevárselo...}{}{}{}{}
+{44}{¿Quizá podría ser de ayuda?}{}{5}{}{57}{re +5}
+{45}{¿Qué queréis decir? ¿Quién ha estado desapareciendo?}{}{5}{}{51}{}
+{46}{No creo que me interese. Buenos días...}{}{5}{}{0}{re -5}
+{47}{¡Quizá yo ayudar, Norian!}{}{-4}{}{57}{re +5}
+{48}{Uh... ¿Quién desaparecer?}{}{-4}{}{51}{}
+{49}{Uh... Yo no gustar eso. ¡Adi-diós!}{}{-4}{}{0}{re -5}
+{51}{Deberías hablar con el guardia de la puerta de entrada... tenemos hombres que salen todos los días para recoger suministros para el campamento, pero últimamente algunos han desaparecido... no se ha encontrado ni rastro de ellos. Por eso tengo miedo de llevarle el licor al viejo Maximillian...}{Deberías hablar con el guardia de la puerta de entrada... tenemos hombres que salen todos los días para recoger suministros para el campamento, pero últimamente algunos han desaparecido... no se ha encontrado ni rastro de ellos. Por eso tengo miedo de llevarle el licor al viejo Maximillian...}{}{}{}{}
+{52}{¿Quizá podría ser de ayuda?}{}{5}{}{57}{}
+{53}{No creo que me interese. Buenos días...}{}{5}{}{0}{}
+{54}{¡Quizá yo ayudar, Norian!}{}{-4}{}{57}{}
+{55}{Uh... Yo no gustar eso. ¡Adi-diós!}{}{-4}{}{0}{}
+{57}{Eres más audaz que yo si tienes intención de enfrentarte a lo que sea que esté ahí fuera. Puede que el viejo Max no esté con vida, pero no quiero hacerle enfadar si lo está. Si le llevas esta jarra, te regalaré a ti otra... nunca se sabe lo que una jarra de licor de Norian puede valer...}{Eres más audaz que yo si tienes intención de enfrentarte a lo que sea que esté ahí fuera. Puede que el viejo Max no esté con vida, pero no quiero hacerle enfadar si lo está. Si le llevas esta jarra, te regalaré a ti otra... nunca se sabe lo que una jarra de licor de Norian puede valer...}{}{}{}{qu1070 1}
+{58}{Lo haré y volveré...}{}{5}{}{63}{qu1070 2}
+{59}{Tal vez. Que tengáis un buen día...}{}{5}{}{0}{}
+{60}{Uh... ¡Bien! ¡Yo hacer!}{}{-4}{}{63}{qu1070 2}
+{61}{Uh... Nosotros hablar más tarde...}{}{-4}{}{0}{}
+{63}{Espléndido. Aquí tienes el licor [Te pasa una jarra.], y aquí es donde el viejo Maximillian estaba viviendo la última vez que lo vi. [Apunta el lugar en tu mapa.] Dile a Maximillian que te dé una nota confirmando la entrega. Tráela y te daré una jarra para ti...}{Espléndido. Aquí tienes el licor [Te pasa una jarra.], y aquí es donde el viejo Maximillian estaba viviendo la última vez que lo vi. [Apunta el lugar en tu mapa.] Dile a Maximillian que te dé una nota confirmando la entrega. Tráela y te daré una jarra para ti...}{}{}{}{in -3602, mm31}
+{64}{E:}{}{1}{}{0}{}
+{67}{Claro. ¿Qué necesitáis...?}{Claro. ¿Qué necesitáis...?}{}{}{}{}
+{68}{¿A qué os dedicáis aquí, Norian...?}{}{5}{qu1070 0, ni 5223}{33}{}
+{69}{Puedo llevar esa jarra de licor casero por vos...}{}{5}{qu1070 1, ni 5223}{57}{}
+{70}{Todavía no he llevado el licor casero y no traigo la nota de regreso...}{}{5}{qu1070 2, ni 5223}{79}{}
+{71}{Entregué el licor casero... aquí está la nota...}{}{5}{qu1070 2, in 5223}{83}{in 5223}
+{73}{¿Qué hacer en isla, Norian?}{}{-4}{qu1070 0, ni 5223}{33}{}
+{74}{¿Quizá yo llevar lic-cor, Norian?}{}{-4}{qu1070 1, ni 5223}{57}{}
+{75}{Yo aún no llevar lic-cor o traer nota de vuelta...}{}{-4}{qu1070 2, ni 5223}{79}{}
+{76}{¡Yo llevar lic-cor! ¡Aquí la nota!}{}{-4}{qu1070 2, in 5223}{83}{in 5223}
+{77}{E:}{}{1}{}{0}{}
+{79}{Hmmm. Será mejor que lo lleves pronto. No quiero que el viejo Max se cabree conmigo...}{Hmmm.  Será mejor que lo lleves pronto. No quiero que el viejo Max se cabree conmigo...}{}{}{}{}
+{80}{E:}{}{1}{}{0}{}
+{83}{¡Lo has hecho! Me alegra ver la nota... aprecio la ayuda, amigo. Aquí tienes tu jarra de licor casero. [Te la da.] Que tengas buena suerte...}{¡Lo has hecho! Me alegra ver la nota... aprecio la ayuda, amiga. Aquí tienes tu jarra de licor casero. [Te la da.] Que tengas buena suerte...}{}{}{}{qu1070 4, in -3602}
+{84}{E:}{}{1}{}{0}{lf2 1}
+{87}{Tú me agradas. Gracias de nuevo por tu ayuda...}{Tú me agradas. Gracias de nuevo por tu ayuda...}{}{}{}{}
+

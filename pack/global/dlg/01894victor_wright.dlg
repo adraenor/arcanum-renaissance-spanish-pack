@@ -1,0 +1,184 @@
+{1}{G:}{}{}{}{}{}
+{2}{Saludos, caballero.  ¿Puedo conocer vuestro nombre?}{}{5}{lf1 0, re 41}{25}{}
+{3}{Eso fue muy descortés.  Sólo quería saber vuestro nombre.}{}{5}{lf1 0, re -40}{25}{}
+{4}{¿He hecho algo para ofenderos, Sr. Wright?}{}{5}{lf1 1, lf2 0}{43}{}
+{5}{Hola de nuevo, Sr. Wright.  ¿Podríais dedicarme un poco más de vuestro tiempo?}{}{5}{lf1 1, lf2 1,re 41}{49}{}
+{6}{¿He hecho algo para ofenderos, Sr. Wright?}{}{5}{lf1 1, lf2 1, re -40}{39}{}
+{7}{Creo que entregaré esa factura de vuestra parte.}{}{5}{qu1134 1}{157}{}
+{8}{Aún no he entregado la factura...}{}{5}{qu1134 2}{160}{}
+{9}{Entregué la factura a la Sra. Halster.}{}{5}{qu1134 3}{163}{re +5}
+{10}{Os venderé mi historia, si aún os sigue interesando...}{}{5}{lf4 1, gf2030 0, lf 8 0}{99}{}
+{11}{Podría tener una historia noticiable para vos.}{}{5}{gf2030 0, lf3 1, lf 8 0}{77}{}
+{12}{Ho-la, señor.  ¿Cómo llamar tú?}{}{-4}{lf1 0, re 41}{25}{}
+{13}{Eso no ser amable...  Yo sólo querer tu nombre...}{}{-4}{lf1 0, re -40}{25}{}
+{14}{Hola Señor Rait.  ¿Poder preguntar?}{}{-4}{lf1 1, lf2 0}{43}{}
+{15}{Hola Señor Rait.  ¿Poder preguntar?}{}{-4}{lf1 1, lf2 1,re 41}{49}{}
+{16}{Vaya, eso ser grosero, Señor Rait.  ¿Yo poner furioso?}{}{-4}{lf1 1, lf2 1, re -40}{39}{}
+{17}{Yo creer poder llevar factura por ti.}{}{-4}{qu1134 1}{157}{}
+{18}{Aún no llevar factura...}{}{-4}{qu1134 2}{160}{}
+{19}{Yo llevar factura a Señá Halster.}{}{-4}{qu1134 3}{163}{re +5}
+{20}{Yo vender historia de dirigible, si tú querer...}{}{-4}{lf4 1, gf2030 0, lf 8 0}{99}{}
+{21}{Quizá yo tener historia para ti.}{}{-4}{gf2030 0, lf3 1, lf 8 0}{77}{}
+{22}{Tengo evidencias de una conspiración que podría resultaros interesante.}{}{5}{lf1 1, in5247, gf2408 0, lf10 0}{180}{}
+{23}{¡Me gustaría hablaros acerca de Sam Longwell!}{}{5}{Gf2408 1, lf10 1}{210}{}
+{24}{E:}{}{1}{}{0}{}
+{25}{Soy el Sr. Wright.  Editor del Diario de Tarant, el mejor periódico de todo el país.  ¿Y vos quién sois?}{Soy el Sr. Wright.  Editor del Diario de Tarant, el mejor periódico de todo el país.  ¿Y vos quién sois?}{}{}{}{lf1 1}
+{26}{Me llamo @pcname@.}{}{5}{}{49}{lf2 1}
+{27}{Eso no es asunto vuestro.}{}{5}{}{30}{re-5}
+{28}{Yo llamar @pcname@.}{}{-4}{}{49}{lf2 1}
+{29}{Tú no necesitar...}{}{-4}{}{30}{re-5}
+{30}{¡Entonces, largo de mi oficina!}{¡Entonces, largo de mi oficina!}{}{}{}{}
+{31}{Lamento la grosería.  Ha sido un día duro...  Me llamo @pcname@.}{}{5}{}{34}{re+5, lf2 1}
+{32}{Perdón.  Yo decir grosería.  Tener mal día...  Yo llamar @pcname@.}{}{-4}{}{34}{re+5, lf2 1}
+{33}{I:}{}{1}{}{0}{re-3}
+{34}{Ah...  Entiendo. A mí también me ocurre eso alguna que otra vez.  ¿Qué puedo hacer por vos, @pcname@?}{Ah...  Entiendo. A mí también me ocurre eso alguna que otra vez.  ¿Qué puedo hacer por vos, @pcname@?}{}{}{}{}
+{35}{Tengo una pregunta...}{}{5}{}{49}{}
+{36}{¿Yo preguntar algo?}{}{-4}{}{49}{}
+{37}{E:}{}{1}{}{0}{0}
+{38}{¡Guardias!  ¡Guardias!}{¡Guardias!  ¡Guardias!}{}{}{}{}
+{39}{No... No.  Lo siento.  Al principio no os había reconocido @pcname@.}{No... No.  Lo siento.  Al principio no os había reconocido @pcname@.}{}{}{}{}
+{40}{Disculpas aceptadas.  Tengo una pregunta...}{}{5}{}{49}{}
+{41}{Eh...  vale.  Yo preguntar algo...}{}{-4}{}{49}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{No queréis darme vuestro nombre...  No recuerdo haberos visto antes por aquí...  y no me gusta hablar con desconocidos.}{No queréis darme vuestro nombre...  No recuerdo haberos visto antes por aquí...  y no me gusta hablar con desconocidos.}{}{}{}{}
+{44}{Lamento la grosería.  Ha sido un día duro...  Me llamo @pcname@.}{}{5}{}{34}{re+5, lf2 1}
+{45}{¿Y os gustaría que esos desconocidos os mataran?}{}{5}{}{0}{co, fl 38}
+{46}{Perdón.  Decir grosería.  Tener mal día...  Yo llamar @pcname@.}{}{-4}{}{34}{re+5, lf2 1}
+{47}{¿Quizá tú gustar que desconocidos matar tú?}{}{-4}{}{0}{co, fl 38}
+{48}{E:}{}{1}{}{0}{}
+{49}{¿En qué os puedo ayudar?}{¿En qué os puedo ayudar?}{}{}{}{}
+{50}{¿Tenéis algún trabajo para mí?}{}{5}{qu1134 0}{81}{}
+{51}{R:$0, 1040-1049}{}{5}{ss -6}{63}{}
+{52}{R:$0, 1040-1049}{}{5}{ss 7, ss -13}{63}{}
+{53}{R:$0, 1040-1049}{}{5}{ss 14}{63}{}
+{54}{R:$0, 1040-1049}{}{-4}{ss -6}{63}{}
+{55}{R:$0, 1040-1049}{}{-4}{ss 7 , ss -13}{63}{}
+{56}{R:$0, 1040-1049}{}{-4}{ss 14}{63}{}
+{57}{¿Tenéis más trabajo?}{}{5}{qa1134 4, gf2030 0}{81}{}
+{58}{¿Tenéis más trabajo?}{}{5}{qa1134 4, gf2030 1}{170}{}
+{59}{¿Tener algún trabajo yo hacer?}{}{-4}{qu1134 0}{81}{}
+{60}{¿Tener más trabajo yo hacer?}{}{-4}{qa1134 4, gf2030 1}{170}{}
+{61}{¿Tener más trabajo yo hacer?}{}{-4}{qa1134 4, gf2030 0}{81}{}
+{62}{E:}{}{1}{}{0}{}
+{63}{¿Qué más necesitáis, @pcname@?}{¿Qué más necesitáis, @pcname@?}{}{}{}{}
+{64}{¿Tenéis algún trabajo para mí?}{}{5}{qu1134 0}{81}{}
+{65}{R:$0, 1040-1049}{}{5}{ss -6}{63}{}
+{66}{R:$0, 1040-1049}{}{5}{ss 7 , ss -13}{63}{}
+{67}{R:$0, 1040-1049}{}{5}{ss 14}{63}{}
+{68}{R:$0, 1040-1049}{}{-4}{ss -6}{63}{}
+{69}{R:$0, 1040-1049}{}{-4}{ss 7 , ss -13}{63}{}
+{70}{R:$0, 1040-1049}{}{-4}{ss 14}{63}{}
+{71}{¿Tenéis más trabajo?}{}{5}{qa1134 4, gf2030 0}{81}{}
+{72}{¿Tenéis más trabajo?}{}{5}{qa1134 4, gf2030 1}{170}{}
+{73}{¿Tener algún trabajo yo hacer?}{}{-4}{qu1134 0}{81}{}
+{74}{¿Tener más trabajo yo hacer?}{}{-4}{qa1134 4, gf2030 1}{170}{}
+{75}{¿Tener más trabajo yo hacer?}{}{-4}{qa1134 4, gf2030 0}{81}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Bueno, esto es el Diario de Tarant.  Las noticias son nuestro negocio.  La primera cosa que se me ocurre cuando mencionáis trabajo son noticias.  ¿Tenéis alguna historia que pueda ser noticia?}{Bueno, esto es el Diario de Tarant.  Las noticias son nuestro negocio.  La primera cosa que se me ocurre cuando mencionáis trabajo son noticias.  ¿Tenéis alguna historia que pueda ser noticia?}{}{}{}{lf3 1}
+{78}{Bueno, soy la única persona que sobrevivió al IFS Céfiro.  ¿Serviría eso?}{}{5}{lf 8 0}{87}{}
+{79}{Yo única persona que escapar de golpe de dirigible.  ¿Eso buenas noticias?}{}{-4}{lf 8 0}{87}{}
+{80}{F:}{}{1}{}{0}{}
+{81}{Bueno, esto es el Diario de Tarant.  Las noticias son nuestro negocio.  La primera cosa que se me ocurre cuando mencionáis trabajo son noticias.  ¿Tenéis alguna historia que pueda ser noticia?}{Bueno, esto es el Diario de Tarant.  Las noticias son nuestro negocio.  La primera cosa que se me ocurre cuando mencionáis trabajo son noticias.  ¿Tenéis alguna historia que pueda ser noticia?}{}{}{}{lf3 1}
+{82}{Bueno, soy la única persona que sobrevivió al IFS Céfiro.  ¿Serviría eso?}{}{5}{lf 8 0}{87}{}
+{83}{Err, no...  En realidad estaba buscando más bien un puesto de trabajo.}{}{5}{qb1134 1}{152}{}
+{84}{Yo única persona escapar accidente dirigible.  ¿Eso buenas noticias?}{}{-4}{lf 8 0}{87}{}
+{85}{Uh...  no.  Sólo buscar trabajo.}{}{-4}{qb1134 1}{152}{}
+{86}{E:}{}{1}{}{0}{}
+{87}{¡No!  ¿VOS?  ¿Sois el único superviviente de la tragedia del IFS Céfiro?  ¡Sois un regalo de los dioses!  ¡Tengo que tener vuestra historia!  ¡Os pagaré 500 monedas, al contado, si respondéis a mis preguntas. }{¡No!  ¿VOS?  ¿Sois la única superviviente de la tragedia del IFS Céfiro?  ¡Sois un regalo de los dioses!  ¡Tengo que tener vuestra historia!  ¡Os pagaré 500 monedas, al contado, si respondéis a mis preguntas.}{}{}{}{}
+{88}{¡500!  ¡Ya tenéis vuestra historia, Sr. Wright!  ¡Adelante, preguntad!}{}{5}{lf 8 0}{103}{lf 4 1}
+{89}{Mmmm, no gracias.  Creo que no me interesa tanta publicidad...}{}{5}{lf 8 0}{93}{}
+{90}{¡500!  ¡Eso mucho dinero!  ¡Yo contar historia ahora mismo!}{}{-4}{lf 8 0}{103}{lf 4 1}
+{91}{Ehh...  no.  Yo no gustar salir en piriódico.  Yo sentir.}{}{-4}{lf 8 0}{93}{}
+{92}{E:}{}{1}{}{0}{}
+{93}{Oh...  ¿Sois codicioso, eh?  Bueno, supongo que es aceptable, con eso de que sois el "único" superviviente y todo lo demás...  Podría subir la oferta hasta 800.  Ni una moneda más.  Nadie os ofrecerá más...  ¡Nadie!}{Oh...  ¿Sois codiciosa, eh?  Bueno, supongo que es aceptable, con eso de que sois la "única" superviviente y todo lo demás...  Podría subir la oferta hasta 800.  Ni una moneda más.  Nadie os ofrecerá más...  ¡Nadie!}{}{}{}{}
+{94}{De acuerdo, ¡por 800 monedas acabáis de conseguir vuestra historia!}{}{5}{lf 8 0}{103}{lf 5 1}
+{95}{No, en serio.  No me interesa.  Estoy buscando un trabajo de verdad...}{}{5}{qb1134 1}{152}{}
+{96}{¡Valen!  ¡Tú tener mi historia por 800!  ¡Huy!}{}{-4}{lf 8 0}{103}{lf 5 1}
+{97}{Ehh... no.  De verdad.  Yo sólo querer trabajo.  No querer salir en piriódico.}{}{-4}{qb1134 1}{152}{}
+{98}{E:}{}{1}{}{0}{}
+{99}{¡Oh claro, @pcname@!  El Diario de Tarant está muy interesado en vuestra historia.  ¿Estáis preparado para responder a algunas preguntas?}{¡Oh claro, @pcname@!  El Diario de Tarant está muy interesado en vuestra historia.  ¿Estáis preparada para responder a algunas preguntas?}{}{}{}{lf 8 1}
+{100}{Sí, adelante.}{}{5}{}{103}{}
+{101}{Ehh...  vale.}{}{-4}{}{103}{}
+{102}{E:}{}{1}{}{0}{lf 8 0}
+{103}{Antes de empezar, me doy cuenta de que fue una experiencia muy traumática.  Tomaos el tiempo necesario.  Si tenéis que parar en algún momento, lo entenderé perfectamente.  ¿Estáis preparado?}{Antes de empezar, me doy cuenta de que fue una experiencia muy traumática.  Tomaos el tiempo necesario.  Si tenéis que parar en algún momento, lo entenderé perfectamente.  ¿Estáis preparada?}{}{}{}{lf 8 1}
+{104}{De acuerdo.  Gracias por ser tan comprensivo.  Podemos empezar.}{}{5}{}{107}{}
+{105}{Ehh...  grascias.  Sí. Yo estar a punto.}{}{-4}{}{107}{}
+{106}{E:}{}{1}{}{0}{lf 8 0}
+{107}{Entonces, @pcname@, ¿sois el único superviviente del terrible desastre del IFS Céfiro?}{Entonces, @pcname@, ¿sois la única superviviente del terrible desastre del IFS Céfiro?}{}{}{}{}
+{108}{En efecto.  Lamento comunicar que nadie más sobrevivió al impacto.}{}{5}{}{111}{}
+{109}{Sí.  No más personas sobrevivir cuando chocar con suelo.}{}{-4}{}{111}{}
+{110}{E:}{}{1}{}{0}{lf 8 0}
+{111}{¿Tenéis alguna idea que sobre qué pudo causar el desplome de la gran aeronave?}{¿Tenéis alguna idea que sobre qué pudo causar el desplome de la gran aeronave?}{}{}{}{}
+{112}{Hubo una tremenda explosión...  que sacudió toda la nave...}{}{5}{}{115}{}
+{113}{¡Haber gran BUUM!  ¡Sacudir todo el digerible...}{}{-4}{}{115}{}
+{114}{E:}{}{1}{}{0}{lf 8 0}
+{115}{Sí...}{Sí...}{}{}{}{}
+{116}{No pude apreciar nada en el cielo, pero oí el sonido de unos disparos...}{}{5}{}{119}{}
+{117}{Yo no ver na, pero oír grandes pistolas disparando...}{}{-4}{}{119}{}
+{118}{E:}{}{1}{}{0}{lf 8 0}
+{119}{¿Disparos?  ¿A esa altitud?  ¿Cómo es posible?}{¿Disparos?  ¿A esa altitud?  ¿Cómo es posible?}{}{}{}{}
+{120}{También pude oír motores...  Me pareció que eran dos distintos.}{}{5}{}{123}{}
+{121}{Yo oír también motores.  Creer que ser dos.}{}{-4}{}{123}{}
+{122}{E:}{}{1}{}{0}{lf 8 0}
+{123}{¿Motores?  El Céfiro sólo disponía de uno.  ¿Qué más podría estar allí arriba con vosotros?}{¿Motores?  El Céfiro sólo disponía de uno.  ¿Qué más podría estar allí arriba con vosotros?}{}{}{}{}
+{124}{También habían unos restos, junto al dirigible.  Una extraña nave...}{}{5}{}{-2}{}
+{125}{Yo también ver restos.  Cerca dirigible.  Otra cosa voladora...}{}{-4}{}{-2}{}
+{126}{E:}{}{1}{}{0}{lf 8 0}
+{127}{¿Más naves voladoras?  ¡Increíble! [Toma apuntes de forma frenética]  ¿Así que no creéis que fuera un accidente?  ¿...O un sabotaje?  ¿...Me estáis diciendo que el IFS Céfiro fue abatido intencionadamente desde el aire?  ¿Por algún tipo de aeronave secreta?}{¿Más naves voladoras?  ¡Increíble! [Toma apuntes de forma frenética]  ¿Así que no creéis que fuera un accidente?  ¿...O un sabotaje?  ¿...Me estáis diciendo que el IFS Céfiro fue abatido intencionadamente desde el aire?  ¿Por algún tipo de aeronave secreta?}{}{}{}{gf2030 1, rp1051}
+{128}{En efecto.  Esa es la conclusión a la que he llegado.}{1}{5}{lf4 1, lf5 0}{136}{np 1150 1}
+{129}{Sí.  Eso ser lo que yo ver.}{1}{-4}{lf4 1, lf5 0}{136}{np 1170 1}
+{130}{En efecto.  Esa es la conclusión a la que he llegado.}{0}{5}{lf4 1, lf5 0}{136}{np 1160 1}
+{131}{Sí.  Eso ser lo que yo ver.}{0}{-4}{lf4 1, lf5 0}{136}{np 1180 1}
+{132}{En efecto.  Esa es la conclusión a la que he llegado.}{1}{5}{lf5 1}{144}{np 1150 1}
+{133}{Sí.  Eso ser lo que yo ver.}{1}{-4}{lf5 1}{144}{np 1170 1}
+{134}{En efecto.  Esa es la conclusión a la que he llegado.}{0}{5}{lf5 1}{144}{np 1160 1}
+{135}{Sí.  Eso ser lo que yo ver.}{0}{-4}{lf5 1}{144}{np 1180 1}
+{136}{[Mirando de manera extraña... con una mezcla de sobresalto y júbilo]  ¡@pcname@!  ¡Me habéis proporcionado la mejor historia de mi vida!  ¡Muchísimas gracias!  Tomad...  Aquí está el dinero que os prometí.  Es más que merecido.  ¡Tengo que llevar esto a imprimir inmediatamente! ¡Hasta la vista!}{[Mirando de manera extraña... con una mezcla de sobresalto y júbilo]  ¡@pcname@!  ¡Me habéis proporcionado la mejor historia de mi vida!  ¡Muchísimas gracias!  Tomad...  Aquí está el dinero que os prometí.  Es más que merecido.  ¡Tengo que llevar esto a imprimir inmediatamente! ¡Hasta la vista!}{}{}{}{$$500, np }
+{137}{Adiós.}{}{5}{}{0}{}
+{138}{¡Esperad!  Sé que tenéis prisa...  ¿Pero hay algo más que yo pueda hacer?}{}{5}{qu1134 0}{152}{}
+{139}{¡Esperad!  Sé que tenéis prisa...  ¿Pero hay algo más que yo pueda hacer?}{}{5}{qa1134 1}{170}{}
+{140}{A-diós.}{}{-4}{}{0}{}
+{141}{¡Esperar!  Yo saber tú tener que marchar...  pero yo querer más trabajo...}{}{-4}{qu1134 0}{152}{}
+{142}{¡Esperar!  Yo saber tú tener que marchar...  pero yo querer más trabajo...}{}{-4}{qa1134 1}{170}{}
+{143}{E:}{}{1}{}{0}{}
+{144}{[Mirando de manera extraña, con una mezcla de sobresalto y júbilo]  ¡@pcname@!  ¡Me habéis proporcionado la mejor historia de mi vida!  ¡Muchísimas gracias!  Tomad...  Aquí está el dinero que os prometí.  Es más que merecido.  ¡Tengo que llevar esto a imprimir inmediatamente! ¡Hasta la vista!}{[Mirando de manera extraña, con una mezcla de sobresalto y júbilo]  ¡@pcname@!  ¡Me habéis proporcionado la mejor historia de mi vida!  ¡Muchísimas gracias!  Tomad...  Aquí está el dinero que os prometí.  Es más que merecido.  ¡Tengo que llevar esto a imprimir inmediatamente! ¡Hasta la vista!}{}{}{}{$$800}
+{145}{Adiós.}{}{5}{}{0}{}
+{146}{¡Esperad!  Sé que tenéis prisa, ¿pero hay algo más que yo pueda hacer?}{}{5}{qu1134 0}{152}{}
+{147}{¡Esperad!  Sé que tenéis prisa, ¿pero hay algo más que yo pueda hacer?}{}{5}{qa1134 1}{170}{}
+{148}{A-diós.}{}{-4}{}{0}{}
+{149}{¡Esperar!  Yo saber tú tener que marchar...  pero yo querer más trabajo...}{}{-4}{qu1134 0}{152}{}
+{150}{¡Esperar!  Yo saber tú tener que marchar...  pero yo querer más trabajo...}{}{-4}{qa1134 1}{170}{}
+{151}{E:}{}{1}{}{0}{}
+{152}{Bueno...  De momento no tenemos vacantes. [Lo piensa un instante]  Bueno, hay un pequeño trabajo que podríais hacer.  Sólo os pagaría 75 monedas.  ¿Os interesa?}{Bueno...  De momento no tenemos vacantes. [Lo piensa un instante]  Bueno, hay un pequeño trabajo que podríais hacer.  Sólo os pagaría 75 monedas.  ¿Os interesa?}{}{}{}{}
+{153}{Sí.  Por supuesto.}{}{5}{}{157}{}
+{154}{Eh...  no, gracias. Adiós.}{}{5}{}{0}{}
+{155}{Sí.  Yo interesar.}{}{-4}{}{157}{}
+{156}{Ehh...  no. A-diós.}{}{-4}{}{0}{}
+{157}{De acuerdo.  Tomad.  Esto es una factura.  Necesito que se la entreguéis a la Sra. Halster.  Su casa está en la esquina de Condado de Devon y Bermellón.  Volved cuando la hayáis entregado, y os daré las 75 monedas.}{De acuerdo.  Aquí tenéis.  Es una factura.  Necesito que se la entreguéis a la Sra. Halster. Su casa está en la esquina de Condado de Devon con Bermellón.  Volved cuando la hayáis entregado, y os daré las 75 monedas.}{}{}{}{QU1134 2, in-5243}
+{158}{Perfecto.  Enseguida vuelvo.}{}{5}{}{0}{}
+{159}{Ehh...  vale.  Yo ir.}{}{-4}{}{0}{}
+{160}{Entregadla pronto, por favor.  Ese pago está atrasado...  ésa es la única razón por la que os estoy permitiendo que la entreguéis, @pcname@.}{Entregadla pronto, por favor.  Ese pago está atrasado...  ésa es la única razón por la que os estoy permitiendo que la entreguéis, @pcname@.}{}{}{}{}
+{161}{Perfecto.  Enseguida vuelvo.}{}{5}{}{0}{}
+{162}{Ehh...  vale.  Yo ir.}{}{-4}{}{0}{}
+{163}{Bien hecho.  Muchas gracias @pcname@.  Aquí tenéis las 75 monedas prometidas.}{Bien hecho.  Muchas gracias @pcname@.  Aquí tenéis las 75 monedas prometidas.}{}{}{}{$$75, qu1134 4}
+{164}{Gracias, Sr. Wright.  Adiós.}{}{5}{}{0}{}
+{165}{Gracias, Sr. Wright.  ¿Hay algún otro trabajo?}{}{5}{gf2030 1}{170}{}
+{166}{Gracias, Sr. Wright.  ¿Hay algún otro trabajo?}{}{5}{gf2030 0}{81}{}
+{167}{Graszcias, Siñor Rait.  A-diós.}{}{-4}{}{0}{}
+{168}{Graszcias, Siñor Rait.  ¿Haber más trabajo?}{}{-4}{gf2030 1}{170}{}
+{169}{Graszcias, Siñor Rait.  ¿Haber más trabajo?}{}{-4}{gf2030 0}{81}{}
+{170}{No.  Lo siento, @pcname@.  Es todo lo que podía ofreceros.}{No.  Lo siento, @pcname@.  Es todo lo que podía ofreceros.}{}{}{}{}
+{171}{De acuerdo.  Gracias.  Adiós.}{}{5}{}{0}{}
+{172}{Ohh...  Vale.  A-diós.}{}{-4}{}{0}{}
+{180}{[Una mirada de sospecha cruza por su rostro.]  ¿Qué queréis decir con "conspiración"?  ¿Es algún tipo de broma?}{[Una mirada de sospecha cruza por su rostro.]  ¿Qué queréis decir con "conspiración"?  ¿Es algún tipo de broma?}{}{}{}{}
+{181}{¡El Ayuntamiento Industrial ha estado criando medio-ogros de manera ilegal!}{}{5}{}{190}{}
+{190}{¡Ja!  ¿Supongo que tendréis pruebas de ello, verdad?}{¡Ja!  ¿Supongo que tendréis pruebas de ello, verdad?}{}{}{}{}
+{191}{Por supuesto. [Le enseñas el diario.]}{}{5}{}{200}{}
+{200}{¡Por todos los dioses!  Guardad eso enseguida. [Te lo devuelve.]  Eso es peligroso, ¿me oís?  No puedo aceptarlo aquí... Llevadlo a la oficina de Caladon, Sam Longwell os ayudará con esto.  Está en la Avenida de los Siete Santos.  ¡Deprisa!  Y no contéis a nadie ni una sola palabra sobre esto...}{¡Por todos los dioses!  Guardad eso enseguida. [Te lo devuelve.]  Eso es peligroso, ¿me oís?  No puedo aceptarlo aquí... Llevadlo a la oficina de Caladon, Sam Longwell os ayudará con esto.  Está en la Avenida de los Siete Santos.  ¡Deprisa!  Y no contéis a nadie ni una sola palabra sobre esto...}{}{}{}{lf10 1}
+{201}{Entonces me pondré en camino.}{}{5}{}{0}{}
+{210}{¿Quién?  Me temo que no conozco a nadie con ese nombre.}{¿Quién?  Me temo que no conozco a nadie con ese nombre.}{}{}{}{}
+{211}{¡Vos me dijisteis que le entregara el periódico!}{}{5}{}{220}{}
+{220}{Debéis de estar confundido.  Yo no os dije semejante cosa.}{Debéis de estar confundida.  Yo no os dije semejante cosa.}{}{}{}{}
+{221}{Ah, ahora entiendo como funciona todo esto.  ¡Buenos días, señor!}{}{5}{}{0}{}
+{222}{¡Maldito cabrón!  ¡¡¡Yo te enseñaré a traicionarme!!!}{}{5}{}{0}{co}
+

@@ -1,0 +1,479 @@
+{1}{Os doy la bienvenida en el nombre de Nasrudin, amigo mío.  ¿En qué puedo ayudaros hoy?}{Os doy la bienvenida en el nombre de Nasrudin, amiga mía.  ¿En qué puedo ayudaros hoy?}{}{}{}{}
+{2}{Hola. ¿Puedo preguntaros quién sois?}{}{5}{lf1 0, lf11 0}{10}{lf1 1}
+{3}{Hola Alexander. ¿Tenéis tiempo para unas preguntas...?}{}{5}{lf1 1, lf8 0, lf11 0}{20}{}
+{4}{Hola Alexander. ¿Tenéis tiempo para unas preguntas...?}{}{5}{lf1 1, lf8 1, lf11 0}{30}{}
+{5}{Hola Alexander. ¿Tenéis tiempo para unas preguntas...?}{}{5}{lf11 1}{20}{}
+{6}{¡Hula! Yo no muy inteligente... ¿Quién tú?}{}{-4}{lf1 0}{480}{lf1 1}
+{7}{Hola, Zander.  ¡Tener preguntas!}{}{-4}{lf1 1}{485}{}
+{10}{Por supuesto. Soy Alexander, Primer Acólito en el Primer templo Panarii. [El hombre ante ti es alto y corpulento, de rasgos marcados, cejas pobladas y ojos bondadosos. Sus manos son enormes y llenas de callosidades y los antebrazos bajo su túnica están llenos de cicatrices, como los de un guerrero.]}{Por supuesto. Soy Alexander, Primer Acólito en el Primer templo Panarii. [El hombre ante ti es alto y corpulento, de rasgos marcados, cejas pobladas y ojos bondadosos. Sus manos son enormes y llenas de callosidades y los antebrazos bajo su túnica están llenos de cicatrices, como los de un guerrero.]}{}{}{}{}
+{11}{Saludos, Alexander.  ¿Podría haceros unas preguntas?}{}{5}{}{20}{}
+{20}{Claro...}{Claro...}{}{}{}{}
+{21}{¿Qué me podéis contar sobre la iglesia Panarii?}{}{5}{gf2020 0}{48}{}
+{22}{¿Dónde podría ver una copia del Archaeon?}{}{5}{lf5 1, gf2020 0}{278}{}
+{23}{¿Con quién más podría hablar en lo concerniente a la historia de los Panarii?}{}{5}{gf2020 0}{40}{}
+{24}{He estado descubriendo algunas cosas extrañas, Alexander...}{}{5}{gf2020 0, gf2040 1, gf2029 0}{314}{}
+{25}{Tengo algo muy importante que contaros, Alexander.}{}{5}{gf2020 1, gf2029 0}{372}{}
+{26}{Tengo algo muy importante que contaros, Alexander.}{}{5}{gf2029 1, gf2036 1, gf2020 0, lf13 0}{396}{lf13 1}
+{27}{He estado descubriendo algunas cosas extrañas, Alexander...}{}{5}{gf2029 1, gf2036 1, gf2020 0, gf2040 1}{314}{}
+{28}{He encontrado la prueba que queríais, Alexander...}{}{5}{gf2029 1, gf2036 1, gf2020 1}{416}{}
+{29}{E:}{}{5}{}{0}{}
+{30}{Por supuesto, honorable... Vivo para servir...}{Por supuesto, honorable... Vivo para servir...}{}{}{}{}
+{31}{¿Qué me podéis contar sobre la iglesia Panarii?}{}{5}{gf2020 0}{48}{}
+{32}{¿Dónde podría ver una copia del Archaeon?}{}{5}{lf5 1, gf2020 0}{278}{}
+{33}{¿Con quién más podría hablar en lo concerniente a la historia de los Panarii?}{}{5}{gf2020 0}{40}{}
+{34}{He estado descubriendo algunas cosas extrañas, Alexander...}{}{5}{gf2020 0, gf2040 1, gf2029 0}{314}{}
+{35}{Tengo algo muy importante que contaros, Alexander.}{}{5}{gf2020 1, gf2029 0}{358}{}
+{36}{Tengo algo muy importante que contaros, Alexander.}{}{5}{gf2029 1, gf2036 1, gf2020 0, lf13 0}{396}{lf13 1}
+{37}{He estado descubriendo algunas cosas extrañas, Alexander...}{}{5}{gf2029 1, gf2036 1, gf2020 0, gf2040 1}{314}{}
+{38}{He encontrado la prueba que queríais, Alexander...}{}{5}{gf2029 1, gf2036 1, gf2020 1}{416}{}
+{39}{E:}{}{5}{}{0}{}
+{40}{Aquí, en el Primer Templo de los Panarii, hay muchos estudiosos. Los dos más instruidos son Hadrian, el arqueólogo eclesiástico, y Gunther Willhelm, el historiador eclesiástico. Ambos conocen a fondo la historia Panarii, y poseen información específica sobre sus disciplinas...}{Aquí, en el Primer Templo de los Panarii, hay muchos estudiosos. Los dos más instruidos son Hadrian, el arqueólogo eclesiástico, y Gunther Willhelm, el historiador eclesiástico. Ambos conocen a fondo la historia Panarii, y poseen información específica sobre sus disciplinas...}{}{}{}{ru 2060}
+{41}{¿Dónde podría encontrarlos, Alexander?}{}{5}{}{43}{}
+{43}{Los dos tienen sus departamentos justo tras las puertas que hay tras de mí. Cuando terminemos de hablar, os las abriré para vos.}{Los dos tienen sus departamentos justo tras las puertas que hay tras de mí. Cuando terminemos de hablar, os las abriré para vos.}{}{}{}{gf2087 1}
+{44}{Ya los veré. ¿Os puedo hacer algunas preguntas más...?}{}{5}{lf8 0}{20}{}
+{45}{Ya los veré. ¿Os puedo hacer algunas preguntas más...?}{}{5}{lf8 1}{30}{}
+{46}{E:}{}{5}{}{0}{}
+{48}{¿Qué querríais saber?}{¿Qué querríais saber?}{}{}{}{}
+{49}{¿En qué creen los Panarii?}{}{5}{}{82}{}
+{50}{¿Qué podéis contarme sobre Nasrudin?}{}{5}{}{89}{}
+{51}{Tengo algunas preguntas sobre Arronax.}{}{5}{}{423}{}
+{52}{Tengo algunas preguntas más generales...}{}{5}{}{20}{}
+{56}{Ésa es una estatua del Santo Mannox, uno de los primeros fundadores de la iglesia.. }{Ésa es una estatua del Santo Mannox, uno de los primeros fundadores de la iglesia.. }{}{}{}{ru 2063}
+{57}{¿Qué importancia tiene el Santo Mannox?}{}{5}{}{59}{}
+{59}{El Santo Mannox fue un hombre muy, muy santo. Se le atribuyen muchos milagros, y la mayoría de ellos están bien documentados.  En el departamento de arqueología, hay un talismán relacionado con él, si es que os interesan esa clase de cosas...}{El Santo Mannox fue un hombre muy, muy santo. Se le atribuyen muchos milagros, y la mayoría de ellos están bien documentados.  En el departamento de arqueología, hay un talismán relacionado con él, si es que os interesan esa clase de cosas...}{}{}{}{}
+{60}{Esperad... ¿Qué queréis decir con... su 'ascensión'?}{}{5}{}{64}{}
+{61}{Lo haré.  Tengo un par de preguntas más sobre la iglesia...}{}{5}{}{48}{}
+{62}{E:}{}{5}{}{0}{}
+{64}{La leyenda cuenta que el Santo Mannox fue visitado por el espíritu del mismísimo Nasrudin, y que Nasrudin lo encontró tan santo que se llevó directamente su cuerpo desde este plano de existencia al siguiente. Esto sólo ha pasado una vez en toda nuestra historia, y por eso nosotros le recordamos.  [Una mirada extraña y distante se aprecia en el rostro de Alexander. ¿Orgullo? Y un poco de tristeza, parece...]}{La leyenda cuenta que el Santo Mannox fue visitado por el espíritu del mismísimo Nasrudin, y que Nasrudin lo encontró tan santo que se llevó directamente su cuerpo desde este plano de existencia al siguiente. Esto sólo ha pasado una vez en toda nuestra historia, y por eso nosotros le recordamos.  [Una mirada extraña y distante se aprecia en el rostro de Alexander. ¿Orgullo? Y un poco de tristeza, parece...]}{}{}{}{gf2022 1, ru 2064}
+{65}{¿Alguien vio realmente lo que pasó?}{}{5}{}{69}{}
+{66}{Eso es muy interesante.  Tengo un par de preguntas más sobre la iglesia...}{}{5}{}{48}{}
+{67}{E:}{}{5}{}{0}{}
+{69}{Hay unas confesiones firmadas por dos de los elfos de alto rango de nuestra iglesia en aquel tiempo. Ambos describieron la ascensión del Santo Mannox con hermosos detalles. Podéis hablar más tarde con Gunther Willhelm sobre este tema si gustáis. Él es el historiador eclesiástico, así como el más versado de nosotros en las enseñanzas y profecías del Archaeon...}{Hay unas confesiones firmadas por dos de los elfos de alto rango de nuestra iglesia en aquel tiempo. Ambos describieron la ascensión del Santo Mannox con hermosos detalles. Podéis hablar más tarde con Gunther Willhelm sobre este tema si gustáis. Él es el historiador eclesiástico, así como el más versado de nosotros en las enseñanzas y profecías del Archaeon...}{}{}{}{gf2025 1}
+{70}{Podría hacerlo.  Tengo un par de preguntas más sobre la iglesia...}{}{5}{}{48}{}
+{71}{E:}{}{5}{}{0}{}
+{73}{La iglesia se fundó inmediatamente después de la muerte de Nasrudin. Veréis, Nasrudin es visto como nuestro salvador... Él defendió a Arcanum de la locura de Arronax, y mediante su coraje y sabiduría trajo una nueva era de progreso. Si él hubiera fallado, todas aquellas razas no élficas serían ahora esclavas.}{La iglesia se fundó inmediatamente después de la muerte de Nasrudin. Veréis, Nasrudin es visto como nuestro salvador... Él defendió a Arcanum de la locura de Arronax, y mediante su coraje y sabiduría trajo una nueva era de progreso. Si él hubiera fallado, todas aquellas razas no élficas serían ahora esclavas.}{}{}{}{}
+{74}{¿Y quién fundó la iglesia?}{}{5}{}{76}{}
+{76}{Muchos de los primeros archivos de la iglesia fueron destruidos, pero aquellos que todavía perduran indican que la iglesia Panarii fue fundada por los elfos, y a ella se adhirieron más tarde los humanos. Nosotros somos una congregación abierta... Todos son bienvenidos como miembros. Después de todo, Nasrudin nos defendió a TODOS en su batalla contra Arronax... nosotros no vamos a ser diferentes a él.}{Muchos de los primeros archivos de la iglesia fueron destruidos, pero aquellos que todavía perduran indican que la iglesia Panarii fue fundada por los elfos, y a ella se adhirieron más tarde los humanos. Nosotros somos una congregación abierta... Todos son bienvenidos como miembros. Después de todo, Nasrudin nos defendió a TODOS en su batalla contra Arronax... nosotros no vamos a ser diferentes a él.}{}{}{}{}
+{77}{Comprendo.  Tengo un par de preguntas más sobre la iglesia...}{}{5}{}{48}{}
+{78}{¿Habéis dicho Nasrudin?}{}{5}{}{89}{}
+{79}{E:}{}{5}{}{0}{}
+{82}{Los Panarii y sus creencias están centradas alrededor de la vida y enseñanzas de Nasrudin.  A lo largo de su vida, y en los años posteriores a su fallecimiento, se escribió mucho sobre él, tanto por aquellos que lo conocieron, como por los sabios que estudiaron su vida. }{Los Panarii y sus creencias están centradas alrededor de la vida y enseñanzas de Nasrudin.  A lo largo de su vida, y en los años posteriores a su fallecimiento, se escribió mucho sobre él, tanto por aquellos que lo conocieron, como por los sabios que estudiaron su vida. }{}{}{}{}
+{83}{¿Qué podéis contarme sobre Nasrudin?}{}{5}{}{89}{}
+{84}{Hay una estatua en el patio... ¿Qué podéis contarme sobre ella?}{}{5}{}{56}{}
+{85}{¿Cómo se fundó la Iglesia?}{}{5}{}{73}{}
+{86}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{87}{E:}{}{5}{}{0}{}
+{89}{¿Qué os gustaría saber sobre él?}{¿Qué os gustaría saber sobre él?}{}{}{}{}
+{90}{¿Quién fue?}{}{5}{}{165}{}
+{91}{¿Dónde se encuentra ahora?}{}{5}{lf2 0}{178}{}
+{92}{¿Cómo murió?}{}{5}{lf2 1}{182}{}
+{93}{¿Dónde se encuentran sus restos?}{}{5}{lf2 1}{195}{}
+{94}{¿Y sobre las enseñanzas de Nasrudin?}{}{5}{}{97}{}
+{95}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{97}{¿Qué deseáis saber sobre ellas?}{¿Qué deseáis saber sobre ellas?}{}{}{}{}
+{98}{¿Hay escrituras que vos estudiáis?}{}{5}{lf5 0}{153}{}
+{99}{Habladme de nuevo sobre el Archaeon...}{}{5}{lf5 1}{153}{}
+{100}{¿Cuál es la esencia de las enseñanzas de Nasrudin?}{}{5}{}{104}{}
+{101}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{102}{E:}{}{5}{}{0}{}
+{104}{Nasrudin era un ardiente creyente en filosofía élfica. Los elfos creen que todos los seres y todas las cosas tienen su legítimo lugar en el mundo... que esta realidad se forma a través de la experiencia combinada de todas las formas de vida.  El bien y el mal raramente son parte de cómo ven el mundo los elfos...}{Nasrudin era un ardiente creyente en filosofía élfica. Los elfos creen que todos los seres y todas las cosas tienen su legítimo lugar en el mundo... que esta realidad se forma a través de la experiencia combinada de todas las formas de vida.  El bien y el mal raramente son parte de cómo ven el mundo los elfos...}{}{}{}{}
+{105}{¿Qué podría considerarse malvado?}{}{5}{}{111}{}
+{106}{¿Hay escrituras que vos estudiáis?}{}{5}{lf5 0}{153}{}
+{107}{Habladme de nuevo sobre el Archaeon...}{}{5}{lf5 1}{153}{}
+{108}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{109}{E:}{}{5}{}{0}{}
+{111}{La maldad podría describirse básicamente como algo que intenta anular la progresión del orden natural. Supongo que ésa no es una definición muy clarificadora, pero podríais decir que el mal es algo diametralmente opuesto a la filosofía élfica...}{La maldad podría describirse básicamente como algo que intenta anular la progresión del orden natural. Supongo que ésa no es una definición muy clarificadora, pero podríais decir que el mal es algo diametralmente opuesto a la filosofía élfica...}{}{}{}{}
+{112}{A lo que, yo podría añadir... hasta ESAS cosas tienen su sitio...}{}{5}{}{114}{}
+{114}{[Alexander sonríe.]  Se dice que ciertos debates filosóficos élficos monotemáticos han llegado a durar literalmente, décadas.  Ya podéis ver porqué...}{[Alexander sonríe.]  Se dice que ciertos debates filosóficos élficos monotemáticos han llegado a durar literalmente, décadas.  Ya podéis ver porqué...}{}{}{}{}
+{115}{Las filosofías de Elfos y Enanos son muy diferentes...}{}{5}{gf1051 1, lf4 0}{121}{lf4 1}
+{116}{¿Hay escrituras que vos estudiáis?}{}{5}{lf5 0}{153}{}
+{117}{Habladme de nuevo sobre el Archaeon...}{}{5}{lf5 1}{153}{}
+{118}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{119}{E:}{}{5}{}{0}{}
+{121}{Oh, ¿conocéis la filosofía enana?}{Oh, ¿conocéis la filosofía enana?}{}{}{}{}
+{122}{He discutido en profundidad sobre la Piedra y el Perfil...}{}{5}{}{124}{}
+{124}{[Te dirige una mirada valorándote, claramente impresionado.]  No hay muchos extranjeros que puedan hablar de estas cosas... Contadme, amigo mío, ¿qué es lo que veis como la principal diferencia entre las dos...?}{[Te dirige una mirada valorándote, claramente impresionado.]  No hay muchos extranjeros que puedan hablar de estas cosas... Contadme, amiga mía, ¿qué es lo que veis como la principal diferencia entre las dos...?}{}{}{}{}
+{125}{Solidez contra inmaterialidad...}{}{5}{}{131}{}
+{126}{Es simplemente una cuestión de magia y tecnología...}{}{5}{}{131}{}
+{127}{El mundo de los Enanos es interior; los Elfos viven fuera de ellos mismos.}{}{5}{}{139}{re +10}
+{128}{Encuentro innecesaria la discusión.  Ambas disciplinas están equivocadas.}{}{5}{}{131}{}
+{129}{E:}{}{5}{}{0}{}
+{131}{Un interesante punto de vista, pero, en mi opinión claro está, bastante superficial. Quizás deberíais venir con nosotros y estudiar durante un tiempo...}{Un interesante punto de vista, pero, en mi opinión claro está, bastante superficial. Quizás deberíais venir con nosotros y estudiar durante un tiempo...}{}{}{}{}
+{132}{Vuestra réplica me resulta ofensiva. Me debéis una disculpa...}{}{5}{}{146}{re -5}
+{133}{Lamento que penséis así.  Tengo algunas preguntas sobre Nasrudin...}{}{5}{}{89}{}
+{134}{¿Hay escrituras que vos estudiáis?}{}{5}{lf5 0}{153}{}
+{135}{Habladme de nuevo sobre el Archaeon...}{}{5}{lf5 1}{153}{}
+{136}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{137}{E:}{}{5}{}{0}{}
+{139}{[Los ojos de Alexander se abren como platos.]  Me habéis demostrado una sabiduría que se contradice con vuestra edad, amigo mío.  Hoy me habéis enseñado algo que no sabía. Por ello estoy en deuda con vos.  [Inclina la cabeza.]}{[Los ojos de Alexander se abren como platos.]  Me habéis demostrado una sabiduría que se contradice con vuestra edad, amiga mía.  Hoy me habéis enseñado algo que no sabía. Por ello estoy en deuda con vos.  [Inclina la cabeza.]}{}{}{}{}
+{140}{Me alegra haberos sido de ayuda. En cuanto a Nasrudin...}{}{5}{}{89}{}
+{141}{¿Hay escrituras que vos estudiáis?}{}{5}{lf5 0}{153}{}
+{142}{Habladme de nuevo sobre el Archaeon...}{}{5}{lf5 1}{153}{}
+{143}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{144}{E:}{}{5}{}{0}{}
+{146}{Por supuesto... no pretendía ofender.  Mis disculpas. [Hace una ligera reverencia]  Yo simplemente pensé que estábamos manteniendo una discusión entre iguales...}{Por supuesto... no pretendía ofender.  Mis disculpas. [Hace una ligera reverencia]  Yo simplemente pensé que estábamos manteniendo una discusión entre iguales...}{}{}{}{}
+{147}{Disculpas aceptadas.  Tengo algunas preguntas sobre Nasrudin...}{}{5}{}{89}{}
+{148}{¿Hay escrituras que vos estudiáis?}{}{5}{lf5 0}{153}{}
+{149}{Habladme de nuevo sobre el Archaeon...}{}{5}{lf5 1}{153}{}
+{150}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{151}{E:}{}{5}{}{0}{}
+{153}{Hay muchos escritos que estudiamos, pero el libro más importante en la religión Panarii es el Archaeon. Es una colección de las que se consideran las enseñanzas más representativas de Nasrudin, así como algunas profecías que fueron hechas en los primeros años tras su muerte...}{Hay muchos escritos que estudiamos, pero el libro más importante en la religión Panarii es el Archaeon. Es una colección de las que se consideran las enseñanzas más representativas de Nasrudin, así como algunas profecías que fueron hechas en los primeros años tras su muerte...}{}{}{}{lf5 1}
+{154}{¿Dónde podría ver una copia del Archaeon?}{}{5}{}{160}{}
+{155}{¿Cuáles son algunas de esas profecías?}{}{5}{}{267}{}
+{156}{Unas preguntas más sobre Nasrudin...}{}{5}{}{89}{}
+{157}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{158}{E:}{}{5}{}{0}{}
+{160}{¿El Archaeon? Está justo ahí... El gran libro que hay sobre el pedestal. Podéis examinar sus páginas con toda libertad y conseguir la sabiduría que hay en él. Si hay cualquier cosa que queráis discutir o que encontréis confusa o poco clara, me encantaría complaceros...}{¿El Archaeon? Está justo ahí... El gran libro que hay sobre el pedestal. Podéis examinar sus páginas con toda libertad y conseguir la sabiduría que hay en él. Si hay cualquier cosa que queráis discutir o que encontréis confusa o poco clara, me encantaría complaceros...}{}{}{}{ru 2065}
+{161}{Gracias, Alexander.  Unas preguntas más sobre Nasrudin...}{}{5}{}{89}{}
+{162}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{163}{E:}{}{5}{}{0}{}
+{165}{Nasrudin fue un mago elfo, muy sabio y muy poderoso que vivió durante la Edad de las Leyendas. Como líder del Concilio Élfico, Nasrudin era a la vez, el jefe tanto físico como espiritual de todas las tierras de Arcanum. Durante 1.000 años dirigió el concilio, y las tierras prosperaron y todo iba bien...}{Nasrudin fue un mago elfo, muy sabio y muy poderoso que vivió durante la Edad de las Leyendas. Como líder del Concilio Élfico, Nasrudin era a la vez, el jefe tanto físico como espiritual de todas las tierras de Arcanum. Durante 1.000 años dirigió el concilio, y las tierras prosperaron y todo iba bien...}{}{}{}{}
+{166}{¿Y qué ocurrió?}{}{5}{}{172}{}
+{167}{¿Qué era el Concilio Élfico?}{}{5}{}{261}{}
+{168}{Dijisteis antes que falleció... ¿Está muerto?}{}{5}{}{182}{lf2 1}
+{169}{¿Qué fue la Edad de las Leyendas?}{}{5}{}{255}{}
+{170}{E:}{}{5}{}{0}{}
+{172}{La llegada de Arronax anunció el fin de una era para Arcanum... Con el desmembramiento del Concilio Élfico y la muerte de nuestro amado Nasrudin...}{La llegada de Arronax anunció el fin de una era para Arcanum... Con el desmembramiento del Concilio Élfico y la muerte de nuestro amado Nasrudin...}{}{}{}{}
+{173}{¿Quién fue ese tal Arronax?}{}{5}{}{208}{}
+{174}{¿Cómo murió Nasrudin?}{}{5}{}{182}{lf2 1}
+{175}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{176}{E:}{}{5}{}{0}{}
+{178}{Nasrudin ha estado muerto durante más de 2.000 años...}{Nasrudin ha estado muerto durante más de 2.000 años...}{}{}{}{}
+{179}{¿Cómo murió?}{}{5}{}{182}{}
+{180}{}{}{}{}{}{}
+{182}{Nasrudin murió después de que el concilio desterrara a Arronax en el Anillo de Brodgar.  Nasrudin fue herido mortalmente en el combate que precedió al destierro, y murió poco después...}{Nasrudin murió después de que el concilio desterrara a Arronax en el Anillo de Brodgar.  Nasrudin fue herido mortalmente en el combate que precedió al destierro, y murió poco después...}{}{}{}{}
+{183}{¿Dónde murió?}{}{5}{}{189}{}
+{184}{¿Quién fue ese tal Arronax?}{}{5}{}{208}{}
+{185}{Decís que Arronax fue desterrado.  ¿Qué significa eso?}{}{5}{}{221}{}
+{186}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{187}{E:}{}{5}{}{0}{}
+{189}{Según el Archaeon, "...Nasrudin viajó hasta el extremo más al sur de la tierra, y allí se puso a descansar."  Por eso estamos nosotros aquí... Este templo fue erigido sobre sus restos...}{Según el Archaeon, "...Nasrudin viajó hasta el extremo más al sur de la tierra, y allí se puso a descansar."  Por eso estamos nosotros aquí... Este templo fue erigido sobre sus restos...}{}{}{}{gf2021 1}
+{190}{Oh, ¿en serio?  ¿Y dónde podría encontrar esos restos?}{}{5}{}{195}{}
+{191}{¿Qué es el Archaeon...?}{}{5}{lf5 0}{153}{}
+{192}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{193}{E:}{}{5}{}{0}{}
+{195}{Los restos de Nasrudin están justo bajo de nosotros, en las catacumbas inferiores.  En las puertas que hay tras de mí hay una escalera que desciende hasta la cámara mortuoria y el sarcófago donde está encerrado. Desgraciadamente, sólo se permite ver los restos a los peregrinos y a los patriarcas de la iglesia...}{Los restos de Nasrudin están justo bajo de nosotros, en las catacumbas inferiores.  En las puertas que hay tras de mí hay una escalera que desciende hasta la cámara mortuoria y el sarcófago donde está encerrado. Desgraciadamente, sólo se permite ver los restos a los peregrinos y a los patriarcas de la iglesia...}{}{}{}{ru 2059}
+{196}{Tengo algunas preguntas más sobre Nasrudin...}{}{5}{}{89}{}
+{197}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{198}{E:}{}{5}{}{0}{}
+{208}{Arronax era un elfo del Concilio Élfico original durante la Edad de las Leyendas. Según ciertas historias, Arronax fue un elfo muy malvado... tenía un interés personal en obtener el control del concilio para utilizarlo para sus propios y oscuros fines.  Arronax pensó que los elfos no debían solamente gobernar, sino que debían subyugar a las otras razas. Nasrudin acudió en nuestra defensa...}{Arronax era un elfo del Concilio Élfico original durante la Edad de las Leyendas. Según ciertas historias, Arronax fue un elfo muy malvado... tenía un interés personal en obtener el control del concilio para utilizarlo para sus propios y oscuros fines.  Arronax pensó que los elfos no debían solamente gobernar, sino que debían subyugar a las otras razas. Nasrudin acudió en nuestra defensa...}{}{}{}{}
+{209}{¿Dónde se encuentra ahora?}{}{5}{lf3 0}{216}{lf3 1}
+{210}{¿Qué era el Concilio Élfico?}{}{5}{}{261}{}
+{211}{¿Qué queréis decir por 'Edad de las Leyendas'?}{}{5}{}{255}{}
+{212}{¿Qué significa que Arronax fue desterrado?}{}{5}{lf3 1}{221}{}
+{213}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{214}{E:}{}{5}{}{0}{}
+{216}{Arronax fue desterrado por Nasrudin y el Concilio después de una gran batalla cerca del Anillo de Brodgar. Arronax había librado una guerra contra el concilio... Se especulaba que había intentado arrebatarle el mando a Nasrudin para sus propios fines.  Nasrudin murió de las heridas recibidas en aquella batalla...}{Arronax fue desterrado por Nasrudin y el Concilio después de una gran batalla cerca del Anillo de Brodgar. Arronax había librado una guerra contra el concilio... Se especulaba que había intentado arrebatarle el mando a Nasrudin para sus propios fines.  Nasrudin murió de las heridas recibidas en aquella batalla...}{}{}{}{}
+{217}{Dijisteis que fue 'desterrado'... ¿Qué significa eso?}{}{5}{}{221}{}
+{218}{Algunas preguntas más sobre Arronax...}{}{5}{}{423}{}
+{219}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{220}{E:}{}{5}{}{0}{}
+{221}{Cuando alguien es desterrado, se le envía a lo que se conoce como "El Vacío"...}{Cuando alguien es desterrado, se le envía a lo que se conoce como "El Vacío"...}{}{}{}{}
+{222}{¿Y el Vacío? ¿Qué es?}{}{5}{}{224}{}
+{224}{Bueno, amigo mío, ése es un tema polémico. Muchos dicen que El Vacío es un sitio real... un plano de existencia donde el mal paga por sus pecados por toda la eternidad. Otros dicen que El Vacío es un estado meramente de inexistencia... no un lugar físico. Lo que sí se sabe es que cuando alguien es desterrado, deja de estar aquí... Y ya no puede volver...}{Bueno, amiga mía, ése es un tema polémico. Muchos dicen que El Vacío es un sitio real... un plano de existencia donde el mal paga por sus pecados por toda la eternidad. Otros dicen que El Vacío es un estado meramente de inexistencia... no un lugar físico. Lo que sí se sabe es que cuando alguien es desterrado, deja de estar aquí... Y ya no puede volver...}{}{}{}{}
+{225}{¿Es que eso es diferente en algo a la muerte?}{}{5}{}{230}{}
+{226}{Resulta que sé que algunos PUEDEN regresar desde el Vacío...}{}{5}{gf1096}{236}{}
+{227}{¿Qué hay de la profecía sobre que Arronax volverá?}{}{5}{lf6 1}{246}{}
+{228}{¿Hay alguien más que haya sido desterrado alguna vez?}{}{5}{}{431}{}
+{229}{Unas preguntas más sobre Arronax...}{}{5}{}{423}{}
+{230}{La muerte, como se ha demostrado mediante la magia, es a veces un estado temporal... Las entidades pueden ser resucitadas. No hay "resurrección" desde El Vacío. El destierro es una solución permanente, un castigo del más alto grado. Ya no hay vuelta atrás.  Hay aquellos que creen que el conocimiento de cómo llevarlo a cabo se ha perdido para siempre...}{La muerte, como se ha demostrado mediante la magia, es a veces un estado temporal... Las entidades pueden ser resucitadas. No hay "resurrección" desde El Vacío. El destierro es una solución permanente, un castigo del más alto grado. Ya no hay vuelta atrás.  Hay aquellos que creen que el conocimiento de cómo llevarlo a cabo se ha perdido para siempre...}{}{}{}{lf7 1}
+{231}{Resulta que sé que algunos PUEDEN regresar desde el Vacío...}{}{5}{gf1096 1, lf9 0}{236}{lf9 1}
+{232}{¿Qué hay de la profecía sobre que Arronax volverá?}{}{5}{lf6 1}{246}{}
+{233}{Unas preguntas más sobre Arronax...}{}{5}{}{423}{}
+{234}{E:}{}{5}{}{0}{}
+{236}{[Arquea una ceja.]  Oh, ¿de verdad?  ¿Y cómo es que precisamente vos lo sabríais?}{[Arquea una ceja.]  Oh, ¿de verdad?  ¿Y cómo es que precisamente vos lo sabríais?}{}{}{}{}
+{237}{Porque he hablado con alguien que lo ha hecho...}{}{5}{}{239}{}
+{239}{¿Y quién lo ha hecho exactamente?}{¿Y quién lo ha hecho exactamente?}{}{}{}{}
+{240}{Es una larga historia... [Se la cuentas.]}{}{5}{}{282}{}
+{241}{Olvidad todo lo que he dicho.  Unas preguntas más sobre Arronax...}{}{5}{}{423}{}
+{242}{Me gustaría hablar de Nasrudin.}{}{5}{}{89}{}
+{243}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{244}{E:}{}{5}{}{0}{}
+{246}{Eso es motivo de debate.  Algunos creen que el 'regreso' de Arronax (y de Nasrudin, en realidad...) se cumplirá mediante la reencarnación... El renacimiento de sus espíritus, no de sus formas físicas.  Otros creen que todo el asunto es meramente simbólico, y representativo del conflicto que todavía estamos viendo hoy entre magia y tecnología...}{Eso es motivo de debate.  Algunos creen que el 'regreso' de Arronax (y de Nasrudin, en realidad...) se cumplirá mediante la reencarnación... El renacimiento de sus espíritus, no de sus formas físicas.  Otros creen que todo el asunto es meramente simbólico, y representativo del conflicto que todavía estamos viendo hoy entre magia y tecnología...}{}{}{}{}
+{247}{¿Y qué creéis VOS, Alexander...?}{}{5}{}{249}{}
+{249}{[Sonríe.]  Llamadme arcaico, pero soy un firme creyente de la interpretación literal de las escrituras.  Creo que los dos se reencarnarán, y aquí se librará una guerra, en esta existencia.  Yo, sinceramente, estaré preparado para ese conflicto...}{[Sonríe.]  Llamadme arcaico, pero soy un firme creyente de la interpretación literal de las escrituras.  Creo que los dos se reencarnarán, y aquí se librará una guerra, en esta existencia.  Yo, sinceramente, estaré preparado para ese conflicto...}{}{}{}{}
+{250}{¿En qué es el destierro diferente a la muerte?}{}{5}{}{230}{}
+{251}{Unas preguntas más sobre Arronax...}{}{5}{}{423}{}
+{252}{Volvamos a Nasrudin...}{}{5}{}{89}{}
+{253}{E:}{}{5}{}{0}{}
+{255}{La Edad de las Leyendas se refiere a una época entre 1.000 y 1.500 años atrás.  El Concilio Élfico, del que Nasrudin era el líder, era la autoridad central de todas las tierras de Arcanum. Nos referimos a La Edad de las Leyendas porque mucho de lo que aconteció en aquella época está impregnado de mitología y especulación... sabemos además, que la magia era MUY predominante en la época...}{La Edad de las Leyendas se refiere a una época entre 1.000 y 1.500 años atrás.  El Concilio Élfico, del que Nasrudin era el líder, era la autoridad central de todas las tierras de Arcanum. Nos referimos a La Edad de las Leyendas porque mucho de lo que aconteció en aquella época está impregnado de mitología y especulación... sabemos además, que la magia era MUY predominante en la época...}{}{}{}{}
+{256}{¿Qué era el Concilio Élfico?}{}{5}{}{261}{}
+{257}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{258}{E:}{}{5}{}{0}{}
+{261}{El Concilio Élfico fue un grupo de elfos que gobernaron Arcanum durante la Edad de las Leyendas. Estaba compuesto por magos elfos muy poderosos... y su líder era Nasrudin. Juntos supervisaban el bienestar de todas las razas. El concilio fue disuelto poco después de la muerte de Nasrudin. Sintieron que su tiempo había pasado... NADIE iba a gobernar sobre todas las razas.}{El Concilio Élfico fue un grupo de elfos que gobernaron Arcanum durante la Edad de las Leyendas. Estaba compuesto por magos elfos muy poderosos... y su líder era Nasrudin. Juntos supervisaban el bienestar de todas las razas. El concilio fue disuelto poco después de la muerte de Nasrudin. Sintieron que su tiempo había pasado... NADIE iba a gobernar sobre todas las razas.}{}{}{}{}
+{262}{¿Qué queréis decir por 'Edad de las Leyendas'?}{}{5}{}{255}{}
+{263}{¿Quién fue Nasrudin?}{}{5}{}{165}{}
+{264}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{265}{E:}{}{5}{}{0}{}
+{267}{Hay muchas profecías... Las que son debatidas más intensamente son las que tienen relación con el regreso de Arronax y Nasrudin...}{Hay muchas profecías... Las que son debatidas más intensamente son las que tienen relación con el regreso de Arronax y Nasrudin...}{}{}{}{}
+{268}{¿Y qué dicen vuestras profecías sobre esto?}{}{5}{}{272}{}
+{272}{Esto es lo que nosotros llamamos el 'Regreso del Ser Sublime'.  Y yo cito..."El espíritu puro de Nasrudin renacerá sobre alas de fuego en colinas cubiertas de niebla, y librará el definitivo combate contra el malvado".  Veréis... el regreso de Nasrudin, al que nosotros llamamos 'El Ser Sublime', será un tiempo de alegría, pero también un tiempo de tinieblas, ya que anuncia también el regreso de Arronax, 'el malvado'.}{Esto es lo que nosotros llamamos el 'Regreso del Ser Sublime'.  Y yo cito..."El espíritu puro de Nasrudin renacerá sobre alas de fuego en colinas cubiertas de niebla, y librará el definitivo combate contra el malvado".  Veréis... el regreso de Nasrudin, al que nosotros llamamos 'El Ser Sublime', será un tiempo de alegría, pero también un tiempo de tinieblas, ya que anuncia también el regreso de Arronax, 'el malvado'.}{}{}{}{lf6 1}
+{273}{Esperad... Arronax fue desterrado.  Creía que eso era permanente...}{}{5}{lf7 1}{246}{}
+{274}{Entiendo.  ¿Unas preguntas más sobre Nasrudin...?}{}{5}{}{89}{}
+{275}{¿Hay unas cuantas preguntas generales sobre los Panarii...?}{}{5}{}{48}{}
+{276}{E:}{}{5}{}{0}{}
+{278}{¿El Archaeon? Está justo ahí... El gran libro que hay sobre el pedestal. Podéis examinar sus páginas con toda libertad y conseguir la sabiduría que hay en él. Si hay cualquier cosa que queráis discutir o que encontréis confusa o poco clara, me encantaría complaceros...}{¿El Archaeon? Está justo ahí... El gran libro que hay sobre el pedestal. Podéis examinar sus páginas con toda libertad y conseguir la sabiduría que hay en él. Si hay cualquier cosa que queráis discutir o que encontréis confusa o poco clara, me encantaría complaceros...}{}{}{}{}
+{279}{Lo haré.  ¿Unas preguntas más?}{}{5}{}{20}{}
+{280}{E:}{}{5}{}{0}{}
+{282}{¿Así que me estáis diciendo que vos sois el único superviviente del accidente del IFS Céfiro?}{¿Así que me estáis diciendo que vos sois el único superviviente del accidente del IFS Céfiro?}{}{}{}{}
+{283}{Sí.}{}{5}{}{292}{lf8 1}
+{284}{Uh, no...}{}{5}{}{287}{}
+{285}{E:}{}{5}{}{0}{}
+{287}{[Alexander te mira de una manera extraña.]  Comprendo.  Bueno, ¿hay alguna cosa más en la que pueda ayudaros?}{[Alexander te mira de una manera extraña.]  Comprendo.  Bueno, ¿hay alguna cosa más en la que pueda ayudaros?}{}{}{}{}
+{288}{Unas preguntas más sobre Arronax...}{}{5}{}{423}{}
+{289}{Me gustaría hablar de Nasrudin.}{}{5}{}{89}{}
+{290}{Hay unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{291}{E:}{}{5}{}{0}{}
+{292}{¿Tenéis la más remota idea de lo que eso significa?  ¡Sois vos!  ¡Vos sois el Ser Sublime!  ¡Es un milagro...!}{¿Tenéis la más remota idea de lo que eso significa?  ¡Sois vos!  ¡Vos sois el Ser Sublime!  ¡Es un milagro...!}{}{}{}{}
+{293}{Vamos a no sacar las cosas de quicio...}{}{5}{}{295}{}
+{295}{¿Sacar las cosas de quicio?  ¡Éste es un evento astronómico!  ¡El regreso de Nasrudin!  ¡La batalla definitiva!  ¡El final de todo lo que conocemos y un nuevo principio!  ¡Es asombroso...!}{¿Sacar las cosas de quicio?  ¡Éste es un evento astronómico!  ¡El regreso de Nasrudin!  ¡La batalla definitiva!  ¡El final de todo lo que conocemos y un nuevo principio!  ¡Es asombroso...!}{}{}{}{}
+{296}{¡Estupendo!  ¡Soy el Ser Sublime!  ¡Haced lo que digo y callad...!}{}{5}{}{298}{}
+{298}{Por supuesto, por supuesto... [Se tranquiliza, pero sólo un poco.]  Perdonad mi excitación, eminencia.  Os hemos estado esperando desde hace mucho tiempo...}{Por supuesto, por supuesto... [Se tranquiliza, pero sólo un poco.]  Perdonad mi excitación, eminencia.  Os hemos estado esperando desde hace mucho tiempo...}{}{}{}{}
+{299}{Que esto quede entre nosotros...}{}{5}{}{301}{}
+{301}{¡Claro!  Pero debéis escucharme... fuimos advertidos por el sumo sacerdote para esperar vuestra llegada.  Y nos dijo que os despreciáramos como a un impostor.  Por algún motivo, él se niega a creer...}{¡Claro!  Pero debéis escucharme... fuimos advertidos por el sumo sacerdote para esperar vuestra llegada.  Y nos dijo que os despreciáramos como a un impostor.  Por algún motivo, él se niega a creer...}{}{}{}{ru 2061}
+{302}{Puedo entender su actitud... Todo este tema es un poco raro...}{}{5}{}{304}{}
+{304}{[Alexander se ríe.]  Hay veces en que todos hallamos dificultades para seguir el camino que fue elegido para nosotros.  Al final... ¿Importa realmente si lo sois o no?  Vos parecéis dispuesto a descubrir qué ha sucedido y vos y Arronax ya habéis cruzado vuestros caminos.  Si frustráis su plan, vos habréis desempeñado el PAPEL del Ser Sublime.  ¿Hay alguna diferencia, en el fondo?}{[Alexander se ríe.]  Hay veces en que todos hallamos dificultades para seguir el camino que fue elegido para nosotros.  Al final... ¿Importa realmente si lo sois o no?  Vos parecéis dispuesta a descubrir qué ha sucedido y vos y Arronax ya habéis cruzado vuestros caminos.  Si frustráis su plan, vos habréis desempeñado el PAPEL del Ser Sublime.  ¿Hay alguna diferencia, en el fondo?}{}{}{}{}
+{305}{Supongo que no.  Lo único que me gustaría es que la gente dejara de intentar matarme.}{}{5}{}{307}{}
+{307}{No me preocupa.  Habéis llegado tan lejos... a pesar de lo que pensáis, yo siento que el destino ha elegido a un digno campeón.  Y ahora, ¿en qué más puedo serviros?}{No me preocupa.  Habéis llegado tan lejos... a pesar de lo que pensáis, yo siento que el destino ha elegido a una digna campeona.  Y ahora, ¿en qué más puedo serviros?}{}{}{}{}
+{308}{Sí... ¿Qué puedo esperar de la gente de por aquí?}{}{5}{}{310}{}
+{310}{Deberíais tener mucho cuidado sobre a quién descubrís vuestra verdadera identidad.  Si habláis con Hadrian el arqueólogo, puede que no queráis contárselo... él es un gran hombre de fe, pero es anciano; creer en vos le llegará poco a poco.   Gunther Willhelm es un hombre brillante, y abierto a nuevas ideas... Yo creo que os aceptará inmediatamente...}{Deberíais tener mucho cuidado sobre a quién descubrís vuestra verdadera identidad.  Si habláis con Hadrian el arqueólogo, puede que no queráis contárselo... él es un gran hombre de fe, pero es anciano; creer en vos le llegará poco a poco.   Gunther Willhelm es un hombre brillante, y abierto a nuevas ideas... Yo creo que os aceptará inmediatamente...}{}{}{}{ru 2062}
+{311}{Gracias.  Lo recordaré.  ¿Unas preguntas más?}{}{5}{}{30}{}
+{312}{E:}{}{5}{}{0}{}
+{314}{¿De verdad?  ¿De qué estáis hablando?}{¿De verdad?  ¿De qué estáis hablando?}{}{}{}{}
+{315}{Gunther descubrió algo sobre el nombre de los Panarii...}{}{5}{gf2031 1}{322}{}
+{316}{[Le cuentas lo que Gunther te dijo sobre K'an Hua.]}{}{5}{gf2032 1}{327}{}
+{317}{He visto el interior de la cripta de Nasrudin...}{}{5}{gf2016 1}{332}{}
+{318}{Gunther encontró otra discrepancia en el Archaeon...}{}{5}{gf2037 1}{354}{}
+{319}{Por ahora nada, pero tengo algunas preguntas más generales...}{}{5}{lf8 1}{30}{}
+{322}{[Alexander parece inalterable.]  Eso es extraño, amigo mío, pero parece que es algo bastante trivial... hay pequeñas diferencias en casi todas las interpretaciones. Probablemente, ése fue un error de buena fe... ¿Había algo más?}{[Alexander parece inalterable.]  Eso es extraño, amiga mía, pero parece que es algo bastante trivial... hay pequeñas diferencias en casi todas las interpretaciones. Probablemente, ése fue un error de buena fe... ¿Había algo más?}{}{}{}{}
+{323}{Hay algunas cosas extrañas más...}{}{5}{}{314}{}
+{324}{No, pero tengo algunas preguntas más generales...}{}{5}{}{30}{}
+{325}{E:}{}{5}{}{0}{}
+{327}{[Esto parece molestar un tanto a Alexander.]  Hmmm.  Éste es un hecho muy interesante.  Tal vez hay algo aquí que no está bien... ¿Había algo más? }{[Esto parece molestar un tanto a Alexander.]  Hmmm.  Éste es un hecho muy interesante.  Tal vez hay algo aquí que no está bien... ¿Había algo más?}{}{}{}{}
+{328}{Hay algunas cosas extrañas más...}{}{5}{}{314}{}
+{329}{No, pero tengo algunas preguntas más generales...}{}{5}{}{30}{}
+{330}{E:}{}{5}{}{0}{}
+{332}{¿Qué habéis descubierto?}{¿Qué habéis descubierto?}{}{}{}{}
+{333}{No lo tengo claro... Tengo que hablar antes con Hadrian sobre ello...}{}{5}{gf2033 0, gf2034 0}{337}{}
+{334}{He recuperado el cráneo... Es humano y no élfico...}{}{5}{gf2033 1}{342}{}
+{335}{Hice algunas observaciones en relación a la cripta y a los restos.}{}{5}{gf2034 1}{348}{}
+{337}{Hacedlo, por favor, y regresad conmigo.  Parece que aquí puedan haber más cosas de las que se ven a simple vista... ¿Había alguna cosa más? }{Hacedlo, por favor, y regresad conmigo.  Parece que aquí puedan haber más cosas de las que se ven a simple vista... ¿Había alguna cosa más?}{}{}{}{}
+{338}{Eso haré.  Hay algunas cosas extrañas más...}{}{5}{}{314}{}
+{339}{No, pero tengo algunas preguntas más generales...}{}{5}{}{30}{}
+{340}{E:}{}{5}{}{0}{}
+{342}{[El rostro de Alexander se endurece como la piedra.]  Ésas son malas noticias. Es evidente que los restos son falsos.  Si averiguáis lo que significa todo esto, volved conmigo... ¿Había alguna cosa más?}{[El rostro de Alexander se endurece como la piedra.]  Ésas son malas noticias. Es evidente que los restos son falsos.  Si averiguáis lo que significa todo esto, volved conmigo... ¿Había alguna cosa más?}{}{}{}{}
+{343}{Hice algunas observaciones en relación a la cripta y a los restos.}{}{5}{gf2034 1}{348}{}
+{344}{Hay algunas cosas extrañas más...}{}{5}{}{314}{}
+{345}{No, pero tengo algunas preguntas más generales...}{}{5}{}{30}{}
+{346}{E:}{}{5}{}{0}{}
+{348}{[Alexander aprieta fuertemente los puños cuando le hablas de Mannox.  Puedes observar que apenas puede contener su ira.]  Comprendo.  Si averiguáis lo que significa todo esto, volved conmigo.  Si efectivamente mi fami... quiero decir, si la sangre de Mannox fue derramada por alguna oscura maquinación, podéis estar seguro de que habrá un castigo.  Lo juro por mi vida.  ¿Había alguna cosa más?}{[Alexander aprieta fuertemente los puños cuando le hablas de Mannox.  Puedes observar que apenas puede contener su ira.]  Comprendo.  Si averiguáis lo que significa todo esto, volved conmigo.  Si efectivamente mi fami... quiero decir, si la sangre de Mannox fue derramada por alguna oscura maquinación, podéis estar seguro de que habrá un castigo.  Lo juro por mi vida.  ¿Había alguna cosa más? }{}{}{}{}
+{349}{He recuperado el cráneo... Es humano y no élfico...}{}{5}{gf2033 1}{342}{}
+{350}{Hay algunas cosas extrañas más...}{}{5}{}{314}{}
+{351}{No, pero tengo algunas preguntas más generales...}{}{5}{}{30}{}
+{352}{E:}{}{5}{}{0}{}
+{354}{Parece que todos hemos sido engañados, amigo mío.  Al parecer, vuestro camino ya no transcurre con nosotros.  Pero si tenéis tiempo, tal vez podáis investigar el mensaje que fue escrito en el interior de la cripta... volved conmigo si averiguáis lo que significa. Por lo demás, os deseo buena suerte.  Espero que encontréis el lugar del descanso final de Nasrudin...}{Parece que todos hemos sido engañados, amiga mía.  Al parecer, vuestro camino ya no transcurre con nosotros.  Pero si tenéis tiempo, tal vez podáis investigar el mensaje que fue escrito en el interior de la cripta... volved conmigo si averiguáis lo que significa. Por lo demás, os deseo buena suerte.  Espero que encontréis el lugar del descanso final de Nasrudin...}{}{}{}{}
+{355}{Gracias, Alexander... ¿Podría haceros unas cuantas preguntas más?}{}{5}{}{30}{}
+{356}{E:}{}{5}{}{0}{}
+{358}{¿Qué?  ¿Qué habéis encontrado?}{¿Qué?  ¿Qué habéis encontrado?}{}{}{}{}
+{359}{Encontré el diario de Mannox... [Le cuentas lo que dice.]}{}{5}{}{361}{}
+{361}{[Alexander permanece callado durante un buen rato.  Luego...]  Parece que nosotros, los Panarii, tenemos una importante responsabilidad.  Muchos de nuestros problemas, Ser Sublime, surgieron porque permitimos engañarnos a nosotros mismos durante tantos años.  Esto no sucederá más.  Y según parece, mi familia ha sido engañada y deshonrada.  Creo que sé con quién debo hablar sobre esto.  [Mira en la dirección de los aposentos del sumo sacerdote.]}{[Alexander permanece callado durante un buen rato.  Luego...]  Parece que nosotros, los Panarii, tenemos una importante responsabilidad.  Muchos de nuestros problemas, Ser Sublime, surgieron porque permitimos engañarnos a nosotros mismos durante tantos años.  Esto no sucederá más.  Y según parece, mi familia ha sido engañada y deshonrada.  Creo que sé con quién debo hablar sobre esto.  [Mira en la dirección de los aposentos del sumo sacerdote.]}{}{}{}{ru 2066, gf2689 1, fp}
+{362}{También encontré esto... [Entregas a Alexander la espada de su familia.]}{}{5}{in 2005}{365}{in 2005}
+{363}{Os deseo suerte, Alexander.}{}{5}{}{368}{}
+{365}{[Alexander está anonadado, sin creérselo...]  Nunca esperé ver esto... Se perdió hace ya tantos años.  Le daré un buen uso... Os lo aseguro.}{[Alexander está anonadado, sin creérselo...]  Nunca esperé ver esto... Se perdió hace ya tantos años.  Le daré un buen uso... Os lo aseguro.}{}{}{}{}
+{366}{No lo dudo.  Adiós y buena suerte.}{}{5}{}{368}{}
+{368}{[Toma tu mano entre las suyas.]  Gracias a vos, Ser Sublime.  Vuestra ayuda aquí has sido incalculable.  Os deseo suerte en vuestra búsqueda, y en el conflicto que se avecina...}{[Toma tu mano entre las suyas.]  Gracias a vos, Ser Sublime.  Vuestra ayuda aquí has sido incalculable.  Os deseo suerte en vuestra búsqueda, y en el conflicto que se avecina...}{}{}{}{}
+{369}{Adiós.}{}{5}{}{0}{lf14 1}
+{372}{¿Qué?  ¿Qué habéis encontrado?}{¿Qué?  ¿Qué habéis encontrado?}{}{}{}{}
+{373}{Encontré el diario de Mannox... [Le cuentas lo que dice.]}{}{5}{}{375}{}
+{375}{[Alexander permanece callado durante un buen rato.  Luego...]  Parece que nosotros, los Panarii, tenemos una importante responsabilidad.  Muchos de nuestros problemas, Ser Sublime, surgieron porque permitimos engañarnos a nosotros mismos durante tantos años.  Esto no sucederá más.  Y según parece, mi familia ha sido engañada y deshonrada.  Creo que sé con quién debo hablar sobre esto.  [Mira en la dirección de los aposentos del sumo sacerdote.]}{[Alexander permanece callado durante un buen rato.  Luego...]  Parece que nosotros, los Panarii, tenemos una importante responsabilidad.  Muchos de nuestros problemas, Ser Sublime, surgieron porque permitimos engañarnos a nosotros mismos durante tantos años.  Esto no sucederá más.  Y según parece, mi familia ha sido engañada y deshonrada.  Creo que sé con quién debo hablar sobre esto.  [Mira en la dirección de los aposentos del sumo sacerdote.]}{}{}{}{ru 2066, gf2689 1, fp}
+{376}{También encontré esto... [Entregas a Alexander la espada de su familia.]}{}{5}{in 2005, gf2024 1}{379}{in 2005}
+{377}{También encontré esto... [Entregas a Alexander la espada de Mannox.]}{}{5}{in 2005, gf2024 0}{379}{in 2005}
+{378}{Te deseo suerte, Alexander.}{}{5}{}{382}{}
+{379}{[Alexander está anonadado, sin creérselo...]  Nunca esperé ver esto... Se perdió hace ya tantos años.  Le daré un buen uso... Os lo aseguro.}{[Alexander está anonadado, sin creérselo...]  Nunca esperé ver esto... Se perdió hace ya tantos años.  Le daré un buen uso... Os lo aseguro.}{}{}{}{}
+{380}{No me cabe duda...}{}{5}{}{382}{}
+{382}{[Toma tu mano entre las suyas.]  Gracias a vos, Ser Sublime.  Vuestra ayuda aquí has sido incalculable.  Os deseo suerte en vuestra búsqueda, y en el conflicto que se avecina...}{[Toma tu mano entre las suyas.]  Gracias a vos, Ser Sublime.  Vuestra ayuda aquí has sido incalculable.  Os deseo suerte en vuestra búsqueda, y en el conflicto que se avecina...}{}{}{}{}
+{383}{Adiós.}{}{5}{}{0}{lf14 1}
+{385}{¡Oh! ¡Sois vos! ¡Habéis venido por fin! ¡El superviviente del accidente de dirigible! Vi vuestra foto en el Diario de Tarant!  ¡Soy Alexander... Primer Acólito del Templo!  ¡Es un gran placer conoceros!}{¡Oh! ¡Sois vos! ¡Habéis venido por fin! ¡La superviviente del accidente de dirigible! Vi vuestra foto en el Diario de Tarant!  ¡Soy Alexander... Primer Acólito del Templo!  ¡Es un gran placer conoceros!}{}{}{}{lf12 1, lf1 1}
+{386}{¿Qué?  ¿De qué estáis hablando?}{}{5}{}{292}{lf8 1, lf9 1}
+{388}{Hola... os estábamos esperando. Soy Alexander... Primer Acólito del Templo Panarii, aquí en Caladon.  [El hombre ante ti es alto y corpulento, de rasgos marcados, cejas pobladas y ojos bondadosos. Sus manos son enormes y llenas de callosidades y los antebrazos bajo su túnica están llenos de cicatrices, como los de un guerrero.]}{Hola... os estábamos esperando. Soy Alexander... [El hombre ante ti es alto y corpulento, de rasgos marcados, cejas pobladas y ojos bondadosos. Sus manos son enormes y llenas de callosidades y los antebrazos bajo su túnica están llenos de cicatrices, como los de un guerrero.]}{}{}{}{}
+{389}{Gracias, Alexander.  Estoy aquí para ver al sumo sacerdote.}{}{5}{}{391}{}
+{390}{Uh...  ¡Hula Zander!  ¡Yo tener hablar con sumo cerdote!}{}{-4}{}{391}{}
+{391}{Sí, lo sé... Me dijo que os diera la bienvenida y que os enviara a él inmediatamente.  Sus aposentos están por las puertas que has a vuestra derecha y bajando por el pasillo. [Hace unas señas hacia ellas.  Sientes el uso de la magia.] Cuando hayáis hablado con él, y cuando tengáis cualquier pregunta, podéis preguntarme con toda libertad...}{Sí, lo sé... Me dijo que os diera la bienvenida y que os enviara a él inmediatamente.  Sus aposentos están por las puertas que has a vuestra derecha y bajando por el pasillo. [Hace unas señas hacia ellas.  Sientes el uso de la magia.] Cuando hayáis hablado con él, y cuando tengáis cualquier pregunta, podéis preguntarme con toda libertad...}{}{}{}{lf11 1, gf2087 1}
+{392}{Puede que lo haga.  Gracias y buenos días...}{}{5}{}{0}{}
+{393}{¡Va-len!}{}{-4}{}{0}{}
+{394}{Como ya os dije, y a ver al sumo sacerdote, por favor.  Os está esperando y no le gusta que le hagan esperar...}{Como ya os dije, y a ver al sumo sacerdote, por favor.  Os está esperando y no le gusta que le hagan esperar...}{}{}{}{}
+{396}{¿Sí ¿Qué hay?}{¿Sí ¿Qué hay?}{}{}{}{}
+{397}{Hablé con el sumo sacerdote... algo sucio se está tramando en la iglesia.}{}{5}{}{400}{}
+{398}{Uh... nada.  Me he equivocado.  Que paséis un buen día.}{}{5}{}{0}{lf13 0}
+{400}{¿Qué? ¿De qué estáis hablando?}{¿Qué? ¿De qué estáis hablando?}{}{}{}{}
+{401}{Los Elfos Oscuros se han infiltrado en vuestras filas [Le explicas el resto...]}{}{5}{}{403}{}
+{403}{[Alexander se queda callado un momento.]  NO estoy diciendo que seáis un mentiroso.  Pero no podéis esperar que empiece a lanzar acusaciones sobre los hombres más respetables de la iglesia Panarii.  ¿Tenéis alguna prueba de que los Elfos Oscuros nos han engañado?}{[Alexander se queda callado un momento.]  NO estoy diciendo que seáis un mentiroso.  Pero no podéis esperar que empiece a lanzar acusaciones sobre los hombres más respetables de la iglesia Panarii.  ¿Tenéis alguna prueba de que los Elfos Oscuros nos han engañado?}{}{}{}{}
+{404}{No.  Solamente mi palabra...}{}{5}{}{406}{}
+{406}{Desgraciadamente eso no será suficiente. Si encontráis pruebas, entonces el asunto se solucionará. Podéis estar bien seguro de ello.}{Desgraciadamente eso no será suficiente. Si encontráis pruebas, entonces el asunto se solucionará. Podéis estar bien segura de ello.}{}{}{}{}
+{407}{¿Cómo debería ocuparme de hacerlo?}{}{5}{}{409}{}
+{409}{Aquí hay muchos estudiosos que están muy versados en la historia de los Panarii... habla con ellos. Y dijisteis que el sumo sacerdote os contó que su secreto descansa con Nasrudin... tal vez deberíais averiguar lo que podáis sobre los restos de Nasrudin.  Hadrian el arqueólogo es el experto en esas cosas.  Y yo puedo responderos de cualquier pregunta que tengáis sobre nuestra religión...}{Aquí hay muchos estudiosos que están muy versados en la historia de los Panarii... habla con ellos. Y dijisteis que el sumo sacerdote os contó que su secreto descansa con Nasrudin... tal vez deberíais averiguar lo que podáis sobre los restos de Nasrudin.  Hadrian el arqueólogo es el experto en esas cosas.  Y yo puedo responderos de cualquier pregunta que tengáis sobre nuestra religión...}{}{}{}{}
+{410}{¿Sus restos?  ¿Se encuentran aquí, en el templo?}{}{5}{}{195}{}
+{411}{¿Quién fue Nasrudin?}{}{5}{}{89}{}
+{412}{Algunas preguntas sobre los Panarii...}{}{5}{}{48}{}
+{413}{E:}{}{5}{}{0}{}
+{416}{¿La tenéis?  ¿Y qué habéis encontrado?}{¿La tenéis?  ¿Y qué habéis encontrado?}{}{}{}{gf2093 1, ru 2066, gf2689 1, fp}
+{417}{Encontré el diario de Mannox... [Le cuentas lo que dice.]}{}{5}{}{419}{}
+{419}{[Alexander permanece callado durante un buen rato.  Luego...]  Al parecer nosotros, los Panarii, tenemos una importante responsabilidad que no hemos atendido como se debía. Eso no ocurrirá más.  Y según parece, mi familia ha sido engañada y deshonrada.  Creo que sé con quién debo hablar sobre esto.  [Mira en la dirección de los aposentos del sumo sacerdote.]}{[Alexander permanece callado durante un buen rato.  Luego...]  Al parecer nosotros, los Panarii, tenemos una importante responsabilidad que no hemos atendido como se debía. Eso no ocurrirá más.  Y según parece, mi familia ha sido engañada y deshonrada.  Creo que sé con quién debo hablar sobre esto.  [Mira en la dirección de los aposentos del sumo sacerdote.]}{}{}{}{}
+{420}{¿Necesitáis ayuda tal vez, Alexander...?}{}{5}{}{0}{}
+{421}{E:}{}{5}{}{0}{}
+{423}{¿Qué os gustaría saber sobre Arronax?}{¿Qué os gustaría saber sobre Arronax?}{}{}{}{}
+{424}{¿Quién fue?}{}{5}{}{208}{}
+{425}{¿Dónde se encuentra ahora?}{}{5}{lf3 0}{216}{lf3 1}
+{426}{¿Qué significa que Arronax fue desterrado?}{}{5}{lf3 1}{221}{}
+{427}{¿Hay alguien más que haya sido desterrado alguna vez?}{}{5}{lf3 1}{431}{}
+{428}{Unas cuantas preguntas generales sobre los Panarii...}{}{5}{}{48}{}
+{429}{E:}{}{5}{}{0}{}
+{431}{Sí, en el transcurso de los siglos se ha desterrado a otros... De hecho, el Archaeon nombra específicamente a cuatro de ellos... Gorgoth, La Maldición de Kree, Kerghan, y Kraka-tur.  Hubo otros, claro, pero estos fueron los más infames...}{Sí, en el transcurso de los siglos se ha desterrado a otros... De hecho, el Archaeon nombra específicamente a cuatro de ellos... Gorgoth, la Maldición de Kree, Kerghan, y Kraka-tur.  Hubo otros, claro, pero estos fueron los más infames...}{}{}{}{}
+{432}{Háblame de la Maldición de Kree...}{}{5}{}{440}{}
+{433}{Háblame de Kerghan...}{}{5}{}{449}{}
+{434}{Háblame de Kraka-tur...}{}{5}{}{458}{}
+{435}{Háblame de Gorgoth...}{}{5}{}{467}{}
+{436}{Unas preguntas más sobre Arronax...}{}{5}{}{423}{}
+{440}{La Maldición de Kree fue un guerrero nómada capaz de reunir a todas las antiguas tribus y crear con ellas un ejército brutal y despiadado.  Cuando su ejército cayó sobre la ciudad de Kree, asesinó sin piedad a todos los hombres, mujeres y niños que vivían allí. Nasrudin fue obligado a enfrentarse a él y a desterrarle sin ninguna ayuda.}{La Maldición de Kree fue un guerrero nómada capaz de reunir a todas las antiguas tribus y crear con ellas un ejército brutal y despiadado.  Cuando su ejército cayó sobre la ciudad de Kree, asesinó sin piedad a todos los hombres, mujeres y niños que vivían allí. Nasrudin fue obligado a enfrentarse a él y a desterrarle sin ninguna ayuda.}{}{}{}{ru 2114}
+{441}{Háblame de Kerghan...}{}{5}{}{449}{}
+{442}{Háblame de Kraka-tur...}{}{5}{}{458}{}
+{443}{Háblame de Gorgoth...}{}{5}{}{467}{}
+{444}{Unas preguntas más sobre Arronax...}{}{5}{}{423}{}
+{445}{E:}{}{5}{}{0}{}
+{446}{¿Qué saber otros tipos de terrados?}{}{-4}{}{598}{}
+{447}{¡Preguntas iglesia!}{}{-4}{}{529}{}
+{448}{E:}{}{-4}{}{0}{}
+{449}{Kerghan fue el primer mago que profundizó en lado tenebroso de la Nigromancia. El Concilio Élfico, cuando descubrió lo que estaba haciendo, pidió que cesara en sus estudios.  Él se negó y ellos lo desterraron...}{Kerghan fue el primer mago que profundizó en lado tenebroso de la Nigromancia. El Concilio Élfico, cuando descubrió lo que estaba haciendo, pidió que cesara en sus estudios.  Él se negó y ellos lo desterraron...}{}{}{}{ru 2113}
+{450}{Háblame de la Maldición de Kree...}{}{5}{}{440}{}
+{451}{Háblame de Kraka-tur...}{}{5}{}{458}{}
+{452}{Háblame de Gorgoth...}{}{5}{}{467}{}
+{453}{Unas preguntas más sobre Arronax...}{}{5}{}{423}{}
+{454}{E:}{}{5}{}{0}{}
+{455}{¿Qué saber otros tipos de terrados?}{}{-4}{}{598}{}
+{456}{¡Preguntas iglesia!}{}{-4}{}{529}{}
+{457}{E:}{}{-4}{}{0}{}
+{458}{Kraka-tur fue un monstruo intrigante y retorcido, mitad-hombre, mitad-dragón, que aterrorizó a pueblos y ciudades, matando a sus habitantes y reduciéndolas a cenizas.  Con la fuerza de un dragón, pero con el negro corazón del más vil de los hombres, fue de una maldad sin parangón posible.  Tras un colosal combate, fue sometido y desterrado.  En la lucha, perdió un ojo, que se exhibe en el departamento de arqueología, si os interesa.}{Kraka-tur fue un monstruo intrigante y retorcido, mitad-hombre, mitad-dragón, que aterrorizó a pueblos y ciudades, matando a sus habitantes y reduciéndolas a cenizas.  Con la fuerza de un dragón, pero con el negro corazón del más vil de los hombres, fue de una maldad sin parangón posible.  Tras un colosal combate, fue sometido y desterrado.  En la lucha, perdió un ojo, que se exhibe en el departamento de arqueología, si os interesa.}{}{}{}{ru 2115}
+{459}{Háblame de la Maldición de Kree...}{}{5}{}{440}{}
+{460}{Háblame de Kerghan...}{}{5}{}{449}{}
+{461}{Háblame de Gorgoth...}{}{5}{}{467}{}
+{462}{Unas preguntas más sobre Arronax...}{}{5}{}{423}{}
+{463}{E:}{}{5}{}{0}{}
+{464}{¿Qué saber otros tipos de terrados?}{}{-4}{}{598}{}
+{465}{¡Preguntas iglesia!}{}{-4}{}{529}{}
+{466}{E:}{}{-4}{}{0}{}
+{467}{Gorgoth fue una bestia irracional con un insaciable apetito.  Dejó un reguero de destrucción de un extremo al otro de Arcanum, echándolo todo a perder en su desesperada búsqueda de comida.  Tras un combate que duró días, fue finalmente capturado por el Concilio y sin otra alternativa, se decidió que fuera desterrado de Arcanum.}{Gorgoth fue una bestia irracional con un insaciable apetito.  Dejó un reguero de destrucción de un extremo al otro de Arcanum, echándolo todo a perder en su desesperada búsqueda de comida.  Tras un combate que duró días, fue finalmente capturado por el Concilio y sin otra alternativa, se decidió que fuera desterrado de Arcanum.}{}{}{}{ru 2116}
+{468}{Háblame de la Maldición de Kree...}{}{5}{}{440}{}
+{469}{Háblame de Kerghan...}{}{5}{}{449}{}
+{470}{Háblame de Kraka-tur...}{}{5}{}{458}{}
+{471}{Unas preguntas más sobre Arronax...}{}{5}{}{423}{}
+{472}{E:}{}{5}{}{0}{}
+{473}{¿Qué saber otros tipos de terrados?}{}{-4}{}{598}{}
+{474}{¡Preguntas iglesia!}{}{-4}{}{529}{}
+{475}{E:}{}{-4}{}{0}{}
+{477}{Gracias.  No os preocupéis... Haré lo que tenga que hacerse...}{Gracias.  No os preocupéis... Haré lo que tenga que hacerse...}{}{}{}{}
+{480}{Soy Alexander, Primer Acólito en el Primer templo Panarii. [El hombre ante ti es alto y corpulento, de rasgos marcados, cejas pobladas y ojos bondadosos. Sus manos son enormes y llenas de callosidades y los antebrazos bajo su túnica están llenos de cicatrices, como los de un guerrero.]}{Soy Alexander, Primer Acólito en el Primer templo Panarii. [El hombre ante ti es alto y corpulento, de rasgos marcados, cejas pobladas y ojos bondadosos. Sus manos son enormes y llenas de callosidades y los antebrazos bajo su túnica están llenos de cicatrices, como los de un guerrero.]}{}{}{}{}
+{481}{¡Hula!  ¡Yo tener pregunta...!}{}{-4}{}{485}{}
+{485}{Claro.  ¿En qué puedo ayudarte?}{Claro.  ¿En qué puedo ayudarte?}{}{}{}{}
+{486}{¿Dónde Nasrudin?  ¡Yo necesitar encontrar Nasrudin!}{}{-4}{gf2029 0, lf15 0, gf2020 0}{496}{lf15 1}
+{487}{¿Dónde restos?}{}{-4}{lf15 1, lf18 0, gf2020 0}{514}{lf18 1}
+{488}{¿Dónde Hadrian?}{}{-4}{lf15 1, lf18 1, gf2020 0}{617}{}
+{489}{Tú contar sobre iglesia...}{}{-4}{lf15 1, lf18 1, gf2020 0}{529}{}
+{490}{¿Quién ser estatua ahí?}{}{-4}{lf15 1, lf18 1, lf19 0, gf2020 0}{610}{lf19 1}
+{491}{¡Zander!  ¡Yo tener algo que decir tú!}{}{-4}{gf2020 1}{621}{}
+{492}{E:}{}{-4}{}{0}{}
+{496}{¿Nasrudin?  Lo siento, mi atontado amigo.  Está muerto, y eso fue hace mucho mucho tiempo.}{¿Nasrudin?  Lo siento, mi atontada amiga.  Está muerto, y eso fue hace mucho mucho tiempo.}{}{}{}{}
+{497}{¿Muerto?  ¡Pero yo tengo que encontrarle!  ¿Dónde Nasrudin?}{}{-4}{}{499}{}
+{499}{[Alexander sonríe, pacientemente.]  Escucha, amigo mío.  ¿Te gustaría, tal vez, ver sus restos? }{[Alexander sonríe, pacientemente.]  Escucha, amiga mía.  ¿Te gustaría, tal vez, ver sus restos? }{}{}{}{}
+{500}{¿Dónde restos?}{}{-4}{}{514}{lf18 1}
+{514}{Los restos de Nasrudin están justo bajo nosotros, en las catacumbas inferiores.  Hay una escalera, [bajando este pasillo, un poco más adelante y a la izquierda.]  Allí encontraréis la entrada a la cámara mortuoria.  Allí hay guardias que os los pueden enseñar...}{Los restos de Nasrudin están justo bajo nosotros, en las catacumbas inferiores.  Hay una escalera, [bajando este pasillo, un poco más adelante y a la izquierda.]  Allí encontraréis la entrada a la cámara mortuoria.  Allí hay guardias que os los pueden enseñar...}{}{}{}{ru 2059}
+{515}{Uh... vale.  ¡Bajar escaleras!  ¿Yo poder ver?}{}{-4}{}{519}{}
+{519}{No puedes ver la cámara mortuoria.  Nunca se han abierto sus sellos en respeto por nuestro gran maestro...}{No puedes ver la cámara mortuoria.  Nunca se han abierto sus sellos en respeto por nuestro gran maestro...}{}{}{}{}
+{520}{¡Pero yo tener ver Nasrudin!}{}{-4}{}{524}{}
+{524}{[Alexander niega con la cabeza, sonriendo.]  No, no puedes.  ¡PERO!  Puedes hablar con Hadrian o Gunther Willhelm sobre los restos... Puede que sean capaces de decirte más cosas.}{[Alexander niega con la cabeza, sonriendo.]  No, no puedes.  ¡PERO!  Puedes hablar con Hadrian o Gunther Willhelm sobre los restos... Puede que sean capaces de decirte más cosas.}{}{}{}{ru 2060}
+{525}{¡Preguntas!}{}{-4}{}{485}{}
+{526}{E:}{}{-4}{}{0}{}
+{529}{¿Qué querríais saber?  ¿Tal vez algo sobre Nasrudin, o Arronax? ¿Quizás algo sobre lo que creemos?}{¿ Qué querríais saber?  ¿Tal vez algo sobre Nasrudin, o Arronax? ¿Quizás algo sobre lo que creemos?}{}{}{}{}
+{530}{¡Nasrudin!  ¡Nasrudin!}{}{-4}{}{536}{}
+{531}{Uh... ¿Ar-r-o-z-na-as-s-s...?}{}{-4}{}{569}{}
+{532}{¿Qué creer Punaris?}{}{-4}{}{605}{}
+{533}{¿Quién ser estatua ahí?}{}{-4}{}{610}{}
+{534}{E:}{}{-4}{}{0}{}
+{536}{¿Qué querríais saber sobre él?}{¿Qué querríais saber sobre él?}{}{}{}{}
+{537}{¿Quién Nasrudin?}{}{-4}{lf16 0}{543}{lf16 1}
+{538}{¿Él morir?  ¿Cómo morir?}{}{-4}{lf16 1}{550}{}
+{539}{¿Qué ser Con cilio Élfisco?}{}{-4}{lf16 1}{556}{}
+{540}{¿Qué ser Edad de Levendas?}{}{-4}{lf16 1}{562}{}
+{541}{¡Preguntas iglesia!}{}{-4}{lf16 1}{529}{}
+{543}{Nasrudin fue un gran elfo... El líder del Concilio Élfico durante la Edad de las Leyendas.  Fue muy sabio y muy poderoso.  Gobernó en todo Arcanum durante la Edad de las Leyendas...}{Nasrudin fue un gran elfo... El líder del Concilio Élfico durante la Edad de las Leyendas.  Fue muy sabio y muy poderoso.  Gobernó en todo Arcanum durante la Edad de las Leyendas...}{}{}{}{}
+{544}{¿Él morir?  ¿Cómo morir?}{}{-4}{lf17 0}{550}{lf17 1}
+{545}{¿Qué ser Con cilio Élfisco?}{}{-4}{lf17 1}{556}{}
+{546}{¿Qué ser Edad de Levendas?}{}{-4}{lf17 1}{562}{}
+{547}{¡Más Nasrudin!}{}{-4}{lf17 1}{536}{}
+{548}{¡Preguntas iglesia!}{}{-4}{lf17 1}{529}{}
+{550}{Murió en un combate contra un elfo muy malvado llamado Arronax.  Arronax quería hacer daño a las otras razas (enanos, humanos, gnomos, ogros, medianos) y Nasrudin acudió en nuestra ayuda.  Nasrudin desterró a Arronax, pero resultó herido en la lucha y murió poco tiempo después...}{Murió en un combate contra un elfo muy malvado llamado Arronax.  Arronax quería hacer daño a las otras razas (enanos, humanos, gnomos, ogros, medianos) y Nasrudin acudió en nuestra ayuda.  Nasrudin desterró a Arronax, pero resultó herido en la lucha y murió poco tiempo después...}{}{}{}{}
+{551}{¿Qué ser Con cilio Élfisco?}{}{-4}{}{556}{}
+{552}{¿Qué ser Edad de Levendas?}{}{-4}{}{562}{}
+{553}{¡Más Nasrudin!}{}{-4}{}{536}{}
+{554}{¡Preguntas iglesia!}{}{-4}{}{529}{}
+{556}{El Concilio Élfico fue un grupo de magos poderosos que supervisaban el bienestar de Arcanum durante la Edad de las Leyendas.  Fue disuelto poco después del destierro de Arronax...}{El Concilio Élfico fue un grupo de magos poderosos que supervisaban el bienestar de Arcanum durante la Edad de las Leyendas.  Fue disuelto poco después del destierro de Arronax...}{}{}{}{}
+{557}{¿Qué ser Edad de Levendas?}{}{-4}{}{562}{}
+{558}{¡Más Nasrudin!}{}{-4}{}{536}{}
+{559}{¡Preguntas iglesia!}{}{-4}{}{529}{}
+{560}{E:}{}{-4}{}{0}{}
+{562}{La Edad de las Leyendas sobrevino hace mucho, mucho tiempo.  Fue una época de héroes, magia, monstruos y aventuras.  Las historias de aquellos tiempos te gustarían, mi atontado amigo.  Son excitantes y asombrosas y a veces hasta dan miedo...}{La Edad de las Leyendas sobrevino hace mucho, mucho tiempo.  Fue una época de héroes, magia, monstruos y aventuras.  Las historias de aquellos tiempos te gustarían, mi atontada amiga.  Son excitantes y asombrosas y a veces hasta dan miedo...}{}{}{}{}
+{563}{¡Sííí!  ¡Yo gustar historias!  ¡Más Nasrudin!  ¡Más Nasrudin!}{}{-4}{}{536}{}
+{564}{¿Qué ser Con cilio Élfisco?}{}{-4}{}{556}{}
+{565}{¿Cómo morir Nasrudin?}{}{-4}{}{550}{}
+{566}{¡Preguntas iglesia!}{}{-4}{}{529}{}
+{567}{E:}{}{-4}{}{0}{}
+{569}{¿Qué os gustaría saber sobre Arronax?}{¿Qué os gustaría saber sobre Arronax?}{}{}{}{}
+{570}{¿Quién Arronax?}{}{-4}{}{575}{}
+{571}{¿Qué ser de-e-es-tier-r-rro?}{}{-4}{}{581}{}
+{572}{¿Alguien más tener de-estie-r-rro?}{}{-4}{}{587}{}
+{573}{¡Preguntas iglesia!}{}{-4}{}{529}{}
+{575}{Arronax fue un mago malvado y poderoso que se opuso a Nasrudin.  Quería causar daño en los demás pueblos de Arcanum... Sólo le gustaban los elfos y nadie más.  Reclutó un ejército para combatir, y Nasrudin acudió en nuestra defensa.  Hubo una gran lucha, y Arronax fue desterrado.}{Arronax fue un mago malvado y poderoso que se opuso a Nasrudin.  Quería causar daño en los demás pueblos de Arcanum... Sólo le gustaban los elfos y nadie más.  Reclutó un ejército para combatir, y Nasrudin acudió en nuestra defensa.  Hubo una gran lucha, y Arronax fue desterrado.}{}{}{}{}
+{576}{¿De-este-rrado? ¿Qué ser?}{}{-4}{}{581}{}
+{577}{¡Más Arronax!}{}{-4}{}{569}{}
+{578}{¡Preguntas iglesia!}{}{-4}{}{529}{}
+{579}{E:}{}{-4}{}{0}{}
+{581}{El destierro es cuando alguien es enviado al Vacío.  El Vacío es un mal sitio, creo, aunque nadie realmente lo sabe... nadie ha regresado nunca de allí.  Así que, si eres desterrado quiere decir que eras muy pero que muy malo.}{El destierro es cuando alguien es enviado al Vacío.  El Vacío es un mal sitio, creo, aunque nadie realmente lo sabe... nadie ha regresado nunca de allí.  Así que, si eres desterrado quiere decir que eras muy pero que muy malo.}{}{}{}{}
+{582}{¿Alguien más tener de-estie-r-rro?}{}{-4}{}{587}{}
+{583}{¡Más Arronax!}{}{-4}{}{569}{}
+{584}{¡Preguntas iglesia!}{}{-4}{}{529}{}
+{585}{E:}{}{-4}{}{0}{}
+{587}{Sí, en el transcurso de los siglos se ha desterrado a otros... De hecho, el Archaeon nombra específicamente a cuatro de ellos... Gorgoth, La Maldición de Kree, Kerghan, y Kraka-tur.  Hubo otros, claro, pero estos fueron los más infames...}{Sí, en el transcurso de los siglos se ha desterrado a otros... De hecho, el Archaeon nombra específicamente a cuatro de ellos... Gorgoth, La Maldición de Kree, Kerghan, y Kraka-tur.  Hubo otros, claro, pero estos fueron los más infames...}{}{}{}{}
+{588}{¡Hablar tú de ellos!}{}{-4}{}{598}{}
+{589}{¿Qué ser Archillón?}{}{-4}{}{593}{}
+{590}{¡Más Arronax!}{}{-4}{}{569}{}
+{591}{E:}{}{-4}{}{0}{}
+{593}{La mayor parte de las cosas que enseñó Nasrudin y algunas profecías que le conciernen están recogidas en lo que llamamos el Archaeon.  Es ese gran libro que hay allí, sobre el pedestal.  Puedes examinarlo si quieres.}{La mayor parte de las cosas que enseñó Nasrudin y algunas profecías que le conciernen están recogidas en lo que llamamos el Archaeon.  Es ese gran libro que hay allí, sobre el pedestal.  Puedes examinarlo si quieres.}{}{}{}{ru 2065}
+{594}{¡Más Arronax!}{}{-4}{}{569}{}
+{595}{¡Preguntas iglesia!}{}{-4}{}{529}{}
+{596}{E:}{}{-4}{}{0}{}
+{598}{¿Sobre cuál querías saber algo?}{¿Sobre cuál querías saber algo?}{}{}{}{}
+{599}{¡Gorgoth!}{}{-4}{}{467}{}
+{600}{¡Mal dicszión Kri!}{}{-4}{}{440}{}
+{601}{¡Kapatur!}{}{-4}{}{458}{}
+{602}{¡Kaergas!}{}{-4}{}{449}{}
+{603}{¡Preguntas iglesia!}{}{-4}{}{529}{}
+{605}{Las creencias de los Panarii están basadas en Nasrudin y sus enseñanzas.  La mayor parte de lo que enseñó, y algunas profecías que le conciernen, están recogidas en lo que llamamos el Archaeon.  Es ese gran libro que hay allí, sobre el pedestal.  Puedes examinarlo si quieres.}{Las creencias de los Panarii están basadas en Nasrudin y sus enseñanzas.  La mayor parte de lo que enseñó, y algunas profecías que le conciernen, están recogidas en lo que llamamos el Archaeon.  Es ese gran libro que hay allí, sobre el pedestal.  Puedes examinarlo si quieres.}{}{}{}{}
+{606}{¡Nasrudin!  Nasrudin!}{}{-4}{}{536}{}
+{607}{¡Preguntas iglesia!}{}{-4}{}{529}{}
+{608}{E:}{}{-4}{}{0}{}
+{610}{Éste es el Santo Mannox... un hombre santo en la iglesia de los Panarii.  [Alexander parece decirlo con orgullo, y algo de melancolía.]  Fue el único hombre en la historia de los Panarii que haya ascendido...}{ Éste es el Santo Mannox... un hombre santo en la iglesia de los Panarii.  [Alexander parece decirlo con orgullo, y algo de melancolía.]  Fue el único hombre en la historia de los Panarii que haya ascendido...}{}{}{}{ru 2063}
+{611}{¿Qué querer decir asz-cien-dido?}{}{-4}{}{613}{}
+{613}{Quiere decir que Nasrudin vino y se lo llevó directamente con él desde este mundo al siguiente.  Fue un hombre muy bueno...}{Quiere decir que Nasrudin vino y se lo llevó directamente con él desde este mundo al siguiente.  Fue un hombre muy bueno...}{}{}{}{ru 2064}
+{614}{¡Preguntas iglesia!}{}{-4}{}{529}{}
+{615}{E:}{}{-4}{}{0}{}
+{617}{Hadrian está en el departamento de Arqueología, [por las puertas que hay justo detrás de mí.]  No estarán cerradas con llave...}{Hadrian está en el departamento de Arqueología, [por las puertas que hay justo detrás de mí.]  No estarán cerradas con llave...}{}{}{}{gf2087 1}
+{618}{¡Preguntas!}{}{-4}{}{485}{}
+{619}{E:}{}{-4}{}{0}{}
+{621}{¿Qué, amigo mío?  ¿Qué has encontrado?}{¿Qué, amiga mía?  ¿Qué has encontrado?}{}{}{}{}
+{622}{¡Mirar! ¡Manix diairio...!}{}{-4}{}{624}{}
+{624}{[Alexander lo lee durante un buen rato.  Alza la vista hacia ti, con la ira reflejada en sus ojos.]  Parece que hemos sido engañados, amigo mío.  Los Panarii han desatendido sus obligaciones. Eso no ocurrirá más. Te lo agradezco.  Ahora debo ir a enderezar este entuerto.  [Mira en la dirección de los aposentos del sumo sacerdote.]}{[Alexander lo lee durante un buen rato.  Alza la vista hacia ti, con la ira reflejada en sus ojos.]  Parece que hemos sido engañados, amiga mía.  Los Panarii han desatendido sus obligaciones. Eso no ocurrirá más. Te lo agradezco.  Ahora debo ir a enderezar este entuerto.  [Mira en la dirección de los aposentos del sumo sacerdote.]}{}{}{}{ru 2066, gf2689 1, fp}
+{625}{¡Esperar!  ¡Yo encontrar esto, también!  ¡Tú tomar!  [Le entregas la espada.]}{}{-4}{in 2005}{629}{in 2005}
+{626}{¡A-diós!}{}{-4}{}{}{lf14 1, fl 632}
+{629}{[Alexander está anonadado, sin creérselo...]  Nunca esperé ver esto... Se perdió hace ya tantos años.  Le daré un buen uso... Te lo aseguro.}{[Alexander está anonadado, sin creérselo...]  Nunca esperé ver esto... Se perdió hace ya tantos años.  Le daré un buen uso... Te lo aseguro.}{}{}{}{}
+{630}{¡Biennn!  ¡Adiósz Zander!}{}{-4}{}{}{lf14 1, fl 632}
+{632}{Adiós, mi atontado amigo... buena suerte, allí a donde puedan llevarte tus viajes...}{Adiós, mi atontada amiga... buena suerte, allí a donde puedan llevarte tus viajes...}{}{}{}{}
+

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.dlg -text
+*.mes -text
+pack/notices/* -text

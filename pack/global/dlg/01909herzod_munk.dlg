@@ -1,0 +1,66 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Hola, señor.  ¿Puedo saber vuestro nombre?}{}{5}{me 0, re 41}{33}{}
+{3}{Saludos, Herzod.  ¿Tenéis un momento?}{}{5}{me 1, re 41}{86}{}
+{4}{¡Señor!  ¡Por qué me insultáis!}{}{5}{me 0, re -40}{11}{}
+{5}{¡Herzod!  ¿Por qué tan severas palabras?}{}{5}{me 1, re -40}{11}{}
+{7}{Uh... ¡Hula!  ¿Quién ser tú?}{}{-4}{me 0}{33}{}
+{8}{¡Ehh Herzod!  ¿Tú estar hablando conmigo...?}{}{-4}{me 1}{86}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{¡Puede que yo aquí, en Tulla, sólo sea un estudiante, pero incluso yo puedo ver los defectos de vuestro carácter, señor! ¡Dejadme con mis estudios!}{¡Puede que yo aquí, en Tulla, sólo sea un estudiante, pero incluso yo puedo ver los defectos de vuestro carácter, señora! ¡Dejadme con mis estudios!}{}{}{}{}
+{12}{Perdón, señor. ¿Estáis completamente seguro de lo que decís de mí...?}{}{5}{ch 17}{18}{re +15}
+{13}{No pretendía molestar. ¿Podríais pasarlos por alto por ahora?}{}{5}{me 0}{29}{re +10}
+{14}{¡Herzod, por favor!  SI pudiérais ser paciente conmigo...}{}{5}{me 1}{29}{re +10}
+{15}{Seguid hablando así, y no os graduaréis...}{}{5}{}{23}{re -5}
+{16}{E:}{}{5}{}{0}{}
+{18}{[El joven te mira de arriba a abajo, asintiendo.]  Sí, veo que tenéis razón, señor.  Por favor, perdonad mi poca vista y mi lengua rápida. ¿En qué os puedo ayudar?}{[El joven te mira de arriba a abajo, asintiendo.]  Sí, veo que tenéis razón, señora.  Por favor, perdonad mi poca vista y mi lengua rápida. ¿En qué os puedo ayudar?}{}{}{}{}
+{19}{Gracias. ¿Y quién sois vos, señor?}{}{5}{}{86}{}
+{20}{Aprecio eso, Herzod. ¿Podría abusar de vuestra amabilidad un momento?}{}{5}{}{86}{}
+{21}{E:}{}{5}{}{0}{}
+{23}{¿Realmente pensáis eso? ¡Para mí es muy evidente que no tenéis experiencia con la magia o con los hombres que la practican! ¡No os podéis ni creer todo lo que he aprendido! ¡Podría destruiros con un simple movimiento de muñeca!}{¿Realmente pensáis eso? ¡Para mí es muy evidente que no tenéis experiencia con la magia o con los hombres que la practican! ¡No os podéis ni creer todo lo que he aprendido! ¡Podría destruiros con un simple movimiento de muñeca!}{}{}{}{}
+{24}{No hay necesidad de discutir. Por favor, disculpad mi arrebato...}{}{5}{}{29}{re +10}
+{25}{Creo que voy a disfrutar enseñándoos esta lección...}{}{5}{}{}{co, fl 27}
+{26}{E:}{}{5}{}{0}{}
+{27}{¡Estúpido!  ¡Os destruiré! (Si, uh, si pudiera recordar aquel hechizo...)}{¡Estúpida! ¡Os destruiré! (Si, uh, si pudiera recordar aquel hechizo...)}{}{}{}{}
+{29}{[El joven te mira de arriba a abajo, evaluándote.]  Supongo que puedo intentar pasar por alto vuestras numerosas imperfecciones.  ¿Qué es lo que queréis?}{[El joven te mira de arriba a abajo, evaluándote.]  Supongo que puedo intentar pasar por alto vuestras numerosas imperfecciones.  ¿Qué es lo que queréis?}{}{}{}{}
+{30}{Gracias. ¿Y quién sois vos, señor?}{}{5}{me 0}{33}{re +5}
+{31}{Aprecio eso, Herzod. ¿Podría abusar de vuestra amabilidad un momento?}{}{5}{me 1}{86}{}
+{32}{E:}{}{5}{}{0}{}
+{33}{¡Soy Herzod Munk, aprendiz de mago en la Escuela de Ilusión! ¿Cómo estáis, señor?}{¡Soy Herzod Munk, aprendiz de mago en la Escuela de Ilusión! ¿Cómo estáis, señora?}{}{}{}{}
+{34}{Muy bien, gracias. ¿Puedo haceros unas preguntas, Herzod?}{}{5}{}{86}{}
+{36}{Uh... ¡hula!  ¿Yo poder hacerte preguntas?}{}{-4}{}{86}{}
+{37}{E:}{}{1}{}{0}{}
+{39}{¿Tulla?  ¡Oh, es un lugar maravilloso! Lleno de cosas extrañas y gente interesante. ¡Si no tuviera que hacer todos estos malditos deberes escolares! ¿Cómo se supone que alguien se lo va a pasar bien si siempre tiene la nariz pegada a los libros?}{¿Tulla?  ¡Oh, es un lugar maravilloso! Lleno de cosas extrañas y gente interesante. ¡Si no tuviera que hacer todos estos malditos deberes escolares! ¿Cómo se supone que alguien se lo va a pasar bien si siempre tiene la nariz pegada a los libros?}{}{}{}{}
+{40}{¿Tenéis muchos deberes pendientes?}{}{5}{}{46}{}
+{42}{Uh... Vale. ¿Muchas cosas tú buscar?}{}{-4}{}{46}{}
+{43}{E:}{}{1}{}{0}{}
+{46}{Oh, no mucho. Unos cuantos documentos molestos, algunas presentaciones ilusorias... nada difícil. Y por supuesto, está el examen final...}{Oh, no mucho. Unos cuantos documentos molestos, algunas presentaciones ilusorias... nada difícil. Y por supuesto, está el examen final...}{}{}{}{}
+{47}{¿Y qué supone eso?}{}{5}{}{56}{}
+{48}{¿Qué ser eso?}{}{-4}{}{56}{}
+{49}{E:}{}{1}{}{0}{}
+{56}{Hay un laberinto bajo Tulla. Fue construido por un Ilusionista hace siglos... un anciano elfo llamado Fa'al Kin. Para poder pasar la prueba final, necesito recuperar un cáliz de platino que está en el centro del laberinto de Fa'al Kin, y devolverlo al Maestro Ilusionista. No es que piense que no puedo hacerlo, es solamente que hay tantas otras cosas que preferiría estar haciendo...}{Hay un laberinto bajo Tulla. Fue construido por un Ilusionista hace siglos... un anciano elfo llamado Fa'al Kin. Para poder pasar la prueba final, necesito recuperar un cáliz de platino que está en el centro del laberinto de Fa'al Kin, y devolverlo al Maestro Ilusionista. No es que piense que no puedo hacerlo, es solamente que hay tantas otras cosas que preferiría estar haciendo...}{}{}{}{}
+{57}{Bueno, nadie dijo que la escuela fuera a ser fácil. Buena suerte tengáis...}{}{5}{}{75}{re -5}
+{58}{Hmmm.  ¿Yo podría ayudaros?}{}{5}{}{78}{re +5}
+{60}{¡Yo ayudar tal ves!}{}{-4}{}{71}{}
+{61}{E:}{}{1}{}{0}{}
+{71}{[Contiene una sonrisa.] No, no creo que estéis suficientemente preparado para ese empresa, señor. No es por ofender, pero vuestra espada está algo desafilada. Aun así, gracias por el ofrecimiento...}{[Contiene una sonrisa.] No, no creo que estéis suficientemente preparada para esa empresa, damisela. No es por ofender, pero vuestra espada está algo desafilada. Aun así, gracias por el ofrecimiento...}{}{}{}{}
+{72}{E:}{}{1}{}{0}{}
+{75}{¡Vaya! Ésa no es una actitud muy comprensiva. Obviamente no tenéis ni idea de las presiones a las que estoy sometido.  Que tengáis un buen día, señor...}{¡Vaya! Ésa no es una actitud muy comprensiva. Obviamente no tenéis ni idea de las presiones a las que estoy sometido.  Que tengáis un buen día, damisela...}{}{}{}{}
+{76}{E:}{}{5}{}{0}{}
+{78}{[Te echa una mirada astuta.] Bueno, hay una posibilidad. Sí, eso podría perfectamente funcionar. Así, podría salir más tarde con los chicos... Esta tarde se celebra un torneo de bolas de fuego y me gustaría participar. ¡Bien! Y tengo un antiguo pergamino para Invocar un Demonio Fantasmal por aquí, en alguna parte... ¿Podemos decir que eso será vuestra paga?}{[Te echa una mirada astuta.] Bueno, hay una posibilidad. Sí, eso podría perfectamente funcionar. Así, podría salir más tarde con los chicos... Esta tarde se celebra un torneo de bolas de fuego y me gustaría participar. ¡Bien! Y tengo un antiguo pergamino para Invocar un Demonio Fantasmal por aquí, en alguna parte... ¿Podemos decir que eso será vuestra paga?}{}{}{}{qu1150 1}
+{79}{Hecho...}{}{5}{}{84}{qu1150 2}
+{80}{Tal vez. Que tengáis un buen día...}{}{5}{}{0}{}
+{84}{¡Muy bien! El pergamino es vuestro, una vez que retornéis con el cáliz. La entrada al Laberinto está justo en el patio... Es un arco hecho en piedra. Necesitaréis esta moneda para poder pasar a través de él y entrar en el Laberinto. [Te da una moneda.] ¡Estaré aquí cuando lo consigáis!}{¡Muy bien! El pergamino es vuestro, una vez que retornéis con el cáliz. La entrada al Laberinto está justo en el patio... Es un arco hecho en piedra. Necesitaréis esta moneda para poder pasar a través de él y entrar en el Laberinto. [Te da una moneda.] ¡Estaré aquí cuando lo consigáis!}{}{}{}{in -5695}
+{85}{E:}{}{5}{}{0}{}
+{86}{¡Por supuesto! ¿Qué necesitáis saber?}{¡Por supuesto! ¿Qué necesitáis saber?}{}{}{}{}
+{88}{¿Qué podéis decirme sobre Tulla, Herzod?}{}{5}{qu1150 0}{39}{}
+{89}{Podría ser capaz de recuperar el cáliz de platino del Laberinto de Fa'al Kin...}{}{5}{qu1150 1}{78}{}
+{91}{Aún no he sido capaz de recuperar el cáliz de platino del Laberinto de Fa'al Kin...}{}{5}{qu1150 2, ni 5694}{107}{}
+{92}{He recuperado el cáliz... [Se lo das.]}{}{5}{ qu1150 2, in 5694}{-4}{in 5694}
+{94}{¡Tú hablar yo de Tulla, Herzod!}{}{-4}{qu1150 0}{39}{}
+{95}{E:}{}{1}{}{0}{}
+{107}{Ya veo. ¡Buena suerte! Estaré aquí cuando consigas el cáliz...}{Ya veo. ¡Buena suerte! Estaré aquí cuando consigas el cáliz...}{}{}{}{}
+{108}{E:}{}{1}{}{0}{}
+{113}{¡Lo tenéis! ¡Eso es magnífico! Aquí está el pergamino que os prometí. [Te lo da.] Escuchadme, mantengamos esto entre vos y yo, ¿eh? No creo que el Director de la Escuela apruebe mis métodos.}{¡Lo tenéis! ¡Eso es magnífico! Aquí está el pergamino que os prometí. [Te lo da.] Escuchadme, mantengamos esto entre vos y yo, ¿eh? No creo que el Director de la Escuela apruebe mis métodos.}{}{}{}{qu1150 4, lf1 1}
+{114}{E:}{}{1}{}{0}{}
+{116}{¡Gracias de nuevo por vuestra ayuda! ¡Ojalá estudiar siempre fuese tan fácil!}{¡Gracias de nuevo por vuestra ayuda! ¡Ojalá estudiar siempre fuese tan fácil!}{}{}{}{}
+

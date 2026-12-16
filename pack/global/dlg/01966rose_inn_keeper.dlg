@@ -1,0 +1,113 @@
+{1}{G:}{}{}{}{}{lf 13 0, lf 14 0}
+{2}{Hola. }{}{5}{lf1 0, re 41}{25}{}
+{3}{¡¿Siempre saludáis a los nuevos clientes de esa manera?!}{}{5}{lf1 0, re -40}{19}{}
+{4}{Hola posadera.  ¿Podríais atenderme durante un momento?}{}{5}{lf1 1, re 41}{25}{}
+{5}{Err... ¿Puedo haceros una pregunta, posadera?}{}{5}{lf1 1, re -40}{25}{}
+{13}{¿Podríais responderme a algunas preguntas sobre esta caja de cerillas?}{}{5}{in5671}{93}{}
+{14}{¿Quién ser tú?}{}{-4}{lf1 0, re 41}{25}{}
+{15}{¿Quién ser tú, antipática?}{}{-4}{lf1 0, re -40}{19}{}
+{16}{¿Hablar yo con posandera?}{}{-4}{lf1 1, re 41}{25}{}
+{17}{Uh... ¿Yo preguntar algo posandera?}{}{-4}{lf1 1, re -40}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Nosotros no servimos aquí a tipos como tú.  Sal tú mismo del edificio o me veré obligado a llamar a la guardia.}{Nosotros no servimos aquí a los que son como tú.  Sal tú misma del edificio o me veré obligado a llamar a la guardia.}{}{}{}{}
+{20}{Uh...  Yo "tener" dinero...}{}{5}{}{83}{}
+{21}{¡Humph!  ¡Me llevaré mi dinero a otra parte entonces!}{}{5}{}{83}{}
+{22}{Uh...  Yo tener dinero...}{}{-4}{}{83}{}
+{23}{¡Vaya!  ¡Yo llevar dinero a algún sitio mejor entonces!}{}{-4}{}{83}{}
+{24}{F:}{}{1}{}{0}{}
+{25}{¿En qué puedo ayudaros?}{¿En qué puedo ayudaros?}{}{}{}{}
+{26}{Me gustaría una habitación para pasar la noche.}{}{5}{lf 10 0}{45}{}
+{27}{Estaré en la ciudad un tiempo.  Me gustaría una habitación durante una semana.}{}{5}{ha7, lf 10 0}{52}{}
+{28}{Estaré en la ciudad un tiempo.  Me gustaría una habitación durante una semana.}{}{5}{ha-6, lf 10 0}{57}{}
+{29}{¿Yo quedar aquí tanoche?}{}{-4}{lf 10 0}{45}{}
+{30}{Yo estar aquí mucho tiempo.  ¿Yo conseguir habitación durante semana?}{}{-4}{ha7, lf 10 0}{52}{}
+{31}{Yo estoy acá largo.  ¿Yo conseguir habitación durante semana?}{}{-4}{ha-6, lf 10 0}{57}{}
+{32}{C:}{}{1}{}{35}{}
+{33}{E:}{}{1}{}{0}{}
+{34}{}{}{}{}{}{}
+{35}{¿Algo más?}{¿Algo más?}{}{}{}{}
+{36}{Me gustaría una habitación para pasar la noche.}{}{5}{lf 10 0}{45}{}
+{37}{Estaré en la ciudad un tiempo.  Me gustaría una habitación durante una semana.}{}{5}{ha7, lf 10 0}{52}{}
+{38}{Estaré en la ciudad un tiempo.  Me gustaría una habitación durante una semana.}{}{5}{ha-6, lf 10 0}{57}{}
+{39}{¿Yo quedar aquí tanoche?}{}{-4}{lf 10 0}{45}{}
+{40}{Yo estar aquí mucho tiempo.  ¿Yo conseguir habitación durante semana?}{}{-4}{ha7, lf 10 0}{52}{}
+{41}{Yo estar aquí mucho tiempo.  ¿Yo conseguir habitación durante semana?}{}{-4}{ha-6, lf 10 0}{57}{}
+{42}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{43}{E:}{}{1}{}{0}{}
+{44}{}{}{}{}{}{}
+{45}{Oh, pues claro, señor.  Eso serán 25 monedas, por favor.}{Oh, pues claro, señora.  Eso serán 25 monedas, por favor.}{}{}{}{}
+{46}{Aquí tenéis.}{}{5}{$$ 25}{-2}{$$-25, lf 10 1}
+{47}{¡Oh!  Eso es un poco excesivo... [Suspiras] Tomad.}{}{5}{$$ 25}{-2}{$$-25, lf 10 1}
+{48}{Uh...  Tener tú.}{}{-4}{$$ 25}{-2}{$$-25, lf 10 1}
+{49}{¡Oh!  Ser mucho... [Suspiras] Tomar tú.}{}{-4}{$$ 25}{-2}{$$-25, lf 10 1}
+{50}{Está bien, pero ahora mismo tengo algunas preguntas.}{}{5}{}{35}{}
+{51}{Uh... Yo tener más preguntas.}{}{-4}{}{35}{}
+{52}{¡Oh, sí señor!  Estaría encantado si vos bendijerais mi establecimiento con vuestra compañía durante una prolongada estancia.  ¡Hmm...! [Reflexiona un momento] Por demostrar esta fidelidad, os reduciré el precio a 130 monedas por toda la semana.}{¡Oh, sí señora!  Estaría encantado si vos bendijerais mi establecimiento con vuestra compañía durante una prolongada estancia.  ¡Hmm...! [Reflexiona un momento] Por demostrar esta fidelidad, os reduciré el precio a 130 monedas por toda la semana.}{}{}{}{}
+{53}{Gracias.  Tened.}{}{5}{$$ 130}{-5}{$$-130, lf 10 1}
+{54}{Uh...  Graszcias.  Tener tú.}{}{-4}{$$ 130}{-5}{$$-130, lf 10 1}
+{55}{Está bien, pero ahora mismo tengo algunas preguntas.}{}{5}{}{35}{}
+{56}{Uh... Yo tener más preguntas.}{}{-4}{}{35}{}
+{57}{¡Oh!  Pues claro... La tarifa para una semana es de 175 monedas, señor.}{¡Oh!  Pues claro... La tarifa para una semana es de 175 monedas, señora.}{}{}{}{}
+{58}{Gracias.  Tened.}{}{5}{$$ 175}{-5}{$$-175, lf 10 1}
+{59}{¡Qué!  ¿No ofrecéis un precio reducido por pagar de antemano?}{}{5}{}{78}{}
+{60}{Uh...  Graszcias.  Tener tú.}{}{-4}{$$ 175}{-5}{$$-175, lf 10 1}
+{61}{¿Qué?  ¿No menor preszio por yo quedar mucho tiempo?}{}{-4}{}{78}{}
+{62}{Está bien, pero ahora mismo tengo algunas preguntas.}{}{5}{}{35}{}
+{63}{Uh... Yo tener más preguntas.}{}{-4}{}{35}{}
+{64}{¡Gracias señor!  Encontraréis vuestra habitación en el pasillo.  La puerta no estará cerrada con llave.  Espero que disfrutéis de vuestra estancia.}{¡Gracias señora!  Encontraréis vuestra habitación en el pasillo.  La puerta no estará cerrada con llave.  Espero que disfrutéis de vuestra estancia.}{}{}{}{}
+{65}{Gracias.}{}{5}{}{0}{}
+{66}{Uh...  Graszcias.}{}{-4}{}{0}{}
+{67}{K:}{}{1}{}{35}{}
+{68}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{69}{E:}{}{1}{}{0}{}
+{71}{¡Gracias señor!  Encontraréis vuestra habitación en el pasillo.  La puerta no estará cerrada con llave.  Espero que disfrutéis de vuestra estancia.}{¡Gracias señora!  Encontraréis vuestra habitación en el pasillo.  La puerta no estará cerrada con llave.  Espero que disfrutéis de vuestra estancia.}{}{}{}{}
+{72}{Gracias.}{}{5}{}{0}{}
+{73}{Uh...  Graszcias.}{}{-4}{}{0}{}
+{74}{K:}{}{1}{}{35}{}
+{75}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{76}{E:}{}{1}{}{0}{}
+{78}{Lo siento señor.  Ha habido una saturación de reservas últimamente.  Estoy bastante sorprendido de que todavía tengamos una habitación disponible.  Si no queréis alojaros en ella, estoy seguro de que no permanecerá desocupada por mucho tiempo.}{Lo siento señora.  Ha habido una saturación de reservas últimamente.  Estoy bastante sorprendido de que todavía tengamos una habitación disponible.  Si no queréis alojaros en ella, estoy seguro de que no permanecerá desocupada por mucho tiempo.}{}{}{}{}
+{79}{[Suspiras] Tomad.}{}{5}{$$ 175}{-5}{$$-175, lf 10 1}
+{80}{[Suspiras] Tomar tú.}{}{-4}{$$ 175}{-5}{$$-175, lf 10 1}
+{81}{Está bien, pero ahora mismo tengo algunas preguntas.}{}{5}{}{35}{}
+{82}{Uh... Yo tener más preguntas.}{}{-4}{}{35}{}
+{83}{¡Oh!... Por favor, ¡aceptad mis disculpas, señor!  Os he tomado por otra persona.  ¿En qué puedo serviros?}{¡Oh!... Por favor, ¡aceptad mis disculpas, señora!  Os he tomado por otra persona.  ¿En qué puedo serviros?}{}{}{}{}
+{84}{Me gustaría una habitación para pasar la noche.}{}{5}{lf 10 0}{45}{}
+{85}{Estaré en la ciudad un tiempo.  Me gustaría una habitación durante una semana.}{}{5}{ha7, lf 10 0}{52}{}
+{86}{Estaré en la ciudad un tiempo.  Me gustaría una habitación durante una semana.}{}{5}{ha-6, lf 10 0}{57}{}
+{87}{¿Yo quedar aquí tanoche?}{}{-4}{lf 10 0}{45}{}
+{88}{Yo estar aquí mucho tiempo.  ¿Yo conseguir habitación durante semana?}{}{-4}{ha7, lf 10 0}{52}{}
+{89}{Yo estar aquí mucho tiempo.  ¿Yo conseguir habitación durante semana?}{}{-4}{ha-6, lf 10 0}{57}{}
+{90}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{91}{E:}{}{1}{}{0}{}
+{93}{¿Caja de cerillas?  [La mira] Sí... Ésta es una de nuestras cajas de cerillas.  ¿Qué pregunta tenéis sobre ella, señor?}{¿Caja de cerillas?  [La mira] Sí... Ésta es una de nuestras cajas de cerillas.  ¿Qué pregunta tenéis sobre ella, señora?}{}{}{}{}
+{94}{La encontré en un hombre que murió en el accidente del IFS Céfiro. ¿Vos lo conocíais?}{}{5}{}{97}{}
+{95}{E:}{}{1}{}{0}{}
+{97}{No... Yo no conocía a nadie... ¡Esperad!  Sí... Sí.  ¡Había una persona que podría ser...!}{No... Yo no conocía a nadie... ¡Esperad!  Sí... Sí.  ¡Había una persona que podría ser...!}{}{}{}{}
+{98}{¿Quién?}{}{5}{}{100}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Bien... realmente es una extraña historia.  Una noche, ya de madrugada, noté que del Anillo emanaban unas extrañas luces y sonidos de todo tipo.  Poco después de que cesara el jaleo, un hombre demacrado y desgreñado llegó aquí, pidiendo una habitación para pasar la noche.  El pobre diablo parecía bastante asustado.}{Bien... realmente es una extraña historia.  Una noche, ya de madrugada, noté que del Anillo emanaban unas extrañas luces y sonidos de todo tipo.  Poco después de que cesara el jaleo, un hombre demacrado y desgreñado llegó aquí, pidiendo una habitación para pasar la noche.  El pobre diablo parecía bastante asustado.}{}{}{}{}
+{101}{¿En serio?  ¿Y qué era eso tan extraño en él?}{}{5}{}{104}{}
+{102}{¿Qué aspecto tenía?}{}{5}{}{104}{}
+{103}{E:}{}{1}{}{0}{}
+{104}{Todo él tenía un aspecto muy raro, flaco y adusto, limpio y afeitado, pero con los rasgos y las ropas de un enano... Aunque, ¡posiblemente podría no ser un enano!  Nunca he oído que "ningún" enano sacrificara su barba a la navaja... Incluso hoy mismo, no podría saber con seguridad su raza. }{Todo él tenía un aspecto muy raro, flaco y adusto, limpio y afeitado, pero con los rasgos y las ropas de un enano... Aunque, ¡posiblemente podría no ser un enano!  Nunca he oído que "ningún" enano sacrificara su barba a la navaja... Incluso hoy mismo, no podría saber con seguridad su raza. }{}{}{}{}
+{105}{Muy raro...}{}{5}{}{108}{}
+{106}{¿Había algo más?}{}{5}{}{108}{}
+{107}{E:}{}{1}{}{0}{}
+{108}{No tenía dinero. Yo ya estaba a punto de despacharlo, cuando me ofreció una espada enana excepcionalmente hermosa como compensación.  Era una pieza magnífica, grabada con las iniciales C.M.N. Saqué un buen pellizco por ella cuando la vendí...}{No tenía dinero. Yo ya estaba a punto de despacharlo, cuando me ofreció una espada enana excepcionalmente hermosa como compensación.  Era una pieza magnífica, grabada con las iniciales C.M.N. Saqué un buen pellizco por ella cuando la vendí...}{}{}{}{}
+{109}{¡Seguramente debía de ser un enano!  ¿Había algo más?}{}{5}{}{112}{}
+{110}{¿Os dijo a vos alguna cosa?}{}{5}{}{112}{}
+{111}{E:}{}{1}{}{0}{}
+{112}{La única pregunta que me hizo fue cual era la ruta más rápida hasta Tarant.  Yo le dije que normalmente ese viaje era muy largo, ¡pero que estaba de suerte!  El viaje inaugural del IFS Céfiro zarparía de Caladon en breve.  Ésta era sin ninguna duda la travesía más rápida hasta Tarant.}{La única pregunta que me hizo fue cual era la ruta más rápida hasta Tarant.  Yo le dije que normalmente ese viaje era muy largo, ¡pero que estaba de suerte!  El viaje inaugural del IFS Céfiro zarparía de Caladon en breve.  Ésta era sin ninguna duda la travesía más rápida hasta Tarant.}{}{}{}{}
+{113}{No fue la suerte lo que atrajo a esa gente a bordo de esa condenada nave...}{}{5}{}{116}{}
+{114}{...O la ruta más rápida para morir.}{}{5}{}{116}{}
+{115}{E:}{}{1}{}{0}{}
+{116}{Sí... La del Céfiro fue una tragedia increíble.  Oh sí... Le informé de que necesitaría una identificación apropiada para embarcar.  Parecía ser de esos tipos que carecían de ella, así que lo remití a un hombre del que había oído hablar en Caladon, el Sr. Razzia, un personaje más bien sombrío, pero útil cuando se trata de pasaportes...}{Sí... La del Céfiro fue una tragedia increíble.  Oh sí... Le informé de que necesitaría una identificación apropiada para embarcar.  Parecía ser de esos tipos que carecían de ella, así que lo remití a un hombre del que había oído hablar en Caladon, el Sr. Razzia, un personaje más bien sombrío, pero útil cuando se trata de pasaportes...}{}{}{}{gf2410 1}
+{117}{¿Así que él dijo que iba a subir al Céfiro?  ¿Estáis segura?}{}{5}{}{120}{}
+{118}{Así que él partió hacia el Céfiro... ¿Estáis segura de ello?}{}{5}{}{120}{}
+{119}{E:}{}{1}{}{0}{}
+{120}{Me lo agradeció y se fue a su habitación.  Cuando yo desperté a la mañana siguiente, se había ido.  No dijo ni una palabra... Simplemente se fue.  Ah, bueno, ya os dije que era alguien extraño.  Sin embargo, ésa es la única persona que conozco que podría haber estado en aquel vuelo maldito.}{Me lo agradeció y se fue a su habitación.  Cuando yo desperté a la mañana siguiente, se había ido.  No dijo ni una palabra... Simplemente se fue.  Ah, bueno, ya os dije que era alguien extraño.  Sin embargo, ésa es la única persona que conozco que podría haber estado en aquel vuelo maldito.}{}{}{}{}
+{121}{Gracias por la información.}{}{5}{}{0}{}
+{122}{K:}{}{5}{}{35}{}
+{123}{E:}{}{1}{}{0}{}
+

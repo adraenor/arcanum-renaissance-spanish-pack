@@ -1,0 +1,186 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Hola, buen ogro. ¿Podría saber tu nombre?}{}{5}{me 0, re 41}{27}{}
+{3}{Hola, Sogg. ¿Podría molestarte un momento?}{}{5}{me 1, re 41}{41}{}
+{4}{¿Disculpa, buen ogro? ¿A qué vienen esas palabras?}{}{5}{me 0, re -40}{11}{}
+{5}{¡Sogg! ¿He hecho algo que te haya ofendido?}{}{5}{me 1, re -40}{11}{}
+{7}{¡Hola! ¿Quién tú?}{}{-4}{me 0}{27}{}
+{8}{¡Eh, Soggy! ¿Tú hablar con yo...?}{}{-4}{me 1}{41}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{[El ogro te mira con hostilidad con ojos entrecerrados e inyectados de sangre.] No me [¡HIPS!] gustash mucho, desconocido. Te recomiendo que [¡HIPS!] me dejesh en paz y te metash en tus cosas...}{[El ogro te mira con hostilidad con ojos entrecerrados e inyectados de sangre.] No me [¡HIPS!] gustash mucho, desconocida. Te recomiendo que [¡HIPS!] me dejesh en paz y te metash en tus cosas...}{}{}{}{}
+{12}{¡Señor! ¡Por favor! ¿A lo mejor podría, eh... invitarte a un trago?}{}{5}{me 0}{23}{re +10}
+{13}{¡Sogg! ¿No te acuerdas? Iba a invitarte a un trago...}{}{5}{me 1}{23}{re +10}
+{14}{No voy a aguantar semejante trato del borracho del pueblo...}{}{5}{}{16}{re -5}
+{15}{E:}{}{5}{}{0}{}
+{16}{¿Eh? ¿A quién llamaste borracho? [El ogro se vuelve hacia ti, tambaleándose con pesadez, intentando enfocar la mirada. Al gritar echa una lluvia de salivazos.] ¡No estoy borracho! ¡Yo puedo tomar tanta cerveza [¡HIPS!] como cualquiera. ¿Buscash [¡HIPS!] problemas, desconocido?}{¿Eh? ¿A quién llamaste borracho? [El ogro se vuelve hacia ti, tambaleándose con pesadez, intentando enfocar la mirada. Al gritar echa una lluvia de salivazos.] ¡No estoy borracho! ¡Yo puedo tomar tanta cerveza [¡HIPS!] como cualquiera. ¿Buscash [¡HIPS!] problemas, desconocida?}{}{}{}{}
+{17}{No, en absoluto. ¿Quieres que te invite a un trago?}{}{5}{}{23}{re +10}
+{18}{Hoy has sellado tu destino, borracho...}{}{5}{ra -8}{}{co, fl 21}
+{19}{Eres un insulto para tus ancestros ogros, esponja de cerveza...}{}{5}{ra 8}{}{co, fl 21}
+{20}{E:}{}{5}{}{0}{}
+{21}{[El ogro ruge como un animal, y te ataca.]}{[El ogro ruge como un animal, y te ataca.]}{}{}{}{}
+{23}{[El ogro deja de fruncir el ceño, y sonríe estúpidamente.] ¡Ahora estásh hablando mi idioma, amigo! ¡Claro que puedesh invitarme a un trago! ¡No eresh tan cabrón [¡HIPS!] después de todo!}{[El ogro deja de fruncir el ceño, y sonríe estúpidamente.] ¡Ahora estásh hablando mi idioma, jovencita! ¡Claro que puedesh invitarme a un trago! ¡No eresh tan mala chica [¡HIPS!] después de todo!}{}{}{}{}
+{24}{Sí, ahora mismo... Antes, ¿podría saber quién eres?}{}{5}{me 0}{27}{re +5}
+{25}{Así está mejor, Sogg. Hablemos un momento...}{}{5}{me 1}{41}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{¿Yo? [El ogro deja su jarra de cerveza, hinchando el pecho.  Es patético.] ¡Me llamo Sogg Jarra de Vino!}{¿Yo? [El ogro posa su jarra de cerveza, hinchando el pecho.  Es patético.] ¡Me llamo Sogg Jarra de Vino!}{}{}{}{}
+{28}{¿Jarra de Vino? Perdón, pero... ¿ése es tu apellido? }{}{5}{}{35}{}
+{29}{Un placer conocerte, Sogg. ¿Podría hacerte unas preguntas?}{}{5}{}{41}{}
+{31}{¿Uh.. 'Jarra de Vino'? ¿Ése tu nombre?}{}{-4}{}{35}{}
+{32}{¡Hola, Soggy! ¿Yo hacer preguntas a tú...?}{}{-4}{}{41}{}
+{33}{E:}{}{1}{}{0}{}
+{35}{¡Por shupuesto! ¿No sabesh nada de [¡HIPS!] nombresh ogros, desconocido? Los nombresh ogros hablan de la pershona, o de la familia que tiene. [Sogg mira hacia otro lado, parece un poco confuso.] Ahora que lo piensho, igual ese [¡HIPS!] no esh mi nombre de verdad. Pero así esh como me llama la gente por aquí...}{¡Por shupuesto! ¿No sabesh nada de [¡HIPS!] nombresh ogros, desconocida? Los nombresh ogros hablan de la pershona, o de la familia que tiene. [Sogg mira hacia otro lado, parece un poco confuso.] Ahora que lo piensho, igual ese [¡HIPS!] no esh mi nombre de verdad. Pero así esh como me llama la gente por aquí...}{}{}{}{}
+{36}{K:}{}{1}{}{41}{}
+{37}{E:}{}{1}{}{0}{}
+{41}{Claro. ¿Qué quieresh [¡HIPS!] saber?}{Claro. ¿Qué quieresh [¡HIPS!] saber?}{}{}{}{}
+{42}{¿Qué estás haciendo aquí en Colinas Cubiertas?}{}{5}{}{51}{}
+{43}{¿Qué me puedes contar sobre este lugar?}{}{5}{}{60}{}
+{44}{¿Seguro que no quieres venir conmigo, Sogg? Tengo intención de dejar la ciudad...}{}{5}{lf1 1, ch 9}{68}{jo 0 73}
+{45}{¿Seguro que no quieres venir conmigo, Sogg? Tengo intención de dejar la ciudad...}{}{5}{lf1 1, ch -8}{76}{}
+{46}{Uh... ¿Qué hacer tú en Colinas Cubiertas, Soggy?}{}{-4}{}{51}{}
+{47}{¿Qué saber tú de este sitio?}{}{-4}{}{60}{}
+{48}{¡Igual tú querer venir con yo, Soggy! ¡Yo querer salir de ciudad, también...!}{}{-4}{lf1 1, ch 9}{68}{jo 0 73}
+{49}{¡Igual tú querer venir con yo, Soggy! ¡Yo querer salir de ciudad, también...!}{}{-4}{lf1 1, ch -8}{76}{}
+{50}{E:}{}{1}{}{0}{}
+{51}{¿Yo? Oh, no mucho. Trabajo de eshto y de lo otro, para ganar algo de dinero cuando [¡HIPS!] lo necesito. ¡Sobre todo me pasho el tiempo aquí en esta eshtupenda Posada! Deja que te cuente algo, amigo [¡HIPS!], he eshtado en casi todas las posadas y tabernash de Arcanum, ¡y creo que ésta [¡HIPS!] esh mi favorita!}{¿Yo? Oh, no mucho. Trabajo de eshto y de lo otro, para ganar algo de dinero cuando [¡HIPS!] lo necesito. ¡Sobre todo me pasho el tiempo aquí en esta eshtupenda Posada! Deja que te cuente algo, amiga [¡HIPS!], he eshtado en casi todas las posadas y tabernash de Arcanum, ¡y creo que ésta [¡HIPS!] esh mi favorita!}{}{}{}{}
+{52}{Ya veo. ¿Qué me puedes contar sobre Colinas Cubiertas?}{}{5}{}{60}{}
+{53}{¿Por qué no vienes conmigo? Podría venirme bien tu conocimiento sobre tabernas...}{}{5}{lf1 1, ch 9}{68}{jo 0 73}
+{54}{¿Por qué no vienes conmigo? Podría venirme bien tu conocimiento sobre tabernas...}{}{5}{lf1 1, ch -8}{76}{}
+{55}{¿Qué saber tú de este sitio?}{}{-4}{}{60}{}
+{56}{¡Igual tú venir con yo, Soggy! ¡Marchar juntos de aquí!}{}{-4}{lf1 1, ch 9}{68}{jo 0 73}
+{57}{¡Igual tú venir con yo, Soggy! ¡Marchar juntos de aquí!}{}{-4}{lf1 1, ch -8}{76}{}
+{58}{K:}{}{1}{}{41}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{¿Colinas [¡HIPS!] Cubiertas? No esh un mal lugar, un poco aburrido... [Se tambalea levemente. Parece que está a punto de quedarse dormido.] No nosh podemos ir de aquí ahora, además. ¡Hay unos malditosh ladrones en el puente que no dejan que nadie [¡HIPS!] salga del pueblo! Cobran un maldito peaje, y yo no tengo dinero...}{¿Colinas [¡HIPS!] Cubiertas? No esh un mal lugar, un poco aburrido... [Se tambalea levemente. Parece que está a punto de quedarse dormido.] No nosh podemos ir de aquí ahora, además. ¡Hay unos malditosh ladrones en el puente que no dejan que nadie [¡HIPS!] salga del pueblo! Cobran un maldito peaje, y yo no tengo dinero...}{}{}{}{lf1 1}
+{61}{Quizás deberías venir conmigo.  Tengo intención de marcharme del pueblo...}{}{5}{ch 9}{68}{jo 0 73}
+{62}{Quizás deberías venir conmigo.  Tengo intención de marcharme del pueblo...}{}{5}{ch -8}{76}{}
+{63}{¡Igual tú venir con yo, Soggy! ¡Yo también querer salir del pueblo!}{}{-4}{ch 9}{68}{jo 0 73}
+{64}{¡Igual tú venir con yo, Soggy! ¡Yo también querer salir del pueblo!}{}{-4}{ch -8}{76}{}
+{65}{K:}{}{-4}{}{41}{}
+{66}{E:}{}{1}{}{0}{}
+{68}{¿Necesitabash [¡HIPS!] algo más?}{¿Necesitabash [¡HIPS!] algo más?}{}{}{}{}
+{69}{K:}{}{1}{}{41}{}
+{70}{E:}{}{1}{}{0}{}
+{73}{¡Claro! ¡Es una [¡HIPS!] buena idea! Dosh cabezas son mejor de una, [¡BURP!]  ¡Incluso si una de ellas esh la mía! ¡Ja! ¡Larguémonos de aquí!}{¡Claro! ¡Es una [¡HIPS!] buena idea! Dosh cabezas son mejor de una, [¡BURP!]  ¡Incluso si una de ellas esh la mía! ¡Ja! ¡Larguémonos de aquí!}{}{}{}{}
+{74}{Bien. Pongámonos en marcha, entonces... }{}{5}{}{0}{}
+{75}{¡Vamos!}{}{-4}{}{0}{}
+{76}{Uh, creo que no, amigo. [¡HIPS!] Sin ánimo de ofender, pero no estoy [¡HIPS!] muy seguro que tú [¡HIPS!] seash el hombre adecuado para seguir...}{Uh, creo que no, amiga. [¡HIPS!] Sin ánimo de ofender, pero no estoy [¡HIPS!] muy seguro que tú [¡HIPS!] seash la mujer adecuada para seguir...}{}{}{}{}
+{77}{K:}{}{1}{}{41}{}
+{78}{E:}{}{1}{}{0}{}
+{79}{¿En qué puedo [¡HIPS!] ayudarte?}{¿En qué puedo [¡HIPS!] ayudarte?}{}{}{}{}
+{80}{B:}{}{1}{wa 0}{}{}
+{81}{K:}{}{1}{wa 0}{87}{}
+{82}{Me gustaría que hicieras algo por mí, Sogg...}{}{5}{wa 0}{190}{}
+{83}{Yo querer tú hacer algo, Soggy...}{}{-4}{wa 0}{190}{}
+{84}{Puedes dejar de esperar, Sogg...}{}{5}{wa 1}{222}{uw 0 208}
+{85}{¡Tú parar de esperar, Soggy!}{}{-4}{wa 1}{222}{uw 0 208}
+{86}{E:}{}{1}{}{0}{}
+{87}{¿Qué necesitas saber?}{¿Qué necesitas saber?}{}{}{}{}
+{88}{Me gustaría saber algunas cosas sobre ti, Sogg...}{}{5}{}{}{ce}
+{89}{Yo querer saber cosas de tú...}{}{-4}{}{}{ce}
+{90}{¿Qué sabes de este lugar?}{}{5}{ia 1}{241}{}
+{91}{¿Qué saber tú de aquí?}{}{-4}{ia 1}{241}{}
+{92}{¿Qué sabes de este lugar?}{}{5}{ia 21}{245}{}
+{93}{¿Qué saber tú de aquí?}{}{-4}{ia 21}{245}{}
+{94}{¿Qué sabes de este lugar? [Raíz negra.]}{}{5}{ia 3}{249}{}
+{95}{¿Qué sabes de este lugar? [Caladon.]}{}{5}{ia 4}{253}{}
+{96}{¿Qué sabes de este lugar? [Dernholm.]}{}{5}{ia 5}{257}{}
+{97}{¿Qué sabes de este lugar? [Ashbury.]}{}{5}{ia 8}{261}{}
+{98}{¿Qué sabes de este lugar? [Aguastranquilas.]}{}{5}{ia 10}{265}{}
+{99}{¿Qué sabes de este lugar? [Roseborough.]}{}{5}{ia 13}{269}{}
+{100}{¿Qué sabes de este lugar? [Isla de la Desesperación.]}{}{5}{ia 19}{273}{}
+{101}{¿Qué saber tú de este sitio? [Raíz negra.]}{}{-4}{ia 3}{249}{}
+{102}{¿Qué saber tú de este sitio? [Caladon.]}{}{-4}{ia 4}{253}{}
+{103}{¿Qué saber tú de este sitio? [Dernholm.]}{}{-4}{ia 5}{257}{}
+{104}{¿Qué saber tú de este sitio? [Ashbury.]}{}{-4}{ia 8}{261}{}
+{105}{¿Qué saber tú de este sitio? [Aguastranquilas.]}{}{-4}{ia 10}{265}{}
+{106}{¿Qué saber tú de este sitio? [Roseborough.]}{}{-4}{ia 13}{269}{}
+{107}{¿Qué saber tú de este sitio? [Isla de la Desesperación.]}{}{-4}{ia 19}{273}{}
+{108}{Sogg... Pareces enfadado conmigo. ¿Hay algo que pueda hacer por ti?}{}{5}{re -20}{120}{}
+{109}{¡Soggy! ¡Tú enfadar con yo! ¿Yo poder hacer algo por tú?}{}{-4}{re -20}{120}{}
+{110}{E:}{}{1}{}{0}{}
+{120}{Bueno... [¡HIPS!]... Por lo general no soy un quisquilloso, pero... [¡BURP!]... No estoy muy contento con lo que... [¡HIPS!] estásh haciendo. Pero claro, con una botellita de vino se arreglaría todo... [¡HIPS!]...}{Bueno... [¡HIPS!]... Por lo general no soy quisquilloso, pero... [¡BURP!]... No estoy muy contento con lo que... [¡HIPS!] estásh haciendo. Pero claro, con una botellita de vino se arreglaría todo... [¡HIPS!]...}{}{69}{}{}
+{121}{Sogg... ¿Tenemos que andar así?}{}{5}{ch 20}{130}{re +20}
+{122}{¡Por supuesto, amigo mío! ¡Y tengo una aquí mismo!}{}{5}{in 3608, ch -19}{-11}{re +20}
+{123}{Seguro que podemos encontrarte una, Sogg. Déjame un rato...}{}{5}{ni 3608, ch -19}{133}{}
+{124}{Creo que ésa es la ÚLTIMA cosa que necesitas, mi borrachín amigo. Vamos...}{}{5}{}{}{re -5, fl 139}
+{125}{¡Yo tener una aquí, Soggy!}{}{-4}{in 3608, ch -19}{-11}{re +20}
+{126}{Uh... ¡Igual yo encontrar un poco, Soggy!}{}{-4}{ni 3608, ch -19}{133}{}
+{127}{Mala suerte tú no tener nada. Nosotros marchar ahora...}{}{-4}{}{}{re -5, fl 139}
+{130}{[Sogg parece enojado, pero de pronto su cara se ilumina con una gran sonrisa.] ¡Tienesh razón! ¡El puñetero vino me hace... [¡HIPS!]... quejica! Perdón por moleshtar, amigo mío...}{[Sogg parece enojado, pero de pronto su cara se ilumina con una gran sonrisa.] ¡Tienesh razón! ¡El puñetero vino me hace... [¡HIPS!]... quejica! Perdón por moleshtar, amiga mía...}{}{70}{}{}
+{131}{E:}{}{1}{}{0}{}
+{133}{[Toma la botella que le das, y se la bebe de un solo trago.] ¡Ahhh! ¡Esho está mucho... [¡BURP!]... mejor! ¡Estoy lishto cuando... [¡HIPS!]... tú quierash!}{[Toma la botella que le das, y se la bebe de un solo trago.] ¡Ahhh! ¡Esho está mucho... [¡BURP!]... mejor! ¡Estoy lishto cuando... [¡HIPS!]... tú quierash!}{}{71}{}{}
+{134}{Me estaba preguntado si querrías unirte a mí de nuevo...}{}{5}{pa -6612}{222}{jo 0 233}
+{135}{¿Tú querer venir con yo de nuevo, Soggy?}{}{-4}{pa -6612}{222}{jo 0 233}
+{136}{E:}{}{1}{}{0}{}
+{137}{Que sea... [¡HIPS!]... rápido, antesh que vaya yo mismo a por él...}{Que sea... [¡HIPS!]... rápido, antesh que vaya yo mismo a por él...}{}{72}{}{}
+{138}{E:}{}{1}{}{0}{}
+{139}{[Sogg no parece nada contento con tu respuesta.] ¡Tú me vash a contar a MÍ lo que puedo y... [¡BURP!]... Lo que no puedo beber! [¡HIPS!] ¡No voy a aguantar mucho más así...!}{[Sogg no parece nada contento con tu respuesta.] ¡Tú me vash a contar a MÍ lo que puedo y... [¡BURP!]... Lo que no puedo beber! [¡HIPS!] ¡No voy a aguantar mucho más así...!}{}{73}{}{}
+{190}{¿Qué quieresh [¡HIPS!] que haga?}{¿Qué quieresh [¡HIPS!] que haga?}{}{}{}{}
+{191}{Aléjate, Sogg...}{}{5}{}{0}{so}
+{192}{¡Poner lejos, Soggy!}{}{-4}{}{0}{so}
+{193}{Acércate, Sogg...}{}{5}{}{0}{sc}
+{194}{¡Poner más cerca, Soggy!}{}{-4}{}{0}{sc}
+{195}{Por favor, espera aquí, Sogg...}{}{5}{wa 0}{211}{wa}
+{196}{¡Esperar aquí, Soggy!}{}{-4}{wa 0}{211}{wa}
+{197}{Puedes dejar de esperar ya, Sogg...}{}{5}{wa 1}{222}{uw 0 208}
+{198}{¡Dejar de esperar, Soggy!}{}{-4}{wa 1}{222}{uw 0 208}
+{199}{Creo que es mejor que dejes el grupo, Sogg...}{}{5}{}{214}{lv}
+{200}{¡Querer que tú marchar ahora!}{}{-4}{}{214}{lv}
+{201}{[Volver.]}{}{1}{}{79}{}
+{208}{De acuerdo... Estoy [¡HIPS!] listo para salir...}{De acuerdo... Estoy [¡HIPS!] listo para salir...}{}{}{}{}
+{209}{E:}{}{1}{}{0}{}
+{211}{Claro... [¡HIPS!] Me quedaré aquí un rato, ahora que igual bushco una taberna si tardash mucho...}{Claro... [¡HIPS!] Me quedaré aquí un rato, ahora que igual bushco una taberna si tardash mucho...}{}{}{}{}
+{212}{E:}{}{1}{}{0}{}
+{214}{Bien. Igual nos [¡HIPS!] volvemosh a ver algún día. A ver... ¿Dónde estamosh? Debe de haber una taberna por aquí...}{Bien. Igual nos [¡HIPS!] volvemosh a ver algún día. A ver... ¿Dónde estamosh? Debe de haber una taberna por aquí...}{}{}{}{lf31 1}
+{215}{E:}{}{1}{}{0}{}
+{217}{¡Vaya! ¿¡Si esh mi viejo [¡HIPS!] amigo!? ¿Quieresh un trago...?}{¡Vaya! ¿¡Si esh mi vieja [¡HIPS!] amiga!? ¿Quieresh un trago...?}{}{}{}{}
+{218}{No, Sogg. Me estaba preguntado si querrías unirte a mí de nuevo...}{}{5}{}{222}{jo 0 225}
+{219}{¿Tú querer venir con yo de nuevo, Soggy?}{}{-4}{}{222}{jo 0 225}
+{220}{Sogg... Pareces enfadado conmigo. ¿Hay algo que pueda hacer por ti?}{}{5}{re -20}{120}{}
+{221}{¡Soggy! ¡Tú enfadar con yo! ¿Yo poder hacer algo por tú?}{}{-4}{re -20}{120}{}
+{222}{¿Queríash [¡HIPS!] algo más?}{¿Queríash [¡HIPS!] algo más?}{}{}{}{}
+{223}{E:}{}{1}{}{0}{}
+{225}{¡Claro! No tengo nada mejor que hacer... [¡HIPS!] ¡Larguémonosh de aquí!}{¡Claro! No tengo nada mejor que hacer... [¡HIPS!] ¡Larguémonosh de aquí!}{}{}{}{lf31 0}
+{226}{E:}{}{1}{}{0}{}
+{228}{¡Ya era hora, amigo! [Va dando cabezadas sin ton ni son.] ¿Sabesh cuánto tiempo te llevo eshperando aquí? Espera un minuto... [Mira a su alrededor, confuso.] ¿Dónde diablosh estoy? Esta taberna esh la leche...}{¡Ya era hora, amiga! [Va dando cabezadas sin ton ni son.] ¿Sabesh cuánto tiempo te llevo eshperando aquí? Espera un minuto... [Mira a su alrededor, confuso.] ¿Dónde diablosh estoy? Esta taberna esh la leche...}{}{}{}{}
+{229}{Me estaba preguntado si querrías unirte a mí de nuevo...}{}{5}{}{222}{jo 0 233}
+{230}{¿Tú querer venir con yo de nuevo, Soggy?}{}{-4}{}{222}{jo 0 233}
+{231}{Sogg... Pareces enfadado conmigo. ¿Hay algo que pueda hacer por ti?}{}{5}{re -20}{120}{}
+{232}{¡Soggy! ¡Tú enfadar con yo! ¿Yo poder hacer algo por tú?}{}{-4}{re -20}{120}{}
+{233}{Claro, shupongo. O shea, siempre y cuando no me tengash esperando [¡HIPS!] todo el día, otra vez... ¡Vamos!}{Claro, shupongo. O shea, siempre y cuando no me tengash esperando [¡HIPS!] todo el día, otra vez... ¡Vamos!}{}{}{}{}
+{234}{E:}{}{1}{}{0}{}
+{241}{Uh... ¡Parece Colinas [¡HIPS!] Cubiertas! Aquí tienen una posada preciosha... La Posada de Colinas Cubiertas... ¡Y la taberna! ¡No he probado [¡HIPS!] mejor cerveza en todo Arcanum! ¿Qué te parece si paramosh a echar un traguito...?}{Uh... ¡Parece Colinas [¡HIPS!] Cubiertas! Aquí tienen una posada preciosha... La Posada de Colinas Cubiertas... ¡Y la taberna! ¡No he probado [¡HIPS!] mejor cerveza en todo Arcanum! ¿Qué te parece si paramosh a echar un traguito...?}{}{}{}{}
+{242}{K:}{}{1}{}{190}{}
+{243}{E:}{}{1}{}{0}{}
+{244}{}{}{}{}{}{}
+{245}{¿Eh? [Entrecierra los ojos, tambaleándose un poco.] Parece Tarant. Creo que deberíamosh pasar por la Taberna de Grant... Eh, está en Kensington, creo. El mejor [¡HIPS!] vino de la ciudad. O también está la Taberna de Caleb Malloy, en el Hervidero, pero ahí hay que tener [¡HIPS!] cuidado...}{¿Eh? [Entrecierra los ojos, tambaleándose un poco.] Parece Tarant. Creo que deberíamosh pasar por la Taberna de Grant... Eh, está en Kensington, creo. El mejor [¡HIPS!] vino de la ciudad. O también está la Taberna de Caleb Malloy, en el Hervidero, pero ahí hay que tener [¡HIPS!] cuidado...}{}{}{}{}
+{246}{K:}{}{1}{}{190}{}
+{247}{E:}{}{1}{}{0}{}
+{248}{}{}{}{}{}{}
+{249}{[¡BURP!] ¿Uh? ¡Eh! ¡Esto esh Raíz Negra! ¡Tenemosh que encontrar El Percebe Agrio, y deprisa! ¡Esh la mejor taberna [¡HIPS!] de toda la costa este! ¡Montones de viejos lobosh de mar curtidosh, y una cerveza más negra que los dientesh de un orco! ¡Debe de estar por aquí cerca!}{[¡BURP!] ¿Uh? ¡Eh! ¡Esto esh Raíz Negra! ¡Tenemosh que encontrar El Percebe Agrio, y deprisa! ¡Esh la mejor taberna [¡HIPS!] de toda la costa este! ¡Montones de viejos lobosh de mar curtidosh, y una cerveza más negra que los dientesh de un orco! ¡Debe de estar por aquí cerca!}{}{}{}{}
+{250}{K:}{}{1}{}{190}{}
+{251}{E:}{}{1}{}{0}{}
+{252}{}{}{}{}{}{}
+{253}{[¡HIPS!] ¡Esto es Caladon! Está bien, si te gustan las ciudades limpiash y bonitas. A mí pershonalmente [¡HIPS!] me gustan un poco más suciash. ¡Pero espera! Por aquí cerca hay un sitio intereshante llamado La Cebolla Llorona. ¡Oh, la de historiash que podría [HIC!] contar yo de ese lugar!}{[¡HIPS!] ¡Esto es Caladon! Está bien, si te gustan las ciudades limpiash y bonitas. A mí pershonalmente [¡HIPS!] me gustan un poco más suciash. ¡Pero espera! Por aquí cerca hay un sitio intereshante llamado La Cebolla Llorona. ¡Oh, la de historiash que podría [HIC!] contar yo de ese lugar!}{}{}{}{}
+{254}{K:}{}{1}{}{190}{}
+{255}{E:}{}{1}{}{0}{}
+{256}{}{}{}{}{}{}
+{257}{[Sogg parece despertarse, mirando a su alrededor con confusión.] ¿Eh? ¡Uh... sí! Esto es Dernholm, en Cumbria. No hay mucho que [¡BURP!] visitar, pero hay una eshtupenda taberna por aquí llamada El Aliento del Dragón. Oh, he estado [¡HIPS!] muchas nochesh en ese barr, pasándomelo [¡HIPS!] en grande. Por shupuesto, creo que yo era el único que se reía... no hay mucha gente alegre por aquí...}{[Sogg parece despertarse, mirando a su alrededor con confusión.] ¿Eh? ¡Uh... sí! Esto es Dernholm, en Cumbria. No hay mucho que [¡BURP!] visitar, pero hay una eshtupenda taberna por aquí llamada El Aliento del Dragón. Oh, he estado [¡HIPS!] muchas nochesh en ese barr, pasándomelo [¡HIPS!] en grande. Por shupuesto, creo que yo era el único que se reía... no hay mucha gente alegre por aquí...}{}{}{}{}
+{258}{K:}{}{1}{}{190}{}
+{259}{E:}{}{1}{}{0}{}
+{260}{}{}{}{}{}{}
+{261}{¿Esto? ¿Esh Ashbury, no? Nos esh que me guste mucho el [¡HIPS!] sitio, pero hay una taberna la mar de buena por aquí... ¿Cómo se llamaba...? ¡Ah! ¡La Taberna del Rey Loco! Esh hora de echar un trago, ¿no...?}{¿Esto? ¿Esh Ashbury, no? Nos esh que me guste mucho el [¡HIPS!] sitio, pero hay una taberna la mar de buena por aquí... ¿Cómo se llamaba...? ¡Ah! ¡La Taberna del Rey Loco! Esh hora de echar un trago, ¿no...?}{}{}{}{}
+{262}{K:}{}{1}{}{190}{}
+{263}{E:}{}{1}{}{0}{}
+{264}{}{}{}{}{}{}
+{265}{[¡BURP!] ¿Que qué sé de eshte sitio? ¡Esto es Aguastranquilas! Hay un montón de chiflados[¡HIPS!] cazadoresh de monstruos y fanáticos religiososh por aquí, si no recuerdo mal. ¡Ah! ¡Y el Salón del Alma Sedienta es un sitio forrmidable para pararse y tomar algo [¡HIPS!] para quitar el frío. ¡Mejor que vayamosh para allá ahora mismo!}{[¡BURP!] ¿Que qué sé de eshte sitio? ¡Esto es Aguastranquilas! Hay un montón de chiflados[¡HIPS!] cazadoresh de monstruos y fanáticos religiososh por aquí, si no recuerdo mal. ¡Ah! ¡Y el Salón del Alma Sedienta es un sitio forrmidable para pararse y tomar algo [¡HIPS!] para quitar el frío. ¡Mejor que vayamosh para allá ahora mismo!!}{}{}{}{}
+{266}{K:}{}{1}{}{190}{}
+{267}{E:}{}{1}{}{0}{}
+{268}{}{}{}{}{}{}
+{269}{Uh... Eh... hmmm. [¡BURP!] ¡Oh, sí! ¡Esto es Roseborough! Por aquí hay una "vieja reliquia" o algo así. [¡HIPS!] Nunca he llegado a verla, porque no he salido del bar ese que está cerca de la Posada... ¿Cómo se llamaba? Un nombre todo dishtinguido y [¡HIPS!] decente. ¡Espera! ¡Ya lo sé! ¡El Corazón Partido en Tres! Tiene la mejor camarera de todash...}{Uh... Eh... hmmm. [¡BURP!] ¡Oh, sí! ¡Esto es Roseborough! Por aquí hay una "vieja reliquia" o algo así. [¡HIPS!] Nunca he llegado a verla, porque no he salido del bar ese que está cerca de la Posada... ¿Cómo se llamaba? Un nombre todo dishtinguido y [¡HIPS!] decente. ¡Espera! ¡Ya lo sé! ¡El Corazón Partido en Tres! Tiene la mejor camarera de todash...}{}{}{}{}
+{270}{K:}{}{1}{}{190}{}
+{271}{E:}{}{1}{}{0}{}
+{272}{}{}{}{}{}{}
+{273}{[¡HIPS!] Uh... Espera un minuto... Ésta es la Isla de la Desesperación, ¿no? No puedo decir que sepa mucho de [¡BURP!] este lugar.  Pero eso sí, ¡me acuerdo de un abuelete en Aguastranquilash que decía que hay un hombre aquí [¡HIPS!] que hace el licor cashero más fuerte de todo Arcanum! Creo que se llamaba Norian, o algo [¡BURP!] así. Seguro que podríamosh encontrarlo si lo intentamos...}{[¡HIPS!] Uh... Espera un minuto... Ésta es la Isla de la Desesperación, ¿no? No puedo decir que sepa mucho de [¡BURP!] este lugar.  Pero eso sí, ¡me acuerdo de un abuelete en Aguastranquilash que decía que hay un hombre aquí [¡HIPS!] que hace el licor cashero más fuerte de todo Arcanum! Creo que se llamaba Norian, o algo [¡BURP!] así. Seguro que podríamosh encontrarlo si lo intentamos...}{}{}{}{}
+{274}{K:}{}{1}{}{190}{}
+{275}{E:}{}{1}{}{0}{}
+

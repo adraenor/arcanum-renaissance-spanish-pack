@@ -1,0 +1,65 @@
+{1}{Aún no. Os lo diré cuando sea seguro.}{Aún no. Os lo diré cuando sea seguro.}{}{}{}{ }
+{2}{De acuerdo, podemos hablar aquí.}{De acuerdo, podemos hablar aquí.}{}{}{}{lf1 1 }
+{3}{¿Qué está pasando aquí? ¿Quién sois vos?}{}{5}{}{95}{ }
+{12}{Bueno, esto puede resultaros extraño, pero estoy en Tarant para recuperar los cráneos de los gemelos siameses Ren'ar. Sus cráneos son la prueba de que... bueno, puedo poneros al corriente si me las traéis.}{Bueno, esto puede resultaros extraño, pero estoy en Tarant para recuperar los cráneos de los gemelos siameses Ren'ar. Sus cráneos son la prueba de que... bueno, puedo poneros al corriente si me las traéis.}{}{}{}{qu1154 1 }
+{13}{Ya las he encontrado. Aquí las tenéis. [Se las das.]}{}{5}{in5629}{22}{in5629, qu1154 4 }
+{14}{Ya las he encontrado, pero tengo que entregárselas a alguien.}{}{5}{ni 5629, qu1069 4}{30}{ }
+{15}{¿Dónde pueden encontrarse esos cráneos?}{}{5}{}{60}{ }
+{21}{Tengo que pensar más en ello. Buenos días.}{}{5}{}{0}{ }
+{22}{¡Ja! ¡No me lo puedo creer! ¡Siento haber dudado de vos!}{¡Ja! ¡No me lo puedo creer! ¡Siento haber dudado de vos!}{}{}{}{ }
+{23}{¿Vais a explicarme qué estabais haciendo aquí?}{}{5}{}{160}{ }
+{30}{¿Qué? ¿A quién se los habéis entregado?}{¿Qué? ¿A quién se los habéis entregado?}{}{}{}{ }
+{31}{Al Dr. Gershwin, el frenólogo.}{}{5}{}{40}{ }
+{40}{¿Un frenólogo? ¡Caray! ¡Si tiene un mínimo de competencia, será capaz de deciros que hay algo extraño en esos cráneos!}{¿Un frenólogo? ¡Caray! ¡Si tiene un mínimo de competencia, será capaz de deciros que hay algo extraño en esos cráneos!}{}{}{}{ }
+{41}{¿Extraño? ¿A que os referís con lo de extraño?}{}{5}{}{50}{ }
+{50}{Formaban pare de un extraño experimento de mestizaje cruzado. Pero ahora la cuestión no es ésa. ¡Necesito volver a tener esos cráneos! ¿Creéis que podréis conseguirlos para mí?}{Formaban pare de un extraño experimento de mestizaje cruzado. Pero ahora la cuestión no es ésa. ¡Necesito volver a tener esos cráneos! ¿Creéis que podréis conseguirlos para mí?}{}{}{}{ }
+{51}{Puedo intentarlo.}{}{5}{}{0}{qu1154 2, fl 59}
+{58}{Tengo que pensármelo con detenimiento. Buenos días.}{}{5}{}{0}{ }
+{59}{¡Bien! Os estaré esperando aquí...}{¡Bien Os estaré esperando aquí...}{}{}{}{ }
+{60}{Bueno, ahí es donde se complica el asunto. Los cráneos habían sido enterrados en un mausoleo del cementerio de Tarant, pero cuando fui a buscarlos, ya se los habían llevado.}{Bueno, ahí es donde se complica el asunto. Los cráneos habían sido enterrados en un mausoleo del cementerio de Tarant, pero cuando fui a buscarlos, ya se los habían llevado.}{}{}{}{ }
+{61}{Entonces, ¿dónde debería buscarlos?}{}{5}{}{70}{ }
+{70}{No lo sé. Creo que siguen en Tarant, en un almacén, en alguna parte, esperando a ser embarcados.}{No lo sé. Creo que siguen en Tarant, en un almacén, en alguna parte, esperando a ser embarcados.}{}{}{}{ }
+{71}{De acuerdo, lo haré. Regresaré con los cráneos.}{}{5}{}{0}{qu1154 2 }
+{79}{Tengo que pensármelo más detenidamente. Buenos días.}{}{5}{}{0}{ }
+{80}{¿Hay noticias?}{¿Hay noticias?}{}{}{}{ }
+{81}{He decidido ir a buscar los cráneos. ¿Dónde están?}{}{5}{qu1154 1, qb1069 2}{60}{qu1154 2 }
+{82}{Todavía no he encontrado los cráneos.}{}{5}{qu1154 2, ni5629, gf2604 0}{0}{fl 105}
+{84}{He traído los cráneos. [Se los entregas.]}{}{5}{qa1154 1, qb1154 3, in5629}{150}{in5629, qu1154 4 }
+{85}{He decidido llevar los cráneos a Tyron por vos. ¿Dónde está?}{}{5}{qu1155 1}{190}{in-5629, qu1155 2 }
+{86}{Tyron no está en Raíz Negra.}{}{5}{gf2605 0, lf2 0, qu1155 2, gf2603 1}{130}{lf2 1 }
+{87}{Todavía no he encontrado a Tyron.}{}{5}{gf2605 0, lf2 1}{0}{fl 119}
+{88}{No puedo recuperar los cráneos que posee el Dr. Gershwin.}{}{5}{gf2602 1, ni5629}{120}{ }
+{89}{Quiero saber en que me he involucrado con este asunto...}{}{5}{qu1154 0}{12}{ }
+{90}{Ya he encontrado los cráneos, pero se los he entregado a otra persona.}{}{5}{ni 5629, qu1069 4}{30}{ }
+{91}{No he encontrado los cráneos, pero he hablado con Tyron en...}{}{5}{ni5629, gf2605 1, lf2 1, qb1069 3}{210}{ }
+{94}{E:}{}{1}{}{0}{ }
+{95}{No puedo daros respuestas... todavía. Baste con decir que formo parte de algo que... bueno, hasta yo mismo no sé exactamente todo en lo que andaba metido. Es más seguro así, en caso de que me pillen... Pero sé algunas cosas, que os puedo contar a vos si me demostráis que sois merecedor de mi confianza. Parece que voy a necesitar vuestra ayuda, ahora que mi presencia aquí se ha visto comprometida.}{No puedo daros respuestas... todavía. Baste con decir que formo parte de algo que... bueno, hasta yo mismo no sé exactamente todo en lo que andaba metido. Es más seguro así, en caso de que me pillen... Pero sé algunas cosas, que os puedo contar a vos si me demostráis que sois merecedor de mi confianza. Parece que voy a necesitar vuestra ayuda, ahora que mi presencia aquí se ha visto comprometida.}{}{}{}{lf1 1 }
+{96}{¿Y cómo hacerlo?}{}{5}{}{12}{ }
+{104}{No me interesa involucrarme en todo esto. Buenos días.}{}{5}{}{0}{ }
+{105}{Bueno, seguid adelante... Es de suma importancia.}{Bueno, seguid adelante... Es de suma importancia.}{}{}{}{ }
+{119}{Por favor seguid buscándole. Es fundamental que reciba esos cráneos.}{Por favor seguid buscándole. Es fundamental que reciba esos cráneos.}{}{}{}{ }
+{120}{Debéis usar cualquier método que sea preciso para convencerle de que os los entregue. ¡No se debe permitir que nadie se interponga en esta investigación!}{Debéis usar cualquier método que sea preciso para convencerle de que os los entregue. ¡No se debe permitir que nadie se interponga en esta investigación!}{}{}{}{ }
+{121}{¿"Cualquier" método?}{}{5}{}{0}{fl 129}
+{128}{E:}{}{1}{}{0}{ }
+{129}{Eso es lo que he dicho, y eso es lo que he querido decir. CUALQUIER medio.}{Eso es lo que he dicho, y eso es lo que he querido decir. CUALQUIER medio.}{}{}{}{ }
+{130}{¿No está? ¿Habéis encontrado algo suyo?}{¿No está? ¿Habéis encontrado algo suyo?}{}{}{}{ }
+{131}{Una nota que decía "El cuervo está en peligro."}{}{5}{}{140}{ }
+{140}{Hummm. Me lo temía. Están más cerca de nosotros de lo que pensaba. Tan cerca, de hecho, que él ni siquiera dejó su nuevo paradero codificado en esta nota...}{Hummm. Me lo temía. Están más cerca de nosotros de lo que pensaba. Tan cerca, de hecho, que él ni siquiera dejó su nuevo paradero codificado en esta nota...}{}{}{}{ru2211 }
+{141}{¿Qué debería hacer ahora?}{}{5}{}{0}{fl 119}
+{150}{¡Excelente! Éste es el golpe de suerte que estábamos buscando.}{¡Excelente! Éste es el golpe de suerte que estábamos buscando.}{}{}{}{ }
+{151}{¿Y vais a decirme ahora lo qué está ocurriendo aquí?}{}{5}{}{160}{ }
+{160}{Yo puedo contaros lo que sé, y un hombre llamado  Arthur Tyron os completará el resto.}{Yo puedo contaros lo que sé, y un hombre llamado  Arthur Tyron os completará el resto.}{}{}{}{ }
+{161}{Continuad, por favor.}{}{5}{}{170}{ }
+{170}{Hace algunos años, se llevaron a cabo en secreto unos extraños experimentos de mestizaje que con el tiempo podrían afectar al equilibrio político de Tarant. Los gemelos Ren'ar fueron la primera descendencia viable de estos experimentos. ¡Sus cráneos son simplemente el primer eslabón de una larga cadena de pruebas que estamos reuniendo para desenmascararlos a todos!}{Hace algunos años, se llevaron a cabo en secreto unos extraños experimentos de mestizaje que con el tiempo podrían afectar al equilibrio político de Tarant. Los gemelos Ren'ar fueron la primera descendencia viable de estos experimentos. ¡Sus cráneos son simplemente el primer eslabón de una larga cadena de pruebas que estamos reuniendo para desenmascararlos a todos!}{}{}{}{ }
+{171}{¿Quién está detrás de todo esto? ¿Cuál era el propósito de esos experimentos?}{}{5}{}{180}{ }
+{180}{Os he contado todo lo que me atrevo a decir... Tyron os contará el resto. Necesito que le entreguéis los cráneos, si os parece bien. Sería demasiado peligroso que yo mismo le buscase...}{Os he contado todo lo que me atrevo a decir... Tyron os contará el resto. Necesito que le entreguéis los cráneos, si os parece bien. Sería demasiado peligroso que yo mismo le buscase...}{}{}{}{qu1155 1 }
+{181}{De acuerdo, lo haré.}{}{5}{gf2605 0}{190}{in-5629, qu1155 2 }
+{182}{Ya he hablado con él, está en...}{}{5}{gf2605 1}{200}{in-5629, qu1155 2 }
+{189}{No me interesa continuar por ese camino. Adiós.}{}{5}{}{0}{ }
+{190}{¡Perfecto! Lo último que sé es que se encontraba en Raíz Negra. Quizás aún podáis encontrarle allí.}{¡Perfecto! Lo último que sé es que se encontraba en Raíz Negra. Quizás aún podáis encontrarle allí.}{}{}{}{mm3 }
+{191}{De acuerdo. Seguiré mi camino.}{}{5}{}{0}{ }
+{200}{[Te interrumpe bruscamente.] No quiero saberlo... Es mejor así. Entregadle los cráneos enseguida... [Parece preocupado] Si vos conseguís encontrarle, ellos también podrían hacerlo.}{[Te interrumpe bruscamente.] No quiero saberlo... Es mejor así. Entregadle los cráneos enseguida... [Parece preocupado] Si vos conseguís encontrarle, ellos también podrían hacerlo.}{}{}{}{ }
+{201}{Entonces proseguiré mi camino.}{}{5}{}{0}{ }
+{210}{[Te interrumpe bruscamente.] No quiero saberlo... Es mejor así. Entregadle los cráneos enseguida... [Parece preocupado] Si vos conseguís encontrarle, ellos también podrían hacerlo.}{[Te interrumpe bruscamente.] No quiero saberlo... Es mejor así. Entregadle los cráneos enseguida... [Parece preocupado] Si vos conseguís encontrarle, ellos también podrían hacerlo.}{}{}{}{ }
+{211}{Entonces proseguiré mi camino.}{}{5}{}{0}{ }
+

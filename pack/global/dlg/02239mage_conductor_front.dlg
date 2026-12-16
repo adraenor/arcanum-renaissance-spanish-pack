@@ -1,0 +1,22 @@
+{1}{[Por megafonía] ¡Pasajeros a sus compartimentos por favor!   ¡Todos al tren por favor!  ¡Todos al tren!}{[Por megafonía] ¡Pasajeros a sus compartimentos por favor!   ¡Todos al tren por favor!  ¡Todos al tren!}{}{}{}{lf 10 0, lf 11 0, lf 12 0, lf 13 0 , lf 14 0}
+{2}{Hola.  ¿Sois el revisor?}{}{5}{me 0}{7}{}
+{3}{¿Podéis indicarme como llegar hasta mi tren?}{}{5}{me 1}{11}{}
+{4}{Eh, ¿tú ser hombre del chucuchu?}{}{-4}{me 0}{7}{}
+{5}{¿Dónde estar mi tren?}{}{-4}{me 1}{11}{}
+{6}{E:}{}{1}{}{0}{}
+{7}{Bueno, sí señor, yo soy un revisor, es verdad.  Pero en esta parte del tren llevamos a los pasajeros con poderes mágicos así que me llaman el Revisor del Furgón de Cola de Magos, es sólo para mantener las cosas bajo control. ¿Puedo ayudaros en algo?}{Bueno, sí señora, yo soy un revisor, es verdad.  Pero en esta parte del tren llevamos a los pasajeros con poderes mágicos así que me llaman el Revisor del Furgón de Cola de Magos, es sólo para mantener las cosas bajo control. ¿Puedo ayudaros en algo?}{}{}{}{}
+{8}{Me gustaría subir al tren.}{}{5}{}{11}{}
+{9}{Yo subir al chucuchu.}{}{-4}{}{11}{}
+{10}{}{}{}{}{}{}
+{11}{Claro, ¿qué tren estáis buscando?}{Claro, ¿qué tren estáis buscando?}{}{}{}{}
+{12}{El tren hacia Ashbury.}{}{5}{lf 5 0}{-14}{}
+{13}{El tren hacia Raíz Negra.}{}{5}{lf 6 0}{-17}{}
+{14}{El tren hacia Tarant.}{}{5}{lf 7 0}{-20}{}
+{15}{E:}{}{5}{}{0}{}
+{16}{Yo ir a Achburii.}{}{-4}{lf 5 0}{-14}{}
+{17}{Yo ir a Rainegra.}{}{-4}{lf 6 0}{-17}{}
+{18}{Yo ir a Taarant.}{}{-4}{lf 7 0}{-20}{}
+{19}{E:}{}{-4}{}{0}{}
+{20}{G:}{}{}{}{}{}
+{21}{E:}{}{1}{}{0}{}
+

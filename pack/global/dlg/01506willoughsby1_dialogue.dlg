@@ -1,0 +1,22 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{¿Podría preguntaros quién sois, señor?}{}{5}{re 41, me 0}{38}{}
+{3}{¿Perdonadme, buen gnomo?  ¿Esa es manera de tratar a los forasteros?}{}{5}{re -40, me 0}{17}{}
+{4}{Tengo en mente partirte la cabeza, gnomo.  Sugiero que te disculpes.}{}{5}{re -40}{29}{}
+{5}{¡Hola!  Yo no demasiado listo.  ¿Quién tú?}{}{-4}{me 0}{38}{}
+{17}{¡Humf!  Soy tan tolerante como cualquiera, pero no soy un maldito santo... ¡Tu sola presencia me repugna!  ¡Un hombre de mi posición no tiene por qué aguantar esto!  ¡Fuera...!}{¡Humf!  Soy tan tolerante como cualquiera, pero no soy un maldito santo... ¡Tu sola presencia me repugna!  ¡Un hombre de mi posición no tiene por qué aguantar esto!  ¡Fuera...!}{}{}{}{}
+{18}{Tenía la impresión de que los gnomos de Tarant eran benévolos...}{}{5}{}{22}{re +10}
+{19}{Ni el dinero ni el título te salvarán de una paliza...}{}{5}{}{29}{re -10}
+{22}{[Parece un tanto avergonzado.]  Perdonad que sea un deslenguado, por favor, señor.  Últimamente he tenido muchas cosas en la cabeza, pero eso no es excusa para los malos modales.  ¿Podríamos hablar un momento quizás?}{[Parece un tanto avergonzado.]  Perdonad que sea un deslenguado, por favor, señor.  Últimamente he tenido muchas cosas en la cabeza, pero eso no es excusa para los malos modales.  ¿Podríamos hablar un momento quizás?}{}{}{}{}
+{23}{Sí, eso me encantaría.  ¿Podría preguntaros quién sois, señor?}{}{5}{}{38}{}
+{29}{[El gnomo te mira, desdeñosamente.]  Señor, os recomiendo que sigáis vuestro camino.  Si persistís en molestarme, puedo verme obligado a llamar a mi sirviente para que os eche.  [Mira a su compañero medio-ogro.]}{[El gnomo te mira, desdeñosamente.]  Señor, os recomiendo que sigáis vuestro camino.  Si persistís en molestarme, puedo verme obligado a llamar a mi sirviente para que os eche.  [Mira a su compañero medio-ogro.]}{}{}{}{}
+{30}{No creo que eso sea necesario.  Aceptad mis disculpas, por favor...}{}{5}{}{22}{re +10}
+{31}{Os enterraré a los dos, escoria de gnomo...}{}{5}{}{}{co, fl 34}
+{33}{Lorham, encárgate de esta basura...}{Lorham, encárgate de esta basura...}{}{}{}{}
+{38}{Saludos.  Soy Edward Willoughsby, hombre de negocios y presidente del Ayuntamiento Industrial de Tarant.  ¿En qué podría ayudaros?}{Saludos.  Soy Edward Willoughsby, hombre de negocios y presidente del Ayuntamiento Industrial de Tarant.  ¿En qué podría ayudaros?}{}{}{}{}
+{39}{Es un placer, Sr. Willoughsby.  ¿Podría haceros unas preguntas...?}{}{5}{}{45}{}
+{40}{¡Hola Güiyoby!  ¡Preguntas!}{}{-4}{}{45}{}
+{45}{Me encantaría hablar con vos, joven.  Siempre ansío oír los pensamientos y opiniones de mis votantes.  Desgraciadamente, tengo un compromiso urgente precisamente ahora.  ¿Os pasaréis por mis oficinas en el Ayuntamiento en una hora o así, y podremos hablar más tiempo...?}{Me encantaría hablar con vos, jovencita.  Siempre ansío oír los pensamientos y opiniones de mis votantes.  Desgraciadamente, tengo un compromiso urgente precisamente ahora.  ¿Os pasaréis por mis oficinas en el Ayuntamiento en una hora o así, y podremos hablar más tiempo...?}{}{}{}{}
+{46}{Puede que lo haga.  Buenos días...}{}{5}{}{-5}{}
+{47}{Uh... Pueser yo venir ver tú.  ¡A-diós!}{}{-4}{}{-5}{}
+{50}{Lo siento, pero me tengo que ir, de verdad... reuníos conmigo en mis oficinas en el Ayuntamiento dentro de una hora o así...}{Lo siento, pero me tengo que ir, de verdad... reuníos conmigo en mis oficinas en el Ayuntamiento dentro de una hora o así...}{}{}{}{}
+

@@ -1,0 +1,259 @@
+{1}{G:}{G:}{}{1}{}{}
+{2}{Hola, señor. ¿Podría preguntaros vuestro nombre?}{}{5}{lf1 0, re 41}{27}{lf1 1}
+{3}{Saludos, Geoffrey. ¿Podríais concederme un momento?}{}{5}{lf1 1, re 41}{85}{}
+{4}{¡Señor!  ¿Por qué me habláis de ese modo?}{}{5}{lf1 0, re -40}{11}{lf1 1}
+{5}{¿Geoffrey? ¿Qué ocurre para que estés de tan mal humor?}{}{5}{lf1 1, re -40}{11}{}
+{7}{¡Hula!  Uh... ¿Quién tú?}{}{-4}{lf1 0}{27}{lf1 1}
+{8}{¡Hula Jeffey! ¿Tú hablar con yo...?}{}{-4}{lf1 1}{}{fl 21}
+{9}{E:}{}{1}{}{0}{}
+{11}{Estáis afectando mis sentidos de forma muy desagradable, señor. No recuerdo haber visto nunca nada parecido. Repulsivo, cuando menos...}{Estáis afectando mis sentidos de forma muy desagradable, señora. No recuerdo haber visto nunca nada parecido. Repulsiva, cuando menos...}{}{2}{}{}
+{12}{Esperaba un poco más de imparcialidad de alguien de vuestra talla...}{}{5}{}{23}{re +10}
+{13}{Tu semblante tendrá una calidad similar cuando termine contigo...}{}{5}{}{16}{re -5}
+{14}{E:}{}{5}{}{0}{}
+{16}{[Él sonríe, lentamente.]  ¿Quieres poner a prueba mi poder, desconocido? No te lo recomiendo...}{[Él sonríe, lentamente.]  ¿Quieres poner a prueba mi poder, desconocida? No te lo recomiendo...}{}{3}{}{}
+{17}{Quizás podamos llegar a un entendimiento...}{}{5}{}{23}{re +10}
+{18}{Ya he puesto a prueba tu cobardía, y has aprobado con creces...}{}{5}{}{}{co, fl 21}
+{19}{E:}{}{5}{}{0}{}
+{21}{Vaya desperdicio... de mi tiempo. Adiós...}{Vaya desperdicio... de mi tiempo. Adiós...}{}{4}{}{}
+{23}{[El hombre te lanza una mirada altiva, luego se ríe, débilmente.]  Sí, preferiría no arrugarme la ropa por cuestiones tan triviales. Supongo que puedo pasar por alto vuestros defectos, por esta vez.}{[El hombre te lanza una mirada altiva, luego se ríe, débilmente.]  Sí, preferiría no arrugarme la ropa por cuestiones tan triviales. Supongo que puedo pasar por alto vuestros defectos, por esta vez.}{}{5}{}{}
+{24}{Y yo haré lo mismo. ¿Puedo preguntaros quién sois?}{}{5}{me 0}{27}{re +5}
+{25}{Sí, ya sé, Geoffrey.  ¿Tenéis un momento...?}{}{5}{me 1}{}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{Me llamo Geoffrey Tarrelond-Ashe. ¿Y quién, si puedo preguntar, sois vos?}{Me llamo Geoffrey Tarrelond-Ashe. ¿Y quién, si puedo preguntar, sois vos?}{}{6}{}{lf1 1}
+{28}{Yo soy @PCNAME@.  ¿Qué estáis haciendo por aquí?}{}{5}{pa -6591}{35}{}
+{29}{Yo soy @PCNAME@.  ¿Qué estáis haciendo por aquí?}{}{5}{pa 6591}{-36}{}
+{30}{E:}{}{5}{}{0}{}
+{31}{¡Yo @PCNAME@! ¿Qué hacer tú aquí?}{}{-4}{pa -6591}{35}{}
+{32}{¡Yo @PCNAME@! ¿Qué hacer tú aquí?}{}{-4}{pa 6591}{-36}{}
+{33}{E:}{}{-4}{}{0}{}
+{35}{Ocuparme de mis propios asuntos, eso es lo que hago.  [Pone los ojos en blanco ante ti.]  De verdad que... los modales de estos campesinos...}{Ocuparme de mis propios asuntos, eso es lo que hago.  [Pone los ojos en blanco ante ti.]  De verdad que... los modales de estos campesinos...}{}{7}{}{}
+{36}{¿Perdón?  No sé si os he escuchado bien...}{}{5}{}{40}{re -5}
+{37}{Qué gracioso. Si casi parece que tengáis sentido del humor...}{}{5}{}{46}{re +5}
+{38}{Yo no gustar palabras bobas de tú. Creer que yo ahora matar tú...}{}{-4}{}{}{co, fl 21}
+{39}{E:}{}{-4}{}{0}{}
+{40}{[Se vuelve directamente hacia ti.]  Creo que me habéis escuchado perfectamente, buen hombre.  Ahora, a menos que tengáis intención de dejar de molestar, os sugiero que os vayáis.  En serio, no tengo tiempo para vuestras insignificantes tonterías...}{[Se vuelve directamente hacia ti.]  Creo que me habéis escuchado perfectamente, señora.  Ahora, a menos que tengáis intención de dejar de molestar, os sugiero que os vayáis.  En serio, no tengo tiempo para vuestras insignificantes tonterías...}{}{8}{}{}
+{41}{¿Es eso una forma elocuente de decir que no tenéis nada que hacer aquí...?}{}{5}{}{46}{re +5}
+{42}{Creo que ya me he hartado de tu actitud, estúpido. Ahora lo vas a pagar.}{}{5}{}{}{co, fl 21}
+{46}{[Se ríe a carcajadas.] Quizás no seáis tan ignorante y manso como parecéis, desconocido.  Al menos tenéis bastante cerebro como para engendrar una respuesta ocurrente.  Bien hecho... no os han educado como a un salvaje, como yo esperaba.}{[Se ríe a carcajadas.] Quizás no seáis tan ignorante y manso como parecéis, desconocida.  Al menos tenéis bastante cerebro como para engendrar una respuesta ocurrente.  Bien hecho... no os han educado como a una salvaje, como yo esperaba.}{}{9}{}{}
+{47}{¿Y cuál ha sido VUESTRA educación, Geoffrey...?}{}{5}{}{50}{}
+{48}{E:}{}{5}{}{0}{}
+{50}{¿La mía?  Oh, la normal... Me crié en Caladon, me diplomé en Tarant, veraneé por la costa de Cattan...  Soy de los Falsburg Tarrelond-Ashe, si eso os dice algo. Pasé algunos años en Tulla, entre los viejos magos... un puñado de malditos vejestorios aburridos...}{¿La mía?  Oh, la normal... Me crié en Caladon, me diplomé en Tarant, veraneé por la costa de Cattan...  Soy de los Falsburg Tarrelond-Ashe, si eso os dice algo. Pasé algunos años en Tulla, entre los viejos magos... un puñado de malditos vejestorios aburridos...}{}{10}{}{}
+{51}{Ya veo. ¿En qué escuela de magia estudiasteis?}{}{5}{}{53}{}
+{53}{Oh... Me interesé por las artes nigrománticas, principalmente en su lado más oscuro... un poco de esto y de aquello.  Tengo un trabajo esperándome en Tarant en uno de los consorcios de magos más recientes, si alguna vez decido volver por allí...}{Oh... Me interesé por las artes nigrománticas, principalmente en su lado más oscuro... un poco de esto y de aquello.  Tengo un trabajo esperándome en Tarant en uno de los consorcios de magos más recientes, si alguna vez decido volver por allí...}{}{11}{}{lf4 1}
+{54}{Interesante.  Entonces, ¿qué estáis haciendo AQUÍ, exactamente?}{}{5}{}{57}{}
+{55}{E:}{}{5}{}{0}{}
+{57}{¿No os habéis enterado?  Ashbury tiene un problema con su cementerio. Parece que tienen a los malditos zombis brotando de la tierra cada noche, y nadie sabe porqué. Coincidió que yo pasaba por aquí de vuelta a Caladon, y pensé que podría investigar el asunto...}{¿No os habéis enterado?  Ashbury tiene un problema con su cementerio. Parece que tienen a los malditos zombis brotando de la tierra cada noche, y nadie sabe porqué. Coincidió que yo pasaba por aquí de vuelta a Caladon, y pensé que podría investigar el asunto...}{}{12}{}{lf2 1}
+{58}{¿Y cuál creéis que es el problema...?}{}{5}{}{60}{}
+{60}{[Se inclina hacia ti.]  Bueno, entre nosotros, hay un tipo bastante famoso enterrado aquí, en el cementerio de Ashbury.  Un individuo conocido como Malachi Rench, que fue un importante nigromante en su época... Escribió unos cuantos textos controvertidos, ese tipo de cosas...}{[Se inclina hacia ti.]  Bueno, entre nosotros, hay un tipo bastante famoso enterrado aquí, en el cementerio de Ashbury.  Un individuo conocido como Malachi Rench, que fue un importante nigromante en su época... Escribió unos cuantos textos controvertidos, ese tipo de cosas...}{}{13}{}{}
+{61}{¿Pero, si está muerto...?}{}{5}{}{63}{}
+{63}{Sí, sí... a eso quiero llegar.  Creo que al pájaro este le enterraron con algo... algo poderoso y, fuera lo que fuera, eso finalmente salió, ¡y ahora todos los Jaimes y Pedritos muertos del pueblo están volviendo a casa para cenar! ¡Ja!  Una historia bastante buena, si os van estas cosas...}{Sí, sí... a eso quiero llegar.  Creo que al pájaro este le enterraron con algo... algo poderoso y, fuera lo que fuera, eso finalmente salió, ¡y ahora todos los Jaimes y Pedritos muertos del pueblo están volviendo a casa para cenar! ¡Ja!  Una historia bastante buena, si os van estas cosas...}{}{14}{}{}
+{64}{¿Y entonces?}{}{5}{}{68}{}
+{68}{¿Y entonces...?  ¡Y entonces yo quiero lo que demonios sea que está ahí abajo! Y planeo encontrarlo, tan pronto como consiga descubrir la forma de deshacerme de esos puñeteros zombis...}{¿Y entonces...?  ¡Y entonces yo quiero lo que demonios sea que está ahí abajo! Y planeo encontrarlo, tan pronto como consiga descubrir la forma de deshacerme de esos puñeteros zombis...}{}{15}{}{}
+{69}{Hmmm.  ¿Quizás yo pueda seros de ayuda?}{}{5}{}{74}{}
+{70}{Sí... menudo lío.  Que tengáis buena suerte, y buenos días...}{}{5}{}{0}{}
+{71}{Siento decíroslo, pero lo tengo justo aquí, amigo.  Es una gema...}{}{5}{in 5637}{123}{}
+{74}{Sí... [Te mira de arriba a abajo.]  Sí, podríais ser útil, después de todo.  Estaría dispuesto a pagaros 500 piezas de oro por descubrir lo que está levantando a esos zombis de sus tumbas...}{Sí... [Te mira de arriba a abajo.]  Sí, podríais ser útil, después de todo.  Estaría dispuesto a pagaros 500 piezas de oro por descubrir lo que está levantando a esos zombis de sus tumbas...}{}{16}{}{qu1075 1}
+{75}{Hecho. Volveré cuando lo haya encontrado...}{}{5}{}{0}{qu1075 2}
+{76}{Hmmm. ¿Tal vez podríamos trabajar juntos en esto?}{}{5}{}{78}{jo 0 81}
+{77}{Quizás. Que tengáis un buen día...}{}{5}{}{0}{}
+{78}{¿Alguna cosa más?}{¿Alguna cosa más?}{}{17}{}{}
+{79}{Sigo aceptando vuestra propuesta.  Volveré cuando haya encontrado el objeto...}{}{5}{}{0}{qu1075 2}
+{80}{Consideraré vuestra propuesta. De momento, buenos días...}{}{5}{}{0}{}
+{81}{Espléndido. Pongámonos a trabajar, entonces..}{Espléndido. Pongámonos a trabajar, entonces..}{}{18}{}{qu1075 2, lf5 0}
+{82}{E:}{}{1}{}{0}{}
+{85}{¿Sí? ¿Qué sucede?}{¿Sí? ¿Qué sucede?}{}{19}{}{}
+{86}{Háblame de tu educación, Geoffrey...}{}{5}{lf4 0}{50}{}
+{87}{¿Por qué estás aquí junto al cementerio?}{}{5}{lf4 1, qu1075 0}{57}{}
+{88}{¿Quieres que te eche una mano para resolver el problema de este sitio?}{}{5}{qu1075 1, lf2 1, ni 5637}{74}{}
+{89}{He descubierto lo que estaba bajo el cementerio, Geoffrey...}{}{5}{lf2 1, in 5637}{123}{}
+{90}{E:}{}{5}{}{0}{}
+{93}{¡Espléndido!  Parece que he elegido un compañero competente, después de todo.  Ahora, si me pasas la gema, te daré tu dinero...}{¡Espléndido!  Parece que he elegido una compañera competente, después de todo.  Ahora, si me pasas la gema, te daré tu dinero...}{}{20}{}{}
+{94}{Por supuesto... aquí tienes...}{}{5}{}{99}{in 5637, $$500, qu1075 4, gf2142 1}
+{95}{Espera... déjame echarle un vistazo antes...}{}{5}{}{109}{re -5}
+{96}{Hmmm.  Creo que me la quedaré...}{}{5}{}{109}{re -5}
+{99}{[Te entrega el dinero, girando la gema entre sus manos.]  Un millón de gracias.  Esto me será útil, estoy seguro.  Oye, ¿quizás deberíamos continuar juntos?  Eres bastante llevadero, una vez que se te conoce.}{[Te entrega el dinero, girando la gema entre sus manos.]  Un millón de gracias.  Esto me será útil, estoy seguro.  Oye, ¿quizás deberíamos continuar juntos?  Eres bastante llevadera, una vez que se te conoce.}{}{21}{}{}
+{100}{Claro, Geoffrey. Supongo que podré soportarte un rato más...}{}{5}{pa -6591}{}{fl 107}
+{102}{Claro, Geoffrey. Supongo que podré soportarte un rato más...}{}{5}{pa 6591}{-18}{}
+{103}{Lo siento, Geoffrey. No tengo interés en continuar esta relación...}{}{5}{}{}{lf31 1, lv, fl 105}
+{105}{¡Hmmpf! La verdad, quizás no teníais tan buenos modales como creía.  Que tengáis un buen día, señor...}{¡Hmmpf! La verdad, quizás no teníais tan buenos modales como creía.  Que tengáis un buen día, señora...}{}{22}{}{}
+{107}{¡Fabuloso!  ¡Será una aventura de verdad!  Y me vendrá bien "pasar apuros" por un tiempo.  ¡Adelante!}{¡Fabuloso!  ¡Será una aventura de verdad!  Y me vendrá bien "pasar apuros" por un tiempo.  ¡Adelante!}{}{23}{}{}
+{109}{[Se acerca a ti, con enfado en su mirada.]  Lo siento, amigo.  Eso no era parte del trato.  Ahora entrégame la gema, y no tendremos que ponernos incivilizados...}{[Se acerca a ti, con enfado en su mirada.]  Lo siento, buena mujer.  Eso no era parte del trato.  Ahora entrégame la gema, y no tendremos que ponernos incivilizados...}{}{24}{}{}
+{110}{Sí, sí que teníamos un acuerdo.}{}{5}{}{99}{in 5637, $$500, qu1075 4, gf2142 1}
+{111}{Escucha, Geoffrey... Sólo quiero echar un vistazo a esa maldita cosa...}{}{5}{}{114}{re -5}
+{112}{Lo siento, parece que he cambiado de opinión.}{}{5}{}{114}{re -5}
+{114}{[Un ligero fulgor empieza a formarse en torno a él.  Sus manos empiezan a temblar.]  Es la última vez que lo pido educadamente.  ¿Qué va a ser?}{[Un ligero fulgor empieza a formarse en torno a él.  Sus manos empiezan a temblar.]  Última vez que lo pido educadamente.  ¿Qué va a ser?}{}{25}{}{}
+{115}{Vale. Toma la puñetera cosa...}{}{5}{}{99}{in 5637, $$500, qu1075 4, gf2142 1}
+{116}{Me la quedo, y se acabó...}{}{5}{}{}{lv, co, fl 118}
+{118}{Tendré esa gema... de un modo u otro.  Adiós, amigo...}{Tendré esa gema... de un modo u otro.  Adiós, amiga...}{}{26}{}{}
+{120}{Supongo que esto es un adiós, entonces.  No puedo decir que me duela mucho verte marchar...}{Supongo que esto es un adiós, entonces.  No puedo decir que me duela mucho verte marchar...}{}{27}{}{}
+{121}{E:}{}{5}{}{0}{}
+{123}{¿En serio? [Parece un poco ansioso al oír esto.] Estoy MUY interesado en conseguir ese objeto. Te pagaré 500 piezas de oro por él ahora mismo.}{¿En serio? [Parece un poco ansioso al oír esto.] Estoy MUY interesado en conseguir ese objeto. Te pagaré 500 piezas de oro por él ahora mismo.}{}{28}{}{}
+{124}{Mmmm.  Suena bien. Aquí tienes...}{}{5}{}{}{qu1075 4, in 5637, $$500, lf3 1, fl 127}
+{125}{Creo que no, Geoffrey...}{}{5}{}{129}{}
+{127}{Muchísimas gracias.  Que tengas buen día...}{Muchísimas gracias.  Que tengas buen día...}{}{29}{}{}
+{129}{A lo mejor tengo que decirlo un poco más claro. Tú VAS a darme esa gema, y yo VOY a pagarte la generosa suma de 500 piezas de oro.  Ahora, entrégamela...}{A lo mejor tengo que decirlo un poco más claro. Tú VAS a darme esa gema, y yo VOY a pagarte la generosa suma de 500 piezas de oro.  Ahora, entrégamela...}{}{30}{}{}
+{130}{Por supuesto. Aquí tienes...}{}{5}{}{}{qu1075 4, in 5637, $$500, lf3 1, fl 127}
+{131}{Me temo que no me gusta tu tono de voz, Geoffrey...}{}{5}{}{133}{}
+{133}{[Un ligero fulgor empieza a formarse en torno a él.  Sus manos empiezan a temblar.] Es la última vez que lo pido educadamente.  ¿Qué va a ser?}{[Un ligero fulgor empieza a formarse en torno a él.  Sus manos empiezan a temblar.] Es la última vez que lo pido educadamente.  ¿Qué va a ser?}{}{31}{}{}
+{134}{Vale. Toma la maldita cosa...}{}{5}{}{}{qu1075 4, in 5637, $$500, lf3 1, fl 127}
+{135}{Me la quedo, y se acabó...}{}{5}{}{}{co, fl 118}
+{137}{No eres un mal tipo.  Encantado de hacer negocios contigo...}{No eres mala gente.  Encantado de hacer negocios contigo...}{}{32}{}{}
+{139}{Que digo yo... Parece que vamos por el camino equivocado. ¿Decías en serio lo de averiguar que está pasando aquí en el cementerio, o no?}{Que digo yo... Parece que vamos por el camino equivocado. ¿Decías en serio lo de averiguar que está pasando aquí en el cementerio, o no?}{}{33}{}{}
+{140}{Por supuesto, Geoffrey... regresemos...}{}{5}{}{0}{}
+{141}{No del todo.  Quizás deberíamos dejarlo para más tarde...}{}{5}{}{}{lf5 1, lv, fl 143}
+{143}{Ya veo. Bueno, estaré esperándote en la entrada cuando estés preparado...}{Ya veo. Bueno, estaré esperándote en la entrada cuando estés preparada...}{}{34}{}{}
+{145}{Ya veo que no te tomas para nada en serio lo de resolver el misterio del cementerio.  Cuando lo hagas, reúnete conmigo a la entrada...}{Ya veo que no te tomas para nada en serio lo de resolver el misterio del cementerio.  Cuando lo hagas, reúnete conmigo a la entrada...}{}{35}{}{}
+{147}{¿Estás preparado para encontrar lo que sea que está creando estos zombis?}{¿Estás preparada para encontrar lo que sea que está creando estos zombis?}{}{36}{}{}
+{148}{Sí... vamos...}{}{5}{ni 5637}{78}{jo 0 81}
+{149}{Quizás más tarde... buenos días.}{}{5}{ni 5637}{0}{}
+{150}{Ya lo he hecho.  Era esta gema...}{}{5}{in 5637}{123}{}
+{152}{¿Con qué me vas a molestar ahora?}{¿Con qué me vas a molestar ahora?}{}{37}{}{}
+{153}{B:}{}{5}{wa 0}{}{}
+{154}{K:}{}{5}{wa 0}{162}{}
+{155}{Me gustaría que hicieras algo por mí, Geoffrey...}{}{5}{wa 0}{271}{}
+{156}{Puedes dejar de esperar ya, Geoffrey...}{}{5}{ni 5637, gf2142 0, wa 1}{303}{uw 0 284}
+{157}{Puedes dejar de esperar ya, Geoffrey...}{}{5}{in 5637, gf2142 0, wa 1}{93}{}
+{158}{Puedes dejar de esperar ya, Geoffrey...}{}{5}{pa -6591, gf2142 1, wa 1}{303}{uw 0 284}
+{159}{Puedes dejar de esperar ya, Geoffrey...}{}{5}{pa 6591, gf2142 1, wa 1}{-18}{}
+{160}{E:}{}{5}{}{0}{}
+{161}{Duh...}{}{-4}{}{}{fl 530}
+{162}{Sí, supongo que podría responder a unas cuantas preguntas triviales...}{Sí, supongo que podría responder a unas cuantas preguntas triviales...}{}{38}{}{}
+{163}{Quisiera saber algunas cosas sobre ti, Geoffrey...}{}{1}{}{}{ce}
+{168}{Geoffrey, ¿sabes dónde está la Isla de la Desesperación?}{}{1}{ss 5, ss -5}{494}{}
+{171}{Geoffrey, ¿tienes idea de cómo podemos llegar a Qintarra?}{}{1}{ss 8, ss -8}{498}{}
+{176}{¿Qué sabes de Víctor Misk?}{}{1}{ss 13, ss -13}{502}{}
+{177}{¿Qué puedes contarme sobre los Elfos Oscuros, Geoffrey?}{}{1}{ss 14, ss -14}{506}{}
+{178}{¿Sabes algo sobre este tal Arronax?}{}{1}{ss 15, ss -15}{506}{}
+{179}{¿Sabes algo de Nasrudin, Geoffrey?}{}{1}{ss 16, ss -16}{510}{}
+{181}{¿Qué puedes decirme de las ruinas de Vendigroth, Geoffrey?}{}{1}{ss 18, ss -18}{514}{}
+{182}{¿Qué sabes del Anillo de Brodgar?}{}{1}{ss 19, ss -19}{518}{}
+{186}{Geoffrey, ¿qué sabes sobre Kerghan?}{}{1}{ss 22, ss -22}{522}{}
+{187}{¡Geoffrey!  ¿Qué vamos a hacer ahora?}{}{1}{ss 24, ss -24}{526}{}
+{188}{¿Qué sabes de este lugar?}{}{1}{ia 1}{317}{}
+{189}{¿Qué sabes de este lugar?}{}{1}{ia 21}{321}{}
+{191}{¿Qué sabes de este lugar?}{}{1}{ia 4}{325}{}
+{192}{¿Qué sabes de este lugar?}{}{1}{ia 5}{329}{}
+{195}{¿Qué sabes de este lugar?}{}{1}{ia 8}{333}{}
+{197}{¿Qué sabes de este lugar?}{}{1}{ia 10}{337}{}
+{198}{¿Qué sabes de este lugar?}{}{1}{ia 11}{341}{}
+{200}{¿Qué sabes de este lugar?}{}{1}{ia 16}{345}{}
+{201}{¿Qué sabes de este lugar?}{}{1}{ia 19}{349}{}
+{204}{¿Qué sabes de este lugar?}{}{1}{ia 23}{357}{}
+{205}{Geoffrey, pareces molesto conmigo. ¿Hay algo que pueda hacer por ti?}{}{1}{re -20}{250}{}
+{206}{E:}{}{1}{}{0}{}
+{250}{¡Oh!  ¡Menos mal que por fin te das cuenta!  Qué cortés por tu parte el pensar en alguien más además de en tu puñetera persona. No sé si podré pasar esto por alto, pero, bueno, si me encontraras una botella de Brandy Chateau de Be'ron, quizás estaría dispuesto a perdonar tu falta de atención.}{¡Oh!  ¡Menos mal que por fin te das cuenta!  Qué cortés por tu parte el pensar en alguien más además de en tu puñetera persona. No sé si podré pasar esto por alto, pero, bueno, si me encontraras una botella de Brandy Chateau de Be'ron, quizás estaría dispuesto a perdonar tu falta de atención.}{}{69}{}{}
+{251}{Geoffrey, ¿estás seguro de lo que estás diciendo?}{}{1}{ch 20}{257}{re +20}
+{252}{¡Justo el que yo hubiera elegido!  ¡Y resulta que tengo un poco aquí mismo!}{}{1}{in 3613, ch -19}{-52}{re +20}
+{253}{Lo tendré en consideración, Geoffrey...}{}{1}{ni 3613, ch -19}{264}{}
+{254}{No te mereces un brandy tan bueno, Geoffrey.  Sigamos...}{}{1}{}{}{re -5, fl 266}
+{257}{[Geoffrey te mira hoscamente, pero finalmente acaba por sonreír.]  Oh, eres tan inexplicablemente encantador, ¿eh?  Supongo que podemos olvidarnos de ello.  Por ahora, en todo caso...}{[Geoffrey te mira hoscamente, pero finalmente acaba por sonreír.]  Oh, eres tan inexplicablemente encantadora, ¿eh?  Supongo que podemos olvidarnos de ello.  Por ahora, en todo caso...}{}{70}{}{}
+{258}{Sí, sí, lo sé.  Sigamos, Geoffrey...}{}{1}{}{0}{}
+{260}{[Él toma el brandy, lo huele, luego echa un trago.]  ¡Ah!  ¡Exquisito, amigo mío!  ¡He de decir que me cuesta recordar por qué estaba tan enfadado contigo!}{[Él toma el brandy, lo huele, luego echa un trago.]  ¡Ah!  ¡Exquisito, amiga mía!  ¡He de decir que me cuesta recordar por qué estaba tan enfadado contigo!}{}{71}{}{}
+{261}{¿Entonces me acompañarás de nuevo, Geoffrey?}{}{1}{pa -6591, gf2142 1, pa -6577}{303}{jo 0 306}
+{262}{¿Entonces me acompañarás de nuevo, Geoffrey?}{}{1}{pa 6591, gf2142 1, pa -6577}{-18}{}
+{263}{Me alegro mucho, Geoffrey.}{}{1}{}{0}{}
+{264}{Bien, yo no tardaría demasiado, amigo.  La paciencia de un hombre es limitada, ya sabes...}{Bien, yo no tardaría demasiado, amiga.  La paciencia de un hombre es limitada, ya sabes...}{}{72}{}{}
+{265}{Lo entiendo, Geoffrey.  Continuemos...}{}{1}{}{0}{}
+{266}{¡Vaya, no te digo!  ¡No merezco semejante trato de gente como tú!  ¡Ya veremos a qué lleva todo esto!}{¡Vaya, no te digo!  ¡No merezco semejante trato de gente como tú!  ¡Ya veremos a qué lleva todo esto!}{}{73}{}{}
+{271}{Mientras no sea demasiado engorroso...}{Mientras no sea demasiado engorroso...}{}{39}{}{}
+{272}{Aléjate, Geoffrey.}{}{5}{}{0}{so}
+{273}{Ponte un poco más cerca, Geoffrey.}{}{5}{}{0}{sc}
+{274}{Espera aquí un rato...}{}{5}{wa 0}{287}{wa}
+{275}{Ya puedes dejar de esperar, Geoffrey...}{}{5}{ni 5637, gf2142 0, wa 1}{303}{uw 0 284}
+{276}{Ya puedes dejar de esperar, Geoffrey...}{}{5}{in 5637, gf2142 0, wa 1}{93}{}
+{277}{Ya puedes dejar de esperar, Geoffrey...}{}{5}{pa -6591, gf2142 1, wa 1}{303}{uw 0 284}
+{278}{Ya puedes dejar de esperar, Geoffrey...}{}{5}{pa 6591, gf2142 1, wa 1}{-18}{}
+{279}{Creo que será mejor que dejes el grupo.}{}{5}{}{290}{lv}
+{280}{[Volver]}{}{1}{}{152}{}
+{284}{Te has tomado tu puñetero tiempo...  Pongámonos en marcha, entonces...}{Te has tomado tu puñetero tiempo...  Pongámonos en marcha, entonces...}{}{40}{}{}
+{285}{E:}{}{1}{}{0}{}
+{287}{Sí, supongo que podría esperar un momento.  ¡Pero date prisa!  No me quedaré aquí de pie esperando para siempre...}{Sí, supongo que podría esperar un momento.  ¡Pero date prisa!  No me quedaré aquí de pie esperando para siempre...}{}{41}{}{}
+{288}{E:}{}{1}{}{0}{}
+{290}{Bien, de acuerdo.  No tengo ningún problema en encontrar otros compañeros de viaje.  De hecho, probablemente tendrán mejores modales, además de un poco más de sesos bajo su sombrero.  Que tengas buen día...}{Bien, de acuerdo.  No tengo ningún problema en encontrar otros compañeros de viaje.  De hecho, probablemente tendrán mejores modales, además de un poco más de sesos bajo su sombrero.  Que tengas buen día...}{}{42}{}{lf31 1}
+{291}{E:}{}{1}{}{0}{}
+{292}{Oh... Eres tú. No puedo decir que me sorprenda tu regreso. Quizás hayas contraído un poco de civismo... ¿Es eso? ¿Qué es lo que quieres?}{Oh... Eres tú. No puedo decir que me sorprenda tu regreso. Quizás hayas contraído un poco de civismo... ¿Es eso? ¿Qué es lo que quieres?}{}{43}{}{}
+{293}{¿Me preguntaba si podrías unirte de nuevo a mí, Geoffrey?}{}{5}{ni 5637, gf2142 0}{303}{jo 0 306}
+{294}{¿Me preguntaba si te unirías de nuevo a mí, Geoffrey?}{}{5}{in 5637, gf2142 0}{93}{}
+{295}{¿Me preguntaba si te unirías de nuevo a mí, Geoffrey?}{}{5}{pa -6591, gf2142 1}{303}{jo 0 306}
+{296}{¿Me preguntaba si te unirías de nuevo a mí, Geoffrey?}{}{5}{pa 6591, gf2142 1}{-18}{}
+{297}{Geoffrey, pareces molesto conmigo.  ¿Hay algo que pueda hacer por ti?}{}{5}{re -20}{250}{}
+{298}{Duh...}{}{-4}{}{}{fl 530}
+{299}{¡Oh, vete a hacer puñetas Smythe!  ¡Siempre has sido un maldito carca!  Es obvio que aquí nuestro amigo tiene mejor gusto como para elegirme a mí en vez de a un viejo bobo como tú.  ¿Tengo razón, o no?  ¿AMIGO?}{¡Oh, vete a hacer puñetas Smythe!  ¡Siempre has sido un maldito carca!  Es obvio que aquí nuestra amiga tiene mejor gusto como para elegirme a mí en vez de a un viejo bobo como tú.  ¿Tengo razón, o no?  ¿AMIGA?}{}{44}{}{}
+{300}{Seguro que Perriman se dará cuenta de que esa actitud suya es infantil...}{}{1}{ch 20}{-24}{}
+{301}{Lo siento, Geoffrey.  Me temo que me voy a poner del lado de Perriman...}{}{1}{}{290}{lv}
+{302}{Por supuesto, Geoffrey. Deja que me deshaga de Perriman...}{}{1}{}{0}{}
+{303}{¿Alguna cosa más?}{¿Alguna cosa más?}{}{45}{}{}
+{304}{E:}{}{1}{}{0}{}
+{305}{}{}{}{}{}{}
+{306}{Bueno, supongo que podré soportar tu compañía un rato más.  Tampoco puedo decir que uno se aburra mucho contigo.  ¡De acuerdo, entonces!  En marcha...}{Bueno, supongo que podré soportar tu compañía un rato más.  Tampoco puedo decir que uno se aburra mucho contigo.  ¡De acuerdo, entonces!  En marcha...}{}{46}{}{lf31 0}
+{307}{E:}{}{1}{}{0}{}
+{308}{¡Bien!  ¡Veo que finalmente has decidido volver!  ¡No te preocupes por haber dejado al viejo Geoffrey esperando!  ¡Oh no!}{¡Bien!  ¡Veo que finalmente has decidido volver!  ¡No te preocupes por haber dejado al viejo Geoffrey esperando!  ¡Oh no!}{}{47}{}{}
+{309}{¿Te gustaría volver a unirte a mí, Geoffrey?}{}{5}{ni 5637, gf2142 0}{303}{jo 0 315}
+{310}{¿Te gustaría volver a unirte a mí, Geoffrey?}{}{5}{in 5637, gf2142 0}{93}{}
+{311}{¿Te gustaría volver a unirte a mí, Geoffrey?}{}{5}{pa -6591, gf2142 1}{303}{jo 0 315}
+{312}{¿Te gustaría volver a unirte a mí, Geoffrey?}{}{5}{pa 6591, gf2142 1}{-18}{}
+{313}{Geoffrey, pareces molesto conmigo.  ¿Hay algo que pueda hacer por ti?}{}{5}{re -20}{250}{}
+{314}{Duh...}{}{-4}{}{}{fl 530}
+{315}{Bien... Supongo que podré dejar pasar por alto la ofensa, por esta vez.  No puedo esperar demasiado de alguien como tú  ¿Verdad que no?  ¿Nos vamos...?}{Bien... Supongo que podré dejar pasar por alto la ofensa, por esta vez.  No puedo esperar demasiado de alguien como tú  ¿Verdad que no?  ¿Nos vamos...?}{}{48}{}{}
+{316}{E:}{}{1}{}{0}{}
+{317}{No lo sé... pero es puñeteramente pequeño y huele como un corral.  ¿Qué es eso, excrementos de vaca?  MADRE mía.}{No lo sé, pero es puñeteramente pequeño y huele como un corral.  ¿Qué es eso, excrementos de vaca?  MADRE mía.}{}{49}{}{}
+{318}{K:}{}{1}{}{152}{}
+{319}{E:}{}{1}{}{0}{}
+{320}{}{}{}{}{}{}
+{321}{¿Que qué sé de este lugar?  ¡Esto es Tarant!  Qué NO sé de él.  Lleno de rudos tecnólogos y trabajadores incultos.  Toda la puñetera ciudad GRITA "nuevos ricos".  Nos será difícil encontrar una taza de té decente en este lugar.  Eso sin mencionar que no son muy amigos de la gente que emplea magia, como yo.}{¿Que qué sé de este lugar?  ¡Esto es Tarant!  Qué NO sé de él.  Lleno de rudos tecnólogos y trabajadores incultos.  Toda la puñetera ciudad GRITA "nuevos ricos".  Nos será difícil encontrar una taza de té decente en este lugar.  Eso sin mencionar que no son muy amigos de la gente que emplea magia, como yo.}{}{50}{}{}
+{322}{K:}{}{1}{}{152}{}
+{323}{E:}{}{1}{}{0}{}
+{324}{}{}{}{}{}{}
+{325}{¿Caladon?  Oh, no es un mal sitio... Mejor que Tarant, pero no por mucho.  Lleno de viejos nobles que con sus bombachos arrugados no conocen lo que es el buen gusto.  ¡Y aquí todavía siguen teniendo un maldito rey!  ¡Hablar de anticuados puntos de vista políticos!  Suficiente para hacer que uno regurgite su almuerzo...}{¿Caladon?  Oh, no es un mal sitio... Mejor que Tarant, pero no por mucho.  Lleno de viejos nobles que con sus bombachos arrugados no conocen lo que es el buen gusto.  ¡Y aquí todavía siguen teniendo un maldito rey!  ¡Hablar de anticuados puntos de vista políticos!  Suficiente para hacer que uno regurgite su almuerzo...}{}{51}{}{}
+{326}{K:}{}{1}{}{152}{}
+{327}{E:}{}{1}{}{0}{}
+{329}{¿Dernholm?  Oh,dios, no me hagas empezar.  ¡Nunca ha habido un lugar más patético, aburrido y deprimente en toda la historia de Arcanum!  No siempre fue así, pero el viejo Rey Praetor lo echó a perder con su estupenda falta de miras. Cuanto antes nos vayamos de aquí, mejor...}{¿Dernholm?  Oh,dios, no me hagas empezar.  ¡Nunca ha habido un lugar más patético, aburrido y deprimente en toda la historia de Arcanum!  No siempre fue así, pero el viejo Rey Praetor lo echó a perder con su estupenda falta de miras. Cuanto antes nos vayamos de aquí, mejor.}{}{52}{}{}
+{330}{K:}{}{1}{}{152}{}
+{331}{E:}{}{1}{}{0}{}
+{333}{¿Ashbury?  En una palabra... VIEJOS. Por supuesto, hay un castillo bastante interesante no lejos de aquí... Creo recordar algo sobre que estaba encantado.  Justo lo que a mí me gusta... je, je...}{¿Ashbury?  En una palabra... VIEJOS. Por supuesto, hay un castillo bastante interesante no lejos de aquí... Creo recordar algo sobre que estaba encantado.  Justo lo que a mí me gusta... je, je...}{}{53}{}{}
+{334}{K:}{}{1}{}{152}{}
+{335}{E:}{}{1}{}{0}{}
+{337}{Sí, sí... Sé algo sobre Aguastranquilas.  Tienen cierta leyenda sobre una criatura que vaga por las colinas, chupando la carne de cazadores desprevenidos o algo así.  Ya me conoces... Siempre dispuesto a escuchar un buen cuento de miedo.  Creo que aquí hacen unas armas bastante buenas, también...}{Sí, sí... Sé algo sobre Aguastranquilas.  Tienen cierta leyenda sobre una criatura que vaga por las colinas, chupando la carne de cazadores desprevenidos o algo así.  Ya me conoces... Siempre dispuesto a escuchar un buen cuento de miedo.  Creo que aquí hacen unas armas bastante buenas, también...}{}{54}{}{}
+{338}{K:}{}{1}{}{152}{}
+{339}{E:}{}{1}{}{0}{}
+{341}{Oh, a Tulla la conozco muy bien. Pasé aquí dos años de lo más ABURRIDOS.  No lo dejé muy a buenas con el director, ya sabes a que me refiero.  Un vejestorio arisco, se le conoce por Simeon Tor...}{Oh, a Tulla la conozco muy bien. Pasé aquí dos años de lo más ABURRIDOS.  No lo dejé muy a buenas con el director, ya sabes a que me refiero.  Un vejestorio arisco, se le conoce por Simeon Tor...}{}{55}{}{}
+{342}{K:}{}{1}{}{152}{}
+{343}{E:}{}{1}{}{0}{}
+{345}{No es que sepa nada de este lugar, pero he de admitir que lo estoy pasando genial.  Estos Elfos Oscuros son mi tipo de gente. Puedes sentir el mal fluyendo por este lugar.  No es mal sitio para tener una casa de veraneo.}{No es que sepa nada de este lugar, pero he de admitir que lo estoy pasando genial.  Estos Elfos Oscuros son mi tipo gente. Puedes sentir el mal fluyendo por este lugar.  No es mal sitio para tener una casa de veraneo.}{}{56}{}{}
+{346}{K:}{}{1}{}{152}{}
+{347}{E:}{}{1}{}{0}{}
+{349}{¿La Isla de la Desesperación?  Llena de criminales y tipos malvados... En realidad, no me molesta tanto ese tipo de lugar.}{¿La Isla de la Desesperación?  Llena de criminales y tipos malvados... En realidad, no me molesta tanto ese tipo de lugar.}{}{57}{}{}
+{350}{K:}{}{1}{}{152}{}
+{351}{E:}{}{1}{}{0}{}
+{357}{¿Esto?  Oh, sólo es la Isla de Thanatos.  Isla de los Monstruos, creo que la llaman.  No es que esté muy contento de estar aquí, considerando que es más que probable que sea el lugar más peligroso de todo Arcanum. ¿Ya te he agradecido estas maravillosas vacaciones, amigo mío?}{¿Esto?  Oh, sólo es la Isla de Thanatos.  Isla de los Monstruos, creo que la llaman.  No es que esté muy contento de estar aquí, considerando que es más que probable que sea el lugar más peligroso de todo Arcanum. ¿Ya te he agradecido estas maravillosas vacaciones, amiga mía?}{}{59}{}{}
+{358}{K:}{}{1}{}{152}{}
+{359}{E:}{}{1}{}{0}{}
+{494}{¿La Isla de la Desesperación?  Pues claro, ¿quién no lo sabe?  Está justo por la costa Este... mira, marcaré tu mapa con su posición.  [Lo hace.]  Aunque esto no te va a servir de mucho... no hay modo de llegar allí, dado que es una prisión colonial.  No es precisamente el tipo de lugar al que te vas de vacaciones...}{¿La Isla de la Desesperación?  Pues claro, ¿quién no lo sabe?  Está justo por la costa Este... mira, marcaré tu mapa con su posición.  [Lo hace.]  Aunque esto no te va a servir de mucho... no hay modo de llegar allí, dado que es una prisión colonial.  No es precisamente el tipo de lugar al que te vas de vacaciones...}{}{60}{}{mm 19}
+{495}{Un par de cosas más...}{}{1}{}{152}{}
+{496}{E:}{}{1}{}{0}{}
+{498}{¿Qintarra?  ¿La ciudad élfica de los árboles?  Bueno, ¡si lo supiera sería un hombre rico!  No es que sea pobre en absoluto, por supuesto.  Pero la localización de Qintarra es un secreto bien guardado... te va a costar mucho dar con alguien que sepa donde está...}{¿Qintarra?  ¿La ciudad élfica de los árboles?  Bueno, ¡si lo supiera sería un hombre rico!  No es que sea pobre en absoluto, por supuesto.  Pero la localización de Qintarra es un secreto bien guardado... te va a costar mucho dar con alguien que sepa donde está...}{}{61}{}{}
+{499}{Un par de cosas más...}{}{1}{}{152}{}
+{500}{E:}{}{1}{}{0}{}
+{502}{¿Víctor Misk?  Sí, el nombre me es familiar.  Un coleccionista de libros de renombre, a menos que me confunda.  Que RARA VEZ lo hago.  Creo que el tipo vive en Caladon... no hay quién entienda los gustos de algunos...}{¿Víctor Misk?  Sí, el nombre me es familiar.  Un coleccionista de libros de renombre, a menos que me confunda.  Que RARA VEZ lo hago.  Creo que el tipo vive en Caladon... no hay quién entienda los gustos de algunos...}{}{62}{}{}
+{503}{Un par de cosas más...}{}{1}{}{152}{}
+{504}{E:}{}{1}{}{0}{}
+{506}{¡Arronax!  Un viejo elfo jodidamente poderoso, a menos que me esté liando con algún otro... hubo tantos malditos elfos corriendo por ahí durante la Edad de las Leyendas.  Ya te digo, si no tenías orejas puntiagudas y una aspecto fantasmal por aquel entonces, no tenías posibilidades de entrar en el 'quién es quién' histórico.  De lo más anticuado...}{¡Arronax!  Un viejo elfo jodidamente poderoso, a menos que me esté liando con algún otro... hubo tantos malditos elfos corriendo por ahí durante la Edad de las Leyendas.  Ya te digo, si no tenías orejas puntiagudas y una aspecto fantasmal por aquel entonces, no tenías posibilidades de entrar en el 'quien es quien' histórico.  De lo más anticuado...}{}{63}{}{}
+{507}{Un par de cosas más...}{}{1}{}{152}{}
+{508}{E:}{}{1}{}{0}{}
+{510}{¿No hemos hablado ya de esto?  Oh, espera, estuvimos hablando del otro individuo.  Nasrudin. Déjame pensar... dirigente del Concilio Élfico durante la Edad de las Leyendas, creo.  Además estoy bastante seguro de que esos Panarii le tienen en alta estima, también.  Sabiduría élfica, y todo eso.  Un peñazo, si quieres saber mi opinión.}{¿No hemos hablado ya de esto?  Oh, espera, estuvimos hablando del otro individuo.  Nasrudin. Déjame pensar... dirigente del Concilio Élfico durante la Edad de las Leyendas, creo.  Además estoy bastante seguro de que esos Panarii le tienen en alta estima, también.  Sabiduría élfica, y todo eso.  Un peñazo, si quieres saber mi opinión.}{}{64}{}{}
+{511}{Un par de cosas más...}{}{1}{}{152}{}
+{512}{E:}{}{1}{}{0}{}
+{514}{¿Ruinas de Vendigroth?  Ni siquiera tenía conocimiento de que existiera tal cosa. Quiero decir, no me sorprende... Cualquier cosa que pase un tiempo en los Yermos de Vendigroth va a convertirse en ruina.¡ Ja!  ¡A veces soy un ocurrente de narices!}{¿Ruinas de Vendigroth?  Ni siquiera tenía conocimiento de que existiera tal cosa. Quiero decir, no me sorprende... Cualquier cosa que pase un tiempo en los Yermos de Vendigroth va a convertirse en ruina.¡ Ja!  ¡A veces soy un ocurrente de narices!}{}{65}{}{}
+{515}{Un par de cosas más...}{}{1}{}{152}{}
+{516}{E:}{}{1}{}{0}{}
+{518}{¿El Anillo de Brodgar?  Está relacionado con todo eso de Nasrudin y Arronax... Oh, ¡qué lata!  La mayoría de clases de historia élfica las pasé dormido.  Creo recordar algo sobre defensas mágicas o alguna estupidez parecida.}{¿El Anillo de Brodgar?  Está relacionado con todo eso de Nasrudin y Arronax... oh, ¡qué lata!  La mayoría de clases de historia élfica las pasé dormido.  Creo recordar algo sobre defensas mágicas o alguna estupidez parecida.}{}{66}{}{}
+{519}{Un par de cosas más...}{}{1}{}{152}{}
+{520}{E:}{}{1}{}{0}{}
+{522}{¿Kerghan? ¡Fue el primero de los Nigromantes, mi ignorante amigo!  Él empezó todo el maldito asunto, conjurando almas, resucitando a los muertos... ¡Si algo era malvado o prohibido, Kerghan lo hacía!  Un sujeto interesante. He de decir que estoy deseando encontrarme con él.}{¿Kerghan? ¡Fue el primero de los Nigromantes, mi ignorante amiga!  Él empezó todo el maldito asunto, conjurando almas, resucitando a los muertos. ¡Si algo era malvado o prohibido, Kerghan lo hacía!  Un sujeto interesante. He de decir que estoy deseando encontrarme con él.}{}{67}{}{}
+{523}{Un par de cosas más...}{}{1}{}{152}{}
+{524}{E:}{}{1}{}{0}{}
+{526}{¿Que qué vamos a hacer ahora?  ¿Es una puñetera broma?  ¡Vamos a dejar de jugar a este juego, por que ya has ganado, maldito idiota!  Vete a dormir... ¿Tienes idea de la hora que es?  Te lo juro... no entiendo a alguna gente...}{¿Que qué vamos a hacer ahora?  ¿Es una puñetera broma?  ¡Vamos a dejar de jugar a este juego, por que ya has ganado, maldita idiota!  Vete a dormir... ¿Tienes idea de la hora que es?  Te lo juro... no entiendo a alguna gente...}{}{68}{}{}
+{527}{Un par de cosas más...}{}{1}{}{152}{}
+{528}{E:}{}{1}{}{0}{}
+{530}{[Geoffrey te lanza una mirada altiva.  Es obvio que no hablará contigo en tu presente estado mental.]}{[Geoffrey te lanza una mirada altiva.  Es obvio que no hablará contigo en tu presente estado mental.]}{}{}{}{}
+

@@ -1,0 +1,110 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Saludos, señor. ¿Quién sois vos?}{}{5}{me 0, re 41}{27}{}
+{3}{Hola, Erick. ¿Tenéis un momento?}{}{5}{me 1, re 41}{104}{}
+{4}{¡Disculpadme, señor!  ¿Qué he hecho para merecer semejante trato?}{}{5}{me 0, re -40}{11}{}
+{5}{¡Erick! ¿Por qué me insultáis de ese modo?}{}{5}{me 1, re -40}{11}{}
+{7}{¡Hola! ¿Quién ser tú?}{}{-4}{me 0}{27}{}
+{8}{¡Eh, Erick! ¿Tú hablar con yo...?}{}{-4}{me 1}{104}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{[El enano ante ti no deja entrever ninguna emoción, y sin embargo sus palabras parecen oscuras, amenazadoras.  Sus ojos son casi completamente negros.]  Os sugiero que os vayáis de aquí, amigo.  No deseo hablar con tipos como vos.}{[El enano ante ti no deja entrever ninguna emoción, y sin embargo sus palabras parecen oscuras, amenazadoras.  Sus ojos son casi completamente negros.]  Os sugiero que os vayáis de aquí, amiga.  No deseo hablar con gente como vos.}{}{}{}{}
+{12}{¿Estaba en un error?  Siempre creí que los enanos eran pacientes y sabios...}{}{5}{me 0}{23}{re +10}
+{13}{Erick... ¿Qué tenemos que hacer para arreglar nuestros problemas?}{}{5}{me 1}{23}{re +10}
+{14}{Por eso no te preocupes.  Los enanos muertos no hablan...}{}{5}{}{16}{re -5}
+{15}{E:}{}{5}{}{0}{}
+{16}{[Su cara está serena.] No soy un guerrero belicoso, pero si deseáis probar vuestra valía conmigo, estaría encantado de complaceros...}{[Su cara está serena.] No soy un guerrero belicoso, pero si deseáis probar vuestra valía conmigo, estaría encantado de complaceros...}{}{}{}{}
+{17}{Dejemos de hablar de esas cosas.  Por favor, aceptad mis disculpas...}{}{5}{}{23}{re +10}
+{18}{Lamentarás este día, enano.  Prepárate para morir...}{}{5}{ra -2}{}{co, fl 21}
+{19}{Me avergüenza pensar que somos de la misma raza.  Prepárate para morir...}{}{5}{ra 2}{}{co, fl 21}
+{20}{E:}{}{5}{}{0}{}
+{21}{Es una lástima que esto tenga que acabar así.  La muerte nos llega a todos...}{Es una lástima que esto tenga que acabar así.  La muerte nos llega a todos...}{}{}{}{}
+{23}{[De nuevo, no demuestra emoción.  Pero sus ojos parecen animarse.]  No... aceptad las mías.  Aquí sois nuestro invitado.  Por favor, hablemos...}{[De nuevo, no demuestra emoción.  Pero sus ojos parecen animarse.]  No... aceptad las mías.  Aquí sois nuestra invitada.  Por favor, hablemos...}{}{}{}{}
+{24}{Me encantaría.  ¿Podría saber quién sois?}{}{5}{me 0}{27}{re +5}
+{25}{Eso suena estupendamente, Erick.  ¿Podría molestaros un momento...?}{}{5}{me 1}{104}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{Me llamo Erick Obsidiana... Es un placer conoceros...}{Me llamo Erick Obsidiana... Es un placer conoceros...}{}{}{}{}
+{28}{Mucho gusto, Erick.  Tengo unas preguntas, si no os importa...}{}{5}{}{104}{}
+{30}{¡Hola, Erick!  ¿Yo hacer preguntas?}{}{-4}{}{104}{}
+{31}{E:}{}{1}{}{0}{}
+{33}{¿Yo?  Soy un historiador, estudio el pasado de nuestra raza enana, reflexiono sobre los caminos que hemos tomado, colecciono objetos de valor y relevancia histórica.  [Casi puedes ver su sonrisa.] Cuando puedo, intento contar nuestra historia, y contarla con rigor. Sólo deseo ser un espejo del alma de los enanos.}{¿Yo?  Soy un historiador, estudio el pasado de nuestra raza enana, reflexiono sobre los caminos que hemos tomado, colecciono objetos de valor y relevancia histórica.  [Casi puedes ver su sonrisa.] Cuando puedo, intento contar nuestra historia, y contarla con rigor. Sólo deseo ser un espejo del alma de los enanos.}{}{}{}{}
+{34}{¿Qué estáis estudiando ahora mismo, Erick?}{}{5}{}{40}{}
+{37}{Uh... vale.  ¿En qué trabajar tú ahora?}{}{-4}{}{40}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{Actualmente estoy estudiando las mitologías y leyendas de los enanos.  Y recientemente, he encontrado algo interesante... realmente muy interesante... [Parece ensimismado.]}{Actualmente estoy estudiando las mitologías y leyendas de los enanos.  Y recientemente, he encontrado algo interesante... realmente muy interesante... [Parece ensimismado.]}{}{}{}{}
+{41}{¿Qué, Erick?  ¿Qué es lo que encontrasteis...?}{}{5}{}{46}{}
+{43}{¿Cuálo, Erick?  ¿Qué encontrar tú?}{}{-4}{}{46}{}
+{44}{E:}{}{1}{}{0}{}
+{46}{[Menea la cabeza.] Perdonadme, las posibilidades son tan apasionantes... Quizás debería ser más explícito.  La mitología enana habla de una raza ancestral de enanos, cuya civilización contaba con unas maravillas como el mundo no había conocido antes, ni conocerá nunca.  Se les conocía como el Clan Hierro...}{[Menea la cabeza.] Perdonadme, las posibilidades son tan apasionantes... Quizás debería ser más explícito.  La mitología enana habla de una raza ancestral de enanos, cuya civilización contaba con unas maravillas como el mundo no había conocido antes, ni conocerá nunca.  Se les conocía como el Clan Hierro...}{}{}{}{lf1 1}
+{47}{¿El Clan Hierro?  ¿Existieron de verdad?  ¿Qué les ocurrió?}{}{5}{}{54}{}
+{49}{Uh... ¿Dónde Clan Hierro?}{}{-4}{}{54}{}
+{50}{E:}{}{1}{}{0}{}
+{54}{Bueno, nadie sabe realmente si existieron de verdad, o qué les ocurrió si así fuera, porque no hemos encontrado pruebas de su existencia.  ¡PERO!  Uno de nuestros mineros desenterró una antigua maza enana hace unas pocas semanas... el mango de esa maza estaba hueco, y en su interior había esto... [Te muestra lo que parece ser un esquema antiguo.]}{Bueno, nadie sabe realmente si existieron de verdad, o qué les ocurrió si fue así, porque no hemos encontrado pruebas de su existencia.  ¡PERO!  Uno de nuestros mineros desenterró una antigua maza enana hace unas pocas semanas... el mango de esa maza estaba hueco, y en su interior había esto... [Te muestra lo que parece ser un esquema antiguo.]}{}{}{}{}
+{55}{¿Qué es, Erick?}{}{5}{}{60}{}
+{57}{Uh... ¿Qué ser?}{}{-4}{}{60}{}
+{58}{E:}{}{1}{}{0}{}
+{60}{Parece el esquema de una llave.  Hay algún texto por aquí que parece indicar que es la primera de muchas llaves, llaves que abren el 'Lugar de Hierro donde yace la Piedra'... ¿Sabéis lo que podría significar eso?}{Parece el esquema de una llave.  Hay algún texto por aquí que parece indicar que es la primera de muchas llaves, llaves que abren el 'Lugar de Hierro donde yace la Piedra'... ¿Sabéis lo que podría significar eso?}{}{}{}{}
+{61}{No... ¿Qué?  ¿Qué significa?}{}{5}{}{64}{}
+{62}{Uh... ¿De qué hablar tú?}{}{-4}{}{64}{}
+{64}{La 'Piedra' a la que se refiere podría ser la famosa Piedra Durin, ¡aquella sobre la cual está supuestamente tallada la filosofía enana de la Roca y el Perfil!  La recuperación de un objeto así sería inestimable para la raza enana... Un descubrimiento sin precedentes que reflejaría nuestra cultura e historia...}{La 'Piedra' a la que se refiere podría ser la famosa Piedra Durin, ¡aquella sobre la cual está supuestamente tallada la filosofía enana de la Roca y el Perfil!  La recuperación de un objeto así sería inestimable para la raza enana... Un descubrimiento sin precedentes que reflejaría nuestra cultura e historia...}{}{}{}{lf3 1}
+{65}{¿Qué queréis decir con eso de 'la Roca y el Perfil?'}{}{5}{ra 2}{72}{}
+{66}{¿Qué queréis decir con eso de 'la Roca y el Perfil?'}{}{5}{ra -2}{78}{}
+{67}{¿Por qué no habéis ido a buscarles?}{}{5}{}{84}{}
+{69}{Uh... ¿Por qué tú no buscar Clan Hierro?}{}{-4}{}{84}{}
+{70}{E:}{}{1}{}{0}{}
+{72}{¿No lo sabéis, siendo un enano? [Te mira de forma extraña.]  No soy yo quien debe hablaros de esas cosas.  La Roca y el Perfil son la vida misma para un enano... quizás los conozcáis algún día.}{¿No lo sabéis, siendo una enana? [Te mira de forma extraña.]  No soy yo quien debe hablaros de esas cosas.  La Roca y el Perfil son la vida misma para un enano... quizás los conozcáis algún día.}{}{}{}{}
+{73}{Comprendo. ¿Y por qué no habéis ido vos a buscar al Clan Hierro?}{}{5}{qb1093 1}{84}{}
+{74}{K:}{}{5}{lf3 1}{104}{}
+{75}{E:}{}{5}{}{0}{}
+{78}{Lo siento, amigo mío, pero la Roca y el Perfil están relacionados con el alma de los enanos.  No soy yo quien debe hablaros de esas cosas...}{Lo siento, amiga mía, pero la Roca y el Perfil están relacionados con el alma de los enanos.  No soy yo quien debe hablaros de esas cosas...}{}{}{}{}
+{79}{Comprendo. ¿Y por qué no habéis ido vos a buscar al Clan Hierro?}{}{5}{qb1093 1}{84}{}
+{80}{K:}{}{5}{lf3 1}{104}{}
+{81}{E:}{}{5}{}{0}{}
+{84}{[Por un instante, Erick parece casi triste.] No tengo tiempo, amigo.  Aquí hay tantas cosas reales y conocidas que no puedo irme a buscar fantasmas por todo Arcanum.  Quizás algún día pueda encontrar tiempo para fabricar esa llave, y ver dónde me lleva...}{[Por un instante, Erick parece casi triste.] No tengo tiempo, amiga.  Aquí hay tantas cosas reales y conocidas que no puedo irme a buscar fantasmas por todo Arcanum.  Quizás algún día pueda encontrar tiempo para fabricar esa llave, y ver dónde me lleva...}{}{}{}{lf4 1}
+{85}{¿Qué queríais decir con eso de 'la Roca y el Perfil'?}{}{5}{ra 2}{72}{}
+{86}{¿Qué queríais decir con eso de 'la Roca y el Perfil'?}{}{5}{ra -2}{78}{}
+{87}{Quizás yo podría intentar buscarles por vos...}{}{5}{}{94}{}
+{90}{¡Igual yo buscar Clan Hierro!}{}{-4}{}{94}{}
+{92}{E:}{}{1}{}{0}{}
+{94}{Sí... Supongo que no hay mal en ello.  Tengo una copia del esquema, así que si vos no podéis encontrar el 'Lugar de Hierro', siempre podría buscarlo yo mismo.  Y si lo llegáis a encontrar, y la Piedra Durin está allí, traédmela... no tiene ningún valor para alguien que no sea enano, y para mí es muy preciada.  No podría ofreceros nada salvo mi agradecimiento... Me temo que un historiador no posee muchos bienes materiales...}{Sí... Supongo que hay mal en ello.  Tengo una copia del esquema, así que si vos no podéis encontrar el 'Lugar de Hierro', siempre podría buscarlo yo mismo.  Y si lo llegáis a encontrar, y la Piedra Durin está allí, traédmela... no tiene ningún valor para alguien que no sea enano, y para mí es muy preciada.  No podría ofreceros nada salvo mi agradecimiento... Me temo que un historiador no posee muchos bienes materiales...}{}{}{}{qu1093 1}
+{95}{Sería un honor embarcarme en esta misión, con o sin paga...}{}{5}{}{100}{qu1093 2}
+{96}{Pensaré en ello.  Que tengáis un buen día...}{}{5}{}{0}{}
+{97}{¡Claro!  ¡Hacer ello gratis!}{}{-4}{}{100}{qu1093 2}
+{98}{Uh... nosotros hablar más tarde...}{}{-4}{}{0}{}
+{100}{Espléndido.  [Sonríe, muy ligeramente.]  Aquí tenéis el esquema... Os deseo la mejor de las suertes.}{Espléndido.  [Sonríe, muy ligeramente.]  Aquí tenéis el esquema... Os deseo la mejor de las suertes.}{}{}{}{in -5225}
+{101}{E:}{}{1}{}{0}{}
+{104}{¿En qué puedo ayudaros...?}{¿En qué puedo ayudaros...?}{}{}{}{}
+{105}{¿Qué es lo que hacéis vos aquí en el Clan Rueda, Erick...?}{}{5}{qu1093 0, ni 5649}{33}{}
+{106}{Habladme del Clan Hierro...}{}{5}{ni 5649, lf1 1, qb1032 1}{132}{}
+{107}{¿Qué es la Piedra Durin?}{}{5}{ni 5649, lf3 1}{144}{}
+{108}{¿Quizás podría buscar pruebas de la existencia del Clan Hierro?}{}{5}{qu1093 1, ni 5649}{94}{}
+{109}{Todavía estoy buscando el Clan Hierro y la Piedra Durin...}{}{5}{qu1093 2, ni 5649}{120}{}
+{110}{Encontré el Clan Hierro... aquí tenéis la Piedra Durin...}{}{5}{qu1093 2, in 5649}{125}{in 5649}
+{112}{¿Qué hacer tú aquí, Erick...?}{}{-4}{qu1093 0, ni 5649}{33}{}
+{113}{Tú hablar de Clan Hierro...}{}{-4}{ni 5649, lf1 1}{132}{}
+{114}{Uh... ¿Cuálo ser Piedra Durina?}{}{-4}{ni 5649, lf3 1}{144}{}
+{115}{¡Igual yo buscar Clan Hierro!}{}{-4}{qu1093 1, ni 5649}{94}{}
+{116}{Uh... todavía no encontrar Clan Hierro y Piedra Durina...}{}{-4}{qu1093 2, ni 5649}{120}{}
+{117}{Yo encontrar Clan Hierro... tomar Piedra Durina...}{}{-4}{qu1093 2, in 5649}{125}{in 5649}
+{118}{E:}{}{1}{}{0}{}
+{120}{Volved lo antes posible, si es que lo hacéis... Me interesaría muchísimo escuchar lo que tengáis que contar...}{Volved lo antes posible, si es que lo hacéis... Me interesaría muchísimo escuchar lo que tengáis que contar...}{}{}{}{}
+{121}{K:}{}{1}{}{104}{}
+{122}{E:}{}{1}{}{0}{}
+{125}{¡Lo habéis hecho!  ¡Por los dioses!  Jamás soñé... No pensaba que existieran de verdad... La Piedra... es hermosa.  [Se queda en silencio largo rato, girando la piedra entre sus manos.]  ¿Y qué hay del Clan Hierro?  ¿Qué visteis?}{¡Lo habéis hecho!  ¡Por los dioses!  Jamás soñé... No pensaba que existieran de verdad... La Piedra... es hermosa.  [Se queda en silencio largo rato, girando la piedra entre sus manos.]  ¿Y qué hay del Clan Hierro?  ¿Qué visteis?}{}{}{}{qu1093 4}
+{126}{[Se lo cuentas.]}{}{1}{}{128}{}
+{128}{Es más de lo que había esperado o soñado nunca.  Parece que realmente eran muy avanzados, mucho más de lo que nadie podría haber imaginado.  Tengo tantos deseos de visitar las cavernas del Clan Hierro, y aprender de sus costumbres. Gracias, amigo mío.  No os hacéis idea del regalo que nos habéis otorgado...}{Es más de lo que había esperado o soñado nunca.  Parece que realmente eran muy avanzados, mucho más de lo que nadie podría haber imaginado.  Tengo tantos deseos de visitar las cavernas del Clan Hierro, y aprender de sus costumbres. Gracias, amiga mía.  No os hacéis idea del regalo que nos habéis otorgado...}{}{}{}{}
+{129}{E:}{}{1}{}{0}{lf5 1}
+{132}{¿El Clan Hierro?  Eran una raza de enanos que vivieron hace miles de años... algunos enanos lo consideran simplemente un mito.  Supuestamente, su civilización era muy avanzada, y creaban objetos maravillosos de poder y belleza.  Por desgracia, no tenemos pruebas de su existencia, y por tanto cualquier hecho que a ellos se refiera es pura especulación...}{¿El Clan Hierro?  Eran una raza de enanos que vivieron hace miles de años... algunos enanos lo consideran simplemente un mito.  Supuestamente, su civilización era muy avanzada, y creaban objetos maravillosos de poder y belleza.  Por desgracia, no tenemos pruebas de su existencia, y por tanto cualquier hecho que a ellos se refiera es pura especulación...}{}{}{}{}
+{133}{¿Existieron realmente? Y decíais que habíais encontrado algo...}{}{5}{lf1 1, lf3 0, qb1093 1}{54}{}
+{134}{¿Por qué no habéis ido en su búsqueda, Erick?}{}{5}{lf3 1, lf4 0, qb1093 1}{84}{}
+{135}{Entiendo. ¿Quizás yo podría ayudaros a encontrar al Clan Hierro...?}{}{5}{lf4 1, qb1093 1}{94}{}
+{138}{¿Dónde estar Clan Hierro?  ¿Tú decir antes tú encontrar algo...?}{}{-4}{lf1 1, lf3 0, qb1093 1}{54}{}
+{139}{¿Por qué tú no buscar Clan Hierro, Erick?}{}{-4}{lf3 1, lf4 0, qb1093 1}{84}{}
+{140}{¿Igual yo ayudar buscar Clan Hierro...?}{}{-4}{lf4 1, qb1093 1}{94}{}
+{141}{K:}{}{1}{}{104}{}
+{142}{E:}{}{1}{}{0}{}
+{144}{¿La Piedra Durin?  Es un artefacto antiguo, sobre la que está tallada la Roca y el Perfil... una forma de filosofía enana.  De acuerdo con el esquema que encontré, la Piedra de Durin yace en el 'Lugar de Hierro', quizás el cementerio para el Clan Hierro...}{¿La Piedra Durin?  Es un artefacto antiguo, sobre la que está tallada la Roca y el Perfil... una forma de filosofía enana.  De acuerdo con el esquema que encontré, la Piedra de Durin yace en el 'Lugar de Hierro', quizás el cementerio para el Clan Hierro...}{}{}{}{}
+{145}{¿Qué queríais decir con eso de 'la Roca y el Perfil'?}{}{5}{ra 2}{72}{}
+{146}{¿Qué queríais decir con eso de 'la Roca y el Perfil'?}{}{5}{ra -2}{78}{}
+{147}{K:}{}{1}{}{104}{}
+{148}{E:}{}{1}{}{0}{}
+{152}{Gracias de nuevo, amigo. Siempre estaremos en deuda con vos...}{Gracias de nuevo, amiga.  Siempre estaremos en deuda con vos...}{}{}{}{}
+

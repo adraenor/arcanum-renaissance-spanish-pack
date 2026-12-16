@@ -1,0 +1,55 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:12, 14, 15}{}{1}{}{25}{}
+{4}{¿Podéis reparar algo para mí?}{}{5}{}{0}{ri}
+{5}{Eh... ¿Tú arreglar cosas?}{}{-4}{}{0}{ri}
+{6}{E:}{}{1}{}{0}{}
+{7}{}{}{}{}{}{}
+{8}{¡Ehh!  Sois un mago, ¿no?  No solemos tener a muchos como vos por aquí.  ¿En qué puedo ayudaros?}{¡Ehh!  Sois una maga, ¿no?  No solemos tener a muchas como vos por aquí.  ¿En qué puedo ayudaros?}{}{}{}{re +5}
+{9}{T:12, 14, 15}{}{1}{}{25}{}
+{10}{¿Podéis reparar algo para mí?}{}{5}{}{0}{ri}
+{11}{Eh... ¿Tú arreglar cosas?}{}{-4}{}{0}{ri}
+{12}{B:}{}{1}{}{25}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{Me alegra veros de nuevo @pcname@.  ¿En qué os puedo ayudar?}{Me alegra veros de nuevo @pcname@.  ¿En qué os puedo ayudar?}{}{}{}{}
+{15}{T:12, 14, 15}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{¿Podéis reparar algo para mí?}{}{5}{}{0}{ri}
+{18}{Eh... ¿Tú arreglar cosas?}{}{-4}{}{0}{ri}
+{19}{¡Ehh!  ¡Sois uno de esos tecnólogos!   No solemos tener a muchos como vos por aquí.  ¿En qué puedo ayudaros?}{¡Ehh!  ¡Sois una de esas tecnólogas!   No solemos tener a muchas como vos por aquí.  ¿En qué puedo ayudaros?}{}{}{}{re +5}
+{20}{T:12, 14, 15}{}{1}{}{25}{}
+{21}{¿Podéis reparar algo para mí?}{}{5}{}{0}{ri}
+{22}{Eh... ¿Tú arreglar cosas?}{}{-4}{}{0}{ri}
+{23}{B:}{}{1}{}{25}{}
+{24}{E:}{}{1}{}{0}{}
+{25}{¿Hay algo más?}{¿Hay algo más?}{}{}{}{}
+{26}{T:12, 14, 15}{}{1}{}{25}{}
+{27}{¿Podéis reparar algo para mí?}{}{5}{}{0}{ri}
+{28}{Eh... ¿Tú arreglar cosas?}{}{-4}{}{0}{ri}
+{29}{B:}{}{1}{}{25}{}
+{30}{¿Dónde puedo encontrar a un entrenador Hábil en Abrir Cerraduras?}{}{5}{tr14 1, tr14 -1}{47}{}
+{31}{¿Dónde puedo encontrar a un entrenador Hábil en Desarmar Trampas?}{}{5}{tr15 1, tr15 -1}{51}{}
+{32}{¿Ande estar intrinador Jálbil Cerras-duras?}{}{-4}{tr14 1, tr14 -1}{47}{}
+{33}{¿Ande estar intrinador Jálbil Disalme Trampaz?}{}{-4}{tr15 1, tr15 -1}{51}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Echad un vistazo, señor...  Tengo buenos precios en un montón de cosas corrientes.  Un poco de todo podría decirse.  ...Si puedo ayudaros en algo hacédmelo saber.}{Echad un vistazo, señora...  Tengo buenos precios en un montón de cosas corrientes.  Un poco de todo podría decirse.  ...Si puedo ayudaros en algo hacédmelo saber.}{}{}{}{}
+{36}{T:12, 14, 15}{}{1}{}{25}{}
+{37}{¿Podéis reparar algo para mí?}{}{5}{}{0}{ri}
+{38}{Eh... ¿Tú arreglar cosas?}{}{-4}{}{0}{ri}
+{39}{B:}{}{1}{}{25}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{¿Qué queréis @pcname@?}{¿Qué queréis @pcname@?}{}{}{}{}
+{42}{T:12, 14, 15}{}{1}{}{25}{}
+{43}{B:}{}{1}{}{25}{}
+{44}{¿Podéis reparar algo para mí?}{}{5}{}{0}{ri}
+{45}{Eh... ¿Tú arreglar cosas?}{}{-4}{}{0}{ri}
+{46}{E:}{}{1}{}{0}{}
+{47}{Probad en Caladon o Raíz Negra.  Estoy seguro de que encontraréis uno si lo intentáis.}{Probad en Caladon o Raíz Negra.  Estoy seguro de que encontraréis uno si lo intentáis.}{}{}{}{ru2183}
+{48}{Gracias.}{}{5}{}{25}{}
+{49}{G'acias.}{}{-4}{}{25}{}
+{50}{E:}{}{1}{}{0}{}
+{51}{Mirad en Caladon, Roseborough o en el Clan Rueda...  Apuesto a que podéis encontrar un entrenador Hábil en alguno de esos sitios.}{Mirad en Caladon, Roseborough o en el Clan Rueda...  Apuesto a que podéis encontrar un entrenador Hábil en alguno de esos sitios.}{}{}{}{ru2184}
+{52}{Gracias.}{}{5}{}{25}{}
+{53}{Graszcias.}{}{-4}{}{25}{}
+{54}{E:}{}{1}{}{0}{}
+

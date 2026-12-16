@@ -1,0 +1,24 @@
+{1}{¿Sois otro alguacil, entonces? ¿Qué estáis haciendo para encontrar a ese hombre horrible?}{¿Una mujer alguacil? ¿Qué estáis haciendo para encontrar a ese hombre horrible?}{}{}{}{}
+{2}{Yo no soy alguacil, señora, sólo alguien que tiene un interés de tipo vecinal.}{}{5}{}{10}{lf 0 0, lf1 1}
+{9}{E:}{}{5}{}{0}{lf0 1}
+{10}{¿Sois una especie de degenerado, señor? ¿Hay un loco suelto ahí fuera y vos estáis "interesado"? Esto no es un juego, buen hombre.}{¿Sois una especie de degenerada, señora? ¿Hay un loco suelto ahí fuera y vos estáis "interesada"? Esto no es un juego, buena mujer.}{}{}{}{gf2256 1}
+{11}{¿Habláis de degeneración? Yo no soy la prostituta aquí.}{}{5}{}{20}{re-5}
+{12}{Estoy ofreciendo simplemente mi ayuda para poner fin a estos asesinatos.}{}{5}{gf2212 1}{30}{}
+{13}{Quizás pudiera ser de ayuda si supiera más sobre los crímenes.}{}{5}{gf2212 0}{30}{}
+{20}{Sólo soy como los dioses me hicieron, señor. Hago lo que necesito para sobrevivir.}{Sólo soy como los dioses me hicieron, señora. Hago lo que necesito para sobrevivir.}{}{}{}{}
+{21}{Eso es cosa vuestra. Yo estoy aquí por la información sobre lo que sabéis.}{}{5}{}{30}{}
+{30}{Os puedo contar lo que he visto. Fue la visión más horrible que he contemplado jamás. Esa delgada y pálida sombra humana, arrodillada sobre Emily... ¡Y la sangre! Fue una escena que nunca olvidaré.}{Os puedo contar lo que he visto. Fue la visión más horrible que he contemplado jamás. Esa delgada y pálida sombra humana, arrodillada sobre Emily... ¡Y la sangre! Fue una escena que nunca olvidaré.}{}{}{}{gf2219 1}
+{31}{Empezad desde el principio, si no os importa.}{}{5}{}{40}{}
+{40}{Estábamos fuera, trabajando, y Emily había olvidado algo en su casa. Así que la esperé en la calle, pero ella nunca salió. Cuando fui dentro a buscarla es cuando le vi.}{Estábamos fuera, trabajando, y Emily había olvidado algo en su casa. Así que la esperé en la calle, pero ella nunca salió. Cuando fui dentro a buscarla es cuando le vi.}{}{}{}{}
+{41}{¿Qué aspecto tenía el hombre?}{}{5}{lf2 0}{50}{}
+{42}{¿Vos no le visteis entrar en la casa?}{}{5}{}{60}{}
+{50}{Es difícil de contar, la verdad, toda esa sangre... [Se estremece.] Como decía, era un hombre delgado, posiblemente un elfo. No parecía poseer mucha potencia física. Debe haber lanzado algún tipo de magia sobre ella, seguro.}{Es difícil de contar, la verdad, toda esa sangre... [Se estremece.] Como decía, era un hombre delgado, posiblemente un elfo. No parecía poseer mucha potencia física. Debe haber lanzado algún tipo de magia sobre ella, seguro.}{}{}{}{lf2 1}
+{51}{¿Vos no le visteis entrar en la casa?}{}{5}{}{60}{}
+{60}{No, y lo cierto es que no hay forma de entrar en la casa sin ser visto desde donde yo estaba.}{No, y lo cierto es que no hay forma de entrar en la casa sin ser visto desde donde yo estaba.}{}{}{}{}
+{61}{¿Qué aspecto tenía el hombre?}{}{5}{lf2 0}{80}{}
+{62}{Comprendo. Buenos días, señora.}{}{5}{}{0}{}
+{70}{Matad al bastardo que descuartizó a Emily, por favor. Se merece sufrir como hizo ella.}{Matad al bastardo que descuartizó a Emily, por favor. Se merece sufrir como hizo ella.}{}{}{}{}
+{71}{Haré todo lo posible. Buenos días.}{}{5}{}{0}{}
+{80}{Es difícil de contar, la verdad, toda esa sangre... [Se estremece.] Como decía, era un hombre delgado, posiblemente un elfo. No parecía poseer mucha potencia física. Debe haber lanzado algún tipo de magia sobre ella, seguro.}{Es difícil de contar, la verdad, toda esa sangre... [Se estremece.] Como decía, era un hombre delgado, posiblemente un elfo. No parecía poseer mucha potencia física. Debe haber lanzado algún tipo de magia sobre ella, seguro.}{}{}{}{}
+{81}{¿Hay algo más?}{}{5}{}{70}{}
+

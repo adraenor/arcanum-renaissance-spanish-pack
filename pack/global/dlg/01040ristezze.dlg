@@ -1,0 +1,413 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{¿Y vos sois, buen señor?}{}{5}{me 0, re 41}{15}{}
+{3}{Saludos, Ristezze.  ¿Tenéis un momento?}{}{5}{me 1, re 41}{30}{}
+{4}{¡Señor! ¿Acabamos de conocernos y ya hay duras palabras?}{}{5}{me 0, re -40}{467}{}
+{5}{¡Ristezze!  ¿Cuál es el problema?}{}{5}{me 1, re -40}{467}{}
+{6}{Yo imbécil.}{}{-4}{me 0, re 41}{407}{}
+{7}{Ehh, ¡señor elegante!}{}{-4}{me 1, re 41}{417}{}
+{8}{¡Yo no conocerte!  ¿Por qué decir cosas malas a mí?}{}{-4}{me 0, re -40}{467}{}
+{9}{¿Tipo elegante?  ¿Por qué palabras desagradables?}{}{-4}{me 1, re -40}{467}{}
+{10}{E:}{}{5}{}{0}{}
+{11}{Yo marchar.}{}{-4}{}{0}{}
+{15}{Soy Ristezze, importador de mercancías de primera calidad y rarezas de todo el mundo. ¡No encontraréis un surtido más increíble de cosas raras y fantásticas de cualquier parte de Arcanum y más allá en ningún otro sitio! ¿Estáis buscando alguna cosa en concreto?}{Soy Ristezze, importador de mercancías de primera calidad y rarezas de todo el mundo. ¡No encontraréis un surtido más increíble de cosas raras y fantásticas de cualquier parte de Arcanum y más allá en ningún otro sitio! ¿Estáis buscando alguna cosa en concreto?}{}{}{}{}
+{16}{Err... no.  En realidad solamente me detuve por casualidad...}{}{5}{lf2 0}{20}{lf2 1}
+{17}{Fascinante.  ¿Podéis responderme a unas cuantas preguntas?}{}{5}{}{30}{re +5}
+{18}{E:}{}{5}{}{0}{}
+{20}{Nadie da con Ristezze solamente "POR CASUALIDAD"... Ristezze siempre tiene algo para todo el mundo, ¿no?  Echad un vistazo...}{Nadie da con Ristezze solamente "POR CASUALIDAD"... Ristezze siempre tiene algo para todo el mundo, ¿no?  Echad un vistazo...}{}{}{}{}
+{21}{¿Siempre os referís a vos mismo en tercera persona?}{}{5}{}{25}{}
+{22}{Veréis, RISTEZZE, tengo una o dos preguntas nada más...}{}{5}{}{30}{}
+{23}{E:}{}{5}{}{0}{}
+{25}{¿Eh?  Ristezze es Ristezze, ¿no?  Ristezze sólo puede ser lo que Ristezze es. Ristezze...}{¿Eh?  Ristezze es Ristezze, ¿no?  Ristezze sólo puede ser lo que Ristezze es. Ristezze...}{}{}{}{}
+{26}{No digáis más, buen hombre. Unas cuantas preguntas...}{}{5}{}{30}{}
+{27}{E:}{}{5}{}{0}{}
+{30}{¿Qué puede hacer Ristezze por vos?}{¿Qué puede hacer Ristezze por vos?}{}{}{}{}
+{31}{En realidad, tengo unas cuantas preguntas...}{}{5}{}{42}{}
+{32}{¿Qué podéis decirme acerca de este anillo? [Se lo enseñas]}{}{5}{in 2804, ss -1}{102}{}
+{33}{Hace tiempo que tengo este anillo, sabéis... [Lo describes]}{}{5}{ni 2804, ss -1}{102}{lf14 1}
+{34}{He venido para hablar sobre vuestra oferta de comprarme el anillo...}{}{5}{lf7 1, lf8 0}{186}{}
+{35}{Hablemos de P. Schuyler e Hijos.}{}{5}{lf10 1, lf11 0, qb1037 2, gf2697 0}{202}{}
+{36}{¿Qué objetos estabais buscando?}{}{5}{lf13 1, lf18 0, qb1037 2, ni 5606, ni 5607, gf2697 0}{357}{}
+{37}{Os he traído la cámara de la que estuvimos hablando... negociemos...}{}{5}{ni 5606, in 5607, qb1037 3, lf13 1, gf2697 0}{-8}{in 5607}
+{38}{He encontrado algo de Bessie Toone... negociemos...}{}{5}{in 5606, ni 5607, qb1037 3, lf13 1, gf2697 0}{-16}{in 5606}
+{39}{Os he traído los dos objetos que buscabais...}{}{5}{in5606, in5607, qb1037 3, lf13 1, gf2697 0}{374}{}
+{40}{B:}{}{5}{}{}{}
+{41}{E:}{}{5}{}{0}{}
+{42}{Ristezze os contestará lo mejor que pueda...}{Ristezze os contestará lo mejor que pueda...}{}{}{}{}
+{43}{¿De dónde sois?}{}{5}{lf3 0}{48}{lf3 1}
+{44}{¿Qué podéis decirme sobre Colinas Cubiertas?}{}{5}{}{51}{}
+{45}{¿Qué clase de objetos compráis y vendéis?}{}{5}{}{54}{}
+{46}{Me gustaría hablaros de algunos asuntos de negocios...}{}{5}{}{30}{}
+{47}{E:}{}{5}{}{0}{}
+{48}{¿Ristezze?  ¡Ristezze es de todas partes y de ningún sitio!  Un nómada, que escudriña la tierra en busca de esos objetos que no han sido vistos nunca por ojo alguno...}{Ristezze?  ¡Ristezze es de todas partes y de ningún sitio!  Un nómada, que escudriña la tierra en busca de esos objetos que no han sido vistos nunca por ojo alguno...}{}{}{}{}
+{49}{¡Dios mío! Olvida la pregunta.  Unas cuantas preguntas más...}{}{5}{}{42}{}
+{50}{E:}{}{5}{}{0}{}
+{51}{¿Colinas Cubiertas?  ¡Bah!  Un pequeño pueblo...  ¡DEMASIADO pequeño para el fabuloso Ristezze!  Si no fuera por un... ahh... contratiempo financiero pasajero, me iría de aquí ahora mismo.  Si queréis saber más cosas acerca de este pequeño y aburrido lugar, preguntad al alguacil local.}{Colinas Cubiertas?  ¡Bah!  Un pequeño pueblo...  ¡DEMASIADO pequeño para el fabuloso Ristezze!  Si no fuera por un... ahh... contratiempo financiero pasajero, me iría de aquí ahora mismo.  Si queréis saber más cosas acerca de este pequeño y aburrido lugar, preguntad al alguacil local.}{}{}{}{}
+{52}{Comprendo.  Una o dos cosas más...}{}{5}{}{42}{}
+{53}{E:}{}{5}{}{0}{}
+{54}{Ristezze vende muchas cosas, todas diferentes y fuera de lo normal. ¡Ristezze es un experto tanto en cosas mágicas como tecnológicas! Ristezze os lo puede decir...}{Ristezze vende muchas cosas, todas diferentes y fuera de lo normal. ¡Ristezze es un experto tanto en cosas mágicas como tecnológicas! Ristezze os lo puede decir...}{}{}{}{}
+{55}{¡Esperad! ¿Qué es exactamente lo que hace a algo mágico?}{}{5}{}{60}{}
+{56}{Aguardad un momento. Explicadme lo de 'tecnológico'...}{}{5}{}{83}{}
+{57}{¿Cuál es la diferencia entre magia y tecnología?}{}{5}{}{78}{}
+{58}{Interesante.  Unas cuantas preguntas más...}{}{5}{}{42}{}
+{59}{E:}{}{5}{}{0}{}
+{60}{¿Mágico? Ya sabéis... algunos magos formales lanzan un hechizo sobre algo y lo hacen mágico. Después de eso, ese objeto le hace cosas extrañas a la gente o hace que los árboles se vuelvan azules, o que os crezca otro brazo... Ya sabéis, ¡magia!}{¿Mágico? Ya sabéis... algunos magos formales lanzan un hechizo sobre algo y lo hacen mágico. Después de eso, ese objeto le hace cosas extrañas a la gente o hace que los árboles se vuelvan azules, o que os crezca otro brazo... Ya sabéis, ¡magia!}{}{}{}{}
+{61}{Comprendo.  ¿Y cómo llega alguien a convertirse en un 'mago formal'?}{}{5}{}{66}{}
+{62}{Sin duda alguna.  Hablemos sobre tecnología...}{}{5}{}{83}{}
+{63}{Exacto.  Algunas preguntas generales más...}{}{5}{}{42}{}
+{64}{¿Cuál es la diferencia entre magia y tecnología?}{}{5}{}{78}{}
+{65}{E:}{}{5}{}{0}{}
+{66}{¿Ser mago? ¿Por que querríais hacer eso?  Ristezze pensaría en que lo único que probablemente tendríais es estar recitando hechizos todo el día, o dibujando runas en el polvo con un palo... ¡Y permanecer alejado de los artefactos tecnológicos!}{¿Ser maga? ¿Por que querríais hacer eso?  Ristezze pensaría en que lo único que probablemente tendríais es estar recitando hechizos todo el día, o dibujando runas en el polvo con un palo... ¡Y permanecer alejado de los artefactos tecnológicos!}{}{}{}{}
+{67}{¿Alguna cosa más que necesite saber sobre los magos?}{}{5}{}{72}{}
+{68}{Parece intrigante.  ¿Por qué tendría que mantener a la tecnología bien lejos?}{}{5}{}{78}{}
+{69}{Me gustaría saber más cosas sobre tecnología.}{}{5}{}{83}{}
+{70}{Unas cuantas preguntas generales más...}{}{5}{}{42}{}
+{71}{E:}{}{5}{}{0}{}
+{72}{Ristezze ha conocido a MUCHOS magos en su tiempo, y nunca hubo ni uno que fuera demasiado listo para su propio bien. Siempre leyendo libros, o hablando con Ristezze de su asombroso intelecto. Si un mago es algo, supongo que tendría que ser, ante todo, inteligente.}{Ristezze ha conocido a MUCHOS magos en su tiempo, y nunca hubo ni uno que fuera demasiado listo para su propio bien. Siempre leyendo libros, o hablando con Ristezze de su asombroso intelecto. Si un mago es algo, supongo que tendría que ser, ante todo, inteligente.}{}{}{}{}
+{73}{Gracias. Tenía algunas preguntas sobre tecnología...}{}{5}{}{83}{}
+{74}{Antes, habéis hablado de permanecer bien lejos de la tecnología...}{}{5}{}{78}{}
+{75}{Algunas preguntas generales más...}{}{5}{}{42}{}
+{76}{E:}{}{5}{}{0}{}
+{78}{Magia y tecnología son las dos caras de una misma moneda. Una de ellas SOMETE a la naturaleza, ésa sería la magia, y la otra la UTILIZA. Por eso, ninguna de las dos funciona demasiado bien si está cerca de la otra... una de ellas siempre parece romper a la otra, ¿verdad?  Ristezze tiene diferentes estantes para cada una...}{Magia y tecnología son las dos caras de una misma moneda. Una de ellas SOMETE a la naturaleza, ésa sería la magia, y la otra la UTILIZA. Por eso, ninguna de las dos funciona demasiado bien si está cerca de la otra... una de ellas siempre parece romper a la otra, ¿verdad?  Ristezze tiene diferentes estantes para cada una...}{}{}{}{}
+{79}{Me gustaría hablar de objetos mágicos.}{}{5}{}{60}{}
+{80}{Tenía algunas preguntas sobre tecnología.}{}{5}{}{83}{}
+{81}{Unas cuantas preguntas generales más...}{}{5}{}{42}{}
+{82}{E:}{}{5}{}{0}{}
+{83}{¿Tecnología? ¡Ristezze sabe mucho sobre eso! ¡Engranajes, pistones, ruedas y poleas! ¡Objetos Enanos de épocas pasadas! ¡Las ciencias de los humanos! ¡Máquinas de la naturaleza y sus fuerzas! Asombrosos artefactos para deslumbrar al más pintado...}{¿Tecnología? ¡Ristezze sabe mucho sobre eso! ¡Engranajes, pistones, ruedas y poleas! ¡Objetos Enanos de épocas pasadas! ¡Las ciencias de los humanos! ¡Máquinas de la naturaleza y sus fuerzas! Asombrosos artefactos para deslumbrar al más pintado...}{}{}{}{}
+{84}{Vale, vale.  ¿Alguien puede hacer estas cosas?}{}{5}{}{89}{}
+{85}{Me gustaría que me explicarais mejor lo que entendéis por 'magia'...}{}{5}{}{60}{}
+{86}{¿Cuál es la diferencia entre magia y tecnología?}{}{5}{}{78}{}
+{87}{Algunas preguntas menos específicas...}{}{5}{}{42}{}
+{88}{E:}{}{5}{}{0}{}
+{89}{Sí... Yo no soy un experto en ciencias, pero, ¡todo lo que se necesita es mucho estudio en una de las disciplinas tecnológicas para ser eficiente en su manejo! ¡Pero hay que mantenerse bien lejos de los magos y de todos los objetos mágicos!}{Sí... Yo no soy un experto en ciencias, pero, ¡todo lo que se necesita es mucho estudio en una de las disciplinas tecnológicas para ser eficiente en su manejo! ¡Pero hay que mantenerse bien lejos de los magos y de todos los objetos mágicos!}{}{}{}{}
+{90}{¿Por qué tendría que estar bien lejos de los objetos mágicos?}{}{5}{}{78}{}
+{91}{¿Objetos mágicos? ¿Qué son?}{}{5}{}{60}{}
+{92}{Unas cuantas preguntas generales más...}{}{5}{}{42}{}
+{93}{E:}{}{5}{}{0}{}
+{102}{Interesante.  Hmmm. Una pieza de joyería de una calidad excepcional.  ¿Qué es exactamente lo que queréis de Ristezze?}{Interesante.  Hmmm. Una pieza de joyería de una calidad excepcional.  ¿Qué es exactamente lo que queréis de Ristezze?}{}{}{}{}
+{103}{¿De qué está hecho?}{}{5}{lf9 0, lf14 0}{108}{}
+{104}{¿Sabéis a quién corresponden las iniciales G.B.?}{}{5}{}{119}{}
+{105}{Me gustaría preguntar acerca del grabado de P. Schuyler e Hijos...}{}{5}{lf11 0}{202}{lf10 1}
+{106}{¿Cuánto pensáis que vale?}{}{5}{lf4 0, lf14 0}{164}{lf4 1}
+{107}{E:}{}{5}{}{0}{}
+{108}{No estoy del todo seguro, pero Ristezze diría que está hecho de plata.  De primerísima calidad, también... fijaos en la forma en que brilla. Ristezze podría decir además que no ha sido creado CERCA de Colinas Cubiertas... Nada de una calidad semejante podría haber salido de este lugar...}{No estoy del todo seguro, pero Ristezze diría que está hecho de plata.  De primerísima calidad, también... fijaos en la forma en que brilla. Ristezze podría decir además que no ha sido creado CERCA de Colinas Cubiertas... Nada de una calidad semejante podría haber salido de este lugar...}{}{}{}{}
+{109}{¿De dónde podría extraerse plata como ésta?}{}{5}{}{114}{}
+{110}{¿Sabéis a quién corresponden las iniciales G.B.?}{}{5}{}{119}{}
+{111}{Me gustaría preguntar acerca del grabado de P. Schuyler e Hijos...}{}{5}{lf11 0}{202}{lf10 1}
+{112}{¿Cuánto pensáis que vale?}{}{5}{lf4 0, lf14 0}{164}{lf4 1}
+{113}{E:}{}{5}{}{0}{}
+{114}{Seguro que NO de la mina Bessie Toone que hay aquí, en Colinas Cubiertas.  Bessie Toone... ¡ja!  ¡Yo escupo sobre Bessie Toone y Colinas Cubiertas!  Qué cosas se os ocurren...}{Seguro que NO de la mina Bessie Toone que hay aquí, en Colinas Cubiertas.  Bessie Toone... ¡ja!  ¡Yo escupo sobre Bessie Toone y Colinas Cubiertas!  Qué cosas se os ocurren...}{}{}{}{}
+{115}{Calma, Ristezze.  Hablemos de las iniciales G.B. ...}{}{5}{}{119}{}
+{116}{Me gustaría preguntar acerca del grabado de P. Schuyler e Hijos...}{}{5}{lf11 0}{202}{}
+{117}{¿Cuánto pensáis que vale?}{}{5}{lf4 0, lf14 0}{164}{lf4 1}
+{118}{E:}{}{5}{}{0}{}
+{119}{¿G.B.?  Nadie que yo conozca. Además, es IMPOSIBLE que alguien en COLINAS CUBIERTAS pudiera tener en su poder una pieza de joyería de tan alta calidad. ¡Lo más probable es que la fundiesen y la usasen para hacer clavos... ¡Oh... qué ocurrencia! Como Ristezze, tiene que pudrirse aquí, amigo mío...}{¿G.B.?  No es nadie que yo conozca. Además, es IMPOSIBLE que alguien en COLINAS CUBIERTAS pudiera tener en su poder una pieza de joyería de tan alta calidad. ¡Lo más probable es que la fundiesen y la usasen para hacer clavos... ¡Oh... qué ocurrencia! Como Ristezze, tiene que pudrirse aquí, amiga mía...}{}{}{}{}
+{120}{¿Hay alguien más en el pueblo que pudiera saber a quién pertenece?}{}{5}{lf6 0}{125}{lf6 1}
+{121}{Volvamos al grano.  ¿De qué está hecho?}{}{5}{lf9 0, lf14 0}{108}{}
+{122}{Me gustaría preguntar acerca del grabado de P. Schuyler e Hijos...}{}{5}{lf11 0}{202}{lf10 1}
+{123}{¿Cuánto creéis que podría valer algo así?}{}{5}{lf4 0, lf14 0}{164}{lf4 1}
+{124}{E:}{}{5}{}{0}{}
+{125}{Esperad un momento, amigo mío. A lo mejor, Ristezze tiene algunas preguntas para vos. ¿Me gustaría saber cómo alguien como vos posee una pieza como ésa?}{Esperad un momento, amiga mía. A lo mejor, Ristezze tiene algunas preguntas para vos. ¿Me gustaría saber cómo alguien como vos posee una pieza como ésa?}{}{}{}{}
+{126}{Me la dio una víctima del accidente del dirigible.}{}{5}{lf5 0}{130}{lf5 1}
+{127}{¿Qué estáis insinuando, Ristezze?}{}{5}{lf5 0}{142}{lf5 1}
+{128}{Eso no es de vuestra incumbencia, amigo mío..}{}{5}{lf5 0}{151}{lf5 1}
+{129}{E:}{}{5}{}{0}{}
+{130}{¿Accidente del dirigible? ¿Qué accidente del dirigible? ¿Es que no hay nadie que tenga la decencia de decirle a Ristezze cuando sucede una tragedia? ¿Os encontráis bien? ¿Hay algún otro superviviente?}{¿Accidente del dirigible? ¿Qué accidente del dirigible? ¿Es que no hay nadie que tenga la decencia de decirle a Ristezze cuando sucede una tragedia? ¿Os encontráis bien? ¿Hay algún otro superviviente?}{}{}{}{}
+{131}{Uh... No lo sé con certeza.. }{}{5}{}{134}{}
+{132}{No. Me parece que la fortuna sólo me sonrió a mí.}{}{5}{}{134}{}
+{133}{E:}{}{5}{}{0}{}
+{134}{Comprendo.  Bueno, Ristezze siempre está dispuesto a ayudar en caso de necesidad. Tomad esta pequeña donación. Ristezze es un hombre de negocios, pero también tiene un buen corazón. Decidme... ¿Hay algunos objetos por allí que parezcan... bueno... no reclamados?}{Comprendo.  Bueno, Ristezze siempre está dispuesto a ayudar en caso de necesidad. Tomad esta pequeña donación. Ristezze es un hombre de negocios, pero también tiene un buen corazón. Decidme... ¿Hay algunos objetos por allí que parezcan... bueno... no reclamados?}{}{}{}{$$50}
+{135}{Quizás... hablemos de ello dentro de un rato...}{}{5}{}{159}{re +10}
+{136}{Pensaba que la mayor parte de lo que hay allí le fuera enviado a sus parientes...}{}{5}{}{138}{}
+{137}{E:}{}{5}{}{0}{}
+{138}{¡Claro! ¡Por supuesto! Solo preguntaba por el bien de los pobres difuntos. Ristezze nunca podría pensar en especular con los objetos de los muertos.  Bueno, si algún otro viniese a traerle cosas a Ristezze...}{¡Claro! ¡Por supuesto! Solo preguntaba por el bien de los pobres difuntos. Ristezze nunca podría pensar en especular con los objetos de los muertos.  Bueno, si algún otro viniese a traerle cosas a Ristezze...}{}{}{}{}
+{139}{Sí, sí. Los negocios son los negocios.}{}{5}{}{159}{re +10}
+{140}{¡Ristezze! Preferiría no hablar de estas cosas...}{}{5}{}{154}{}
+{141}{E:}{}{5}{}{0}{}
+{142}{¡Nada! Nada... Es sólo que a Ristezze le gusta saber de dónde procede la mercancía antes de comprarla...}{¡Nada! Nada... Es sólo que a Ristezze le gusta saber de dónde procede la mercancía antes de comprarla...}{}{}{}{}
+{143}{¿Quién dijo que yo lo vendía?}{}{5}{lf4 1}{145}{}
+{144}{¿Quién dijo que yo lo vendía?}{}{5}{lf4 0}{148}{}
+{145}{Bueno, vos preguntasteis lo que Ristezze creía que pudiera valer...}{Bueno, vos preguntasteis lo que Ristezze creía que pudiera valer...}{}{}{}{}
+{146}{Bueno, tal vez hablemos de ello dentro de un rato...}{}{5}{}{159}{}
+{147}{E:}{}{5}{}{0}{}
+{148}{¿Quién se dirige a dónde está Ristezze y no está dispuesto a vender algo? ¡Ristezze ofrece los mejores precios, y tiene las cosas más increíbles...!}{¿Quién se dirige a dónde está Ristezze y no está dispuesto a vender algo? ¡Ristezze ofrece los mejores precios, y tiene las cosas más increíbles...!}{}{}{}{}
+{149}{Ya basta. A lo mejor ya hablaremos de eso más tarde...}{}{5}{}{159}{}
+{150}{E:}{}{5}{}{0}{}
+{151}{Comprendo. Los negocios son los negocios... Pero no estoy dispuesto a comprar una pieza si no sé de donde procede...}{Comprendo. Los negocios son los negocios... Pero no estoy dispuesto a comprar una pieza si no sé de donde procede...}{}{}{}{}
+{152}{¿Quién dijo que yo lo vendía?}{}{5}{lf4 1}{145}{}
+{153}{¿Quién dijo que yo lo vendía?}{}{5}{lf4 0}{148}{}
+{154}{Por supuesto que no. ¿En qué más puedo ayudaros?}{Por supuesto que no. ¿En qué más puedo ayudaros?}{}{}{}{}
+{155}{¿De qué está hecho?}{}{5}{lf9 0, lf14 0}{108}{}
+{156}{Me gustaría preguntar acerca del grabado de P. Schuyler e Hijos...}{}{5}{lf11 0}{202}{lf10 1}
+{157}{¿Cuánto creéis que podría valer algo así?}{}{5}{lf4 0, lf9 1, lf14 0}{164}{lf4 1}
+{158}{E:}{}{5}{}{0}{}
+{159}{¡Ahhh!  ¡Un hombre de los que le gustan a Ristezze!  Bueno, ¿en qué más puedo ayudaros?}{¡Ahhh!  ¡Una mujer de las que le gustan a Ristezze!  Bueno, ¿en qué más puedo ayudaros?}{}{}{}{}
+{160}{¿De qué está hecho?}{}{5}{lf9 0, lf14 0}{108}{}
+{161}{Me gustaría preguntar acerca del grabado de P. Schuyler e Hijos...}{}{5}{lf11 0}{202}{lf10 1}
+{162}{¿Cuánto creéis que podría valer algo así?}{}{5}{lf4 0, lf14 0}{164}{lf4 1}
+{163}{E:}{}{5}{}{0}{}
+{164}{Hmmm. Algo como esto... no sé. Es algo arriesgado... No os podría ofrecer más de 150 monedas de oro por él.  ¡Y eso es un regalo, amigo mío!  ¡Con mi suerte, es muy probable que sea falso o robado...!  ¡Pero son 150 monedas de oro!}{Hmmm. Algo como esto... no sé. Es algo arriesgado... No os podría ofrecer más de 150 monedas de oro por él.  ¡Y eso es un regalo, amiga mía!  ¡Con mi suerte, es muy probable que sea falso o robado...!  ¡Pero son 150 monedas de oro!}{}{}{}{}
+{165}{¡Trato hecho!}{}{5}{}{189}{}
+{166}{Yo creo que vale algo más...}{}{5}{ha 3}{169}{}
+{167}{Olvidadlo..  Unas cuantas preguntas más...}{}{5}{}{192}{}
+{169}{Comprendo.  ¿En cuánto estabais pensando?}{Comprendo.  ¿En cuánto estabais pensando?}{}{}{}{}
+{170}{Podría verlo claro si lo vendiera por 160...}{}{5}{ha -3}{177}{}
+{172}{De ninguna manera. No puedo dejarlo por menos de 170...}{}{5}{ha 4, ha -4}{180}{}
+{174}{¿Una rareza como ésta? 180 monedas de oro.}{}{5}{ha 5}{183}{}
+{176}{Olvidadlo..  Unas cuantas preguntas más...}{}{5}{}{192}{}
+{177}{Hmmm. Es un anillo precioso. ¡Hecho!}{Hmmm. Es un anillo precioso. ¡Hecho!}{}{}{}{in 2804, $$ 160}
+{178}{Gracias. Sólo una cosa más...}{}{5}{}{192}{}
+{179}{E:}{}{5}{}{0}{}
+{180}{¡Sois un hombre de negocios increíble! ¡Ristezze ha sido superado!  ¡Trato hecho!}{¡Sois una negociante increíble! ¡Ristezze ha sido superado!  ¡Trato hecho!}{}{}{}{in 2804, $$ 170}
+{181}{Gracias. Sólo una cosa más...}{}{5}{}{192}{}
+{182}{E:}{}{5}{}{0}{}
+{183}{¡Asombroso!  Ristezze se ha quedado estupefacto... Y derrotado.  ¡Trato hecho!}{¡Asombroso!  Ristezze se ha quedado estupefacto... Y derrotado.  ¡Trato hecho!}{}{}{}{in 2804, $$ 180}
+{184}{Gracias. Sólo una cosa más...}{}{5}{}{192}{}
+{185}{E:}{}{5}{}{0}{}
+{186}{No voy a rebajar ni un céntimo del precio fijado.  150 monedas de oro.}{No voy a rebajar ni un céntimo del precio fijado.  150 monedas de oro.}{}{}{}{lf7 1}
+{187}{De acuerdo.}{}{5}{}{189}{lf8 1}
+{188}{Pensaré en ello.  Pero antes unas cuantas preguntas más...}{}{5}{}{192}{}
+{189}{¡150 monedas de oro!  Aquí están.}{¡150 monedas de oro!  Aquí están.}{}{}{}{in 2804, $$ 150, lf9 1}
+{190}{Gracias.  Tengo unas cuantas preguntas, si no os importa...}{}{5}{}{192}{}
+{191}{E:}{}{5}{}{0}{}
+{192}{Claro.  Ristezze está aquí para serviros...}{Por Supuesto.  Ristezze está aquí para serviros...}{}{}{}{}
+{193}{¿De qué está hecho esto?}{}{5}{lf9 0, lf14 0}{108}{}
+{194}{Me gustaría preguntar acerca del grabado de P. Schuyler e Hijos...}{}{5}{lf11 0}{202}{lf10 1}
+{195}{¿Sabéis a quién corresponden las iniciales G.B.?}{}{5}{}{119}{}
+{196}{E:}{}{5}{}{0}{}
+{202}{¿P. Schuyler e Hijos?  Es una pieza muy importante en todo este rompecabezas, ¿eh, amigo mío?  Ristezze ha sido muy generoso con la información, ¿no?  ¿Qué tenéis vos que ofrecer a Ristezze?}{¿P. Schuyler e Hijos?  Es una pieza muy importante en todo este rompecabezas, ¿eh, amiga mía?  Ristezze ha sido muy generoso con la información, ¿no?  ¿Qué tenéis vos que ofrecer a Ristezze?}{}{}{}{}
+{203}{Habéis sido más que servicial... ¡Y MUY entendido!}{}{5}{ps 4, lf17 0}{209}{re +5}
+{204}{Habéis sido más que servicial... ¡Y MUY entendido!}{}{5}{ps -3, lf17 0}{345}{}
+{205}{¿Qué queréis a cambio?}{}{5}{qb1037 1}{353}{}
+{206}{Ahhh.  Tal vez no sepáis tanto como pensaba..}{}{5}{}{333}{re -5}
+{207}{E:}{}{5}{}{0}{}
+{209}{Ah, sí. La adulación os llevará A TODAS PARTES con Ristezze. Pero frustrar a Ristezze no es algo tan fácil, mi elocuente amigo. Bien, respecto a lo que podría necesitar Ristezze a cambio...  }{Ah, sí. La adulación os llevará A TODAS PARTES con Ristezze. Pero frustrar a Ristezze no es algo tan fácil, mi elocuente amiga. Bien, respecto a lo que podría necesitar Ristezze a cambio... }{}{}{}{}
+{210}{Olvidemos los negocios por un rato. Hablemos de vos...}{}{5}{}{215}{lc1 0}
+{211}{¿Y qué son los favores entre amigos? Respecto a P. Schuyler e Hijos...}{}{5}{}{285}{}
+{212}{Vale... ¿Qué es lo que queréis exactamente?}{}{5}{qb1037 1}{353}{}
+{213}{Quizás tenga que buscar un nuevo experto...}{}{5}{}{333}{}
+{214}{E:}{}{5}{}{0}{}
+{215}{Sí. Mi tema favorito. ¿Qué es exactamente lo que queréis saber? Hay tanto que contar...}{Sí. Mi tema favorito. ¿Qué es exactamente lo que queréis saber? Hay tanto que contar...}{}{}{}{}
+{216}{¿Quiénes son vuestros mejores clientes? ¿Los elfos, los enanos...?}{}{5}{}{291}{}
+{217}{¿Qué clase de maravillas habéis contemplado? ¿Y dónde?}{}{5}{}{221}{                  }
+{218}{¿Cómo es que alguien tan magnífico como vos, trabaja en una chabola como ésta?}{}{5}{}{333}{}
+{219}{E:}{}{5}{}{0}{}
+{221}{¡Oh, las cosas que ha visto Ristezze, amigo mío!  Lo más profundo de las antiquísimas cavernas de los Enanos, donde los diamantes cuelgan como grandes arañas de luces, y el oro corre en vetas tan amplias como ríos...}{¡Oh, las cosas que ha visto Ristezze, amiga mía!  Lo más profundo de las antiquísimas cavernas de los Enanos, donde los diamantes cuelgan como grandes arañas de luces, y el oro corre en vetas tan amplias como ríos...}{}{}{}{}
+{222}{¡Qué raro!... Los enanos no suelen consentir que haya humanos en sus lares...}{}{5}{}{297}{}
+{223}{Si vendieseis palabras vacías, ¡seríais rico!}{}{5}{}{333}{}
+{224}{Absolutamente fascinante... vuestras descripciones son encantadoras...}{}{5}{}{227}{}
+{225}{E:}{}{5}{}{0}{}
+{227}{¿Eso creéis?  Dejadme deciros algo sobre los elfos, y sus hogares esculpidos en las ramas de los bosques más viejos, donde las sombras cuelgan tan espesas como hojas y el aire es como un aroma terroso.  Ágiles figuras cubiertas de gracia y sabiduría...}{¿Eso creéis?  Dejadme deciros algo sobre los elfos, y sus hogares esculpidos en las ramas de los bosques más viejos, donde las sombras cuelgan tan espesas como hojas y el aire es como un aroma terroso.  Ágiles figuras cubiertas de gracia y sabiduría...}{}{}{}{}
+{228}{No lo sé con certeza. No había oído tantas tonterías en toda mi vida.}{}{5}{}{333}{}
+{229}{Concededme un momento... La sensación me abruma...}{}{5}{}{233}{}
+{230}{He oído decir que NINGÚN hombre ha visto las ciudades elfas...}{}{5}{}{303}{}
+{231}{E:}{}{5}{}{0}{}
+{233}{¡Y las ciudades, amigo mío!  ¡Las ciudades de los hombres!  La Antigua Caladon, donde el antiguo y austero templo Panarii es un testamento marmóreo para la adoración humana, y los viejos muelles de piedra que han soportado la furia de los océanos durante mil años...}{¡Y las ciudades, amiga mía!  ¡Las ciudades de los hombres!  La Antigua Caladon, donde el antiguo y austero templo Panarii es un testamento marmóreo para la adoración humana, y los viejos muelles de piedra que han soportado la furia de los océanos durante mil años...}{}{}{}{}
+{234}{¡Y vos, Ristezze!  ¡Os deben conocer en todas esas ciudades!}{}{5}{}{239}{}
+{235}{Lo último que oí es que estaban reparando los muelles...}{}{5}{}{308}{}
+{236}{E:}{}{5}{}{0}{}
+{239}{¡Todas conocen a Ristezze! ...el que cabalgó una vez sobre el carruaje tachonado de gemas de los Garrinburg, que caminó por los jardines colgantes del viejo Arland entre barones y poderosos, que lanzó lirios en las cacerías de lobos del Valle Huntington...}{¡Todas conocen a Ristezze!  El que cabalgó una vez sobre el carruaje tachonado de gemas de los Garrinburg, que caminó por los jardines colgantes del viejo Arland entre barones y poderosos, que lanzó lirios en las cacerías de lobos del Valle Huntington...}{}{}{}{}
+{240}{¿Y esos Garringsburg son de Westing o de Falsburg?}{}{5}{}{313}{}
+{241}{¿El Valle de Huntington no es ahora un manicomio?}{}{5}{}{313}{}
+{242}{Y entre los hombres del comercio, vos brillasteis como el sol...}{}{5}{}{245}{}
+{243}{E:}{}{5}{}{0}{}
+{245}{¡Sí! ¡Ristezze era un dios!  La dinastía bancaria de los Willoughsby, eran para Ristezze, como niños pidiendo juguetes.  En una ocasión, Ristezze ocupó el sitio más favorecido del Bazar de Meloren, donde las concubinas pagan por sus vestidos y perfumes en rubíes y diamantes...}{¡Sí! ¡Ristezze era un dios!  La dinastía bancaria de los Willoughsby, eran para Ristezze, como niños pidiendo juguetes.  En una ocasión, Ristezze ocupó el sitio más favorecido del Bazar de Meloren, donde las concubinas pagan por sus vestidos y perfumes en rubíes y diamantes...}{}{}{}{}
+{246}{Contadme más cosas... Deben haber habido otros como vos...}{}{5}{}{251}{}
+{251}{¡Hubo tantos y tantos!  Los Derringer de Cumbria, los Beaurigard y los Wexel de O'Banion Este, los Kipling de Gran Recodo...}{¡Hubo tantos y tantos!  Los Derringer de Cumbria, los Beaurigard y los Wexel de O'Banion Este, los Kipling de Gran Recodo...}{}{}{}{}
+{252}{¡Y los Schuyler!  ¿De dónde eran ellos?}{}{5}{}{318}{}
+{253}{Y contadme... ¿Dónde eran más poderosos los hombres como vos?  ¿En Caladon?}{}{5}{}{257}{}
+{254}{E:}{}{5}{}{0}{}
+{257}{¡No!  ¡En Tarant!  ¡La ciudad más grande de todas! Tarant, como una gran bestia dormida en las aguas poco profundas del golfo de Morbihan.  ¡Tarant, la valiente y curtida en mil batallas, con sus caminos y paseos formando una caótica malla intercalada de castillos y monolíticos edificios comerciales!   }{¡No!  ¡En Tarant!  ¡La ciudad más grande de todas! Tarant, como una gran bestia dormida en las aguas poco profundas del golfo de Morbihan.  ¡Tarant, la valiente y curtida en mil batallas, con sus caminos y paseos formando una caótica malla intercalada de castillos y monolíticos edificios comerciales!   }{}{}{}{}
+{258}{¡Qué bajo habéis caído, oh, gran Ristezze!}{}{5}{}{323}{}
+{259}{Por favor, habladme de los hombres de la industria... ¿Cómo son?}{}{5}{}{263}{}
+{260}{E:}{}{5}{}{0}{}
+{263}{¡Cómo la realeza!  Reyes y Príncipes, con sus barcos repletos de bienes y mercancías, tributos de tierras lejanas y cercanas! }{¡Cómo la realeza!  Reyes y Príncipes, con sus barcos repletos de bienes y mercancías, tributos de tierras lejanas y cercanas! }{}{}{}{}
+{264}{¡Y los Schuyler!  ¡Deben de haber sido los mejores de todos!}{}{5}{}{328}{}
+{265}{Vuestro relato es tan convincente.  ¿Quiénes son esos grandes hombres?}{}{5}{}{269}{}
+{266}{E:}{}{5}{}{0}{}
+{269}{¡Hay tantos en Tarant!  Los Moore, los Preston, los Tarrelon-Dunne.  ¡Y los Schuyler de la Calle del Condado De Devon 44!  Esos Schuyler tan extraños quienes, como yo mismo, comercian con lo raro y lo insólito...}{¡Hay tantos en Tarant!  Los Moore, los Preston, los Tarrelon-Dunne.  ¡Y los Schuyler de la Calle del Condado De Devon 44!  Esos Schuyler tan extraños quienes, como yo mismo, comercian con lo raro y lo insólito...}{}{}{}{}
+{270}{Eso parece tan fascinante.  Me encantaría viajar a Tarant...}{}{5}{}{275}{}
+{275}{Oh, deberíais hacerlo..  Aunque solamente fuera para ver por una vez sus ríos y sus puentes, sus fábricas, sus cielos adornados con máquinas voladoras y su seno surcado por las vías de estruendosos trenes...}{Oh, deberíais hacerlo..  Aunque solamente fuera para ver por una vez sus ríos y sus puentes, sus fábricas, sus cielos adornados con máquinas voladoras y su seno surcado por las vías de estruendosos trenes...}{}{}{}{}
+{276}{No sé muy bien donde está Tarant... ¿Podríais señalármelo en mi mapa?}{}{5}{}{281}{}
+{281}{Claro.  Si la veis, ¡decidle que Ristezze le envía recuerdos!  ¡Que os vaya bien, amigo mío!}{Claro.  Si la veis, ¡decidle que Ristezze le envía recuerdos!  ¡Que os vaya bien, amiga mía!}{}{}{}{mm 21, ss 1, xp 3, ru 2031, gf2697 1, qu1011 2}
+{282}{Lo mismo digo, Ristezze. }{}{5}{}{}{lf11 1}
+{285}{No mezclemos los negocios y el placer amigo mío.  Centrémonos en lo que estábamos hablando... Lo que voy a necesitar de vos a cambio de información...}{No mezclemos los negocios y el placer amiga mía.  Centrémonos en lo que estábamos hablando... Lo que voy a necesitar de vos a cambio de información...}{}{}{}{}
+{286}{Me olvidé.  Por qué no hablamos de vos en vez de eso...}{}{5}{}{215}{lc1 1}
+{287}{Claro.  ¿Qué necesitáis exactamente?}{}{5}{qb1037 1}{353}{}
+{288}{Vuestros modales dejan mucho que desear...}{}{5}{}{333}{}
+{289}{E:}{}{5}{}{0}{}
+{291}{¿Mis mejores clientes?  ¡Ristezze es un comerciante!  Ristezze nunca traicionaría esa confianza.  Ahora, volviendo a lo que Ristezze necesitaría de vos...}{¿Mis mejores clientes?  ¡Ristezze es un comerciante!  Ristezze nunca traicionaría esa confianza.  Ahora, volviendo a lo que Ristezze necesitaría de vos...}{}{}{}{}
+{292}{Lo siento de veras. ¡Hablemos del mundo de Ristezze!}{}{5}{lc1 0}{221}{lc1 1}
+{293}{Lo siento de veras. ¡Hablemos del mundo de Ristezze!}{}{5}{lc1 1}{333}{lf17 1}
+{294}{Claro.  ¿Qué necesitáis exactamente?}{}{5}{qb1037 1}{353}{}
+{295}{Vuestros modales dejan mucho que desear...}{}{5}{}{333}{}
+{296}{E:}{}{5}{}{0}{}
+{297}{¿Estáis cuestionando mi experiencia en dichas materias?}{¿Estáis cuestionando mi experiencia en dichas materias?}{}{}{}{}
+{298}{¡Nunca! Vuestras palabras... Son tan sensacionales...}{}{5}{lc1 0}{227}{lc1 1}
+{299}{¡Nunca! Vuestras palabras... Son tan sensacionales...}{}{5}{lc1 1}{333}{lf17 1}
+{300}{E:}{}{5}{}{}{}
+{303}{¿Me estáis llamando mentiroso?}{¿Me estáis llamando mentiroso?}{}{}{}{}
+{304}{Por supuesto que no... Por favor, olvidad mi torpeza y proseguid...}{}{5}{lc1 0}{233}{lc1 1}
+{305}{Por supuesto que no... Por favor, olvidad mi torpeza y proseguid...}{}{5}{lc1 1}{333}{lf17 1}
+{306}{E:}{}{5}{}{0}{}
+{308}{¿Qué?  Quizás... ¡Oh tonterías!  Has hecho que Ristezze perdiera el hilo de lo que estaba pensando...}{¿Qué?  Quizás... ¡Oh tonterías!  Has hecho que Ristezze perdiera el hilo de lo que estaba pensando...}{}{}{}{}
+{309}{¡Lo siento!  ¿Erais conocido en las ciudades, Ristezze?}{}{5}{lc1 0}{239}{lc1 1}
+{310}{¡Lo siento!  ¿Erais conocido en las ciudades, Ristezze?}{}{5}{lc1 1}{333}{lf17 1}
+{311}{E:}{}{5}{}{0}{}
+{313}{¿Y acaso importan esos detalles cuando Ristezze está recordando?  ¿Es que no tenéis alma?  Oh, quizás deberíamos volver a la conversación que manteníamos hace un instante...}{¿Y acaso importan esos detalles cuando Ristezze está recordando?  ¿Es que no tenéis alma?  Oh, quizás deberíamos volver a la conversación que manteníamos hace un instante...}{}{}{}{}
+{314}{¡No!  ¡Por favor continuad!  ¿Erais el mejor comerciante de todos?}{}{5}{lc1 0}{245}{lc1 1}
+{315}{¡No!  ¡Por favor continuad!  ¿Erais el mejor comerciante de todos?}{}{5}{lc1 1}{333}{lf17 1}
+{316}{E:}{}{5}{}{0}{}
+{318}{¿Los Schuyler...?  ¡Esperad!  ¿Por qué me estáis preguntando sobre ellos?  ¿No estuvimos hablando de ellos anteriormente?}{¿Los Schuyler...?  ¡Esperad!  ¿Por qué me estáis preguntando sobre ellos?  ¿No estuvimos hablando de ellos anteriormente?}{}{}{}{}
+{319}{Creo que no.  ¿No eran los Smythe de Dernholm o Bingham?}{}{5}{lc1 0}{257}{lc1 1}
+{320}{Creo que no.  ¿No eran los Smythe de Dernholm o Bingham?}{}{5}{lc1 1}{333}{lf17 1}
+{321}{E:}{}{5}{}{0}{}
+{323}{¿Qué queréis decir?  ¿Estáis menospreciando a Ristezze?...}{¿Qué queréis decir?  ¿Estáis menospreciando a Ristezze?...}{}{}{}{}
+{324}{¡Por supuesto que no!  ¡Decidme cómo son los comerciantes en Tarant!}{}{5}{lc1 0}{263}{lc1 1}
+{325}{¡Por supuesto que no!  ¡Decidme cómo son los comerciantes en Tarant!}{}{5}{lc1 1}{333}{lf17 1}
+{326}{E:}{}{5}{}{0}{}
+{328}{¿Los Schuyler...?  ¡Esperad!  ¿Por qué me estáis preguntando sobre ellos?  ¿No estuvimos hablando de ellos anteriormente?}{¿Los Schuyler...? ¡Esperad!  ¿Por qué me estáis preguntando sobre ellos?  ¿No estuvimos hablando de ellos anteriormente?}{}{}{}{}
+{329}{¡Olvidaos de ellos!... ¡Hablemos de los grandes hombres de Tarant!}{}{5}{lc1 0}{269}{lc1 1}
+{330}{¡Olvidaos de ellos!... ¡Hablemos de los grandes hombres de Tarant!}{}{5}{lc1 1}{333}{lf17 1}
+{331}{E:}{}{5}{}{0}{}
+{333}{Ristezze observa que vos no aprendisteis jamás las excelencias del protocolo comercial.  Vayamos al grano, entonces... Ristezze tiene información que vos necesitáis.  Ristezze necesita algo a cambio.}{Ristezze observa que vos no aprendisteis jamás las excelencias del protocolo comercial.  Vayamos al grano, entonces... Ristezze tiene información que vos necesitáis.  Ristezze necesita algo a cambio.}{}{}{}{}
+{334}{Bien. ¿Qué estáis buscando?}{}{5}{qb1037 1}{353}{}
+{335}{No toleraré ningún sarcasmo de un bufón del tres al cuarto..}{}{5}{}{338}{re -10}
+{336}{Tal vez me haya pasado de la raya.  Que paséis un buen día...}{}{5}{}{0}{}
+{338}{¡Qué! ¡Cuidad vuestro lenguaje, forastero! Han pasado muchos años desde que Ristezze empuñó el estoque, pero os aseguro que la destreza de Ristezze es inigualable...}{¡Qué! ¡Cuidad vuestro lenguaje, forastera! Han pasado muchos años desde que Ristezze empuñó el estoque, pero os aseguro que la destreza de Ristezze es inigualable...}{}{}{}{}
+{339}{Perdonadme.  Por favor, explicadme lo que queríais...}{}{5}{qb1037 1}{353}{}
+{340}{Por favor.  Vos tendríais problemas para contener vuestro aliento.}{}{5}{}{}{re -10,co, fl 343}
+{341}{Me despido de vos.}{}{5}{}{0}{}
+{343}{¡En guardia, necio! ¡Probad el acero de Ristezze!}{¡En guardia, estúpida! ¡Probad el acero de Ristezze!}{}{}{}{}
+{345}{Ristezze se ha dado cuenta de vuestro intento tan mal disimulado para coaccionarlo mediante la adulación. No soy ningún neófito ante las artimañas de las charlatanas. Yendo al grano... Ristezze tiene la información que necesitáis. Pero Ristezze quiere algo a cambio.}{Ristezze se ha dado cuenta de vuestro intento tan mal disimulado para coaccionarlo mediante la adulación. No soy ningún neófito ante las artimañas de los charlatanes. Yendo al grano... Ristezze tiene la información que necesitáis. Pero Ristezze quiere algo a cambio.}{}{}{}{}
+{346}{Bien. ¿Qué estáis buscando?}{}{5}{qb1037 1}{353}{}
+{347}{No toleraré ningún sarcasmo de un bufón del tres al cuarto..}{}{5}{}{338}{re -10}
+{348}{Tal vez me haya pasado de la raya.  Que paséis un buen día...}{}{5}{}{0}{}
+{353}{Bien... Ristezze es un coleccionista de cosas raras y maravillosas... ¿Tenéis quizás algún objeto que pudierais añadir a la colección de Ristezze?}{Bien... Ristezze es un coleccionista de cosas raras y maravillosas... ¿Tenéis quizás algún objeto que pudierais añadir a la colección de Ristezze?}{}{}{}{}
+{354}{¿Qué cosas estáis buscando exactamente?}{}{5}{}{357}{}
+{355}{E:}{}{5}{}{0}{}
+{357}{De hecho son dos cosas.  Si fuerais capaz de encontrar una cámara (¡qué maravilla tecnológica!), o algo de Bessie Toone, Ristezze podría hablaros de P. Schuyler e Hijos y de dónde podríais encontrarlos...}{De hecho son dos cosas.  Si fuerais capaz de encontrar una cámara (¡qué maravilla tecnológica!), o algo de Bessie Toone, Ristezze podría hablaros de P. Schuyler e Hijos y de dónde podríais encontrarlos...}{}{}{}{qu1037 1, lf 13 1}
+{358}{Me parece justo.  Volveré con una de ellas o con ambas.}{}{5}{}{0}{lf18 1, qu1037 2}
+{359}{¿Y dónde voy yo a encontrar una cámara?}{}{5}{ni 5607}{397}{}
+{360}{¿Y quién fue Bessie Toone?}{}{5}{ni 5606}{378}{}
+{361}{Ya tengo la cámara.  Negociemos...}{}{5}{in 5607, ni 5606}{-8}{in 5607}
+{362}{Ya tengo algo de Bessie Toone.  Negociemos...}{}{5}{in 5606, ni 5607}{-16}{in 5606}
+{363}{Afortunadamente, tengo ambas cosas.}{}{5}{in 5606, in 5607}{374}{}
+{364}{E:}{}{5}{}{0}{}
+{367}{¡Maravilloso! Ristezze os dirá, ahora, lo que deseáis saber. P. Schuyler e Hijos son unos joyeros de Tarant de muy buena reputación. Una extraña familia, pero que SIEMPRE hace buenos negocios. Dadme... Ristezze también os hará una señal en vuestro mapa. Su dirección en la ciudad es en el 44 de la Calle del Condado De Devon. ¡Buena suerte, amigo mío!}{¡Maravilloso! Ristezze os dirá, ahora, lo que deseáis saber. P. Schuyler e Hijos son unos joyeros de Tarant de muy buena reputación. Una extraña familia, pero que SIEMPRE hace buenos negocios. Dadme... Ristezze también os hará una señal en vuestro mapa. Su dirección en la ciudad es en el 44 de la Calle del Condado De Devon. ¡Buena suerte, amiga mía!}{}{}{}{mm 21, qu1037 4, lf11 1, ss 1, ru 2031, qu1011 2}
+{368}{Muchas gracias, Ristezze.  Que paséis un buen día...}{}{5}{}{0}{}
+{370}{¡Maravilloso!  Entonces Ristezze os dirá, ahora, lo que deseáis saber.  P. Schuyler e Hijos son unos joyeros de Tarant de muy buena reputación. Una extraña familia, pero que SIEMPRE hace buenos negocios. Dadme... Ristezze también os hará una señal en vuestro mapa. Su dirección en la ciudad es en el 44 de la Calle del Condado De Devon. ¡Buena suerte, amigo mío!}{¡Maravilloso! Ristezze os dirá, ahora, lo que deseáis saber. P. Schuyler e Hijos son unos joyeros de Tarant de muy buena reputación. Una extraña familia, pero que SIEMPRE hace buenos negocios. Dadme... Ristezze también os hará una señal en vuestro mapa. Su dirección en la ciudad es en el 44 de la Calle del Condado De Devon. ¡Buena suerte, amiga mía!}{}{}{}{mm 21, qu1037 4, lf11 1, ss 1, ru 2031, qu1011 2}
+{371}{Muchas gracias, Ristezze.  Que paséis un buen día...}{}{5}{}{0}{}
+{374}{Excelente, amigo mío. ¿Y cuál de ellas queréis entregar a cambio de la información sobre P. Schuyler e Hijos?}{Excelente, amiga mía. ¿Y cuál de ellos queréis entregar a cambio de la información sobre P. Schuyler e Hijos?}{}{}{}{}
+{375}{Creo que la cámara.  Tomad...}{}{5}{}{-8}{in 5607}
+{376}{La bota de Bessie Toone es el canje más apropiado de las dos... aquí tenéis...}{}{5}{}{-16}{in 5606}
+{378}{Bessie Toone fue la propietaria de la vieja mina que hay exactamente al norte del pueblo.  Se rumorea que un buen día entró en la mina, despidió a todos los trabajadores y desapareció en sus galerías. Jamás volvieron a verla...}{Bessie Toone fue la propietaria de la vieja mina que hay exactamente al norte del pueblo.  Se rumorea que un buen día entró en la mina, despidió a todos los trabajadores y desapareció en sus galerías. Jamás volvieron a verla...}{}{}{}{}
+{379}{Suena a una vieja y extraña bruja.}{}{5}{}{386}{}
+{380}{¿Dónde podría buscar sus cosas? ¿En la mina?}{}{5}{}{392}{}
+{381}{¿Y en cuanto a la cámara? ¿Dónde puedo encontrar una?}{}{5}{}{397}{}
+{382}{E:}{}{5}{}{0}{}
+{386}{Sí, pero ella es casi una leyenda en Colinas Cubiertas... Y al parecer, los mitos rurales y la parafernalia que los acompaña son el último grito en Tarant en estos días... Ristezze vio una exposición en H.T. Parnell que no os podríais ni imaginar...}{Sí, pero ella es casi una leyenda en Colinas Cubiertas... Y al parecer, los mitos rurales y la parafernalia que los acompaña son el último grito en Tarant en estos días... Ristezze vio una exposición en H.T. Parnell que no os podríais ni imaginar...}{}{}{}{}
+{387}{De acuerdo. Volveré cuando haya encontrado una de las dos cosas o ambas.}{}{5}{}{0}{lf18 1, qu1037 2}
+{388}{¿Dónde podría buscar sus cosas? ¿En la mina?}{}{5}{}{392}{}
+{389}{¿Y en cuanto a la cámara? ¿Dónde puedo encontrar una?}{}{5}{}{397}{}
+{390}{Lo pensaré y ya volveré...}{}{5}{}{0}{}
+{392}{Sí.  Ristezze diría que es el mejor sitio para buscar.}{Sí.  Ristezze diría que es el mejor sitio para buscar.}{}{}{}{}
+{393}{De acuerdo. Volveré cuando haya encontrado una de las dos cosas o ambas.}{}{5}{}{0}{lf18 1, qu1037 2}
+{394}{¿Y en cuanto a la cámara? ¿Dónde puedo encontrar una?}{}{5}{}{397}{}
+{395}{Lo pensaré y ya volveré...}{}{5}{}{0}{}
+{397}{¿Una cámara? No tengo ni idea... Ristezze sabe que nadie de Colinas Cubiertas tiene una.  Pero eso es lo que Ristezze necesita, así que es cosa vuestra que encontréis una...}{¿Una cámara? No tengo ni idea... Ristezze sabe que nadie de Colinas Cubiertas tiene una.  Pero eso es lo que Ristezze necesita, así que es cosa vuestra que encontréis una...}{}{}{}{}
+{398}{De acuerdo. Volveré cuando haya encontrado una de las dos cosas o ambas.}{}{5}{}{0}{lf18 1, qu1037 2}
+{399}{¿Y quién fue Bessie Toone?}{}{5}{}{378}{}
+{400}{Lo pensaré y ya volveré...}{}{5}{}{0}{}
+{407}{¡Dios santo!  ¡Un idiota!  Apártate de Ristezze... ¡fuera!  No tengo ni tiempo ni nada que tratar con palurdos!}{¡Dios santo!  ¡Una idiota!  Apártate de Ristezze... ¡fuera!  No tengo ni tiempo ni nada que tratar con tontainas!}{}{}{}{}
+{408}{¡Yo querer ser amigos!  ¡Mi gustar hombre elegante!}{}{-4}{}{417}{}
+{409}{[Sollozo.]  Yo disculpar.  Dejar en paz hombre elegante...}{}{-4}{}{0}{}
+{417}{Oh, está bien... Ristezze tiene su corazoncito... ¿Qué quieres?}{Oh, está bien... Ristezze tiene su corazoncito... ¿Qué quieres?}{}{}{}{}
+{418}{B:}{}{-4}{}{}{}
+{419}{¡Tener preguntas sobre anillo! [Enseñas o describes el anillo.]}{}{-4}{ss -1}{424}{}
+{420}{¡Yo encontrar cámara, hombre elegante! [Se la das...]}{}{-4}{ni 5606, in 5607, qu1037 2}{-8}{in 5607}
+{421}{¡Yo tener bota de vieja señora!  ¡Mirar! [Se la das...]}{}{-4}{in 5606, ni 5607, qu1037 2}{-16}{in 5606}
+{422}{¡Yo tener cámara Y cosa de señora!  ¿Tú ver?  [Se las das...]}{}{-4}{in 5606, in 5607, qu1037 2}{-24}{in 5606, in 5607}
+{423}{¡A-diós!}{}{-4}{}{0}{}
+{424}{Interesante.  Ristezze no sabe DONDE ha obtenido alguien tan lento como tú, un anillo tan precioso, pero no importa... Err...  ¿QUÉ QUIERES SABER?}{Interesante.  Ristezze no sabe DONDE ha obtenido alguien tan lento como tú, un anillo tan precioso, pero no importa... Err...  ¿QUÉ QUIERES SABER?}{}{}{}{}
+{425}{¿Qué querer decir 'Pe Sk-k-u-lerr-rr'?}{}{-4}{lf16 0}{440}{}
+{426}{¿Qué ser Ge Be? ¿Q-q-quién Ge Be?}{}{-4}{}{430}{}
+{427}{¿Tú querer comprar anillo, Bos-s-tez-z-e?}{}{-4}{in 2804, lf15 0}{435}{}
+{428}{Yo marchar a-diós.}{}{-4}{}{0}{}
+{430}{¿G.B.?  Probablemente sean las iniciales de alguien.  Errr... NO LO SÉ. (Esto es TAN degradante...)}{¿G.B.?  Probablemente sean las iniciales de alguien.  Errr... NO LO SÉ. (Esto es TAN degradante...)}{}{}{}{}
+{431}{¿Qué querer decir 'Pe Sk-k-u-lerr-rr'?}{}{-4}{lf16 0}{440}{}
+{432}{¿Tú querer comprar anillo, Bos-s-tez-z-e?}{}{-4}{in 2804, lf15 0}{435}{}
+{433}{Hora yo marchar.}{}{-4}{}{0}{}
+{435}{¡RISTEZZE!  ¡Es RISTEZZE!  No Bost... ¡Oh, a la porra con eso!  ¿Si Ristezze quiere comprar tu anillo?  ¡Sí!  ¡DOY BUEN PRECIO!  ¡15 MONEDAS DE ORO!  ¡ES MUUUCHO ORO!}{¡RISTEZZE!  ¡Es RISTEZZE!  No Bost... ¡Oh, a la porra con eso!  ¿Si Ristezze quiere comprar tu anillo?  ¡Sí!  ¡DOY BUEN PRECIO!  ¡15 MONEDAS DE ORO!  ¡ES MUUUCHO ORO!}{}{}{}{}
+{436}{¡Sí!  ¡ORO, ORO, ORO!  ¡Tomar anillo! }{}{-4}{}{455}{lf15 1}
+{437}{Errr... no, mí gustar anillo bonito.  ¡Yo quedar!  ¿Qué ser Ge Be?}{}{-4}{}{430}{}
+{438}{Yo marchar a-diós.}{}{-4}{}{0}{}
+{440}{¿P. Schuyler e Hijos?  Hmmm.  Uh... RISTEZZE NECESITA QUE HAGAS ALGO... DESPUÉS RISTEZZE CONTARTE LO DE P. SCHUYLER... ¿VALE?}{¿P. Schuyler e Hijos?  Hmmm.  Uh... RISTEZZE NECESITA QUE HAGAS ALGO... DESPUÉS RISTEZZE CONTARTE LO DE P. SCHUYLER... ¿VALE?}{}{}{}{qu1037 1}
+{441}{Uh...  ¡Sí!  ¡Yo ayudar pantalones elegantes!  ¿Qué querer yo hacer?}{}{-4}{}{445}{}
+{442}{¿Qué ser Ge Be? ¿Q-q-quién Ge Be?}{}{-4}{}{430}{}
+{443}{¿Tú querer comprar anillo, Bos-s-tez-z-e?}{}{-4}{in 2804, lf15 0}{435}{}
+{444}{Yo aburrirme.  Yo marchar.}{}{-4}{}{0}{}
+{445}{(Ristezze no había visto nunca nada tan patético...) UH... ¡SI ENCUENTRAS UNA CÁMARA PARA RISTEZZE, RISTEZZE TE AYUDARÁ!  O ENCUENTRA ALGO DE BESSIE TOONE (y espero que esto no tenga que explicarlo...) Y RISTEZZE TE AYUDARÁ!  ¡O LAS DOS COSAS!}{(Ristezze no había visto nunca nada tan patético...) UH... ¡SI ENCUENTRAS UNA CÁMARA PARA RISTEZZE, RISTEZZE TE AYUDARÁ!  O ENCUENTRA ALGO DE BESSIE TOONE (y espero que esto no tenga que explicarlo...) Y RISTEZZE TE AYUDARÁ!  ¡O LAS DOS COSAS!}{}{}{}{}
+{446}{¿Be-ss-i  Tuu-u-nn-e?  ¿Quién?}{}{-4}{ni 5606, ni 5607}{452}{}
+{447}{¡Vale!  ¡Yo encontrar y volver!  ¡A-diós!}{}{-4}{ni 5606, ni 5607}{0}{qu1037 2}
+{448}{¡Yo conseguir cámara, hombre elegante! [Se la das...]}{}{-4}{ni 5606, in 5607}{-8}{in 5607}
+{449}{Uh... ¡Yo tener bota de vieja señora!  ¡Mirar! [Se la das...]}{}{-4}{in 5606, ni 5607}{-16}{in 5606}
+{450}{¡Yo tener cámara Y cosa de señora!  ¿Tú ver?  [Se las das...]}{}{-4}{in 5606, in 5607}{-24}{in 5606, in 5607}
+{451}{No... no parecer divertido.  Yo marchar ahora.}{}{-4}{}{0}{}
+{452}{BESSIE TOONE VIEJA SEÑORA MUERTA.  ¿TAL VEZ ENCUENTRES ALGO DE ELLA EN SU MINA?  ¡UNA MINA TENEBROSA!}{BESSIE TOONE VIEJA SEÑORA MUERTA.  ¿TAL VEZ ENCUENTRES ALGO DE ELLA EN SU MINA?  ¡UNA MINA TENEBROSA! }{}{}{}{}
+{453}{¡Mí no tener miedo!  ¡Yo conseguir cámara o cosas de señora muerta!  ¡Las dos tal vez!  ¡A-diós!}{}{-4}{}{0}{qu1037 2}
+{454}{No... tú buscar.  Yo ir a jugar.}{}{-4}{}{0}{}
+{455}{¡Gracias!  ¿TIENES MÁS PREGUNTAS? (Nace una a cada minuto...)}{¡Gracias!  ¿TIENES MÁS PREGUNTAS? (Nace una a cada minuto...))}{}{}{}{$$15}
+{456}{¿Qué querer decir 'Pe Sk-k-u-lerr-rr'?}{}{-4}{lf16 0}{440}{}
+{457}{¿Qué ser Ge Be? ¿Q-q-quién Ge Be?}{}{-4}{}{430}{}
+{458}{E:}{}{-4}{}{0}{}
+{459}{(Increíble...)  ¡MUY BONITA!  ¡Muchas gracias!  (Je, Je).  ¡DE ACUERDO!  P. SCHUYLER E HIJOS ES UNA COMPAÑÍA... ¡VENDEN COSAS BONITAS!}{(Increíble...)  ¡MUY BONITA!  ¡Muchas gracias!  (Je, Je).  ¡DE ACUERDO!  P. SCHUYLER E HIJOS ES UNA COMPAÑÍA... ¡VENDEN COSAS BONITAS!}{}{}{}{qu1037 4}
+{460}{Uhh... vale...}{}{-4}{}{461}{}
+{461}{¡ESTÁN EN TARANT!  ¡GRAN CIUDAD!}{¡ESTÁN EN TARANT!  ¡GRAN CIUDAD!}{}{}{}{}
+{462}{¿Te-e-r-r-ant?}{}{-4}{}{464}{}
+{464}{Por todos los diablos... hasta Ristezze tienes sus límites... MIRA, TE LO MARCARÉ EN TU MAPA.  ¡LA DIRECCIÓN ES, CAMINO DEL CONDADO DE DEVON, 44!}{Por todos los diablos... hasta Ristezze tienes sus límites... MIRA, TE LO MARCARÉ EN TU MAPA.  ¡LA DIRECCIÓN ES, CAMINO DEL CONDADO DE DEVON, 44!}{}{}{}{mm 21, ss 1, xp 3, ru 2031, qu1011 2, lf16 1}
+{465}{¡Muchas gracias, hombre elegante!}{}{-4}{}{0}{}
+{467}{Ristezze es un buen hombre, pero hay algo en ti que lo saca de sus casillas.  ¡Lárgate...!}{Ristezze es un buen hombre, pero hay algo en ti que lo saca de sus casillas.  ¡Lárgate...!}{}{}{}{}
+{468}{Por favor... tratemos de solucionar esto...}{}{5}{}{476}{re +10}
+{469}{Vais a pagar esto muy caro...}{}{5}{}{}{re -10, co, fl 343}
+{470}{Yo a veces hacer tonterías, ¡pero yo buena persona...!}{}{-4}{}{417}{re +10}
+{471}{¡Hombre elegante hablar como señorita!  ¡Ja Ja Ja!}{}{-4}{}{}{re -10, co, fl 343}
+{472}{Ya veo que no cambiáis de idea.  Adiós.}{}{5}{}{0}{}
+{473}{[Sollozo, sollozo.]  Muy bien... tú herir sentimientos... adiós.}{}{-4}{}{0}{}
+{476}{Eh... Tal vez.  Todavía sois bastante repugnante, aunque quizás de una manera en la que no podéis ayudar...}{Eh... Tal vez.  Todavía sois bastante repugnante, aunque quizás de una manera en la que no podéis ayudar...}{}{}{}{}
+{477}{Estoy haciendo lo imposible por impresionaros...}{}{5}{}{481}{re +5}
+{478}{Vuestras tripas serán con toda seguridad, una repugnante visión...}{}{5}{}{}{re -10, co, fl 343}
+{479}{Siento que veáis las cosas de esta forma.  Me marcharé.}{}{5}{}{0}{}
+{481}{Oh, de acuerdo... Me habéis convencido.  Tal vez SEÁIS pasable...}{Oh, de acuerdo... Me habéis convencido.  Tal vez SEÁIS pasable...}{}{}{}{}
+{482}{Me alegro mucho.  ¿Os puedo preguntar quién sois?}{}{5}{me 0}{15}{}
+{483}{Muchas gracias, Ristezze.  ¿Podría haceros unas cuantas preguntas?}{}{5}{me 1}{30}{}
+{484}{E:}{}{1}{}{0}{}
+{485}{Ohhh... ¿Dónde estoy?  ¿Qué le ha pasado a Ristezze?  ¡Ristezze está sufriendo!  Oh... ¡El dolor!...}{Ohhh... ¿Dónde estoy ?  ¿Qué le ha pasado a Ristezze?  ¡Ristezze está sufriendo!  Oh... ¡El dolor!...}{}{}{}{}
+{486}{Estáis muerto, mercader.  Es hora de hablar...}{}{5}{}{491}{}
+{487}{¡Tú muerto, Bostezze!  ¡Tú contestar preguntas, ahora!}{}{-4}{}{491}{}
+{488}{E:}{}{5}{}{0}{}
+{489}{E:}{}{-4}{}{0}{}
+{491}{Oh...  ¡Dios mío!  ¡No!  ¡Ristezze no puede estar muerto!  ¡Y el dolor!  Duele, así que... ¡Ristezze no quiere estar muerto...!}{Oh...  ¡Dios mío!  ¡No!  ¡Ristezze no puede estar muerto!  ¡Y el dolor!  Duele, así que... ¡Ristezze no quiere estar muerto...!}{}{}{}{}
+{492}{Callad... Cuanto antes habléis, antes cesará el dolor...}{}{5}{}{497}{}
+{493}{Cerrar boca y contestar preguntas...}{}{-4}{}{497}{}
+{494}{E:}{}{5}{}{0}{}
+{495}{E:}{}{-4}{}{0}{}
+{497}{¡Muy bien!  ¡Ristezze contestará a o que pueda!  ¡Pero por favor, haced que pare el dolor!}{¡Muy bien!  ¡Ristezze contestará a o que pueda!  ¡Pero por favor, haced que pare el dolor!}{}{}{}{}
+{498}{P. Schuyler e Hijos... ¿Quiénes son?}{}{5}{}{503}{}
+{499}{¿Quién ser P. Schuyler e Hijos...?}{}{-4}{}{503}{}
+{500}{E:}{}{5}{}{0}{}
+{501}{E:}{}{-4}{}{0}{}
+{503}{¡Ahhh!  ¡Son comerciantes!  ¡Tratan con joyas y piezas de arte raras!   ¡Ahhhh!}{¡Ahhh!  ¡Son comerciantes!  ¡Tratan con joyas y piezas de arte raras!   ¡Ahhhh!}{}{}{}{}
+{504}{¿Y dónde están ubicados?}{}{5}{}{509}{}
+{505}{¿Dónde P. Schuyler e Hijos...?}{}{-4}{}{509}{}
+{506}{E:}{}{5}{}{0}{}
+{507}{E:}{}{-4}{}{0}{}
+{509}{¡En Tarant!  ¡TARANT!  Por favor!  ¡Dejad ir a Ristezze!  ¡No tenéis idea...!}{En Tarant!  ¡TARANT!  Por favor!  ¡Dejad ir a Ristezze!  ¡No tenéis idea...!}{}{}{}{}
+{510}{¿Dónde está Tarant?  Yo no estoy disfrutando con esto más que vos...}{}{5}{}{515}{}
+{511}{¡Tú dejar llorar como nena!  ¿Dónde Tarant?}{}{-4}{}{515}{}
+{512}{E:}{}{5}{}{0}{}
+{513}{E:}{}{-4}{}{0}{}
+{515}{¡Sí!  ¡Sí!  ¡Os lo diré todo!  Aquí... Os lo enseñaré... [La aparición fantasmal señala con el dedo en un lugar de tu mapa.]  ¡Por favor!  Dejadme marchar...}{¡Sí!  ¡Sí!  ¡Os lo diré todo!  Aquí... Os lo enseñaré... [La aparición fantasmal señala con el dedo en un lugar de tu mapa.]  ¡Por favor!  Dejadme marchar...}{}{}{}{mm 21, ss 1, lf12 1, xp 3, qu1011 2}
+{516}{Muy bien... Sois libre de iros...}{}{5}{}{0}{}
+{517}{A-diós, Bostezze...}{}{-4}{}{0}{}
+{519}{¡Ristezze no sabe más!  ¡Dejadme descansar en paz!}{¡Ristezze no sabe más!  ¡Dejadme descansar en paz!}{}{}{}{}
+

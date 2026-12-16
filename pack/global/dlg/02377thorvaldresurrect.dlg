@@ -1,0 +1,16 @@
+{1}{Gracias por resucitarme.}{Gracias por resucitarme.}{}{1}{}{ }
+{2}{No ha sido nada, de verdad. ¿Vienes conmigo otra vez?}{}{5}{}{15}{jo 0 10 lf30 1}
+{3}{Tú unir yo.}{}{-4}{}{15}{jo 0 10 lf30 1}
+{9}{E:}{}{1}{}{0}{  lf30 1}
+{10}{Por supuesto.}{Por supuesto. No hacía falta ni preguntarlo.}{}{2}{}{ }
+{11}{Vámonos, entonces.}{}{5}{}{-8}{ }
+{12}{Bueno.}{}{-4}{}{-8}{ }
+{15}{¿Alguna otra cosa?}{¿Alguna otra cosa?}{}{3}{}{ }
+{16}{N:}{}{1}{}{0}{ }
+{20}{Este dolor es insoportable... Por favor, libérame...}{Este dolor es insoportable... Por favor, libérame...}{}{4}{}{ }
+{25}{Gracias otra vez por devolverme a este mundo. ¿Qué puedo hacer por ti?}{Gracias otra vez por devolverme a este mundo. ¿Qué puedo hacer por ti?}{}{5}{}{ }
+{26}{No ha sido nada, de verdad. ¿Vienes conmigo otra vez?}{}{5}{}{15}{jo 0 10}
+{27}{Tú unir yo.}{}{-4}{}{15}{jo 0 10}
+{33}{E:}{}{1}{}{0}{ }
+{34}{Te agradezco que me hayas resucitado, amigo...}{Te agradezco que me hayas resucitado, amiga...}{}{}{}{ }
+

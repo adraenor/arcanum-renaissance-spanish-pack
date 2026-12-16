@@ -1,0 +1,120 @@
+{1}{G:}{}{}{}{}{}
+{2}{Saludos, señor.  ¿Puedo preguntar en qué escuela de magia tenéis Maestría?}{}{5}{lf1 0, re 41}{28}{}
+{3}{¿En qué escuela tenéis Maestría, gran mago?}{}{5}{lf1 0, re 41}{28}{}
+{4}{¿Así que sois Maestro de qué, mago?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonadme por cualquier ofensa, gran mago.  ¿Puedo preguntar como os llamáis?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Eh...  ¿Puedo preguntar vuestro nombre, señor?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Bastante descortés para un "Maestro".  De todos modos, ¿quién sois?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Tengo una pregunta, señor.}{}{5}{lf1 1, re 41}{36}{}
+{9}{¿Maestro D'Ary? ¿Puedo haceros una pregunta?}{}{5}{lf1 1, re 41}{36}{}
+{10}{¿Puedo robaros un poco de vuestro tiempo, Maestro D'Ary?}{}{5}{lf1 1, re 41}{36}{}
+{11}{¡Humph! ...Tengo una pregunta... "Maestro".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Por favor, perdonad que os interrumpa Maestro D'Ary.  ¿Puedo haceros una pregunta?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Por favor, ¿puedo robaros un poco de vuestro tiempo, Maestro D'Ary?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Eh...  ¿Cuálo ser tu nombre?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Eh...  ¿Cuálo ser tu nombre, antipático?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh...  ¿Yo poder preguntar?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Uh...  ¿Yo poder preguntar, antipático?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{He mejorado mis habilidades en la Nigromancia Negra, Maestro D'Ary.}{}{5}{lf4 1, sc11 5, lf5 0}{78}{}
+{19}{He aumentado mi aura mágica, Maestro D'Ary.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Me interesaría alcanzar la Maestría en la Nigromancia Negra.}{}{5}{gf2411 0, ma30, lf1 1, sc11 5}{101}{}
+{21}{Aún no he completado la prueba para alcanzar la Maestría, señor.}{}{5}{LF7 1, gf2423 0}{115}{}
+{22}{¡He completado la prueba y he alcanzado la Maestría en la Nigromancia Negra¡}{}{5}{gf2423 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Me llamo D'Ary, Maestro de Nigromancia Negra.  ¿Queréis alguna cosa?}{Me llamo D'Ary, Maestro de Nigromancia Negra.  ¿Queréis alguna cosa?}{}{}{}{lf1 1}
+{29}{Es un honor conoceros, señor.}{}{5}{sc11 1, sc11 -4, lf4 0}{73}{}
+{30}{Es un honor conoceros, señor.}{}{5}{sc11 5, lf5 0}{78}{}
+{31}{¿Os sentís amenazado por el avance de la tecnología?}{}{5}{sc11 0, lf3 0}{65}{}
+{32}{Por favor, explicadme qué es la Nigromancia Negra.}{}{5}{sc11 0, lf2 0}{57}{}
+{33}{¿Qué ser Ni-con-ran-ci-a Negra?}{}{-4}{sc11 0, lf2 0}{57}{}
+{34}{¿Tú pensar ticn-nología herir tú?}{}{-4}{sc11 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc11 0}{0}{}
+{36}{Supongo... ¿Qué  queréis?}{Supongo... ¿Qué  queréis?}{}{}{}{}
+{37}{He mejorado mis habilidades en la Nigromancia Negra, Maestro D'Ary.}{}{5}{lf4 1, sc11 5, lf5 0}{78}{}
+{38}{He aumentado mi aura mágica, Maestro D'Ary.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Me interesaría alcanzar la Maestría en la Nigromancia Negra.}{}{5}{gf2411 0, ma30, sc11 5}{101}{}
+{40}{¿Os sentís amenazado por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
+{41}{Por favor, explicadme qué es la Nigromancia Negra.}{}{5}{lf2 0}{57}{}
+{42}{¿Qué  ser... uhh... Ni-con-ran-ci-a Negra?}{}{-4}{lf2 0}{57}{}
+{43}{¿Tú pensar ticn-nología herir tú?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{¿Necesitáis algo más? TENGO hechizos que estudiar, ¿sabéis?}{¿Necesitáis algo más? TENGO hechizos que estudiar, ¿sabéis?}{}{}{}{}
+{47}{He mejorado mis habilidades en la Nigromancia Negra, Maestro D'Ary.}{}{5}{lf4 1, sc11 5, lf5 0}{78}{}
+{48}{He aumentado mi aura mágica, Maestro D'Ary.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Me interesaría alcanzar la Maestría en la Nigromancia Negra.}{}{5}{gf2411 0, ma30, sc11 5}{101}{}
+{50}{¿Os sentís amenazado por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
+{51}{Por favor, explicadme qué es la Nigromancia Negra.}{}{5}{lf2 0}{57}{}
+{52}{No, señor.  Gracias por vuestro tiempo.}{}{5}{}{0}{}
+{53}{¿Qué  ser... uh... Ni-con-ran-ci-a Negra?}{}{-4}{lf2 0}{57}{}
+{54}{¿Tú pensar ticn-nología herir tú?}{}{-4}{lf3 0}{65}{}
+{55}{Nuh-uh.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{La Nigromancia Negra es capaz de dañar y controlar, tanto a humanos como a bestias a través de la magia.  Es la más poderosa forma de magia, trascendiendo incluso la frontera entre la vida y la muerte.  NO es una magia con la que se pueda jugar.}{La Nigromancia Negra es capaz de dañar y controlar, tanto a humanos como a bestias a través de la magia.  Es la más poderosa forma de magia, trascendiendo incluso la frontera entre la vida y la muerte.  NO es una magia con la que se pueda jugar.}{}{}{}{lf2 1}
+{58}{Una de las mejores habilidades mágicas que hay en mi opinión, señor.}{}{5}{}{46}{re+2}
+{59}{Muy interesante...}{}{5}{}{46}{}
+{60}{¡Ja! Yo no necesito concentrarme para matar.}{}{5}{ma-29}{46}{re-2}
+{61}{¿Os sentís amenazado por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
+{62}{¿Tú pensar ticn-nología herir tú?}{}{-4}{lf3 0}{65}{}
+{63}{Uh...  vale. Graszcias.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{¿Amenazado? ¡Ja! ¿De qué se supone que debería asustarme?  ¿Yo, que puedo controlar a mi antojo a todos aquellos que crean esos inútiles cacharros?  No, amigo mío, "esa" locura que es la tecnología pronto quedará olvidada. Sin ninguna duda.}{¿Amenazado? ¡Ja! ¿De qué se supone que debería asustarme? ¿Yo, que puedo controlar a mi antojo a todos aquellos que crean esos inútiles cacharros?  No, amiga mía, "esa" locura que es la tecnología pronto quedará olvidada. Sin ninguna duda.}{}{}{}{lf3 1}
+{66}{Sí. Sois muy sabio, Maestro D'Ary, si veis una verdad como ésa.}{}{5}{}{46}{re+3}
+{67}{Tenéis mucho que aprender si eso es lo que realmente creéis, mago.}{}{5}{ma-29}{}{re-5, fl 123}
+{68}{Hmm...  Una interesante opinión.  Gracias por compartirla conmigo.}{}{5}{}{46}{}
+{69}{Por favor, explicadme qué es la Nigromancia Negra.}{}{5}{lf2 0}{57}{}
+{70}{¿Qué  ser... uh... Ni-con-ran-ci-a Negra?}{}{-4}{lf2 0}{57}{}
+{71}{Uh...  valen.  Graszcias.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{[Te examina meticulosamente]  Veo que sois un estudiante de Nigromancia Negra.  Una sabia elección.  Preveo que llegaréis a ser un poderoso mago, @pcname@.}{[Te examina meticulosamente]  Veo que sois una estudiante de Nigromancia Negra.  Una sabia elección.  Preveo que llegaréis a ser una poderosa maga, @pcname@.}{}{}{}{lf4 1}
+{74}{Gracias señor. ¿Pero no os sentís amenazado por la tecnología?}{}{5}{lf3 0}{65}{}
+{75}{Gracias señor.  ¿Podéis explicarme qué es la Nigromancia Negra?}{}{5}{lf2 0}{57}{}
+{76}{Gracias Maestro D'Ary.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{[Te examina meticulosamente] Sois realmente fuerte en el dominio de las artes mágicas de la Nigromancia Negra.  Impresionante...  Estoy seguro de que estáis disfrutando de la emoción de dominar todo ese poder.  Decidme...  ¿Encontrasteis alguna dificultad a la hora de aprender el hechizo de Apagar Vida?}{[Te examina meticulosamente] Sois realmente fuerte en el dominio de las artes mágicas de la Nigromancia Negra.  Impresionante...  Estoy seguro de que estáis disfrutando de la emoción de dominar todo ese poder.  Decidme...  ¿Encontrasteis alguna dificultad a la hora de aprender el hechizo de Apagar Vida?}{}{}{}{lf5 1}
+{79}{Fue algo innato, señor.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Me llevó algún tiempo pero valió la pena el esfuerzo.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Fue muy difícil, señor. Pero creo que mis esfuerzos han dado su fruto.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Oh, fue algo innato, señor.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Me llevó algún tiempo pero valió la pena el esfuerzo.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Fue muy difícil, señor. Pero creo que mis esfuerzos han dado su fruto.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Fue algo innato, señor.}{}{5}{gf2411 1}{46}{}
+{86}{Me llevó algún tiempo pero valió la pena el esfuerzo.}{}{5}{gf2411 1}{46}{}
+{87}{Fue muy difícil, señor, pero creo que mis esfuerzos han dado su fruto.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Habéis dominado todos los aspectos de la Nigromancia Negra, sin embargo, vuestra aura mágica es débil. Me temo que habéis caído en la tentación de la tecnología.  Que lamentable...    Cuando hayáis incrementado vuestras habilidades mágicas volved a mí.  Quizás tenga una oferta para vos.}{Habéis dominado todos los aspectos de la Nigromancia Negra, sin embargo, vuestra aura mágica es débil. Me temo que habéis caído en la tentación de la tecnología.  Que lamentable...    Cuando hayáis incrementado vuestras habilidades mágicas volved a mí.  Quizás tenga una oferta para vos.}{}{}{}{lf8 1}
+{90}{¿Os sentís amenazado por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
+{91}{Prefiero mantener un equilibrio entre ambas, señor.}{}{5}{}{46}{re-2}
+{92}{¡Pero señor! Puedo sentir que la tecnología triunfará al final, dadle tiempo.}{}{5}{}{46}{re-5}
+{93}{Estoy trabajando para mejorar mis habilidades mágicas, señor.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Hmm...  Poseéis una formidable aura mágica a vuestro alrededor... Quizás consideraríais llegar a alcanzar la Maestría en la Nigromancia Negra.}{Hmm...  Poseéis una formidable aura mágica a vuestro alrededor... Quizás consideraríais llegar a alcanzar la Maestría en la Nigromancia Negra.}{}{}{}{lf6 1}
+{96}{¿Una Maestría?  ¿Y qué comporta lograr ese título?}{}{5}{}{101}{}
+{97}{¿Qué tengo que hacer?}{}{5}{}{101}{}
+{98}{No creo que este preparado en este momento, señor, pero gracias.}{}{5}{}{46}{}
+{99}{F:}{}{5}{}{0}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Para ser un Maestro en la Nigromancia Negra, debéis pasar una difícil y peligrosa prueba.  Aquellos que lo consiguen son recompensados con un gran regalo...  ¡El esfuerzo para ejecutar cualquier hechizo de esta escuela se reduce a la mitad! ¿...Os interesa este premio?}{Para ser una Maestra en la Nigromancia Negra, debéis pasar una difícil y peligrosa prueba.  Aquellos que lo consiguen son recompensados con un gran regalo...  ¡El esfuerzo para ejecutar cualquier hechizo de esta escuela se reduce a la mitad! ¿...Os interesa este premio?}{}{}{}{}
+{102}{Sí, señor, me interesa.}{}{5}{}{106}{}
+{103}{¡Sí!}{}{5}{}{106}{}
+{104}{No creo que este preparado en este momento, señor, pero gracias.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Debo advertiros...  Sólo podéis ser Maestro en una de las escuelas de magia.  ¿Deseáis tratar de superar la prueba y alcanzar la Maestría en la escuela de la Nigromancia Negra, sobre todas las demás?}{Debo advertiros...  Sólo podéis ser Maestro en una de las escuelas de magia.  ¿Deseáis tratar de superar la prueba y alcanzar la Maestría en la escuela de la Nigromancia Negra, sobre todas las demás?}{}{}{}{}
+{107}{Sí, señor, lo deseo.}{}{5}{}{111}{}
+{108}{Necesito pensar sobre ello, señor.}{}{5}{}{46}{}
+{109}{Ahora mismo no, señor, pero gracias.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Una excelente elección.  Tened.  [Se quita el medallón que lleva colgado al cuello.]  Tomad este medallón.  Cuando estéis preparado, ponéoslo y atravesad el portal que hay en el centro de esta habitación.  Eso dará comienzo a vuestra prueba. Triunfaréis si vuestro poder es verdadero, @pcname@.}{Una excelente elección.  Tened.  [Se quita el medallón que lleva colgado al cuello.]  Tomad este medallón.  Cuando estéis preparada, ponéoslo y atravesad el portal que hay en el centro de esta habitación.  Eso dará comienzo a vuestra prueba. Triunfaréis si vuestro poder es verdadero, @pcname@..}{}{}{}{in-2843, lf7 1, gf2411 1}
+{112}{Os lo agradezco mucho, Maestro D'ary.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Sí...  A veces es difícil prepararse uno mismo para una prueba así.  Cuando os sintáis preparado, pasad a través de los arcos que hay en el centro de Tulla.  ¡No olvidéis llevar puesto el medallón que creé para vos!}{Sí...  A veces es difícil prepararse uno mismo para una prueba así.  Cuando os sintáis preparada, pasad a través de los arcos que hay en el centro de Tulla.  ¡No olvidéis llevar puesto el medallón que creé para vos!}{}{}{}{}
+{116}{Completaré mi preparación y llevaré a cabo la prueba.  Adiós.}{}{5}{}{0}{}
+{117}{¡Alcanzaré la Maestría!  ¡Adiós!}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{¡Bien hecho! ¡Muy bien hecho , @pcname@!  Muy pocos tienen la fortaleza mental para afrontar algo así.  Apreciaréis que vuestro poder en nuestra escuela se ha duplicado.  Os fatigaréis sólo la mitad al ejecutar un hechizo.  De nuevo, os felicito.  Que vuestro poder nunca vacile.}{¡Bien hecho! ¡Muy bien hecho , @pcname@!  Muy pocos tienen la fortaleza mental para afrontar algo así.  Apreciaréis que vuestro poder en nuestra escuela se ha duplicado.  Os fatigaréis sólo la mitad al ejecutar un hechizo.  De nuevo, os felicito.  Que vuestro poder nunca vacile.}{}{}{}{lf9 1}
+{120}{Gracias, Maestro D'Ary.}{}{5}{}{0}{}
+{121}{Gracias, Maestro D'Ary.  ¿Puedo preguntaros algo más?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+{123}{Estás claramente por debajo de mi intelecto.  Ya estoy harto de bromear con la chusma.  ¡Fuera de aquí!}{Estás claramente por debajo de mi intelecto.  Ya estoy harto de bromear con la chusma.  ¡Fuera de aquí!}{}{}{}{}
+

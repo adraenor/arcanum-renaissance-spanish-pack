@@ -1,0 +1,61 @@
+{1}{¿Qué te trae a nuestra tribu, muchacho? ¿Dónde conseguiste el pañuelo de la cabeza?}{¿Qué te trae a nuestra tribu, hermana? ¿Estás aquí para unirte a nosotras?}{}{}{}{}
+{2}{Me lo ha dado una pobre mujer que desea unirse a vosotras.}{1}{5}{lf1 0}{10}{lf1 1}
+{3}{Estoy aquí para ayudar a una pobre mujer que desea unirse a vosotras.}{0}{5}{lf1 0}{75}{lf1 1}
+{4}{¿Uh?}{}{-4}{}{0}{fl 124}
+{10}{¿Por qué no vino ella misma?}{¿Por qué no vino ella misma?}{}{}{}{}
+{11}{Porque ella no puede escapar del campamento del sur.}{}{5}{}{20}{}
+{20}{Nosotras no necesitamos a quienes no pueden valerse por sí mismas.}{Pero tú has sido capaz de escapar. No necesitamos a quienes no pueden valerse por sí mismas.}{}{}{}{}
+{21}{¿Entonces, vais a dejar simplemente que se pudra?}{}{5}{}{30}{}
+{22}{¿Qué respuesta debo llevarle entonces?}{}{5}{}{85}{}
+{23}{Seguiré mi camino, entonces.}{}{5}{}{105}{}
+{30}{Quizá no te hayas dado cuenta de donde estás. Mira a tu alrededor. Esto es un yermo que devora a quien no está preparado, ella por lo menos está protegida en el campamento. Nosotras no podemos permitirnos tener a alguien que necesita estar siendo atendido.}{Quizá no te hayas dado cuenta de donde estás. Mira a tu alrededor. Esto es un yermo que devora a quien no está preparado, ella por lo menos está protegida en el campamento. Nosotras no podemos permitirnos tener a alguien que necesita estar siendo atendido.}{}{}{}{}
+{31}{¿Qué debería contarle? ¿Que no os importa su sufrimiento?}{}{5}{}{40}{}
+{32}{Entiendo lo que dices. Me marcharé entonces.}{}{5}{}{105}{}
+{40}{Lo siento por ella, pero aquí fuera los sentimientos no significan nada. Puedo darte esta vieja pistola para que se la lleves [Te da una pistola vieja y oxidada.] Dile que la use para huir, si pretende unirse a nosotras.}{Lo siento por ella, pero aquí fuera los sentimientos no significan nada. Puedo darte esta vieja pistola para que se la lleves [Te da una pistola vieja y oxidada.] Dile que la use para huir, si pretende unirse a nosotras.}{}{}{}{in-2013}
+{41}{Arremeter contra las puertas con esa pistola sería un suicidio.}{}{5}{}{50}{}
+{42}{Mira, puedes hacer dos cosas, o ayudarla o morir aquí mismo donde estás, ¡puta!}{}{5}{}{0}{fl 70 ,co}
+{49}{Gracias al menos por esto. Buenos días.}{}{5}{}{0}{gf2136 1}
+{50}{Mejor morir luchando que vivir una vida atormentada.}{Mejor morir luchando que vivir una vida atormentada.}{}{}{}{}
+{51}{No creo que escuchar eso vaya a aliviarle mucho.}{}{5}{}{60}{}
+{52}{Me encantaría probar eso matándote ahora mismo, ¡canalla sin corazón!}{}{5}{}{0}{fl 70 ,co}
+{60}{Así es la vida. ¿Algo más?}{Así es la vida. ¿Algo más?}{}{}{}{gf2136 1}
+{61}{¿Puedo preguntar algo sobre ti? ¿Cuál es tu historia?}{}{5}{ch-13}{115}{}
+{62}{¿Puedo preguntar algo sobre ti? ¿Cuál es tu historia?}{}{5}{ch14}{125}{}
+{69}{Supongo que no. Buenos días.}{}{5}{}{0}{}
+{70}{¡Acabas de asegurar tu muerte, idiota!}{¡Acabas de asegurar tu muerte, idiota!}{}{}{}{}
+{75}{¿Por qué te ha enviado a ti? ¿Por qué no ha venido por sí misma?}{¿Por qué te ha enviado a ti? ¿Por qué no ha venido por sí misma?}{}{}{}{}
+{76}{Por que no es capaz de huir del campamento del sur.}{}{5}{}{20}{}
+{85}{Dile que es mejor morir luchando que vivir en cautiverio.}{Dile que es mejor morir luchando que vivir en cautiverio.}{}{}{}{}
+{86}{No creo que ésa sea la respuesta que ella buscaba.}{}{5}{}{95}{}
+{87}{Me encantaría probar eso matándote ahora mismo, ¡canalla sin corazón!}{}{5}{}{0}{fl 70 ,co}
+{95}{Lo siento por ella, pero aquí fuera los sentimientos no significan nada. Puedo darte esta vieja pistola para que se la lleves [Te da una pistola vieja y oxidada..] Dile que la use para huir, si pretende unirse a nosotras.}{Lo siento por ella, pero aquí fuera los sentimientos no significan nada. Puedo darte esta vieja pistola para que se la lleves [Te da una pistola vieja y oxidada..] Dile que la use para huir, si pretende unirse a nosotras.}{}{}{}{in-2013}
+{96}{Arremeter contra las puertas con esa pistola sería un suicidio.}{}{5}{}{60}{}
+{97}{Mira, puedes hacer dos cosas, o ayudarla o morir aquí mismo donde estás, ¡puta!}{}{5}{}{0}{fl 70 ,co}
+{98}{Gracias al menos por esto. Buenos días.}{}{5}{}{0}{gf2136 1}
+{105}{No creas que soy una desalmada. Las cosas son como son, y no hay nada que se pueda hacer al respecto. Puedo darte esta vieja pistola para que se la lleves [Te da una tosca y vieja pistola.] Dile que la use para escapar si pretende unirse a nosotras.}{No creas que soy una desalmada. Las cosas son como son, y no hay nada que se pueda hacer al respecto. Puedo darte esta vieja pistola para que se la lleves [Te da una vieja y tosca pistola.] Dile que la use para escapar si pretende unirse a nosotras.}{}{}{}{in-2013}
+{106}{Cargar hacia la entrada con esa pistola sería un suicidio.}{}{5}{}{50}{}
+{107}{Mira, puedes hacer dos cosas, o ayudarla o morir aquí mismo donde estás, ¡puta!}{}{5}{}{0}{fl 70 ,co}
+{114}{Gracias al menos por esto. Buenos días.}{}{5}{}{0}{gf2136 1}
+{115}{No discutiré esta clase de cosas con extraños.}{No discutiré esta clase de cosas con extraños.}{}{}{}{}
+{116}{E:}{}{5}{}{0}{}
+{124}{¡Un perfecto idiota! Vete de este lugar, estúpido. Aquí no eres bienvenido.}{Una perfecta idiota! Vete de este lugar, estúpida. Aquí no eres bienvenida.}{}{}{}{}
+{125}{Me enviaron aquí por matar a un hombre que me estaba dando una paliza y rechacé estar retenida en el campamento de los hombres cuando llegué. Mis mujeres, o bien han escapado del campamento, o bien lo evitaron del todo desde el momento en que llegaron.}{Me enviaron aquí por matar a un hombre que me estaba dando una paliza y rechacé estar retenida en el campamento de los hombres cuando llegué. Mis mujeres, o bien han escapado del campamento, o bien lo evitaron del todo desde el momento en que llegaron.}{}{}{}{}
+{126}{Vaya una historia. Continuaré mi camino ahora. Buenos días.}{}{5}{}{0}{}
+{127}{Deberían haberte sacrificado como la perra que eres, ¡puta!}{}{5}{}{0}{fl 70 ,co}
+{135}{¿Qué quieres ahora?}{¿Qué quieres ahora?}{}{}{}{}
+{136}{Ésta es la mujer de la que te hablé. Desea unirse a vosotras.}{}{5}{pa6571}{145}{}
+{137}{Nada, supongo.}{}{5}{}{0}{}
+{145}{Gracias por ayudarla, aunque no estoy segura de que esto sea lo mejor para ella. Como dije antes, morirá si no puede valerse por si misma aquí fuera.}{Gracias por ayudarla, aunque no estoy segura de que esto sea lo mejor para ella. Como dije antes, morirá si no puede valerse por si misma aquí fuera.}{}{}{}{}
+{146}{¿Entonces, dejareis que se una a vosotras?}{}{5}{}{155}{}
+{147}{Tu eres de las alegres, ¿no?}{}{5}{}{165}{}
+{155}{Puede quedarse con nosotras, sí.}{Puede quedarse con nosotras, sí.}{}{}{}{lf3 1}
+{156}{A:}{}{5}{}{-10}{}
+{165}{[Te frunce el ceño.] Esto no es nada gracioso. Será mejor que empieces a tratar tu situación con la seriedad que se merece o estarás muerto.}{[Te frunce el ceño.] Esto no es nada gracioso. Será mejor que empieces a tratar tu situación con la seriedad que se merece o estarás muerta.}{}{}{}{lf3 1}
+{166}{¿Me estás amenazando?}{}{5}{}{175}{}
+{167}{Tienes razón. No debería tomarme esta situación a la ligera.}{}{5}{}{185}{}
+{175}{Para nada, ni tampoco lo necesito. Esta tierra calcinada se hará cargo de ti cuando llegue el momento si no le muestras el debido respeto.}{Para nada, ni tampoco lo necesito. Esta tierra calcinada se hará cargo de ti cuando llegue el momento si no le muestras el debido respeto.}{}{}{}{}
+{176}{¿Entonces, dejareis que se una a vosotras?}{}{5}{}{155}{}
+{185}{Recuerda esto. Esta tierra calcinada te destruirá si no le guardas el debido respeto.}{Recuerda esto. Esta tierra calcinada te destruirá si no le guardas el debido respeto.}{}{}{}{}
+{186}{¿Entonces, dejareis que se una a vosotras?}{}{5}{}{155}{}
+{194}{Gracias por traernos a Cynthia.}{Gracias por traernos a Cynthia.}{}{}{}{}
+

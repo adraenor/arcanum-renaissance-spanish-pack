@@ -1,0 +1,357 @@
+// These are the general messages said by a PC to a male NPC
+
+// Yes messages go between 1 and 99
+{1}{Sí.}
+{2}{No cabe ninguna duda.}
+{3}{Sin duda.}
+{4}{Con toda seguridad, sí.}
+{5}{Rotundamente.}
+{6}{Desde luego.}
+{7}{Ni qué decir tiene, sí.}
+{8}{Completamente exacto.}
+{9}{Sin ningún género de dudas, sí.}
+{10}{Irrefutablemente cierto.}
+{11}{Así es, a ciencia cierta.}
+{12}{Definitivamente.}
+{13}{Sin ninguna duda.}
+{14}{Sin lugar a dudas.}
+{15}{Indiscutiblemente.}
+{16}{No cabe la menor duda.}
+{17}{Sin la menor duda.}
+{18}{Naturalmente.}
+{19}{Sí, buen señor.}
+{20}{Sí, señor.}
+{21}{Sí, buen hombre.}
+{22}{Sí, caballero.}
+{23}{Indudablemente, señor.}
+{24}{Sin duda, señor.}
+{25}{Con toda seguridad, señor.}
+{26}{Rotundamente de acuerdo, señor.}
+{27}{Absolutamente de acuerdo, señor.}
+{28}{Ni qué decir tiene, buen señor.}
+{29}{Manifiestamente exacto, buen señor.}
+{30}{Sin ningún género de dudas, buen señor.}
+{31}{Irrefutablemente cierto, señor.}
+{32}{Así es, a ciencia cierta, señor.}
+{33}{Decididamente es así, señor.}
+{34}{Sin ninguna duda, buen hombre.}
+{35}{Sin lugar a dudas, señor.}
+{36}{Indiscutiblemente cierto, señor.}
+{37}{No cabe discusión, caballero.}
+{38}{No cabe duda, caballero.}
+{39}{Sin ninguna duda, señor.}
+{40}{Por supuesto, señor.}
+{41}{Sí, sin duda, señor.}
+{42}{Sí, sin ninguna duda, señor.}
+{43}{Sí, naturalmente, señor.}
+{44}{Sí, desde luego, caballero.}
+{45}{Sí, por supuesto, buen hombre.}
+{46}{Sí, desde luego, señor.}
+{47}{Sí, naturalmente, caballero.}
+{48}{Sí, como no.}
+{49}{Estoy de acuerdo, señor.}
+{50}{Estoy de acuerdo, caballero.}
+{51}{Sin lugar a dudas, señor.}
+{52}{Rotundamente de acuerdo, señor.}
+{53}{Absolutamente cierto, señor.}
+{54}{Sin ningún género de dudas, caballero.}
+{55}{Irrefutablemente cierto, caballero.}
+{56}{Así es, a ciencia cierta, caballero.}
+{57}{Decididamente es así, buen hombre.}
+{58}{No me cabe la más mínima duda, buen señor.}
+{59}{Sin duda alguna, señor.}
+{60}{No cabe duda, señor.}
+{61}{Desde luego, caballero.}
+
+
+
+// No messages go between 100 and 199
+{100}{No.}
+{101}{Creo que no.}
+{102}{Me temo que no.}
+{103}{¡No!}
+{104}{Hum, no.}
+{105}{Seguro que no.}
+{106}{Me parece que no.}
+{107}{De ninguna manera.}
+{108}{Me parece que no, caballero.}
+{109}{No, de ninguna manera.}
+{110}{No, caballero.}
+{111}{Me temo que no, caballero.}
+{112}{¡No! ¡Señor!}
+{113}{Hum, no, señor.}
+{114}{Seguro que no, señor.}
+{115}{Me parece que no, señor.}
+{116}{Nunca.}
+{117}{Ni hablar, buen hombre.}
+{118}{En absoluto.}
+{119}{Difícilmente, señor.}
+{120}{¡Pues claro que no!}
+{121}{No, caballero.}
+{122}{Me temo que no, caballero.}
+{123}{No, señor.}
+
+
+
+
+// Sorry messages go between 200 and 299
+{200}{Lo siento.}
+{201}{Perdón.}
+{202}{Lo siento mucho.}
+{203}{Lo lamento.}
+{204}{Os pido disculpas.}
+{205}{Mis disculpas.}
+{206}{Mis más sinceras disculpas.}
+{207}{Mis más sentidas disculpas.}
+{208}{Mil perdones.}
+{209}{Mis sentidas excusas.}
+{210}{Lo lamento sinceramente.}
+{211}{Mis sinceras excusas.}
+{212}{Mis más profundas disculpas.}
+{213}{Lo siento, caballero.}
+{214}{Perdón, caballero.}
+{215}{Lo siento mucho, señor.}
+{216}{Lo lamento, caballero.}
+{217}{Os pido disculpas, caballero.}
+{218}{Mis disculpas, señor.}
+{219}{Mis más sinceras disculpas, señor.}
+{220}{Mis sentidas excusas, señor.}
+{221}{Lo lamento sinceramente, caballero.}
+{222}{Mis sinceras excusas, señor.}
+{223}{Mis más profundas disculpas, caballero.}
+{224}{Aceptad mis disculpas, señor, por favor.}
+{225}{Lamento sinceramente eso, caballero.}
+{226}{Lo lamento profundamente, caballero.}
+
+
+// Barter messages go between 300 and 399
+{300}{Hagamos un trueque.}
+{301}{Hagamos un trueque, caballero.}
+{302}{Hagamos un trueque, buen hombre.}
+{303}{Comerciemos.}
+{304}{¿Tenéis algo que queráis comprar o vender?}
+{305}{¿Os interesaría comerciar?}
+{306}{¿Os interesaría comerciar, buen señor?}
+{307}{¿Os interesaría comerciar, caballero?}
+{308}{¿Puedo examinar vuestras mercancías?}
+{309}{¿Puedo examinar vuestras mercancías, caballero?}
+{310}{Comerciemos.}
+{311}{Comerciemos, caballero.}
+{312}{Comerciemos, señor.}
+{313}{Comerciemos, muchacho.}
+{314}{¿Hacemos negocios?}
+{315}{¿Hacemos negocios, buen señor?}
+{316}{¿Hacemos negocios, caballero?}
+
+
+
+
+// Exit messages go between 400 and 499
+{400}{Adiós.}
+{401}{Debo marcharme.}
+{402}{Me voy ya. Buenos días.}
+{403}{Adiós.}
+{404}{Tengo que irme.}
+{405}{Debo partir.}
+{406}{Ahora debo irme.}
+{407}{Buenos días.}
+{408}{Que tengáis un buen día.}
+{409}{Tengo que marcharme.}
+{410}{Ahora debo irme ya.}
+{411}{Me marcho, entonces.}
+{412}{Debo marcharme.}
+{413}{Me marcho ahora mismo, adiós.}
+{414}{Buenos días, adiós.}
+{415}{Tengo que irme. Buenos días.}
+{416}{Adiós.}
+{417}{Adiós.}
+{418}{Me voy, adiós.}
+{419}{Tengo que irme.}
+{420}{Buenos días.}
+{421}{Adiós.}
+{422}{Tengo que marcharme.}
+{423}{Creo que debo irme.}
+{424}{Me despido de vos, adiós.}
+{425}{Debo partir sin demora, adiós.}
+{426}{Debo irme ya, me temo.}
+{427}{Me voy, disculpadme.}
+{428}{Buenos días y adiós.}
+{429}{Tengo que irme. Que tengáis un buen día.}
+
+
+// Ask for training messages go between 500 and 599
+{500}{Me gustaría recibir entrenamiento como Aprendiz.}
+{501}{Me gustaría recibir entrenamiento como Aprendiz.}
+{502}{¿Podéis entrenarme para ser Aprendiz?}
+{503}{¿Podéis entrenarme para ser Aprendiz?}
+{504}{Estoy buscando entrenamiento como Aprendiz.}
+{505}{Estoy buscando entrenamiento como Aprendiz.}
+{506}{Necesito entrenarme como Aprendiz.}
+{507}{Necesito entrenarme como Aprendiz.}
+{508}{Busco entrenamiento para ser Aprendiz.}
+{509}{Busco entrenamiento para ser Aprendiz.}
+
+
+// Continue messages goes between 600 and 699
+{600}{[Continuar]}
+
+
+// Ask for healing messages go between 700 and 799
+{700}{Necesito curación.}
+{701}{¿Podéis curarme?}
+{702}{Me gustaría que me curaran.}
+{703}{Necesito curación.}
+
+
+// Forget it messages go between 800 and 899
+{800}{Olvidadlo.}
+{801}{No importa.}
+{802}{No importa.}
+{803}{He cambiado de opinión, señor.}
+{804}{He cambiado de opinión.}
+{805}{He cambiado de opinión, señor.}
+{806}{Olvidadlo.}
+
+
+
+// Use skill messages go between 900 and 999
+{900}{[Habilidad : %s]}
+
+
+// Use spell messages go between 1000 and 1099
+{1000}{[Hechizo : %s]}
+
+
+// Asking to heal wounds messages go between 1100 and 1199
+{1100}{[Curación Mágica]}
+
+
+// Asking to heal poison messages go between 1200 and 1299
+{1200}{[Curación Mágica Antiveneno]}
+
+
+
+// Asking for directions messages go between 1300 and 1399
+{1300}{Necesito que me indiquéis mi camino.}
+{1301}{Necesito que me indiquéis mi camino, señor.}
+{1302}{¿Podéis ayudarme a orientarme?}
+{1303}{¿Podéis ayudarme a orientarme, señor?}
+{1304}{Estoy buscando un lugar.}
+{1305}{Me parece que me he perdido. ¿Podéis guiarme?}
+{1306}{Señor, me parece que me he perdido. ¿Podéis guiarme?}
+{1307}{Tengo gran necesidad de que alguien me oriente.}
+{1308}{Tengo gran necesidad de que alguien me oriente, señor.}
+{1309}{¿Podéis ayudarme a encontrar mi camino?}
+{1310}{¿Por favor, podéis ayudarme a encontrar mi camino?}
+{1311}{Me he perdido. ¿Podéis ayudarme?}
+{1312}{Perdonadme. Me he perdido. ¿Podéis ayudarme?}
+{1313}{Parece que me he extraviado. ¿Me ayudaréis?}
+{1314}{Parece que me he extraviado. ¿Podéis indicarme una dirección?}
+{1315}{Creo que me he perdido. ¿Podéis ayudarme a encontrar mi camino?}
+
+
+// Asking for map-marking messages go between 1400 and 1499
+{1400}{Necesito que indiquéis un lugar en mi mapa.}
+{1401}{¿Podéis indicarme un lugar en mi mapa?}
+{1402}{Señor, ¿podéis indicarme un lugar en mi mapa?}
+{1403}{Poned una señal en mi mapa, por favor.}
+{1404}{Poned una señal en mi mapa, por favor buen hombre.}
+{1405}{Ponedme una señal en mi mapa, por favor.}
+{1406}{Ponedme una señal en mi mapa, por favor, buen señor.}
+{1407}{Necesito marcar un lugar en mi mapa.}
+{1408}{Necesito marcar un lugar en mi mapa, señor.}
+{1409}{¿Tal vez podríais marcarlo en mi mapa para mí?}
+{1410}{¿Tal vez, buen señor, podríais marcarlo en mi mapa para mí?}
+{1411}{Señalad algunos lugares en mi mapa, por favor.}
+{1412}{Señalad algunos lugares en mi mapa, por favor, caballero.}
+{1413}{Necesito vuestra ayuda para marcar mi mapa.}
+{1414}{Necesito vuestra ayuda, caballero, para marcar mi mapa.}
+{1415}{Tengo un mapa aquí mismo. ¿Podríais indicármelo?}
+{1416}{Tengo un mapa aquí mismo, señor, ¿podríais indicármelo?}
+
+
+// Request to ask more questions go between 1500 and 1599
+{1500}{¿Puedo haceros más preguntas? }
+{1501}{¿Puedo haceros otras preguntas? }
+{1502}{Señor, ¿puedo realizar otras preguntas?}
+{1503}{¿Puedo abusar de vos y haceros más preguntas?}
+{1504}{¿Podéis, tal vez, contestar a unas cuantas preguntas más?}
+{1505}{¿Podéis contestar a unas cuantas preguntas más?}
+{1506}{¿Me permitiréis tal vez haceros unas cuantas preguntas más?}
+{1507}{¿Me permitiréis unas cuantas preguntas más?}
+{1508}{¿Tenéis tiempo para unas cuantas preguntas más?}
+{1509}{¿Puedo hacer unas cuantas preguntas?}
+{1510}{Solamente una o dos preguntas, por favor.}
+{1511}{Unas cuantas preguntas nada más.}
+{1512}{¿Podría haceros unas cuantas preguntas?}
+{1513}{¿Tenéis tiempo para más preguntas?}
+
+
+
+// Bartering with follower messages go between 1600 and 1699
+{1600}{Vamos a intercambiar.}
+{1601}{Déjame ver lo que tienes.}
+{1602}{A lo mejor podríamos intercambiar algunas cosas.}
+{1603}{Tienes algunas cosas que me gustaría intercambiar contigo.}
+{1604}{¿Te gustaría intercambiar cosas?}
+{1605}{¿Intercambiamos cosas?}
+
+
+
+// Story state messages go between 1700 and 1799
+{1700}{¿Qué podéis decirme sobre este anillo que he encontrado? [Describes el anillo.]}
+{1701}{¿Qué podéis contarme sobre "P. Schuyler e Hijos"?}
+{1702}{¿Quién es Gilbert Bates?}
+{1703}{¿Qué podéis contarme sobre Gilbert Bates?}
+{1704}{¿Qué podéis contarme sobre el Clan Montaña Negra?}
+{1705}{¿Dónde está la Isla de la Desesperación?}
+{1706}{¿Qué podéis contarme sobre la Isla de la Desesperación?}
+{1707}{¿Qué podéis contarme sobre el Clan Rueda?}
+{1708}{¿Dónde está la ciudad Elfa de Qintarra?}
+{1709}{¿Qué podéis contarme sobre Qintarra?}
+{1710}{¿Quién es Renford A. Terwilliger?}
+{1711}{¿Dónde puedo encontrar una copia de "Horror Entre los Elfos Oscuros"?}
+{1712}{¿Qué podéis contarme sobre Caladon?}
+{1713}{¿Qué podéis contarme sobre Victor Misk?}
+{1714}{¿Qué podéis contarme sobre los Elfos Oscuros?}
+{1715}{¿Qué podéis contarme sobre Arronax?}
+{1716}{¿Qué podéis contarme sobre Nasrudin?}
+{1717}{¿Qué podéis decirme de la isla de Thanatos?}
+{1718}{¿Qué podéis contarme sobre las ruinas de Vendigroth?}
+{1719}{¿Qué podéis contarme sobre el Anillo de Brodgar?}
+{1720}{¿Dónde puedo encontrar a Arronax?}
+{1721}{¿Qué podéis contarme sobre el Vacío?}
+{1722}{¿Qué podéis contarme sobre el libro del Destierro de Kerghan?}
+{1723}{¿Qué podéis contarme sobre Kerghan?}
+{1724}{¡Ehh! ¡Necesito una Misión!}
+
+
+// Who are you? messages go between 1800 and 1899
+{1800}{¿Quién sois vos?}
+{1801}{¿Quién podríais ser vos?}
+{1802}{¿Puedo preguntaros vuestro nombre?}
+{1803}{Decidme, os lo ruego, ¿quién sois?}
+{1804}{¿Y quién podríais ser vos, señor?}
+{1805}{No creo haber tenido el placer.  ¿Quién sois?}
+{1806}{¿Puedo preguntar quién sois?}
+{1807}{¿Cuál es vuestro nombre, señor?}
+
+// asking for a newspaper messages go between 1900 and 1999
+{1900}{Quería comprar un periódico.}
+{1901}{¿Tenéis periódicos a la venta?}
+{1902}{Déjame ver tus periódicos.}
+
+// asking for the headline of today's newspaper go between 2000 and 2099
+{2000}{¿Cuál es el titular del periódico de hoy?}
+{2001}{Decidme el titular del periódico de hoy.}
+
+// asking for older newspapers go between 2100 and 2199
+{2100}{Me gustaría ver algunos periódicos viejos.}
+{2101}{¿Qué periódicos atrasados tenéis?}
+
+// asking to buy todays newspaper go between 2200 and 2299
+{2200}{Quiero comprar el periódico de hoy.}
+{2201}{Dadme el periódico de hoy, por favor.}
+
+// wants to start the WorldMap
+{2300}{[Iniciar mapa del Mundo]}

@@ -1,0 +1,110 @@
+{1}{G:}{}{}{}{}{}
+{2}{Hola. ¿Puedo preguntarte qué haces aquí?}{}{5}{lf5 0, ra-1, ra-2, ra-3, ra-4, ra-5, ra-6, ra-8, ra-9, ra-10, ma-29, re41}{46}{}
+{3}{Tengo una pregunta, Capataz...}{}{5}{lf5 1, ra-1, ra-2, ra-3, ra-4, ra-5, ra-6, ra-8, ra-9, ra-10, ma-29}{56}{}
+{4}{Hola. ¿Puedo preguntarte qué haces aquí?}{}{5}{lf5 0, re 41, ra-7, ra-11, ma-29}{61}{}
+{5}{Hola. ¿Puedo preguntarte qué haces aquí?}{}{5}{lf5 0, re -40, ra-7, ra-11, ma-29}{76}{}
+{6}{Hola, Capataz.}{}{5}{lf5 1, re 41, ra-7, ra-11, ma-29}{71}{}
+{7}{Tengo una pregunta, Capataz...}{}{5}{lf5 1, re -40, ra-7, ra-11, ma-29}{86}{}
+{8}{Hola. ¿Puedo preguntarte que haces aquí?}{}{5}{ma30, lf1 0}{33}{}
+{9}{Hola, Capataz.}{}{5}{ma30, lf1 1, lf2 0}{37}{}
+{10}{Hola, Capataz.}{}{5}{ma30, lf1 0, lf5 1}{142}{}
+{11}{Hola, Capataz.}{}{5}{ma30, lf2 1, lf3 0}{41}{}
+{12}{Hola, Capataz.}{}{5}{ma30, lf3 1}{}{co, fl 45}
+{13}{Uh... ho-la.  ¿Qué hacer tú aquí?}{}{-4}{lf5 0, ra-1, ra-2, ra-3, ra-4, ra-5, ra-6, ra-8, ra-9, ra-10, ma-29}{46}{}
+{14}{Uh...  Yo preguntar algo capa tasz...}{}{-4}{lf5 1, ra-1, ra-2, ra-3, ra-4, ra-5, ra-6, ra-8, ra-9, ra-10, ma-29}{56}{}
+{15}{Uh... ho-la.  ¿Qué hacer tú aquí?}{}{-4}{lf5 0, re 41, ra-7, ra-11, ma-29}{61}{}
+{16}{Uh... ho-la.  ¿Qué hacer tú aquí?}{}{-4}{lf5 0, re -40, ra-7, ra-11, ma-29}{76}{}
+{17}{Uh... hola capa tasz.}{}{-4}{lf5 1, re 41, ra-7, ra-11, ma-29}{71}{}
+{18}{Uh...  Yo preguntar algo capa tasz...}{}{-4}{lf5 1, re -40, ra-7, ra-11, ma-29}{86}{}
+{19}{Uh... ho-la.  ¿Qué hacer tú aquí?}{}{-4}{ma30, lf1 0}{33}{}
+{20}{Uh... hola capa tasz.}{}{-4}{ma30, lf1 1, lf2 0}{37}{}
+{21}{Uh...  hola capa tasz.}{}{-4}{ma30, lf1 0, lf5 1}{142}{}
+{22}{Uh... hola capa tasz.}{}{-4}{ma30, lf2 1, lf3 0}{41}{}
+{23}{Uh... hola capa tasz.}{}{-4}{ma30, lf3 1}{}{co, fl 45}
+{24}{Por favor, señor, ¿tendríais un momento?}{}{5}{lf5 0, ra-1, ra-2, ra-3, ra-4, ra-5, ra-6, ra-8, ra-9, ra-10, ma-29, re-40}{97}{re41}
+{25}{Háblame así de nuevo, y te romperé el cuello.}{}{5}{re-40, sk2 16}{127}{re41}
+{26}{No creo que haya ningún motivo para tu actitud.}{}{5}{re-40, ch10, ma-29}{107}{re50}
+{32}{E:}{}{1}{}{0}{}
+{33}{¿Qué estás haciendo aquí, mago?  Yo soy el Capataz de esta fábrica, y no voy a permitir que andes de aquí para allá alterando una maquinaria tan delicada.  ¡Y ahora vete!}{¿Qué estás haciendo aquí, maga?  Yo soy el Capataz de esta fábrica, y no voy a permitir que andes de aquí para allá alterando una maquinaria tan delicada. ¡Y ahora largo, señora!}{}{}{}{lf1 1}
+{34}{I:}{}{1}{}{0}{re-3}
+{35}{E:}{}{1}{}{0}{}
+{36}{F:}{}{1}{}{0}{re-1}
+{37}{Puede que tengas una magia poderosa,¡pero está claro que eres un estúpido de tomo y lomo!¿...No te dije que te fueras? ¡No necesito que tu aura mágica vaya por ahí destruyendo el equipo y desorganizando nuestra agenda de producción! Abandona este lugar. ¡Ahora!}{Puede que tengas una magia poderosa,¡pero está claro que eres una estúpida de tomo y lomo!¿...No te dije que te fueras? ¡No necesito que tu aura mágica vaya por ahí destruyendo el equipo y desorganizando nuestra agenda de producción! Abandona este lugar. ¡Ahora!}{}{}{}{lf2 1}
+{38}{I:}{}{1}{}{0}{re-3}
+{39}{E:}{}{1}{}{0}{}
+{40}{F:}{}{1}{}{0}{re-1}
+{41}{¿Cuántas veces tengo que decírtelo? ¡Tu aura es demasiado poderosa para estar aquí! Es el último aviso. ¡Vete, o tendré que echarte yo!}{¿Cuántas veces tengo que decírtelo? ¡Tu aura es demasiado poderosa para estar aquí! Es el último aviso. ¡Vete, o tendré que echarte yo!}{}{}{}{lf3 1}
+{42}{I:}{}{1}{}{0}{re-3}
+{43}{E:}{}{1}{}{0}{}
+{44}{F:}{}{1}{}{0}{re-1}
+{45}{Ya se te avisó, mago...}{Ya se te avisó, maga...}{}{}{}{}
+{46}{Yo soy el capataz de esta fábrica. Tengo a muchos parientes tuyos trabajando aquí, mestizo. Tal vez tú encajarías muy bien aquí con ellos, ¿eh?  ¿Qué quieres?}{Yo soy el capataz de esta fábrica. Tengo a muchos parientes tuyos trabajando aquí, mestizo. Tal vez tú encajarías muy bien aquí con ellos, ¿eh, señora?  ¿Qué quieres?}{}{}{}{lf5 1}
+{47}{B:}{}{1}{}{51}{}
+{48}{T:12}{}{1}{}{51}{}
+{49}{I:}{}{1}{}{0}{re-3}
+{50}{E:}{}{1}{}{0}{}
+{51}{¿Algo más, ignorante?}{¿Algo más, ignorante?}{}{}{}{}
+{52}{B:}{}{1}{}{51}{}
+{53}{T:12}{}{1}{}{51}{}
+{54}{I:}{}{1}{}{0}{re-3}
+{55}{E:}{}{1}{}{0}{}
+{56}{¿Otra vez por aquí, eh? ¿Qué pasa ahora?}{¿Otra vez por aquí, eh? ¿Qué pasa ahora?}{}{}{}{}
+{57}{B:}{}{1}{}{51}{}
+{58}{T:12}{}{1}{}{51}{}
+{59}{I:}{}{1}{}{0}{re-3}
+{60}{E:}{}{1}{}{0}{}
+{61}{Soy el capataz de por aquí. ¿Qué puedo hacer por ti, desconocido?}{Soy el capataz de por aquí. ¿Qué puedo hacer por ti, desconocida?}{}{}{}{lf5 1}
+{62}{B:}{}{1}{}{66}{}
+{63}{T:12}{}{1}{}{66}{}
+{64}{A:}{}{1}{re-80}{66}{re+3}
+{65}{E:}{}{1}{}{0}{}
+{66}{¿Alguna cosa más?}{¿Alguna cosa más, señorita?}{}{}{}{}
+{67}{B:}{}{1}{}{66}{}
+{68}{T:12}{}{1}{}{66}{}
+{69}{A:}{}{1}{re-80}{66}{re+3}
+{70}{E:}{}{1}{}{0}{}
+{71}{Me alegra volver a verte @pcname@. ¿En qué puedo ayudarte?}{Me alegra volver a verte @pcname@. ¿En qué puedo ayudarte?}{}{}{}{}
+{72}{B:}{}{1}{}{66}{}
+{73}{T:12}{}{1}{}{66}{}
+{74}{A:}{}{1}{re-80}{66}{re+3}
+{75}{E:}{}{1}{}{0}{}
+{76}{Soy el Capataz de esta fábrica. Dirijo su funcionamiento con sumo rigor... así que no se te ocurra molestar a ninguno de mis trabajadores. No te perderé de vista, desconocido. ¿Qué es lo que quieres, de todas formas?}{Soy el Capataz de esta fábrica. Dirijo su funcionamiento con sumo rigor... así que no se te ocurra molestar a ninguno de mis trabajadores. No te perderé de vista, desconocida. ¿Qué es lo que quieres, de todas formas, señora?}{}{}{}{lf5 1}
+{77}{B:}{}{1}{}{81}{}
+{78}{T:12}{}{1}{}{81}{}
+{79}{I:}{}{1}{}{0}{re-3}
+{80}{E:}{}{1}{}{0}{}
+{81}{¿Alguna cosa más? ¿O puedo volver a atender cosas más importantes?}{¿Alguna cosa más? ¿O puedo volver a atender cosas más importantes?}{}{}{}{}
+{82}{B:}{}{1}{}{81}{}
+{83}{T:12}{}{1}{}{81}{}
+{84}{I:}{}{1}{}{0}{re-3}
+{85}{E:}{}{1}{}{0}{}
+{86}{¿Otra vez por aquí, eh? ¿Qué pasa ahora?}{¿Otra vez por aquí, eh? ¿Qué pasa ahora?}{}{}{}{}
+{87}{B:}{}{1}{}{81}{}
+{88}{T:12}{}{1}{}{81}{}
+{89}{I:}{}{1}{}{0}{re-3}
+{90}{E:}{}{1}{}{0}{}
+{97}{¡Je! Me gusta que seas tan servil, chaval.}{¡Je! Me gusta que seas tan servil, nena.}{}{}{}{}
+{98}{¿Puedo preguntarte qué haces aquí?}{}{5}{lf5 0}{46}{}
+{99}{Tengo una pregunta, Capataz...}{}{5}{lf5 1}{86}{}
+{106}{E:}{}{5}{}{0}{}
+{107}{Oh, disculpadme, señor, yo, esto... os confundí con alguien de clase baja, ya me entendéis. ¿Qué puedo hacer por vos?}{Oh, disculpadme, señora, yo, esto... os confundí con alguien de clase baja, ya me entendéis. ¿Qué puedo hacer por vos?}{}{}{}{}
+{108}{¿Puedo preguntarte qué haces aquí?}{}{5}{lf5 0}{117}{}
+{109}{Tengo una pregunta, Capataz...}{}{5}{lf5 1}{137}{}
+{116}{E:}{}{5}{}{0}{}
+{117}{Yo soy el capataz aquí. ¿Qué puedo hacer por vos?}{Yo soy el capataz aquí. ¿Qué puedo hacer por vos?}{}{}{}{lf5 1}
+{118}{B:}{}{1}{}{66}{}
+{119}{T:12}{}{1}{}{66}{}
+{121}{E:}{}{1}{}{0}{}
+{127}{Sí, señor, por supuesto, señor. ¡No volverá a pasar, señor! Por favor, decidme, ¿qué puedo hacer por vos, señor?}{Sí, señora, por supuesto, señora. ¡No volverá a pasar, señora! Por favor, decidme, ¿qué puedo hacer por vos, señora?}{}{}{}{}
+{128}{¿Puedo preguntaros cuál es vuestro puesto aquí?}{}{5}{lf5 0}{117}{}
+{129}{Tengo una pregunta, Capataz...}{}{5}{lf5 1}{137}{}
+{136}{E:}{}{5}{}{0}{}
+{137}{Sí, señor, por supuesto, señor. ¿Qué desearíais saber?}{Sí, señora, por supuesto, señora. ¿Qué desearíais saber?}{}{}{}{}
+{138}{B:}{}{1}{}{66}{}
+{139}{T:12}{}{1}{}{66}{}
+{141}{E:}{}{1}{}{0}{}
+{142}{¡Qué! ¿Os habéis convertido en un poderoso mago?  Bueno, no os puedo permitir que andéis de aquí para allá alterando una maquinaria tan delicada. ¡Y ahora marchaos!}{¡Qué! ¿Os habéis convertido en un poderoso mago?  Bueno, no os puedo permitir que andéis de aquí para allá alterando una maquinaria tan delicada. ¡Y ahora marchaos señora!}{}{}{}{lf1 1}
+{143}{I:}{}{1}{}{0}{re-3}
+{144}{E:}{}{1}{}{0}{}
+{145}{F:}{}{1}{}{0}{re-1}
+

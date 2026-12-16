@@ -1,0 +1,45 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Por favor, señor. ¿Puedo haceros una pregunta?}{}{5}{re-40, gf2678 0}{11}{}
+{3}{¿Puedo haceros una pregunta, señor?}{}{5}{re41, gf2678 0}{29}{}
+{4}{Uh... ¿Yo preguntar algo, porfa?}{}{-4}{re-40, gf2678 0}{11}{}
+{5}{Uh... ¿Yo preguntar algo?}{}{-4}{re41, gf2678 0}{29}{}
+{6}{¿Y lo del entrenamiento?}{}{5}{gf2678 1, sk5 9, tr5 1, tr5 -1}{62}{}
+{7}{Uh... ¿Yo poder entrenar?}{}{-4}{gf2678 1, sk5 9, tr5 1, tr5 -1}{62}{}
+{8}{¡Sois libre!}{}{5}{gf2678 1, sk5 -8, tr5 -1}{-2}{}
+{9}{Uh... ¡Tú ser libre!}{}{-4}{gf2678 1, sk5 -8, tr5 -1}{-2}{}
+{10}{E:}{}{1}{}{0}{}
+{11}{Bien, no veo qué podéis necesitar de mí, pero adelante...}{Bien, no veo qué podéis necesitar de mí, pero adelante...}{}{}{}{}
+{12}{¿Por qué estáis aquí?}{}{5}{}{40}{}
+{13}{Uh... ¿Por qué tú aquí?}{}{-4}{}{40}{}
+{14}{}{}{}{}{}{}
+{16}{F:}{}{1}{}{0}{}
+{29}{Ciertamente señor.  ¿Qué puedo hacer por vos?}{Ciertamente señora.  ¿Qué puedo hacer por vos?}{}{}{}{}
+{30}{Me preguntaba por qué estáis aquí.}{}{5}{}{40}{}
+{31}{Uh... ¿Por qué tú aquí?}{}{-4}{}{40}{}
+{32}{}{}{}{}{}{}
+{34}{F:}{}{1}{}{0}{}
+{40}{Digamos que a veces mis dedos piensan por sí solos cuando se trata de las pertenencias de los demás...}{Digamos que a veces mis dedos piensan por sí solos cuando se trata de las pertenencias de los demás...}{}{}{}{}
+{41}{Oh, vaya.}{}{1}{sk5 -8, tr5 -1}{}{fl 46}
+{42}{Tenéis mucha destreza como Carterista, ¿verdad?}{}{5}{sk5 9, tr5 1, tr5 -1}{47}{}
+{43}{Uh... ¿Tú ser buen Carter-ista, chico?}{}{-4}{sk5 9, tr5 1, tr5 -1}{47}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Entiendo.  Bien, me temo que no tengo nada más que decir, señor. Adiós.}{Entiendo.  Bien, me temo que no tengo nada más que decir, señor. Adiós.}{}{}{}{}
+{47}{¡Destreza!  Sí, la tengo...  Decidme, ¿no estaréis buscando un entrenamiento Hábil en mi "campo" particular por casualidad, ¿verdad?}{¡Destreza!  Sí, la tengo...  Decidme, ¿no estaréis buscando un entrenamiento Hábil en mi "campo" particular por casualidad, ¿verdad?}{}{}{}{}
+{48}{Estoy intentando ser Hábil en Carterista...}{}{5}{}{51}{}
+{49}{Uh, sí.  Yo querer ser Jál-bil Carte-rista.}{}{-4}{}{51}{}
+{50}{F:}{}{1}{}{0}{}
+{51}{Entonces tengo una proposición para vos.  Pagad mi fianza, sacadme de este horrible lugar, y yo os entrenaré.  ¿Qué os parece?}{Entonces tengo una proposición para vos.  Pagad mi fianza, sacadme de este horrible lugar, y yo os entrenaré.  ¿Qué os parece?}{}{}{}{gf2679 1}
+{52}{Lo pensaré.}{}{5}{}{0}{}
+{53}{¿Con quién he de hablar?}{}{5}{}{57}{}
+{54}{Uh... Yo pensar esto.}{}{-4}{}{0}{}
+{55}{Uh... ¿Con quién yo hablar?}{}{-4}{}{57}{}
+{56}{F:}{}{1}{}{0}{}
+{57}{El alcaide es el hombre que necesitáis. Venid a hablar conmigo cuando que hayáis pagado la fianza.  Entonces os entrenaré.}{El alcaide es el hombre que necesitáis. Venid a hablar conmigo cuando que hayáis pagado la fianza.  Entonces os entrenaré.}{}{}{}{}
+{58}{Volveré enseguida.}{}{5}{}{0}{}
+{59}{Uh... Yo volver.}{}{-4}{}{0}{}
+{60}{E:}{}{1}{}{0}{}
+{61}{¡Bien! ¡Gracias de todo corazón, señor!}{¡Bien! ¡Gracias de todo corazón, señora!}{}{}{}{}
+{62}{¡Muchas gracias, @pcname@!  [Luego se toma unos momentos para mostrarte algunas técnicas que no habías visto jamás antes]  Muy bien. Ahora sois un Carterista Hábil. Debo seguir mi camino.  Gracias de nuevo.}{¡Muchas gracias, @pcname@!  [Luego se toma unos momentos para mostrarte algunas técnicas que no habías visto jamás antes]  Muy bien. Ahora sois una Carterista Hábil. Debo seguir mi camino.  Gracias de nuevo.}{}{}{}{tr5 2}
+{63}{Adiós, Guido.}{}{5}{}{-3}{}
+{64}{Uh... A-diós.}{}{-4}{}{-3}{}
+

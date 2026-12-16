@@ -1,0 +1,73 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{3}{No debo haberos oído correctamente...}{}{5}{re-40, ch10}{120}{re50 }
+{4}{Por favor, disculpad mi presencia, señor. No pretendía ofenderos.}{}{5}{re-40, ch-9}{130}{ }
+{5}{Habladme otra vez de ese modo y os mataré.}{}{5}{re-40, sk2 12}{160}{re45 }
+{6}{W:}{}{-4}{lf1 0}{110}{re45 }
+{7}{Quiero hablaros de la mansión Bates.}{}{5}{lf1 1, re41}{90}{ }
+{8}{¡Yo querer hablar a ti sobre casa!}{}{-4}{lf1 1}{90}{ }
+{19}{E:}{}{1}{}{0}{ }
+{20}{Mi nombre es W. Thomas Moreau. Estoy en estas tierras maldecidas por los dioses para vender esa pesadilla de casa, la Mansión Bates. Pero me temo que voy a estar aquí para siempre, ¿quién va a comprar esa monstruosidad?}{Mi nombre es W. Thomas Moreau. Estoy en estas tierras maldecidas por los dioses para vender esa pesadilla de casa, la Mansión Bates. Pero me temo que voy a estar aquí para siempre, ¿quién va a comprar esa monstruosidad?}{}{}{}{ }
+{21}{A mí podría interesarme. ¿Por cuánto vendéis la casa?}{}{5}{}{30}{ }
+{29}{E:}{}{1}{}{0}{ }
+{30}{[Te sonríe de oreja a oreja.] ¡Esa magnífica propiedad puede ser vuestra por la insignificante suma de 100.000 monedas!}{[Te sonríe de oreja a oreja.] ¡Esa magnífica propiedad puede ser vuestra por la insignificante suma de 100.000 monedas!}{}{}{}{lf4 1 }
+{31}{100.000 parece una cantidad una tanto desorbitada. ¿Qué os parece 75.000?}{}{5}{sk9 20, tr9 -2}{40}{ }
+{32}{100.000 parece una cantidad una tanto desorbitada. ¿Qué os parece 50.000?}{}{5}{tr9 3}{50}{ }
+{33}{Trato hecho.}{}{5}{$$100000}{60}{$$-100000 }
+{34}{Yo no tengo todo ese dinero. ¿Tal vez podamos llegar a un acuerdo?}{}{5}{}{70}{ }
+{36}{¡Eso ser demasiado!}{}{-4}{}{70}{ }
+{37}{¡Bien!}{}{-4}{$$100000}{60}{$$-100000 }
+{38}{Yo marchar.}{}{-4}{}{0}{ }
+{39}{¡Es ridículo! ¡Buenos días, señor!}{}{5}{}{0}{ }
+{40}{Hmmm. ¡Ni siquiera sé porqué me lo estoy planteando, pero parecéis un tipo honrado! [Se lo piensa un momento.] ¡Bien! ¡Que sean 75.000!}{Hmmm. ¡Ni siquiera sé porqué me lo estoy planteando, pero parecéis una mujer honrada! [Se lo piensa un momento.] ¡Bien! ¡Que sean 75.000!}{}{}{}{ }
+{41}{Trato hecho.}{}{5}{$$75000}{60}{$$-75000 }
+{42}{No tengo tanto dinero en este momento. Volveré.}{}{5}{}{0}{lf2 1 }
+{50}{Hmmm. ¡Ni siquiera sé porqué me lo estoy planteando, pero parecéis un tipo honrado! [Se lo piensa un momento.] ¡Bien! ¡Que sean 50.000!}{Hmmm. ¡Ni siquiera sé porqué me lo estoy planteando, pero parecéis una mujer honrada! [Se lo piensa un momento.] ¡Bien! ¡Que sean 50.000!}{}{}{}{ }
+{51}{Trato hecho.}{}{5}{$$50000}{60}{$$-50000 }
+{52}{No tengo tanto dinero de momento. Volveré.}{}{5}{}{0}{lf3 1 }
+{60}{¡Excelente! ¡Es toda vuestra! Aquí está la llave de la puerta principal.}{¡Excelente! ¡Es toda vuestra! Aquí está la llave de la puerta principal.}{}{}{}{gf2676 1, re+25, in-4423, rp1069 }
+{61}{A:}{}{1}{}{0}{ }
+{70}{Yo no tengo nada que decir sobre el precio. Sólo soy un agente, trabajando para el banco. El precio es 100.000, y es el definitivo.}{Yo no tengo nada que decir sobre el precio. Sólo soy un agente, trabajando para el banco. El precio es 100.000, y es el definitivo..}{}{}{}{ }
+{71}{¿Estáis seguro? Parece un poco desorbitado. ¿Qué tal 75.000?}{}{5}{sk9 20, tr9 -2}{40}{ }
+{72}{¿Estáis seguro? Parece un poco desorbitado. ¿Qué tal 50.000?}{}{5}{tr9 3}{50}{ }
+{73}{Vale, trato hecho.}{}{5}{$$100000}{60}{$$-100000 }
+{74}{¡Vale!}{}{-4}{$$100000}{60}{$$-100000 }
+{78}{E:}{}{-4}{}{0}{ }
+{79}{Ya veo. Adiós, entonces.}{}{5}{}{0}{ }
+{90}{¿Sí?}{¿Sí?}{}{}{}{ }
+{91}{He traído el dinero para comprarla.}{}{5}{lf2 1, $$75000}{60}{$$-75000 }
+{92}{He traído el dinero para comprarla.}{}{5}{lf3 1, $$50000}{60}{$$-50000 }
+{93}{Quiero haceros una contraoferta.}{}{5}{lf4 1, lf3 0, lf2 0, tr9 3}{100}{ }
+{94}{Quiero haceros una contraoferta.}{}{5}{lf4 1, lf3 0, lf2 0, sk9 20, tr9 -2}{100}{ }
+{95}{He traído dinero para comprarla.}{}{5}{lf4 1, lf3 0, lf2 0, sk9 -19, $$100000}{60}{$$-100000 }
+{96}{¡Yo tener dinero para casa!}{}{-4}{$$100000}{60}{$$-100000 }
+{97}{¿Cuánto pedís por la Mansión Bates?}{}{5}{lf4 0, lf3 0, lf2 0}{30}{ }
+{98}{¿Cuánto por la casa?}{}{-4}{lf4 0, lf3 0, lf2 0}{30}{ }
+{99}{Nada. Adiós.}{}{5}{}{0}{ }
+{100}{¿Y cuánto sería?}{¿Y cuánto sería?}{}{}{}{ }
+{101}{Serán 75.000.}{}{5}{sk9 20, tr9 -2}{40}{ }
+{102}{Serán 50.000.}{}{5}{tr9 3}{50}{ }
+{110}{¡Oh, Dios, un imbécil. ESTOY AQUÍ PARA VENDER LA CASA BATES. ¿QUÉ QUERÉIS?}{¡Oh, Dios, una imbécil. ESTOY AQUÍ PARA VENDER LA CASA BATES. ¿QUÉ QUERÉIS?}{}{}{}{ }
+{111}{¿Casa? ¡¡¡Yo querer comprar!!!}{}{-4}{}{30}{ }
+{119}{E:}{}{1}{}{0}{ }
+{120}{Perdonad, ¿dónde me habré dejado los modales? No sé qué estaba pensando... ¿Qué puedo hacer por vos?}{Perdonad, ¿dónde me habré dejado los modales? No sé qué estaba pensando... ¿Qué puedo hacer por vos?}{}{}{}{ }
+{121}{W:}{}{5}{lf1 0}{20}{lf1 1 }
+{122}{Me gustaría hablaros sobre la mansión Bates.}{}{5}{lf1 1}{90}{lf4 1, fl }
+{129}{E:}{}{1}{}{0}{ }
+{130}{Sí, bueno, yo no suelo asociarme con gente de tan mala... reputación.}{Sí, bueno, yo no suelo asociarme con gente de tan mala... reputación.}{}{}{}{ }
+{131}{Sólo necesito un momento de vuestro tiempo, señor...}{}{5}{}{140}{re41 }
+{132}{¿Con qué frecuencia te apalean ellos, puerco?}{}{5}{}{0}{co }
+{139}{E:}{}{1}{}{0}{ }
+{140}{Oh, muy bien. ¿Qué pasa?}{Oh, muy bien. ¿Qué pasa?}{}{}{}{ }
+{141}{¿Puedo preguntaros quién sois, buen señor?}{}{5}{lf1 0}{150}{lf1 1 }
+{142}{Quiero hablar con vos sobre la mansión Bates.}{}{5}{lf1 1}{90}{re45 }
+{149}{E:}{}{1}{}{0}{ }
+{150}{Mi nombre es W. Thomas Moreau. Estoy en esta ciudad maldecida por los dioses para vender esa pesadilla de casa, la Mansión Bates. Ahora, si no tenéis nada más que decir...}{Mi nombre es W. Thomas Moreau. Estoy en esta ciudad maldecida por los dioses para vender esa pesadilla de casa, la Mansión Bates. Ahora, si no tenéis nada más que decir...}{}{}{}{ }
+{151}{A mí podría interesarme. ¿Qué precio tiene?}{}{5}{}{30}{re50 }
+{159}{E:}{}{1}{}{0}{ }
+{160}{Parece que se ha puesto un poco nervioso por tu amenaza.] ¡Ja, ja! ¡Qué chiste más bueno, verdad! ¡Je, je... Por favor, mis disculpas por cualquier ofensa que pueda haberos causado. ¿Qué puedo hacer por vos?}{Parece que se ha puesto un poco nervioso por tu amenaza.] ¡Ja, ja! ¡Qué chiste más bueno, verdad! ¡Je, je... Por favor, mis disculpas por cualquier ofensa que pueda haberos causado. ¿Qué puedo hacer por vos?}{}{}{}{ }
+{161}{W:}{}{5}{lf1 0}{20}{lf1 1 }
+{162}{Quisiera hablar con vos acerca de la mansión Bates.}{}{5}{lf1 1}{90}{ }
+{163}{¡¡¡Puedes morir!!!}{}{5}{}{0}{co }
+{169}{E:}{}{1}{}{0}{ }
+

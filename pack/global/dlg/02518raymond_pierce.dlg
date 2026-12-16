@@ -1,0 +1,121 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{ta -69, ma -69}{71}{}
+{3}{T:9, 11, 12}{}{1}{ta -69, ma -69}{71}{}
+{4}{¿Qué clase de mercancías lleváis aquí?}{}{5}{re 41}{86}{}
+{5}{¿Qué tiener tú para mí?}{}{-4}{re 41}{86}{}
+{6}{Eso fue innecesario.}{}{5}{re -40, ta -69, ma -69}{80}{}
+{7}{Saludos señor.}{}{5}{re 41, me0, ma 70}{29}{}
+{8}{¡Eso fue muy grosero!}{}{5}{re -40, me0, ma 70}{40}{}
+{9}{Saludos Sr. Pierce.}{}{5}{re 41, me1, ma 70}{35}{}
+{10}{¿"Siempre" sois grosero cuando entran vuestros clientes, Sr. Pierce?}{}{5}{re -40, me1, ma 70}{46}{}
+{11}{Saludos señor.}{}{5}{re 41, me0, ta 70}{50}{}
+{12}{¡Eso fue muy grosero!}{}{5}{re -40, me0, ta 70}{56}{}
+{13}{Saludos Sr. Pierce.}{}{5}{re 41, me1, ta 70}{61}{}
+{14}{¿"Siempre" sois grosero cuando entran vuestros clientes, Sr. Pierce?}{}{5}{re -40, me1, ta 70}{67}{}
+{15}{¿Podéis hacer unos lentes a medida para mí, Sr. Pierce?}{}{5}{lf1 1, gf1035 1}{100}{}
+{16}{Uh... Yo quierer cosas del ojo hechas.}{}{-4}{lf1 1, gf1035 1}{100}{}
+{17}{He venido a por los lentes Sr. Pierce.}{}{5}{lf2 1}{118}{}
+{18}{Uh...  ¿Ellos lisztos?}{}{-4}{lf2 1}{118}{}
+{19}{Eso malo.}{}{-4}{re -40, ta -69, ma -69}{80}{}
+{20}{Uh...  hula.}{}{-4}{re 41, me0, ma 70}{29}{}
+{21}{Eso malo.}{}{-4}{re -40, me0, ma 70}{40}{}
+{22}{Uh...  Hula siñor Pirs.}{}{-4}{re 41, me1, ma 70}{35}{}
+{23}{Uh... ¿Sr. Pirs malo todo el tiempo?}{}{-4}{re -40, me1, ma 70}{46}{}
+{24}{¿Uh...  Hula.}{}{-4}{re 41, me0, ta 70}{50}{}
+{25}{Eso malo.}{}{-4}{re -40, me0, ta 70}{56}{}
+{26}{Uh...  Hula señor Pirs.}{}{-4}{re 41, me1, ta 70}{61}{}
+{27}{¿Uh...? ¿Sr. Pirs malo todo el tiempo?}{}{-4}{re -40, me1, ta 70}{67}{}
+{28}{E:}{}{1}{}{0}{}
+{29}{Ahh... Un mago poderoso.  Me alegro mucho de conoceros, señor.  ¿En qué puedo ayudaros en este bonito día?}{Ahh... Una maga poderosa.  Me alegro mucho de conoceros, señora.  ¿En qué puedo ayudaros en este bonito día?}{}{}{}{}
+{30}{T:9, 11, 12}{}{1}{}{71}{}
+{31}{¿Qué clase de mercancías lleváis aquí?}{}{5}{lf1 0}{86}{}
+{32}{¿Qué tiener tú para mí?}{}{-4}{lf1 0}{86}{}
+{33}{B:}{}{1}{}{71}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{¿En qué puedo ayudaros hoy, @pcname@?}{¿En qué puedo ayudaros hoy, @pcname@?}{}{}{}{}
+{36}{T:9, 11, 12}{}{1}{}{71}{}
+{37}{B:}{}{1}{}{71}{}
+{38}{C:}{}{1}{}{71}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{¡Oh!  Perdonad mi grosería gran mago. Al principio no me di cuenta de vuestro poder.  ¿En qué puedo ayudaros en este bonito día?}{¡Oh!  Perdonad mi grosería gran maga. Al principio no me di cuenta de vuestro poder.  ¿En qué puedo ayudaros en este bonito día?}{}{}{}{}
+{41}{T:9, 11, 12}{}{1}{}{71}{}
+{42}{¿Qué clase de mercancías lleváis aquí?}{}{5}{lf1 0}{86}{}
+{43}{¿Qué tiener tú para mí?}{}{-4}{lf1 0}{86}{}
+{44}{B:}{}{1}{}{71}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{¡Oh! Mis disculpas.  Mis prejuicios consiguen ganarme a veces.  Perdonad mi grosería por favor, @pcname@. ¿Estáis interesado en algo en especial en el día de hoy?}{Oh! Mis disculpas.  Mis prejuicios consiguen ganarme a veces.  Perdonad mi grosería por favor, @pcname@. ¿Estáis interesada en algo en especial en el día de hoy?}{}{}{}{}
+{47}{T:9, 11, 12}{}{1}{}{71}{}
+{48}{B:}{}{1}{}{71}{}
+{49}{E:}{}{1}{}{0}{}
+{50}{Ahh... Tenéis aspecto de ser un poderoso tecnólogo.  Me alegro de conoceros, señor.  ¿En qué puedo ayudaros en este bonito día?}{Ahh... Tenéis aspecto de ser una poderosa tecnóloga.  Me alegro de conoceros, señora.  ¿En qué puedo ayudaros en este bonito día?}{}{}{}{}
+{51}{T:9, 11, 12}{}{1}{}{71}{}
+{52}{¿Qué clase de mercancías lleváis aquí?}{}{5}{lf1 0}{86}{}
+{53}{¿Qué tiener tú para mí?}{}{-4}{lf1 0}{86}{}
+{54}{B:}{}{1}{}{71}{}
+{55}{E:}{}{1}{}{0}{}
+{56}{¿En qué puedo ayudaros hoy, @pcname@?}{¿En qué puedo ayudarla hoy, @pcname@?}{}{}{}{}
+{57}{T:9, 11, 12}{}{1}{}{71}{}
+{58}{B:}{}{1}{}{71}{}
+{59}{C:}{}{1}{}{71}{}
+{60}{E:}{}{1}{}{0}{}
+{61}{¡Oh!  Perdonad mi grosería... Hmmm.  Tenéis aspecto de ser un tecnólogo muy entendido.  Es un placer conoceros.  ¿En qué puedo ayudaros en este bonito día?}{¡Oh!  Perdonad mi grosería... Hmmm.  Tenéis aspecto de ser una tecnóloga muy entendido.  Es un placer conoceros.  ¿En qué puedo ayudaros en este bonito día?}{}{}{}{}
+{62}{T:9, 11, 12}{}{1}{}{71}{}
+{63}{¿Qué clase de mercancías lleváis aquí?}{}{5}{lf1 0}{86}{}
+{64}{¿Qué tiener tú para mí?}{}{-4}{lf1 0}{86}{}
+{65}{B:}{}{1}{}{71}{}
+{66}{E:}{}{1}{}{0}{}
+{67}{¡Oh! Mis disculpas.  Mis prejuicios consiguen ganarme a veces.  Perdonad mi grosería por favor, @pcname@. ¿Estáis interesado en algo en especial en el día de hoy?}{Oh! Mis disculpas.  Mis prejuicios consiguen ganarme a veces.  Perdonad mi grosería por favor, @pcname@. ¿Estáis interesada en algo en especial en el día de hoy?}{}{}{}{}
+{68}{T:9, 11, 12}{}{1}{}{71}{}
+{69}{B:}{}{1}{}{71}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{¿Alguna cosa más?}{¿Alguna cosa más?}{}{}{}{}
+{72}{T:9, 11, 12}{}{1}{}{71}{}
+{73}{C:}{}{1}{}{71}{}
+{74}{B:}{}{1}{}{71}{}
+{75}{¿Qué clase de mercancías lleváis aquí?}{}{5}{lf1 0}{93}{}
+{76}{¿Qué tiener tú para mí?}{}{-4}{lf1 0}{93}{}
+{77}{¿Podéis hacer unos lentes a medida para mí, Sr. Pierce?}{}{5}{lf1 1, gf1035 1}{100}{}
+{78}{Uh... Yo quierer cosas del ojo hechas.}{}{-4}{lf1 1, gf1035 1}{100}{}
+{79}{E:}{}{1}{}{0}{}
+{80}{¿Qué queréis?}{¿Qué queréis?}{}{}{}{}
+{81}{T:9, 11, 12}{}{1}{}{71}{}
+{82}{B:}{}{1}{}{71}{}
+{83}{¿Qué clase de mercancías lleváis aquí?}{}{5}{lf1 0}{93}{}
+{84}{¿Qué tiener tú para mí?}{}{-4}{lf1 0}{93}{}
+{85}{E:}{}{1}{}{0}{}
+{86}{¡Oh, mis habilidades son toda una especialidad, señor!  Veréis, yo fabrico instrumentos ópticos de calidad que mejoran vuestra visión.  En este momento tengo varios pares de lentes ya terminados. Poneos cómodo para examinarlos detenidamente, por favor. Podréis apreciar por vos mismo que son del más alto calibre.  Y recordad, si alguna vez os encontráis en la necesidad de un par, estoy totalmente capacitado para hacer unos lentes a medida.}{¡Oh, mis habilidades son toda una especialidad, señora!  Veréis, yo fabrico instrumentos ópticos de calidad que mejoran vuestra visión.  En este momento tengo varios pares de lentes ya terminados. Poneos cómodo para examinarlos detenidamente, por favor. Podréis apreciar por vos misma que son del más alto calibre.  Y recordad, si alguna vez os encontráis en la necesidad de un par, estoy totalmente capacitado para hacer unos lentes a medida.}{}{}{}{lf1 1}
+{87}{T:9, 11, 12}{}{1}{}{71}{}
+{88}{C:}{}{1}{}{71}{}
+{89}{B:}{}{1}{}{71}{}
+{90}{¿Podéis hacer unos lentes a medida para mí, Sr. Pierce?}{}{5}{lf1 1, gf1035 1}{100}{}
+{91}{Uh... Yo quierer cosas del ojo hechas.}{}{-4}{lf1 1, gf1035 1}{100}{}
+{92}{E:}{}{1}{}{0}{}
+{93}{¡Oh, mis habilidades son toda una especialidad, señor!  Veréis, yo fabrico instrumentos ópticos de calidad que mejoran vuestra visión.  Incluso estoy totalmente capacitado para hacer unos lentes a medida, para aquéllos que tengan necesidad. En este momento tengo varios pares de lentes ya terminados.  ¡Podéis mirarlos, pero no tocarlos!  ¡Estoy casi seguro de vos no disponéis de los medios para pagar una mercancía tan especializada como ésta!}{¡Oh, mis habilidades son toda una especialidad, señora!  Veréis, yo fabrico instrumentos ópticos de calidad que mejoran vuestra visión.  Incluso estoy totalmente capacitado para hacer unos lentes a medida, para aquéllos que tengan necesidad. En este momento tengo varios pares de lentes ya terminados.  ¡Podéis mirarlos, pero no tocarlos!  ¡Estoy casi seguro de vos no disponéis de los medios para pagar una mercancía tan especializada como ésta!}{}{}{}{lf1 1}
+{94}{T:9, 11, 12}{}{1}{}{71}{}
+{95}{C:}{}{1}{}{71}{}
+{96}{B:}{}{1}{}{71}{}
+{97}{¿Podéis hacer unos lentes a medida para mí, Sr. Pierce?}{}{5}{lf1 1, gf1035 1}{100}{}
+{98}{Uh... Yo quierer cosas del ojo hechas.}{}{-4}{lf1 1, gf1035 1}{100}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{¿Lentes a medida?  ¡Oh sí, señor!  Soy absolutamente capaz de fabricar tales artículos.  ¿Qué necesitáis si me permitís la pregunta?}{¿Lentes a medida?  ¡Oh sí, señora!  Soy absolutamente capaz de fabricar tales artículos.  ¿Qué necesitáis si me permitís la pregunta?}{}{}{}{}
+{101}{Necesito un par de cristal de Kathorn.}{}{5}{}{104}{}
+{102}{Uh... yo necesitar lentas de cristal de Kasthor.}{}{-4}{}{104}{}
+{103}{E:}{}{1}{}{0}{}
+{104}{Bueno.  No es demasiado corriente que se me pida semejante par de lentes... Pero sí.  Puedo fabricarlos.  Pero trabajar con cristal de Kathorn es una tarea delicada.  Tendré que cobraros 1.000 monedas por un par como ése y vos tendríais que proporcionarme el cristal, naturalmente.  También tengo que poder conservar cualquier fragmento de cristal sobrante.  ¿Estáis conforme con estas condiciones?}{Bueno.  No es demasiado corriente que se me pida semejante par de lentes... Pero sí.  Puedo fabricarlos.  Pero trabajar con cristal de Kathorn es una tarea delicada.  Tendré que cobraros 1.000 monedas por un par como ése y vos tendríais que proporcionarme el cristal, naturalmente.  También tengo que poder conservar cualquier fragmento de cristal sobrante.  ¿Estáis conforme con estas condiciones?}{}{}{}{}
+{105}{Estoy de acuerdo.  Aquí está el dinero y el cristal.}{}{5}{$$1000, in5693}{112}{$$-1000, in5693}
+{106}{Uh... valen.  Yo conseguir monedas.  Yo conseguir cristal.}{}{-4}{$$1000, in5693}{112}{$$-1000, in5693}
+{107}{Volveré después con las monedas.}{}{5}{$$-999}{0}{}
+{108}{Uh... Yo conseguir monedas.  Volver.}{}{-4}{$$-999}{0}{}
+{109}{Volveré en poco tiempo con el cristal.  Gracias.}{}{5}{in-5693}{0}{}
+{110}{Uh... Yo conseguir cristal.  Yo volver.}{}{-4}{in-5693}{0}{}
+{111}{F:}{}{1}{}{0}{}
+{112}{Muy bien.  Muy bien... [Hace una pausa por un momento, mientras piensa.] Esto no debería tomar mucho tiempo.  Por favor esperad por ellos aquí.}{Muy bien.  Muy bien... [Hace una pausa por un momento, mientras piensa.] Esto no debería tomar mucho tiempo.  Por favor esperad por ellos aquí.}{}{}{}{}
+{113}{[Esperas]}{}{1}{}{115}{}
+{114}{E:}{}{1}{}{0}{lf2 1}
+{115}{[Se pone manos a la obra, puliendo el cristal cuidadosamente, dándole lentamente la forma de un par de lentes y encajándolas en la montura de los anteojos que ya tenía en existencias.]}{[Se pone manos a la obra, puliendo el cristal cuidadosamente, dándole lentamente la forma de un par de lentes y encajándolas en la montura de los anteojos que ya tenía en existencias.]}{}{}{}{}
+{116}{[Esperas]}{}{1}{}{118}{}
+{117}{E:}{}{1}{}{0}{lf2 1}
+{118}{Ajá.  Aquí están.  Un par verdaderanente magnífico si se me permite decirlo.}{Ajá.  Aquí están.  Un par verdaderanente magnífico si se me permite decirlo.}{}{}{}{}
+{119}{Gracias, Sr. Pierce.}{}{5}{}{-2}{}
+{120}{Graszcias señor Pirs.}{}{-4}{}{-2}{}
+

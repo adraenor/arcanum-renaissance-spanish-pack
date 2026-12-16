@@ -1,0 +1,104 @@
+{1}{G:}{G:}{}{}{}{lf 15 0, lf 14 0}
+{2}{Saludos, doncella. ¿Podría saber vuestro nombre?}{}{5}{lf1 0, re 41}{38}{}
+{3}{Saludos, Ardillah. ¿Podéis concederme un minuto de vuestro tiempo?}{}{5}{lf1 1, re 41}{48}{}
+{4}{¡Señora! ¡¿He hecho algo para ofenderos?!}{}{5}{lf1 0, re -40}{14}{}
+{5}{Perdonadme, Ardillah. ¿Podríais concederme un momento?}{}{5}{lf1 1, re -40}{48}{}
+{6}{Gracias por entrenarme para la Maestría en Curar.}{}{5}{tr10 3, re -80}{0}{re +5}
+{7}{Oh, Bonita... ¿Cómo tú llamar?}{1}{-4}{lf1 0, re 41}{38}{}
+{8}{Oh, Bonita, elfa bonita... ¿Cuálo ser tu nombre?}{0}{-4}{lf1 0, re 41}{38}{}
+{9}{Oh, Bonita... ¿Cómo tú llamar?}{1}{-4}{lf1 0, re -40}{14}{}
+{10}{Oh, Bonita, elfa bonita... ¿Cuálo ser tu nombre?}{0}{-4}{lf1 0, re -40}{14}{}
+{11}{¿Yo hablar con Pardilla?}{}{-4}{lf1 1, re 41}{48}{}
+{12}{¿Yo hablar con Pardilla, porfa?}{}{-4}{lf1 1, re -40}{48}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{Hasta vuestra aura es ofensiva para los espíritus. Debéis iros... ¡Inmediatamente!}{Hasta vuestra aura es ofensiva para los espíritus. Debéis iros... ¡Inmediatamente!}{}{}{}{}
+{15}{Por favor, gentil doncella, requiero de vuestra ayuda.}{}{5}{}{56}{re +10}
+{16}{Os he disgustado de alguna forma. Perdonadme, por favor.}{}{5}{}{56}{re +10}
+{17}{Veo que la raza elfa no aprende modales hasta una edad muy avanzada.}{}{5}{}{21}{re -10}
+{18}{Uh-oh... ¿Yo hacer mal?  ¡No!  ¡Tú mala... Elfa estúpida!}{}{-4}{}{21}{re -10}
+{19}{¿Yo hacer mal?  ¿Tú no gustar?}{}{-4}{}{56}{}
+{20}{E:}{}{1}{}{0}{}
+{21}{¿Acabáis de insultarme, señor?}{¿Acabáis de insultarme, señora?}{}{}{}{}
+{22}{No pretendía ofender. Mis disculpas por el malentendido.}{}{5}{}{56}{re +10}
+{23}{Tal vez...  Tal vez no... Depende de vuestro punto de vista.}{}{5}{ch -11}{29}{re -10}
+{24}{Tal vez...  Tal vez no... Depende de vuestro punto de vista.}{}{5}{ch 12}{56}{}
+{25}{Veo que la sabiduría élfica también tarda muchos años en manifestarse.}{}{5}{}{29}{re -10}
+{26}{Mala, señora mala. No amable.}{}{-4}{}{29}{re -10}
+{27}{¡Oh!  Yo sentir. No hacer mal nunca más.}{}{-4}{}{56}{re +10}
+{28}{E:}{}{1}{}{0}{}
+{29}{¡Si no desistís de vuestra grosería, señor, me veré obligada a hacer que os saquen de aquí!}{¡Si no desistís de vuestra grosería, señora, me veré obligada a hacer que os saquen de aquí!}{}{}{}{}
+{30}{Perdonadme. He sido muy desagradable. Permitid que me disculpe.}{}{5}{}{56}{re +10}
+{31}{¿Siempre tratáis a los invitados de esa manera?}{}{5}{ch 12}{56}{re +10}
+{32}{¡Creo que ya es hora de que te enseñe modales, moza!}{1}{5}{}{}{co, fl 37}
+{33}{¡Creo que ya es hora de que te enseñe modales, niña!}{0}{5}{}{}{co, fl 37}
+{34}{Oh, yo hacer enfadar señora bonita. No bueno... Yo sentir.}{}{-4}{}{56}{re +10}
+{35}{¿Yo dexistir? ¡Tú dexistir ahora, señora!}{}{-4}{}{}{co, fl 37}
+{36}{E:}{}{1}{}{0}{}
+{37}{¡Guardias! ¡Guardias! ¡Socorro! ¡Sacad de aquí a este rufián enseguida! ¡¡¡Guardias!!!}{¡Guardias! ¡Guardias! ¡Socorro! ¡Sacad de aquí a esta salvaje enseguida! ¡¡¡Guardias!!!}{}{}{}{}
+{38}{No faltaba más. En el leguaje élfico se me conoce como Kal-N'driel. Sin embargo, vos podéis llamarme Ardillah.}{No faltaba más. En el leguaje élfico se me conoce como Kal-N'driel. Sin embargo, vos podéis llamarme Ardillah.}{}{}{}{lf1 1}
+{39}{Es un placer, Ardillah. ¿Qué es lo que hacéis vos aquí?}{}{5}{ra -3}{43}{re +5}
+{40}{Mis saludos, Kal-N'driel. ¿Podría preguntaros a qué os dedicáis?}{}{5}{ra 3}{43}{re +10}
+{41}{Oh, Pardilla... ¿Qué hacer tú, Pardilla?}{}{-4}{}{43}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{¡Oh! [Suelta una risilla nerviosa.] Perdonadme por no decíroslo antes, estoy habituada a que todos conozcan mi profesión. Soy la Maestra en Curar.  Estoy aquí para ayudar a todos aquellos que necesiten recuperarse.}{¡Oh! [Suelta una risilla nerviosa.]  Perdonadme por no decíroslo antes, estoy habituada a que todos conozcan mi profesión. Soy la Maestra en Curar. Estoy aquí para ayudar a todos aquellos que necesiten recuperarse.}{}{}{}{}
+{44}{¡Oh, qué gran placer conoceros, estimada señora!  ¿Podría pediros un favor?}{}{5}{}{48}{re +5}
+{45}{He tenido mucha suerte de haberos conocido.  ¿Podría molestaros un poco más?}{}{5}{}{48}{}
+{46}{¡Oh! ¡Sanadora! ¿Yo preguntar algo más?}{}{-4}{}{48}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{Oh, sí. ¿Qué es que lo necesitáis, @pcname@?}{Oh, sí. ¿Qué es que lo necesitáis, @pcname@?}{}{}{}{}
+{49}{H:}{}{1}{}{48}{}
+{50}{B:}{}{1}{}{48}{}
+{51}{Me gustaría recibir entrenamiento para alcanzar la Maestría en Curar.}{}{5}{sk10 18, tr10 2, tr10 -2, al 400, lf 14 0}{62}{re +10, lf 14 1}
+{52}{Me gustaría recibir entrenamiento para alcanzar la Maestría en Curar.}{}{5}{sk10 18, tr10 2, tr10 -2, al -399, lf 14 0}{68}{re +10, lf 14 1}
+{53}{Me gustaría recibir entrenamiento para alcanzar la Maestría en Curar.}{}{5}{tr10 1, tr10 -1, al 400, lf 14 0}{73}{re +10, lf 14 1}
+{54}{Me gustaría recibir entrenamiento para alcanzar la Maestría en Curar.}{}{5}{tr10 1, tr10 -1, al -399, lf 14 0}{76}{re +10, lf 14 1}
+{55}{E:}{}{1}{}{0}{}
+{56}{Hmmm. Nuestro encuentro no va muy bien. Quizás deberíamos enmendarlo y comenzar de nuevo. Por favor, intentémoslo.}{Hmmm. Nuestro encuentro no va muy bien. Quizás deberíamos enmendarlo y comenzar de nuevo. Por favor, intentémoslo.}{}{}{}{}
+{57}{Eso estaría bien. Gracias, señora. ¿Podría saber vuestro nombre?}{}{5}{}{38}{re +5}
+{58}{Sois muy amable. ¿Podría saber vuestro nombre y profesión?}{}{5}{}{38}{re +5}
+{59}{Uh, oh. Sí. Querer saber nombre de tú.}{}{-4}{}{38}{re +5}
+{60}{Gracias, señora amable. ¿Quién ser tú? ¿Qué hacer?}{}{-4}{}{38}{re +5}
+{61}{F:}{}{1}{}{0}{re -2}
+{62}{Sois sabio y bueno. Sería un honor entrenaros para alcanzar la Maestría en el arte de la curación. Como regalo para celebrar este hito, permitidme que os entregue el amuleto de K'an-el.  Posee poderosa magia, y os repondrá cuando estéis débil. Id, y sed generoso con vuestras nuevas habilidades, @pcname@.}{Sois sabia y buena. Sería un honor entrenaros para alcanzar la Maestría en el arte de sanar. Como regalo para celebrar este hito, permitidme que os entregue el amuleto de K'an-el.  Posee poderosa magia, y os repondrá cuando estéis débil. Id, y sed generosa con vuestras nuevas habilidades, @pcname@.}{}{}{}{tr10 3, in -2816, rq2170, rp1005}
+{63}{Gracias, Ardillah.}{}{5}{}{0}{}
+{64}{Gracias, Ardillah. Seguiré ayudando a los demás con vuestro don.}{}{5}{ra -3}{0}{}
+{65}{Mis gracias, Kal-N'driel. Compartiré vuestro don con aquellos que lo necesiten.}{}{5}{ra 3}{0}{}
+{66}{Gracias por vuestra sabiduría. ¿Podría pediros un favor?}{}{5}{}{48}{}
+{67}{E:}{}{1}{}{0}{}
+{68}{Veo que tenéis muchos conocimientos en lo referente al arte de la curación, @pcname@. Pero los auténticos sanadores deben ser puros de corazón. Me temo que el vuestro está algo turbio. No os entrenaré ahora. Id y ayudad a la gente. Haced algo bueno por aquellos que os rodean. Quizás entonces lo reconsidere.}{Veo que tenéis muchos conocimientos en lo referente al arte de la curación, @pcname@. Pero las auténticas sanadoras deben ser puras de corazón. Me temo que el vuestro está algo turbio. No os entrenaré ahora. Id y ayudad a la gente. Haced algo bueno por aquellos que os rodean. Quizás entonces lo reconsidere.}{}{}{}{}
+{69}{Iré y me superaré. Gracias por vuestra sabiduría.}{}{5}{}{0}{lf3 1}
+{70}{Gracias por vuestro consejo. ¿Podría haceros una pregunta?}{}{5}{}{48}{lf3 1}
+{71}{¡Maldita seas tú y todo lo que representas!}{}{5}{}{}{lf3 1, co, fl 37}
+{72}{E:}{}{1}{}{0}{}
+{73}{Parecéis puro de corazón, @pcname@, lo cual es necesario para alcanzar la Maestría en Curar. Sin embargo, carecéis de entrenamiento. Antes de que pueda ayudaros a alcanzar la Maestría, debéis estudiar duro y ser Hábil en Curar. Volved cuando hayáis finalizado vuestros estudios.}{Parecéis pura de corazón, @pcname@, lo cuál es necesario para alcanzar la Maestría en Curar. Sin embargo, carecéis de entrenamiento. Antes de que pueda ayudaros a alcanzar la Maestría, debéis estudiar duro y ser Hábil en Curar. Volved cuando hayáis finalizado vuestros estudios.}{}{}{}{}
+{74}{Gracias por vuestro consejo. ¿Podría haceros una pregunta?}{}{5}{}{48}{lf3 1}
+{75}{E:}{}{1}{}{0}{}
+{76}{Antes de que pueda compartir con vos el conocimiento de la Maestría en Curar, debéis ser Hábil. Pero lo más importante, @pcname@, es que vuestro corazón parece estar ennegrecido por el mal. Sólo aquellos de corazón puro pueden llegar a alcanzar la Maestría en Curar.}{Antes de que pueda compartir con vos el conocimiento de la Maestría en Curar, debéis ser Hábil. Pero lo más importante, @pcname@, es que vuestro corazón parece estar ennegrecido por el mal. Sólo aquellos de corazón puro pueden llegar a alcanzar la Maestría en Curar.}{}{}{}{}
+{77}{Gracias por vuestro consejo. Tengo otra pregunta...}{}{5}{}{48}{lf3 1}
+{78}{¡Te mostraré lo que pienso de tu miserable "conocimiento!"}{}{5}{}{}{lf3 1, co, fl 37}
+{79}{E:}{}{1}{}{0}{}
+{80}{Saludos, @pcname@. ¿Estáis preparado para recibir el entrenamiento para alcanzar la Maestría en el arte de la curación?}{Saludos, @pcname@. ¿Estáis preparada para recibir el entrenamiento para alcanzar la Maestría en el arte de la curación?}{}{}{}{}
+{81}{Sí, sabia. Os pido que compartáis vuestro conocimiento conmigo.}{}{5}{sk10 18, tr10 2, tr10 -2, al 400}{62}{}
+{82}{Todavía tengo que finalizar mi entrenamiento para ser Hábil.}{}{5}{tr10 1, tr10 -1}{88}{}
+{83}{Aún no he alcanzado la pureza de corazón que pedís.}{}{5}{sk10 18, tr10 2, tr10 -2, al -399}{88}{}
+{84}{Sí, sabia. Os pido que compartáis vuestro conocimiento conmigo.}{}{5}{sk10 18, tr10 2, tr10 -2, al -399, ps -15}{92}{}
+{85}{Sí, sabia. Os pido que compartáis vuestro conocimiento conmigo.}{}{5}{sk10 18, tr10 2, tr10 -2, al -399, ps 16}{62}{}
+{86}{¿Estás preparada para morir?}{}{5}{na -200}{}{co, fl 37}
+{87}{E:}{}{1}{}{0}{}
+{88}{Regresad cuando estéis preparado para recibir el entrenamiento. El mundo tiene una gran necesidad de las habilidades que puedo enseñaros, @pcname@.}{Regresad cuando estéis preparada para recibir el entrenamiento. El mundo tiene una gran necesidad de las habilidades que puedo enseñaros, @pcname@.}{}{}{}{}
+{89}{Volveré.}{}{5}{}{0}{}
+{90}{¡Creo que el mundo está cansado de tu arrogancia!}{}{5}{}{}{co, fl 37}
+{91}{E:}{}{1}{}{0}{}
+{92}{¿No os dais cuenta que puedo ver en vuestro corazón? Sigue estando fétido y ennegrecido por el mal. Limpiadlo bien, y aún podréis llegar a alcanzar la Maestría en Curar.}{¿No os dais cuenta que puedo ver en vuestro corazón? Sigue estando fétido y ennegrecido por el mal. Limpiadlo bien, y aún podréis llegar a alcanzar la Maestría en Curar.}{}{}{}{}
+{93}{Perdonadme por mi error. Volveré cuando me haya purificado.}{}{5}{}{0}{re +10}
+{94}{Bueno, uno tenía que intentarlo, ¿no os parece?}{1}{5}{}{0}{}
+{95}{Bueno, una tenía que intentarlo, ¿no os parece?}{0}{5}{}{0}{}
+{96}{¡Ya basta de hablar de pureza! Es hora de morir...}{}{5}{na -200}{}{co, fl 37}
+{97}{¡¿¡Pero Ardillah!?! ¡He mejorado! ¿Qué nivel de pureza requerís?}{}{5}{ra -3}{100}{}
+{98}{He mejorado, Kal-N'driel. ¿Cuánta pureza debo alcanzar?}{}{5}{ra 3}{100}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Un auténtico sanador debe ser puro de corazón y lleno de bondad, para así poder ayudar mejor a aquellos que lo necesitan. Requiero que mis estudiantes no sean ni malvados, ni neutrales, puesto que ésas son personas egoístas. Sólo entreno a aquellos que están llenos de bondad y compasión y han recorrido ya casi la mitad del camino hacia la santidad.}{Una auténtica sanadora debe ser pura de corazón y llena de bondad, para así poder ayudar mejor a aquellos que lo necesitan. Requiero que mis estudiantes no sean ni malvados, ni neutrales, puesto que ésas son personas egoístas. Sólo entreno a aquellos que están llenos de bondad y compasión y han recorrido ya casi la mitad del camino hacia la santidad.}{}{}{}{}
+{101}{Volveré, cuando haya cumplido vuestros requisitos.}{}{5}{}{0}{}
+{102}{¿¡¿Santidad?!? ¡Creo que es hora de ver algo de martirio!}{}{5}{na -200}{}{co, fl 37}
+{103}{E:}{}{1}{}{0}{}
+

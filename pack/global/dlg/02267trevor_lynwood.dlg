@@ -1,0 +1,139 @@
+{1}{G:}{}{}{}{}{}
+{2}{Hola, señor. ¿Cuál es vuestro nombre?}{}{5}{lf1 0, re 41}{26}{}
+{3}{Uh...  Esto...  ¿Puedo preguntaros vuestro nombre, señor?}{}{5}{lf1 0, re-40}{26}{}
+{10}{Hola, Trevor.}{}{5}{lf1 1, re 41}{32}{}
+{11}{Uh... Hola Trevor.}{}{5}{lf1 1, re-40}{32}{}
+{12}{Conseguiré esa foto, si todavía os place que lo haga. Decidme solamente lo que tengo que hacer.}{}{5}{qu1135 1}{115}{}
+{13}{Aún estoy intentando conseguir esa foto.}{}{5}{qu1135 2}{119}{}
+{14}{¡La tengo! ¡La tengo!}{}{5}{qu1135 3, in5669}{123}{}
+{15}{La cámara... Se rompió.}{}{5}{qu1135 6}{134}{}
+{16}{Uh... ho-la. ¿Cómo llamar tú?}{}{-4}{lf1 0, re 41}{26}{}
+{17}{Uh... Eszo no istar bien... ¿Cómo llamar tú?}{}{-4}{lf1 0, re-40}{26}{}
+{18}{Uh... Ho-la Trevor.}{}{-4}{lf1 1, re 41}{32}{}
+{19}{Uh... Umm...  Ho-la Trevor.}{}{-4}{lf1 1, re-40}{32}{}
+{20}{Yo conseguir foto, si tú querer. Decir qué tener yo que hacer.}{}{-4}{qu1135 1}{115}{}
+{21}{Yo no tener foto todavía...}{}{-4}{qu1135 2}{119}{}
+{22}{¡Yo tener afoto!}{}{-4}{qu1135 3, in5669}{123}{}
+{23}{Uh... Cosa de hacer afotos... romper.}{}{-4}{qu1135 6}{134}{}
+{24}{E:}{}{1}{}{0}{}
+{25}{}{}{}{}{}{}
+{26}{Mi nombre es Trevor. Trevor Lynwood. Soy un periodista del Diario de Tarant.}{Mi nombre es Trevor. Trevor Lynwood. Soy un periodista del Diario de Tarant.}{}{}{}{lf1 1}
+{27}{Estáis un poco lejos de casa, ¿no?}{}{5}{}{42}{}
+{28}{¡El Diario de Tarant! ¿Qué estáis haciendo aquí?}{}{5}{}{42}{}
+{29}{¿Por qué tú aquí?}{}{-4}{}{42}{}
+{30}{¿Ese perródico?  ¿Por qué perrodista aquí?}{}{-4}{}{42}{}
+{31}{E:}{}{1}{}{0}{}
+{32}{¡Oh! Hola de nuevo, @pcname@. ¿Qué puedo hacer por vos?}{¡Oh! Hola de nuevo, @pcname@. ¿Qué puedo hacer por vos?}{}{}{}{}
+{33}{C:}{}{1}{}{37}{}
+{34}{¿Qué estáis haciendo aquí? Esto queda un poco lejos de Tarant...}{}{5}{qu1135 0}{42}{}
+{35}{T:4, 6, 1, 0}{}{1}{}{37}{}
+{36}{E:}{}{1}{}{0}{}
+{37}{¿Alguna cosa más?}{¿Alguna cosa más?}{}{}{}{}
+{38}{C:}{}{1}{}{37}{}
+{39}{¿Qué estáis haciendo aquí? Esto queda un poco lejos de Tarant...}{}{5}{qu1135 0}{42}{}
+{40}{T:4, 6, 1, 0}{}{1}{}{37}{}
+{41}{E:}{}{1}{}{0}{}
+{42}{Sí... Es un encargo. Aunque no está yendo demasiado bien...}{Sí... Es un encargo. Aunque no está yendo demasiado bien...}{}{}{}{}
+{43}{¿Cuál es el problema?}{}{5}{}{47}{}
+{44}{¿Un encargo? ¿Y por qué no va bien?}{}{5}{}{47}{}
+{45}{¿Por qué no ir bien?}{}{-4}{}{47}{}
+{46}{E:}{}{1}{}{0}{}
+{47}{Bueno... Se suponía que era algo sencillo. Sacar una foto, y volver a Tarant tan pronto como fuera posible. [Sarcásticamente] Pues nada de eso, ¿vale? }{Bueno... Se suponía que era algo sencillo. Sacar una foto, y volver a Tarant tan pronto como fuera posible. [Sarcásticamente] Pues nada de eso, ¿vale?  }{}{}{}{}
+{48}{¿Una foto? ¿Qué se supone que teníais que fotografiar?}{}{5}{}{53}{}
+{49}{Parece muy sencillo... ¿Una foto de qué?}{}{5}{}{53}{}
+{50}{¿Afoto? ¿Cuál afoto?}{}{-4}{}{53}{}
+{51}{¿De qué ser la foto?}{}{-4}{}{53}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{Una foto del escurridizo Wyvern del Olvido... ¿Alguna vez habéis oído hablar de él?}{Una foto del escurridizo Wyvern del Olvido... ¿Alguna vez habéis oído hablar de él?}{}{}{}{}
+{54}{No... ¿Qué es?}{}{5}{}{57}{}
+{55}{Uh... no.}{}{-4}{}{57}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Bueno, cuenta la leyenda que es un tremendo dragón de dos patas... Alas, garras, el conjunto completo. La diferencia con el del Olvido, según he leído, está en su ataque.}{Bueno, cuenta la leyenda que es un tremendo dragón de dos patas... Alas, garras, el conjunto completo. La diferencia con el del Olvido, según he leído, está en su ataque.}{}{}{}{}
+{58}{¿En qué consiste?}{}{5}{}{63}{}
+{59}{¿Un dragón? ¿Por aquí? ¿En qué se diferencia su ataque?}{}{5}{}{63}{}
+{60}{¿Qué hacer?}{}{-4}{}{63}{}
+{61}{E:}{}{1}{}{0}{}
+{62}{}{}{}{}{}{}
+{63}{Aparentemente, cada vez que golpea, destruye un poco de la memoria de la víctima... Con algún tipo de veneno o algo así. Después de varios ataques, la víctima incluso olvida como escapar y se convierte en una comida fácil para Olvido.}{Aparentemente, cada vez que golpea, destruye un poco de la memoria de la víctima... Con algún tipo de veneno o algo así. Después de varios ataques, la víctima incluso olvida como escapar y se convierte en una comida fácil para Olvido.}{}{}{}{}
+{64}{Parece una criatura un tanto peligrosa.}{}{5}{}{67}{}
+{65}{Eszo sonar mal...}{}{-4}{}{67}{}
+{66}{}{}{}{}{}{}
+{67}{Sí. Investigando he descubierto que muy pocas criaturas han conseguido escapar de él. Y aquellos que lo hacen, generalmente no recuerdan de qué o quién escaparon siquiera.}{Sí. Investigando he descubierto que muy pocas criaturas han conseguido escapar de él. Y aquellos que lo hacen, generalmente no recuerdan de qué o quién escaparon siquiera.}{}{}{}{}
+{68}{La verdad, no veo que sea un encargo "sencillo".}{}{5}{}{72}{}
+{69}{¿Creéis que existe de verdad?}{}{5}{}{72}{}
+{70}{Eszo parecer algo complicado...}{}{-4}{}{72}{}
+{71}{E:}{}{1}{}{0}{}
+{72}{Bueno... Yo en realidad no me lo creía. Pensaba que todo era un engaño. Sólo vine hasta aquí porque mi editor, el Sr. Wright, quería una historia "caliente". Pensó que si podíamos sacar una foto del wyvern, nuestras ventas se dispararían.}{Bueno... Yo en realidad no me lo creía. Pensaba que todo era un engaño. Sólo vine hasta aquí porque mi editor, el Sr. Wright, quería una historia "caliente". Pensó que si podíamos sacar una foto del wyvern, nuestras ventas se dispararían.}{}{}{}{}
+{73}{Ya veo porque quería que vinierais. No ha habido suerte encontrando al wyvern, ¿eh?}{}{5}{}{78}{}
+{74}{Resultó ser un engaño, ¿eh?}{}{5}{}{78}{}
+{75}{¿Él no estar aquí?}{}{-4}{}{78}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{}{}{}{}{}{}
+{78}{[Palideciendo]  No... ésa es la cuestión. ¡Yo lo he visto! ¡Es una bestia verdaderamente horrible! Sólo lo vi fugazmente... ¡Pero con eso me bastó! ¡Era enorme! Mi corazón se congeló... Se me puso la carne de gallina... juraría que hasta me olvidé por dónde tenía que salir corriendo...}{[Palideciendo]  No... ésa es la cuestión. ¡Yo lo he visto! ¡Es una bestia verdaderamente horrible! Sólo lo vi fugazmente... ¡Pero con eso me bastó! ¡Era enorme! Mi corazón se congeló... Se me puso la carne de gallina... juraría que hasta me olvidé por dónde tenía que salir corriendo...}{}{}{}{}
+{79}{Eso suena horrible... ¿Y no sacasteis vuestra fotografía?}{}{5}{}{83}{}
+{80}{Debisteis quedaros aterrorizado...}{}{5}{}{83}{}
+{81}{Eso da miedo...}{}{-4}{}{83}{}
+{82}{¿Tú no sacar foto?}{}{-4}{}{83}{}
+{83}{¡No pude ni apretar el botón! ¡Estaba aterrorizado! Y no voy a volver... ¡No volvería por nada! ¿Qué voy a hacer? ¡Seguro que el Sr. Wright me despedirá!}{¡No pude ni apretar el botón! ¡Estaba aterrorizado! Y no voy a volver... ¡No volvería por nada! ¿Qué voy a hacer? ¡Seguro que el Sr. Wright me despedirá!}{}{}{}{QU1135 1}
+{84}{¿Sólo necesitáis una foto? ¿No tenéis que enfrentaros a él?}{}{5}{}{88}{}
+{85}{Lo siento de veras. Os deseo suerte en vuestro próximo trabajo. Adiós.}{}{5}{}{0}{}
+{86}{¿No luchar? ¿Sólo tomar fetografía?}{}{-4}{}{88}{}
+{87}{Yo sentir tú no tener trabajo. Yo marchar. A-diós.}{}{-4}{}{0}{}
+{88}{Sí. Exacto. Necesito una única fotografía. [Visiblemente horrorizado] Pero no puedo hacerlo. ¡Os lo digo, no puedo!}{Sí. Exacto. Necesito una única fotografía. [Visiblemente horrorizado] Pero no puedo hacerlo. ¡Os lo digo, no puedo!}{}{}{}{}
+{89}{No... vos no. Yo. ¿Y si saco la fotografía para vos?}{}{5}{}{94}{}
+{90}{¿Y si la fotografía la sacase yo?}{}{5}{}{94}{}
+{91}{No... tú no. Yo.}{}{-4}{}{94}{}
+{92}{¿Yo sacar foto?}{}{-4}{}{94}{}
+{93}{E:}{}{1}{}{0}{}
+{94}{¿Vos?, ¿querríais poner en peligro vuestra vida para fotografiar a esa bestia? ¿Por qué querríais hacer algo asi?}{¿Vos?, ¿querríais poner en peligro vuestra vida para fotografiar a esa bestia? ¿Por qué querríais hacer algo asi?}{}{}{}{}
+{95}{Bueno... El espíritu aventurero. Además, se me recompensará, ¿verdad?}{}{5}{}{100}{}
+{96}{Me pagarás, ¿no?}{}{5}{}{100}{}
+{97}{¡Yo querer ver esza cosa! ¿Quiszás pagar monedas también?}{}{-4}{}{100}{}
+{98}{Yo hacer, ¿ganar monedas?}{}{-4}{}{100}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Eh... Pues claro. Me pagarán 500 monedas por la instantánea. Pero ya he gastado parte de ese dinero en provisiones. Ya no podría pagaros más que 300...}{Eh... Pues claro. Me pagarán 500 monedas por la instantánea. Pero ya he gastado parte de ese dinero en provisiones. Ya no podría pagaros más que 300...}{}{}{}{}
+{101}{¿300 monedas? ¿Por arriesgar mi vida? Creo que mi vida vale algo más que eso.}{}{5}{ps-11}{105}{}
+{102}{¿300 monedas? ¿Por arriesgar mi vida? Creo que mi vida vale algo más que eso.}{}{5}{ps12}{110}{}
+{103}{Uh...  ¿300? ¿Por eszo?  No... ¡Yo querer más!}{}{-4}{ps-11}{105}{}
+{104}{Uh...  ¿300? ¿Por eszo?  No... ¡Yo querer más!}{}{-4}{ps12}{110}{}
+{105}{Lo siento. Es lo único que me queda. De todas formas era demasiado peligroso. Supongo que tendré que ir buscando otro trabajo...}{Lo siento. Es lo único que me queda. De todas formas era demasiado peligroso. Supongo que tendré que ir buscando otro trabajo...}{}{}{}{lf2 1}
+{106}{Lo lamento. Buena suerte en vuestro nuevo trabajo. Adiós.}{}{5}{}{0}{}
+{107}{Bueno... Supongo que lo podría hacer por 300 monedas. En realidad me gustaría ver a la bestia...}{}{5}{}{115}{}
+{108}{Uh... no, graszcias. Yo no querer hacer. A-diós.}{}{-4}{}{0}{}
+{109}{Uh... valen. Yo hacer. 300 monedas.}{}{-4}{}{115}{}
+{110}{Sí. Definitivamente estoy de acuerdo en que vuestra vida vale más.  Hmmm... Pero, sabéis, salvaríais mi carrera. Podría pagaros con algo de mi dinero por este motivo. Si lo hacéis, podría pagároslo todo, las 500. ¿Qué decís?}{Sí. Definitivamente estoy de acuerdo en que vuestra vida vale más.  Hmmm... Pero, sabéis, salvaríais mi carrera. Podría pagaros con algo de mi dinero por este motivo. Si lo hacéis, podría pagároslo todo, las 500. ¿Qué decís?}{}{}{}{lf3 1}
+{111}{Trato hecho. ¿Qué necesitáis que haga?}{}{5}{}{115}{}
+{112}{Pensándolo bien, puede que sea muy peligroso. ¡Buena suerte!}{}{5}{}{0}{}
+{113}{¡Valen! ¡Yo hacer! ¿Qué tener que hacer para afoto?}{}{-4}{}{115}{}
+{114}{Uh... no graszcias. Yo no querer hacer. A-diós.}{}{-4}{}{0}{}
+{115}{Tomad. Coged mi cámara. Todo lo que tenéis que hacer es estar dentro del campo visual del Wyvern y entonces utilizar la cámara. Después de eso, ¡yo correría como alma que lleva el diablo! Mirad, os señalaré en vuestro mapa su situación. Una cosa más... He oído rumores acerca de que existe un viejo puente por los alrededores. Yo no tuve oportunidad de buscarlo, pero puede que a vos os interese la aventura.}{Tomad. Coged mi cámara. Todo lo que tenéis que hacer es estar dentro del campo visual del Wyvern y entonces utilizar la cámara. Después de eso, ¡yo correría como alma que lleva el diablo! Mirad, os señalaré en vuestro mapa su situación. Una cosa más... He oído rumores acerca de que existe un viejo puente por los alrededores . Yo no tuve oportunidad de buscarlo, pero puede que a vos os interese la aventura.}{}{}{}{qu1135 2, MM 49, IN-5669}
+{116}{Gracias, Trevor. ¡Sacaré esa fotografía para vos en un santiamén!}{}{5}{}{0}{}
+{117}{Graszcias Trevor. Yo sacar afoto. ¡Volver enseguida!}{}{-4}{}{0}{}
+{118}{E:}{}{1}{}{0}{}
+{119}{Oh... El Sr. Wright pronto me dejará por imposible. Esto se está demorando demasido... Quizás deberíais olvidarlo...}{Oh... El Sr. Wright pronto me dejará por imposible. Esto se está demorando demasido... Quizás deberíais olvidarlo...}{}{}{}{}
+{120}{No, no... dadme un par de días más... Lo conseguiré.}{}{5}{}{0}{}
+{121}{No. Yo conseguir. Sólo esperar.}{}{-4}{}{0}{}
+{122}{E:}{}{1}{}{0}{}
+{123}{¡Lo habéis conseguido! ¡Oh, Dios mío! ¡Es fántastico! ¡No sabéis el favor que me habéis hecho! Venid... Dejadme ver la cámara. [Te coge la cámara] ¡El Sr. Wright se va a emocionar mucho!}{¡Lo habéis conseguido! ¡Oh, Dios mío! ¡Es fántastico! ¡No sabéis el favor que me habéis hecho! Venid... Dejadme ver la cámara. [Te coge la cámara] ¡El Sr. Wright se va a emocionar mucho!}{}{}{}{in5669, qu1135 4}
+{124}{Me alegra haberos sido de ayuda. Y ahora, mi recompensa...}{}{5}{lf2 1}{128}{}
+{125}{Me alegra haberos sido de ayuda. Y ahora, mi recompensa...}{}{5}{lf3 1}{131}{}
+{126}{Ser bueno tú feliz. ¿Yo tener dinero ahora?}{}{-4}{lf2 1}{128}{}
+{127}{Ser bueno tú feliz. ¿Yo tener dinero ahora?}{}{-4}{lf3 1}{131}{}
+{128}{Oh, sí. Tomad, aquí tenéis... 300 monedas, como acordamos. Gracias, @pcname@. ¡No sabéis lo feliz que me habéis hecho! Adiós.}{Oh, sí. Tomad, aquí tenéis... 300 monedas, como acordamos. Gracias, @pcname@. ¡No sabes lo feliz que me has hecho! Adiós.}{}{}{}{$$300}
+{129}{Gracias, Trevor.}{}{5}{}{138}{}
+{130}{Graszcias...}{}{-4}{}{138}{}
+{131}{Oh, sí. Tomad, aquí tenéis... 500 monedas, como acordamos. Gracias, @pcname@. No sabéis lo feliz que me habéis hecho. Adiós.}{Oh, sí. Tomad, aquí tenéis... 500 monedas, como acordamos. Gracias, @pcname@. No sabéis lo feliz que me habéis hecho. Adiós.}{}{}{}{$$500}
+{132}{Gracias, Trevor.}{}{5}{}{138}{}
+{133}{Graszcias...}{}{-4}{}{138}{}
+{134}{¡Oh, no! ¡Era mi única cámara! [Suspira ruidosamente] Sé que sólo tratabais de ayudarme. Gracias por intentarlo. Es hora de volver a Tarant. Adiós, @pcname@.}{¡Oh no! ¡Era mi única cámara! [Suspira ruidosamente] Sé que sólo tratabais de ayudarme. Gracias por intentarlo. Es hora de volver a Tarant. Adiós, @pcname@.}{}{}{}{}
+{135}{Adiós, Trevor.}{}{5}{}{0}{}
+{136}{Adiós.}{}{-4}{}{0}{}
+{137}{E:}{}{1}{}{0}{}
+{138}{¿Qué hay acerca del puente? ¿Vísteis alguna señal de él?}{¿Qué hay acerca del puente? ¿Vísteis alguna señal de él?}{}{}{}{}
+{139}{No. Me fui de allí tan rápido como pude.}{}{5}{}{}{fl 143}
+{140}{Sí. Gracias. Eso me ahorró mucho tiempo.}{}{5}{}{}{fl 144}
+{141}{Uh... No. Yo marchar tan rápido como poder.}{}{-4}{}{}{fl 143}
+{142}{Uh... Sí. ¡Poente allá! Ser bueno. ¡Yo marchar ahora deprisa!}{}{-4}{}{}{fl 144}
+{143}{Lo comprendo perfectamente. Bueno, será mejor que me lleve esto a Tarant. Gracias de nuevo, @pcname@. Adiós.}{Lo comprendo perfectamente. Bueno, será mejor que me lleve esto a Tarant. Gracias de nuevo, @pcname@. Adiós.}{}{}{}{}
+{144}{¡Qué gran noticia! ¡Estoy seguro de que la existencia de aquel puente se había perdido desde hacía años! Seguramente os acortó el viaje. Bueno, será mejor que vuelva con esta cámara a Tarant. Gracias de nuevo, @pcname@. ¡Adiós!}{¡Qué gran noticia! ¡Estoy seguro de que la existencia de aquel puente se había perdido desde hacía años! Seguramente os acortó el viaje. Bueno, será mejor que vuelva con esta cámara a Tarant. Gracias de nuevo, @pcname@. ¡Adiós!}{}{}{}{}
+

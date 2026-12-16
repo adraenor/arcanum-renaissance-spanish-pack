@@ -1,0 +1,569 @@
+//
+// Spell Names
+//
+{0}{Desarmar}
+{1}{Apertura}
+{2}{Fuerza oculta}
+{3}{Distorsión Espacial}
+{4}{Teletransporte}
+{5}{Detectar la Alineación}
+{6}{Percibir el Contenido}
+{7}{Percepción del Aura}
+{8}{Detectar lo Oculto}
+{9}{Identificación}
+{10}{Vitalidad del Aire}
+{11}{Vapores Tóxicos}
+{12}{Ráfaga de Viento}
+{13}{Encarnación de Aire}
+{14}{Elemental de Aire}
+{15}{Fuerza de la Tierra}
+{16}{Proyectil de Piedra}
+{17}{Muro de Piedra}
+{18}{Encarnación de Piedra}
+{19}{Elemental de Tierra}
+{20}{Agilidad del Fuego}
+{21}{Muro de Fuego}
+{22}{Bola de Fuego}
+{23}{Encarnación de Fuego}
+{24}{Elemental de Fuego}
+{25}{Pureza del Agua}
+{26}{Niebla}
+{27}{Lluvia de Hielo}
+{28}{Encarnación de Agua}
+{29}{Elemental de Agua}
+{30}{Escudo Protector}
+{31}{Sacudida Eléctrica}
+{32}{Muro de Energía}
+{33}{Rayo}
+{34}{Desintegración}
+{35}{Encantar}
+{36}{Aturdir}
+{37}{Absorber la Voluntad}
+{38}{Pesadilla}
+{39}{Dominación}
+{40}{Resistencia a la Magia}
+{41}{Disipar Magia}
+{42}{Escudo Místico}
+{43}{Cadenas Mágicas}
+{44}{Escudo Reflector}
+{45}{Manos de Acero}
+{46}{Debilitar}
+{47}{Encoger}
+{48}{Petrificar}
+{49}{Polimorfar}
+{50}{Encantar a las Bestias}
+{51}{Enredar}
+{52}{Controlar a las Bestias}
+{53}{Llamar a la Bestias}
+{54}{Regeneración}
+{55}{Herir}
+{56}{Invocar Espíritu}
+{57}{Invocar No Muertos}
+{58}{Crear No Muertos}
+{59}{Suprimir Vida}
+{60}{Curación Menor}
+{61}{Antídoto}
+{62}{Curación Mayor}
+{63}{Santuario}
+{64}{Resucitar}
+{65}{Iluminar}
+{66}{Fogonazo}
+{67}{Engaño Visual}
+{68}{Demonio Fantasmal}
+{69}{Invisibilidad}
+{70}{Plaga de Insectos}
+{71}{Campeón Orco}
+{72}{Guardián Ogro}
+{73}{Puerta del Infierno}
+{74}{Invocar Familiar}
+{75}{Cierre Mágico}
+{76}{Congelar el Tiempo}
+{77}{Acelerar}
+{78}{Ralentizar}
+{79}{Tempus Fugit}
+
+//
+// "Hidden" (Magick-Item Only) Spell Names (60 of them)
+//
+//...
+// Asterisks ("*") means that the spell does NOT currently work or is unfinished.
+// Three asterisks ("***") mean that it *really* doesn't work, one ("*") means it is just
+//   somewhat broken.  No stars means that it *should* be working.  ;)
+// "Passive" means that the spell only triggers when the item it is attached to wishes it.
+{80}{OM: NO UTILIZADO} Regeneration ***
+{81}{OM: NO UTILIZADO} Drain Life ***
+{82}{OM: Escudo de Fuego (Pasivo: Daños en Personaje)}
+{83}{OM: Escudo (Duración)}
+{84}{OM: Invisibilidad}
+{85}{OM: Armadura Demoníaca: Base (Pasivo: Portador)}
+{86}{OM: Armadura Demoníaca: Escudo (Pasivo: Daños en Personaje)}
+{87}{OM: Escudo Eléctrico (Pasivo: Daños en Personaje)}
+{88}{OM: Forma de Serpiente (Pergamino)}
+{89}{OM: Terremoto (Pasivo: Personaje Ataca Objetivo)}
+{90}{OM: Bendecir Muertos Vivientes}
+{91}{OM: NO UTILIZADO} Area Fear Undead ***
+{92}{OM: Castigo sagrado}
+{93}{OM: Fuerza Asesina (Pasivo: Personaje Ataca o es Golpeado por Objetivo)}
+{94}{OM: Martillo de la Tierra (Pasivo: Portador)}
+{95}{OM: Hacha de los Vientos (Pasivo: Portador)}
+{96}{OM: Daga del Dolor (Pasivo: Portador)}
+{97}{OM: NO UTILIZADO} Animate Corpse ***
+{98}{OM: NO UTILIZADO} Spell Breaker ***
+{99}{OM: NO UTILIZADO} Bashing ***
+{100}{OM: NO UTILIZADO} LifeWard *
+{101}{OM: NO UTILIZADO} Chain Lightning ***
+{102}{OM: NO UTILIZADO} Greater Healing ***
+{103}{OM: NO UTILIZADO} Life Steal *
+{104}{OM: NO UTILIZADO} Mind Warp ***
+{105}{OM: Muerto Viviente Irreanimable}
+{106}{OM: NO UTILIZADO} Area Fear ***
+{107}{OM: NO UTILIZADO} Area Fatigue ***
+{108}{OM: NO UTILIZADO} Area Fear (Animals) ***
+{109}{OM: NO UTILIZADO} Area Reanimate *
+{110}{OM: NO UTILIZADO} Wolf Form ***
+{111}{OM: NO UTILIZADO} Returning ***
+{112}{OM: Bastón del Nigromante}
+{113}{OM: NO UTILIZADO} Paralyze (Evil) ***
+{114}{OM: Perfume Élfico}
+{115}{OM: Elixir Curativo Menor (Fuego Fatuo)}
+{116}{OM: Rayo 1 (NO ES UN HECHIZO)}
+{117}{OM: Rayo 2 (NO ES UN HECHIZO)}
+{118}{OM: Rayo 3 (NO ES UN HECHIZO)}
+{119}{OM: Rayo 4 (NO ES UN HECHIZO)}
+{120}{OM: Rayo 5 (NO ES UN HECHIZO)}
+{121}{OM: Curación Ejemplar (Pergamino)}
+// These are primarily for Special Creatures (Lich, etc.)
+{122}{OM: Proyectil de Araya}
+{123}{OM: Invocar Palpitador}
+{124}{OM: Invocar Hombre-Rata}
+{125}{OM: Invocar Wargun}
+{126}{OM: Invocar Sabueso Siniestro}
+{127}{OM: Petrificación (Duración)}
+{128}{OM: NO UTILIZADO} Slow Party ***
+{129}{OM: NO UTILIZADO} Poison DOT ***
+{130}{OM: NO UTILIZADO} Fatigue DOT ***
+{131}{OM: Ráfaga de Viento (Todos)}
+{132}{OM: Fuerza oculta (Todos)}
+{133}{OM: Ralentizar (Duración)}
+{134}{OM: Congelar}
+{135}{OM: Invocar Muertos Vivientes}
+{136}{OM: Conjurar Espíritu II}
+{137}{OM: Poción de Curación}
+{138}{OM: Botas de Celeridad}
+{139}{OM: 60}
+
+
+// "Tech" Spell Names:
+// WIP! JLR! Probably should move these for clarity...
+{140}{Tech: Trampa}
+{141}{Tech: Estimulante Cerebral}
+{142}{Tech: Sugestión Hipnótica}
+{143}{Tech: Efecto de Parálisis Básico}
+{144}{Tech: Estimulante Muscular}
+{145}{Tech: Potenciador de Destreza}
+{146}{Tech: Detectar Magia}
+{147}{Tech: Sacudida Eléctrica}
+{148}{Tech: Explosión (Alucinación)}
+{149}{Tech: Cura Regeneradora}
+{150}{Tech: Elixir de Curación Menor}
+{151}{Tech: Regenerador de Cansancio}
+{152}{Tech: Antídoto}
+{153}{Tech: Reductor de Cansancio}
+{154}{Tech: Acel. Curación}
+{155}{Tech: Medicina Maravillosa}
+{156}{Tech: Panacea}
+{157}{Tech: Potenciar Inteligencia}
+{158}{Tech: Potenciar Fuerza}
+{159}{Tech: Potenciar Percepción}
+{160}{Tech: Potenciar Destreza}
+{161}{Tech: Potenciar Voluntad}
+{162}{Tech: Potenciar Constitución}
+{163}{Tech: Potenciar TODO}
+{164}{Tech: Veneno}
+{165}{Tech: Alucinación}
+{166}{Tech: Ácido}
+{167}{Tech: Olor Animal}
+{168}{Tech: Regeneración Eléctrica}
+{169}{Tech: Veneno}
+{170}{Tech: Limpiador}
+{171}{Tech: Veneno Potente}
+{172}{Tech: Vino}
+{173}{Tech: Agua de Vida}
+{174}{Tech: Escudo Eléctrico}
+{175}{Tech: Explosión}
+{176}{Tech: Dinamita}
+{177}{Tech: Explosión (Fogonazo)}
+{178}{Tech: Explosión (Humo)}
+{179}{Tech: Explosión (Aturdir)}
+{180}{Tech: Explosión (Fuego)}
+{181}{Tech: Alcohol)}
+{182}{Tech: Inversión Magnética}
+{183}{Tech: Cebo Animal}
+{184}{Tech: Disparador de Trampa}
+{185}{Tech: Explosión (Veneno)}
+{186}{Tech: Fogonazo}
+{187}{Tech: Carga de Inversión Magnética}
+{188}{Tech: Armar/Desarmar}
+{189}{Tech: Tonificante}
+{190}{Tech: Reanimador}
+{191}{Tech: Inyección Curativa}
+{192}{Tech: Cura Milagrosa}
+{193}{Tech: Inhibidor Mental}
+{194}{Tech: Necromizador}
+{195}{Tech: Reconstituyente}
+{196}{Tech: Somnífero}
+{197}{Tech: Poción de Parálisis}
+{198}{Tech: Gas Somnífero}
+{199}{Tech: Explosión (Eléctrica)}
+{200}{Tech: Gas Mostaza}
+{201}{Tech: Explosión (Conmoción Cerebral)}
+{202}{Tech: Explosión (Parálisis)}
+{203}{Tech: Lanzagranadas}
+{204}{Tech: Pistola Tranquilizante}
+{205}{Tech: Explosión (Lanzagranadas)}
+{206}{Tech: Vivificador}
+
+//
+// "Hidden" (Magick-Item Only) Spell Names  Part 2 (11 of them)
+//
+//...
+{207}{OM2: Hechizo de Muerte de Kerghan}
+{208}{OM2: Hechizo de Ataque de Kerghan}
+{209}{OM2: Hechizo de Curación de Kerghan}
+{210}{OM2: Poción Vitamínica}
+{211}{OM2: Poción de Materia Gris}
+{212}{OM2: Poción de Acelerar}
+{213}{OM2: Bálsamo de Engrosamiento Dérmico}
+{214}{OM2: Poción de Veneno de Kalispi}
+{215}{OM2: Poción Revigorizante}
+{216}{OM2: Conjurar Espíritu Permanente}
+{217}{OM2: Muerte del Caballero Fantasma}
+{218}{Salida}
+{219}{Cóctel Molotov}  // No Translation needed
+{220}{Bomba de Relojería}  // No Translation needed
+{221}{Suprimir Vida}  // No Translation needed
+{222}{Forma de Lobo (Permanente)}  // No Translation needed
+
+
+
+
+//
+// College Names
+//
+{500}{Transporte}
+{501}{Adivinación}
+{502}{Aire}
+{503}{Tierra}
+{504}{Fuego}
+{505}{Agua}
+{506}{Energía}
+{507}{Mental}
+{508}{Metafísica}
+{509}{Transformación}
+{510}{Natural}
+{511}{Nigromancia Negra}
+{512}{Nigromancia Blanca}
+{513}{Ilusión}
+{514}{Invocación}
+{515}{Temporal}
+
+//
+// Spell Error Messages
+//
+{600}{Energía Insuficiente.}
+{601}{Efecto terminado.}
+{602}{Has perdido tu concentración.}
+{603}{Efecto Anulado.}
+{604}{El objetivo no puede verse.}
+{605}{Esta vida no puede ser restablecida.}
+{606}{El objetivo ya está completamente curado.}
+
+//
+// Spell Descriptions
+//
+{700}{Si falla en resistirse, el arma del objetivo se le caerá de las manos.}
+{701}{El objetivo ha quedado desbloqueado (pero no abierto).}
+{702}{Hace retroceder al objetivo varias casillas alejándolo del mago.}
+{703}{El mago es transportado mágicamente a una zona de su elección.}
+{704}{El hechizo permite al mago y a su grupo teletransportarse a un lugar conocido.}
+{705}{El hechizo revela la alineación de todas las criaturas situadas en las proximidades del lanzador.}
+{706}{El hechizo revela el contenido de un cofre.}
+{707}{El hechizo revela las características subyacentes de la criatura objetivo.}
+{708}{El hechizo descubre a todas las criaturas y objetos invisibles y las trampas y objetos con trampas próximas.}
+{709}{El hechizo determina todas las propiedades mágicas de un objeto del inventario del mago.}
+{710}{El hechizo mejora la constitución de la criatura objetivo.}
+{711}{El hechizo crea una gran nube de gas cáustico en la casilla del objetivo.}
+{712}{El hechizo crea una ráfaga de viento centrada en el mago y que sopla en todas las direcciones.}
+{713}{El hechizo transforma al cuerpo del objetivo en aire, así que se vuelve traslúcido, etéreo y capaz de flotar.}
+{714}{El hechizo invoca a un Elemental de Aire, que aparecerá y atacará inmediatamente a los enemigos del mago.}
+{715}{El hechizo aumenta la fuerza de una criatura objetivo.}
+{716}{El hechizo crea un proyectil de piedra que viaja de forma infalible desde el mago hasta el objetivo.}
+{717}{El hechizo crea un bloque de piedra en la casilla vacía que señale el mago.}
+{718}{El hechizo transforma al objetivo en piedra. Gana resistencia y daño adicionales pero su velocidad se reduce.}
+{719}{El hechizo invoca a un Elemental de Tierra, que aparecerá y atacará inmediatamente a los enemigos del mago.}
+{720}{El hechizo aumenta la destreza de la criatura objetivo.}
+{721}{El hechizo crea un muro de fuego en la casilla vacía indicada.}
+{722}{El hechizo crea una bola de plasma sobrecalentado, que parte del mago y explota en la casilla indicada.}
+{723}{El hechizo inmola al objetivo, que gana más resistencia al fuego y más daño por fuego en ataques sin armas.}
+{724}{El hechizo invoca a un Elemental de Fuego, que aparecerá y atacará inmediatamente a los enemigos del mago.}
+{725}{El hechizo aumenta la belleza de la criatura objetivo.}
+{726}{El hechizo crea un remolino de niebla sobre la casilla objetivo.}
+{727}{El hechizo crea una tormenta de hielo en la casilla objetivo.}
+{728}{El hechizo licua a la criatura objetivo y la hace invisible y capaz de moverse por el agua.}
+{729}{El hechizo invoca a un Elemental de Agua, que aparecerá y atacará inmediatamente a los enemigos del mago.}
+{730}{El hechizo crea una pantalla deflectiva de energía sobre el objetivo, aumentando su armadura y su resistencia.}
+{731}{El hechizo genera una descarga eléctrica en todas las criaturas cercanas.}
+{732}{El hechizo crea un reluciente muro de energía en la casilla vacía especificada.}
+{733}{El hechizo lanza un rayo desde el mago hacia el objetivo especificado.}
+{734}{El hechizo elimina la fuerza de atracción entre los átomos fragmentando al objetivo en partículas elementales.}
+{735}{Si no se resiste, este hechizo provoca que el objetivo se muestre amistoso con el mago.}
+{736}{Si no se resiste, este hechizo aturde al objetivo durante unos segundos.}
+{737}{Si no se resiste, este hechizo provoca que la voluntad de la criatura se reduzca a la mitad.}
+{738}{Si no se resiste, este hechizo provoca que todas las criaturas cercanas al mago huyan aterrorizadas.}
+{739}{Si no se resiste, este hechizo permite al mago controlar la voluntad del objetivo.}
+{740}{El objetivo se hace resistente a los hechizos.}
+{741}{El hechizo anula los efectos de un hechizo existente sobre el objetivo.}
+{742}{El hechizo inmuniza al objetivo contra toda magia.}
+{743}{El hechizo impide al objetivo lanzar hechizos.}
+{744}{El hechizo crea un campo protector que devuelve el hechizo al lanzador, aumentando su potencia original.}
+{745}{El hechizo aumenta el daño producido por las manos de la criatura objetivo.}
+{746}{El hechizo debilita la sustancia del objetivo, reduciendo así su resistencia al daño mientras dura el hechizo.}
+{747}{El hechizo reduce el tamaño de una criatura a la mitad.}
+{748}{El hechizo petrifica temporalmente al objetivo.}
+{749}{El hechizo convierte a la criatura objetivo en una oveja, durante el tiempo en que se mantenga el hechizo.}
+{750}{Con este hechizo todos los animales de los alrededores muestran una buena reacción ante el jugador.}
+{751}{El hechizo genera una parcela de vegetación móvil que se sitúa ante el objetivo evitando su progresión.}
+{752}{Si no resiste, este hechizo permite dominar el espíritu de un animal.}
+{753}{El hechizo invoca a un animal, que aparecerá e inmediatamente atacará a los enemigos del mago.}
+{754}{El hechizo acelera enormemente la curación del lanzador y del grupo.}
+{755}{El hechizo causa daño a la criatura objetivo.}
+{756}{El hechizo permite al mago hablar con el espíritu del cadáver seleccionado.}
+{757}{El hechizo invoca a un muerto viviente que atacará a todas las criaturas cercanas.}
+{758}{Con este hechizo se reanima el cadáver seleccionado, que luego seguirá al mago.}
+{759}{Si no se resiste, este hechizo mata a la criatura objetivo.}
+{760}{El hechizo cura una pequeña cantidad de daño al objetivo.}
+{761}{El hechizo reduce el factor de envenenamiento del objetivo.}
+{762}{El hechizo cura una gran cantidad de daño al objetivo.}
+{763}{El hechizo protege al mago de los muertos vivientes.}
+{764}{El hechizo resucita a la criatura objetivo a la vida, repone todos sus puntos de vida y anula su nivel de veneno.}
+{765}{El hechizo aumenta la luminosidad de una zona alrededor de la criatura objetivo.}
+{766}{El hechizo ciega temporalmente a la criatura objetivo.}
+{767}{El hechizo hace que el lanzador sea más difícil de ver y golpear.}
+{768}{El hechizo crea la ilusión de un monstruo colosal.}
+{769}{El objetivo se vuelve invisible excepto cuando ataca.}
+{770}{El hechizo invoca a una nube de insectos que rodea y reduce la velocidad de la criatura objetivo.}
+{771}{El hechizo invoca a un orco en la casilla vacía especificada.}
+{772}{El hechizo invoca a un ogro en la casilla vacía especificada.}
+{773}{El hechizo invoca a un demonio en la casilla vacía especificada.}
+{774}{El hechizo invoca a un familiar para el mago.}
+{775}{El hechizo cierra cualquier portal. Las puertas o ventanas no pueden ser forzadas.}
+{776}{Si no se resiste, este hechizo reduce a la mitad la velocidad de todas las criaturas cercanas al mago.}
+{777}{El hechizo dobla la velocidad de la criatura objetivo.}
+{778}{Si no se resiste, este hechizo paraliza a la criatura objetivo.}
+{779}{Este poderoso hechizo aumenta la velocidad del mago y de todo su grupo y ralentiza a cualquier otra criatura.}
+//
+// Magick-Item Spell Descriptions
+//
+{780}{Los puntos de vida del portador serán restaurados rápidamente.}
+{782}{El objeto sustrae algo de vida de un objetivo golpeado y se lo transfiere al portador.}
+{783}{El portador es rodeado por un escudo de fuego que dañará a cualquiera que lo ataque.}
+{784}{El portador es rodeado por un escudo místico.}
+{785}{El portador se vuelve invisible.}
+{786}{El portador recibe diversos poderes. Cada poder contiene un aspecto maléfico.}
+{787}{El portador es rodeado por un escudo de fuego demoníaco que dañará a cualquiera que lo ataque.}
+{788}{El portador es rodeado por un Escudo Eléctrico que dañará a cualquiera que lo ataque.}
+{789}{El lanzador del hechizo se convierte en un hombre-serpiente.}
+{790}{Esta arma algunas veces provoca pequeños terremotos que pueden herir a las criaturas cercanas.}
+{791}{Esta arma ha sido concebida especialmente para herir a los muertos vivientes.}
+{792}{Causa terror en todos los muertos vivientes cercanos.}
+{793}{Esta arma ha sido concebida especialmente para herir a las criaturas malvadas.}
+{794}{El arma fortalece a su portador cuando lucha contra muertos vivientes.}
+{795}{Aumenta la fuerza física de su portador, en detrimento de sus habilidades mentales.}
+{796}{El portador es más rápido.}
+{797}{Este objeto convierte en indeseable a su portador.}
+{798}{Este objeto reanima temporalmente a una criatura matada por él.}
+{799}{Este objeto puede desunir hechizos que estén imbuidos en un objeto.}
+{800}{La utilización de este objeto aumenta la oportunidad de aturdir a un adversario.}
+{801}{Este objeto protege la vida de su propietario, resucitándolo cuando muere.}
+{802}{El hechizo lanza rayos a los enemigos en todas direcciones.}
+{803}{El hechizo cura todas las heridas y elimina todo el veneno de una criatura y sus seguidores.}
+{804}{Este objeto drena la fuerza vital de las criaturas matadas por él y la transmite temporalmente a su portador}
+{805}{Este objeto crea una distorsión temporal en la mente del adversario, haciendo que luche contra su propio bando.}
+{806}{Los muertos vivientes destruidos por esta arma son hechos pedazos, impidiendo que puedan ser reanimados.}
+{807}{Si no se resiste, todas las criaturas cerca del lanzador huirán despavoridas.}
+{808}{Todas las criaturas situadas cerca del lanzador pierden su energía constantemente.}
+{809}{Todos los animales alrededor del portador huirán presas del miedo.}
+{810}{Toda criatura muerta cerca del lanzador será reanimada temporalmente poniéndose al servicio del mago.}
+{811}{El lanzador se transforma en un lobo.}
+{812}{El objeto regresará a la persona que lo posee.}
+{813}{Este objeto otorga una mejor resistencia al veneno.}
+{814}{Este objeto puede paralizar brevemente a un oponente. Pero se debilita cuando lo utilizan criaturas bondadosas.}
+{815}{OM: Este objeto tiene aroma a flores.}
+{816}{OM: Este objeto brilla de forma extraña.}
+{817}{OM: Rayo 1}
+{818}{OM: Rayo 2}
+{819}{OM: Rayo 3}
+{820}{OM: Rayo 4}
+{821}{OM: Rayo 5}
+{822}{OM: Curación Ejemplar}
+{823}{OM: Proyectil de Araya}
+{824}{OM: Invocar Palpitador}
+{825}{OM: Invocar Hombre-Rata}
+{826}{OM: Invocar Wargun}
+{827}{OM: Invocar Sabueso Siniestro}
+{828}{OM: Petrificación (Duración)}
+{829}{OM: Ralentizar grupo}
+{830}{OM: Veneno DOT}
+{831}{OM: Fatiga DOT}
+{832}{OM: Ráfaga de Viento (Todos))}
+{833}{OM: Fuerza oculta (Todos)}
+{834}{OM: Ralentizar (Duración)}
+{835}{OM: Congelar}
+{836}{OM: Invocar Muertos Vivientes}
+{837}{OM: Conjurar Espíritu II}
+{838}{OM: Poción de Curación}
+{839}{OM: Botas de Celeridad}
+{840}{OM: 60}
+//
+// Tech-Spell Descriptions
+//
+{841}{Tech: Trampa}
+{842}{Tech: Estimulante Cerebral}
+{843}{Tech: Sugestión Hipnótica}
+{844}{Tech: Efecto de parálisis básico}
+{845}{Tech: Estimulante Muscular}
+{846}{Tech: Potenciador de Destreza}
+{847}{Tech: Detectar Magia}
+{848}{Tech: Sacudida Eléctrica}
+{849}{Tech: Explosión (Alucinación)}
+{850}{Tech: Cura Regeneradora}
+{851}{Tech: Elixir de Curación Menor}
+{852}{Tech: Regenerador de Cansancio}
+{853}{Tech: Antídoto}
+{854}{Tech: Reductor de Cansancio}
+{855}{Tech: Acel. Curación}
+{856}{Tech: Medicina Maravillosa}
+{857}{Tech: Panacea}
+{858}{Tech: Potenciar Inteligencia}
+{859}{Tech: Potenciar Fuerza}
+{860}{Tech: Potenciar Percepción}
+{861}{Tech: Potenciar Destreza}
+{862}{Tech: Potenciar Voluntad}
+{863}{Tech: Potenciar Constitución}
+{864}{Tech: Potenciar TODO}
+{865}{Tech: Veneno}
+{866}{Tech: Alucinación}
+{867}{Tech: Ácido}
+{868}{Tech: Olor Animal}
+{869}{Tech: Regeneración Eléctrica}
+{870}{Tech: Veneno}
+{871}{Tech: Limpiador}
+{872}{Tech: Veneno Potente}
+{873}{Tech: Vino}
+{874}{Tech: Agua de Vida}
+{875}{Tech: Escudo Eléctrico}
+{876}{Tech: Explosión}
+{877}{Tech: Dinamita}
+{878}{Tech: Explosión (Fogonazo)}
+{879}{Tech: Explosión (Humo)}
+{880}{Tech: Explosión (Aturdir)}
+{881}{Tech: Explosión (Fuego)}
+{882}{Tech: Alcohol)}
+{883}{Tech: Inversión Magnética}
+{884}{Tech: Cebo Animal}
+{885}{Tech: Disparador de Trampa}
+{886}{Tech: Explosión (Veneno)}
+{887}{Tech: Fogonazo}
+{888}{Tech: Carga de Inversión Magnética}
+{889}{Tech: Desarrollador de Competencia en Trampas}
+{890}{Tech: Tonificante}
+{891}{Tech: Reanimador}
+{892}{Tech: Inyección Curativa}
+{893}{Tech: Cura Milagrosa}
+{894}{Tech: Inhibidor Mental}
+{895}{Tech: Necromizador}
+{896}{Tech: Reconstituyente}
+{897}{Tech: Somnífero}
+{898}{Tech: Poción de Parálisis}
+{899}{Tech: Gas Somnífero}
+{900}{Tech: Explosión (Eléctrica)}
+{901}{Tech: Gas Mostaza}
+{902}{Tech: Explosión (Conmoción Cerebral)}
+{903}{Tech: Explosión (Parálisis)}
+{904}{Tech: Lanzagranadas}
+{905}{Tech: Pistola Tranquilizante}
+{906}{Tech: Explosión (Lanzagranadas)}
+{907}{Tech: Vivificador}
+
+
+//
+// Magick-Item Spell Descriptions Part 2
+//
+{908}{OM2: Hechizo de muerte de Kerghan}
+{909}{OM2: Hechizo de ataque de Kerghan}
+{910}{OM2: Hechizo de curación de Kerghan}
+{911}{OM2: Poción Vitamínica}
+{912}{OM2: Poción de Materia Gris}
+{913}{OM2: Poción de Acelerar}
+{914}{OM2: Bálsamo de Engrosamiento Dérmico}
+{915}{OM2: Poción de Veneno de Kalispi}
+{916}{OM2: Poción Revigorizante}
+{917}{OM2: Conjurar Espíritu Permanente}
+{918}{OM2: Muerte del Caballero Fantasma}
+{919}{Teletransporta al lanzador al punto de entrada del área actual.}
+{920}{Cóctel Molotov}  // No Translation needed
+{921}{Bomba de Relojería}  // No Translation needed
+{922}{Suprimir Vida}  // No Translation needed
+{923}{Forma de Lobo (Permanente)}  // No Translation needed
+
+
+
+
+
+
+//
+// College Descriptions
+//
+{8000}{La Escuela de Transporte se ocupa de hechizos relacionados con el movimiento y el teletransporte.}
+{8001}{La Escuela de Adivinación se ocupa de la asimilación de conocimientos por medio de la magia.}
+{8002}{La Escuela de Aire se ocupa de los hechizos que manipulan el primer material elemental, el aire y el viento.}
+{8003}{La Escuela de Tierra se ocupa de los hechizos que manipulan el segundo material elemental,la tierra y la piedra.}
+{8004}{La Escuela de Fuego se ocupa de los hechizos que manipulan el tercer material elemental, el fuego y el calor.}
+{8005}{La Escuela de Agua se ocupa de los hechizos que manipulan el cuarto material elemental, el agua y el hielo.}
+{8006}{La Escuela de Energía se ocupa de hechizos que manipulan y controlan la energía pura.}
+{8007}{La Escuela Mental se ocupa de hechizos que influyen y controlan las mentes de sus objetivos.}
+{8008}{La Escuela de Metafísica se ocupa de hechizos que afectan a otros hechizos.}
+{8009}{La Escuela de Transformación se ocupa de hechizos que cambian la sustancia del objetivo.}
+{8010}{La Escuela Natural se ocupa de hechizos que manipulan a plantas, a animales y a las fuerzas de la naturaleza.}
+{8011}{La Escuela de Nigromancia Negra trata de hechizos que afectan negativamente a la fuerza vital de una criatura.}
+{8012}{La Escuela de Nigromancia Blanca trata de hechizos que afectan positivamente a la fuerza vital de una criatura.}
+{8013}{La Escuela de Ilusión se ocupa de hechizos relacionados con el control de la luz y las ilusiones.}
+{8014}{La Escuela de Invocación se ocupa de hechizos relacionados con la invocación de criaturas de poder progresivo.}
+{8015}{La Escuela Temporal se ocupa de hechizos que controlan el paso del tiempo.}
+
+//
+// College Mastery Descriptions
+//
+{9000}{Tienes la Maestría en todos los hechizos aplicados al movimiento y al teletransporte.}
+{9001}{Tienes la Maestría en todos los hechizos que proporcionan conocimientos mediante procedimientos mágicos.}
+{9002}{Tienes la Maestría en todos los hechizos que manipulan el primer material elemental, el aire y el viento.}
+{9003}{Tienes la Maestría en todos los hechizos que manipulan el segundo material elemental, la tierra y la piedra.}
+{9004}{Tienes la Maestría en todos los hechizos que manipulan el tercer material elemental, el fuego y el calor.}
+{9005}{Tienes la Maestría en todos los hechizos que manipulan el cuarto material elemental, el agua y el hielo.}
+{9006}{Tienes la Maestría en todos los hechizos que manipulan y canalizan la energía pura.}
+{9007}{Tienes la Maestría en todos los hechizos que influencian y controlan las mentes de sus objetivos.}
+{9008}{Tienes la Maestría en todos los hechizos cuyo efecto principal afecta a otros hechizos.}
+{9009}{Tienes la Maestría en todos los hechizos que cambian la sustancia de un objetivo.}
+{9010}{Tienes la Maestría en todos los hechizos que controlan a plantas, animales y a las fuerzas de la naturaleza.}
+{9011}{Tienes la Maestría en todos los hechizos que afectan negativamente a la fuerza vital de una criatura.}
+{9012}{Tienes la Maestría en todos los hechizos que afectan positivamente a la fuerza vital de una criatura.}
+{9013}{Tienes la Maestría en todos los hechizos que controlan la luz y las ilusiones.}
+{9014}{Tienes la Maestría en todos los hechizos que invocan a criaturas de poder progresivo.}
+{9015}{Tienes la Maestría en todos los hechizos que controlan el paso del tiempo.}
+
+
+//
+//  Error Message Descriptions
+//
+
+{10000}{Este lugar no es propicio para el teletransporte.}

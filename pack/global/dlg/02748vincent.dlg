@@ -1,0 +1,19 @@
+{1}{[Este elfo bien vestido parece sufrir un gran dolor.] Déjame en paz, por favor... Estás... [Hace una mueca de dolor]...en grave peligro...}{[Este elfo bien vestido parece sufrir un gran dolor.] Déjame en paz, por favor... Estás... [Hace una mueca de dolor]...en grave peligro...}{}{}{}{}
+{2}{¿De qué estás hablando?}{}{5}{qu1103 0}{10}{}
+{3}{Tú eres Vincent, ¿verdad? He venido a matarte.}{}{5}{qa1103 1}{15}{}
+{4}{¿De qué estar tú hablando?}{}{-4}{qu1103 0}{10}{}
+{5}{¿Tú ser tal Vincent? ¡Yo matar tú aquí!}{}{-4}{qa1103 1}{15}{}
+{8}{Gracias por el aviso. Espero... que te sientas mejor.}{}{5}{}{0}{}
+{9}{E:}{}{-4}{}{0}{}
+{10}{[Se sujeta contra la pared.] El deseo de matar... me está consumiendo... No sé cuánto más voy a poder resistir... Tienes que marcharte...}{[Se sujeta contra la pared.] El deseo de matar... me está consumiendo... No sé cuánto más voy a poder resistir... Tienes que marcharte...}{}{}{}{}
+{11}{¿Qué te ocurre? ¿A qué te refieres?}{}{5}{}{0}{fl 14}
+{12}{¿Qué querer tú decir?}{}{-4}{}{0}{fl 14}
+{13}{E:}{}{1}{}{0}{}
+{14}{[Te ignora mientras se retuerce de dolor. Después de unos instantes, se incorpora y se queda mirando fijamente al infinito, con el sudor resbalándole por la frente. Ya no parece darse cuenta de que estás ahí.]}{[Te ignora mientras se retuerce de dolor. Después de unos instantes, se incorpora y se queda mirando fijamente al infinito, con el sudor resbalándole por la frente. Ya no parece darse cuenta de que estás ahí.]}{}{}{}{}
+{15}{[Se sujeta contra el muro.] Espero que... trajeras la espada...}{[Se sujeta contra el muro.] Espero que... trajeras la espada...}{}{}{}{}
+{16}{Da la casualidad de que no la llevo conmigo...}{}{5}{ni2021}{0}{fl 14, lf1 1}
+{17}{Yo no tenerla.}{}{-4}{ni2021}{0}{fl 14, lf1 1}
+{18}{Por supuesto, la tengo aquí mismo.}{}{5}{in2021}{0}{fl 20, lf2 1}
+{19}{¡Yo tener espada! ¡Yo tener espada!}{}{-4}{in2021}{0}{fl 20, lf2 1}
+{20}{[Te ignora mientras se retuerce de dolor. Después de unos instantes, se incorpora y se queda mirando fijamente al infinito] Intentaré mantener a raya a la bestia que llevo dentro hasta... hasta el final... Pero debes darte prisa... Estoy débil...}{[Te ignora mientras se retuerce de dolor. Después de unos instantes, se incorpora y se queda mirando fijamente al infinito] Intentaré mantener a raya a la bestia que llevo dentro hasta... hasta el final... Pero debes darte prisa... Estoy débil...}{}{}{}{}
+

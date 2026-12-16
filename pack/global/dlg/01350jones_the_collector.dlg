@@ -1,0 +1,105 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Hola, señor. ¿Podría saber vuestro nombre?}{}{5}{me 0, re 41}{27}{}
+{3}{Saludos, Jones. ¿Podéis concederme un momento?}{}{5}{me 1, re 41}{71}{}
+{4}{¡Disculpadme! ¿Nos acabamos de conocer, y ya estáis insultando?}{}{5}{me 0, re -40}{11}{}
+{5}{¡Jones! ¿Por qué ese mal humor?}{}{5}{me 1, re -40}{11}{}
+{7}{¡Hola! ¿Quién ser tú?}{}{-4}{me 0}{27}{}
+{8}{¡Jones! ¿Yo hacer preguntas?}{}{-4}{me 1}{71}{}
+{9}{E:}{}{-4}{}{0}{}
+{11}{Aquí cada uno hace lo que quiere, chico. Si tienes algún problema con mi forma de hablar, simplemente te vas...}{Aquí cada uno hace lo que quiere, chica. Si tienes algún problema con mi forma de hablar, simplemente te vas...}{}{}{}{}
+{12}{No he venido a pelearme, pero me gustaría hablar contigo...}{}{5}{}{23}{re +10}
+{13}{No tengo problemas en derramar tu sangre, cretino...}{}{5}{}{16}{re -5}
+{14}{E:}{}{5}{}{0}{}
+{16}{[Parece un poco inseguro de sí mismo.] A-a lo m-mejor podemos llegar a algún acuerdo, ¿no? Puede que haya hablado demasiado rápido, pero tú deberías ser un poco más m-moderado con tus a-amenazas, chico...}{[Parece un poco inseguro de sí mismo.] A-a lo m-mejor podemos llegar a algún acuerdo, ¿no? Puede que haya hablado demasiado rápido, pero tú deberías ser un poco más m-moderada con tus a-amenazas, chica...}{}{}{}{}
+{17}{Sí, creo que todos podemos ser un poco más razonables...}{}{5}{}{23}{re +10}
+{18}{Tú empezaste esto. Ahora pagarás por ello, amigo...}{}{5}{}{}{co, fl 21}
+{19}{E:}{}{5}{}{0}{}
+{21}{¡N-n-no voy a a-guantar eso de ti! ¡P-pelea!}{¡N-n-no voy a a-guantar eso de ti! ¡P-pelea!}{}{}{}{}
+{23}{Sí, pensándolo bien, es mejor así. [Se inclina hacia ti, susurrando.]  Perdona mi bravuconería, amigo. Aquí en la Isla, cualquier camaradería hacia los desconocidos se considera un signo de debilidad. No me queda más remedio que decir esas cosas.}{Sí, pensándolo bien, es mejor así. [Se inclina hacia ti, susurrando.]  Perdona mi bravuconería, amiga. Aquí en la Isla, cualquier camaradería hacia los desconocidos se considera un signo de debilidad. No me queda más remedio que decir esas cosas.}{}{}{}{}
+{24}{Comprendo. ¿A qué te dedicas tú por aquí?}{}{5}{me 0}{27}{re +5}
+{25}{Me alegro de haber aclarado la situación. Tengo algunas preguntas...}{}{5}{me 1}{71}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{[El hombre frente a ti está vestido con harapos, pero desde la cabeza a los pies lleva colgados pequeños objetos y baratijas de todas clases.] Mi nombre es Jones... Jones el Coleccionista, me llaman por aquí.}{[El hombre frente a ti está vestido con harapos, pero desde la cabeza a los pies lleva colgados pequeños objetos y baratijas de todas clases.] Mi nombre es Jones... Jones el Coleccionista, me llaman por aquí.}{}{}{}{}
+{28}{Hola. ¿Por qué te llaman el 'Coleccionista'?}{}{5}{}{33}{}
+{29}{E:}{}{5}{}{0}{}
+{30}{¡Hula! ¿Por qué ellos llamar tú 'Colegionista'?}{}{-4}{}{33}{}
+{31}{E:}{}{-4}{}{0}{}
+{33}{¡Porque eso es lo que hago, chico!  Colecciono cosas... todo tipo de cosas, de todas las formas, tamaños y colores.  Si se encuentra en la Isla, el viejo Jones lo tiene. ¿Me sigues, chico? Nadie sabe más de conseguir cosas que Jones el Coleccionista...}{¡Porque eso es lo que hago, chica!  Colecciono cosas... todo tipo de cosas, de todas las formas, tamaños y colores.  Si se encuentra en la Isla, el viejo Jones lo tiene. ¿Me sigues, chica? Nadie sabe más de conseguir cosas que Jones el Coleccionista...}{}{}{}{lf3 1}
+{34}{Creo que he captado la idea, Jones. ¿También comercias...?}{}{5}{}{37}{}
+{35}{Uh... ¿Tú comerciar cosas, también...?}{}{-4}{}{37}{}
+{37}{¿Huele el aliento de ogro como el pescado de ayer? ¿Comerciar...?  Chico, llevo comerciando más tiempo del que tú llevas haciendo preguntas estúpidas.  [Jones se ríe, dando una palmada en su rodilla. Los objetos chasquean y tintinean cuando se mueve.] Sólo estoy bromeando, chico. Pero sí, sé lo mío sobre el comercio y comerciar...}{¿Huele el aliento de ogro como el pescado de ayer?  ¿Comerciar...?  Chica, llevo comerciando más tiempo del que tú llevas haciendo preguntas estúpidas.  [Jones se ríe, dando una palmada en su rodilla. Los objetos chasquean y tintinean cuando se mueve.] Sólo estoy bromeando, chica. Pero sí, sé lo mío sobre el comercio y comerciar...}{}{}{}{}
+{38}{¿Qué clase de cosas has coleccionando últimamente?}{}{5}{}{43}{}
+{39}{Eh... ¿Qué cosas colegionar tú ahora?}{}{-4}{}{43}{}
+{43}{Oh, pues de casi todo lo que llega a la costa. Tenedores viejos, tuberías oxidadas y el ocasional zapato o la bota. ¿Buscas zapatos?  ¡Tengo zapatos para dar y vender!  Todos están desparejados, pero en este... Espera un momento... [Parece recordar algo.] ¿Eres nuevo por aquí, chico? ¿Quieres ganarte la vida, conseguir un oficio?}{Oh, pues de casi todo lo que llega a la costa. Tenedores viejos, tuberías oxidadas, y el ocasional zapato o la bota. ¿Buscas zapatos?  ¡Tengo zapatos para dar y vender!  Todos están desparejados, pero en este... Espera un momento... [Parece recordar algo.] ¿Eres nueva por aquí, chica? ¿Quieres ganarte la vida, conseguir un oficio?}{}{}{}{}
+{44}{Es una posibilidad. ¿En qué estabas pensando?}{}{5}{}{51}{re +5}
+{45}{En realidad, estoy buscando a unos enanos. ¿Puedes ayudarme?}{}{5}{}{112}{}
+{46}{No estoy buscando un trabajo, ahora mismo. Que tengas un buen día...}{}{5}{}{0}{re -5}
+{47}{Igual... ¿Qué querer que yo hacer?}{}{-4}{}{51}{re +5}
+{48}{Uh... ¡Yo buscar enanos!}{}{-4}{}{112}{}
+{49}{No necesitar trabajo. ¡A-diós!}{}{-4}{}{0}{re -5}
+{51}{Bueno... Llevo meses intentando que alguien vaya hasta la Playa de las Sombras... hay algo REALMENTE extraño ahí abajo y, por lo que me han contado, está LLENA de cosas que podrían interesar a alguien como yo...}{Bueno... Llevo meses intentando que alguien vaya hasta la Playa de las Sombras... hay algo REALMENTE extraño ahí abajo y, por lo que me han contado, está LLENA de cosas que podrían interesar a alguien como yo...}{}{}{}{}
+{52}{¿Qué quieres decir con 'extraño'? ¿Qué hay ahí abajo?}{}{5}{}{120}{}
+{53}{No creo que eso me interese. Buenos días...}{}{5}{}{0}{}
+{54}{Eh... ¿Qué haber ahí abajo, Jones?}{}{-4}{}{120}{}
+{55}{Eh... Yo no gustar eso.  ¡A-diós!}{}{-4}{}{0}{}
+{59}{[Entrecierra los ojos, pensando.] Te voy a decir algo. Tú trae algunos objetos de esa playa y, si encuentras algo bueno, te lo cambiaré por el arma de la que te hablé. Dios sabe que no le encuentro ni pies ni cabeza.}{[Entrecierra los ojos, pensando.] Te voy a decir algo. Tú trae algunos objetos de esa playa y, si encuentras algo bueno, te lo cambiaré por el arma de la que te hablé. Dios sabe que no le encuentro ni pies ni cabeza.}{}{}{}{qu1073 1}
+{60}{Lo haré y volveré...}{}{5}{}{68}{qu1073 2}
+{61}{Tal vez. Que tengas un buen día...}{}{5}{}{0}{}
+{62}{Uh... ¡Vale! ¡Yo hacer!}{}{-4}{}{68}{qu1073 2}
+{63}{Uh... hablar luego...}{}{-4}{}{0}{}
+{64}{Ya he estado allí, y encontré algunos objetos...}{}{5}{gf2137 1}{88}{}
+{65}{Eh... ¡Yo ya estar allí! ¡Encontrar cosas!}{}{-4}{gf2137 1}{88}{}
+{68}{¡Hecho! Aquí es donde está la playa... [Señala un lugar en tu mapa.] ¡Buena suerte! ¡Estoy impaciente por ver lo que me traes!}{¡Hecho! Aquí es donde está la playa... [Señala un lugar en tu mapa.] ¡Buena suerte! ¡Estoy impaciente por ver lo que me traes!}{}{}{}{mm 32}
+{69}{E:}{}{1}{}{0}{}
+{71}{¡Por supuesto! ¿Qué puede hacer el viejo Jones por ti...?}{¡Por supuesto! ¿Qué puede hacer el viejo Jones por ti...?}{}{}{}{}
+{72}{¿Por qué te llaman el 'Coleccionista'...?}{}{5}{qu1073 0}{33}{}
+{73}{Estoy buscando trabajo, Jones...}{}{5}{qu1073 0, lf3 1}{51}{}
+{74}{He considerado tu oferta respecto a la Playa de las Sombras...}{}{5}{qu1073 1, gf 2137 0}{59}{}
+{75}{Aún tengo que traerte los objetos de la Playa de las Sombras...}{}{5}{qu1073 2, gf 2137 0}{84}{}
+{76}{Encontré algunos objetos en la Playa de las Sombras...}{}{5}{qu1073 2, gf2137 1}{88}{}
+{78}{¿Por qué ellos llamar tú 'Colegionista'?}{}{-4}{qu1073 0}{33}{}
+{79}{¡Yo buscar trabajo, Jones!}{}{-4}{qu1073 0, lf3 1}{51}{}
+{80}{¿Igual yo ir a P-playa de S-sombras por tú, Jones?}{}{-4}{qu1073 1, gf 2137 0}{59}{}
+{81}{Yo no tener todavía cosas de playa...}{}{-4}{qu1073 2, gf 2137 0}{84}{}
+{82}{¡Yo encontrar cosas en playa! ¡Yo encontrar cosas en playa! }{}{-4}{qu1073 2, gf2137 1}{88}{}
+{83}{E:}{}{1}{}{0}{}
+{84}{Buena suerte cuando llegues allí... a saber lo que puedes encontrarte en esa playa...}{Buena suerte cuando llegues allí... a saber lo que puedes encontrarte en esa playa...}{}{}{}{}
+{85}{E:}{}{1}{}{0}{}
+{88}{¡Veamos lo que traes...!}{¡Veamos lo que traes...!}{}{}{}{}
+{89}{Encontré esto... (Engranajes antiguos). Comerciemos...}{}{5}{in 5632}{126}{in 5632}
+{90}{Encontré este esquema. Comerciemos...}{}{5}{in 5226}{130}{}
+{91}{Encontré esto... (Filamento antiguo). Comerciemos...}{}{5}{in 5634}{130}{}
+{92}{Encontré esto... (Espejo antiguo). Comerciemos...}{}{5}{in 5635}{126}{in 5635}
+{93}{Encontré esto... (Reloj de bolsillo antiguo). Comerciemos...}{}{5}{in 5636}{126}{in 5636}
+{94}{Yo encontrar esto... (Engranajes antiguos). Ahora comerciar...}{}{-4}{in 5632}{126}{in 5632}
+{95}{Yo encontrar este esquema. Ahora comerciar...}{}{-4}{in 5226}{130}{}
+{96}{Yo encontrar esto... (Filamento antiguo). Ahora comerciar...}{}{-4}{in 5634}{130}{}
+{97}{Yo encontrar esto... (Espejo antiguo). Ahora comerciar...}{}{-4}{in 5635}{126}{in 5635}
+{98}{Yo encontrar esto... (Reloj de bolsillo antiguo). Ahora comerciar...}{}{-4}{in 5636}{126}{in 5636}
+{99}{Parece que los he perdido...}{}{5}{ni 5632, ni 5633, ni 5634, ni 5635, ni5636}{106}{}
+{100}{Uh... ¡Yo perder!}{}{-4}{ni 5632, ni 5633, ni 5634, ni 5635, ni5636}{106}{}
+{101}{Quizás podamos comerciar más tarde. Que tengas un buen día...}{}{5}{}{0}{}
+{102}{Igual comerciar luego...}{}{-4}{}{0}{}
+{106}{Bueno, mira a ver si los encuentras, y vuelve cuando lo hayas hecho...}{Bueno, mira a ver si los encuentras, y vuelve cuando lo hayas hecho...}{}{}{}{}
+{107}{E:}{}{5}{}{0}{}
+{110}{¡Tú podrías ser un buen coleccionista, chico! Encantado de hacer negocios contigo...}{¡Tú podrías ser una buena coleccionista, chica! Encantado de hacer negocios contigo...}{}{}{}{}
+{112}{¿Enanos? ¿Para qué te interesan unos enanos? ¡Nadie de por aquí te va a cambiar nada por un enano! [Jones empieza a carcajearse incontrolablemente, hasta casi perder el equilibrio.]  ¡JA!  Perdona, chico... Me ha parecido muy gracioso...}{¿Enanos? ¿Para qué te interesan unos enanos? ¡Nadie de por aquí te va a cambiar nada por un enano! [Jones empieza a carcajearse incontrolablemente, hasta casi perder el equilibrio.]  ¡JA!  Perdona, chica... Me ha parecido muy gracioso...}{}{}{}{}
+{113}{Ja, Ja. ¿Has visto alguno, Jones?}{}{5}{}{116}{}
+{114}{Uh... ¡Hacer mucha gracia! Ahora, ¿dónde enanos...?}{}{-4}{}{116}{}
+{116}{[Jones se serena de repente.] Solo hay un enano en la isla, chico, y es Thorval Dos Piedras. Él lleva el mando por aquí. Su casa está en el extremo más al norte de la ciudad...}{[Jones se serena de repente.] Solo hay un enano en la isla, chica, y es Thorval Dos Piedras. Él lleva el mando por aquí. Su casa está en el extremo más al norte de la ciudad...}{}{}{}{}
+{117}{Gracias, Jones... ¿Podría hacerte otra pregunta?}{}{5}{}{71}{}
+{118}{¡Gracias, Jones!  ¿Yo hacer más preguntas?}{}{-4}{}{71}{}
+{120}{Hay algunos magos por aquí, y dicen que sólo con ACERCARSE a ese sitio, todos sus conjuros fallan. Hay algo ahí abajo que no congenia con la magia.  Es más, el viejo Deitrich me trajo de allí un arma como nunca había visto. Iría yo mismo, pero se dice que está llena de bestias y otras cosas...}{Hay algunos magos por aquí, y dicen que sólo con ACERCARSE a ese sitio, todos sus conjuros fallan. Hay algo ahí abajo que no congenia con la magia.  Es más, el viejo Deitrich me trajo de allí un arma como nunca había visto. Iría yo mismo, pero se dice que está llena de bestias y otras cosas...}{}{}{}{}
+{121}{Hmmm. Interesante. ¿Qué me ofreces si voy hasta allí?}{}{5}{}{59}{}
+{122}{No parece ser una de mis especialidades. Que tengas un buen día...}{}{5}{}{0}{}
+{123}{¿Qué tener yo si ir a playa?}{}{-4}{}{59}{}
+{124}{Uh... no gustar eso. ¡A-diós!}{}{-4}{}{0}{}
+{126}{¡Parece un buen trato! ¡Hecho! Me quedo con eso, y tú puedes quedarte el arma. [Te la da.] Ha sido un placer trabajar contigo...}{¡Parece un buen trato! ¡Hecho! Me quedo con eso, y tú puedes quedarte el arma. [Te la da.] Ha sido un placer trabajar contigo...}{}{}{}{in -5692, qu1073 4}
+{127}{Igualmente, Jones. Que tengas un buen día...}{}{5}{}{0}{lf2 1}
+{128}{¡A-diós, Jones!}{}{-4}{}{0}{lf2 1}
+{130}{No creo que el viejo Jones pueda sacar provecho de eso. ¿Tienes algo más?}{No creo que el viejo Jones pueda sacar provecho de eso. ¿Tienes algo más?}{}{}{}{}
+{131}{Sí, tengo algunos objetos más...}{}{5}{}{88}{}
+{132}{No. Puede que intente conseguir algo más. Que tengas un buen día.}{}{5}{}{0}{}
+{133}{Uh... ¡Sí!}{}{-4}{}{88}{}
+{134}{Igual yo tener que buscar más. A-diós.}{}{-4}{}{0}{}
+

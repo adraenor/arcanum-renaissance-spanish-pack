@@ -1,0 +1,580 @@
+//
+// MainMenu
+//
+
+
+// Main SplashScreen msg
+{1}{Cargando Arcanum...}
+
+
+// Loading Save Game
+{5}{Cargando Partida Guardada...}
+
+
+// Main Menu
+{10}{Un Jugador}
+{11}{Multijugador}
+{12}{Opciones}
+{13}{Créditos}
+{14}{Salir del Juego}
+// Main Menu -- Hotkeys
+{20}{U}
+{21}{M}
+{22}{O}
+{23}{C}
+{24}{X}
+
+
+// Main Menu In Play
+{30}{Guardar Partida}
+{31}{Cargar Partida}
+{32}{Opciones}
+{33}{Salir del Juego}
+{34}{Continuar}
+// Main Menu -- Hotkeys
+{40}{G}
+{41}{C}
+{42}{O}
+{43}{X}
+{44}{C}
+
+// Single Player Menu
+{50}{Nueva Partida}
+{51}{Cargar Partida}
+{52}{Última Partida}
+{53}{Ver Intro}
+{54}{Anular}
+// Single Player Menu -- Hotkeys
+{60}{N}
+{61}{C}
+{62}{U}
+{63}{V}
+{64}{A}
+
+// Main Menu In Play Locked
+{70}{Opciones}
+{71}{Salir Juego}
+{72}{Continuar}
+// Main Menu -- Hotkeys
+{80}{O}
+{81}{X}
+{82}{C}
+
+// New Game Menu
+// WIP! JLR! THIS IS WRONG!
+{100}{Elegir Personaje}
+{101}{Crear Personaje}
+{102}{Anular}
+// New Game Menu
+// WIP! JLR! THIS IS WRONG!
+{110}{P}
+{111}{C}
+{112}{A}
+
+
+// Multiplayer Main Menu
+{200}{Red}
+{201}{Internet}
+{202}{Configuración}
+{203}{Anular}
+// Multiplayer Main Menu -- Hotkeys
+{210}{R}
+{211}{I}
+{212}{C}
+{213}{A}
+
+// Multiplayer Choose Server/Client
+{220}{Unir a Partida}
+{221}{Servidor}
+// Multiplayer Choose Server/Client -- Hotkeys
+{230}{U}
+{231}{S}
+
+// Multiplayer HUB
+{240}{Menú Principal}
+{241}{Encontrar Partida}
+{242}{Partida como Anfitrión}
+{243}{Chat}
+{244}{Personaje}
+{245}{Noticias}
+{246}{Comunidad}
+// Multiplayer HUB -- Hotkeys
+{250}{M}
+{251}{E}
+{252}{A}
+{253}{C}
+{254}{P}
+{255}{N}
+{256}{D}
+
+// Multiplayer Select Char
+{260}{Aceptar}
+{261}{Nuevo Personaje}
+{270}{A}
+{271}{N}
+
+// WIP! JLR! REMOVE!
+// Multiplayer Join Start
+{280}{Unirse}
+{281}{Anular}
+// Multiplayer Join Start
+{290}{U}
+{291}{A}
+
+
+
+// Multiplayer Server options Start
+{400}{Principal}
+{401}{Encontrar Partida}
+{402}{ChaT}
+{403}{Cargar Partida}
+// Multiplayer Server options Start -- Hotkeys
+{410}{P}
+{411}{E}
+{412}{T}
+{413}{C}
+
+
+// Pick New or Pregen
+{420}{Elegir Personaje}
+{421}{Nuevo Personaje}
+{422}{Anular}
+// Pick New or Pregen -- Hotkeys
+{430}{E}
+{431}{N}
+{432}{A}
+
+// Multiplayer Chat
+{440}{Menú Principal}
+{441}{Encontrar Partida}
+{442}{Partida como Anfitrión}
+{450}{M}
+{451}{E}
+{452}{A}
+
+
+
+// Main Menu
+{460}{Un Jugador}
+{461}{Opciones}
+{462}{Créditos}
+{463}{Salir del Juego}
+// Main Menu -- Hotkeys
+{470}{U}
+{471}{O}
+{472}{C}
+{473}{X}
+
+
+
+
+// Base, starting player name
+{500}{Elige un nombre} // Player
+{505}{Debes elegir un retrato.}
+{506}{Debes elegir un nombre.}
+
+
+
+// Pregenerated characters -- Global Script flag to set when picked (-1 means none)
+{550}{-1}
+{551}{2350}
+{552}{2351}
+{553}{2352}
+{554}{2353}
+{555}{2354}
+{556}{2355}
+{557}{2356}
+{558}{2357}
+{559}{2358}
+{560}{2359}
+{561}{2360}
+{562}{2361}
+
+
+// Used with pregenerated characters
+{610}{Crear Personaje}
+
+// Pregenerated character descriptions
+// NOTE: The character-combinations "\t" and "\n" are used for formatting the text.
+//  In standard format, "\t" means TAB and "\n" means carriage-return and line-feed.
+{650}{\tCrear tu propio personaje.}
+
+
+
+// NO LONGER IN USE!
+// Race/Gender Combos -- Note: These lookup to values in Rules/MainMenu.mes
+{700}{Humano/Hombre}
+{701}{Humano/Mujer}
+{702}{Elfo/Hombre}
+{703}{Elfo/Mujer}
+{704}{Enano/Hombre}
+{705}{Gnomo/Hombre}
+{706}{Mediano/Hombre}
+{707}{Semielfo/Hombre}
+{708}{Semielfo/Mujer}
+{709}{Semiorco/Hombre}
+{710}{Semiorco/Mujer}
+{711}{Medio-Ogro/Hombre}
+
+// Basic Races
+{720}{Humano}
+{721}{Enano}
+{722}{Elfo}
+{723}{Semielfo}
+{724}{Gnomo}
+{725}{Mediano}
+{726}{Semiorco}
+{727}{Medio-Ogro}
+{728}{Elfo oscuro}
+{729}{Ogro}
+{730}{Orco}
+
+{739}{Estadísticas Iniciales}
+
+{740}{Mujer}
+{741}{Hombre}
+{742}{Eres del sexo femenino. Puedes soportar el dolor, el agotamiento y las toxinas mejor que los hombres y recibes un +1 para Constitución, pero eres algo más débil y recibes un -1 para Fuerza. }
+{743}{Eres del sexo masculino. Tiendes a ser más fuerte que una mujer, aunque con una Constitución menor.}
+
+{745}{Raza}
+
+
+// NO LONGER IN USE!  -- SEE BELOW!!!
+// Race/Gender Combo Descriptions
+{750}{Los Humanos no tienen modificadores especiales para sus estadísticas y habilidades. Los Humanos son con mucho la raza con mayor población y difusión, teniendo numerosas ciudades y reinos por todo el mundo. A semejanza de los Gnomos, se relacionan bien con las demás razas y se han cruzado con todas (de ahí los Semielfos, Medio-Ogros y Semiorcos). No están intrínsicamente predispuestos para la magia o la tecnología, pero van a la cabeza en la reciente carrera tecnológica. Dado que tienen una menor esperanza de vida que las otras razas y son bastante ingeniosos, se sienten atraídos probablemente por los rápidos beneficios que promete la tecnología.}
+{751}{Los Humanos no tienen modificadores especiales para sus estadísticas y habilidades. Los Humanos son con mucho la raza con mayor población y difusión, teniendo numerosas ciudades y reinos por todo el mundo. A semejanza de los Gnomos, se relacionan bien con las demás razas y se han cruzado con todas (de ahí los Semielfos, Medio-Ogros y Semiorcos). No están intrínsicamente predispuestos para la magia o la tecnología, pero van a la cabeza en la reciente carrera tecnológica. Dado que tienen una menor esperanza de vida que las otras razas y son bastante ingeniosos, se sienten atraídos probablemente por los rápidos beneficios que promete la tecnología.}
+{752}{El personaje obtiene +1 en Destreza y Belleza.  Sufre una penalización de -2 grados para todas las habilidades técnicas y tiene una elevada probabilidad de que los objetos tecnológicos no funcionen.  Los Elfos son esbeltos y pálidos, y poseen una exótica belleza natural que es la envidia de las otras razas.   Los Elfos son una raza filosófica, los poetas y soñadores de Arcanum. Prefieren vivir cerca de bosques y ríos y pasar la mayor parte de su tiempo festejando, cantando y hablando. Los Elfos pueden ser bastante arrogantes con todas las demás razas, pero desprecian especialmente a los Enanos.}
+{753}{El personaje obtiene +1 en Destreza y Belleza.  Sufre -2 grados para todas las habilidades técnicas y tiene una elevada probabilidad de que los objetos tecnológicos no funcionen.  Los Elfos son esbeltos y pálidos, y poseen una exótica belleza natural que es la envidia de las otras razas.   Los Elfos son una raza filosófica, los poetas y soñadores de Arcanum. Prefieren vivir cerca de bosques y ríos y pasar la mayor parte de su tiempo festejando, cantando y hablando. Los Elfos pueden ser bastante arrogantes con todas las demás razas, pero desprecian especialmente a los Enanos.}
+{754}{El personaje obtiene +2 en Fuerza y +1 en Constitución y +2 grados en todas las habilidades técnicas.  Los Enanos no suelen recurrir a lanzar hechizos ya que eso suele suponerles el doble de esfuerzo, teniendo además una elevada probabilidad de que los objetos mágicos no funcionen.  Los hombres Enanos son de corta talla, barbudos y fornidos. Aunque son anchos y robustos para su estatura, los Enanos no suelen ser obesos sino musculosos. Son trabajadores, orgullosos y concentrados al extremo de tener mal genio, aunque muchos Enanos disfrutan con una buena comida. Los Enanos tienden a juzgar con rapidez y a perder también los estribos con la misma facilidad. A los Enanos no les gustan los Elfos, pero son respetuosos con Gnomos y Humanos.}
+{755}{El personaje obtiene +2 en Voluntad, + 2 en Regatear y +10 ante cualquier mala reacción, pero sufre una penalización de -2 puntos de Constitución.  Los Gnomos son de corta talla pero con narices muy grandes y aunque no suelen ser gordos, tienden a echar barriga con los años.  Los Gnomos suelen ser gente muy trabajadora.  Se acomodan fácilmente en cualquier sitio ya sea en ciudades, subterráneos o bosques.  Como se llevan bien con la mayoría de las otras razas y les gusta el dinero, tienden a ser mercaderes y comerciantes. A semejanza de los Humanos, tienen poca predisposición para la magia o la tecnología. Incluso  evitan utilizarlas habitualmente, aunque pueden usar cualquiera de las dos.}
+{756}{El personaje obtiene +2 en Destreza,  +2 en Sigilo, +1 en Esquivar y una posibilidad de +5% para Golpe Crítico, pero luego sufre -3 puntos de Fuerza.  Los Medianos son de baja estatura, más pequeños incluso que Gnomos y Enanos. Disfrutan cocinando y comiendo y suelen tener sobrepeso. Sus pies son peludos y con un considerable engrosamiento plantar y no llevan zapatos. Eso también significa que los medianos pueden ser muy silenciosos cuando quieren.  Los Medianos son gente rústica y pacífica a quienes no les interesa ni la magia ni la tecnología, aunque no tienen nada en particular que les impida practicar una u otra. Son percibidos por las otras razas como perezosos, pero a pesar de su reputación, en general todas los aprecian.}
+{757}{El personaje obtiene +1 en Destreza pero pierde 1 grado en todas las habilidades técnicas. En apariencia, los Semielfos se parecen más a sus primos humanos, pero algunos Semielfos tienen la tez pálida y orejas puntiagudas, rasgos delicados que se asocian con sus antecedentes élficos. La personalidad de los Semielfos abarca toda la gama disponible entre humanos y elfos, aunque la mayoría tiene una inclinación natural para anteponer su personalidad y disfrutar pasando el tiempo al aire libre. Los Semielfos no son tan arrogantes con las demás razas como los Elfos y gustan a todos en general.}
+{758}{El personaje obtiene +1 en Destreza pero pierde 1 grado en todas las habilidades técnicas. En apariencia, los Semielfos se parecen más a sus primos humanos, pero algunos Semielfos tienen la tez pálida y orejas puntiagudas, rasgos delicados que se asocian con sus antecedentes élficos. La personalidad de los Semielfos abarca toda la gama disponible entre humanos y elfos, aunque la mayoría tiene una inclinación natural para anteponer su personalidad y disfrutar pasando el tiempo al aire libre. Los Semielfos no son tan arrogantes con las demás razas como los Elfos y gustan a todos en general.}
+{759}{El personaje obtiene +1 en Constitución, +1 en Fuerza y un 10% en resistencia al veneno, pero pierde 2 puntos de Belleza y 2 puntos de Carisma. Producto del acoplamiento de Orcos y Humanos, generalmente entre un hombre orco y una humana forzada. Estos antecedentes hacen que los Semiorcos sean un segmento despreciado de la población. Muchos Semiorcos pueden pasar por humanos, pero normalmente tienen algún rasgo que hace identificable su sangre para un observador experto(nariz respingona, vellosidad, mal genio) y la gente los discrimina en cuanto descubren su raza. De genio vivo, son tan violentos como sus progenitores orcos. Algunos han aprendido a controlar su temperamento, pero a menudo significa que en lugar de atacar inmediatamente, tramarán su venganza.}
+{760}{El personaje obtiene +1 en Constitución, +1 en Fuerza y un 10% en resistencia al veneno, pero pierde 2 puntos de Belleza y 2 puntos de Carisma. Producto del acoplamiento de Orcos y Humanos, generalmente entre un hombre orco y una humana forzada. Estos antecedentes hacen que los Semiorcos sean un segmento despreciado de la población. Muchos Semiorcos pueden pasar por humanos, pero normalmente tienen algún rasgo que hace identificable su sangre para un observador experto(nariz respingona, vellosidad, mal genio) y la gente los discrimina en cuanto descubren su raza. De genio vivo, son tan violentos como sus progenitores orcos. Algunos han aprendido a controlar su temperamento, pero a menudo significa que en lugar de atacar inmediatamente, tramarán su venganza.}
+{761}{El personaje obtiene +4 en Fuerza y un 10% adicional a la resistencia al daño pero luego pierde 1 punto de Belleza, 4 puntos de Inteligencia y 2 grados de Sigilo.  Los Medio-Ogros son individuos mitad humanos, mitad ogros, una combinación aparentemente rara. Suelen ser grandes y fuertes y por eso no pueden llevar muchas armaduras o usar determinados objetos tecnológicos. En apariencia, se parecen a sus progenitores ogros, pero no son tan violentos. No suelen enfurecerse con facilidad y tienden a ser amables con la gente menuda y si trabajan como guardaespaldas, defenderán a sus amos hasta la muerte. Debido a su gran tamaño, raras veces se enfrentan a la discriminación en las ciudades humanas.}
+
+
+// Human
+{770}{Los Humanos no tienen modificadores especiales para sus estadísticas y habilidades. Los Humanos son con mucho, la raza con mayor población y difusión, teniendo numerosas ciudades y reinos por todo el mundo. A semejanza de los Gnomos, se relacionan bien con las demás razas y se han cruzado con todas (de ahí los Semielfos, Medio-Ogros y Semiorcos). No están intrínsicamente predispuestos para la magia o la tecnología, pero van a la cabeza en la reciente carrera tecnológica. Dado que tienen una menor esperanza de vida que las otras razas y son bastante ingeniosos, se sienten atraídos probablemente por los rápidos beneficios que promete la tecnología.}
+{771}{Los Humanos no tienen modificadores especiales para sus estadísticas y habilidades. Los Humanos son con mucho, la raza con mayor población y difusión, teniendo numerosas ciudades y reinos por todo el mundo. A semejanza de los Gnomos, se relacionan bien con las demás razas y se han cruzado con todas (de ahí los Semielfos, Medio-Ogros y Semiorcos). No están intrínsicamente predispuestos para la magia o la tecnología, pero van a la cabeza en la reciente carrera tecnológica. Dado que tienen una menor esperanza de vida que las otras razas y son bastante ingeniosos, se sienten atraídos probablemente por los rápidos beneficios que promete la tecnología.}
+// Dwarves
+{772}{}
+{773}{El personaje obtiene +1 en Fuerza y +1 en Constitución y un +15% en Aptitud Tecnológica en todas las habilidades técnicas.  El personaje sufre una penalización de -1 en Carisma y Destreza y suele ser torpe lanzando hechizos ya que eso le supone el doble de esfuerzo.  Los hombres Enanos son de corta talla, barbudos y fornidos. Aunque muy anchos y robustos para su estatura, los Enanos no suelen ser obesos sino musculosos. Son trabajadores, orgullosos y concentrados al extremo de tener mal genio, aunque muchos Enanos disfrutan con una buena comida. Los Enanos tienden a juzgar con rapidez y a perder también los estribos con la misma facilidad. A los Enanos no les gustan los Elfos, pero son respetuosos con Gnomos y Humanos.}
+// Elves
+{774}{El personaje obtiene +1 en Destreza, Voluntad y Belleza y un +15% adicional en las Aptitudes Mágicas pero sufre una penalización de -2 en Constitución, -1 en Fuerza y -2 grados en todas las habilidades técnicas.  Los Elfos son esbeltos y pálidos, y poseen una exótica belleza natural que es la envidia de las otras razas.  Los Elfos son una raza filosófica, los poetas y soñadores de Arcanum. Prefieren vivir cerca de bosques y ríos y pasar la mayor parte de su tiempo festejando, cantando y hablando. Los Elfos pueden ser bastante arrogantes con todas las demás razas, pero desprecian especialmente a los Enanos.}
+{775}{El personaje obtiene +1 en Destreza, Voluntad y Belleza y +15% adicional a las Aptitudes Mágicas pero sufre -2 en Constitución -1 en Fuerza y -2 grados a todas las habilidades técnicas.  Los Elfos son esbeltos y pálidos, y poseen una exótica belleza natural que es la envidia de las otras razas.   Los Elfos son una raza filosófica, los poetas y soñadores de Arcanum. Prefieren vivir cerca de bosques y ríos y pasar la mayor parte de su tiempo festejando, cantando y hablando. Los Elfos pueden ser bastante arrogantes con todas las demás razas, pero desprecian especialmente a los Enanos.}
+// Half-Elves
+{776}{El personaje obtiene +1 en Destreza y Belleza y +5% a las Aptitudes Mágicas pero pierde 1 punto de Constitución y 1 grado en todas las habilidades técnicas. En físico y apariencia, los Semielfos se parecen más a sus primos humanos, pero algunos Semielfos tienen la tez pálida y orejas puntiagudas, rasgos delicados que se asocian con sus antecedentes élficos. La personalidad de los Semielfos abarca toda la gama disponible entre humanos y elfos, aunque la mayoría tiene una inclinación natural a anteponer su personalidad y disfruta pasando el tiempo al aire libre. Los Semielfos no son tan arrogantes con las demás razas como los Elfos y gustan a todos en general.}
+{777}{El personaje obtiene +1 en Destreza y Belleza y +5% a las Aptitudes Mágicas pero pierde 1 punto de Constitución y 1 grado en todas las habilidades técnicas. En físico y apariencia, los Semielfos se parecen más a sus primos humanos, pero algunos Semielfos tienen la tez pálida y orejas puntiagudas, rasgos delicados que se asocian con sus antecedentes élficos. La personalidad de los Semielfos abarca toda la gama disponible entre humanos y elfos, aunque la mayoría tiene una inclinación natural a anteponer su personalidad y disfruta pasando el tiempo al aire libre. Los Semielfos no son tan arrogantes con las demás razas como los Elfos y gustan a todos en general.}
+// Gnomes
+{778}{El personaje obtiene +2 en Voluntad, + 2 en Regatear y +10 ante cualquier mala reacción, pero sufre una penalización de -2 puntos de Constitución.  Los Gnomos son de corta talla pero con narices muy grandes y aunque no suelen ser gordos, tienden a echar barriga con los años.  Los Gnomos suelen ser gente muy trabajadora.  Se acomodan fácilmente en cualquier sitio ya sea en ciudades, subterráneos o bosques.  Como se llevan bien con la mayoría de las otras razas y les gusta el dinero, tienden a ser mercaderes y comerciantes. A semejanza de los Humanos, tienen poca predisposición para la magia o la tecnología. Incluso  evitan utilizarlas habitualmente, aunque pueden usar cualquiera de las dos.}
+{779}{El personaje obtiene +2 en Voluntad, 2 grados en Regatear y +10 ante cualquier mala reacción, pero sufre una penalización de -2 puntos de Constitución.  Los Gnomos son de corta talla pero con narices muy grandes y aunque no suelen ser gordos, tienden a echar barriga con los años.  Los Gnomos suelen ser gente muy trabajadora.  Se acomodan fácilmente en cualquier sitio ya sea en ciudades, subterráneos o bosques.  Como se llevan bien con la mayoría de las otras razas y les gusta el dinero, tienden a ser mercaderes y comerciantes. A semejanza de los Humanos, tienen poca predisposición para la magia o la tecnología. Incluso  evitan utilizarlas habitualmente, aunque pueden usar cualquiera de las dos.}
+// Halflings
+{780}{El personaje obtiene +2 en Destreza,  +2 en Sigilo, +1 en Esquivar y una posibilidad de +5% para Golpe Crítico, pero luego sufre -3 puntos de Fuerza.  Los Medianos son de baja estatura, más pequeños incluso que Gnomos y Enanos. Disfrutan cocinando y comiendo y suelen tener sobrepeso. Sus pies son peludos y con un considerable engrosamiento plantar y no llevan zapatos. Eso también significa que los medianos pueden ser muy silenciosos cuando quieren.  Los Medianos son gente rústica y pacífica a quienes no les interesa ni la magia ni la tecnología, aunque no tienen nada en particular que les impida practicar una u otra. Son percibidos por las otras razas como perezosos, pero a pesar de su reputación, en general todas los aprecian.}
+{781}{El personaje obtiene +2 en Destreza, 2 grados de Sigilo, 1 grado de Esquivar y una posibilidad de +5% para Golpe Crítico, pero luego sufre -3 puntos de Fuerza.  Los Medianos son de baja estatura, más pequeños incluso que Gnomos y Enanos. Disfrutan cocinando y comiendo y suelen tener sobrepeso. Sus pies son peludos y con un considerable engrosamiento plantar y no llevan zapatos. Eso también significa que los medianos pueden ser muy silenciosos cuando quieren.  Los Medianos son gente rústica y pacífica a quienes no les interesa ni la magia ni la tecnología, aunque no tienen nada en particular que les impida practicar una u otra. Son percibidos por las otras razas como perezosos, pero a pesar de su reputación, en general todas los aprecian.}
+// Half-Orcs
+{782}{El personaje obtiene +1 en Constitución, +1 en Fuerza y un 10% en resistencia al veneno, pero pierde 2 puntos de Belleza y 2 puntos de Carisma. Producto del acoplamiento de Orcos y Humanos, generalmente entre un hombre orco y una humana forzada. Estos antecedentes hacen que los Semiorcos sean un segmento despreciado de la población. Muchos Semiorcos pueden pasar por humanos, pero normalmente tienen algún rasgo que hace identificable su sangre para un observador experto(nariz respingona, vellosidad, mal genio) y la gente los discrimina en cuanto descubren su raza. De genio vivo, son tan violentos como sus progenitores orcos. Algunos han aprendido a controlar su temperamento, pero a menudo significa que en lugar de atacar inmediatamente, tramarán su venganza.}
+{783}{El personaje obtiene +1 en Constitución, +1 en Fuerza y un 10% en resistencia al veneno, pero pierde 2 puntos de Belleza y 2 puntos de Carisma. Producto del acoplamiento de Orcos y Humanos, generalmente entre un hombre orco y una humana forzada. Estos antecedentes hacen que los Semiorcos sean un segmento despreciado de la población. Muchos Semiorcos pueden pasar por humanos, pero normalmente tienen algún rasgo que hace identificable su sangre para un observador experto(nariz respingona, vellosidad, mal genio) y la gente los discrimina en cuanto descubren su raza. De genio vivo, son tan violentos como sus progenitores orcos. Algunos han aprendido a controlar su temperamento, pero a menudo significa que en lugar de atacar inmediatamente, tramarán su venganza.}
+// Half-Ogres
+{784}{}
+{785}{El personaje obtiene +4 en Fuerza y un 10% adicional a la resistencia al daño pero luego pierde 1 punto de Belleza, 4 puntos de Inteligencia y 2 grados de Sigilo.  Los Medio-Ogros son individuos mitad humanos, mitad ogros, una combinación aparentemente rara. Suelen ser grandes y fuertes y por eso no pueden llevar muchas armaduras o usar determinados objetos tecnológicos. En apariencia, se parecen a sus progenitores ogros, pero no son tan violentos. No suelen enfurecerse con facilidad y tienden a ser amables con la gente menuda y si trabajan como guardaespaldas, defenderán a sus amos hasta la muerte. Debido a su gran tamaño, raras veces se enfrentan a la discriminación en las ciudades humanas.}
+// Dark Elves
+{786}{El personaje gana +1 a Destreza, Voluntad y Belleza y +15% a la aptitud mágica, pero pierde 2 rangos en todas las habilidades tecnológicas. Los elfos oscuros son los elfos salvajes de Arcanum. Viven en lo más profundo de los bosques élficos y rara vez salen para participar en los asuntos del mundo. Su aspecto y complexión se asemejan a los de los elfos comunes, aunque no sufren sus debilidades físicas. Debido a sus ideas extremas, su alineamiento nunca puede superar -10.}
+{787}{El personaje gana +1 a Destreza, Voluntad y Belleza y +15% a la aptitud mágica, pero pierde 2 rangos en todas las habilidades tecnológicas. Los elfos oscuros son los elfos salvajes de Arcanum. Viven en lo más profundo de los bosques élficos y rara vez salen para participar en los asuntos del mundo. Su aspecto y complexión se asemejan a los de los elfos comunes, aunque no sufren sus debilidades físicas. Debido a sus ideas extremas, su alineamiento nunca puede superar -10.}
+// Ogres
+{788}{}
+{789}{El personaje gana +6 a Fuerza y +20% de resistencia al daño, pero pierde 6 puntos de Belleza, 6 de Inteligencia y 3 rangos de Sigilo. Los ogros son humanoides enormes y fuertes, descendientes de los antiguos gigantes. No son muy inteligentes ni especialmente civilizados, aunque suelen hablar al menos unas palabras de la lengua común. Su lentitud mental les impide manifestar la aptitud mágica de sus antepasados gigantes. En estado salvaje son criaturas solitarias. Prefieren vivir en las montañas y son muy territoriales, lo que a menudo los enfrenta a los enanos, que también viven allí. Se sabe de ogros renegados que han llegado a dominar alguna tribu de orcos gracias a su fuerza superior.}
+// Orcs
+{790}{}
+{791}{El personaje gana +2 a Constitución y Fuerza, 2 rangos en Cuerpo a cuerpo y Esquiva y +20% de resistencia al veneno, pero pierde 4 puntos de Belleza, 4 de Carisma y 1 de Inteligencia. Los orcos son una raza mestiza, prolífica y malintencionada. Pueden cruzarse con cualquier raza salvo los elfos, aunque solo con los humanos producen híbridos reconocibles. Los demás parecen orcos. Son algo más bajos que los humanos, velludos y de frente estrecha. A menudo tienen rasgos porcinos, como un hocico en vez de nariz o colmillos que sobresalen de la boca. Son nómadas por naturaleza y se desplazan sin cesar. Les encanta la tecnología, sobre todo las armas de fuego, aunque rara vez tienen el ingenio necesario para sacarle mayor provecho.}
+
+
+// Background title
+{800}{Antecedentes}
+
+
+// 2000-2999 Multiplayer MainMenu
+{2000}{Nombre de Usuario}
+{2001}{Contraseña}
+{2002}{Comprobar Contraseña}
+{2003}{Introduce tu dirección de correo electrónico debajo si deseas obtener información y actualizaciones de Arcanum y otros juegos (Debes ser mayor de 13 años para introducir una dirección de correo electrónico).}
+{2004}{Conexión}
+{2005}{Nueva Cuenta WON}
+{2006}{Nivel}
+{2007}{Las contraseñas no coinciden.}
+{2008}{Creación de cuenta imposible, esta cuenta ya existe.}
+{2010}{Todo correcto}
+{2011}{Contraseña no válida}
+{2012}{No es una Cuenta}
+{2020}{FU : %02d}
+{2021}{DZ : %02d}
+{2022}{CN : %02d}
+{2023}{BE : %02d}
+{2024}{IN : %02d}
+{2025}{PE : %02d}
+{2026}{VO : %02d}
+{2027}{CR : %02d}
+{2028}{Nivel : %d}
+{2029}{Alineamiento : %d}
+{2030}{Aptitud : %s %d}
+{2031}{Total de Ataque : %d}
+{2032}{Total de Defensa : %d}
+{2033}{Magia}
+{2034}{Tecnología}
+{2035}{ }
+{2040}{Mensaje del Día}
+{2050}{¿Seguro que quieres borrar %s?}
+{2051}{¡ERROR! ¡Los datos relativos al personaje seleccionado no están disponibles! Supresión imposible.}
+{2052}{No se ha podido establecer conexión con los Servidores de Internet.}
+
+{2100}{El servidor ha rechazado la conexión.  Puede estar lleno.}
+{2110}{Principal}
+{2111}{Chat}
+{2112}{Partida como Anfitrión}
+{2120}{P}
+{2121}{C}
+{2122}{A}
+
+// 2200-2299 - ServerList strings
+{2200}{Principal}
+{2201}{Chat}
+{2202}{Partida como Anfitrión}
+{2205}{Clic para Unir a Partida}
+{2206}{Módulo Perdido}
+{2207}{Introducir Contraseña}
+{2208}{Esperando Conexión}
+{2209}{Conexión Fallida}
+
+{2210}{Nombre}
+{2211}{Tipo}
+{2212}{Ping}
+{2213}{Jugadores}
+{2214}{Conexión}
+
+{2220}{Todos}
+{2221}{FFA}
+{2222}{Cooperativo}
+{2223}{Juego de Rol}
+{2224}{Registrados}
+
+{2230}{Modulo: %s}
+{2231}{Nivel: %d-%d}
+{2232}{Daños en Otros Jugadores: %s}
+{2233}{Daños en los Aliados: %s}
+{2234}{Chat Privado: %s}
+{2235}{Jugadores: %d(%d)}
+{2236}{Más...}
+{2237}{Tipo: %s}
+{2238}{SÍ}
+{2239}{NO}
+{2240}{Conectando al servidor...}
+{2241}{Esperando autorización del servidor...}
+{2242}{No se ha podido conectar con el servidor.
+Abortando intento de conexión.}
+
+// this really should be 2210 but 2210 was already taken so, I'm
+// jumping around a little bit here
+{2250}{Contraseña Incorrecta.}
+{2290}{La contraseña suministrada no es válida.}
+{2291}{Has sido baneado de este servidor, no se te permite unirte.}
+{2292}{Tu versión de protocolo no coincide con los servidores.}
+{2293}{No puedes unirte a la partida por no reunir los requisitos necesarios o bien hay un jugador duplicado.}
+
+// 2300 - 2399 : Start Server Strings
+{2300}{Nombre de la partida}
+{2301}{Módulo}
+{2302}{Tipo}
+{2303}{Máx. de Jugadores}
+{2304}{Mín. de Jugadores}
+{2305}{Nivel Mín.}
+{2306}{Nivel Máx.}
+{2307}{Contraseña}
+{2308}{Chat}
+{2309}{Máx. Jugadores registrados}
+{2310}{Daños en Otros Jugadores}
+{2311}{Daños en los Aliados}
+{2312}{Conexión automática}
+{2313}{Equipamiento automático}
+{2314}{Claves compartidas}
+{2320}{Libre acceso}
+{2321}{Cooperativo}
+{2322}{Juego de rol}
+{2330}{No}
+{2331}{Sí}
+{2332}{No hay Mods activados}
+{2333}{Clic para Iniciar Servidor}
+{2334}{Proximidad}
+
+{2350}{Sí}
+{2351}{No}
+
+// 2400-2499 : Chat Strings
+{2400}{Crear Sala}
+{2401}{Nombre de Sala}
+{2402}{Contraseña}
+
+// Options Buttons
+{4000}{Partida}
+{4001}{Vídeo}
+{4002}{Sonido}
+{4003}{Hecho}
+// Options Buttons -- Hotkeys
+{4010}{P}
+{4011}{V}
+{4012}{S}
+{4013}{H}
+
+// Combat Options Buttons
+{4100}{Combate por turnos}
+{4101}{Combate automático}
+{4102}{Correr siempre}
+{4103}{Mensajes flotantes}
+{4104}{Combate PT Rápido}
+{4105}{Filtro antiviolencia}
+
+
+// Load/Save Game Messages
+{5000}{Partida cargada satisfactoriamente.}
+{5001}{¡Partida guardada corrupta! ¡Fallo al cargar!}
+{5002}{Partida guardada satisfactoriamente}
+{5003}{¡Partida guardada corrupta! ¡Fallo al guardar!}
+
+{5004}{¡La versión no coincide!}
+{5005}{Vacía}
+
+{5010}{Crear Nueva Partida Guardada}
+// Load/Save Info
+{5050}{Área desconocida.}  // An area unknown
+{5051}{Nivel %d}  // Player's Level
+{5055}{Nuevo}  // Create a New Save Game Slot
+{5056}{Auto-Guardar}  // Auto-Save Save Game Slot
+{5057}{Guardado Rápido}  // Quick-Save Save Game Slot
+{5058}{Espacio}  // Auto-Save Save Game Slot
+
+{5060}{Guardando...}
+{5061}{Cargando...}
+{5062}{Guardado completo.}
+{5063}{Carga completada.}
+{5064}{¿Quieres sobreescribir realmente esta partida guardada?}
+{5065}{No se puede guardar durante el combate por turnos cuando no estás en tu turno.}
+
+// Quit Dialog Text
+{5100}{¿Quieres realmente abandonar el juego?}
+
+// Delete Save game Text
+{5150}{¿Realmente quieres borrar la partida guardada?}
+
+
+// Misc Messages
+{6000}{Espera, por favor...}  // Used for waiting screen
+
+
+// Hover-Help Messages:
+{6999}{Acción:}
+// PickPregen
+{7000}{Ver Imagen}
+{7001}{Ver Descripción}
+{7002}{Pantalla Anterior}
+{7003}{Siguiente Pantalla}
+
+{7010}{Fondo Anterior}
+{7011}{Siguiente Fondo}
+{7012}{Vista Normal}
+{7013}{Vista Personalizada}
+
+{7020}{Cargar Partida}
+{7021}{Guardar Partida}
+{7022}{Borrar Partida Guardada}
+
+{7025}{Conmutar a Panel Informativo}
+
+// 10000-11000
+// Chat Messages and Help
+{10000}{Archivo de Ayuda para Arcanum y los Chats de WON.net}
+{10001}{COMANDOS DE CHAT:}
+{10002}{/AFK - Para indicar que te ausentas.}
+{10003}{/BAN <nombre> <tiempo> - Banea a un cliente, el tiempo debe ser un número positivo }
+{10004}{                     seguido de D para días, H para horas, M para minutos.}
+{10005}{/JOIN <nombre o número> - Permite unirse al canal especificado.}
+{10006}{/HELP - Permite imprimir un mensaje.}
+{10007}{/I <nombre> - Permite ignorar o reintegrar a un cliente.}
+{10008}{/ME <mensaje> - Envía un mensaje.}
+{10009}{: <mensaje> - Parecido al comando /ME.}
+{10010}{/MOD - Modifica el estado de un moderador.}
+{10011}{/MUTE <nombre> <tiempo> - Silencia a un cliente. El tiempo sigue el mismo formato que el baneo.}
+{10012}{/UNMUTE <nombre> - Anula el comando /MUTE.}
+{10013}{/W <nombre> <msj> - Susurra. Envía un mensaje privado a este cliente.}
+{10014}{/WHO - Lista a todos los clientes actualmente conectados en la sala de chat.}
+{10015}{En todos los demás casos, el texto se envía al canal en el que te encuentras.}
+
+{10050}{No se pudo unir al chat %d.}
+{10051}{No se pudo unir al chat %s.}
+{10052}{Chat desconocido %s.}
+{10053}{Comando desconocido. Teclea /HELP.}
+{10054}{%s ha entrado en la sala.}
+{10055}{%s se ha ido.}
+{10056}{Conectado al servidor de Chat %s (%s)}
+{10057}{No se pudo conectar al servidor de Chat %s (%s)}
+{10058}{No hay servidores de chat disponibles, por favor intenta conectar más tarde.}
+{10059}{No hay servidores de chat disponibles, por favor intenta conectar más tarde.}
+{10060}{Conexión al chat %s (%d) establecida}
+{10061}{Fallo de conexión al chat %s (%d)}
+{10062}{¿No hay nadie en este chat? Curioso, ¡y TÚ qué!}
+{10063}{No se ha podido obtener una lista de las personas presentes en el chat.}
+{10064}{Creación del chat imposible.}
+
+// Local (non-WON) chat commands
+{10100}{JOIN}
+{10101}{HELP}
+{10102}{WHO}
+{10103}{}
+
+// Chat flags as text
+{10200}{*Moderador*}
+{10201}{(Silenciado)}
+{10202}{} // naughty word filter off
+{10203}{(Ausente)}
+{10204}{} // no firewall
+{10205}{}
+{10206}{}
+{10207}{}
+{10208}{}
+{10209}{}
+{10210}{}
+{10211}{}
+{10212}{}
+{10213}{}
+{10214}{}
+{10215}{}
+{10216}{}
+{10217}{}
+{10218}{}
+{10219}{}
+{10220}{}
+{10221}{}
+{10222}{}
+{10223}{}
+{10224}{}
+{10225}{}
+{10226}{}
+{10227}{}
+{10228}{}
+{10229}{}
+{10230}{}
+{10231}{}
+
+//     10232 + (flag * 2)
+// and 10232 + (flag * 2) + 1
+// are the toggle on/off of the flags listed above
+
+{10232}{%s es desde ahora moderador.}
+{10233}{%s ya no es más moderador.}
+{10234}{%s ha sido silenciado.}
+{10235}{%s pueden hablar libremente, ya no están silenciados.}
+{10236}{}// dirty word filter on
+{10237}{}// dirty word filter off
+{10238}{%s se ha ausentado.}
+{10239}{%s ha vuelto.}
+{10240}{}// firewall on
+{10241}{}// firewall off

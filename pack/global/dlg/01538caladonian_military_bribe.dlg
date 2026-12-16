@@ -1,0 +1,21 @@
+{1}{Saludos, señor.  [Este enano es brusco y con cicatrices de combate.]  ¿Podría atraer su atención un momento?}{Saludos, señora.  [Este enano es brusco y con cicatrices de combate.]  ¿Podría atraer su atención un momento?}{}{}{}{}
+{2}{Cómo no...}{}{5}{}{5}{}
+{3}{No... Tengo que ir los aposentos del consejero inmediatamente...}{}{5}{}{9}{}
+{5}{[Asiente de manera cortante.]  Gracias.  Seré breve y directo.  Soy el General Veers.  Represento a los Militares de Caladon...}{[Asiente de manera cortante.]  Gracias.  Seré breve y directo.  Soy el General Veers.  Represento a los Militares de Caladon...}{}{}{}{}
+{6}{Hola, General.  ¿En qué puedo serviros?}{}{5}{}{-12}{}
+{9}{[Parece enfurecido por tu rechazo, pero se contiene.]  Pienso que os convendría oír lo que tengo que decir, señor...}{[Parece enfurecido por tu rechazo, pero se contiene.]  Pienso que os convendría oír lo que tengo que decir, señora...}{}{}{}{}
+{10}{Puede que estéis en lo cierto, General.  Continuad, por favor...}{}{5}{}{5}{}
+{11}{Ya os lo he dicho... No tengo tiempo para estas cosas...}{}{5}{}{13}{}
+{13}{Ya veo.  Bueno, estaré aquí hasta que entréis en la reunión.  Si queréis hablar más, volved.}{Ya veo.  Bueno, estaré aquí hasta que entréis en la reunión.  Si queréis hablar más, volved.}{}{}{}{}
+{16}{[Te estudia un momento, después parece haber tomado una decisión sobre ti.]  Tal vez NO tengamos nada de que hablar.  Sólo un hombre adiestrado en el combate podría entender lo que tengo que decir...}{[Te estudia un momento, después parece haber tomado una decisión sobre ti.]  Tal vez NO tengamos nada de que hablar.  Sólo una mujer adiestrada en el combate podría entender lo que tengo que decir...}{}{}{}{}
+{17}{E:}{}{5}{}{0}{lf2 1}
+{19}{[Te estudia un momento, después parece haber tomado una decisión sobre ti.] Puedo decir que sois un hombre experimentado en el arte de la guerra.  Vos podríais entender nuestra posición en estas negociaciones y quizás ser capaz de prestarnos algo de ayuda...}{[Te estudia un momento, después parece haber tomado una decisión sobre ti.] Puedo decir que sois una mujer experimentada en el arte de la guerra.  Vos podríais entender nuestra posición en estas negociaciones y quizás ser capaz de prestarnos algo de ayuda...}{}{}{}{}
+{20}{Desde luego.  ¿Cómo podría ayudar?}{}{5}{}{22}{}
+{22}{Estáis al tanto de que el Reino Unificado requiere que la mitad de las tropas de los nuevos miembros sirvan bajo los Batallones Unificados.  Nosotros entendemos esta posición, pero creemos que Caladon tiene que mantener su ejército permanente de forma indefinida.  Si opináis lo mismo y procuráis que esto llegue a formar parte del acuerdo, os daríamos un estipendio de 2.000 piezas de oro.  [Te guiña el ojo.]  Botín de guerra...}{Estáis al tanto de que el Reino Unificado requiere que la mitad de las tropas de los nuevos miembros sirvan bajo los Batallones Unificados.  Nosotros entendemos esta posición, pero creemos que Caladon tiene que mantener su ejército permanente de forma indefinida.  Si opináis lo mismo y procuráis que esto llegue a formar parte del acuerdo, os daríamos un estipendio de 2.000 piezas de oro.  [Te guiña el ojo.]  Botín de guerra...}{}{}{}{gf2235 1}
+{23}{Puedo ver la validez de vuestro argumento.  Lo tendré en cuenta...}{}{5}{}{}{lf1 1, fl 25}
+{25}{Si ganáis esta particular batalla, volved aquí tras las reuniones.}{Si ganáis esta particular batalla, volved aquí tras las reuniones.}{}{}{}{}
+{27}{¡Os saludo, señor! [Hace un saludo militar.]  ¡Para mí sois un héroe!  [Te entrega un pesado saco de oro.]  Que siempre salgáis victorioso...}{¡Os saludo, señora! [Hace un saludo militar.]  ¡Para mí sois una heroína!  [Te entrega un pesado saco de oro.]  Que siempre salgáis victoriosa...}{}{}{}{$$2000}
+{28}{Gracias y buenos días...}{}{1}{}{0}{lf3 1}
+{30}{¡Para los Militares Caladonianos siempre seréis un héroe, señor!}{¡Para los Militares Caladonianos siempre seréis una heroína, señora!}{}{}{}{}
+{32}{[El general parece no darse cuenta de que estas frente a él.]}{[El general parece no darse cuenta de que estas frente a él.]}{}{}{}{}
+

@@ -1,0 +1,99 @@
+{1}{¿Qué haces por aquí, chico...?}{¿Qué haces por aquí, muchacha...? [Te mira evaluándote.]}{}{}{}{}
+{2}{Tengo algunas preguntas, si no te molesta...}{}{5}{lf1 0}{-2}{}
+{3}{Tengo algunas preguntas, si no te molesta...}{}{5}{lf1 1, lf2 0}{42}{}
+{4}{Tengo algunas preguntas, si no te molesta...}{}{5}{lf2 1, lf1 0}{88}{}
+{5}{Nada en particular.}{}{5}{}{}{fl 10}
+{6}{Uh... ¡Tener preguntas!}{}{-4}{lf5 0}{93}{}
+{7}{Uh... ¡Tener preguntas!}{}{-4}{lf5 1}{106}{}
+{8}{E:}{}{-4}{}{}{fl 10}
+{10}{Ya, eso me parecía, chico. Tú vete por donde has venido, y así no te pasará nada...}{Claro, jovencita... Eso es lo que te conviene. [Te da una palmadita en el trasero.]}{}{}{}{}
+{12}{[Te mira y sonríe burlonamente] De hecho, SÍ me molesta, muchacho. ¿Tienes tú idea de a quién estás fastidiando? Con lo debilucho y escuálido que tú eres... Me parece raro que todavía nadie te haya dejado en un charco de sangre... [Suelta una risilla mirando a sus amigos.]}{[Te mira y sonríe burlonamente] De hecho, SÍ me molesta, chavala. ¿Tienes tú idea de a quién estás fastidiando? Con lo debilucha y escuálida que tú eres... Me parece raro que todavía nadie te haya dejado en un charco de sangre... [Suelta una risilla mirando a sus amigos.]}{}{}{}{}
+{13}{Sí, sé que soy débil. Por favor... Sólo voy a molestarte un momento...}{}{5}{}{22}{}
+{14}{Ya veo... Quizás te gustaría intentarlo A TI, bocazas.}{}{5}{}{26}{}
+{17}{[Te mira de arriba a abajo, examinándote.] Mhhh. No te conozco, amigo.  No lo digo por nada, pero uno no va dando vueltas por el Hervidero haciendo preguntas a gente que no conoce. [Mira a su bebida.]  Ni siquiera con la pinta de duro que tienes.  No es saludable, por muchas cosas...}{[Te mira de arriba a abajo, examinándote.] Mhhh. No te conozco, amiga.  No lo digo por nada, pero una mujer no va dando vueltas por el Hervidero haciendo preguntas a gente que no conoce. [Mira a su bebida.]  Ni siquiera con la pinta de dura que tienes.  No es saludable, por muchas cosas...}{}{}{}{lf1 1}
+{18}{No estoy aquí para armar líos, sólo acabo de llegar...}{}{5}{}{31}{re +5}
+{19}{Yo hago preguntas a quien me da la gana, puerco...}{}{5}{}{35}{re -5}
+{20}{Quizás vuelva más tarde. Buenos días, señor...}{}{5}{}{0}{}
+{22}{¡Ja Ja Ja! ¿Habéis oído eso, chicos? Este pobre SABE que es débil. [Se pone enfrente de ti.] ¿Sabes lo que les pasa en el Hervidero a los chicos como tú? Mejor que no te lo cuente... Lárgate cagando leches de aquí ahora mismo, antes de que alguien se encargue de ti...}{¡Ja Ja Ja! ¿Habéis oído eso, chicos? Esta pobre SABE que es débil. [Se pone enfrente de ti.] ¿Sabes lo que les pasa en el Hervidero a las mujeres como tú? Mejor que no te lo cuente... Lárgate cagando leches de aquí ahora mismo, antes de que alguien se encargue de ti......}{}{}{}{}
+{23}{Sí, señor. Lo siento mucho, señor...}{}{5}{}{0}{}
+{24}{No creo que tengas pelotas para enfrentarte a mí, estúpido...}{}{5}{}{26}{}
+{26}{[El hombre echa chispas por los ojos, pero luego casi sonríe.] Hmmm. A lo mejor tienes algo de valor y todo, muchacho. El Hervidero te enseñará enseguida hasta que punto. Te daré un consejo gratis... no digas lo que no quieres decir, y no te eches para atrás ante nadie. A menos, por supuesto, que te encuentres con Pollock...}{[El hombre echa chispas por los ojos, pero luego casi sonríe. Hmmm. A lo mejor tienes algo de valor y todo, muchacha. El Hervidero te enseñará enseguida hasta que punto. Te daré un consejo gratis... no digas lo que no quieres decir, y no te eches para atrás ante nadie. A menos, por supuesto, que te encuentres con Pollock...}{}{}{}{lf1 1}
+{27}{Gracias por el consejo. ¿Podría hacerte algunas preguntas?}{}{5}{}{42}{}
+{28}{Nadie hace caso del consejo de un muerto...}{}{5}{}{}{co, fl 40}
+{29}{Que tengas un buen día, señor...}{}{5}{}{0}{}
+{31}{[Parece que aprueba tu reacción.] ¿Con que nuevo en el Hervidero, eh? Bueno, no es un lugar agradable para nadie, y menos aún para desconocidos. Te recomiendo que te andes con cuidado, desconocido. Es un consejo gratis...}{[Parece que aprueba tu reacción.] ¿Con que nueva en el Hervidero, eh? Bueno, no es un lugar agradable para nadie, y menos para desconocidas. Te recomiendo que te andes con cuidado, desconocida. Es un consejo gratis...}{}{}{}{}
+{32}{Gracias por el consejo. ¿Podría hacerte algunas preguntas?}{}{5}{}{42}{}
+{33}{E:}{}{5}{}{0}{}
+{35}{[El hombre parece asustado, pero se enfrenta a ti. Sus amigos dejan de beber.] ¿Crees que le puedes hablar así a un miembro de la Banda de Pollock y salirte con la tuya, muchacho? No me importa lo duro que parezcas... ¡Te meteré el asta de una bandera en tu puto culo como digas otra parida como ésa!}{[El hombre parece asustado, pero se enfrenta a ti. Sus amigos dejan de beber.] ¿Crees que le puedes hablar así a un miembro de la Banda de Pollock y salirte con la tuya, chavala? No me importa lo dura que parezcas... ¡Te meteré el asta de una bandera en tu puto culo como digas otra parida como ésa!}{}{}{}{lf3 1}
+{36}{Tengo la lengua un poco larga. No quería ofender...}{}{5}{}{31}{re +5}
+{37}{¿Todos los miembros de esta 'banda de Pollock' son tan patéticos como vosotros, mendrugos?}{}{5}{}{}{co, fl 40}
+{38}{Quizás sería mejor volver más tarde...}{}{5}{}{0}{lf2 1}
+{40}{Error, chico. Grave error...}{Error, muchacha. Grave error...}{}{}{}{}
+{42}{No veo por qué no. Pero que sea rápido...}{No veo por qué no. Pero que sea rápido...}{}{}{}{}
+{43}{¿Qué me dices de esta cantina?}{}{5}{lf4 0}{50}{lf4 1}
+{44}{¿Qué es "el Hervidero"? }{}{5}{}{69}{}
+{45}{¿Qué es el Clan Maug?}{}{5}{lf4 1}{56}{}
+{46}{¿Quién es Pollock?}{}{5}{lf3 1}{-5}{}
+{47}{¿Cómo se consigue trabajo por aquí?}{}{5}{gf2172 0}{76}{}
+{48}{E:}{}{5}{}{0}{}
+{50}{La cantina esta se llama Caleb Malloy. Es el mejor lugar del Hervidero para tomarse un trago y enterarse de las novedades. Hay un montón de gente del Clan Maug aquí también, pero Malloy es terreno neutral... Pollock nos dijo que no peleemos aquí, así que no nos metemos en líos...}{La cantina esta se llama Caleb Malloy. Es el mejor lugar del Hervidero para tomarse un trago y enterarse de las novedades. Hay un montón de gente del Clan Maug aquí también, pero Malloy es terreno neutral... Pollock nos dijo que no peleemos aquí, así que no nos metemos en líos...}{}{}{}{lf3 1}
+{51}{¿Quiénes son el Clan Maug?}{}{5}{}{56}{}
+{52}{¿Quién es Pollock?}{}{5}{}{-5}{}
+{53}{Tengo algunas preguntas más...}{}{5}{}{42}{}
+{54}{E:}{}{5}{}{0}{}
+{56}{¿El Clan Maug?  Un puñado de cagones que viven en el Hervidero Norte. La mayoría son orcos y semiorcos. Su jefe es un tal Darian Maug, y vive en el Bentley... Ese edificio elegante que hay al norte de aquí. Un puto príncipe que se esconde en su bonita casa. [Escupe al suelo.] Me gustaría ponerle las manos encima...}{¿El Clan Maug?  Un puñado de cagones que viven en el Hervidero Norte. La mayoría son orcos y semiorcos. Su jefe es un tal Darian Maug, y vive en el Bentley... Ese edificio elegante que hay al norte de aquí. Un puto príncipe que se esconde en su bonita casa. [Escupe al suelo.] Me gustaría ponerle las manos encima...}{}{}{}{}
+{57}{¿Quién es Pollock?}{}{5}{}{-5}{}
+{58}{Tengo algunas preguntas más...}{}{5}{}{42}{}
+{60}{¡Más preguntas!}{}{-4}{}{106}{}
+{61}{E:}{}{1}{}{0}{}
+{63}{¿Pollock? Es nuestro jefe... [Señala a sus amigos.] Todos nosotros somos de la Banda de Pollock. ¡Menuda pesadilla somos! ¿No, chicos?  [Todos ellos lanzan un escandaloso aullido, haciendo un brindis sobre la mesa y derramando la mayoría de sus bebidas.] Pollock es un medio-ogro, vive en el Hervidero Sur. Aquí en el Hervidero hay dos jefes, pero Pollock es al único que hay que temer...}{¿Pollock? Es nuestro jefe... [Señala a sus amigos.] Todos nosotros somos de la Banda de Pollock. ¡Menuda pesadilla somos! ¿No, chicos?  [Todos ellos lanzan un escandaloso aullido, haciendo un brindis sobre la mesa y derramando la mayoría de sus bebidas.] Pollock es un medio-ogro, vive en el Hervidero Sur. Aquí en el Hervidero hay dos jefes, pero Pollock es al único que hay que temer...}{}{}{}{}
+{64}{Entiendo. Tengo algunas preguntas más...}{}{5}{}{42}{}
+{66}{¡Más preguntas!}{}{-4}{}{106}{}
+{67}{E:}{}{1}{}{0}{}
+{69}{¿El Hervidero? ¡El sitio donde estás, chico! Todo lo que queda al oeste del Puente de Garrillon. No es que sea gran cosa, pero es nuestro reino... ¿No, chicos? ¡Por la Banda de Pollock! [Todos ellos rugen lanzando exclamaciones o gritos diversos y alzando sus vasos en alto. Un buen montón de cerveza termina en el suelo.]}{¿El Hervidero? ¡El sitio donde estás, chica! Todo lo que queda al oeste del Puente de Garrillon. No es que sea gran cosa, pero es nuestro reino... ¿No, chicos? ¡Por la Banda de Pollock! [Todos ellos rugen lanzando exclamaciones o gritos diversos y alzando sus vasos en alto. Un buen montón de cerveza termina en el suelo.]}{}{}{}{}
+{70}{Entiendo. ¿Algo más que deba saber sobre el Hervidero?}{}{5}{}{72}{}
+{72}{Si tienes preguntas sobre el Hervidero, deberías ir a hablar con Caleb Malloy, el cantinero. Lleva aquí más tiempo que nadie, la prueba son sus cicatrices... }{Si tienes preguntas sobre el Hervidero, deberías ir a hablar con Caleb Malloy, el cantinero. Lleva aquí más tiempo que nadie, la prueba son sus cicatrices... }{}{}{}{}
+{73}{Puede que lo haga. Tengo unas preguntas más...}{}{5}{}{42}{}
+{74}{E:}{}{5}{}{0}{}
+{76}{Bueno... uno tiene que andarse con ojo sobre para quién trabaja aquí, en el Hervidero, chico. Por ejemplo, supongamos que aceptas un trabajo para el Clan Maug. Bueno, pues a mí y a mis chicos, siendo parte de la Banda de Pollock, no nos haría mucha gracia. ¿Entiendes lo que digo, chico? [Da unos golpecitos a una gruesa cachiporra que lleva atada al cinturón.] Sí, uno tiene que andarse con MUCHO ojo...}{Bueno... una mujer como tú tiene que andarse con ojo sobre para quién trabaja aquí, en el Hervidero. Por ejemplo, supongamos que aceptas un trabajo para el Clan Maug. Bueno, pues a mí y a mis chicos, siendo parte de la Banda de Pollock, no nos haría mucha gracia. ¿Entiendes lo que digo, muchacha? [Da unos golpecitos a una gruesa cachiporra que lleva atada al cinturón.] Sí, tienes que andarte con MUCHO ojo...}{}{}{}{}
+{77}{¿Y si quisiera unirme a la Banda de Pollock...?}{}{5}{}{82}{}
+{79}{Uh... ¿Y si yo querer ser de Banda Pollos...?}{}{-4}{}{82}{}
+{80}{E:}{}{1}{}{0}{}
+{82}{Puede que seas más listo de lo que pareces, chico. Si quieres trabajar para Pollock, te recomiendo que vayas a hablar con Miranda Lágrimas... Es esa chica con pinta de dura que está ahí de pie, cerca de la barra. Tú sólo dile que te mandamos nosotros, y ella decidirá si merece la pena perder el tiempo contigo o no...}{Puede que seas más lista de lo que pareces. Si quieres trabajar para Pollock, te recomiendo que vayas a hablar con Miranda Lágrimas... Es esa chica con pinta de dura que está ahí de pie, cerca de la barra. Tú sólo dile que te mandamos nosotros, y ella decidirá si merece la pena perder el tiempo contigo o no...}{}{}{}{gf2172 1}
+{83}{Entiendo. Tengo algunas preguntas más... }{}{5}{}{42}{}
+{85}{¡Vale! Más preguntas...}{}{-4}{}{106}{}
+{86}{E:}{}{1}{}{0}{}
+{88}{¿No eres tú el tipo que estaba soltando paridas hace un rato? ¿Crees que nos íbamos a olvidar de ti, muchacho? Lárgate de aquí, y rápido... }{¿No eres tú la chica que estaba soltando paridas hace un rato? ¿Crees que nos íbamos a olvidar de ti, muchacha? Lárgate de aquí, y rápido... }{}{}{}{}
+{89}{Tengo la lengua un poco larga. No quería ofender...}{}{5}{}{31}{lf2 0, lf1 1, re +5}
+{90}{En realidad, he vuelto para acabar contigo, cobarde...}{}{5}{}{}{co, fl 40}
+{91}{E:}{}{5}{}{0}{}
+{93}{[El hombre te mira, incrédulamente.] ¡Mirad a éste de aquí, chicos! ¡Nos hemos topado con uno listo de verdad! ¡A éste le faltan tres dedos de frente lo menos!  ¡JA JA JA! ¡Nunca pensé que vería a un idiota paseándose por el Hervidero!}{[El hombre te mira, incrédulamente.] ¡Mirad a ésta de aquí, chicos! ¡Nos hemos topado con una lista de verdad! ¡A ésta le faltan dedos de frente lo menos!  ¡JA JA JA! ¡Nunca pensé que vería a una idiota paseándose por el Hervidero!}{}{}{}{}
+{94}{Uh.. ¡¡¡JAJAJAJA!!! ¡Tú gracioso! ¡Hombre gracioso!}{}{-4}{}{100}{}
+{95}{Yo no gustar palabras feas. Yo matar tú y amigos de tú...}{}{-4}{}{}{co, fl 98}
+{96}{E:}{}{-4}{}{0}{}
+{98}{Ésa no es una buena idea aquí en el Hervidero, muchacho, tanto si tienes una pizca de cerebro como si no...}{Ésa no es una buena idea aquí en el Hervidero, muchacha, tanto si tienes una pizca de cerebro como si no...}{}{}{}{}
+{100}{[Se retuerce de risa.] ¡El chico ni se da cuenta que ÉL es el chiste! Hace años que no me reía así... [Suelta su cerveza con las lágrimas corriéndole por la cara.] Me has alegrado el día, chico. ¡No todos los días se encuentra uno a alguien con la sesera vacía!}{[Se retuerce de risa.] ¡La chavala ni se da cuenta que ELLA es el chiste! Hace años que no me reía así... [Suelta su cerveza con las lágrimas corriéndole por la cara.] Me has alegrado el día, chica. ¡No todos los días se encuentra uno a alguien con la sesera vacía!}{}{}{}{}
+{101}{Entonces... ¿tú ayudar?}{}{-4}{}{103}{lf5 1}
+{103}{[Se seca los ojos, tomando un trago de cerveza a continuación.] Claro, chico. Un tipo como tú necesita toda la ayuda que pueda. ¿Qué quieres?}{[Se seca los ojos, tomando un trago de cerveza a continuación.] Claro, muchacha. Una chica como tú necesita toda la ayuda que pueda. ¿Qué quieres?}{}{}{}{}
+{104}{¡Yo tener preguntas!}{}{-4}{}{106}{}
+{106}{¿Qué quieres saber?}{¿Qué quieres saber?}{}{}{}{}
+{107}{Uh... ¿Qué ser "Hervivero"?}{}{-4}{}{113}{}
+{108}{¿Quién ser Pollock?}{}{-4}{lf6 1}{63}{}
+{109}{¿Qué ser Clan Maug?}{}{-4}{lf6 1}{56}{}
+{110}{¿Cómo yo tener trabajo, aquí?}{}{-4}{lf6 1, gf2172 0}{76}{}
+{111}{E:}{}{-4}{}{0}{}
+{113}{¿El Hervidero? ¡El sitio donde estás, chico! Todo lo que queda al oeste del Puente de Garrillon. Y no es el lugar más adecuado para que andes deambulando... sobre todo con el Clan Maug y La Banda de Pollock rondando por las calles. Un tipo como tú va a acabar mal parado. Si tienes más preguntas sobre el Hervidero, vete a hablar con Caleb Malloy, el cantinero...}{¿El Hervidero? ¡El sitio donde estás, chavala! Todo lo que queda al oeste del Puente de Garrillon. Y no es el lugar más adecuado para que andes deambulando... sobre todo con el Clan Maug y La Banda de Pollock rondando por las calles. Una chavala como tú va a acabar mal parada. Si tienes más preguntas sobre el Hervidero, vete a hablar con Caleb Malloy, el cantinero...}{}{}{}{lf6 1}
+{114}{Más preguntas...}{}{-4}{}{106}{}
+{115}{E:}{}{-4}{}{}{}
+{150}{¡Brindaré por eso!}{¡Brindaré por eso!}{}{}{}{}
+{151}{¡Ésta es por nadar con mujeres en cueros!}{¡Ésta es por nadar con mujeres en cueros!}{}{}{}{}
+{152}{¡¡¡Arrrggghhhh!!!}{¡¡¡Arrrggghhhh!!!}{}{}{}{}
+{153}{¡De puñetera madre, amigo!}{¡De puñetera madre, amiga!}{}{}{}{}
+{154}{¡Ya estás hablando mi idioma!}{¡Ya estás hablando mi idioma!}{}{}{}{}
+{155}{¡Buuurrrppp!}{¡Buuurrrppp!}{}{}{}{}
+{156}{¡Ésta es por el viejo Ben el Bizco!}{¡Este es por el viejo Ben el Bizco!}{}{}{}{}
+{157}{¡Arriba, abajo, al centro y pa'dentro!}{¡Arriba, abajo, al centro y pa'dentro!}{}{}{}{}
+{158}{¡Serán meados de cerdo, pero emborrachan igual!}{¡Serán meados de cerdo, pero emborrachan igual!}{}{}{}{}
+{159}{¡De un trago, muchachos!}{¡De un trago, muchachos!}{}{}{}{}
+{160}{¡Siempre dice eso, el cabronazo!}{¡Siempre dice eso, el cabronazo!}{}{}{}{}
+

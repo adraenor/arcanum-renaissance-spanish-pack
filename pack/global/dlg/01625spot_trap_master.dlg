@@ -1,0 +1,172 @@
+{1}{G:}{}{}{}{}{}
+{2}{¿Podría rogaros que os presentéis, buen señor?}{}{5}{lf1 0, re 41}{43}{}
+{3}{¡Saludos, Sr. Fitzgerald!  ¿Podríais concederme un momento?}{}{5}{lf1 1, re 41}{85}{}
+{4}{¡Señor! ¡Eso era completamente innecesario!}{}{5}{lf1 0, re -40}{17}{}
+{5}{Os ruego me disculpéis por haberos ofendido, Sr. Fitzgerald.}{}{5}{lf1 1, re -40}{39}{}
+{6}{Intentaré conseguir el báculo de K'an T'au para vos.}{}{5}{qu1101 1, ni 2020}{115}{qu1101 2}
+{7}{Aún no he sido capaz de penetrar las defensas de S'nel N'fa.}{}{5}{qu1101 2, ni 2020}{90}{re +5}
+{8}{Tengo en mi posesión el poderoso báculo de K'an T'au.}{}{5}{qa1101 1, qb1101 3,  in 2020}{120}{}
+{9}{¿Quién ser tú?}{}{-4}{lf1 0, re 41}{43}{}
+{10}{¿Qué? ¡Eso no agradable!}{}{-4}{lf1 0, re -40}{17}{}
+{11}{Uh... Hola, Señor Fisgueras. ¿Yo poder preguntar algo?}{}{-4}{lf1 1, re 41}{85}{}
+{12}{Yo sentir si yo hacer algo mal, Señor Fisgueras.}{}{-4}{lf1 1, re -40}{39}{}
+{13}{Yo intentar traer báculo.}{}{-4}{qu1101 1, ni 2020}{115}{qu1101 2}
+{14}{Yo no tener báculo todavía...}{}{-4}{qu1101 2, ni 2020}{90}{re +5}
+{15}{¡Yo tener báculo!}{}{-4}{qa1101 1, qb1101 3,  in 2020}{120}{}
+{16}{E:}{}{1}{}{0}{}
+{17}{Sólo una liebre estúpida llama a gritos al halcón para saludarle.}{Sólo una liebre estúpida llama a gritos al halcón para saludarle.}{}{}{}{}
+{18}{Por favor, noble caballero, sólo quería haceros unas preguntas.}{}{5}{lf1 0}{39}{re +5}
+{19}{Interesante metáfora. Veo que sois todo un intelectual.}{}{5}{lf1 0}{39}{re+15}
+{20}{Sólo tengo un par de preguntas, Sr. Fitzgerald. Por favor, permitidme que proceda.}{}{5}{lf1 1}{85}{}
+{21}{Me temo que esta "liebre" está harta de vuestra bravuconería.}{}{5}{}{28}{re -5}
+{22}{¿Uh, libre? ¿Yo ser libre?}{}{-4}{}{28}{re -5}
+{23}{¡Yo no ser pájaro, atontado!}{}{-4}{}{28}{re -10}
+{24}{Pofavor, señor...  Yo sólo querer preguntar cosa...}{}{-4}{lf1 0}{39}{re +5}
+{25}{¡Oooh! Tú ser listo, ¿eh?}{}{-4}{lf1 0}{39}{re+15}
+{26}{Pofavor, Señor Fisgueras. Yo sólo querer preguntar algo más...}{}{-4}{lf1 1}{85}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Veo que los de vuestra clase carecen de intelecto para comprender sutilezas.}{Veo que las de vuestra clase carecen de intelecto para comprender sutilezas.}{}{}{}{}
+{29}{No pretendía ofender. Mis disculpas.}{}{5}{lf1 0}{39}{re +5}
+{30}{No... Tú carecerás de cerebro enseguida. ¡Defiéndete!}{}{5}{}{}{co, fl 38}
+{31}{Uh... Yo sentir. Yo no querer hacer enfadar.}{}{-4}{lf1 0}{39}{re +5}
+{32}{Uh, ¿cuálo?}{}{-4}{}{35}{re -5}
+{33}{¡Yo hacer daño a gnomo malo!}{}{-4}{}{}{co, fl 38}
+{34}{E:}{}{1}{}{0}{}
+{35}{O incluso una conversación civilizada... ¡Desaparece de mi vista, bobalicón!}{O incluso una conversación civilizada... ¡Desaparece de mi vista, bobalicona!}{}{}{}{}
+{36}{¡Antipático...! ¡Tú morir ahora!}{}{-4}{}{}{co, fl 38}
+{37}{E:}{}{1}{}{0}{}
+{38}{Ahhh... La muerte llega diligente a aquellos con una existencia poco meritoria.}{Ahhh... La muerte llega diligente a aquellas con una existencia poco meritoria.}{}{}{}{}
+{39}{Tal vez mi primera impresión sobre vos fuera desacertada. Esperaré un momento antes de pronunciar mi opinión final. Por favor, decid qué deseáis.}{Tal vez mi primera impresión sobre vos fuera desacertada. Esperaré un momento antes de pronunciar mi opinión final. Por favor, decid qué deseáis.}{}{}{}{}
+{40}{Gracias. ¿Puedo saber vuestro nombre?}{}{5}{lf1 0}{43}{re +5}
+{41}{Graszcias. ¿Cuálo ser tu nombre, señor?}{}{-4}{lf1 0}{43}{re +5}
+{42}{E:}{}{1}{}{0}{}
+{43}{Ahhh...  Debéis ser realmente un recién llegado a Tarant, si no sabéis quién soy. Permitid que me presente. Soy Frederick T. Fitzgerald. ¿Habéis oído hablar de mí, tal vez?  En determinados círculos, soy una leyenda.}{Ahhh...  Debéis ser realmente una recién llegada a Tarant, si no sabéis quién soy. Permitid que me presente. Soy Frederick T. Fitzgerald. ¿Habéis oído hablar de mí, tal vez?  En determinados círculos, soy una leyenda.}{}{}{}{lf1 1}
+{44}{Ah, sí. Vuestra destreza como ladrón en Tarant es mítica.}{}{5}{sk7 18, tr7 2, tr7 -2}{50}{re +10}
+{45}{Creo recordar algo acerca de un tal F. Fitzgerald... ¿Un ladrón, quizás?}{}{5}{tr7 1, tr7 -1}{50}{re +5}
+{46}{Errr... Lo siento, pero no. ¿A qué os dedicáis?}{}{5}{sk7 -4, tr7 -1}{68}{}
+{47}{¡Oh! ¡Tú ser famoso ladrón! ¡Tú tipo listo!}{}{-4}{sk7 18, tr7 2, tr7 -2}{50}{re +10}
+{48}{Uh... ¿Igual un caco, yo creer?}{}{-4}{tr7 1, tr7 -1}{50}{re +5}
+{49}{Uh... no. Yo sentir. ¿Qué hacer tú?}{}{-4}{sk7 -4, tr7 -1}{68}{}
+{50}{Al menos parece que me estáis asociando con la gente correcta. Estáis en lo cierto. Soy el más famoso ladrón de Tarant.}{Al menos parece que me estáis asociando con la gente correcta. Estáis en lo cierto. Soy el más famoso ladrón de Tarant.}{}{}{}{}
+{51}{Es un honor conoceros, señor. La vuestra debe ser una vida envidiable.}{}{5}{}{59}{re +5}
+{52}{Impresionante. Debe ser una profesión muy emocionante.}{}{5}{}{59}{}
+{53}{Según he oído también tenéis la Maestría en Detectar Trampas...}{}{5}{}{64}{re +5}
+{54}{¡Tus días de ladrón se han acabado, Fitzgerald!}{}{5}{}{}{co, fl 38}
+{55}{¡Guau! ¡Ser honor conocer tú, Señor Fisgueras!}{}{-4}{}{59}{}
+{56}{Yo oír tú Mastría en Ver Trampaz...}{}{-4}{}{64}{re +5}
+{57}{¡Tú no ser más un caco, Fisgueras!}{}{-4}{}{}{co, fl 38}
+{58}{E:}{}{1}{}{0}{}
+{59}{Disfruto de mi notoriedad siendo el infame Ladrón de Casas de Tarant. Examinar los periódicos locales y constatar que tus esfuerzos de la noche anterior han sido lo bastante significativos como para ser mencionados, proporciona mucha satisfacción. Sí, es bastante agradable ser el Maestro en lo que uno hace.}{Disfruto de mi notoriedad siendo el infame Ladrón de Casas de Tarant. Examinar los periódicos locales y constatar que tus esfuerzos de la noche anterior han sido lo bastante significativos como para ser mencionados, proporciona mucha satisfacción. Sí, es bastante agradable ser el Maestro en lo que uno hace.}{}{}{}{}
+{60}{¿Es cierto que vos sois también el Maestro en Detectar Trampas?}{}{5}{}{64}{}
+{61}{¿Tú ser también Maestro en Ver Trampaz?}{}{-4}{}{64}{}
+{62}{K:}{}{1}{}{85}{}
+{63}{E:}{}{1}{}{0}{}
+{64}{Ah, sí... Como complemento a mi habilidad con las cerraduras, soy el Maestro en Detectar Trampas, lo cual representa una importancia significativa en mi negocio. Nunca se es demasiado cuidadoso cuando uno se aventura a salir para arrebatarle sus preciadas posesiones a otro.}{Ah, sí... Como complemento a mi habilidad con las cerraduras, soy el Maestro en Detectar Trampas, lo cual representa una importancia significativa en mi negocio. Nunca se es demasiado cuidadoso cuando uno se aventura a salir para arrebatarle sus preciadas posesiones a otro.}{}{}{}{}
+{65}{A mí también me gustaría llegar a alcanzar la Maestría en Detectar Trampas.}{}{5}{}{70}{re -5}
+{66}{¿Tú enseñar yo para tener Maestría también?}{}{-4}{}{70}{re -5}
+{67}{E:}{}{1}{}{0}{}
+{68}{Digamos simplemente que aquí, en Tarant, soy un honrado y respetado ciudadano. Ahora, si me disculpáis, tengo asuntos importantes que atender. Ha sido un placer.}{Digamos simplemente que aquí, en Tarant, soy un honrado y respetado ciudadano. Ahora, si me disculpáis, tengo asuntos importantes que atender. Ha sido un placer.}{}{}{}{}
+{69}{E:}{}{1}{}{0}{}
+{70}{Me temo que posiblemente carezcáis tanto de la integridad como de las cualificaciones requeridas para alcanzar la Maestría en Detetar Trampas.}{Me temo que posiblemente carezcáis tanto de la integridad como de las cualificaciones requeridas para alcanzar la Maestría en Detectar de trampas.}{}{}{}{}
+{71}{He completado mi entrenamiento Hábil y deseo más conocimientos.}{}{5}{sk7 18, tr7 2, tr7 -2}{80}{}
+{72}{Sé que sólo estoy empezando, pero tengo una gran ambición.}{}{5}{tr7 1, tr7 -1}{143}{}
+{73}{¡Poseo el nivel Hábil! ¡Cómo os atrevéis a juzgarme así!}{}{5}{sk7 18, tr7 2, tr7 -2}{80}{re -5}
+{74}{¡He completado mi entrenamiento Hábil!}{}{5}{sk7 -17, tr7 2, tr7 -2}{147}{}
+{75}{Yo ser Jálbil y yo querer saber más.}{}{-4}{sk7 18, tr7 2, tr7 -2}{80}{}
+{76}{Yo saber que ser principiante. Pero yo querer saber más.}{}{-4}{tr7 1, tr7 -1}{143}{}
+{77}{¡Yo ser Jábil! ¡Tú enseñar más!}{}{-4}{sk7 18, tr7 2, tr7 -2}{80}{re -5}
+{78}{¡Yo ser Jábil! ¡Tú enseñar más!}{}{-4}{sk7 -17, tr7 2, tr7 -2}{147}{}
+{79}{E:}{}{1}{}{0}{}
+{80}{He de admitir que poseéis la mínima competencia requerida para alcanzar la Maestría. Sin embargo, aún albergo dudas sobre vuestros verdaderos méritos. Para demostrar vuestro valor y habilidades, debéis completar una prueba antes de comenzar a entrenar.}{He de admitir que poseéis la mínima competencia requerida para alcanzar la Maestría. Sin embargo, aún albergo dudas sobre vuestros verdaderos méritos. Para demostrar vuestro valor y habilidades, debéis completar una prueba antes de comenzar a entrenar.}{}{}{}{}
+{81}{Cuando queráis. ¿Cuáles son los detalles?}{}{5}{}{97}{}
+{82}{¿Una prueba? ¿Qué tipo de prueba?}{}{5}{}{97}{}
+{83}{Qué ser.}{}{-4}{}{97}{}
+{84}{E:}{}{1}{}{0}{}
+{85}{¿Qué es lo que queréis ahora?}{¿Qué es lo que queréis ahora?}{}{}{}{}
+{86}{C:}{}{5}{}{85}{}
+{87}{A mí también me gustaría alcanzar la Maestría en Detectar Trampas.}{}{5}{tr7 1, tr 7 -2, qb 1101 1}{70}{}
+{88}{Yo querer tener Mastría en Ver Trampaz.}{}{-4}{tr7 1, tr 7 -2, qb 1101 1}{70}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{Como es obvio, os había juzgado correctamente. No estáis preparado para alcanzar la Maestría. No me molestéis de nuevo a menos que cumpláis con éxito la tarea que os he encomendado.}{Como es obvio, os había juzgado correctamente. No estáis preparada para alcanzar la Maestría. No me molestéis de nuevo a menos que cumpláis con éxito la tarea que os he encomendado.}{}{}{}{}
+{91}{Vuestro juicio es incorrecto. ¡Regresaré con el báculo!}{}{5}{}{0}{re +5}
+{92}{¡Te demostraré lo bien que puedo cumplir ciertas tareas!}{}{5}{}{}{co, fl 100}
+{93}{¡Tú estar equivocado! ¡Yo IR Y TRAER báculo! ¡Tú ver!}{}{-4}{}{0}{re +5}
+{94}{Igual mejor tú estar muerto...}{}{-4}{}{}{co, fl 100}
+{95}{K:}{}{1}{}{85}{}
+{96}{E:}{}{1}{}{0}{}
+{97}{Hace varias generaciones hubo un gran mago elfo llamado K'an T'au. Él forjó un báculo de gran poder. Cuentan las historias que quien poseyese el báculo podría ver todas las cosas ocultas. Además, se rumorea que el báculo es capaz de transportar instantáneamente a su portador de un lugar a otro. Muchos fueron los enemigos que intentaron conseguir el báculo, pero todos fracasaron.}{Hace varias generaciones hubo un gran mago elfo llamado K'an T'au. Él forjó un báculo de gran poder. Cuentan las historias que quien poseyese el báculo podría ver todas las cosas ocultas. Además, se rumorea que el báculo es capaz de transportar instantáneamente a su portador de un lugar a otro. Muchos fueron los enemigos que intentaron conseguir el báculo, pero todos fracasaron.}{}{}{}{}
+{98}{Continuad, por favor.}{}{5}{}{101}{}
+{99}{A-já...}{}{-4}{}{101}{}
+{100}{Si es la muerte lo que deseáis, que así sea.... Estúpido.}{Si es la muerte lo que deseáis, que así sea.... Estúpida.}{}{}{}{}
+{101}{A medida que pasaban los años, la mente de K'an T'au comenzó a fallar. Se recluyó en su gran castillo, S'nel N'fa. Al deteriorarse su salud, el gran mago colocó capa tras capa de trampas dentro y alrededor de sus dominios, para proteger su creación. Se rumorea que sólo hay una forma segura de atravesar el castillo, y que sólo K'an T'au sabía cuál era esa traicionera ruta.}{A medida que pasaban los años, la mente de K'an T'au comenzó a fallar. Se recluyó en su gran castillo, S'nel N'fa. Al deteriorarse su salud, el gran mago colocó capa tras capa de trampas dentro y alrededor de sus dominios, para proteger su creación. Se rumorea que sólo hay una forma segura de atravesar el castillo, y que sólo K'an T'au sabía cuál era esa traicionera ruta.}{}{}{}{}
+{102}{Sí, comprendo que el báculo os interese.}{}{5}{}{106}{re +5}
+{103}{¿Y aún permanece oculto hoy en día? ¡Deben ser trampas mortíferas!}{}{5}{}{106}{}
+{104}{¡Guau! ¡Trampas deber ser muy malas!}{}{-4}{}{106}{}
+{105}{E:}{}{1}{}{0}{re -5}
+{106}{[Te mira levantando una ceja.] Creo que el báculo de K'an T'au podría ser un complemento admirable a mis habilidades. Presentaos con el báculo, y os garantizo el nivel de Maestría que deseáis.}{[Te mira levantando una ceja.] Creo que el báculo de K'an T'au podría ser un complemento admirable a mis habilidades. Presentaos con el báculo, y os garantizo el nivel de Maestría que deseáis.}{}{}{}{qu1101 1}
+{107}{Acepto vuestro reto. Volveré pronto con el báculo.}{}{5}{ni 2020}{115}{qu1101 2}
+{108}{Parece que deseáis que muera. Pero os demostraré que os equivocáis.}{}{5}{ni 2020}{115}{qu1101 2}
+{109}{Vuestra tarea parece casi imposible. Me lo pensaré...}{}{5}{}{0}{}
+{110}{Esto va a ser fácil. Ya tengo en mi posesión el báculo.}{}{5}{in 2020}{151}{qu1101 4}
+{111}{Ser difícil, pero yo traer báscula.}{}{-4}{ni 2020}{115}{qu1101 2}
+{112}{Hmm... Eso sonar difícil. Yo pensar primero.}{}{-4}{}{0}{}
+{113}{Yo ya tener báscula. Mirar. [Le enseñas el báculo.]}{}{-4}{in 2020}{151}{qu1101 4}
+{114}{E:}{}{1}{}{0}{}
+{115}{Como queráis. Permitidme que comparta con vos la situación del castillo S'nel N'fa. Quizás nos veamos de nuevo...}{Como queráis. Permitidme que comparta con vos la situación del castillo S'nel N'fa. Quizás nos veamos de nuevo...}{}{}{}{mm 40}
+{116}{¡Podéis estar seguro de ello!}{}{5}{}{0}{}
+{117}{Oh, no os preocupéis...  Regresaré para obtener mi entrenamiento.}{}{5}{}{0}{}
+{118}{¡Yo volver pronto!}{}{-4}{}{0}{}
+{119}{E:}{}{1}{}{0}{}
+{120}{¡... @pcname@!  ¡¿¡Habéis regresado de S'nel N'fa!?!  [Está visiblemente conmocionado] ¡Ejem...!  Errr, por favor, perdonad mis modales. No creí volver a veros...  errr... tan pronto. ¿Habéis traído el báculo de K'an T'au?}{¡... @pcname@!  ¡¿¡Habéis regresado de S'nel N'fa!?!  [Está visiblemente conmocionado] ¡Ejem...!  Errr, por favor, perdonad mis modales. No creí volver a veros...  errr... tan pronto. ¿Habéis traído el báculo de K'an T'au?}{}{}{}{qu1101 4}
+{121}{He superado el reto.  Ahora quiero ese entrenamiento hasta la Maestría.}{}{5}{}{127}{}
+{122}{¡Ja!  ¡Viejo idiota!  Dudabas de mí, ¿eh?  ¡He regresado!}{}{5}{}{127}{}
+{123}{¡He conseguido el báculo... y vengo a destruirte!}{}{5}{}{}{co, fl 100}
+{124}{¡Yo tener báculo!  ¡Ahora querer Maestría!}{}{-4}{}{127}{}
+{125}{¡Yo tener báculo!  ¡Ahora tú morir!}{}{-4}{}{}{co, fl 100}
+{126}{E:}{}{1}{}{0}{}
+{127}{Sí...  Sí...  ¡Vuestra valía ha quedado más que patente! Completaré vuestro entrenamiento hasta la Maestría de inmediato. Por favor, dejadme el báculo para que pueda examinarlo con más detalle.}{Sí...  Sí...  ¡Vuestra valía ha quedado más que patente! Completaré vuestro entrenamiento hasta la Maestría de inmediato. Por favor, dejadme el báculo para que pueda examinarlo con más detalle.}{}{}{}{}
+{128}{Aquí tenéis, "Maestro".}{}{5}{}{137}{in 2020}
+{129}{[Burlonamente.] ¿Me lo merezco por fin?  Daos prisa con mi entrenamiento, anciano.}{}{5}{}{137}{re -10, in 2020}
+{130}{Al demonio el entrenamiento... ¡Mi único deseo es que mueras!}{}{5}{}{}{co, fl 100}
+{131}{Primero me entrenaréis.  Después os daré el báculo.}{}{5}{ps 12}{166}{}
+{132}{Tomar... "Maestro".}{}{-4}{}{137}{in 2020}
+{133}{[Burlonamente.] ¿Yo merecer ahora?  ¡Tú entrenar yo ya, anciano!}{}{-4}{}{137}{re -10, in 2020}
+{134}{Entrenamiento ir al demonio...  ¡Yo sólo querer tú morir!}{}{-4}{}{}{co, fl 100}
+{135}{Tú entrenar yo primero... Luego yo dar báculo.}{}{-4}{ps 12}{166}{}
+{136}{E:}{}{1}{}{0}{}
+{137}{Una pieza exquisita. Será a buen seguro mi más preciada posesión. Hum, ahora... yo, uh,...  Ejem...  Por demostrar vuestra dedicación y cualificación en el oficio, por la presente doy por finalizado vuestro entrenamiento y os concedo el título de Maestría en Detectar Trampas.  ...Ya está, nuestro acuerdo ha terminado.}{Una pieza exquisita. Será a buen seguro mi más preciada posesión. Hum, ahora... yo, uh,...  Ejem...  Por demostrar vuestra dedicación y cualificación en el oficio, por la presente doy por finalizado vuestro entrenamiento y os concedo el título de Maestría en Detectar Trampas.  ...Ya está, nuestro acuerdo ha terminado.}{}{}{}{tr7 3, rq2167}
+{138}{Os lo agradezco, y ahora me despido de vos.}{}{5}{}{0}{}
+{139}{¡Bien!  ¡Ahora morirás por tu insolencia!}{}{5}{}{}{co, fl 100}
+{140}{Gra-cias. Yo marchar ahora. ¡Adiós!}{}{-4}{}{0}{}
+{141}{¡Bien!  ¡Ahora tú morir!  ¡Hombre grosero!}{}{-4}{}{}{co, fl 100}
+{142}{E:}{}{1}{}{0}{}
+{143}{¡Puaf!  ¡Qué insolencia!  ¡No puedo creer que haya malgastado mi aliento con vos!  ¡Fuera de mi vista, hasta que hayáis adquirido al menos el nivel Hábil en Detectar Trampas!}{¡Puaf!  ¡Qué insolencia!  ¡No puedo creer que haya malgastado mi aliento con vos!  ¡Fuera de mi vista, hasta que hayáis adquirido al menos el nivel Hábil en Detectar Trampas!}{}{}{}{}
+{144}{¡Puede que no sea Hábil en Detectar Trampas, pero apuesto a que puedo matarte!}{}{5}{}{}{co, fl 100}
+{145}{¡Igual yo no Jálbil, pero seguro que poder matar tú!}{}{-4}{}{}{co, fl 100}
+{146}{E:}{}{1}{}{0}{}
+{147}{¡Puaf!  ¡Qué insolencia!  ¡No puedo creer que haya malgastado mi aliento con vos!  ¡Fuera de mi vista, hasta que hayáis adquirido la habilidad necesaria para poder entrenar hasta la Maestría!}{¡Puaf!  ¡Qué insolencia!  ¡No puedo creer que haya malgastado mi aliento con vos!  ¡Fuera de mi vista, hasta que hayáis adquirido la habilidad necesaria para poder entrenar hasta la Maestría!}{}{}{}{}
+{148}{¡Cada vez que respiras estás malgastando aire!  Permíteme que lo arregle...}{}{5}{}{}{co, fl 100}
+{149}{¡Tú hablar y malgastar aire! Igual yo hacer que tú no hablar más...}{}{-4}{}{}{co, fl 100}
+{150}{E:}{}{1}{}{0}{}
+{151}{¡¿¡Tenéis el báculo de K'an T'au!?!  [Está visiblemente conmocionado.] Ejem... err... ¡No creí que fuera posible...! ¡A ver! Dejádmelo para que pueda examinarlo con más detalle. Os garantizo que tendréis el grado Maestría.}{¡¿¡Tenéis el báculo de K'an T'au!?!  [Está visiblemente conmocionado.] Ejem... err... ¡No creí que fuera posible...! ¡A ver! Dejádmelo para que pueda examinarlo con más detalle. Os garantizo que tendréis el grado de Maestría.}{}{}{}{}
+{152}{Tomad. Es un instrumento poderoso, desde luego.}{}{5}{}{159}{}
+{153}{Creo que no. Es evidente que no sois merecedor de su poder.}{}{5}{}{}{co, fl 100}
+{154}{Creo que primero debería recibir mi entrenamiento.  Después os lo daré.}{}{5}{ps 12}{166}{}
+{155}{Tomar. Tener fuerte magia...}{}{-4}{}{159}{}
+{156}{No...  Yo pensar tú no ser bastante bueno para ello.}{}{-4}{}{}{co, fl 100}
+{157}{Primero entrenar.  Luego yo dar báculo.}{}{-4}{ps 12}{166}{}
+{158}{E:}{}{1}{}{0}{}
+{159}{Una pieza exquisita. Será a buen seguro mi más preciada posesión.  Um, ahora...  Yo, uh,...  Ejem...  Por aportar pruebas de vuestra pericia en el oficio, por la presente os concedo el grado de Maestría en Detectar Trampas.  ...Ahora sois mi igual.}{Una pieza exquisita. Será a buen seguro mi más preciada posesión.  Um, ahora...  Yo, uh,...  Ejem...   Por aportar pruebas de vuestra pericia en el oficio, por la presente os concedo el grado de Maestría en Detectar Trampas.  ...Ahora sois mi igual.}{}{}{}{tr7 3, in 2020, rq2167}
+{160}{Os lo agradezco, y ahora me despido de vos.}{}{5}{}{0}{}
+{161}{¿Tú igual?  ¡Querrás decir tu maestro!}{}{5}{}{}{co, fl 100}
+{162}{Me parece que es mejor que sólo una persona posea la Maestría en nuestro oficio...}{}{5}{}{}{co, fl 100}
+{163}{Gra-cias. Yo marchar ahora.  ¡Adiós!}{}{-4}{}{0}{}
+{164}{Yo pensar que una Maestría ser bastante. Ahora tú morir...}{}{-4}{}{}{co, fl 100}
+{165}{E:}{}{1}{}{0}{}
+{166}{Una petición muy poco convencional. [Lo piensa un momento.]  Muy bien...  Um, ahora...  Yo, uh,... Ejem... Por aportar pruebas de vuestra pericia en el oficio, por la presente os concedo el grado de Maestría en Detectar Trampas. ... Ahora sois mi igual. Vamos... dadme el báculo.}{Una petición muy poco convencional. [Lo piensa un momento.]  Muy bien...  Um, ahora...  Yo, uh, ... Ejem... Por aportar pruebas de vuestra pericia en el oficio, por la presente os concedo el grado de Maestría en Detectar Trampas. ... Ahora sois mi igual. Vamos... dadme el báculo.}{}{}{}{tr7 3, rq2167}
+{167}{Aquí tenéis el báculo. Ahora me despido de vos.}{}{5}{}{0}{in 2020}
+{168}{¿Tu igual? No mientras yo posea el báculo de K'an T'au.}{}{5}{}{}{co, fl 100}
+{169}{No te mereces el báculo. Vamos, la muerte te espera...}{}{5}{}{}{co, fl 100}
+{170}{Tomar báculo. Yo marchar ahora. ¡Adiós!}{}{-4}{}{0}{in 2020}
+{171}{Yo tener báculo. Yo tener Maestría. Ahora tú morir...}{}{-4}{}{}{co, fl 100}
+

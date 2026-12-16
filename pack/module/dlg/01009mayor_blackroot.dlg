@@ -1,0 +1,248 @@
+// need a gang of thieves on outskirts of Black Root
+// need a silver dagger with name 2002 on a thief above
+// need a case of 5 gold bars with name 5601 on Mayor
+// newspaper with name 5201 must be available somewhere (perhaps in Tarant)
+// in all 10 Tarant Black Root guards' death scripts: increment global 1003
+
+// lines 120,260,350 and 390 need a global FLAG added to say that Black root has rejoined Cumbria
+
+//lf1 1 - already asked Mayor for taxes
+
+//lf2 1 - talked to Mayor before
+
+
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+{1}{G:}{G:}{}{}{}{}
+	{2}{Estoy aquí en nombre del Rey Praetor.}{}{5}{lf1 0, qu 1000 2}{30}{lf2 1}
+	{3}{He decidido buscar vuestra daga para vos.}{}{5}{qu 1005 1}{90}{qu 1005 2}
+	{4}{He recuperado vuestra daga.}{}{5}{qb 1005 3, in 2002}{100}{}
+	{5}{T:11}{}{5}{qu1005 4, re 41}{20}{}
+	{6}{Por favor, señor, no pretendía ofenderos.}{}{5}{ch-9, re-40}{470}{re41}	
+	{7}{Pray-tor. Im-puez-tos.}{}{-4}{qu 1000 2}{360}{lf2 1}
+	{8}{Guurf.}{}{-4}{}{0}{}
+	{9}{¿Quién sois?}{}{5}{re41, lf2 0}{400}{lf2 1}
+	{10}{Ya no tenéis más protección de Tarant, Alcalde.}{}{5}{qb1000 3, gv 1003 6}{200}{}
+	{11}{Aún no he encontrado vuestra daga.}{}{5}{qu 1005 2, ni2002}{20}{}
+	{12}{Quería que supierais que tengo vuestros impuestos.}{}{5}{qb1000 3, in 5601, lf5 0}{140}{re -15}
+	{13}{Creo que no lo habéis oído bien, señor.}{}{5}{ch10, re-40}{490}{re50}
+	{14}{E:}{}{5}{}{0}{}
+	
+{20}{¿Hay algo más?}{¿Hay algo más?}{}{}{}{}
+	{21}{N:}{}{5}{}{0}{}
+	{23}{¿Habéis reconsiderado darme los tributos, tal vez?}{}{5}{}{420}{re +5}
+
+{30}{¿Qué queréis?}{¿Qué queréis?}{}{}{}{}
+	{31}{Estoy aquí para recaudar los impuestos que adeuda Raíz Negra.}{}{5}{}{40}{lf 1 1}
+	{32}{Ya no tenéis más protección de Tarant, Alcalde.}{}{5}{gv 1003 6}{200}{}
+	{33}{Creo que este editorial del periódico os interesará.}{}{5}{gv 1001 1, in 5201}{150}{}
+	{34}{Quería que supierais que tengo vuestros impuestos.}{}{5}{in 5601}{140}{re -15}
+	{35}{F:}{}{5}{}{0}{}
+
+{40}{Ahora Raíz Negra está aliada con el Reino Unificado. Yo recaudo impuestos únicamente para Tarant.}{Ahora Raíz Negra está aliada con el Reino Unificado. Yo recaudo impuestos únicamente para Tarant.}{}{}{}{gv 1001 1}
+	{41}{El Rey Praetor no estaría de acuerdo en eso.}{}{5}{}{50}{}
+	{42}{Recaudaré esos impuestos empleando todos los medios necesarios.}{}{5}{}{50}{re -15}
+
+{50}{No me importáis ni Praetor ni vos, señor. Cumbria ha dejado que nos cuidáramos nosotros mismos durante demasiado tiempo. Ahora estamos bajo la protección de Tarant.}{No me importáis ni Praetor ni vos, señora. Cumbria ha dejado que nos cuidáramos nosotros mismos durante demasiado tiempo. Ahora estamos bajo la protección de Tarant.}{}{}{}{}
+	{51}{Siento tener que disentir.}{}{5}{}{300}{re -10}
+	{52}{¿Así que los guardias de Tarant garantizan la seguridad de Raíz Negra?}{}{5}{}{60}{}
+	{53}{¿Cómo os sentís siendo el perro faldero de Tarant?}{}{5}{ps -7}{300}{re -15}
+      {54}{¿Cómo os sentís siendo el perro faldero de Tarant?}{}{5}{ps 8}{290}{re +10}
+
+{60}{Por supuesto. Tienen sus propios procedimientos, pero han protegido nuestra ciudad dentro de sus posibilidades.}{Por supuesto. Tienen sus propios procedimientos, pero han protegido nuestra ciudad dentro de sus posibilidades.}{}{}{}{}
+	{61}{¿Dentro de sus posibilidades? ¿Qué significa eso?}{}{5}{}{210}{}
+	{62}{Parecen débiles y carentes de valor.}{}{5}{ps 8}{70}{}
+
+{70}{Los guardias no pueden arrestar a nadie sin pruebas, o eso dicen.}{Los guardias no pueden arrestar a nadie sin pruebas, o eso dicen.}{}{}{}{}
+	{71}{¿Qué tipo de pruebas?}{}{5}{}{80}{}
+	{72}{No me interesan vuestros lamentos, señor. ¿Los impuestos?}{}{5}{}{310}{re -15}
+	{73}{¿Qué prueba necesitan esos zoquetes?}{}{5}{ps 8}{80}{}
+
+{80}{Unos ladrones me robaron el distintivo de mi cargo, una daga ceremonial de plata. Si podéis recuperarla... Es la única prueba que necesito para que les arresten.}{Unos ladrones me robaron el distintivo de mi cargo, una daga ceremonial de plata. Si podéis recuperarla... Es la única prueba que necesito para que les arresten.}{}{}{}{qu 1005 1}
+	{81}{Acepto vuestra misión, buen hombre.}{}{5}{}{90}{qu 1005 2}
+	{82}{No me interesan vuestras intrascendentes preocupaciones.}{}{5}{}{0}{re -10, fl 1020}
+	{83}{Necesito pensármelo. Hasta luego.}{}{5}{}{0}{}
+        {84}{Da la casualidad de que ya he conseguido vuestra daga.}{}{5}{in 2002}{100}{}
+
+{90}{Se sabe que los ladrones se ocultan en algún lugar de las afueras de la ciudad. Me parece que su jefe es un elfo llamado D'ak Taan. Buena suerte, señor.}{Se sabe que los ladrones se ocultan en algún lugar de las afueras de la ciudad. Me parece que su jefe es un elfo llamado D'ak Taan. Buena suerte, señora.}{}{}{}{}
+	{91}{E:}{}{5}{}{0}{}
+
+{100}{Excelente. Dádmela y haré que arresten a esos ladrones de una vez.}{Excelente. Dádmela y haré que arresten a esos ladrones de una vez.}{}{}{}{}
+	{101}{Vuestros guardias ni siquiera pueden protegeros de unos patéticos ladrones.}{}{5}{}{110}{}
+	{102}{Aquí está.}{}{5}{}{430}{qu 1005 4, in 2002}
+	{103}{No hasta que reconsideréis vuestras lealtades.}{}{5}{ch 13}{340}{}
+
+{110}{Entiendo lo que decís, pero, ¿qué queréis que haga?}{Entiendo lo que decís, pero, ¿qué queréis que haga?}{}{}{}{}
+	{111}{Darme los impuestos y aliaros con Cumbria.}{}{5}{}{120}{}
+	{112}{¿Siempre os comportáis como un estúpido, idiota e ineficaz?}{}{5}{}{0}{fl 1010, co} 
+
+{120}{Acepto vuestra proposición, si me devolvéis mi daga ceremonial.}{Acepto vuestra proposición, si me devolvéis mi daga ceremonial.}{}{}{}{}
+	{121}{Aquí tenéis vuestra daga, señor.}{}{5}{}{130}{gf 1000 1, qu 1005 4, qu 1000 3, in -5601, in 2002, lf5 1}
+	{122}{¿Es que sólo pensáis en esa maldita daga?}{}{5}{ch 13}{350}{re - 5}
+
+{130}{Gracias, @pcname@. Vuestro ingenio me asombra.}{Gracias, @pcname@. Vuestro ingenio me asombra.}{}{}{}{}
+	{131}{A:}{}{5}{}{0}{}
+	{132}{E:}{}{5}{}{0}{}
+
+{140}{¿Qué? ¡Ladrón!}{¿Qué? ¡Ladrona!}{}{}{}{}
+	{141}{Calmaos, tengo una proposición para vos.}{}{5}{}{230}{}
+	{142}{Creo que moriréis ahora.}{}{5}{}{0}{co}
+
+{150}{¿Qué os hace creer que tengo interés en ello?}{¿Qué os hace creer que tengo interés en ello?}{}{}{}{}
+	{151}{Destaca las dificultades que hay ahora mismo entre Caladon y Tarant.}{}{5}{}{160}{}
+	{152}{Es culpa mía. Buenos días.}{}{5}{}{0}{}
+
+{160}{Comprendo.}{Comprendo.}{}{}{}{}
+	{161}{Es urgente que Tarant declare la guerra a Caladon.}{}{5}{}{170}{}
+
+{170}{¿Qué? ¿Qué el Reino Unificado invada Caladon para anexionarselo?}{¿Qué? ¿Qué el Reino Unificado invada Caladon para anexionarselo?}{}{}{}{}
+	{171}{Es evidente que vos no queréis tomar parte en este conflicto que se avecina.}{}{5}{ps -6}{0}{fl 1000, re -10}
+	{172}{Es evidente que vos no queréis tomar parte en este conflicto que se avecina.}{}{5}{ps 8}{180}{}
+	{173}{Esta editorial es el trabajo de un respetado periodista.}{}{5}{ps -7}{280}{}
+
+{180}{¡Esto es catastrófico! ¡Nunca deberíamos haber dejado la protección de Cumbria!}{¡Esto es catastrófico! ¡Nunca deberíamos haber dejado la protección de Cumbria!}{}{}{}{}
+	{181}{Dadme los impuestos y podréis recuperar esa protección de nuevo.}{}{5}{}{190}{}
+
+{190}{¡Claro que sí! Por favor, dadle mis saludos junto con los impuestos... Y quizás el viejo Praetor no tenga que saber nada de todo ese asunto de Tarant, ¿eh?...}{¡Por supuesto! Dale recuerdos de mi parte al entregarle los impuestos... Y quizá el viejo Pretor no tenga por qué enterarse de todo este asunto de Tarant, ¿verdad?}{}{}{}{qu 1000 3, in -5601}
+	{191}{Por supuesto. Ha sido un placer hacer negocios con vos. Adiós.}{}{5}{}{0}{}
+
+{200}{¿Qué queréis decir?}{¿Qué queréis decir?}{}{}{}{}
+	{201}{Todos los guardias están muertos. Pagaréis los impuestos. Ahora.}{}{5}{}{190}{}
+
+{210}{Bueno, existen ciertas normas de decencia, ya sabéis, probables causas y pruebas de las maldades, por decirlo así.}{Bueno, existen ciertas normas de decencia, ya sabéis, probables causas y pruebas de las maldades, por decirlo así.}{}{}{}{}
+	{211}{¿Hay algún problema para que no puedan ocuparse de ellas?}{}{5}{}{220}{}
+	{212}{E:}{}{5}{}{0}{}
+
+{220}{Estoy convencido de que se ocuparán de nuestro problema con los ladrones a su debido tiempo.}{Estoy convencido de que se ocuparán de nuestro problema con los ladrones a su debido tiempo.}{}{}{}{}
+	{221}{¿Y por qué no ahora?}{}{5}{}{70}{}
+	{222}{Solucionaré cualquier problema con los ladrones que podáis tener.}{}{5}{}{80}{}
+	{223}{E:}{}{5}{}{0}{} 
+
+{230}{¿Y qué proposición por vuestra parte podría interesarme?}{¿Y qué proposición por vuestra parte podría interesarme?}{}{}{}{}
+	{231}{Podéis pagar por las buenas o yo puedo robar los impuestos todos los años.}{}{5}{}{240}{}
+
+{240}{¡Perro! ¡Debería echaros encima a los guardias!}{¡Perra! ¡Debería echaros encima a los guardias!}{}{}{}{}
+	{241}{Vuestros guardias ni siquiera pueden protegeros de unos patéticos ladrones.}{}{5}{}{250}{}
+
+{250}{Hay algo de verdad en lo que decís, sinvergüenza. ¿Qué línea a seguir ofrecéis?}{Hay algo de verdad en lo que decís, sinvergüenza. ¿Qué línea a seguir ofrecéis?}{}{}{}{}
+	{251}{Deberíais volver a aliaros con Cumbria otra vez.}{}{5}{}{260}{}
+
+{260}{¡Caramba!, creo que tenéis razón, señor. A la porra con esos vagos de Tarant, ¿eh?}{¡Caramba!, creo que tenéis razón, señora. A la porra con esos vagos de Tarant, ¿eh?}{}{}{}{gf 1000 1}
+	{261}{Estoy absolutamente de acuerdo.}{}{5}{}{270}{}
+
+{270}{Por favor, dadle mis saludos junto con los impuestos... Y quizás el viejo Praetor no tenga que saber nada de todo ese asunto de Tarant, ¿eh?...}{Por favor, dadle mis saludos junto con los impuestos... Y quizás el viejo Praetor no tenga que saber nada de todo ese asunto de Tarant, ¿eh?...}{}{}{}{}
+	{271}{Por supuesto. Ha sido un placer hacer negocios con vos. Adiós.}{}{5}{}{0}{}
+
+{280}{¿Me tomáis por idiota? ¡Esto es la verborrea de un periodista sensacionalista!}{¿Me tomáis por idiota? ¡Esto es la verborrea de un periodista sensacionalista!}{}{}{}{}
+	{281}{Acabo de estar en Tarant y se están preparando para la guerra.}{}{5}{}{180}{}
+	{282}{Tenéis razón. Perdonad las molestias.}{}{5}{}{0}{}
+
+{290}{Vuestro ingenio os sirve bien, viejo amigo. Sin embargo, vuestras tretas no darán resultado ya que estamos muy satisfechos de nuestra alianza con Tarant.}{Vuestro ingenio os sirve bien, señora. Sin embargo, vuestras tretas no darán resultado ya que estamos muy satisfechos de nuestra alianza con Tarant.}{}{}{}{}
+	{291}{¿Así que no tenéis queja sobre los guardias de Tarant?}{}{5}{}{60}{}
+	{292}{E:}{}{5}{}{0}{}
+
+{300}{Deberíais vigilar vuestra lengua. Tengo poca paciencia con la cháchara de los estúpidos.}{Deberíais vigilar vuestra lengua. Tengo poca paciencia con la cháchara de los estúpidos.}{}{}{}{}
+	{301}{¿Así que no tenéis queja de los guardias de Tarant?}{}{5}{}{60}{}
+	{302}{Yo tengo poca paciencia en dejar vivos a los estúpidos, estúpido.}{}{5}{}{0}{fl 1010, co}
+	{303}{E:}{}{5}{}{0}{}
+
+{310}{¡Hijo de la gran puta!}{¡Hija de la gran puta!}{}{}{}{}
+	{311}{Por favor, perdonad mi intromisión, señor.}{}{5}{}{320}{re +5}
+	{312}{¡Os exijo una satisfacción, señor! [Le abofeteas.]}{}{5}{}{0}{}
+
+{320}{Procurad controlar vuestra lengua, señor. Y podéis decirle a Praetor que a partir de ahora y en el futuro, los impuestos van a ir a parar a Tarant.}{Procurad controlar vuestra lengua, señora. Y podéis decirle a Praetor que a partir de ahora y en el futuro, los impuestos van a ir a parar a Tarant.}{}{}{}{}
+	{321}{¿Así que no os importa estar siendo vigilado por Tarant?}{}{5}{}{330}{}
+	{322}{Tendré que retirar los impuestos de vuestro destripado cadáver.}{}{5}{}{0}{fl 1010, co}
+
+{330}{Estoy convencido de que se ocuparán de nuestro problema con los ladrones a su debido tiempo.}{Estoy convencido de que se ocuparán de nuestro problema con los ladrones a su debido tiempo.}{}{}{}{}
+	{331}{Solucionaré cualquier problema con los ladrones que podáis tener.}{}{5}{}{80}{}
+	{332}{E:}{}{5}{}{0}{}
+
+{340}{¿Por qué debería hacer algo así?}{¿Por qué debería hacer algo así?}{}{}{}{}
+	{341}{Los guardias nunca recuperarían vuestra daga.}{}{5}{}{110}{} 
+	{342}{F:}{}{5}{}{0}{}
+
+{350}{Es un símbolo de mi cargo, señor. Y sed consciente de que vuestro ingenio se está agotando.}{Es un símbolo de mi cargo, señorita. Y sed consciente de que vuestro ingenio se está agotando.}{}{}{}{} 
+	{351}{Aquí tenéis vuestra daga, señor.}{}{5}{}{130}{gf 1000 1, qu 1005 4, qu 1000 3, in -5601, in 2002}
+	{352}{E:}{}{5}{}{0}{}
+	{353}{¡Entonces mi cuchillo hablará por mí!}{}{5}{}{0}{co}
+
+{360}{Praetor mandó a uno de sus consejeros, ya veo. Pero Raíz Negra está aliada ahora con el Reino Unificado. Yo sólo recaudo impuestos para Tarant.}{Praetor mandó a uno de sus consejeros, ya veo. Pero Raíz Negra está aliada ahora con el Reino Unificado. Yo sólo recaudo impuestos para Tarant.}{}{}{}{}
+	{361}{Yo coger impueztos.}{}{-4}{}{}{re -10, fl 370}
+	{362}{Groink.}{}{-4}{}{0}{}
+      {363}{Guardias muertos. Tú dar impueztos.}{}{-4}{gv 1003 6}{380}{}
+
+{370}{Sí, estoy seguro de que lo harás. Continúa, imbécil.}{Sí, estoy seguro de que lo harás. Continúa, imbécil.}{}{}{}{}
+
+{380}{¡Por los dioses! Ten, cógelos. No me hagas daño, haré todo lo que quieras.}{¡Por los dioses! Ten, cógelos. No me hagas daño, haré todo lo que quieras.}{}{}{}{}
+	{381}{Grazias. ¿Tú estar con Cum-via otra vez?}{}{-4}{}{0}{fl 390}
+	{382}{Tú muerto. Ahora.}{}{-4}{}{0}{co}
+
+{390}{Sí, sí, lo que sea. Pero vete, por favor.}{Sí, sí, lo que sea. Pero vete, por favor.}{}{}{}{gf 1000 1}
+
+{400}{Soy el alcalde de Raíz Negra. Y... ¿puedo saber quién sois vos?}{Soy el alcalde de Raíz Negra. Y... ¿puedo saber quién sois vos?}{}{}{}{lf2 1}
+	{401}{Soy @pcname@. ¿Tenéis algún trabajo para mí?}{}{5}{qu 1000 0}{410}{}
+	{402}{Soy @pcname@. ¿Tenéis algún trabajo para mí?}{}{5}{qu 1000 1}{410}{}
+	{403}{Estoy aquí en nombre del Rey Praetor.}{}{5}{qu 1000 2, lf1 0}{30}{lf2 1}
+	{404}{He decidido buscar vuestra daga para vos.}{}{5}{qu 1005 1}{90}{qu 1005 2}
+	{405}{He recuperado vuestra daga.}{}{5}{qu 1005 2, in 2002}{100}{}
+	{406}{E:}{}{5}{}{0}{}
+	{407}{Yo soy la última persona que verás, tonto.}{}{5}{}{0}{fl 1010, co}
+
+{410}{En este momento, no. Probad a volver más tarde.}{En este momento, no. Probad a volver más tarde.}{}{}{}{}
+	{411}{E:}{}{5}{}{0}{} 
+
+{420}{¡Ja, ja! Sois un tipo divertido. Pero la respuesta sigue siendo no.}{Ja, ja! Sois muy divertida. Pero la respuesta sigue siendo no.}{}{}{}{}
+	{421}{Adiós, entonces.}{}{5}{}{0}{}
+	{422}{Es una pena, ahora tendré que sacaros las tripas.}{}{5}{}{0}{fl 1010, co}
+
+{430}{Muchas gracias, señor. Permitidme compensaros por vuestros esfuerzos.}{Muchas gracias, señora. Permitidme compensaros por vuestros esfuerzos.}{}{}{}{}
+	{431}{El pago de los impuestos ya sería bastante compensación.}{}{5}{}{440}{}
+	{432}{200 monedas me vendrían muy bien.}{}{5}{ha 13}{460}{}
+
+{440}{Me temo que no puedo complaceros. Los impuestos están yendo a Tarant, pero aquí tenéis 100 monedas para vos.}{Me temo que no puedo complaceros. Los impuestos están yendo a Tarant, pero aquí tenéis 100 monedas para vos.}{}{}{}{$$100}
+	{441}{Sin vuestros guardias, no me negaríais los impuestos.}{}{5}{}{450}{re -15}
+	{442}{Vuestros guardias no pueden impedir que yo robe los impuestos.}{}{5}{}{450}{re -15}
+	{443}{Gracias. Buenos días.}{}{5}{}{0}{}
+
+{450}{Tal vez, pero vos no tenéis el talento necesario para llevar vuestras amenazas a la práctica, así que nunca lo sabremos, ¿verdad? Ahora apartad vuestra vil presencia de mí.}{Tal vez, pero vos no tenéis el talento necesario para llevar vuestras amenazas a la práctica, así que nunca lo sabremos, ¿verdad? Ahora apartad vuestra vil presencia de mí.}{}{}{}{}
+	{451}{Entonces, supongo que ya podéis dormir tranquilo. Buenos días.}{}{5}{}{0}{}
+
+{460}{200 monedas, entonces. Gracias por vuestra ayuda, señor.}{200 monedas, entonces. Gracias por vuestra ayuda, señora.}{}{}{}{$$200}
+	{461}{A:}{}{5}{}{0}{}
+
+{470}{Sí, sí, supongo que vos no podéis ayudar siendo quien sois. ¿Qué puedo hacer por vos?}{Sí, sí, supongo que vos no podéis ayudar siendo quien sois. ¿Qué puedo hacer por vos?}{}{}{}{}
+	{471}{Estoy aquí en nombre del Rey Praetor.}{}{5}{lf1 0, qu 1000 2}{30}{lf2 1}
+	{472}{He decidido buscar vuestra daga para vos.}{}{5}{qu 1005 1}{90}{qu 1005 2}
+	{473}{He recuperado vuestra daga.}{}{5}{qu 1005 3, in 2002}{100}{}
+	{474}{T:11}{}{5}{qu1005 4, re 41}{20}{}
+	{476}{Pray-tor. Im-puez-tos.}{}{-4}{qu 1000 2}{360}{}
+	{477}{Guurf.}{}{-4}{}{0}{}
+	{478}{¿Quién sois?}{}{5}{lf2 0}{400}{lf2 1}
+	{479}{Ya no tenéis más protección de Tarant, Alcalde.}{}{5}{lf5 0, qb1000 3, gv 1003 6}{200}{}
+	{480}{Aún no he encontrado vuestra daga.}{}{5}{qu 1005 2}{20}{}
+	{481}{Quería que supierais que tengo vuestros impuestos.}{}{5}{qb1000 3, in 5601, lf5 0}{140}{re -15}
+	{482}{E:}{}{5}{}{0}{}
+
+{490}{Sí, sí, supongo que vos no podéis ayudar siendo quien sois. ¿Qué puedo hacer por vos?}{Sí, sí, supongo que vos no podéis ayudar siendo quien sois. ¿Qué puedo hacer por vos?}{}{}{}{}
+	{491}{Estoy aquí en nombre del Rey Praetor.}{}{5}{lf1 0, qu 1000 2}{30}{lf2 1}
+	{492}{He decidido buscar vuestra daga para vos.}{}{5}{qu 1005 1}{90}{qu 1005 2}
+	{493}{He recuperado vuestra daga.}{}{5}{qu 1005 3, in 2002}{100}{}
+	{494}{T:11}{}{5}{qu1005 4, re 41}{20}{}
+	{496}{Pray-tor. Im-puez-tos.}{}{-4}{qu 1000 2}{360}{}
+	{497}{Guurf.}{}{-4}{}{0}{}
+	{498}{¿Quién sois?}{}{5}{lf2 0}{400}{lf2 1}
+	{499}{Ya no tenéis más protección de Tarant, Alcalde.}{}{5}{lf5 0, qb1000 3, gv 1003 6}{200}{}
+	{500}{Aún no he encontrado vuestra daga.}{}{5}{qu 1005 2}{20}{}
+	{501}{Quería que supierais que tengo vuestros impuestos.}{}{5}{qb1000 3, in 5601}{140}{re -15}
+	{502}{E:}{}{5}{}{0}{}
+
+
+
+//npc floats
+
+{1000}{¿Me tomáis por idiota? ¡Esto es la verborrea de un periodista sensacionalista! Leave me be.}{¿Me tomáis por idiota? ¡Esto es la verborrea de un periodista sensacionalista! Leave me be.}{}{}{}{}
+
+{1010}{¡Perro de Cumbria! ¡Muere!}{¡Zorra de Cumbria! ¡Muere!}{}{}{}{}
+
+{1020}{¡Fuera de aquí, imbécil!}{¡Fuera de aquí, imbécil!}{}{}{}{}

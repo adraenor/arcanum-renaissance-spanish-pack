@@ -1,0 +1,22 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{¿Por favor señor, puedo haceros una pregunta?}{}{5}{re-40}{10}{ }
+{3}{¿Puedo haceros una pregunta, señor?}{}{5}{re41}{28}{ }
+{4}{Uh... ¿Yo preguntar algo...  pofavó?}{}{-4}{re-40}{10}{ }
+{5}{Uh... ¿Yo poder hacer pregunta?}{}{-4}{re41}{28}{ }
+{9}{E:}{}{1}{}{0}{ }
+{10}{Supongo...  que no estaréis causando ningún problema por aquí.  ¿Qué queréis?}{Supongo...  que no estaréis causando ningún problema por aquí.  ¿Qué queréis?}{}{}{}{ }
+{11}{R:$0,1070-1080}{}{1}{}{39}{ }
+{12}{C:}{}{1}{}{39}{ }
+{13}{T:0, 1, 2, 4}{}{1}{}{39}{ }
+{15}{F:}{}{1}{}{0}{ }
+{28}{Puedes...  ¿Qué quieres?}{Puedes...  ¿Qué quieres?}{}{}{}{ }
+{29}{R:$0,1070-1080}{}{1}{}{39}{ }
+{30}{C:}{}{1}{}{39}{ }
+{31}{T:0, 1, 2, 4}{}{1}{}{39}{ }
+{33}{F:}{}{1}{}{0}{ }
+{39}{[Parece algo molesto.]  ¿Algo más?}{[Parece algo molesto.]  ¿Algo más?}{}{}{}{ }
+{40}{R:$0,1070-1080}{}{1}{}{39}{ }
+{41}{C:}{}{1}{}{39}{ }
+{42}{T:0, 1, 2, 4}{}{1}{}{39}{ }
+{44}{No, gracias. Buenos días.}{}{1}{}{0}{ }
+

@@ -1,0 +1,662 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{¿Puedo haceros una pregunta?}{}{5}{ me 0, re41, ss3}{21}{}
+{3}{Lamento molestaros, pero no pretendo mal alguno...}{}{5}{re-40, ch-10}{568}{}
+{4}{¿Puedo haceros una pregunta?}{}{5}{ me0, re41, ss-2}{47}{}
+{5}{Habladme así otra vez y os arrancaré la lengua de cuajo.}{}{5}{re-40, sk2 12}{593}{re45}
+{6}{No veo la necesidad de semejante descortesía.}{}{5}{re-40, ch11}{593}{re50}
+{7}{Hola. ¿Puedo haceros una pregunta?}{}{5}{ me 1, re41, ss3}{37}{}
+{8}{No veo la necesidad de semejante descortesía.}{}{5}{re-40, ch-10, sk2 8, sk13 -7}{660}{re41}
+{9}{¿Puedo haceros una pregunta?}{}{5}{ me1, re41, ss-2}{71}{}
+{10}{No veo la necesidad de semejante descortesía.}{}{5}{re-40, ch-10,  sk13 8}{660}{re41}
+{11}{¿Yo preguntar cosa?}{}{-4}{ me 0, re41, ss3}{21}{}
+{12}{Uh... ¿Yo preguntar cosa?}{}{-4}{me 0, re -40, ss3}{27}{re41}
+{13}{Uh... ¿Yo preguntar cosa?}{}{-4}{me0, re41,  ss-2}{47}{}
+{14}{Uh... ¿Yo preguntar cosa?}{}{-4}{ me0, re-40, ss-2}{55}{re41}
+{15}{Uh... Yo querer ir Isla Desesperamiento.}{}{-4}{ss5, ss-6}{}{fl 625}
+{16}{Uh... ¿Yo preguntar cosa?}{}{-4}{me 1, re41, ss3}{37}{}
+{17}{Uh... ¿Yo preguntar cosa?}{}{-4}{me 1, re-40, ss3}{42}{re41}
+{18}{Uh... ¿Yo preguntar cosa?}{}{-4}{me1, re41, ss-2}{71}{}
+{19}{Uh... ¿Yo preguntar cosa?}{}{-4}{me1, re-40, ss-2}{63}{re41}
+{20}{E:}{}{1}{}{0}{}
+{21}{¿Puedo hacer algo por vos, señor?}{¿Puedo hacer algo por vos, señora?}{}{}{}{}
+{22}{R:$0,1040-1049}{}{1}{}{33}{}
+{23}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{626}{}
+{24}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{626}{}
+{25}{C:}{}{1}{}{33}{}
+{26}{E:}{}{1}{}{0}{}
+{27}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{28}{R:$0,1040-1049}{}{1}{}{33}{}
+{29}{C:}{}{1}{}{33}{}
+{30}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{626}{}
+{31}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{626}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{¿Hay algo más en lo que pueda ayudaros?}{¿Hay algo más en lo que pueda ayudaros?}{}{}{}{}
+{34}{}{}{}{}{}{}
+{35}{C:}{}{1}{}{33}{}
+{36}{E:}{}{1}{}{0}{}
+{37}{¿Qué deseabais?}{¿Qué deseabais?}{}{}{}{}
+{38}{R:$0,1040-1049}{}{1}{}{33}{}
+{40}{C:}{}{1}{}{33}{}
+{41}{E:}{}{1}{}{0}{}
+{42}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{43}{R:$0,1040-1049}{}{1}{}{33}{}
+{45}{C:}{}{1}{}{33}{}
+{46}{E:}{}{1}{}{0}{}
+{47}{¿Puedo hacer algo por vos, señor?}{¿Puedo hacer algo por vos, señora?}{}{}{}{}
+{48}{R:$0,1040-1049}{}{1}{}{82}{}
+{49}{¿Cómo puedo llegar a la Isla de la Desesperación?}{}{5}{ss5, ss-6}{}{fl 625}
+{50}{¿Podéis indicarme cómo llegar a la residencia de Gilbert Bates?}{}{5}{ss2, ss-2}{77}{}
+{51}{¿Yo buscar casa Bates?}{}{-4}{ss2, ss-2}{77}{}
+{52}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{626}{}
+{53}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{626}{}
+{54}{E:}{}{1}{}{0}{}
+{55}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{56}{R:$0,1040-1049}{}{1}{}{82}{}
+{57}{¿Cómo puedo llegar a la Isla de la Desesperación?}{}{5}{ss5, ss-6}{}{fl 625}
+{58}{¿Podéis indicarme cómo llegar a la residencia de Gilbert Bates?}{}{5}{ss2, ss-2}{77}{}
+{59}{¿Yo buscar casa Bates?}{}{-4}{ss2, ss-2}{77}{}
+{60}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{626}{}
+{61}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{626}{}
+{62}{E:}{}{1}{}{0}{}
+{63}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{64}{R:$0,1040-1049}{}{1}{}{82}{}
+{65}{¿Cómo puedo llegar a la Isla de la Desesperación?}{}{5}{ss5, ss-6}{}{fl 625}
+{66}{¿Podéis indicarme cómo llegar a la residencia de Gilbert Bates?}{}{5}{ss2, ss-2}{77}{}
+{67}{¿Yo buscar casa Bates?}{}{-4}{ss2, ss-2}{77}{}
+{68}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{626}{}
+{69}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{626}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{¿Qué deseabais?}{¿Qué deseabais?}{}{}{}{}
+{72}{R:$0,1040-1049}{}{1}{}{33}{}
+{73}{¿Cómo puedo llegar a la Isla de la Desesperación?}{}{5}{ss5, ss-6}{}{fl 625}
+{74}{¿Podéis indicarme cómo llegar a la residencia de Gilbert Bates?}{}{5}{ss2, ss-2}{77}{}
+{75}{¿Yo buscar casa Bates?}{}{-4}{ss2, ss-2}{77}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Oh, sí. Vive en el lado este superior. No está lejos. Avenida del Lado Este 50, al final de Kensington Broadway. Pero si lo que queréis es entrar a verle, os aconsejo que no perdáis el tiempo, señor.}{Oh, sí. Vive en el lado este superior. No está lejos. Avenida del Lado Este 50, al final de Kensington Broadway. Pero si lo que queréis es entrar a verle, os aconsejo que no perdáis el tiempo, señora.}{}{}{}{ru2199}
+{78}{Oh, ¿y por qué?}{}{5}{}{604}{}
+{79}{¿Porqué tú decir?}{}{-4}{}{604}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{¿Hay algo más en lo que pueda ayudaros?}{¿Hay algo más en lo que pueda ayudaros?}{}{}{}{}
+{84}{¿Podéis indicarme cómo llegar a la residencia de Gilbert Bates?}{}{5}{ss2, ss-2}{77}{}
+{85}{¿Yo buscar casa Bates?}{}{-4}{ss2, ss-2}{77}{}
+{86}{E:}{}{1}{}{0}{}
+{87}{Pero si... ¡Vos sois ese hombre, el del periódico!  ¡Vos sobrevivisteis a ese espantoso accidente!}{Pero si... ¡Vos sois esa mujer, la del periódico!  ¡Vos sobrevivisteis a ese espantoso accidente!}{}{}{}{lf10 1}
+{88}{Eh...  No.  Os confundís.}{}{5}{}{93}{}
+{89}{Sí...  Sí, soy yo.}{}{5}{}{97}{}
+{90}{Uh...  No.}{}{-4}{}{93}{}
+{91}{Uh...  Sí. Ser yo.}{}{-4}{}{97}{}
+{92}{E:}{}{1}{}{0}{}
+{93}{Oh... Os pido disculpas, señor.  Os parecéis asombrosamente a la foto del periódico... ¿Qué es lo que queríais?}{Oh... Os pido disculpas, señora. Os parecéis asombrosamente a la foto del periódico...  ¿Qué es lo que queríais?}{}{}{}{}
+{94}{R:$0,1040-1049}{}{1}{}{33}{}
+{95}{C:}{}{1}{}{33}{}
+{96}{E:}{}{1}{}{0}{}
+{97}{¡Es un gran placer conoceros, señor! ¡Tomad! Aquí tenéis unas monedas para ayudaros en vuestro camino. ¿Hay algo más que pueda hacer por vos?}{¡Oh, pobrecita mía!  Debéis haber quedado traumatizada. ¡Una dama nunca debería haber sufrido semejante tragedia! ¡Tomad! Aquí tenéis unas monedas para ayudaros en vuestro camino.  ¿Hay algo más que pueda hacer por vos?}{}{}{}{re+10, $$25}
+{98}{R:$0,1040-1049}{}{1}{}{33}{}
+{99}{¿Cómo puedo llegar a la Isla de la Desesperación?}{}{5}{ss5, ss-6}{}{fl 625}
+{100}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{626}{}
+{101}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{626}{}
+{102}{¿Podéis indicarme cómo llegar a la residencia de Gilbert Bates?}{}{5}{ ss2, ss-2}{77}{}
+{103}{¿Yo buscar casa Bates?}{}{-4}{ ss2, ss-2}{77}{}
+{104}{C:}{}{1}{}{33}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{G:}{G:}{}{}{}{}
+{107}{Hola. ¿Puedo haceros una pregunta?}{}{5}{me 0, re41}{116}{}
+{108}{Eso es muy poco cortés. Me gustaría haceros una pregunta...}{}{5}{me 0, re -40}{123}{}
+{109}{Hola. ¿Puedo haceros una pregunta?}{}{5}{me 1, re41}{136}{}
+{110}{Eso es bastante descortés. Me gustaría haceros una pregunta...}{}{5}{me 1, re-40}{143}{}
+{111}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 0, re41}{116}{}
+{112}{Uh... ¿Yo preguntar cosa?}{}{-4}{me 0, re -40}{123}{}
+{113}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 1, re41}{136}{}
+{114}{Uh... ¿Yo preguntar cosa?}{}{-4}{me 1, re-40}{143}{}
+{115}{E:}{}{1}{}{0}{}
+{116}{¿Qué necesitáis, señor?}{¿Qué necesitáis, señora?}{}{}{}{}
+{117}{¿Qué habéis oído últimamente?}{}{5}{gf2751 0}{652}{}
+{118}{¿Qué saber tú de aquí sitio?}{}{-4}{gf2751 0}{652}{}
+{119}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{634}{}
+{120}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{121}{R:$0,1070-1080}{}{1}{gf2751 1}{130}{}
+{122}{E:}{}{1}{}{0}{}
+{123}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{124}{R:$0,1070-1080}{}{1}{gf2751 1}{130}{}
+{125}{¿Qué habéis oído últimamente?}{}{5}{gf2751 0}{652}{}
+{126}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{634}{}
+{127}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{128}{¿Qué saber tú de aquí sitio?}{}{-4}{gf2751 0}{652}{}
+{129}{E:}{}{1}{}{0}{}
+{130}{¿Alguna cosa más?}{¿Alguna cosa más?}{}{}{}{}
+{132}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{634}{}
+{133}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{134}{C:}{}{1}{}{130}{}
+{135}{E:}{}{1}{}{0}{}
+{136}{Vaya, hola otra vez, @pcname@. ¿Qué puedo hacer por vos?}{Vaya, hola otra vez, @pcname@. ¿Qué puedo hacer por vos?}{}{}{}{}
+{137}{R:$0,1070-1080}{}{1}{}{130}{}
+{139}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{634}{}
+{140}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{141}{C:}{}{1}{}{130}{}
+{142}{E:}{}{1}{}{0}{}
+{143}{¿Qué ocurre, @pcname@?}{¿Qué ocurre, @pcname@?}{}{}{}{}
+{144}{R:$0,1070-1080}{}{1}{}{130}{}
+{145}{I:}{}{1}{}{0}{re-2}
+{146}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{634}{}
+{147}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{148}{C:}{}{1}{}{130}{}
+{149}{E:}{}{1}{}{0}{}
+{150}{G:}{G:}{}{}{}{}
+{151}{¿Podría hablaros un momento?}{}{5}{me 0, re41, gf2342 1, lf11 1}{172}{}
+{152}{Por favor, sólo necesito algo de información.}{}{5}{re -40}{533}{}
+{153}{¿Podría hablaros un momento?}{}{5}{me0, re41, GF2342 0, lf11 0}{197}{}
+{154}{No creo que haya necesidad de semejante descortesía.}{}{5}{ re-40, sk2 4, ch-9, sk13 -3}{670}{re41}
+{155}{¿Podría hablaros un momento?}{}{5}{re41, GF2342 1,  lf11 0, ar-21}{230}{}
+{156}{¿Podría hablaros un momento?}{}{5}{me 1, re41, gf2342 0, lf11 1}{187}{}
+{157}{¿Podría hablaros un momento?}{}{5}{me 1, re41, gf2342 1, lf11 1, lf12 1}{187}{}
+{158}{Habladme así otra vez y os arrancaré la lengua de cuajo.}{}{5}{ re-40, sk2 4}{553}{re45}
+{159}{¿Podría hablaros un momento?}{}{5}{me1, re41, GF2342 0, lf11 0}{218}{}
+{160}{No creo que haya necesidad de semejante descortesía.}{}{5}{re-40, ch10}{553}{re50}
+{161}{Uh... ¿Yo hablar a tú?}{}{-4}{re41, gf2342 1, lf11 1}{172}{}
+{162}{Uh... Yo hablar a tú.}{}{-4}{ re -40, gf2342 1, lf11 1}{177}{re41}
+{163}{Uh... ¿Yo hablar a tú?}{}{-4}{ re41, GF2342 0, lf11 0}{197}{}
+{164}{Uh... Yo hablar a tú.}{}{-4}{ re-40, GF2342 0, lf11 0}{204}{re41}
+{165}{¿Tú ayudar yo?}{}{-4}{re41, GF2342 1,  lf11 0, ar-21}{238}{}
+{166}{Uh... ¿Tú ayudar yo?}{}{-4}{re41, GF2342 1,  lf11 0, ar21}{172}{re41}
+{167}{¿Podría hablaros un momento?}{}{5}{re41, GF2342 1,  lf11 0, ar21}{172}{}
+{168}{No creo que haya necesidad de semejante descortesía.}{}{5}{ re-40, ch-9, sk13 4}{670}{re41}
+{171}{E:}{}{1}{}{0}{}
+{172}{¿Puedo hacer algo por vos, señor?}{¿Puedo hacer algo por vos, señora?}{}{}{}{}
+{173}{R:$0, 1020-1033}{}{1}{}{182}{}
+{174}{¿Podríais decirme cómo llegar a Dernholm?}{}{5}{gf2578 1, ar-5}{650}{}
+{175}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{176}{E:}{}{1}{}{0}{}
+{177}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{178}{R:$0, 1020-1033}{}{1}{}{182}{}
+{179}{¿Podríais decirme cómo llegar a Dernholm?}{}{5}{gf2578 1, ar-5}{650}{}
+{180}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{181}{E:}{}{1}{}{0}{}
+{182}{¿Alguna cosa más?}{¿Alguna cosa más?}{}{}{}{}
+{184}{¿Podríais decirme cómo llegar a Dernholm?}{}{5}{gf2578 1, ar-5}{650}{}
+{185}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{186}{E:}{}{1}{}{0}{}
+{187}{¿Qué necesitáis?}{Hola, de nuevo. ¿Qué necesitáis?}{}{}{}{}
+{188}{R:$0, 1020-1033}{}{1}{}{182}{}
+{189}{¿Podríais decirme cómo llegar a Dernholm?}{}{5}{gf2578 1, ar-5}{650}{}
+{190}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{191}{E:}{}{1}{}{0}{}
+{192}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{193}{R:$0, 1020-1033}{}{1}{}{182}{}
+{194}{¿Podríais decirme cómo llegar a Dernholm?}{}{5}{gf2578 1, ar-5}{650}{}
+{195}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{196}{E:}{}{1}{}{0}{}
+{197}{¿Puedo hacer algo por vos, señor?}{¿Puedo hacer algo por vos, señora?}{}{}{}{}
+{198}{R:$0, 1020-1033}{}{1}{}{182}{}
+{199}{¿Podríais decirme cómo llegar a Dernholm?}{}{5}{gf2578 1, ar-5}{650}{}
+{200}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{201}{Ha habido un espantoso accidente de dirigible arriba en las colinas.}{}{5}{}{226}{}
+{202}{¡Haber gran azidente de rigible! Uh... ¡Encima colina!}{}{-4}{}{226}{}
+{203}{E:}{}{1}{}{0}{}
+{204}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{205}{R:$0, 1020-1033}{}{1}{}{182}{}
+{206}{¿Podríais decirme cómo llegar a Dernholm?}{}{5}{gf2578 1, ar-5}{650}{}
+{207}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{208}{Ha habido un espantoso accidente de dirigible arriba en las colinas.}{}{5}{}{226}{}
+{209}{¡Haber gran azidente de rigible! Uh... ¡Encima colina!}{}{-4}{}{226}{}
+{210}{E:}{}{1}{}{0}{}
+{211}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{212}{R:$0, 1020-1033}{}{1}{}{182}{}
+{213}{¿Podríais decirme cómo llegar a Dernholm?}{}{5}{gf2578 1, ar-5}{650}{}
+{214}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{215}{Ha habido un espantoso accidente de dirigible arriba en las colinas.}{}{5}{}{226}{}
+{216}{¡Haber gran azidente de rigible!  Uh... ¡Encima colina!}{}{-4}{}{226}{}
+{217}{E:}{}{1}{}{0}{}
+{218}{Hola, de nuevo. ¿Qué necesitáis?}{Hola, de nuevo. ¿Qué necesitáis?}{}{}{}{}
+{219}{R:$0, 1020-1033}{}{1}{}{182}{}
+{221}{Ha habido un espantoso accidente de dirigible arriba en las colinas.}{}{5}{}{226}{}
+{222}{¡Haber gran azidente de rigible!  Uh... ¡Encima colina!}{}{-4}{}{226}{}
+{223}{¿Podríais decirme cómo llegar a Dernholm?}{}{5}{gf2578 1, ar-5}{650}{}
+{224}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{225}{E:}{}{1}{}{0}{}
+{226}{Eso es realmente terrible. Deberíais informar al Alguacil de inmediato.}{Eso es realmente terrible. Deberíais informar al Alguacil de inmediato.}{}{}{}{lf11 1}
+{227}{Tal vez lo haga.}{}{5}{}{182}{}
+{228}{Uhm... uhhh... urgh... ji, ji. Uh, ¿vale?}{}{-4}{}{182}{}
+{229}{E:}{}{1}{}{0}{}
+{230}{¿Puedo hacer algo por vos, señor?}{¿Puedo hacer algo por vos, señora?}{}{}{}{}
+{231}{R:$0, 1020-1033}{}{1}{}{182}{}
+{233}{¿Podéis decirme algo de este anillo?}{}{5}{lf12 0}{262}{}
+{234}{¿Tú saber algo deste anillo?}{}{-4}{lf12 0}{262}{}
+{235}{¿Podríais decirme cómo llegar a Dernholm?}{}{5}{gf2578 1, ar-5}{650}{}
+{236}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{237}{E:}{}{1}{}{0}{}
+{238}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{239}{R:$0, 1020-1033}{}{1}{}{182}{}
+{241}{¿Podéis decirme algo de este anillo?}{}{5}{}{262}{}
+{242}{¿Tú saber algo deste anillo?}{}{-4}{}{262}{}
+{243}{¿Podríais decirme cómo llegar a Dernholm?}{}{5}{gf2578 1, ar-5}{650}{}
+{244}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{245}{E:}{}{1}{}{0}{}
+{246}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{247}{R:$0, 1020-1033}{}{1}{}{182}{}
+{249}{¿Podéis decirme algo de este anillo?}{}{5}{}{262}{}
+{250}{¿Tú saber algo deste anillo?}{}{-4}{}{262}{}
+{251}{¿Podríais decirme cómo llegar a  Dernholm?}{}{5}{gf2578 1, ar-5}{650}{}
+{252}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{253}{E:}{}{1}{}{0}{}
+{254}{Hola, de nuevo. ¿Qué necesitáis?}{Hola de nuevo, @pcname@. ¿Qué necesitáis?}{}{}{}{}
+{255}{R:$0, 1020-1033}{}{1}{}{182}{}
+{257}{¿Podéis decirme algo de este anillo?}{}{5}{}{262}{}
+{258}{¿Tú saber algo deste anillo?}{}{-4}{}{262}{}
+{259}{¿Podríais decirme cómo llegar a Dernholm?}{}{5}{gf2578 1, ar-5}{650}{}
+{260}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{261}{E:}{}{1}{}{0}{}
+{262}{Hmmm. Una bonita pieza... Aunque no soy el mejor a quién preguntar. Deberíais ir donde Ristezze el Importador... Seguro que él sabe algo.}{Hmmm. Una bonita pieza... Aunque no soy el mejor a quién preguntar. Deberíais ir donde Ristezze el Importador... Seguro que él sabe algo.}{}{}{}{lf12 1}
+{263}{R:$0, 1020-1033}{}{1}{}{182}{}
+{265}{E:}{}{1}{}{0}{}
+{266}{G:}{G:}{}{}{}{}
+{267}{Hola. ¿Puedo haceros una pregunta?}{}{5}{me 0, re41, ss14}{284}{}
+{268}{Eso ha sido bastante descortés. Me gustaría haceros una pregunta...}{}{5}{me 0, re -40, ss14}{291}{}
+{269}{Hola. ¿Puedo haceros una pregunta?}{}{5}{me0, re41, ss13, ss-13}{318}{}
+{270}{Eso ha sido bastante descortés. Me gustaría haceros una pregunta...}{}{5}{me0, re-40, ss13, ss-13}{326}{}
+{271}{Hola. ¿Puedo haceros una pregunta?}{}{5}{me 1, re41, ss14}{304}{}
+{272}{Eso ha sido bastante descortés. Me gustaría haceros una pregunta...}{}{5}{me 1, re-40, ss14}{311}{}
+{273}{Hola. ¿Puedo haceros una pregunta?}{}{5}{me1, re41, ss13, ss-13}{342}{}
+{274}{Eso ha sido bastante descortés. Me gustaría haceros una pregunta...}{}{5}{me1, re-40, ss13, ss-13}{334}{}
+{275}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 0, re41, ss14}{284}{}
+{276}{Uh...  ¿Yo preguntar cosa?}{}{-4}{me 0, re -40, ss14}{291}{}
+{277}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me0, re41, ss13, ss-13}{318}{}
+{278}{Uh...  ¿Yo preguntar cosa?}{}{-4}{me0, re-40, ss13, ss-13}{326}{}
+{279}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 1, re41, ss14}{304}{}
+{280}{Uh...  ¿Yo preguntar cosa?}{}{-4}{me 1, re-40, ss14}{311}{}
+{281}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me1, re41, ss13, ss-13}{342}{}
+{282}{Uh...  ¿Yo preguntar cosa?}{}{-4}{me1, re-40, ss13, ss-13}{334}{}
+{283}{E:}{}{1}{}{0}{}
+{284}{¿Puedo hacer algo por vos, señor?}{¿Puedo hacer algo por vos, señora?}{}{}{}{}
+{285}{R:$0, 1155-1165}{}{1}{}{298}{}
+{287}{C:}{}{1}{}{298}{}
+{288}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{626}{}
+{289}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{626}{}
+{290}{E:}{}{1}{}{0}{}
+{291}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{292}{R:$0, 1155-1165}{}{1}{}{298}{}
+{293}{C:}{}{1}{}{298}{}
+{294}{I:}{}{1}{}{0}{re-2}
+{295}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{626}{}
+{296}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{626}{}
+{297}{E:}{}{1}{}{0}{}
+{298}{¿Hay algo más en lo que pueda ayudaros?}{¿Hay algo más en lo que pueda ayudaros?}{}{}{}{}
+{300}{C:}{}{1}{}{298}{}
+{301}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{626}{}
+{302}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{626}{}
+{303}{E:}{}{1}{}{0}{}
+{304}{Vaya, hola otra vez, @pcname@. Espero que estéis bien. ¿Qué necesitáis?}{Vaya, hola otra vez, @pcname@. Espero que estéis bien. ¿Qué necesitáis?}{}{}{}{}
+{305}{R:$0, 1155-1165}{}{1}{}{298}{}
+{306}{A:}{}{1}{}{298}{re+2}
+{307}{C:}{}{1}{}{298}{}
+{308}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{626}{}
+{309}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{626}{}
+{310}{E:}{}{1}{}{0}{}
+{311}{¿Qué ocurre, @pcname@?}{¿Qué ocurre, @pcname@?}{}{}{}{}
+{312}{R:$0, 1155-1165}{}{1}{}{298}{}
+{313}{I:}{}{1}{}{0}{re-2}
+{314}{C:}{}{1}{}{298}{}
+{315}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{626}{}
+{316}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{626}{}
+{317}{E:}{}{1}{}{0}{}
+{318}{¿Puedo hacer algo por vos, señor?}{¿Puedo hacer algo por vos, señora?}{}{}{}{}
+{319}{R:$0, 1155-1165}{}{1}{}{355}{}
+{321}{¿Podríais indicarme cómo llegar a la casa de Victor Misk?}{}{5}{ss12, ss-13}{350}{}
+{322}{¿Yo buscar casa Misk?}{}{-4}{ss12, ss-13}{350}{}
+{323}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{626}{}
+{324}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{626}{}
+{325}{E:}{}{1}{}{0}{}
+{326}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{327}{R:$0, 1155-1165}{}{1}{}{355}{}
+{328}{I:}{}{1}{}{0}{re-2}
+{329}{¿Podríais indicarme cómo llegar a la casa de Victor Misk?}{}{5}{ss12, ss-13}{350}{}
+{330}{¿Yo buscar casa Misk?}{}{-4}{ss12, ss-13}{350}{}
+{331}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{626}{}
+{332}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{626}{}
+{333}{E:}{}{1}{}{0}{}
+{334}{¿Qué ocurre, @pcname@?}{¿Qué ocurre, @pcname@?}{}{}{}{}
+{335}{R:$0, 1155-1165}{}{1}{}{355}{}
+{336}{I:}{}{1}{}{0}{re-2}
+{337}{¿Podríais indicarme cómo llegar a la casa de Victor Misk?}{}{5}{ss12, ss-13}{350}{}
+{338}{¿Yo buscar casa Misk?}{}{-4}{ss12, ss-13}{350}{}
+{339}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{626}{}
+{340}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{626}{}
+{341}{E:}{}{1}{}{0}{}
+{342}{Vaya, hola otra vez, @pcname@. Espero que estéis bien. ¿Qué necesitáis?}{Vaya, hola otra vez, @pcname@. Espero que estéis bien. ¿Qué necesitáis?}{}{}{}{}
+{343}{R:$0, 1155-1165}{}{1}{}{298}{}
+{344}{C:}{}{1}{}{298}{re+2}
+{345}{¿Podríais indicarme cómo llegar a la casa de Victor Misk?}{}{5}{ss12, ss-13}{350}{}
+{346}{¿Yo buscar casa Misk?}{}{-4}{ss12, ss-13}{350}{}
+{347}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{626}{}
+{348}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{626}{}
+{349}{E:}{}{1}{}{0}{}
+{350}{Oh. La residencia de los Misk está en el 9 de la Calle del Lobo Gris.}{Oh. La residencia de los Misk está en el 9 de la Calle del Lobo Gris.}{}{}{}{}
+{351}{R:$0, 1155-1165}{}{1}{}{298}{}
+{352}{A:}{}{1}{}{298}{re+2}
+{353}{C:}{}{1}{}{298}{}
+{354}{E:}{}{1}{}{0}{}
+{355}{¿Hay algo más en lo que pueda ayudaros?}{¿Hay algo más en lo que pueda ayudaros?}{}{}{}{}
+{357}{¿Podríais indicarme cómo llegar a la casa de Victor Misk?}{}{5}{ss12, ss-13}{350}{}
+{358}{¿Yo buscar casa Misk?}{}{-4}{ss12, ss-13}{350}{}
+{359}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{626}{}
+{360}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{626}{}
+{361}{E:}{}{1}{}{0}{}
+{362}{G:}{G:}{}{}{}{}
+{363}{Hola. ¿Puedo haceros una pregunta?}{}{5}{me 0, re41}{372}{}
+{364}{Eso ha sido bastante descortés. Me gustaría haceros una pregunta...}{}{5}{me 0, re -40}{378}{}
+{365}{Hola.  ¿Puedo haceros una pregunta?}{}{5}{me 1, re41}{389}{}
+{366}{Eso ha sido bastante descortés. Me gustaría haceros una pregunta...}{}{5}{me 1, re-40}{395}{}
+{367}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 0, re41}{372}{}
+{368}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 0, re -40}{378}{}
+{369}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 1, re41}{389}{}
+{370}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 1, re-40}{395}{}
+{371}{E:}{}{1}{}{0}{}
+{372}{¿Qué necesitáis, señor?}{¿Qué necesitáis, señora?}{}{}{}{}
+{374}{C:}{}{1}{}{384}{}
+{375}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{634}{}
+{376}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{377}{E:}{}{1}{}{0}{}
+{378}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{379}{I:}{}{1}{}{0}{re-2}
+{380}{C:}{}{1}{}{384}{}
+{381}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{634}{}
+{382}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{383}{E:}{}{1}{}{0}{}
+{384}{¿Alguna cosa más?}{¿Alguna cosa más?}{}{}{}{}
+{385}{C:}{}{1}{}{384}{}
+{386}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{634}{}
+{387}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{388}{E:}{}{1}{}{0}{}
+{389}{Vaya, hola otra vez, @pcname@. ¿Qué puedo hacer por vos?}{Vaya, hola otra vez, @pcname@. ¿Qué puedo hacer por vos?}{}{}{}{}
+{390}{A:}{}{1}{}{384}{re+2}
+{391}{C:}{}{1}{}{384}{}
+{392}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{634}{}
+{393}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{394}{E:}{}{1}{}{0}{}
+{395}{¿Qué ocurre, @pcname@?}{¿Qué ocurre, @pcname@?}{}{}{}{}
+{396}{I:}{}{1}{}{0}{re-2}
+{397}{C:}{}{1}{}{384}{}
+{398}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{634}{}
+{399}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{400}{E:}{}{1}{}{0}{}
+{401}{G:}{G:}{}{}{}{}
+{402}{Hola. ¿Puedo haceros una pregunta?}{}{5}{me 0, re41}{411}{}
+{403}{Eso ha sido bastante descortés. Me gustaría haceros una pregunta...}{}{5}{me 0, re -40}{418}{}
+{404}{Hola. ¿Puedo haceros una pregunta?}{}{5}{me 1, re41}{431}{}
+{405}{Eso ha sido bastante descortés. Me gustaría haceros una pregunta...}{}{5}{me 1, re-40}{438}{}
+{406}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 0, re41}{411}{}
+{407}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 0, re -40}{418}{}
+{408}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 1, re41}{431}{}
+{409}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 1, re-40}{438}{}
+{410}{E:}{}{1}{}{0}{}
+{411}{¿Qué necesitáis, señor?}{¿Qué necesitáis, señora?}{}{}{}{}
+{412}{R:$0,1175-1184}{}{1}{}{425}{}
+{413}{A:}{}{1}{}{425}{re+2}
+{414}{C:}{}{1}{}{425}{}
+{415}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{634}{}
+{416}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{417}{E:}{}{1}{}{0}{}
+{418}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{419}{R:$0,1175-1184}{}{1}{}{425}{}
+{420}{I:}{}{1}{}{0}{re-2}
+{421}{C:}{}{1}{}{425}{}
+{422}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{634}{}
+{423}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{424}{E:}{}{1}{}{0}{}
+{425}{¿Alguna cosa más?}{¿Alguna cosa más?}{}{}{}{}
+{427}{C:}{}{1}{}{425}{}
+{428}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{634}{}
+{429}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{430}{E:}{}{1}{}{0}{}
+{431}{Vaya, hola otra vez, @pcname@. ¿Qué puedo hacer por vos?}{Vaya, hola otra vez, @pcname@. ¿Qué puedo hacer por vos?}{}{}{}{}
+{432}{R:$0,1175-1184}{}{1}{}{425}{}
+{433}{A:}{}{1}{}{425}{re+2}
+{434}{C:}{}{1}{}{425}{}
+{435}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{634}{}
+{436}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{437}{E:}{}{1}{}{0}{}
+{438}{¿Qué ocurre, @pcname@?}{¿Qué ocurre, @pcname@?}{}{}{}{}
+{439}{R:$0,1175-1184}{}{1}{}{425}{}
+{440}{I:}{}{1}{}{0}{re-2}
+{441}{C:}{}{1}{}{425}{}
+{442}{¿Cómo puedo llegar a Qintarra?}{}{5}{ss8, ss-8}{634}{}
+{443}{Yo querer ir a Qientarda.}{}{-4}{ss8, ss-8}{634}{}
+{444}{E:}{}{1}{}{0}{}
+{445}{G:}{G:}{}{}{}{}
+{446}{Hola. ¿Puedo haceros una pregunta?}{}{5}{me 0, re41}{455}{}
+{447}{Eso ha sido bastante descortés. Me gustaría haceros una pregunta...}{}{5}{me 0, re -40}{462}{}
+{448}{Hola. ¿Puedo haceros una pregunta?}{}{5}{me 1, re41}{475}{}
+{449}{Eso ha sido bastante descortés. Me gustaría haceros una pregunta...}{}{5}{me 1, re-40}{482}{}
+{450}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 0, re41}{455}{}
+{451}{Uh... ¿Yo preguntar cosa?}{}{-4}{me 0, re -40}{462}{}
+{452}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 1, re41}{475}{}
+{453}{Uh... ¿Yo preguntar cosa?}{}{-4}{me 1, re-40}{482}{}
+{454}{E:}{}{1}{}{0}{}
+{455}{¿Qué necesitáis, señor?}{¿Qué necesitáis, señora?}{}{}{}{}
+{456}{R:$0,1090-1099}{}{1}{}{469}{}
+{457}{¿Podéis decirme cómo llegar a Qintarra?}{}{5}{ss 8}{682}{}
+{458}{Yo querer ir a Qientarda.}{}{-4}{ss 8}{682}{}
+{459}{C:}{}{1}{ss -7}{469}{}
+{460}{C:}{}{1}{ss 9}{469}{}
+{461}{E:}{}{1}{}{0}{}
+{462}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{463}{R:$0,1090-1099}{}{1}{}{469}{}
+{464}{¿Podríais decirme cómo llegar a Qintarra?}{}{5}{ss 8}{682}{}
+{465}{Yo querer ir a Qientarda.}{}{-4}{ss 8}{682}{}
+{466}{C:}{}{1}{ss -7}{469}{}
+{467}{C:}{}{1}{ss 9}{469}{}
+{468}{E:}{}{1}{}{0}{}
+{469}{¿Alguna cosa más?}{¿Alguna cosa más?}{}{}{}{}
+{470}{¿Podríais decirme cómo llegar a Qintarra?}{}{5}{ss 8}{682}{}
+{471}{Yo querer ir a Qientarda.}{}{-4}{ss 8}{682}{}
+{472}{C:}{}{1}{ss -7}{469}{}
+{473}{C:}{}{1}{ss 9}{469}{}
+{474}{E:}{}{1}{}{0}{}
+{475}{Vaya, hola otra vez, @pcname@. ¿Qué puedo hacer por vos?}{Vaya, hola otra vez, @pcname@. ¿Qué puedo hacer por vos?}{}{}{}{}
+{476}{R:$0,1090-1099}{}{1}{}{469}{}
+{477}{¿Podéis decirme cómo llegar a Qintarra?}{}{5}{ss 8}{682}{}
+{478}{Yo querer ir a Qientarda.}{}{-4}{ss 8}{682}{}
+{479}{C:}{}{1}{ss -7}{469}{}
+{480}{C:}{}{1}{ss 9}{469}{}
+{481}{E:}{}{1}{}{0}{}
+{482}{¿Qué ocurre, @pcname@?}{¿Qué ocurre, @pcname@?}{}{}{}{}
+{483}{R:$0,1090-1099}{}{1}{}{469}{}
+{484}{¿Podéis decirme cómo llegar a Qintarra?}{}{5}{ss 8}{682}{}
+{485}{Yo querer ir a Qientarda.}{}{-4}{ss 8}{682}{}
+{486}{C:}{}{1}{ss -7}{469}{}
+{487}{C:}{}{1}{ss 9}{469}{}
+{488}{E:}{}{1}{}{0}{}
+{489}{G:}{G:}{}{}{}{}
+{490}{Hola. ¿Puedo haceros una pregunta?}{}{5}{me 0, re41}{499}{}
+{491}{Eso ha sido bastante descortés. Me gustaría haceros una pregunta...}{}{5}{me 0, re -40}{504}{}
+{492}{Hola. ¿Puedo haceros una pregunta?}{}{5}{me 1, re41}{513}{}
+{493}{Eso ha sido bastante descortés. Me gustaría haceros una pregunta...}{}{5}{me 1, re-40}{518}{}
+{494}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 0, re41}{499}{}
+{495}{Uh... ¿Yo preguntar cosa?}{}{-4}{me 0, re -40}{504}{}
+{496}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 1, re41}{513}{}
+{497}{Uh... ¿Yo preguntar cosa?}{}{-4}{me 1, re-40}{518}{}
+{498}{E:}{}{1}{}{0}{}
+{499}{¿Qué necesitáis, señor?}{¿Qué necesitáis, señora?}{}{}{}{}
+{500}{R:$0,1110-1117}{}{1}{}{509}{}
+{501}{A:}{}{1}{}{509}{re+2}
+{502}{C:}{}{1}{}{509}{}
+{503}{E:}{}{1}{}{0}{}
+{504}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{505}{R:$0,1110-1117}{}{1}{}{509}{}
+{506}{I:}{}{1}{}{0}{re-2}
+{507}{C:}{}{1}{}{509}{}
+{508}{E:}{}{1}{}{0}{}
+{509}{¿Alguna cosa más?}{¿Alguna cosa más?}{}{}{}{}
+{511}{C:}{}{1}{}{509}{}
+{512}{E:}{}{1}{}{0}{}
+{513}{Vaya, hola otra vez, @pcname@. ¿Qué puedo hacer por vos?}{Vaya, hola otra vez, @pcname@. ¿Qué puedo hacer por vos?}{}{}{}{}
+{514}{R:$0,1110-1117}{}{1}{}{509}{}
+{516}{C:}{}{1}{}{509}{}
+{517}{E:}{}{1}{}{0}{}
+{518}{¿Qué ocurre, @pcname@?}{¿Qué ocurre, @pcname@?}{}{}{}{}
+{519}{R:$0,1110-1117}{}{1}{}{509}{}
+{520}{I:}{}{1}{}{0}{re-2}
+{521}{C:}{}{1}{}{509}{}
+{522}{E:}{}{1}{}{0}{}
+{533}{No sé, no me gustan los de vuestra clase...}{No sé, no me gustan las de vuestra clase...}{}{}{}{}
+{534}{Si pudierais dedicarme sólo un momento de vuestro tiempo...}{}{5}{}{538}{re45}
+{535}{¿Te apetece una muerte dolorosa, idiota?}{}{5}{}{0}{lf1 1, re-10, fl 548}
+{536}{Ni a mí la vuestra.  Sin embargo, necesito información.}{}{5}{}{538}{}
+{537}{No tengo necesidad de oír insultos. Me marcho.}{}{5}{}{0}{}
+{538}{Bien, mientras conozcamos nuestras respectivas posturas...  ¿Qué necesitáis?}{Bien, mientras conozcamos nuestras respectivas posturas...  ¿Qué necesitáis?}{}{}{}{}
+{539}{¿Puedo haceros una pregunta?}{}{5}{ gf2342 1, gf11 1, lf12 1}{177}{}
+{540}{¿Puedo haceros una pregunta?}{}{5}{ GF2342 0, lf11 0}{187}{}
+{541}{¿Puedo preguntaros algo?}{}{5}{ GF2342 1,  lf12 0, lf11 0}{238}{}
+{542}{¿Puedo haceros una pregunta?}{}{5}{gf2342 0, lf11 1}{187}{}
+{543}{Ha habido un tremendo accidente de dirigible en las colinas.}{}{5}{gf2342 0, lf11 0}{226}{}
+{544}{¿Puedo haceros una pregunta?}{}{5}{GF2342 1,  lf12 1, lf11 0}{172}{}
+{547}{Quizás más tarde. Debo marcharme.}{}{5}{}{0}{}
+{548}{¡Pero, será posible! ¡Dejadme en paz, antes de que llame al alguacil para que os dé una buena paliza!}{¡Pero, será posible! ¡Dejadme en paz, antes de que llame al alguacil para que os dé una buena paliza!}{}{}{}{}
+{549}{¡No tengo nada más que deciros, señor!}{¡No tengo nada más que deciros, señora!}{}{}{}{}
+{553}{Oh, sí, señor... Lo siento, señor, no sé lo que estaba pensando. Por favor, ¿en qué puedo ayudaros?}{Oh, sí, señora... Lo siento, señora, no sé lo que estaba pensando. Por favor, ¿en qué puedo ayudaros?}{}{}{}{}
+{554}{Necesito información.}{}{5}{ gf2342 1, gf11 1, lf12 1}{177}{}
+{555}{Necesito información.}{}{5}{ GF2342 0, lf11 0}{187}{}
+{556}{Necesito información.}{}{5}{GF2342 1,  lf11 0, ar-21}{238}{}
+{557}{Necesito información.}{}{5}{gf2342 0, lf11 1}{187}{}
+{558}{Ha habido un tremendo accidente de dirigible en las colinas.}{}{5}{gf2342 0, lf11 0}{226}{}
+{559}{Necesito información.}{}{5}{ GF2342 1,  lf11 0, ar21}{172}{}
+{562}{Quizás más tarde. Debo irme.}{}{5}{}{0}{}
+{568}{Encuentro vuestra presencia desagradable, por decirlo educadamente.}{Encuentro vuestra presencia desagradable, por decirlo educadamente.}{}{}{}{}
+{569}{Si pudierais sólo dedicarme un momento de vuestro tiempo...}{}{5}{}{578}{re45}
+{570}{El sentimiento es mutuo... Pero necesito algo de información.}{}{5}{}{578}{}
+{577}{Si así es como os sentís, entonces os dejo.}{}{5}{}{0}{}
+{578}{Bueno... Mientras mantengáis un tono correcto, puede que me digne a hablaros un momento. ¿Qué es lo que queréis?}{Bueno... Mientras mantengáis un tono correcto, puede que me digne a hablaros un momento. ¿Qué es lo que queréis?}{}{}{}{}
+{579}{¿Puedo haceros una pregunta?}{}{5}{ss3}{27}{}
+{580}{¿Puedo haceros una pregunta?}{}{5}{ ss-2}{55}{}
+{581}{¿Puedo haceros una pregunta?}{}{5}{GF2030 1, lf10 0}{87}{}
+{582}{¿Un tono correcto? ¿Qué me decís de un rodillazo en la cara?}{}{5}{}{0}{lf1 1, re-10, fl 588}
+{583}{Pensándolo mejor, debo irme.}{}{5}{}{0}{}
+{584}{}{}{}{}{}{}
+{585}{}{}{}{}{}{}
+{586}{}{}{}{}{}{}
+{587}{}{}{}{}{}{}
+{588}{¡Si no abandonáis mi presencia de inmediato, me veré en la obligación de llamar a un oficial para que os saque de aquí a patadas!}{¡Si no abandonáis mi presencia de inmediato, me veré en la obligación de llamar a un oficial para que os saque de aquí a patadas!}{}{}{}{}
+{589}{}{}{}{}{}{}
+{590}{}{}{}{}{}{}
+{591}{}{}{}{}{}{}
+{592}{}{}{}{}{}{}
+{593}{Oh, sí, señor... Lo siento, señor, no sé lo que estaba pensando. Por favor, ¿en qué puedo ayudaros?}{Oh, sí, señora... Lo siento, señora, no sé lo que estaba pensando. Por favor, ¿en qué puedo ayudaros?}{}{}{}{}
+{594}{Necesito información.}{}{5}{ss3}{27}{}
+{595}{Necesito información.}{}{5}{ ss-2}{55}{}
+{596}{Necesito información.}{}{5}{GF2030 1, lf10 0}{87}{}
+{597}{Es demasiado tarde para eso. Causaros dolor es el único recurso que me queda.}{}{5}{}{0}{lf1 1, re-10, fl 588}
+{598}{Pensándolo mejor, debo irme.}{}{5}{}{0}{}
+{599}{}{}{}{}{}{}
+{600}{}{}{}{}{}{}
+{601}{}{}{}{}{}{}
+{602}{}{}{}{}{}{}
+{603}{}{}{}{}{}{}
+{604}{Es un tanto ermitaño, ése. Nadie entra a verle, por lo que he oído. Si queréis reíros un rato, de todas formas, visitad al viejo Cedric Appleby, su principal competidor. Vive en el 1 del Camino Bajo del Derviche, en la esquina de Derviche y Ronda Cabeza de León, creo.}{Es un tanto ermitaño, ese. Nadie entra a verle, por lo que he oído. Si queréis reíros un rato, de todas formas, visitad al viejo Cedric Appleby, su principal competidor. Vive en el 1 de Carretera del Bajo Dervish, en la esquina de Derviche y Ronda Cabeza de León, creo.}{}{}{}{ru2198}
+{605}{¿Por qué iba a reírme?}{}{5}{}{614}{}
+{606}{¿Por qué? ¿Él ser tonto de bote?}{}{-4}{}{614}{}
+{607}{}{}{}{}{}{}
+{608}{}{}{}{}{}{}
+{609}{}{}{}{}{}{}
+{610}{}{}{}{}{}{}
+{611}{}{}{}{}{}{}
+{612}{}{}{}{}{}{}
+{613}{}{}{}{}{}{}
+{614}{Él odia al viejo Gilbert, y cómo. Se pone como loco cuando le mencionas el nombre de Bates. Siempre está intentando desacreditar a Bates de una manera u otra.}{Él odia al viejo Gilbert, y cómo. Se pone como loco cuando le mencionas el nombre de Bates. Siempre está intentando desacreditar a Bates de una manera u otra.}{}{}{}{}
+{615}{¿Por qué?}{}{1}{}{622}{}
+{616}{Gracias por la información.}{}{5}{}{82}{}
+{617}{Grascias.}{}{-4}{}{82}{}
+{618}{}{}{}{}{}{}
+{619}{}{}{}{}{}{}
+{620}{}{}{}{}{}{}
+{621}{}{}{}{}{}{}
+{622}{Envidia. Bates es un genio, y Appleby no sería capaz de hacer un motor de vapor decente ni aunque su vida dependiera de ello.}{Envidia. Bates es un genio, y Appleby no sería capaz de hacer un motor de vapor decente ni aunque su vida dependiera de ello.}{}{}{}{}
+{623}{Ya veo. Gracias por vuestro tiempo.}{}{5}{}{82}{}
+{624}{Grascias.}{}{-4}{}{82}{}
+{625}{¡La Isla de la Desesperación!  [Te mira con espanto] ... Bueno, supongo que podríais intentar buscarla en Ashbury.  Pero nadie en su sano juicio "querría" ir a esa isla depravada!}{¡La Isla de la Desesperación!  [Te mira con espanto] ... Bueno, supongo que podríais intentar buscarla en Ashbury.  Pero nadie en su sano juicio "querría" ir a esa isla depravada!}{}{}{}{re-3}
+{626}{Hmmm... No lo tengo claro. Quizás deberíais preguntar a los buenos ciudadanos de Aguastranquilas.}{Hmmm... No lo tengo claro. Quizás deberíais preguntar a los buenos ciudadanos de Aguastranquilas.}{}{}{}{}
+{627}{Gracias por la información.}{}{5}{}{0}{}
+{628}{Grascias.}{}{-4}{}{0}{}
+{629}{¿Puedo preguntaros donde se encuentra Aguastranquilas?}{}{5}{ar-10}{631}{}
+{630}{¿Dónde estar Fraguas Trasquilas?}{}{-4}{ar-10}{631}{}
+{631}{Por supuesto que sí. Está justo aquí. [Marcan un lugar en tu mapa.]}{Por supuesto que sí. Está justo aquí. [Marcan un lugar en tu mapa.]}{}{}{}{mm10}
+{632}{Gracias por la información.}{}{5}{}{0}{}
+{633}{Grascias.}{}{-4}{}{0}{}
+{634}{Hmmm... no lo sé exactamente. Si no recuerdo mal, está en algún sitio cercano a Aguastranquilas.}{Hmmm... no lo sé exactamente. Si no recuerdo mal, está en algún sitio cercano a Aguastranquilas.}{}{}{}{}
+{635}{Gracias por la información.}{}{5}{ar10}{0}{}
+{636}{Grascias.}{}{-4}{ar10}{0}{}
+{637}{¿Puedo preguntaros donde se encuentra Aguastranquilas?}{}{5}{ar-10}{639}{}
+{638}{¿Donde estar Fraguas Trasquilas?}{}{-4}{ar-10}{639}{}
+{639}{Claro. Está justo aquí. [Marcan un lugar en tu mapa.]}{Claro. Está justo aquí. [Marcan un lugar en tu mapa.]}{}{}{}{mm10}
+{640}{Gracias por la información.}{}{5}{}{0}{}
+{641}{Grascias.}{}{-4}{}{0}{}
+{650}{Por supuesto. Mirad, os lo mostraré en vuestro mapa.}{Por supuesto. Mirad, os lo mostraré en vuestro mapa.}{}{}{}{mm5}
+{651}{Gracias por la información.}{}{5}{}{0}{}
+{652}{Según los rumores hay unas ruinas de un antiguo templo, justo al este de aquí. ¡La gente dice que podrían albergar tesoros inimaginables!}{Según los rumores hay unas ruinas de un antiguo templo, justo al este de aquí. ¡La gente dice que podrían albergar tesoros inimaginables!}{}{}{}{mm56, gf2751 1}
+{653}{K:}{}{1}{}{130}{}
+{654}{E:}{}{1}{}{0}{}
+{655}{}{}{}{}{}{}
+{656}{}{}{}{}{}{}
+{657}{}{}{}{}{}{}
+{658}{}{}{}{}{}{}
+{659}{}{}{}{}{}{}
+{660}{Supongo que no... ¿Qué es lo que queréis de mí?}{Supongo que no... ¿Qué es lo que queréis de mí?}{}{}{}{}
+{661}{Necesito información.}{}{5}{ss3}{27}{}
+{662}{Necesito información.}{}{5}{ ss-2}{55}{}
+{663}{Necesito información.}{}{5}{GF2030 1, lf10 0}{87}{}
+{664}{¡Quiero que gritéis de dolor, cerdo analfabeto!}{}{5}{}{0}{lf1 1, re-10, fl 588}
+{665}{Pensándolo mejor, debo irme.}{}{5}{}{0}{}
+{666}{}{}{}{}{}{}
+{667}{}{}{}{}{}{}
+{668}{}{}{}{}{}{}
+{669}{}{}{}{}{}{}
+{670}{Hmmm. Supongo que tenéis razón, señor. ¿Qué es lo que queréis de mí?}{Hmmm. Supongo que tenéis razón, señora. ¿Qué es lo que queréis de mí?}{}{}{}{}
+{671}{Necesito información.}{}{5}{ gf2342 1, gf11 1, lf12 1}{177}{}
+{672}{Necesito información.}{}{5}{ GF2342 0, lf11 0}{187}{}
+{673}{Necesito información.}{}{5}{GF2342 1,  lf11 0, ar-21}{238}{}
+{674}{Necesito información.}{}{5}{gf2342 0, lf11 1}{187}{}
+{675}{Ha habido un tremendo accidente de dirigible en las colinas.}{}{5}{gf2342 0, lf11 0}{226}{}
+{676}{Necesito información.}{}{5}{ GF2342 1,  lf11 0, ar21}{172}{}
+{679}{Quizás más tarde. Debo irme.}{}{5}{}{0}{}
+{680}{}{}{}{}{}{}
+{681}{}{}{}{}{}{}
+{682}{Hmm...  No lo sé. Podríais intentar preguntarle a Burl'on. Vive un poco al norte de El Martillo Batiente.}{Hmm...  No lo sé. Podríais intentar preguntarle a Burl'on. Vive un poco al norte de El Martillo Batiente.}{}{}{}{gf2754 1}
+{683}{Gracias.}{}{5}{}{469}{}
+{684}{Uh... Grascias.}{}{-4}{}{469}{}
+{685}{E:}{}{1}{}{0}{}
+{686}{}{}{}{}{}{}
+{687}{}{}{}{}{}{}
+{688}{}{}{}{}{}{}
+{689}{}{}{}{}{}{}
+{690}{G:}{G:}{}{}{}{}
+{691}{Hola. ¿Puedo haceros una pregunta?}{}{5}{me 0, re41}{700}{}
+{692}{Eso ha sido bastante descortés. Me gustaría haceros una pregunta...}{}{5}{me 0, re -40}{705}{}
+{693}{Hola. ¿Puedo haceros una pregunta?}{}{5}{me 1, re41}{714}{}
+{694}{Eso ha sido bastante descortés. Me gustaría haceros una pregunta...}{}{5}{me 1, re-40}{719}{}
+{695}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 0, re41}{700}{}
+{696}{Uh... ¿Yo preguntar cosa?}{}{-4}{me 0, re -40}{705}{}
+{697}{Uh... Hola. ¿Yo preguntar cosa?}{}{-4}{me 1, re41}{714}{}
+{698}{Uh... ¿Yo preguntar cosa?}{}{-4}{me 1, re-40}{719}{}
+{699}{E:}{}{1}{}{0}{}
+{700}{¿Qué necesitáis, señor?}{¿Qué necesitáis, señora?}{}{}{}{}
+{701}{R:$0,1185-1194}{}{1}{}{710}{}
+{703}{C:}{}{1}{}{710}{}
+{704}{E:}{}{1}{}{0}{}
+{705}{¿Qué ocurre?}{¿Qué ocurre?}{}{}{}{}
+{706}{R:$0,1185-1194}{}{1}{}{710}{}
+{707}{I:}{}{1}{}{0}{re-2}
+{708}{C:}{}{1}{}{710}{}
+{709}{E:}{}{1}{}{0}{}
+{710}{¿Alguna cosa más?}{¿Alguna cosa más?}{}{}{}{}
+{711}{}{}{}{}{}{}
+{712}{C:}{}{1}{}{710}{}
+{713}{E:}{}{1}{}{0}{}
+{714}{Vaya, hola otra vez, @pcname@. ¿Qué puedo hacer por vos?}{Vaya, hola otra vez, @pcname@. ¿Qué puedo hacer por vos?}{}{}{}{}
+{715}{R:$0,1185-1194}{}{1}{}{710}{}
+{716}{A:}{}{1}{}{710}{re+2}
+{717}{C:}{}{1}{}{710}{}
+{718}{E:}{}{1}{}{0}{}
+{719}{¿Qué ocurre, @pcname@?}{¿Qué ocurre, @pcname@?}{}{}{}{}
+{720}{R:$0,1185-1194}{}{1}{}{710}{}
+{721}{I:}{}{1}{}{0}{re-2}
+{722}{C:}{}{1}{}{710}{}
+{723}{E:}{}{1}{}{0}{}
+

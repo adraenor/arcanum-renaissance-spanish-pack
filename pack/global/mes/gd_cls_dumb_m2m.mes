@@ -1,0 +1,131 @@
+// These are class-based NPC messages, said by dumb male NPC's to male PC's
+
+// Asking for money messages start at 1000. 
+
+{1000}{Yo querer %d monedas. ¿Vale?}
+
+
+// Not enough money messages start at 2000. 
+
+{2000}{¡Tú no tener dinero!}
+
+
+
+// Offers to train a beginner cannot 3000. 
+
+{3000}{¿Qué querer tú como entrenamiento?}
+
+
+
+// Already trained messages start at 4000. 
+
+{4000}{¡Tú ya saber!}
+
+
+
+// Not ready to train messages start at 5000. 
+
+{5000}{Tú aún no saber bastante.}
+
+
+
+// Did training messages start at 6000. 
+
+{6000}{¡Tú ahora ser Aprendiz!}
+
+
+
+// No rumors messages start at 7000. 
+
+{7000}{Yo no saber nada.}
+
+
+
+// Initial great greeting messages start at 8000. 
+
+{8000}{¡Hula! ¡Tú gustar yo!}
+
+
+
+// Initial good greeting messages start at 9000. 
+
+{9000}{¡Hula!}
+
+
+// Initial neutral greeting messages start at 10000. 
+
+{10000}{¿Ehh?}
+
+
+
+// Second great greeting messages start at 11000. 
+
+{11000}{¡Hula otra vez! ¡Tú seguir gustando yo!}
+
+
+// Second good greeting messages start at 12000. 
+
+{12000}{¡Yo ver tú otra vez! ¡Hula de nuevo!}
+
+
+
+// Second neutral greeting messages start at 13000. 
+
+{13000}{Uf.}
+
+
+// Offer healing messages start at 14000. 
+
+{14000}{¿Qué cura querer?}
+
+
+
+// Finished messages start at 15000. 
+
+{15000}{¡Yo haber hecho!}
+
+
+
+
+// Greeting a PC in underwear messages start at 16000. 
+
+{16000}{¡Ehh, jeje, tú en pelotas!}
+
+
+
+
+// Greeting a PC in barbarian armor messages start at 17000. 
+
+{17000}{Tú parecer tipo duro de verdad.}
+
+
+
+
+// Fear of associates messages start at 18000. 
+
+{18000}{Tus amigos apestar.}
+
+
+
+// Body spell messages start at 19000. 
+
+{19000}{Tú parecer gracioso.}
+
+
+
+
+// Polymorph messages start at 20000. 
+
+{20000}{Hola. ¿Tú comer?}
+
+
+// Mirror image messages start at 21000. 
+
+{21000}{UNUSED}
+
+
+
+
+// Invisibility messages start at 22000. 
+
+{22000}{¡Yo no ver tú!}

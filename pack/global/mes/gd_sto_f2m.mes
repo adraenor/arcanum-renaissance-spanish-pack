@@ -1,0 +1,357 @@
+// This file contains NPC responses to being asked about the current
+// story state. Each block begins at a multiple of 100, based on
+// the story state. Within each block, there is one line for each
+// race.
+
+0 human
+1 dwarf
+2 elf
+3 half elf
+4 gnome
+5 halfling
+6 half orc
+7 half ogre
+8 dark elf
+9 ogre
+10 orc
+
+// Story state is 0
+
+{0}{Yo no soy una experta. Tal vez deberíais hablar con un mercader.}
+{1}{Parece ser de plata de primera...}
+{2}{Sé que no es élfico. Aparte de eso no puedo decirte mucho más.}
+{3}{Parece una fina pieza de joyería.}
+{4}{¡Un anillo exquisito, amigo mío! ¡Guardadlo bien!}
+{5}{Estas cosas no me interesan...}
+{6}{Nada. Nada en absoluto.}
+{7}{No tengo ni idea.}
+{8}{Preguntad en cualquier otra parte.}
+{9}{Ojalá pudiera ayudaros.}
+{10}{Nada. Nada en absoluto.}
+
+// Story state is 1
+
+{100}{Parece una empresa, pero no sé bien donde se encuentra.}
+{101}{Empresa. Empresa HUMANA, diría yo.}
+{102}{Hummm. Un nombre muy interesante para una compañía. Un  nombre MUY ANTIGUO...}
+{103}{No lo sé así de pronto... Me atrevería a decir que es una compañía o algo así.}
+{104}{Es una empresa muy respetada. No sabría decir donde se encuentra exactamente.}
+{105}{Parece algo de la gran ciudad...}
+{106}{Unos putos ricachones, diría yo. A eso suenan.}
+{107}{Ni idea.}
+{108}{Esas cosas me importan un pimiento.}
+{109}{Ni idea.}
+{110}{Unos putos ricachones, diría yo. A eso suenan.}
+
+// Story state is 2
+{200}{¡Bates! ¡Es un genio! ¡Inventó la máquina de vapor!}
+{201}{No queremos oír hablar otra vez de él, ¿entendido?}
+{202}{Un tecnólogo entrometido. Mirad lo que le ha hecho al país...}
+{203}{Es bastante inteligente para ser humano... todas esas máquinas que fabrica.}
+{204}{Un tecnólogo brillante. Me permitió ganar una fortuna el año pasado...}
+{205}{Un humano muy ocupado, siempre haciendo esas estruendosas máquinas.}
+{206}{Me han dicho que trata muy mal a sus obreros.}
+{207}{Tengo a un cuñado que solía trabajar para él.}
+{208}{Preferiría no hablar del Sr. Bates.}
+{209}{Tengo a un cuñado que solía trabajar para él.}
+{210}{Me han dicho que trata muy mal a sus obreros.}
+
+
+// Story state is 3
+{300}{¡Qué desgracia! Lo mataron hace poco...}
+{301}{Pobre Sr. Bates. En el fondo todos somos responsables de su muerte.}
+{302}{Un tecnólogo entrometido. Recibió lo que se merecía...}
+{303}{Una triste historia. Se diría que alguien lo quería mal.}
+{304}{Cuando encontraron su cuerpo fue un día triste para la industria. El Sr. Bates fue un titán de la industria.}
+{305}{Sólo sé que lo asesinaron hace poco, en misteriosas circunstancias.}
+{306}{Acabo de leer una sensacional historia en el periódico sobre su muerte. ¡Fascinante!}
+{307}{¿Me pregunto a quién habrá dejado su fortuna?}
+{308}{El Sr. Bates. Parece que hasta el destino tiene un cierto sentido de la justicia.}
+{309}{¿Me pregunto a quién habrá dejado su fortuna?}
+{310}{Acabo de leer una sensacional historia en el periódico sobre su muerte. ¡Fascinante!}
+
+
+// Story state is 4
+{400}{¿El Clan Montaña Negra? Suena a enano...}
+{401}{No le preguntes a un enano sobre clanes. Y NUNCA sobre ése.}
+{402}{Es bastante maleducado por tu parte preguntar por la casa de alguien...}
+{403}{No lo sé... los enanos suelen ser muy reservados.}
+{404}{Enanos. ¡Cielos! Son negociantes despiadados...}
+{405}{Creo que una vez oí algo sobre un clan...}
+{406}{Los enanos no hablan apenas de sus hogares...}
+{407}{A mí no me preguntes. Pregúntaselo a un enano.}
+{408}{Siguiente pregunta.}
+{409}{A mí no me preguntes. Pregúntaselo a un enano.}
+{410}{Los enanos no hablan apenas de sus hogares...}
+
+
+// Story state is 5
+{500}{¿Quieres decir la Isla Negra? No lo sé exactamente...}
+{501}{Nuestra gente sabe poco de cosas marítimas...}
+{502}{Un sitio del que más vale no hablar... aléjate de él.}
+{503}{Creo que está en alguna parte a lo largo de la costa este...}
+{504}{No tengo ni idea. Allí no hay negocios, ¿Así que a quién le importa?}
+{505}{¿Isla? ¿Una isla, quieres decir? Ugghh... toda esa agua...}
+{506}{Conocí a un trabajador del muelle que decía haber estado allí. Que pena que el tipo se ahogara.}
+{507}{No lo sé.}
+{508}{Métete en tus propios asuntos, forastero.}
+{509}{No lo sé.}
+{510}{Conocí a un trabajador del muelle que decía haber estado allí.  Que pena que el tipo se ahogara.}
+
+// Story state is 6
+{600}{No mucho. ¿Algo sobre una prisión, tal vez?}
+{601}{Una colonia penal. Un mal sitio, tengo entendido.}
+{602}{Un extraño lugar sobre el que tener una conversación educada.}
+{603}{No me viene nada a la cabeza.}
+{604}{Bastante escasa de recursos naturales, sin dinero...}
+{605}{¿Además de que sea bastante espeluznante? No mucho.}
+{606}{Enviaron allí a un primo mío sin motivo... era inocente.}
+{607}{Nada.}
+{608}{No voy a compartir nada contigo.}
+{609}{Nada.}
+{610}{Enviaron allí a un primo mío sin motivo... era inocente.}
+
+
+// Story state is 7
+{700}{Sé muy pocas cosas del pueblo enano.}
+{701}{Ésa no es la información que necesitas, amigo mío.}
+{702}{Los jefes de los clanes enanos. Viven en reclusión.}
+{703}{Se mantienen apartados de todo el mundo...}
+{704}{Una vez traté de hacer negocios mineros con ellos, sin ningún éxito...}
+{705}{Sólo unos enanos más, me parece.}
+{706}{Nunca oí hablar de ellos.}
+{707}{Unos tipos bajitos.}
+{708}{Nada. Nada en absoluto. No vuelvas a preguntar.}
+{709}{Unos tipos bajitos.}
+{710}{Nunca oí hablar de ellos.}
+
+
+// Story state is 8
+{800}{No tengo ni idea. Los elfos son muy reservados acerca de sus hogares...}
+{801}{En lo más profundo del Bosque Trémulo. Nunca la encontrarás.}
+{802}{No hablamos de esas cosas.}
+{803}{Creo que mi tátara tatarabuela vivía allí...}
+{804}{Me gustaría descubrirlo... qué madera más exquisita...}
+{805}{No lo sé exactamente... Ya tengo problemas para encontrar MI casa...}
+{806}{No he conocido a nadie que ni siquiera MINTIERA que lo sabía.}
+{807}{No lo sé.}
+{808}{NUNCA preguntes a un elfo sobre su hogar. JAMÁS.}
+{809}{No lo sé.}
+{810}{No he conocido a nadie que ni siquiera MINTIERA que lo sabía.}
+
+
+// Story state is 9
+{900}{Sé que se supone que los elfos viven allí...}
+{901}{Muy poco, y me alegro de ello.}
+{902}{Nada. Nunca he oído ni una palabra sobre el hogar de los elfos.}
+{903}{Sólo que mis antepasados provienen de allí...}
+{904}{Más bien poco, me temo.}
+{905}{Prácticamente nada, casi seguro. Un pueblo fascinante, los elfos.}
+{906}{Puedo decir que NADA de NADA.}
+{907}{Pregúntale a un elfo.}
+{908}{No hablamos de esas cosas.}
+{909}{Pregúntale a un elfo.}
+{910}{Puedo decir que NADA de NADA.}
+
+
+// Story state is 10
+{1000}{Hummm... ¿Habéis probado en el cementerio? También deberíais probar en la Sala de Archivos. A veces pueden ser de mucha ayuda en estos casos.}
+{1001}{Yo no sé nada de nada.}
+{1002}{Sí, he oído hablar de ese nombre. Creo que tuvo una muerte trágica o algo parecido. Tiene una hermosa lápida en el cementerio.}
+{1003}{Realmente ni idea.  Aguardad... Creo que tendríais que investigar en el cementerio.  O en la Sala de Archivos. Allí tienen la información sobre las defunciones en Tarant.}
+{1004}{Terwilliger... Terwilliger... me es vagamente familiar. ¡Oh! ¿Habéis mirado en el cementerio?}
+{1005}{Parece un nombre humano....}
+{1006}{No tengo absolutamente ni idea.}
+{1007}{No sé apenas nada sobre gente.}
+{1008}{Nunca pronuncies ese nombre en mi presencia...}
+{1009}{No tengo absolutamente ni idea.}
+{1010}{No sé apenas nada sobre gente.}
+
+
+// Story state is 11
+{1100}{No... Pero la biblioteca de Tarant tiene muchos libros.}
+{1101}{¿Qué? ¿Eso es un libro? No tengo ni idea...}
+{1102}{¿Has mirado en las librerías locales? ¿O en la biblioteca?}
+{1103}{Parece algo que podríais encontrar en una biblioteca...}
+{1104}{Yo me hacía la misma pregunta...}
+{1105}{¡Suena poco tranquilizador!  ¡Mantenedlo lejos de mí si lo encontráis!}
+{1106}{Probad en la biblioteca. ¿En qué otro sitio vais a encontrar libros?}
+{1107}{Yo no leo mucho.}
+{1108}{[Con malicia.] No... Aunque si encontráis alguno, decídmelo.}
+{1109}{Yo no leo mucho.}
+{1110}{Probad en la biblioteca. ¿En qué otro sitio vais a encontrar libros?}
+
+// Story state is 12
+{1200}{Un antiguo puerto, en el extremo sur del continente. Es un viaje bastante largo, por lo que he oído.}
+{1201}{¿El puerto ese? No mucho.}
+{1202}{Sé que es el centro de esa extraña religión Panarii. Pero vais a necesitar un barco muy robusto para llegar hasta allí.}
+{1203}{Creo que está en la costa Oeste. Hermosa ciudad.}
+{1204}{Una ciudad difícil para hacer negocios... no hay acceso por tren. Solamente se puede llegar hasta allí en barco.}
+{1205}{Demasiado lejos para mi gusto. El mar no es lo mío.}
+{1206}{Ni lo sé ni me importa.}
+{1207}{Casi nada.}
+{1208}{No puedo decir nada bueno sobre el sitio.}
+{1209}{Casi nada.}
+{1210}{Ni lo sé ni me importa.}
+
+// Story state is 13
+{1300}{El nombre me resulta familiar. ¿Tiene algo que ver con un libro?}
+{1301}{Me he quedado en blanco.}
+{1302}{Ese humano no me suena.}
+{1303}{Algo en las noticias... ¿En Caladon, tal vez?}
+{1304}{Se ha hablado de él recientemente... ¿Un objeto de valor?}
+{1305}{Absolutamente nada.}
+{1306}{Nada en absoluto.}
+{1307}{No sé nada de nada.}
+{1308}{Sí. Conozco al Sr. Misk. No. No voy a compartirlo con vos.}
+{1309}{No sé nada de nada.}
+{1310}{Nada en absoluto.}
+
+
+// Story state is 14
+{1400}{Nada. Ni siquiera sé si son de verdad.}
+{1401}{Malditos agitadores.}
+{1402}{Esto no es algo que se pregunte así como así a un elfo, amigo mío.}
+{1403}{Un montón de mitos y leyendas. Conjeturas en su mayoría, creo yo.}
+{1404}{¿Hay alguno?}
+{1405}{Ni lo sé ni me importa.}
+{1406}{Nada... como si existieran de verdad.}
+{1407}{No mucho.}
+{1408}{Vuelve a hacer la misma pregunta y YA VERÁS...}
+{1409}{No mucho.}
+{1410}{Nada... como si existieran de verdad.}
+
+// Story state is 15
+{1500}{Sería mejor que preguntarais a uno de esos fanáticos Panarii...}
+{1501}{Palabrería religiosa élfica.}
+{1502}{Podría deciros muchas cosas. Pero no os diré ninguna.}
+{1503}{¿Una importante figura religiosa?  Probad con un sacerdote Panarii...}
+{1504}{Nada. En el templo Panarii de la localidad os podrían ayudar mejor.}
+{1505}{Creo que no me suena demasiado ese caballero.}
+{1506}{¿Me preguntáis a mí? Ni idea.}
+{1507}{Nada en absoluto.}
+{1508}{¿Decíais algo?}
+{1509}{Nada en absoluto.}
+{1510}{¿Me preguntáis a mí? Ni idea.}
+
+
+// Story state is 16
+{1600}{Sería mejor que preguntarais a uno de esos fanáticos Panarii...}
+{1601}{Una leyenda de los elfos... una especie de dios o algo así, me parece.}
+{1602}{Podría deciros muchas cosas. Pero no os diré ninguna.}
+{1603}{¿Una figura religiosa? Probad con un sacerdote Panarii...}
+{1604}{Nada. En el templo Panarii de la localidad os podrían ayudar mejor.}
+{1605}{Creo que no me suena demasiado ese caballero.}
+{1606}{¿Me preguntáis a mí? Ni idea.}
+{1607}{Nada en absoluto.}
+{1608}{¿Decíais algo?}
+{1609}{Nada en absoluto.}
+{1610}{¿Me preguntáis a mí? Ni idea.}
+
+
+// Story state is 17
+{1700}{No se me da muy bien la geografía, pero está muy lejos, hacia el este.}
+{1701}{Está muy lejos atravesando el océano, hacia el este. Es todo lo que sé.}
+{1702}{¿Una extraña isla, llena de bestias, y puede que algo más...?}
+{1703}{Me parece que ésta la sabía... Tiene algo que ver con monstruos, ¿no?}
+{1704}{Nadie envía barcos allí. Cuántas expediciones perdidas...}
+{1705}{Nunca he oído hablar de ella.}
+{1706}{No sé absolutamente nada sobre ese sitio.}
+{1707}{Hummm. Eso no me dice absolutamente nada.}
+{1708}{No voy a compartir nada contigo.}
+{1709}{Hummm. Eso no me dice absolutamente nada.}
+{1710}{No sé absolutamente nada sobre ese sitio.}
+
+
+// Story state is 18
+{1800}{¿Ruinas? Yo he oído hablar de los YERMOS de Vendigroth, y están bien lejos, hacia el noreste.}
+{1801}{Un sitio maldito, manchado de sangre. Hacia el noreste.}
+{1802}{Una ANTIGUA ciudad, Vendigroth. No sabía que hubieran ruinas.}
+{1803}{Creo que está en alguna parte hacia el noreste.}
+{1804}{A mí ese nombre no me dice nada.}
+{1805}{¿Vendigroth? ¡Claro! ¡Está justo por encima de Leahbo!}
+{1806}{Al Noreste, diría yo. Llévate a muchos amigos. A un buen MONTÓN de ellos.}
+{1807}{Uhh... nada. Nada en absoluto.}
+{1808}{¿Por qué queréis saberlo VOS? No diré nada.}
+{1809}{Uhh... nada. Nada en absoluto.}
+{1810}{Al Noreste, diría yo.  Llévate a muchos amigos. A un buen MONTÓN de ellos.}
+
+
+// Story state is 19
+{1900}{¡Una maldita trampa para turistas! ¡Os aconsejo que evitéis la Tienda de Recuerdos!}
+{1901}{No muy lejos al norte de Caladon. ¿Un santuario?}
+{1902}{Un lugar lleno de historia y poder. Justo al norte de Caladon.}
+{1903}{Justo al norte de la vieja Caladon, cerca de la Espira Negra...}
+{1904}{Está ligado a esos Panarii, ¿no es así?}
+{1905}{No tengo ni idea de lo que estáis hablando.}
+{1906}{Cerca de Caladon. Tenía un familiar que trabajó en la Tienda de Recuerdos...}
+{1907}{¿Anillo? No sé nada sobre joyería...}
+{1908}{No preguntes sobre ese lugar. Nunca lo entenderías.}
+{1909}{¿Anillo? No sé nada sobre joyería...}
+{1910}{Cerca de Caladon. Tenía un familiar que trabajó en la Tienda de Recuerdos...}
+
+// Story state is 20
+{2000}{Su antro está justo al este del cruce de caminos...}
+{2001}{No lo sé, pero él es el culpable de todo esto...}
+{2002}{El anciano no está lejos, pero no quiere ver a nadie...}
+{2003}{Cuando lleguéis a la encrucijada, tomad el desvío de la izquierda... el monstruo...}
+{2004}{Su antro no está muy lejos de la encrucijada...}
+{2005}{Si no os importa, prefiero estar fuera de todo esto...}
+{2006}{¡Maldito elfo chiflado! Ni lo sé, ni me importa.}
+{2007}{¿Quién?}
+{2008}{El maestro no está lejos, pero no querrá ver a nadie...}
+{2009}{¿Quién?}
+{2010}{¡Maldito elfo chiflado! Ni lo sé, ni me importa.}
+
+
+// Story state is 21
+{2100}{Un maldito páramo donde vivir....}
+{2101}{Allí no hay más que muerte y desesperación, extranjero.}
+{2102}{Un destino peor que la muerte.}
+{2103}{No le deseo a NADIE la vida que llevamos aquí.}
+{2104}{No hay peor destino que te destierren aquí.}
+{2105}{Un lugar espantoso. Cómo echo de menos mi hogar...}
+{2106}{Mirad a vuestro alrededor. Bienvenidos al infierno.}
+{2107}{Un sitio horrible, horrible.}
+{2108}{Si hubiera sabido que ÉSTA era la recompensa...}
+{2109}{Un sitio horrible, horrible.}
+{2110}{Mirad a vuestro alrededor. Bienvenidos al infierno.}
+
+// Story state is 22
+{2200}{Él derrotó a Arronax, y nos maldijo a todos...}
+{2201}{Un ser maligno, realmente maligno. Que Dios nos ampare.}
+{2202}{Mago, poderoso. No os acerquéis a él.}
+{2203}{Él empezó la guerra que hubo aquí hace tantos años. ¡Maníaco!}
+{2204}{Casi nada, aparte del hecho de que él es el responsable de...}
+{2205}{¡Nada! ¡No sé nada!}
+{2206}{¡Maldito tirano! ¡Detenedle!}
+{2207}{Uhhh... ¿Quién es ése?}
+{2208}{Él controla el Vacío, ahora.}
+{2209}{Uhhh... ¿Quién es ése?}
+{2210}{¡Maldito tirano! ¡Detenedle!}
+
+// Story state is 23
+{2300}{En alguna parte, en las ruinas de la [Ciudad del Vacío], me parece...}
+{2301}{Magia. Creo que es mejor que guarde las distancias...}
+{2302}{Magia antigua, más antigua incluso que la de los elfos...}
+{2303}{He oído hablar de él... enterrado en alguna parte de la [Ciudad del Vacío]...}
+{2304}{Investiga las ruinas de la antigua [Ciudad del Vacío].}
+{2305}{Ni idea, desconocido. Lo siento.}
+{2306}{¿Quizás en alguna parte en la [Ciudad del Vacío]?}
+{2307}{No lo sé a ciencia cierta...}
+{2308}{Oí que se había perdido, pero investigad en la [Ciudad del Vacío].}
+{2309}{No lo sé a ciencia cierta...}
+{2310}{¿Quizás en alguna parte en la [Ciudad del Vacío]?}
+
+// Story state is 24
+{2400}{Se acabó el juego, camarada.}
+{2401}{Prueba ésta. Reinicia el juego.}
+{2402}{¿Qué? ¿Tás idiota? El juego se acabó.}
+{2403}{Deja de jugar esta partida y empieza otra.}
+{2404}{Oh, que mal, que mal. Ahora solo te queda salir del juego.}
+{2405}{Debes estar de coña. ¡Ya has ganado!  ¡Vete a dormir o al foro de DLAN!}
+{2406}{¿Me estás oyendo? ¡EL JUEGO SE ACABÓ, FINISHED, FINNITO, FINNI, GAME OVEEEER!}
+{2407}{¿Huh? ¿Creías que el juego se había acabado? Tendrás que esperar la próxima tradu de DLAN.}
+{2408}{¿Qué? Oye, hay otra vida ahí fuera además de los videojuegos. ¡Mueve el culoooo!}
+{2409}{¿Huh? ¿Creías que el juego se había acabado? Tendrás que esperar la próxima tradu de DLAN.}
+{2410}{¿Me estás oyendo? ¡EL JUEGO SE ACABÓ, FINISHED, FINNITO, FINNI, GAME OVEEEER!}

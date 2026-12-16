@@ -1,0 +1,111 @@
+// These are class-based PC messages, said to female NPC's based on their
+// class.
+
+// Appreciation (thanks) messages start at 1000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{1000}{Graszcias.}
+
+// priest
+{1050}{Graszcias.}
+
+// wizard
+{1100}{Gracias, dama espeluznante.}
+
+// technologist
+{1150}{Graszcias, cientotífica siñora.}
+
+// shopkeeper
+{1200}{¡Graszcias!}
+
+// guard
+{1250}{¡Graszcias!}
+
+// city_dweller
+{1300}{Graszcias, buena dama.}
+
+// villager
+{1350}{Graszcias, siñora.}
+
+// beggar
+{1400}{Graszcias, anciana.}
+
+// thief
+{1450}{¡Graszcias!}
+
+// bandit
+{1500}{Graszcias.}
+
+// Asking for rumors messages start at 2000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{2000}{¿Tú contar yo rumor?}
+
+// priest
+{2050}{¿Tú decir noticias para mí?}
+
+// wizard
+{2100}{¿Qué rumor contar?}
+
+// technologist
+{2150}{¿Qué haber de nuevo, cientotífica siñora?}
+
+// shopkeeper
+{2200}{¿Qué nuevos rumores haber?}
+
+// guard
+{2250}{¿Algo en alojamiento o noticias?}
+
+// city_dweller
+{2300}{¡Esta ciudad ser enorme! ¡Pasar muchas cosas! ¿Conocer algún rumor?}
+
+// villager
+{2350}{¿Contar rumor yo?}
+
+// beggar
+{2400}{¿Contar rumor yo?}
+
+// thief
+{2450}{Tú contar rumor yo ahora.}
+
+// bandit
+{2500}{Tú contar rumor yo ahora.}
+
+
+// Insult messages start at 3000. Each class gets 50 messages starting
+// on multiples of 50
+
+// noble
+{3000}{¡Tú caracula!}
+
+// priest
+{3050}{Tú rara.}
+
+// wizard
+{3100}{¡Tú cara globo!}
+
+// technologist
+{3150}{Tú mujer estúpida.}
+
+// shopkeeper
+{3200}{Tú mujer fea y tonta.}
+
+// guard
+{3250}{¡Tú mujer mala y tonta!}
+
+// city_dweller
+{3300}{¡Tú no gustar yo mujer estúpida!}
+
+// villager
+{3350}{¡Tú tonta del bote!}
+
+// beggar
+{3400}{¡Siñorona apestosa!}
+
+// thief
+{3450}{¡Estúpida cara de orca!}
+
+// bandit
+{3500}{Tú, apestosa y estúpida cabezahueca.}

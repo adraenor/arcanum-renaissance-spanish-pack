@@ -1,0 +1,169 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{¿Piquetes? ¿Qué es lo que quieren?}{}{5}{re41, lf1 0}{15}{ }
+{4}{Por favor, noble señor, mis motivos son de lo más inocentes, os lo aseguro.}{}{5}{re-40}{345}{re+10 }
+{5}{He hablado con el Sr. Babcock.}{}{5}{gf2428 1, gf2429 1, lf2 0}{65}{ }
+{6}{Tal vez pueda ayudar. ¿Cuál es exactamente la situación aquí?}{}{5}{lf3 1, re41}{75}{ }
+{7}{He estado pensando acerca de este problema. Creo que podría ayudar.}{}{5}{lf4 1, re41}{105}{ }
+{8}{He decidido que mataré a Throgg por vos.}{}{5}{lf6 1}{515}{qu1144 2 }
+{12}{¿Pin tetes? ¿Qué ser eso?}{}{-4}{lf1 0}{365}{lf1 1 }
+{13}{¿Tu decir que querer que yo matar a Throgg?}{}{-4}{lf1 1}{455}{ }
+{14}{E:}{}{1}{}{0}{ }
+{15}{Los orcos están nuevamente en huelga para que se les permita formar un sindicato. ¿Es que nunca aprenderán? [En su cara aparece un atisbo de comprensión.] Pero eso no es excusa para esta falta de educación, ¿no creéis? [Tiende la mano hacia ti.] Soy el Capitán Wheeler de la Guardia de Tarant.}{Los orcos están nuevamente en huelga para que se les permita formar un sindicato. ¿Es que nunca aprenderán? [En su cara aparece un atisbo de comprensión.] Pero eso no es excusa para esta falta de educación, ¿no creéis? [Tiende la mano hacia ti.] Soy el Capitán Wheeler de la Guardia de Tarant.}{}{}{}{lf1 1 }
+{16}{Yo soy @pcname@. ¿Os podría preguntar qué pretendéis hacer aquí?}{}{5}{}{25}{ }
+{25}{Si supiera que es posible hacerlo sin perder a ninguno de mis hombres, asaltaría la fábrica y mataría a todos esos malditos orcos.}{Si supiera que es posible hacerlo sin perder a ninguno de mis hombres, asaltaría la fábrica y mataría a todos esos malditos orcos.}{}{}{}{ }
+{26}{Tan sólo se manifiestan ante sus deplorables condiciones de trabajo.}{}{5}{ra7}{35}{re-15 }
+{27}{Tan sólo se manifiestan ante sus deplorables condiciones de trabajo.}{}{5}{ra-7}{55}{re-10 }
+{28}{Tal vez yo pueda ayudar. ¿Cuál es exactamente la situación aquí?}{}{5}{}{75}{ }
+{29}{Eso es lo que ocurre cuando empleáis a bestias descerebradas.}{}{5}{ra-7}{245}{ }
+{34}{Os deseo suerte para solucionar vuestro dilema, pero debo irme.}{}{5}{}{0}{lf3 1 }
+{35}{[Por un momento te mira de manera extraña.] Bueno, debo estar ciego para no haberlo notado antes, pero lleváis sangre orca corriendo por vuestras venas, ¿no es así, MUCHACHO?}{[Por un momento os mira de manera extraña.] Bueno, debo estar ciego para no haberlo notado antes, pero lleváis sangre orca corriendo por vuestras venas, ¿no es así, MUCHACHA?}{}{}{}{ }
+{36}{Mis antepasados no tienen nada que ver en esto.}{}{5}{}{45}{re+5 }
+{38}{Haríais bien en cuidar vuestras palabras, o vuestra sangre acabará derramada por el suelo.}{}{5}{}{315}{re-10 }
+{42}{Luego juzgáis a una persona tan sólo por su raza, ¿no es así?}{}{5}{}{275}{ }
+{44}{No tengo por qué quedarme a escuchar esto. ¡Que tengáis un buen día!}{}{5}{}{0}{lf3 1 }
+{45}{Estáis en lo cierto, ahora no tengo tiempo para discutir con vos sobre esto. Hay asuntos más importantes que atender. Buen día tengáis vos también, caballero.}{Estáis en lo cierto, ahora no tengo tiempo para discutir con vos sobre esto. Hay asuntos más importantes que atender. Buen día tengáis vos también, señora.}{}{}{}{ }
+{46}{Esperad, tal vez pueda ayudar. ¿Cuál es exactamente la situación aquí?}{}{5}{}{75}{ }
+{54}{Entonces, que tengáis un buen día.}{}{5}{}{0}{lf3 1 }
+{55}{Oh, vos sois uno de esos, ¿verdad? Simpatizantes de orcos... No puedo perder el tiempo con vos. Tal vez os gustaría ir a consolaros junto al "honorable" Sr. Babcock. Es aquel que está soltando estupideces a mis guardias.}{Oh, vos sois una de ésas, ¿verdad? Simpatizantes de orcos... no puedo perder el tiempo con vos. Tal vez os gustaría ir a consolaros junto al "honorable" Sr. Babcock. Es aquel que está soltando estupideces a mis guardias.}{}{}{}{gf2429 1 }
+{56}{Ya he hablado con él.}{}{5}{gf2428 1}{65}{ }
+{57}{¿Por qué sugerís semejante cosa?}{}{5}{gf2428 0}{225}{ }
+{64}{Tal vez lo haga. Que tengáis un buen día.}{}{5}{}{0}{lf3 1 }
+{65}{Bueno, estoy convencido de que los dos habréis tenido una agradable conversación acerca de cómo los pobres orcos son sencillamente unos incomprendidos.}{Bueno, estoy convencido de que los dos habréis tenido una agradable conversación acerca de cómo los pobres orcos son sencillamente unos incomprendidos.}{}{}{}{lf2 1 }
+{66}{De hecho, no comparto sus opiniones.}{}{5}{}{235}{ }
+{74}{E:}{}{5}{}{0}{lf3 1 }
+{75}{Los orcos se han apropiado de la fábrica, y dicen que no la abandonarán hasta que se les permita formar un sindicato. El verdadero problema es su maldito líder, Donn Throgg. La mayoría de esos orcos saben cual es su sitio y actúan en consecuencia. Pero Throgg les tiene exaltados. Es demasiado inteligente para su propio bien... irónicamente es su sangre humana la que le crea problemas.}{Los orcos se han apropiado de la fábrica, y dicen que no la abandonarán hasta que se les permita formar un sindicato. El verdadero problema es su maldito líder, Donn Throgg. La mayoría de esos orcos saben cual es su sitio y actúan en consecuencia. Pero Throgg les tiene exaltados. Es demasiado inteligente para su propio bien... irónicamente es su sangre humana la que le crea problemas.}{}{}{}{ }
+{76}{¿Es un semiorco?}{}{5}{}{85}{ }
+{85}{Sí, y en lugar de ocupar el lugar de la sociedad que le correspondería por nacimiento, se ha autoproclamado adalid de los orcos. Vive con ellos, trabaja con ellos y, básicamente, rechaza ser tratado de distinto modo a un orco de pura sangre. Debemos librar a la sociedad de los de su calaña, por el bien de todos.}{Sí, y en lugar de ocupar el lugar de la sociedad que le correspondería por nacimiento, se ha autoproclamado adalid de los orcos. Vive con ellos, trabaja con ellos y, básicamente, rechaza ser tratado de distinto modo a un orco de pura sangre. Debemos librar a la sociedad de los de su calaña, por el bien de todos.}{}{}{}{ }
+{86}{¿No podéis simplemente admirarlo por vivir según le dictan sus principios?}{}{5}{gf2429 0}{55}{re-10 }
+{87}{¿Y qué podríamos hacer para terminar con este encierro?}{}{5}{}{95}{ }
+{95}{Sin poner en peligro a mis hombres, lo único que se puede hacer es dejarles morir de hambre.}{Sin poner en peligro a mis hombres, lo único que se puede hacer es dejarles morir de hambre.}{}{}{}{ }
+{96}{Tal vez pueda ayudar.}{}{5}{}{105}{ }
+{105}{¿Qué proponéis?}{¿Qué proponéis?}{}{}{}{ }
+{106}{Puedo ir allí y matarle por vos.}{}{5}{}{115}{ }
+{107}{Tal vez pueda convencerle para que se rinda.}{}{5}{}{165}{qu1145 1, lf4 0, lf3 0 }
+{114}{No lo sé. ¿Alguna sugerencia?}{}{5}{}{175}{ }
+{115}{[Te rodea con el brazo, acercándote a él, y empieza a hablarte en un tono susurrante y conspirativo.] Por todos los santos, ¿habláis en serio? Eso sería fantástico, pero parece un tanto suicida, ¿no creéis? Quiero decir, un ataque frontal como ése...}{[Te rodea con el brazo, aproximándote a él, y empieza a hablarte en un tono susurrante y conspirativo.] Por todos los santos, ¿habláis en serio? Eso sería fantástico, pero parece un tanto suicida, ¿no creéis? Quiero decir, un ataque frontal semejante...}{}{}{}{ }
+{116}{No debería ser difícil. Me he visto en peores situaciones.}{}{5}{rp-1025}{145}{qu1144 1 }
+{117}{No debería ser difícil. Me he visto en peores situaciones.}{}{5}{rp1025}{125}{qu1144 1 }
+{118}{Forzaré la entrada trasera y acabaré con el por la noche, de manera furtiva.}{}{5}{sk14 15}{155}{qu1144 1 }
+{119}{Puede que estéis en lo cierto... tal vez se le pueda convencer para que se rinda.}{}{5}{}{165}{lf4 0, lf3 0, qu1145 1 }
+{125}{¡Ja! Esa sí que es buena... [Te mira fijamente por un instante] ... ¡Esperad! ¡Sois el Carnicero de Aguastranquilas! [Se percata de tu incomodidad.] Tranquilo, vuestro secreto está a salvo conmigo. Esos anarquistas practicantes del amor libre tuvieron su merecido, pavoneándose y destruyendo la estructura de nuestra sociedad.}{¡Ja! Esa sí que es buena... [Te mira fijamente por un instante] ... ¡Esperad! ¡Sois la Carnicera de Aguastranquilas! [Se percata de tu incomodidad.] Tranquila, vuestro secreto está a salvo conmigo. Esos anarquistas practicantes del amor libre tuvieron su merecido, pavoneándose y destruyendo la estructura de nuestra sociedad.}{}{}{}{ }
+{126}{Gracias, supongo.}{}{5}{}{135}{ }
+{135}{Bueno, entonces no deberíais tener problema con esta tarea, ¿no? Se han encerrado dentro, pero el propietario nos dio la llave de la puerta principal. Aquí la tenéis. Buena suerte.}{Bueno, entonces no deberíais tener problema con esta tarea, ¿no? Se han encerrado dentro, pero el propietario nos dio la llave de la puerta principal. Aquí la tenéis. Buena suerte.}{}{}{}{in-4418 }
+{136}{Consideradle muerto.}{}{5}{}{0}{qu1144 2, lf 4 0, lf 3 0 }
+{145}{Si vos lo decís... Sois un hombre más valiente que yo, no hay duda.}{Si vos lo decís... Me sorprende vuestra valentía ante una muerte segura, señora.}{}{}{}{ }
+{146}{Estoy de acuerdo con vos.}{}{5}{}{195}{qu1144 2, lf 4 0, lf 3 0 }
+{155}{¡Es una idea condenadamente buena! ¿Y pensáis que podéis lograrlo?}{¡Es una idea condenadamente buena! ¿Y pensáis que podéis lograrlo?}{}{}{}{ }
+{156}{Por supuesto. Estará muerto al amanecer.}{}{5}{}{195}{qu1144 2, lf4 0, lf3 0,lf5 1, fl 164}
+{164}{Me parece bien. Hasta el amanecer, pues.}{Me parece bien. Hasta el amanecer, pues.}{}{}{}{ }
+{165}{No sería fácil... No se fía de mí, debido a un "incidente" que se produjo durante el último motín de esas bestias. Nos vimos obligados a dispararles para proteger a los ciudadanos de Tarant. Mmmm. Tal vez si le hiciésemos saber que hay miembros de la prensa ahí fuera... sí, le podríamos dejar hablar con ellos una vez se rinda. Eso podría convencerle...}{No sería fácil... No se fía de mí, debido a un "incidente" que se produjo durante el último motín de esas bestias. Nos vimos obligados a dispararles para proteger a los ciudadanos de Tarant. Mmmm. Tal vez si le hiciésemos saber que hay miembros de la prensa ahí fuera... sí, le podríamos dejar hablar con ellos una vez se rinda. Eso podría convencerle...}{}{}{}{ }
+{166}{¿Hay miembros de la prensa ahí fuera?}{}{5}{}{495}{ }
+{175}{A menos que queráis entrar ahí y matarlo por mí, no se me ocurre nada más.}{A menos que queráis entrar ahí y matarlo por mí, no se me ocurre nada más.}{}{}{}{ }
+{176}{No debería ser difícil. Me he visto en peores situaciones.}{}{5}{rp1025}{125}{qu1144 1 }
+{177}{No debería ser difícil. Me he visto en peores situaciones.}{}{5}{rp-1025}{185}{ }
+{178}{¿No sería una opción mejor intentar convencerle para que se rinda?}{}{5}{}{205}{qu1145 1 }
+{184}{Eh, no, gracias. Que tengáis un buen día.}{}{5}{}{0}{lf4 1, lf3 0 }
+{185}{Esperad, sólo estaba bromeando... [Baja la voz] ... ¿Habláis en serio?}{Esperad, sólo estaba bromeando... [Baja la voz] ... ¿Habláis en serio?}{}{}{}{ }
+{186}{Sí. Le mataré por vos.}{}{5}{}{195}{qu1144 2, lf4 0, lf3 0 }
+{187}{No, estaba bromeando. ¿Podría intentar convencerle para que se rinda?}{}{5}{}{205}{qu1145 1 }
+{194}{No. Debo marcharme, caballero.}{}{5}{}{0}{lf4 1, lf3 0 }
+{195}{¡Ja! Me gusta vuestro estilo, señor. [Te entrega una llave.] Se han encerrado dentro, pero el propietario nos dio la llave de la puerta principal. Aquí la tenéis. Buena suerte.}{¡Ja! Me gusta vuestro estilo, señora. [Te entrega una llave.] Se han encerrado dentro, pero el propietario nos dio la llave de la puerta principal. Aquí la tenéis. Buena suerte.}{}{}{}{in-4418 }
+{196}{Consideradle muerto.}{}{5}{}{0}{ }
+{205}{Por supuesto, pero no creo que os escuche. Por eso nos está creando problemas. Porque no atenderá a razones. En serio, alguien debería colocarle una bala... Pero estoy divagando. Si realmente tenéis ganas de intentar convencerle, puede que merezca la pena.}{Por supuesto, pero no creo que os escuche. Por eso nos está creando problemas. Porque no atenderá a razones. En serio, alguien debería colocarle una bala... Pero estoy divagando. Si realmente tenéis ganas de intentar convencerle, puede que merezca la pena.}{}{}{}{ }
+{206}{Lo intentaré. ¿Sabéis de algo que pueda ayudarme a convencerle?}{}{5}{}{215}{ }
+{215}{No sé... No se fía de mí, debido a un "incidente" que se produjo durante el último motín de esas bestias. Nos vimos obligados a dispararles para proteger a los ciudadanos de Tarant. Mmmm. Tal vez si le hiciésemos saber que hay miembros de la prensa ahí fuera... Sí, le podríamos dejar hablar con ellos una vez se rinda. Eso podría convencerle...}{No sé... No se fía de mí, debido a un "incidente" que se produjo durante el último motín de esas bestias. Nos vimos obligados a dispararles para proteger a los ciudadanos de Tarant. Mmmm. Tal vez si le hiciésemos saber que hay miembros de la prensa ahí fuera... Sí, le podríamos dejar hablar con ellos una vez se rinda. Eso podría convencerle...}{}{}{}{ }
+{216}{¿Hay miembros de la prensa ahí fuera?}{}{5}{}{495}{ }
+{225}{Habláis igual que él. ¡Siempre está con eso de "respetar a todas las razas"! ¡Pamplinas! Lo único que entienden esos puñeteros orcos es la violencia.}{Habláis igual que él. ¡Siempre está con eso de "respetar a todas las razas"! ¡Pamplinas! Lo único que entienden esos puñeteros orcos es la violencia.}{}{}{}{ }
+{226}{En ese caso, tal vez debería hablar con él. Que tengáis un buen día.}{}{5}{}{0}{ }
+{227}{Mmmm. Entiendo vuestro punto de vista. ¿Cuál es exactamente la situación aquí?}{}{5}{}{75}{ }
+{235}{¡Por supuesto que no! ¡Es un jodido estúpido! No puedo aguantar a los de su calaña, os lo aseguro.}{¡Por supuesto que no! ¡Es un jodido estúpido! No puedo aguantar a los de su calaña, os lo aseguro.}{}{}{}{ }
+{236}{Bueno, tal vez pueda ayudar. ¿Cuál es exactamente la situación?}{}{5}{}{75}{ }
+{245}{¡Exacto! Por lo general son bestias dóciles, pero es muy sencillo exaltarlos, como de nuevo ha logrado Throgg.}{¡Exacto! Por lo general son bestias dóciles, pero es muy sencillo exaltarlos, como de nuevo ha logrado Throgg.}{}{}{}{ }
+{246}{¿Throgg?}{}{5}{}{255}{ }
+{255}{Sí. Donn Throgg. Es su líder. Es demasiado inteligente para su propio bien... irónicamente es su sangre humana la que le crea problemas.}{Sí. Donn Throgg. Es su líder. Es demasiado inteligente para lo que le conviene... irónicamente es su sangre humana la que le crea problemas.}{}{}{}{ }
+{256}{¿Es un semiorco?}{}{5}{}{265}{ }
+{265}{Sí, y en lugar de ocupar el lugar de la sociedad que le correspondería por nacimiento, se ha autoproclamado adalid de los orcos. Vive con ellos, trabaja con ellos y, básicamente, rechaza ser tratado de distinto modo a un orco de pura sangre. Debemos librar a la sociedad de los de su calaña, por el bien de todos.}{Sí, y en lugar de ocupar el lugar de la sociedad que le correspondería por nacimiento, se ha autoproclamado adalid de los orcos. Vive con ellos, trabaja con ellos y, básicamente, rechaza ser tratado de distinto modo a un orco de pura sangre. Debemos librar a la sociedad de los de su calaña, por el bien de todos.}{}{}{}{ }
+{266}{¿Y qué podríamos hacer para terminar con este encierro?}{}{5}{}{95}{ }
+{275}{¡Sí, si se trata de esos puñeteros semiorcos! Es gente como vos la que exalta a esas estúpidas bestias. ¡Por tener una pizca de sangre humana corriendo por vuestras venas, eso ya os hace creer que sois algo más inteligentes que los orcos de pura sangre y empezáis a alborotarlo todo! ¡Justo como hace Throgg, su líder!}{¡Sí, si se trata de esos puñeteros semiorcos! Es gente como vos la que exalta a esas estúpidas bestias. ¡Por tener una pizca de sangre humana corriendo por vuestras venas, eso ya os hace creer que sois algo más inteligentes que los orcos de pura sangre y empezáis a alborotarlo todo! ¡Justo como hace Throgg, su líder!}{}{}{}{ }
+{276}{¿Throgg? ¿Su líder es un semiorco?}{}{5}{}{285}{ }
+{285}{Sí, y en lugar de ocupar el lugar de la sociedad que le correspondería por nacimiento, se ha autoproclamado adalid de los orcos. Vive con ellos, trabaja con ellos y, básicamente, rechaza ser tratado de distinto modo a un orco de pura sangre. Debemos librar a la sociedad de los de su calaña, por el bien de todos.}{Sí, y en lugar de ocupar el lugar de la sociedad que le correspondería por nacimiento, se ha autoproclamado adalid de los orcos. Vive con ellos, trabaja con ellos y, básicamente, rechaza ser tratado de distinto modo a un orco de pura sangre. Debemos librar a la sociedad de los de su calaña, por el bien de todos.}{}{}{}{ }
+{286}{¿Luego también me mataríais a mí?}{}{5}{}{295}{ }
+{287}{¡Señor, vuestras observaciones me ofenden!}{}{5}{}{305}{ }
+{294}{Ya veo. Que tengáis un buen día.}{}{5}{}{0}{lf4 1, lf3 0 }
+{295}{No, mientras no rompáis las reglas de nuestra sociedad y permanezcáis en vuestro lugar.}{No, mientras no rompáis las reglas de nuestra sociedad y permanezcáis en vuestro lugar.}{}{}{}{ }
+{296}{¡Señor, vuestras observaciones me ofenden!}{}{5}{}{305}{ }
+{297}{Esta discusión es inútil, pero tal vez pueda ayudaros aquí.}{}{5}{}{105}{ }
+{304}{Ya veo. Que tengáis un buen día.}{}{5}{}{0}{lf4 1, lf3 0 }
+{305}{Me da igual.}{Me da igual.}{}{}{}{ }
+{306}{Esta discusión es inútil, pero tal vez pueda ayudaros aquí.}{}{5}{}{105}{ }
+{307}{Ya te importará cuando estés tirado en un charco de tu propia sangre, ¡cabrón!}{}{5}{}{0}{fl 344 ,co}
+{314}{Entonces será mejor que me vaya.}{}{5}{}{0}{lf4 1, lf3 0 }
+{315}{Mirad a vuestro alrededor, loco, hay guardias patrullando la calle. Dudo que, incluso alguien tan estúpido como vos me atacase en semejantes condiciones. Ahora, salvo que tengáis algo útil que decirme, largaos antes de que ordene a mis hombres que os den una paliza, sólo para divertirme.}{Mirad a vuestro alrededor, loca, hay guardias patrullando la calle. Dudo que incluso alguien tan estúpido como vos me atacase en semejantes condiciones. Ahora, salvo que tengáis algo útil que decirme, largaos antes de que ordene a mis hombres que os den una paliza, sólo para divertirme.}{}{}{}{ }
+{316}{Mis disculpas, señor. Mi temperamento, en ocasiones, me pierde.}{}{5}{}{325}{re+5 }
+{317}{¡Espero que vuestros hombres estén dispuestos a despegar vuestro cadáver de la acera!}{}{5}{}{0}{fl 344 ,co}
+{324}{Que tengáis un buen día, pues.}{}{5}{}{0}{lf4 1, lf3 0 }
+{325}{Bueno, supongo que no cabe esperar otra cosa de un miembro de vuestra raza.}{Bueno, supongo que no cabe esperar otra cosa de un miembro de vuestra raza.}{}{}{}{ }
+{326}{Tal vez alguien de mi raza pueda ser de ayuda aquí. ¿Cuál es exactamente la situación aquí?}{}{5}{}{335}{ }
+{334}{Os agradezco vuestra comprensión. Que tengáis un buen día.}{}{5}{}{0}{lf4 1, lf3 0 }
+{335}{Es posible. Tenéis antepasados comunes con su líder, Donn Throgg.}{Es posible. Tenéis antepasados comunes con su líder, Donn Throgg.}{}{}{}{ }
+{336}{¿Acaso ese Donn Throgg es un semiorco?}{}{5}{}{285}{ }
+{344}{Disfrutaré arrancando tu corazón, ¡cabrón!}{Disfrutaré arrancando tu corazón, ¡puta!}{}{}{}{ }
+{345}{¿Cómo podría asegurarme de eso?}{¿Cómo podría asegurarme de eso?}{}{}{}{ }
+{346}{Yo soy como los demás peones. No asumiría deciros lo que tenéis que pensar.}{}{5}{re50}{355}{ }
+{347}{No podéis. Lo mejor será que os mate por el simple placer de hacerlo.}{}{5}{}{0}{fl 344 ,co}
+{348}{Yo soy como los demás peones. No asumiría deciros lo que tenéis que pensar.}{}{5}{re-49}{355}{re50 }
+{355}{Veo que asumís vuestra posición. Eso es bueno, pues hay muchos que no aceptan el orden natural de las cosas. ¿Qué puedo hacer por vos?}{Veo que asumís vuestra posición. Eso es bueno, pues hay muchos que no aceptan el orden natural de las cosas. ¿Qué puedo hacer por vos?}{}{}{}{ }
+{356}{¿Qué está pasando aquí?}{}{5}{lf3 0, lf4 0}{15}{ }
+{357}{¿Cuál es exactamente la situación aquí?}{}{5}{lf3 1}{75}{ }
+{358}{He estado pensando acerca de este problema. Creo que podría ayudar.}{}{5}{lf4 1}{105}{ }
+{365}{¿Cómo, eres un imbécil? [Te examina con detenimiento.] Sí, supongo que lo eres. Los pi... PIQUETES son huelguistas, esto, orcos que no quieren volver a trabajar. Dicen que se les trata de manera injusta... uh, mal.}{¿Cómo, eres una imbécil? [Te examina con detenimiento.] Sí, supongo que lo eres. Los pi... PIQUETES son huelguistas, esto, orcos que no quieren volver a trabajar. Dicen que se les trata de manera injusta... uh, mal.}{}{}{}{ }
+{366}{¿Qué hacer tú para arreglar?}{}{-4}{}{375}{ }
+{375}{Para ser honesto, no sé que voy a hacer. Su líder, Donn Throgg, es el responsable de todo. Sin él...[Parece que ha tenido una idea. Te rodea con su brazo y empieza a hablar en susurros.] Es un hombre malo. Es necesario que muera. ¿Tú le matarías por mí?}{Para ser honesto, no sé que voy a hacer. Su líder, Donn Throgg, es el responsable de todo. Sin él...[Parece que ha tenido una idea. Te rodea con su brazo y empieza a hablar en susurros.] Es un hombre malo. Es necesario que muera. ¿Tú le matarías por mí?}{}{}{}{ }
+{376}{Vale.}{}{-4}{}{385}{qu1144 2 }
+{377}{Yo saber mucho. ¡Yo hablar con él para que él rendir!}{}{-4}{}{395}{qu1145 2 }
+{384}{No. Yo marchar.}{}{-4}{}{0}{ }
+{385}{¡Espléndido! Se han encerrado dentro, pero el propietario nos dio la llave de la puerta principal. Aquí la tienes. Buena suerte.}{¡Espléndido! Se han encerrado dentro, pero el propietario nos dio la llave de la puerta principal. Aquí la tienes. Buena suerte.}{}{}{}{in-4418 }
+{386}{Hum.}{}{-4}{}{0}{ }
+{395}{¡Ja! ¡Eso me gustaría verlo! Aquí está la llave de la puerta principal, ve a hablar con el amigo Throgg.}{¡Ja! ¡Eso me gustaría verlo! Aquí está la llave de la puerta principal, ve a hablar con el amigo Throgg.}{}{}{}{in-4418 }
+{396}{¡Vale!}{}{-4}{}{0}{ }
+{405}{¿Y bien? ¿Está muerto?}{¿Y bien? ¿Está muerto?}{}{}{}{ }
+{406}{Aún no.}{}{5}{}{415}{ }
+{407}{Yo aún no matar a él.}{}{-4}{}{415}{ }
+{415}{Bueno, igual podrías darte un poco de prisa, ¿eh? Estoy cansado de esperar aquí fuera.}{Bueno, igual podrías darte un poco de prisa, ¿eh? Estoy cansado de esperar aquí fuera.}{}{}{}{ }
+{416}{De acuerdo.}{}{5}{}{0}{ }
+{417}{Vale.}{}{-4}{}{0}{ }
+{425}{¿Y bien? ¿Va a salir? ¿Le has convencido para que se rinda?}{¿Y bien? ¿Va a salir? ¿Le has convencido para que se rinda?}{}{}{}{ }
+{426}{Aún no.}{}{5}{gf2441 0, gf2442 0}{415}{ }
+{427}{Yo aún no hablar con él de rendir.}{}{-4}{gf2441 0, gf2442 0}{415}{ }
+{428}{Dice que no saldrá, y que os matará si entráis.}{}{5}{gf2442 1}{505}{qu1145 6 }
+{429}{Sí. Quiere que os haga saber que saldrá de manera pacífica.}{}{5}{gf2441 1}{525}{qu1145 4, gf2452 1 }
+{435}{¿Habéis tenido una interesante charla con el amigo Babcock? ¿Os ha convencido de que los pobres orcos necesitan nuestra comprensión?}{¿Habéis tenido una interesante charla con el amigo Babcock? ¿Os ha convencido de que los pobres orcos necesitan nuestra comprensión?}{}{}{}{ }
+{436}{Le estoy ayudando a acabar con esta situación.}{}{5}{}{445}{ }
+{444}{No. Que tengáis un buen día.}{}{5}{}{0}{ }
+{445}{Haced lo que queráis. Si yo tengo ocasión, mataré a Throgg.}{Haced lo que queráis. Si yo tengo ocasión, mataré a Throgg.}{}{}{}{ }
+{446}{No lo olvidaré.}{}{5}{}{0}{ }
+{455}{¿Estáis interesado?}{Estáis interesada?}{}{}{}{ }
+{456}{Vale.}{}{-4}{}{385}{qu1144 2 }
+{457}{Yo listo. ¡Yo hablar con él para que él rendir!}{}{-4}{}{395}{qu1145 2 }
+{464}{No. Yo marchar.}{}{-4}{}{0}{ }
+{465}{¡Gracias por matar a ese cabrón de Donn Throgg por nosotros! ¡Habéis hecho un gran servicio por la ciudad de Tarant!}{¡Gracias por matar a ese cabrón de Donn Throgg por nosotros! ¡Habéis hecho un gran servicio por la ciudad de Tarant!}{}{}{}{qu1144 4 }
+{466}{Oh, en serio, no ha sido nada.}{}{5}{}{0}{gf2432 1 }
+{467}{¡Ser divertido!}{}{-4}{}{0}{gf2432 1 }
+{475}{¡Gracias por atraer a ese cabrón de Donn Throgg hasta nosotros! ¡Le habéis hecho un gran servicio a la ciudad de Tarant!}{¡Gracias por atraer a ese cabrón de Donn Throgg hasta nosotros! ¡Le habéis hecho un gran servicio a la ciudad de Tarant!}{}{}{}{ }
+{476}{Oh, en serio, no ha sido nada.}{}{5}{}{0}{gf2432 1 }
+{477}{¡¿Cómo?! ¡Tú eres el único cabrón aquí! ¡Me has engañado para que lo hiciera!}{}{5}{}{485}{re-5 }
+{485}{¡Ja! ¿En serio te lo creíste? Pensaba que nos habíamos entendido. Pero bueno, en realidad no tiene sentido darle vueltas. Queriendo o sin querer, el trabajo está hecho. Gracias de nuevo.}{¡Ja! ¿En serio te lo creíste? Pensaba que nos habíamos entendido. Pero bueno, en realidad no tiene sentido darle vueltas. Queriendo o sin querer, el trabajo está hecho. Gracias de nuevo.}{}{}{}{ }
+{486}{¡Se acabó, estás muerto!}{}{5}{}{0}{fl 344 ,co}
+{487}{De nada... supongo.}{}{5}{}{0}{gf2432 1 }
+{488}{¡Te despreciaré hasta el día de mi muerte! ¡Adiós, 'SEÑOR'!}{}{5}{}{0}{gf2432 1 }
+{495}{¿Mmm? Oh, esto... sí, por supuesto. Si conseguís que se rinda y le engañ-, eh, convencéis para que salga de manera pacífica, podremos acabar con este encierro. Pacíficamente. [Te entrega una llave.] Se han encerrado dentro, pero el propietario nos dio la llave de la puerta principal. Buena suerte.}{Mmm? Oh, esto... sí, por supuesto. Si conseguís que se rinda y le engañ-, eh, convencéis para que salga de manera pacífica, podremos acabar con este encierro. Pacíficamente. [Te entrega una llave.] Se han encerrado dentro, pero el propietario nos dio la llave de la puerta principal. Buena suerte.}{}{}{}{qu1145 2, in-4418 }
+{496}{Gracias.}{}{5}{}{0}{ }
+{505}{Luego, ¿os importaría matarle por mí?}{Luego, ¿os importaría matarle por mí?}{}{}{}{ }
+{506}{Sí, lo haré.}{}{5}{}{515}{qu1144 2 }
+{514}{Yo no asesinar. Buenos días.}{}{5}{}{0}{lf6 1 }
+{515}{¡Magnífico! La ciudad de Tarant os lo agradece.}{¡Magnífico! La ciudad de Tarant os lo agradece.}{}{}{}{ }
+{516}{Eso espero, es lo menos que pueden hacer tras haber arriesgado mi vida por ellos.}{}{5}{}{195}{ }
+{525}{Gracias, mis hombres y yo nos haremos cargo de él.}{Gracias, mis hombres y yo nos haremos cargo de él.}{}{}{}{ }
+{526}{De nada.}{}{5}{}{0}{ }
+{530}{¡Saludos, ciudadano!}{¡Saludos, ciudadana!}{}{}{}{ }
+

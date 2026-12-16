@@ -1,0 +1,352 @@
+{1}{G:}{}{}{}{}{}
+{2}{Hola.  ¿Puedo preguntaros una cosa?}{}{5}{me 0, re41, lf13 1}{19}{}
+{3}{Eso fue bastante grosero. Me gustaría preguntaros una cosa...}{}{5}{me 0, re -40, lf13 1}{26}{}
+{4}{Hola.  ¿Puedo preguntaros una cosa?}{}{5}{me0, re41, ss2, ss-13, lf13 0}{53}{}
+{5}{Eso fue bastante grosero. Me gustaría preguntaros una cosa...}{}{5}{me0, re-40, ss13, ss-13, lf13 0}{61}{}
+{6}{Hola.  ¿Puedo preguntaros una cosa?}{}{5}{me 1, re41, lf13 1}{39}{}
+{7}{Eso fue bastante grosero. Me gustaría preguntaros una cosa...}{}{5}{me 1, re-40, lf13 1}{46}{}
+{8}{Hola.  ¿Puedo preguntaros una cosa?}{}{5}{me1, re41, ss13, ss-13, lf13 0}{77}{}
+{9}{Eso fue bastante grosero. Me gustaría preguntaros algo...}{}{5}{me1, re-40, ss13, ss-13, lf13 0}{69}{}
+{10}{Uh... Hola.  ¿Yo poder preguntar tú algo?}{}{-4}{me 0, re41, lf13 1}{19}{}
+{11}{Uh...  ¿Yo poder preguntar tú algo?}{}{-4}{me 0, re -40, lf13 1}{26}{}
+{12}{Uh... Hola. ¿Yo poder preguntar tú algo?}{}{-4}{me0, re41, ss13, ss-13, lf13 0}{53}{}
+{13}{Uh...  ¿Yo poder preguntar tú algo?}{}{-4}{me0, re-40, ss13, ss-13, lf13 0}{61}{}
+{14}{Uh... Hola.  ¿Yo poder preguntar tú algo?}{}{-4}{me 1, re41, lf13 1}{39}{}
+{15}{Uh...  ¿Yo poder preguntar tú algo?}{}{-4}{me 1, re-40, lf13 1}{46}{}
+{16}{Uh... Hola.  ¿Yo poder preguntar tú algo?}{}{-4}{me1, re41, ss13, ss-13, lf13 0}{77}{}
+{17}{Uh...  ¿Yo poder preguntar tú algo?}{}{-4}{me1, re-40, ss13, ss-13, lf13 0}{69}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{¿Qué puedo hacer por vos, señor?}{¿Qué puedo hacer por vos, damisela?}{}{}{}{}
+{20}{R:$0, 1155-1165}{}{1}{}{33}{}
+{22}{C:}{}{1}{}{33}{}
+{23}{¿Por dónde voy a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{24}{Yo querer ir a Quien Farra.}{}{-4}{ss8, ss-8}{351}{}
+{25}{E:}{}{1}{}{0}{}
+{26}{¿Qué es eso?}{¿Qué es eso?}{}{}{}{}
+{27}{R:$0, 1155-1165}{}{1}{}{33}{}
+{28}{C:}{}{1}{}{33}{}
+{29}{I:}{}{1}{}{0}{re-2}
+{30}{¿Por dónde voy a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{31}{Yo querer ir a Quien Farra.}{}{-4}{ss8, ss-8}{351}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{¿Puedo ayudaros de algún modo?}{¿Puedo ayudarla de algún modo?}{}{}{}{}
+{34}{R:$0, 1155-1165}{}{1}{}{33}{}
+{35}{C:}{}{1}{}{33}{}
+{36}{¿Por dónde voy a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{37}{Yo querer ir a Quien Farra.}{}{-4}{ss8, ss-8}{351}{}
+{38}{E:}{}{1}{}{0}{}
+{39}{Vaya, hola de nuevo @pcname@. Espero que estéis bien. ¿Necesitáis algo?}{Vaya, hola de nuevo @pcname@.  Espero que estéis bien.  ¿Necesitáis algo?}{}{}{}{}
+{40}{R:$0, 1155-1165}{}{1}{}{33}{}
+{42}{C:}{}{1}{}{33}{}
+{43}{¿Por dónde voy a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{44}{Yo querer ir a Quien Farra.}{}{-4}{ss8, ss-8}{351}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{¿Qué deseáis, @pcname@?}{¿Qué deseáis, @pcname@?}{}{}{}{}
+{47}{R:$0, 1155-1165}{}{1}{}{33}{}
+{48}{I:}{}{1}{}{0}{re-2}
+{49}{C:}{}{1}{}{33}{}
+{50}{¿Por dónde voy a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{51}{Yo querer ir a Quien Farra.}{}{-4}{ss8, ss-8}{351}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{¿Qué puedo hacer por vos, señor?}{¿Qué puedo hacer por vos, damisela?}{}{}{}{}
+{54}{R:$0, 1155-1165}{}{1}{}{90}{}
+{56}{¿Podéis indicarme cómo llegar hasta la casa de Victor Misk?}{}{5}{ss12, 22-13}{85}{}
+{57}{Yo buscar casa de Misk, ¿dónde estar?}{}{-4}{ss12, 22-13}{85}{}
+{58}{¿Por dónde voy a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{59}{Yo querer ir a Quien Farra.}{}{-4}{ss8, ss-8}{351}{}
+{60}{E:}{}{1}{}{0}{}
+{61}{¿Qué deseáis?}{¿Qué deseáis?}{}{}{}{}
+{62}{R:$0, 1155-1165}{}{1}{}{90}{}
+{63}{I:}{}{1}{}{0}{re-2}
+{64}{¿Podéis indicarme cómo llegar hasta la casa de Victor Misk?}{}{5}{ss12, 22-13}{85}{}
+{65}{Yo buscar casa de Misk, ¿dónde estar?}{}{-4}{ss12, 22-13}{85}{}
+{66}{¿Por dónde voy a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{67}{Yo querer llegar a Quien Farra.}{}{-4}{ss8, ss-8}{351}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{¿Qué deseáis, @pcname@?}{¿Qué deseáis, @pcname@?}{}{}{}{}
+{70}{R:$0, 1155-1165}{}{1}{}{90}{}
+{71}{I:}{}{1}{}{0}{re-2}
+{72}{¿Podéis indicarme cómo llegar hasta la casa de Victor Misk?}{}{5}{ss12, 22-13}{85}{}
+{73}{Yo buscar casa de Misk, ¿dónde estar?}{}{-4}{ss12, 22-13}{85}{}
+{74}{¿Por dónde voy a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{75}{Yo querer ir a Quien Farra.}{}{-4}{ss8, ss-8}{351}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Vaya, hola de nuevo @pcname@.  Espero que estéis bien.  ¿Necesitáis algo?}{Vaya, hola de nuevo @pcname@.  Espero que estéis bien.  ¿Necesitáis algo?}{}{}{}{}
+{78}{R:$0, 1155-1165}{}{1}{}{33}{}
+{79}{A:}{}{1}{}{33}{re+2}
+{80}{¿Podéis indicarme cómo llegar hasta la casa de Victor Misk?}{}{5}{ss12, 22-13}{85}{}
+{81}{Yo querer ir a casa de Misk, ¿dónde estar?}{}{-4}{ss12, 22-13}{85}{}
+{82}{¿Por dónde voy a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{83}{Yo querer ir a Quien Farra.}{}{-4}{ss8, ss-8}{351}{}
+{84}{E:}{}{1}{}{0}{}
+{85}{Oh.  La residencia Misk está en el 9 de la calle del Lobo Gris. }{Oh.  La residencia Misk está en el 9 de la calle del Lobo Gris. }{}{}{}{lf13 1}
+{86}{R:$0, 1155-1165}{}{1}{}{33}{}
+{87}{A:}{}{1}{}{33}{re+2}
+{88}{C:}{}{1}{}{33}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{¿Puedo ayudaros en algo más?}{¿Puedo ayudaros en algo más?}{}{}{}{}
+{91}{R:$0, 1155-1165}{}{1}{}{90}{}
+{92}{¿Podéis indicarme cómo llegar hasta la casa de Victor Misk?}{}{5}{ss12, 22-13}{85}{}
+{93}{Yo buscar la casa de Misk. ¿Dónde estar?}{}{-4}{ss12, 22-13}{85}{}
+{94}{¿Por dónde voy a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{95}{Yo querer ir a Quien Farra.}{}{-4}{ss8, ss-8}{351}{}
+{96}{E:}{}{1}{}{0}{}
+{97}{}{}{}{}{}{}
+{98}{}{}{}{}{}{}
+{99}{}{}{}{}{}{}
+{100}{}{}{}{}{}{}
+{101}{}{}{}{}{}{}
+{102}{}{}{}{}{}{}
+{103}{}{}{}{}{}{}
+{104}{}{}{}{}{}{}
+{105}{}{}{}{}{}{}
+{106}{}{}{}{}{}{}
+{107}{}{}{}{}{}{}
+{108}{}{}{}{}{}{}
+{109}{}{}{}{}{}{}
+{110}{}{}{}{}{}{}
+{111}{}{}{}{}{}{}
+{112}{}{}{}{}{}{}
+{113}{}{}{}{}{}{}
+{114}{}{}{}{}{}{}
+{115}{}{}{}{}{}{}
+{116}{}{}{}{}{}{}
+{117}{}{}{}{}{}{}
+{118}{}{}{}{}{}{}
+{119}{}{}{}{}{}{}
+{120}{}{}{}{}{}{}
+{121}{}{}{}{}{}{}
+{122}{}{}{}{}{}{}
+{123}{}{}{}{}{}{}
+{124}{}{}{}{}{}{}
+{125}{}{}{}{}{}{}
+{126}{}{}{}{}{}{}
+{127}{}{}{}{}{}{}
+{128}{}{}{}{}{}{}
+{129}{}{}{}{}{}{}
+{130}{}{}{}{}{}{}
+{131}{}{}{}{}{}{}
+{132}{}{}{}{}{}{}
+{133}{}{}{}{}{}{}
+{134}{}{}{}{}{}{}
+{135}{}{}{}{}{}{}
+{136}{}{}{}{}{}{}
+{137}{}{}{}{}{}{}
+{138}{}{}{}{}{}{}
+{139}{}{}{}{}{}{}
+{140}{}{}{}{}{}{}
+{141}{}{}{}{}{}{}
+{142}{}{}{}{}{}{}
+{143}{}{}{}{}{}{}
+{144}{}{}{}{}{}{}
+{145}{}{}{}{}{}{}
+{146}{}{}{}{}{}{}
+{147}{}{}{}{}{}{}
+{148}{}{}{}{}{}{}
+{149}{}{}{}{}{}{}
+{150}{}{}{}{}{}{}
+{151}{}{}{}{}{}{}
+{152}{}{}{}{}{}{}
+{153}{}{}{}{}{}{}
+{154}{}{}{}{}{}{}
+{155}{}{}{}{}{}{}
+{156}{}{}{}{}{}{}
+{157}{}{}{}{}{}{}
+{158}{}{}{}{}{}{}
+{159}{}{}{}{}{}{}
+{160}{}{}{}{}{}{}
+{161}{}{}{}{}{}{}
+{162}{}{}{}{}{}{}
+{163}{}{}{}{}{}{}
+{164}{}{}{}{}{}{}
+{165}{}{}{}{}{}{}
+{166}{}{}{}{}{}{}
+{167}{}{}{}{}{}{}
+{168}{}{}{}{}{}{}
+{169}{}{}{}{}{}{}
+{170}{}{}{}{}{}{}
+{171}{}{}{}{}{}{}
+{172}{}{}{}{}{}{}
+{173}{}{}{}{}{}{}
+{174}{}{}{}{}{}{}
+{175}{}{}{}{}{}{}
+{176}{}{}{}{}{}{}
+{177}{}{}{}{}{}{}
+{178}{}{}{}{}{}{}
+{179}{}{}{}{}{}{}
+{180}{}{}{}{}{}{}
+{181}{}{}{}{}{}{}
+{182}{}{}{}{}{}{}
+{183}{}{}{}{}{}{}
+{184}{}{}{}{}{}{}
+{185}{}{}{}{}{}{}
+{186}{}{}{}{}{}{}
+{187}{}{}{}{}{}{}
+{188}{}{}{}{}{}{}
+{189}{Me alegro de veros @pcname@. Aquellos que tienen tratos con Los Clandestinos hablan muy bien de vos.  ¿...Puedo hacer algo por vos?}{Me alegro de veros @pcname@.  Aquellos que tienen tratos con Los Clandestinos hablan muy bien de vos.  ¿...Puedo hacer algo por vos?}{}{}{}{lf15 1}
+{190}{T: 4, 5, 6, 7}{}{1}{}{197}{}
+{191}{R:$0, 1145-1151}{}{1}{}{-7}{}
+{192}{¿Dónde está el mercado negro?}{}{5}{gf2390 0}{205}{}
+{194}{¿Dónde estar el negro mercado?}{}{-4}{gf2390 0}{205}{}
+{196}{E:}{}{1}{}{0}{}
+{197}{¿Necesitáis algo más?}{¿Necesitáis algo más?}{}{}{}{lf15 1}
+{198}{T: 4, 5, 6, 7}{}{1}{}{197}{}
+{199}{R:$0, 1145-1151}{}{1}{}{-7}{}
+{200}{¿Dónde está el mercado negro?}{}{5}{gf2390 0}{205}{}
+{201}{¿Dónde puedo encontrar a un instructor Hábil en Detectar Trampas?}{}{5}{tr7 1, tr7 -1, ru-2181}{248}{}
+{202}{¿Dónde estar el negro mercado?}{}{-4}{gf2390 0}{205}{}
+{203}{¿Dónde estar intrinador Jál-bil en Deteztar Trampas?}{}{-4}{tr7 1, tr7 -1, ru-2181}{248}{}
+{204}{E:}{}{1}{}{0}{}
+{205}{Podéis encontrarlo oculto en la habitación trasera de La Cebolla Llorona.}{Podéis encontrarlo oculto en la habitación trasera de La Cebolla Llorona.}{}{}{}{}
+{206}{K:}{}{1}{}{197}{}
+{207}{E:}{}{1}{}{0}{}
+{208}{¿Qué puedo hacer por vos, @pcname@?}{¿Qué puedo hacer por vos, @pcname@?}{}{}{}{lf15 1}
+{209}{T: 4, 5, 6, 7}{}{1}{}{217}{}
+{210}{¿Hay nuevas noticias?}{}{5}{}{228}{}
+{211}{¿Haber más noticias?}{}{-4}{}{228}{}
+{212}{¿Dónde está el mercado negro?}{}{5}{gf2390 0}{226}{}
+{214}{¿Dónde estar el negro mercado?}{}{-4}{gf2390 0}{226}{}
+{216}{E:}{}{1}{}{0}{}
+{217}{¿Necesitáis algo más?}{¿Necesitáis algo más?}{}{}{}{lf15 1}
+{218}{T: 4, 5, 6, 7}{}{1}{}{217}{}
+{219}{¿Hay algún "trabajo" disponible?}{}{5}{}{228}{}
+{220}{¿Haber más "trabajos"?}{}{-4}{}{228}{}
+{221}{¿Dónde está el mercado negro?}{}{5}{gf2390 0}{226}{}
+{222}{¿Dónde puedo encontrar a un instructor Hábil en Detectar Trampas?}{}{5}{tr7 1, tr7 -1, ru-2181}{248}{}
+{223}{¿Dónde estar el mercado negro?}{}{-4}{gf2390 0}{226}{}
+{224}{¿Dónde estar intrinador Jál-bil en Deteztar Trampas?}{}{-4}{tr7 1, tr7 -1, ru-2181}{248}{}
+{225}{E:}{}{1}{}{0}{}
+{226}{Podéis encontrarlo oculto en la habitación trasera de La Cebolla Llorona.}{Podéis encontrarlo oculto en la habitación trasera de La Cebolla Llorona.}{}{}{}{}
+{227}{E:}{}{1}{}{0}{}
+{228}{Lo siento @pcname@... El jefe cree que tenéis demasiados trabajos pendientes. Tal vez deberíais ocuparos de ellos primero. Entonces hablaremos de nuevos encargos...}{Lo siento @pcname@... El jefe cree que tenéis demasiados trabajos pendientes.  Tal vez deberíais ocuparos de ellos primero.  Entonces hablaremos sobre otros encargos...}{}{}{}{}
+{229}{K:}{}{1}{}{217}{}
+{230}{F:}{}{1}{}{0}{}
+{231}{¿Dónde está el mercado negro?}{}{5}{gf2390 0}{226}{}
+{232}{¿Dónde estar el negro mercado?}{}{-4}{gf2390 0}{226}{}
+{233}{E:}{}{1}{}{0}{}
+{234}{¡Alejaos de mí!  Lo sabemos todo acerca del señor Razzia... ¡Los Clandestinos no aceptan a traidores asesinos!}{¡Alejaos de mí! Lo sabemos todo acerca del señor Razzia... ¡Los Clandestinos no aceptan a traidoras asesinas!}{}{}{}{}
+{235}{¡Asesino!  ¿Pensabais que nadie se enteraría de la muerte del señor Black?  ¡Alejaos de mí, traidor!}{¡Asesina! ¿Pensabais que nadie se enteraría de la muerte del señor Black? ¡Alejaos de mí, traidora!}{}{}{}{}
+{236}{Me alegro de veros @pcname@. Aquellos que tienen tratos con Los Clandestinos hablan muy bien de vos.  ¿...Qué puedo hacer por vos?}{Me alegro de veros @pcname@. Aquellos que tienen tratos con Los Clandestinos hablan muy bien de vos.  ¿...Qué puedo hacer por vos?}{}{}{}{lf 14 1, lf 15 1}
+{237}{T: 4, 5, 6, 7}{}{1}{}{197}{}
+{238}{R:$0, 1145-1151}{}{1}{}{-7}{}
+{239}{¿Dónde está el mercado negro?}{}{5}{gf2389 0}{226}{}
+{240}{¿Dónde estar el negro mercado?}{}{-4}{gf2389 0}{226}{}
+{241}{E:}{}{1}{}{0}{}
+{242}{Me alegro de veros @pcname@. Aquellos que tienen tratos con Los Clandestinos hablan muy bien de vos.  ¿...Qué puedo hacer por vos?}{Me alegro de veros @pcname@. Aquellos que tienen tratos con Los Clandestinos hablan muy bien de vos.  ¿...Qué puedo hacer por vos?}{}{}{}{lf 14 1, lf 15 1}
+{243}{T: 4, 5, 6, 7}{}{1}{}{197}{}
+{244}{R:$0, 1145-1151}{}{1}{}{228}{}
+{245}{¿Dónde está el mercado negro?}{}{5}{gf2389 0}{226}{}
+{246}{¿Dónde estar el negro mercado?}{}{-4}{gf2389 0}{226}{}
+{247}{E:}{}{1}{}{0}{}
+{248}{¿Un instructor Hábil en Detectar Trampas?  Hmm... Intentadlo en Raíz Negra... o tal vez con el Clan Rueda. Puede que tengáis que probar un par de sitios para encontrar a alguien de fiar.}{¿Un instructor Hábil en Detectar Trampas?  Hmm... Intentadlo en Raíz Negra... o tal vez con el Clan Rueda. Puede que tengáis que probar un par de sitios para encontrar a alguien de fiar.}{}{}{}{ru2181}
+{249}{}{}{}{}{}{}
+{250}{}{}{}{}{}{}
+{251}{}{}{}{}{}{}
+{252}{}{}{}{}{}{}
+{253}{}{}{}{}{}{}
+{254}{}{}{}{}{}{}
+{255}{}{}{}{}{}{}
+{256}{}{}{}{}{}{}
+{257}{}{}{}{}{}{}
+{258}{}{}{}{}{}{}
+{259}{}{}{}{}{}{}
+{260}{G:}{}{}{}{}{}
+{261}{¿Qué estás intentando estirar?}{}{5}{}{264}{}
+{262}{¡Ehh! ¿Qué hacer tú?}{}{-4}{}{264}{}
+{263}{E:}{}{1}{}{0}{}
+{264}{¡Os ruego que me disculpéis señor!}{¡Os ruego que me disculpéis, damisela!}{}{}{}{}
+{265}{¡No juegues conmigo!}{}{5}{}{268}{}
+{266}{¡Ehh! ¡Tú no saber de qué hablar yo!}{}{-4}{}{268}{}
+{267}{E:}{}{1}{}{0}{}
+{268}{¡No sé de qué estáis hablando y me gustaría que no me hablarais en ese tono!}{¡No sé de qué estáis hablando y me gustaría que no me hablarais en ese tono!}{}{}{}{}
+{269}{¡Acabas de intentar robarme mi monedero! ¡Te he visto!}{}{5}{}{272}{}
+{270}{¡Tú intentar robarme! ¡Yo ver tú!}{}{-4}{}{272}{}
+{271}{E:}{}{1}{}{0}{}
+{272}{¡Yo no he hecho eso! ¡Os lo juro! ¡Acusarme a "mí" de algo así! ¡Esto es increíble!}{¡Yo no he hecho eso! ¡Os lo juro! ¡Acusarme a "mí" de algo así! ¡Esto es increíble!}{}{}{}{}
+{273}{¡No me mientas, ladrón!}{}{5}{}{}{lf12 0, fl 276}
+{274}{¡Tú no mentir yo! ¡Tú ser ladrón!}{}{-4}{}{}{lf12 0, fl 276}
+{275}{E:}{}{1}{}{0}{}
+{276}{[Susurrando amenazadoramente] ¿De verdad quieres empezar una pelea, chaval? ¿A quién crees que creerán los guardias... a un honrado ciudadano, o a cierto "extranjero"?  Si fuera tú, dejaría estar el asunto.}{[Susurrando amenazadoramente] ¿De verdad quieres empezar una pelea, muchacha? ¿A quién crees que creerán los guardias... a un honrado ciudadano, o a cierta "extranjera"?  Si fuera tú, dejaría estar el asunto.}{}{}{}{}
+{277}{}{}{}{}{}{}
+{278}{}{}{}{}{}{}
+{279}{}{}{}{}{}{}
+{280}{}{}{}{}{}{}
+{281}{}{}{}{}{}{}
+{282}{}{}{}{}{}{}
+{283}{}{}{}{}{}{}
+{284}{}{}{}{}{}{}
+{285}{}{}{}{}{}{}
+{286}{}{}{}{}{}{}
+{287}{}{}{}{}{}{}
+{288}{}{}{}{}{}{}
+{289}{}{}{}{}{}{}
+{290}{}{}{}{}{}{}
+{291}{}{}{}{}{}{}
+{292}{}{}{}{}{}{}
+{293}{}{}{}{}{}{}
+{294}{}{}{}{}{}{}
+{295}{}{}{}{}{}{}
+{296}{}{}{}{}{}{}
+{297}{}{}{}{}{}{}
+{298}{}{}{}{}{}{}
+{299}{}{}{}{}{}{}
+{300}{}{}{}{}{}{}
+{301}{}{}{}{}{}{}
+{302}{}{}{}{}{}{}
+{303}{}{}{}{}{}{}
+{304}{}{}{}{}{}{}
+{305}{}{}{}{}{}{}
+{306}{}{}{}{}{}{}
+{307}{}{}{}{}{}{}
+{308}{}{}{}{}{}{}
+{309}{}{}{}{}{}{}
+{310}{}{}{}{}{}{}
+{311}{}{}{}{}{}{}
+{312}{}{}{}{}{}{}
+{313}{}{}{}{}{}{}
+{314}{}{}{}{}{}{}
+{315}{}{}{}{}{}{}
+{316}{}{}{}{}{}{}
+{317}{}{}{}{}{}{}
+{318}{}{}{}{}{}{}
+{319}{}{}{}{}{}{}
+{320}{}{}{}{}{}{}
+{321}{}{}{}{}{}{}
+{322}{}{}{}{}{}{}
+{323}{}{}{}{}{}{}
+{324}{}{}{}{}{}{}
+{325}{}{}{}{}{}{}
+{326}{}{}{}{}{}{}
+{327}{}{}{}{}{}{}
+{328}{}{}{}{}{}{}
+{329}{}{}{}{}{}{}
+{330}{}{}{}{}{}{}
+{331}{}{}{}{}{}{}
+{332}{}{}{}{}{}{}
+{333}{}{}{}{}{}{}
+{334}{}{}{}{}{}{}
+{335}{}{}{}{}{}{}
+{336}{}{}{}{}{}{}
+{337}{}{}{}{}{}{}
+{338}{}{}{}{}{}{}
+{339}{}{}{}{}{}{}
+{340}{}{}{}{}{}{}
+{341}{}{}{}{}{}{}
+{342}{}{}{}{}{}{}
+{343}{}{}{}{}{}{}
+{344}{}{}{}{}{}{}
+{345}{}{}{}{}{}{}
+{346}{}{}{}{}{}{}
+{347}{}{}{}{}{}{}
+{348}{}{}{}{}{}{}
+{349}{}{}{}{}{}{}
+{350}{}{}{}{}{}{}
+{351}{Hmmm...  No estoy seguro.   Tal vez deberíais preguntar a los buenos ciudadanos de Aguastranquilas.}{Hmmm...  No estoy seguro. Tal vez deberíais preguntar a los buenos ciudadanos de Aguastranquilas.}{}{}{}{}
+{352}{Gracias por la información.}{}{5}{}{0}{}
+{353}{Graszias.}{}{-4}{}{0}{}
+{354}{¿Puedo preguntaros dónde está Aguastranquilas?}{}{5}{}{356}{}
+{355}{¿Dónde estar Aguasdeanguilas?}{}{-4}{}{356}{}
+{356}{Por supuesto. Está aquí.  [Señala un lugar en tu mapa.]}{Por supuesto. Está aquí.  [Señala un lugar en tu mapa.]}{}{}{}{mm10}
+{357}{Gracias por la información.}{}{5}{}{0}{}
+{358}{Graszias.}{}{-4}{}{0}{}
+

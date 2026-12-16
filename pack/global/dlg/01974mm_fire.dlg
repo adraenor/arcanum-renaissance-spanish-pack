@@ -1,0 +1,119 @@
+{1}{G:}{}{}{}{}{}
+{2}{Saludos, Maestra.  ¿Puedo preguntar en qué escuela de magia tenéis Maestría?}{}{5}{lf1 0, re 41}{28}{}
+{3}{¿En qué escuela tenéis Maestría, gran maga?}{}{5}{lf1 0, re 41}{28}{}
+{4}{¿Así que sois Maestra de qué, maga?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonadme por cualquier ofensa, gran maga.  ¿Puedo preguntaros vuestro nombre?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Uh...  ¿Puedo preguntar vuestro nombre, señora?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Bastante descortés para una "Maestra".  De todos modos, ¿quién sois?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Tengo una pregunta.}{}{5}{lf1 1, re 41}{36}{}
+{9}{¿Maestra Naph'Tha?  ¿Podría haceros algunas preguntas?}{}{5}{lf1 1, re 41}{36}{}
+{10}{¿Tenéis un momento, Naph'Tha?}{}{5}{lf1 1, re 41}{36}{}
+{11}{¡Humph!  ...Tengo unas preguntas... "Maestra".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Por favor, perdonadme por la intrusión Naph'Tha. ¿Puedo haceros unas preguntas?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{¿Tenéis un momento, Naph'Tha?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Uh...  ¿Cuál ser tu nombre?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Uh...  ¿Cuál ser tu nombre, antipática?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh...  ¿Yo preguntar algo?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Uh...  ¿Yo preguntar algo, antipática?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{He mejorado mis habilidades de Fuego, Maestra Naph'Tha.}{}{5}{lf4 1, sc4 5, lf5 0}{78}{}
+{19}{He aumentado mi aura mágica, Maestra Naph'Tha.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Me gustaría llegar a alcanzar la Maestría en Fuego.}{}{5}{gf2411 0, ma30, lf1 1, sc4 5}{101}{}
+{21}{Aún no he completado la prueba para alcanzar la Maestría, Naph'Tha.}{}{5}{LF7 1, gf2416 0}{115}{}
+{22}{¡He completado la prueba y he alcanzado la Maestría en Fuego!}{}{5}{gf2416 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Yo soy Naph'Tha, Maestra del Fuego.}{Yo soy Naph'Tha, Maestra del Fuego.}{}{}{}{lf1 1}
+{29}{Es un honor conoceros, señora.}{}{5}{sc4 1, sc4 -4, lf4 0}{73}{}
+{30}{Es un honor conoceros, señora.}{}{5}{sc4 5, lf5 0}{78}{}
+{31}{¿Qué sentimientos tenéis sobre la propagación de la tecnología?}{}{5}{sc4 0, lf3 0}{65}{}
+{32}{¿Podéis explicarme más cosas sobre el Fuego y sus cualidades mágicas?}{}{5}{sc4 0, lf2 0}{57}{}
+{33}{¿Cuálo frego?}{}{-4}{sc4 0, lf2 0}{57}{}
+{34}{¿Qué pensar tú de tecnoluginia?}{}{-4}{sc4 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc4 0}{0}{}
+{36}{¿Cuál de vuestros pensamientos brilla con más ardor en vuestra mente, @pcname@?}{¿Cuál de vuestros pensamientos brilla con más ardor en vuestra mente, @pcname@?}{}{}{}{}
+{37}{Deseo informaros de que he mejorado mis habilidades en Fuego, Maestra.}{}{5}{lf4 1, sc4 5, lf5 0}{78}{}
+{38}{He vuelto con mi aura mágica aumentada, Maestra Naph'Tha.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{El deseo de alcanzar la Maestría de la escuela del Fuego.}{}{5}{gf2411 0, ma30, sc4 5}{101}{}
+{40}{¿Qué sentimientos tenéis sobre la propagación de la tecnología?}{}{5}{lf3 0}{65}{}
+{41}{¿Podéis explicarme más cosas sobre el Fuego y sus cualidades mágicas?}{}{5}{lf2 0}{57}{}
+{42}{¿Cuálo frego?}{}{-4}{lf2 0}{57}{}
+{43}{¿Qué pensar tú de tecnoluginia?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{¿Es que mi comentario ha prendido la llama en otras preguntas, señor?}{¿Es que mi comentario ha prendido la llama en otras preguntas, señora?}{}{}{}{}
+{47}{Deseo informaros de que he mejorado mis habilidades en Fuego, Maestra.}{}{5}{lf4 1, sc4 5, lf5 0}{78}{}
+{48}{He vuelto con mi aura mágica aumentada, Maestra Naph'Tha.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{¿Puedo yo alcanzar la Maestría de la escuela del Fuego, Maestra Naph'Tha?}{}{5}{gf2411 0, ma30, sc4 5}{101}{}
+{50}{¿Qué sentimientos tenéis sobre la propagación de la tecnología?}{}{5}{lf3 0}{65}{}
+{51}{¿Podéis explicarme más cosas sobre el Fuego y sus cualidades mágicas?}{}{5}{lf2 0}{57}{}
+{52}{No. Gracias por vuestro tiempo.}{}{5}{}{0}{}
+{53}{¿Cuálo frego?}{}{-4}{lf2 0}{57}{}
+{54}{¿Qué pensar tú de tecnoluginia?}{}{-4}{lf3 0}{65}{}
+{55}{No.  Graszcias.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Ah... El Fuego.  Todas las criaturas, grandes y pequeñas, se inclinan ante su poder.  Controlar esa fuerza a vuestro capricho...  Ver saltar la primera y minúscula chispa de vuestra mano, verla crecer, sentir el calor... el poder...  El Fuego es ágil, poderoso...  mortífero. [Sonriendo maliciosamente] Lo amo.}{Ah... El Fuego.  Todas las criaturas, grandes y pequeñas, se inclinan ante su poder.  Controlar esa fuerza a vuestro capricho...  Ver saltar la primera y minúscula chispa de vuestra mano, verla crecer, sentir el calor... el poder...  El Fuego es ágil, poderoso...  mortífero. [Sonriendo maliciosamente] Lo amo.}{}{}{}{lf2 1}
+{58}{¡Una sobrecogedora inspiración! El Fuego es realmente una magia poderosa, señora.}{}{5}{}{46}{re+2}
+{59}{Una explicación verdaderamente interesante, señora.}{}{5}{}{46}{}
+{60}{Uh...  sí...}{}{5}{ma-29}{46}{re-2}
+{61}{Uh...  ¿Qué sentimientos tenéis sobre la propagación de la tecnología?}{}{5}{lf3 0}{65}{}
+{62}{Uh... ¿Qué pensar tú de tecnoluginia?}{}{-4}{lf3 0}{65}{}
+{63}{Uh...  De acuerdo. Graszcias.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{[Frunce el ceño] ¡Esa plaga! ¡Debería ser erradicada de estas tierras por el Fuego, como los rastrojos!  ¡No puedo creer que permitamos crecer sin control a una bestia que debilita nuestros propios poderes! ¡Es absurdo!}{[Frunce el ceño] ¡Esa plaga! ¡Debería ser erradicada de estas tierras por el Fuego, como los rastrojos!  ¡No puedo creer que permitamos crecer sin control a una bestia que debilita nuestros propios poderes! ¡Es absurdo!}{}{}{}{lf3 1}
+{66}{Sí.  ¡Me alegra saber que "alguien" de por aquí pueda ver la verdad!}{}{5}{}{46}{re+3}
+{67}{Dudo de que a las masas les guste mucho que las quemen como "rastrojos", señora.}{}{5}{ma-29}{}{re-3, fl 123}
+{68}{Hmm...  Una opinión interesante.  Gracias por compartirla conmigo.}{}{5}{}{46}{}
+{69}{¿Podéis explicarme más cosas sobre el Fuego y sus cualidades mágicas?}{}{5}{lf2 0}{57}{}
+{70}{¿Cuálo fuogo?}{}{-4}{lf2 0}{57}{}
+{71}{Uh...  De acuerdo. Graszcias.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Ah... Veo que sois un estudioso del Fuego. Una elección de estudios de primera calidad, señor. Yo, me siento también muy honrada al conoceros, @pcname@.}{Ah... Veo que sois una estudiosa del Fuego. Una elección de estudios de primera calidad, señora. Yo, me siento también muy honrada al conoceros, @pcname@.}{}{}{}{lf4 1}
+{74}{Gracias. ¿Qué sentimientos tenéis sobre la propagación de la tecnología?}{}{5}{lf3 0}{65}{}
+{75}{Gracias, señora.  ¿Podéis explicarme unas cuantas cosas más sobre el Fuego?}{}{5}{lf2 0}{57}{}
+{76}{Gracias, señora.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Veo que habéis adquirido bastantes habilidades. ¡Ya controláis ahora los cinco conjuros mágicos! Os doy mis más sinceras felicitaciones. Estoy segura de que estaréis bastante embriagado por el poder que controláis... ¿Habéis requerido mucho esfuerzo para dominar los cinco?}{Veo que habéis adquirido bastantes habilidades. ¡Ya controláis ahora los cinco conjuros mágicos! Os doy mis más sinceras felicitaciones. Estoy segura de que estaréis bastante embriagada por el poder que controláis... ¿Habéis requerido mucho esfuerzo para dominar los cinco?}{}{}{}{lf5 1}
+{79}{Fue algo innato, señora.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Me tomó algún tiempo, pero ha valido la pena el esfuerzo.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Muchísimo, señora. Sin embargo ha dado resultado.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Fue algo innato, señora.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Me tomó algún tiempo, pero ha valido la pena el esfuerzo.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Muchísimo, señora. Sin embargo ha dado resultado.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Fue algo innato, señora.}{}{5}{gf2411 1}{46}{}
+{86}{Me tomó algún tiempo, pero ha valido la pena el esfuerzo.}{}{5}{gf2411 1}{46}{}
+{87}{Muchísimo, señora. Sin embargo ha dado resultado.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Habéis tenido éxito con todos los aspectos de la magia del Fuego, aunque percibo que vuestra aura mágica sigue siendo débil.  Hmm...  ¡Apestáis a tecnología!  ¡Esto es una asquerosa abominación!  ¡Deberíais separaros de ella de inmediato!  Mejorad vuestra aura, y puede que tenga una oferta que aumentará mucho más vuestros poderes...}{Habéis tenido éxito con todos los aspectos de la magia del Fuego, aunque percibo que vuestra aura mágica sigue siendo débil.  Hmm...  ¡Apestáis a tecnología!  ¡Esto es una asquerosa abominación!  ¡Deberíais separaros de ella de inmediato!  Mejorad vuestra aura, y puede que tenga una oferta que aumentará mucho más vuestros poderes...}{}{}{}{lf8 1}
+{90}{¿Qué sentimientos tenéis sobre la propagación de la tecnología?}{}{5}{lf3 0}{65}{}
+{91}{Prefiero recorrer un camino equidistante entre las dos.}{}{5}{}{46}{re-2}
+{92}{Quizás sea de la magia de la que necesite separarme...}{}{5}{}{}{re-3, fl 123}
+{93}{Estoy trabajando para mejorar mis habilidades mágicas, señora.}{}{5}{}{46}{re+3}
+{94}{E:}{}{1}{}{0}{}
+{95}{Hmm...  Tenéis sobre vos un aura mágica poderosa...  Me preguntaba... ¿Estaríais interesado en alcanzar la Maestría en la escuela del Fuego?}{Hmm...  Tenéis sobre vos un aura mágica poderosa...  Me preguntaba... ¿Estaríais interesado en alcanzar la Maestría en la escuela del Fuego?}{}{}{}{lf6 1}
+{96}{¿Una Maestría?  ¿Y qué comporta lograr ese título?}{}{5}{}{101}{}
+{97}{¿Qué tengo que hacer?}{}{5}{}{101}{}
+{98}{Ahora no, gracias.}{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Para ser maestro, debéis pasar una prueba difícil y peligrosa.  Aquellos que la superan son recompensados con un gran regalo...  ¡El esfuerzo que se requiere para lanzar cada hechizo de la escuela de Maestría se reduce enormemente!  ¿...Os interesaría intentarlo?}{Para ser Maestra, debéis pasar una prueba difícil y peligrosa.  Aquellos que la superan son recompensados con un gran regalo...  ¡El esfuerzo que se requiere para lanzar cada hechizo de la escuela de Maestría se reduce enormemente!  ¿...Os interesaría intentarlo?}{}{}{}{}
+{102}{Sí, me interesaría, señora.}{}{5}{}{106}{}
+{103}{Sí.}{}{5}{}{106}{}
+{104}{Ahora no, gracias.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Sin embargo, debo advertiros...  Sólo podéis ganar la Maestría en una Escuela de Magia.  ¿Queréis intentar pasar la prueba y alcanzar la Maestría en la escuela de la magia del Fuego sobre todas las demás?}{Sin embargo, debo advertiros...  Sólo podéis ganar la Maestría en una Escuela de Magia.  ¿Queréis intentar pasar la prueba y alcanzar la Maestría en la escuela de la magia del Fuego sobre todas las demás?}{}{}{}{}
+{107}{Sí, me gustaría.}{}{5}{}{111}{}
+{108}{Lo pensaré.}{}{5}{}{46}{}
+{109}{Ahora no, gracias.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Una excelente elección.  Tened.  [Se quita el medallón que tiene colgado del cuello]  Tomad este medallón.  Cuando estéis preparado para afrontar vuestra prueba, ponéoslo y atravesad el portal que está situado en el centro de esta habitación.  Esto supondrá el comienzo de vuestra prueba.  Os deseo suerte, @pcname@.}{Una excelente elección.  Tened.  [Se quita el medallón que tiene colgado del cuello]  Tomad este medallón.  Cuando estéis preparada para afrontar vuestra prueba, ponéoslo y atravesad el portal que está situado en el centro de esta habitación.  Esto supondrá el comienzo de vuestra prueba.  Os deseo suerte, @pcname@.}{}{}{}{in-2836, lf7 1, gf2411 1}
+{112}{Gracias.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Sí...  A veces es difícil prepararse uno mismo para una prueba así.  Cuando os sintáis preparado, pasad a través de los arcos que hay en el centro de Tulla.  Recordad, debéis llevar puesto el medallón que creé para vos. }{Sí...  A veces es difícil prepararse uno mismo para una prueba así.  Cuando os sintáis preparado, pasad a través de los arcos que hay en el centro de Tulla.  Recordad, debéis llevar puesto el medallón que creé para vos.}{}{}{}{}
+{116}{Completaré mi preparación y pasaré la prueba. Adiós.}{}{5}{}{0}{}
+{117}{¡Voy a ganar la Maestría!  Adiós.}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{¡Bien hecho!  ¡Muy bien hecho, @pcname@!  A muy pocos he tenido el gusto de felicitar por tales logros.   Descubriréis que vuestra fuerza en nuestra escuela se ha multiplicado por dos.  Así que acusaréis solamente la mitad del esfuerzo cuando lancéis un conjuro de tierra.  Repito, os felicito.}{¡Bien hecho!  ¡Muy bien hecho, @pcname@! A muy pocos he tenido el gusto de felicitar por tales logros.  Descubriréis que vuestra fuerza en nuestra escuela se ha multiplicado por dos.  Así que acusaréis solamente la mitad del esfuerzo cuando lancéis un conjuro de tierra.  Repito, os felicito.}{}{}{}{lf9 1}
+{120}{Gracias Maestra.}{}{5}{}{0}{}
+{121}{Gracias Naph'Tha. ¿Puedo preguntaros algo más?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+{123}{¡No tengo ningún interés por las groserías.! Creo que he terminado de hablar con vos. ¡Adiós!}{¡No tengo ningún interés por las groserías.! Creo que he terminado de hablar con vos, @pcname@.  ¡Adiós!}{}{}{}{}
+

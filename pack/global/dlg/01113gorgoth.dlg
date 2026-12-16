@@ -1,0 +1,119 @@
+{1}{Eeehhh... Yo ser Gorgoth... Gorgoth necesitar comida...}{Eeehhh... Yo ser Gorgoth... Gorgoth necesitar comida...}{}{}{}{}
+{2}{¿Gorgoth? ¿Quieres decir EL Gorgoth? ¡El mundo es un pañuelo!}{}{5}{lf1 0}{12}{}
+{3}{¿Tú? ¿Gorgo? ¡Famoso Gorgo! ¡Terrible Gorgo!}{}{-4}{lf1 0}{12}{}
+{4}{Aquí te traigo el cadáver de un animal, Gorgoth...}{}{5}{lf1 1, in 5620}{44}{}
+{5}{¡Yo traer animal muerto, Gorgo!}{}{-4}{lf1 1, in 5620}{44}{}
+{6}{Todavía estoy buscando traerte algo de comida...}{}{5}{lf1 1, ni 5620}{0}{}
+{7}{¡Todavía estar buscando, Gorgo!}{}{-4}{lf1 1, ni 5620}{0}{}
+{8}{E:}{}{1}{me 1, lf1 0}{0}{}
+{12}{Aaarrghhh... Gorgoth hambriento...}{Aaarrghhh... Gorgoth hambriento...}{}{}{}{}
+{13}{Eeehh... Por supuesto, mi buen amigo... ¿Tienes un momento?}{}{5}{}{17}{}
+{14}{Eeehhhh... Monstruo, yo tener preguntas...}{}{-4}{}{17}{}
+{17}{¡Gorgoth merendar a ti hombre pequeño... tú verte bien!}{¡Gorgoth merendar a ti mujer pequeña... tú verte bien!}{}{}{}{}
+{18}{Eso no está bien. Mira, estoy aquí porque quiero derrotar a Arronax.}{}{5}{}{22}{}
+{19}{¡Quieto! Yo venir a matar Arrooo-naaaaksss...}{}{-4}{}{22}{}
+{22}{¿Qué? ¡A Gorgoth no importar Arronax! ¡NECESITAR COMIDA! ¡COMIDA! ¡Pequeño hombre buen sabor!}{¿Qué? ¡A Gorgoth no importar Arronax! ¡NECESITAR COMIDA! ¡COMIDA! ¡Pequeña mujer buen sabor!}{}{}{}{}
+{23}{Sería mejor que aprendieras a controlar tu apetito, monstruo...}{}{5}{}{49}{}
+{24}{Si te traigo algo de comida, ¿me ayudarás a matar a Arronax?}{}{5}{ni 5620}{32}{}
+{25}{Si yo traer comida, ¿Gorgo ayudar a matar Arrooo-naaaksss?}{}{-4}{ni 5620}{32}{}
+{26}{¡Espera un momento! He traído este cadáver de un animal... ¿Te sirve?}{}{5}{in 5620}{36}{}
+{27}{¡Tú esperar! Gorgo comer este animal muerto...}{}{-4}{in 5620}{36}{}
+{28}{Aléjate, monstruo, o enloqueceré...}{}{-4}{}{49}{}
+{29}{E:}{}{1}{}{0}{}
+{32}{¡Sí! ¡GORGOTH MATAR LO QUE SEA POR COMER!}{¡Sí! ¡GORGOTH MATAR LO QUE SEA POR COMER!}{}{}{}{}
+{33}{Está bien... volveré con algo de comida...}{}{5}{}{0}{lf1 1}
+{34}{Bien... yo buscar comida...}{}{-4}{}{0}{lf1 1}
+{36}{¡Sí! A Gorgoth gustar carne... ¡CARNE! ¡CARNE!  ¡CARNE!}{¡Sí! A Gorgoth gustar carne... ¡CARNE! ¡CARNE!  ¡CARNE!}{}{}{}{}
+{37}{Si te la doy, ¿me ayudarás a derrotar a Arronax?}{}{5}{}{109}{jo 0 40}
+{38}{Si yo dar comida, ¿tú ayudar a matar Arrro-naaaksss?}{}{-4}{}{109}{jo 0 40}
+{40}{¡SÍ! ¡¡¡YO MATAR LO QUE SEA POR COMIDA!!!}{¡SÍ! ¡¡¡YO MATAR LO QUE SEA POR COMIDA!!!}{}{}{}{}
+{41}{Muy bien... aquí tienes...}{}{5}{}{44}{in 5620}
+{42}{Bien... Yo darte comida...}{}{-4}{}{44}{in 5620}
+{44}{¡Mmmmm! ¡Comida! ¡Comida buena! ¡MATAR ARRONAX!}{¡Mmmmm! ¡Comida! ¡Comida buena! ¡MATAR ARRONAX!}{}{}{}{}
+{45}{Muy bien.  Entonces, en marcha...}{}{5}{}{-8}{lf 11 1}
+{46}{¡Sí! ¡Ir y machacar Arrooo-naaaaksss!}{}{-4}{}{-8}{lf 11 1}
+{49}{¡Gorgoth comer! ¡A ti! ¡Matar! ¡Matar! ¡Matar!}{¡Gorgoth comer! ¡A ti! ¡Matar! ¡Matar! ¡Matar!}{}{}{}{}
+{50}{Ya está bien, Gorgoth. Ésta es tu última comida...}{}{5}{}{}{co, fl 56}
+{51}{Vale. Te dejaré sólo...}{}{5}{}{0}{}
+{52}{Yo machacar monstruo estúpido...}{}{-4}{}{}{co, fl 56}
+{53}{Yo marchar.}{}{-4}{}{0}{}
+{56}{¡Comida! ¡Comer! ¡Sangre! ¡Matar! ¡COMER A TI PEQUEÑO HOMBRE!}{¡Comida! ¡Comer! ¡Sangre! ¡Matar! ¡COMER A TI PEQUEÑA MUJER!}{}{}{}{}
+{59}{Eeehhh... Yo ser Gorgoth... Gorgoth necesitar comida...}{Eeehhh... yo ser Gorgoth... Gorgoth necesitar comida...}{}{}{}{}
+{60}{¿Gorgoth? ¿Quieres decir EL Gorgoth? ¡El mundo es un pañuelo!}{}{5}{lf2 0, me 0}{69}{lf2 1}
+{61}{¿Tú? ¿Gorgo? ¡Famoso Gorgo! ¡Terrible Gorgo!}{}{-4}{lf2 0, me 0}{69}{lf2 1}
+{62}{Aquí te traigo el cadáver de un animal, Gorgoth...}{}{5}{lf2 1, in 5620}{83}{}
+{63}{¡Yo traer animal muerto, Gorgo!}{}{-4}{lf2 1, in 5620}{83}{}
+{64}{Todavía estoy buscando algo de comida para traerte...}{}{5}{lf2 1, ni 5620}{0}{}
+{65}{¡Todavía estar buscando, Gorgo!}{}{-4}{lf2 1, ni 5620}{0}{}
+{66}{E:}{}{1}{me 1, lf2 0}{0}{}
+{69}{¡Gorgoth hambriento! ¡Necesitar comida! ¡COMER! ¡COMER! ¡COMER!}{¡Gorgoth hambriento! ¡Necesitar comida! ¡COMER! ¡COMER! ¡COMER!}{}{}{}{}
+{70}{Te traeré comida si me ayudas a derrotar a Kerghan...}{}{5}{}{77}{}
+{71}{¡Yo traer comida a Gorgo si tú ayudar a matar Keeerr-ghhaaan!}{}{-4}{}{77}{}
+{72}{Tus modales dejan bastante que desear, Gorgoth...}{}{5}{}{93}{}
+{73}{Tú no gustarme, Gorgoth...}{}{-4}{}{93}{}
+{74}{E:}{}{1}{}{0}{}
+{77}{¡SÍ! ¡MATAR KERGHAN POR COMIDA! ¡SANGRE! ¡CARNE!}{¡SÍ! ¡MATAR KERGHAN POR COMIDA! ¡SANGRE! ¡CARNE!}{}{}{}{}
+{78}{De acuerdo... volveré con algo de comida.}{}{5}{}{0}{}
+{79}{Bien... Yo traer comida...}{}{-4}{}{0}{}
+{80}{¿Te sirve este animal muerto?}{}{5}{in 5620}{83}{}
+{81}{Animal muerto. ¿Tú comerlo?}{}{-4}{in 5620}{83}{}
+{83}{¡Mmmmm! ¡Comida! ¡Comida buena! ¡MATAR KERGHAN POR COMIDA!}{¡Mmmmm! ¡Comida! ¡Comida buena! ¡MATAR KERGHAN POR COMIDA!}{}{}{}{}
+{84}{Muy bien... aquí tienes. ¿Te unirás ahora a mí?}{}{5}{}{109}{jo 0 89}
+{85}{Bien... aquí tener comida. ¿Tú querer unir yo?}{}{-4}{}{109}{jo 0 89}
+{86}{E:}{}{1}{}{0}{}
+{89}{¡Sí! ¡AHORA MATAR A KERGHAN!}{¡Sí! ¡AHORA MATAR A KERGHAN!}{}{}{}{in 5620}
+{90}{¡Así se habla! En marcha, pues...}{}{5}{}{-8}{}
+{91}{¡Sí! ¡Matar a Keeeer-ghaaaannn!}{}{-4}{}{-8}{}
+{93}{¿Eeh? ¡Yo comer TÚ! ¡¡¡MASTICAR TUS HUESOS!!! ¡GORGOTH COMER HOMBRE PEQUEÑO!}{¿Eeh? ¡Yo comer TÚ! ¡¡¡MASTICAR TUS HUESOS!!! ¡GORGOTH COMER MUJER PEQUEÑA!}{}{}{}{}
+{94}{¡Espera! Te conseguiré algo para comer si me ayudas a derrotar a Kerghan...}{}{5}{}{77}{}
+{95}{¡Yo traer comida si Gorgo ayudar a matar Keeer-ghaaaan!}{}{-4}{}{77}{}
+{96}{Me temo que tus días de engullir han llegado a su fin...}{}{5}{}{}{co, fl 56}
+{97}{Monstruo hacer yo perder la cabeza. Ahora yo matar a Gorgo...}{}{-4}{}{}{co, fl 56}
+{98}{E:}{}{1}{}{0}{}
+{101}{¡Yo ser Gorgoth! ¡Yo luchar por comida! ¡Yo seguirte donde sea hasta encontrar comida!}{¡Yo ser Gorgoth! ¡Yo luchar por comida! ¡Yo seguirte donde sea hasta encontrar comida!}{}{}{}{}
+{103}{Creo que lo mejor es que abandones, Gorgoth...}{}{5}{}{}{lv}
+{104}{¡Lárgate, Gorgoth! ¡No quiero tenerte más aquí!}{}{-4}{}{}{lv}
+{105}{¡Aquí te traigo más comida!}{}{5}{in 5620, lf 11 0}{-22}{in 5620, lf10 0, gf2086 0, lf 11 1}
+{106}{Yo tener más comida para Gorgo.}{}{-4}{in 5620, lf 11 0}{-22}{in 5620, lf10 0, gf2086 0, lf 11 1}
+{107}{Ya veo. Te dejo solo entonces...}{}{5}{}{0}{}
+{108}{¡Bien, Gorgo!}{}{-4}{}{0}{}
+{109}{¡Grrr! ¡Tú estar molestando a Gorgoth! ¡Tú dejar a Gorgoth en paz!}{¡Grrr! ¡Tú estar molestando a Gorgoth! ¡Tú dejar a Gorgoth en paz!}{}{}{}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{¡Urrrp!}{¡Urrrp!}{}{}{}{}
+{112}{¡Yo querer huesos sabrosos!}{¡Yo querer huesos sabrosos!}{}{}{}{}
+{113}{¡HAMBRIENTO! ¡GORGOTH HAMBRIENTO!}{¡HAMBRIENTO! ¡GORGOTH HAMBRIENTO!}{}{}{}{}
+{114}{Huuurrggghh.}{Huuurrggghh.}{}{}{}{}
+{115}{¡¡CONSEGUIR COMIDA!!}{¡¡CONSEGUIR COMIDA!!}{}{}{}{}
+{116}{¡¡¡¡ROOOOAAARRR!!!! ¡¡¡¡BARRIGA VACIA!!!! ¡¡¡COMIDA!!!}{¡¡¡¡ROOOOAAARRR!!!! ¡¡¡¡BARRIGA VACIA!!!! ¡¡¡COMIDA!!!}{}{}{}{}
+{117}{¿Glug? ¿Glug?}{¿Glug? ¿Glug?}{}{}{}{}
+{118}{¡GORGOTH NECESITAR COMIDA!}{¡GORGOTH NECESITAR COMIDA!}{}{}{}{}
+{119}{¡COMER! ¡COMER! ¡COMER!}{¡COMER! ¡COMER! ¡COMER!}{}{}{}{}
+{120}{¡ENTRAR EN MI BARRIGA!}{¡ENTRAR EN MI BARRIGA!}{}{}{}{}
+{122}{¡GORGOTH NECESITAR COMIDA AHORA! ¡TU DAR ALGO DE COMIDA A GORGOTH!}{¡GORGOTH NECESITAR COMIDA AHORA! ¡TU DAR ALGO DE COMIDA A GORGOTH!}{}{}{}{lf 11 0}
+{123}{Aquí tienes...}{}{5}{in 5620}{-22}{in 5620, lf10 0, gf2086 0, lf 11 1}
+{124}{Lo siento... te la traeré en cuanto pueda...}{}{5}{}{127}{gf2086 1}
+{125}{Aquí tener comida para tú.}{}{-4}{in 5620}{-22}{in 5620, lf10 0, gf2086 0, lf 11 1}
+{126}{¡Yo sentir! Yo traer comida pronto.}{}{-4}{}{127}{gf2086 1}
+{127}{¡De acuerdo, pero rápido! Si tardar mucho, me voy de aquí...}{¡De acuerdo, pero rápido! Si tardar mucho, me voy de aquí...}{}{}{}{}
+{128}{E:}{}{1}{}{-22}{}
+{129}{Si no traes comida ahora mismo, ¡me largo!}{Si no traes comida ahora mismo, ¡me largo!}{}{}{}{lf 11 0}
+{130}{Aquí tienes...}{}{5}{in 5620}{-22}{in 5620, lf10 0, gf2086 0, lf 11 1}
+{131}{¡Espera! ¡Ahora mismo no tengo nada!}{}{5}{}{}{lv, gf2086 1, fl 134}
+{132}{Aquí tener comida para tú.}{}{-4}{in 5620}{-22}{in 5620, lf10 0, gf2086 0, lf 11 1}
+{133}{¡Tu esperar! ¡Esperar! Ahora no tener comida que ofrecer.}{}{-4}{}{}{lv, gf2086 1, fl 134}
+{134}{Adiós. ¡Haber dado comida!}{Adiós. ¡Haber dado comida!}{}{}{}{gf2086 0}
+{136}{Je... Je... ¡GUSTAR COMIDA!}{Je... Je... ¡GUSTAR COMIDA!}{}{}{}{}
+{137}{¡Uggghh! ¡Gorgoth marchar ahora!}{¡Uggghh! ¡Gorgoth marchar ahora!}{}{}{}{lf31 1}
+{138}{E:}{}{1}{}{0}{}
+{140}{¡GORGOTH COMER! ¡GORGOTH MATAR! ¡MATAR! ¡MATAR! ¡MATAR!}{¡GORGOTH COMER! ¡GORGOTH MATAR! ¡MATAR! ¡MATAR! ¡MATAR!}{}{}{}{}
+{141}{Ya veo, ya. Quizás te gustaría volver a unirte a mí, ¿eh Gorgoth?}{}{5}{}{145}{}
+{142}{¿Gorgo querer unir yo otra vez?}{}{-4}{}{145}{}
+{143}{E:}{}{1}{}{0}{}
+{145}{¡Gorgoth necesitar comida! ¡Sangre! ¡CARNE!}{¡Gorgoth necesitar comida! ¡Sangre! ¡CARNE!}{}{}{}{}
+{146}{Sí, por supuesto... aquí tienes más comida. Entonces, ¿quieres unirte?}{}{5}{in 5620}{109}{jo 0 155}
+{147}{Lo siento. Volveré más tarde con algo para comer...}{}{-4}{ni 5620}{0}{}
+{148}{¡Aquí tener tu comida! ¿Tú unir ya?}{}{5}{in 5620}{109}{jo 0 155}
+{149}{¡Esperar! ¡Esperar! Yo no tener comida.}{}{-4}{ni 5620}{0}{}
+{155}{¡¡¡Sí!!! ¡¡¡IR A MATAR!!!}{¡¡¡Sí!!! ¡¡¡IR A MATAR!!!}{}{}{}{in 5620, lf31 0}
+{156}{E:}{}{1}{}{-8}{}
+

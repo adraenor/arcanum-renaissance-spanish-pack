@@ -1,0 +1,31 @@
+{1}{Psst...  Ehh compañero...  Necesito hablar contigo un momento.}{Psst...  Ehh señorita...  necesito hablar contigo un momento.}{}{}{}{}
+{2}{¿Sí?  ¿Qué puedo hacer por ti?}{}{5}{}{5}{}
+{3}{E:}{}{1}{}{-4}{}
+{4}{¿Qué querer tú?}{}{-4}{}{5}{}
+{5}{Los Clandestinos te necesitan.  ¿Sigues siéndonos leal?}{Los Clandestinos te necesitan.  ¿Sigues siéndonos leal?}{}{}{}{}
+{6}{Sí.  ¿Qué queréis que haga?}{}{5}{}{16}{}
+{7}{¿Clandestinos?}{}{5}{}{10}{}
+{8}{Vale.  Yo ser.  ¿Qué querer tú que yo hacer?}{}{-4}{}{16}{}
+{9}{¿Con-destinos?}{}{-4}{}{10}{}
+{10}{..."Ladrones"...}{..."Ladrones"...}{}{}{}{}
+{11}{¡Ah!  Sí...  ¿Qué quieres que haga?}{}{5}{}{16}{}
+{12}{Mí no tener claro seguir tú...}{}{5}{}{-4}{lf 15 1, fl 15}
+{13}{Uh...  ¡Sí!  ¿Qué querer tú que yo hacer?}{}{-4}{}{16}{}
+{14}{Uh...  ¿Qué?}{}{-4}{}{-4}{lf 15 1, fl 15}
+{15}{Me han debido informar mal.  Mis disculpas por la interrupción.}{Me han debido informar mal.  Mis disculpas por la interrupción.}{}{}{}{}
+{16}{Tengo un paquete que necesita ser entregado.  No queremos que vaya por los conductos normales...  ¿Estás disponible para la tarea?}{Tengo un paquete que necesita ser entregado.  No queremos que vaya por los conductos normales...  ¿Estás disponible para la tarea?}{}{}{}{qu1121 1}
+{17}{Sí. }{}{5}{}{22}{}
+{18}{Lo siento, debo negarme.}{}{5}{}{-4}{lf 15 1, fl 21}
+{19}{Sí.  Mí hacerlo.}{}{-4}{}{22}{}
+{20}{No.  Yo no poder hacer ahora mismo.}{}{-4}{}{-4}{lf 15 1, fl 21}
+{21}{Tomamos nota de tu falta de lealtad.  [mira a todas partes con recelo]  Adiós.}{Tomamos nota de tu falta de lealtad.  [mira a todas partes con recelo]  Adiós.}{}{}{}{}
+{22}{Toma.  Lleva esto a la Sra. Morgan.  Vive en Roseborough. }{Toma.  Lleva esto a la Sra. Morgan.  Vive en Roseborough.}{}{}{}{in -5664, qu1121 2}
+{23}{Puedes contar conmigo.}{}{5}{}{-4}{lf 15 1, fl 27}
+{24}{Uh... ¿En Roseborough?}{}{5}{}{-4}{lf 15 1, fl 27}
+{25}{Vale.  Yo llevar.}{}{-4}{}{-4}{lf 15 1, fl 27}
+{26}{Uh...  ¿Cómo yo dar con ella?}{}{-4}{}{-4}{lf 15 1, fl 27}
+{27}{Tú ve simplemente a Roseborough.  Ya la encontrarás.  Tengo que irme.  No deberían verme en tu compañía.  Adiós.}{Tú ve simplemente a Roseborough.  Ya la encontrarás.  Tengo que irme.  No deberían verme en tu compañía.  Adiós.}{}{}{}{}
+{28}{}{}{}{}{}{}
+{29}{}{}{}{}{}{}
+{30}{}{}{}{}{}{}
+

@@ -1,0 +1,103 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{¿Y quién podéis ser vos?}{}{5}{me 0}{6}{}
+{3}{Saludos, Grunwalde.  ¿Tenéis un momento?}{}{5}{lf6 1}{10}{}
+{4}{E:}{}{5}{lf6 1}{0}{}
+{6}{Me llamo Grunwalde.}{Me llamo Grunwalde.}{}{}{}{lf6 1}
+{7}{Hola, Grunwalde.  ¿Podría hablar con vos un momento?}{}{5}{}{10}{}
+{8}{E:}{}{5}{}{0}{}
+{10}{Por supuesto...}{Por supuesto...}{}{}{}{}
+{11}{¿Qué es lo que hacéis aquí, Grunwalde?}{}{5}{}{23}{}
+{12}{Me interesa comprar algo de veneno.}{}{5}{qu 1007 2, lf5 0, lf1 0, lf2 0, lf3 0}{32}{lf8 1}
+{13}{He vuelto para adquirir el veneno.}{}{5}{lf4 1, lf1 1, lf5 0}{63}{}
+{14}{He vuelto para adquirir el veneno.}{}{5}{lf4 1, lf2 1, lf5 0}{68}{}
+{15}{He vuelto para adquirir el veneno.}{}{5}{lf4 1, lf3 1, lf5 0}{68}{ }
+{16}{He vuelto para adquirir el veneno.}{}{5}{lf4 1, lf1 0, lf2 0, lf3 0, lf5 0}{54}{}
+{17}{R: $0, 1175-1183}{}{5}{}{100}{}
+{18}{T: 3,10}{}{5}{}{100}{}
+{19}{E:}{}{5}{}{0}{}
+{23}{Algunos me consideran un boticario, pero mi profesión es la de alquimista. Parece ser que estoy dotado con el talento de crear venenos.}{Algunos me consideran un boticario, pero mi profesión es la de alquimista. Parece ser que estoy dotado con el talento de crear venenos.}{}{}{}{}
+{24}{Algunos podrían considerarlo como una maldición.}{}{5}{}{28}{}
+{25}{Interesante.  Porque a mí me interesa solamente eso.}{}{5}{qu 1007 2, lf5 0, lf1 0, lf2 0, lf3 0}{32}{}
+{26}{K:}{}{5}{}{10}{}
+{27}{E:}{}{5}{}{0}{}
+{28}{Sí, pudiera ser.  Pero el mundo necesita gente como yo, de la misma forma que se necesitan sanadores o guerreros.  Desempeñamos la parte que nos corresponde...}{Sí, pudiera ser.  Pero el mundo necesita gente como yo, de la misma forma que se necesitan sanadores o guerreros.  Desempeñamos la parte que nos corresponde...}{}{}{}{}
+{29}{Algo más de palabrería, y desempeñaréis el papel de cadáver putrefacto...}{}{5}{}{88}{re -10}
+{30}{K:}{}{5}{}{10}{}
+{31}{E:}{}{5}{}{0}{}
+{32}{¿De verdad?  Bueno, yo no vendo a cualquiera.  Soy un hombre de principios, y odiaría que mis productos cayeran en manos equivocadas...}{¿De verdad?  Bueno, yo no vendo a cualquiera.  Soy un hombre de principios, y odiaría que mis productos cayeran en manos equivocadas...}{}{}{}{}
+{33}{A vos no os importa.  Me aseguraré de su buen uso.}{}{5}{}{79}{}
+{34}{Por supuesto.  Sólo se lo iba a dar a unos peligrosos ladrones.}{}{5}{}{105}{re -5}
+{35}{Al parecer, tengo un problema muy serio con una plaga...}{}{5}{}{37}{}
+{36}{E:}{}{5}{}{0}{}
+{37}{Podría ayudaros con eso.  ¿Cuál parece ser el problema?}{Podría ayudaros con eso.  ¿Cuál parece ser el problema?}{}{}{}{}
+{38}{Pues tengo... err... ratas.  Tengo un problema con ratas...}{}{5}{}{43}{}
+{39}{Las cucarachas le han cogido simpatía a mi cajón de la limpieza.}{}{5}{}{110}{}
+{40}{Eso sería cosa mía.}{}{5}{}{79}{re -5}
+{41}{K:}{}{5}{}{10}{}
+{42}{E:}{}{5}{}{0}{}
+{43}{Hmmm.  Mis venenos son potentes, amigo.  ¿Son muy grandes?}{Hmmm.  Mis venenos son potentes, amiga mía.  ¿Son muy grandes?}{}{}{}{}
+{44}{Uhh... grandes como orcos.  Parecen orcos, también.}{}{5}{}{49}{}
+{45}{He visto ratas más grandes, pero estas ratas son intermedias.}{}{5}{}{110}{}
+{46}{Vos vendedme el veneno y ya está, tendero.}{}{5}{}{83}{re -5}
+{47}{E:}{}{5}{}{0}{}
+{49}{¡Orcos!  ¿Por qué no me lo dijisteis?  No me gustan nada esos cabrones.  ¡Por supuesto que os lo venderé!}{¡Orcos!  ¿Por qué no me lo dijisteis?  No me gustan nada esos cabrones.  ¡Por supuesto que os lo venderé!}{}{}{}{lf4 1}
+{50}{Magnífico.  ¿Cuánto vale?}{}{5}{}{54}{}
+{51}{¿Quién dijo algo de una venta?  Me LLEVARÉ lo que quiera...}{}{5}{}{88}{re -10}
+{52}{E:}{}{5}{}{0}{}
+{54}{100 monedas de oro. Ni más, ni menos.}{100 monedas de oro. Ni más, ni menos.}{}{}{}{}
+{55}{Me parece bien.}{}{5}{$$100, ha -9}{63}{lf1 1}
+{56}{Me parece bien.}{}{5}{$$-99, ha -9}{115}{lf1 1}
+{58}{Dejémoslo en 75.}{}{5}{ha 10, ha -14}{68}{lf2 1}
+{60}{Creo que 50 parece más apropiado.}{}{5}{ha 15}{68}{lf3 1}
+{61}{E:}{}{5}{}{0}{}
+{63}{Su precio es de 100 monedas.}{Su precio es de 100 monedas.}{}{}{}{}
+{64}{Trato hecho. 100 monedas.}{}{5}{ $$100}{74}{$$-100, lf1 1}
+{65}{Trato hecho. 100 monedas.}{}{5}{$$-99}{115}{lf1 1}
+{66}{He cambiado de opinión.  Así que me iré.}{}{5}{}{0}{}
+{68}{Cómo no. Ése es el precio. ¿Estamos de acuerdo?}{Cómo no. Ése es el precio. ¿Estamos de acuerdo?}{}{}{}{}
+{69}{Trato hecho. 75 monedas.}{}{5}{lf2 1, $$75}{74}{$$-75}
+{70}{Trato hecho. 75 monedas.}{}{5}{lf2 1, $$-74}{115}{}
+{71}{Trato hecho. 50 monedas.}{}{5}{lf3 1, $$50}{74}{$$-50}
+{72}{Trato hecho. 50 monedas.}{}{5}{lf3 1, $$-49}{115}{}
+{74}{El veneno es vuestro.  Buena suerte con esas "ratas".}{El veneno es vuestro.  Buena suerte con esas "ratas".}{}{}{}{in -3611, lf5 1}
+{75}{Gracias y que tengáis un buen día.}{}{5}{}{0}{}
+{79}{Me temo que eso no puedo aceptarlo.  Venenos y secretos rara vez hacen buenas migas.}{Me temo que eso no puedo aceptarlo.  Venenos y secretos rara vez hacen buenas migas.}{}{}{}{}
+{80}{Ni lo hará la hoja de mi espada en vuestras entrañas.  Entregádmelo.}{}{5}{}{88}{}
+{81}{Si ya debéis conocerlo, tengo un... err... Problema de RATAS...}{}{5}{}{43}{}
+{82}{E:}{}{5}{}{0}{}
+{83}{Con vuestro silencio no conseguiréis nada.  Quizás deberíais marcharos.}{Con vuestro silencio no conseguiréis nada.  Quizás deberíais marcharos.}{}{}{}{}
+{84}{Justo después de que ajuste vuestro irritable temperamento.}{}{5}{}{88}{}
+{85}{Está bien.  Estas ratas huelen y se parecen mucho a Orcos.}{}{5}{}{49}{}
+{86}{K:}{}{5}{}{10}{}
+{87}{E:}{}{5}{}{0}{}
+{88}{No lo creo, amigo mío.  Mi espada está envenenada, y vos probablemente no sobreviviríais a su picadura.}{No lo creo, amiga mía.  Mi espada está envenenada, y vos probablemente no sobreviviríais a su picadura.}{}{}{}{}
+{89}{Por favor.  Es muy molesto oír afirmaciones tan falsas.}{}{5}{}{}{co, fl 93}
+{90}{Veo que no sois, de los que se andan con chiquitas..  ¿Podemos continuar?}{}{5}{}{95}{}
+{91}{K:}{}{5}{}{10}{}
+{92}{E:}{}{5}{}{0}{}
+{93}{Una lástima.  Parece que vais a ser el siguiente ejemplo de la eficacia de mi veneno...}{Una lástima.  Parece que vais a ser el siguiente ejemplo de la eficacia de mi veneno...}{}{}{}{}
+{95}{Eso creo.  Y bien, ¿cuál es exactamente la naturaleza de vuestro problema?}{Eso creo.  Y bien, ¿cuál es exactamente la naturaleza de vuestro problema?}{}{}{}{}
+{96}{Está bien.  Necesito encargarme de algunos... ah, orcos.}{}{5}{lf8 1}{49}{}
+{97}{Resulta ser que vos sois mi problema, la naturaleza es cobarde.}{}{5}{}{}{co, fl 93}
+{98}{K:}{}{5}{}{10}{}
+{99}{E:}{}{5}{}{0}{}
+{100}{¿Puedo ayudaros en algo más?}{¿Puedo ayudaros en algo más?}{}{}{}{}
+{101}{K:}{}{5}{}{10}{}
+{102}{E:}{}{5}{}{0}{}
+{105}{¡Ladrones!  ¿Habéis perdido el juicio?  ¿Tenéis idea de lo que los ladrones podrían hacer si se apoderaran de mis venenos?}{¡Ladrones!  ¿Habéis perdido el juicio?  ¿Tenéis idea de lo que los ladrones podrían hacer si se apoderaran de mis venenos?}{}{}{}{}
+{106}{Desde luego.  Es exactamente lo que estoy planeando haceros a vos.}{}{5}{}{}{co, fl 93}
+{107}{Estaba bromeando.  En realidad, Tengo un...er... Problema de RATAS.}{}{5}{}{43}{}
+{108}{E:}{}{5}{}{0}{}
+{110}{Eso parece un juego de niños para los venenos que yo hago.  Vais a tener que buscar en alguna otra parte.}{Eso parece un juego de niños para los venenos que yo hago.  Vais a tener que buscar en alguna otra parte.}{}{}{}{}
+{111}{Bien, con sinceridad, estas criaturas se parecen mucho a los orcos.}{}{5}{}{49}{}
+{112}{Idos de la lengua otra vez y os encontraréis con VUESTRO hacedor.}{}{5}{}{88}{re -10}
+{113}{E:}{}{5}{}{0}{}
+{115}{Lo lamento. Parece que andáis mal de fondos.  Volved cuando tengáis bastante dinero...}{Lo lamento. Parece que andáis mal de fondos.  Volved cuando tengáis bastante dinero...}{}{}{}{}
+{116}{E:}{}{5}{}{0}{}
+{120}{G:}{G:}{}{}{}{}
+{121}{Duh...}{}{-4}{}{125}{}
+{125}{Ah, que pena.  Un imbécil que merodeando, se ha metido en mi tienda.  Ten... toma 5 monedas.  [Te las da.]  Los dioses no han tenido misericordia con los que son como tú.}{Ah, que pena.  Una imbécil que merodeando, se ha metido en mi tienda.  Ten... toma 5 monedas.  [Te las da.]  Los dioses no han tenido misericordia con los que son como tú.}{}{}{}{$$5}
+{126}{¿Uh?  ¡Yo no imbésil!  ¡Yo aplastar tu cráneo!}{}{-4}{}{}{co, fl 93}
+{127}{E:}{}{-4}{}{0}{lf7 1}
+{130}{Buena suerte.  Que los dioses tengan piedad de tu patética alma...}{Buena suerte.  Que los dioses tengan piedad de tu patética alma...}{}{}{}{}
+

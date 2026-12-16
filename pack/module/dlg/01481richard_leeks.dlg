@@ -1,0 +1,125 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{¿Podría preguntaros quién sois, señor?}{}{5}{re 41, me 0}{38}{}
+{3}{Disculpadme, amigo herrero.  ¿Es ésa forma de tratar a un desconocido?}{}{5}{re -40, me 0}{17}{}
+{4}{Saludos, Richard.  ¿Tenéis un momento?}{}{5}{re 41, me 1}{43}{}
+{5}{¡Sr. Leeks!  ¿Qué he hecho para ofenderos?}{}{5}{re -40, me 1}{17}{}
+{6}{Se me ocurre que podría partirte el cráneo, herrero. Sugiero que te disculpes.}{}{5}{re -40}{29}{}
+{12}{¡Hola!  Yo no iteligente.  ¿Quién tú?}{}{-4}{me 0}{38}{}
+{13}{¡Hola Leeky!  ¡Tener preguntas!}{}{-4}{me 1}{43}{}
+{14}{E:}{}{-4}{}{0}{}
+{17}{Lo siento, pero no acabáis de gustarme.  Quizás sería mejor si volvéis por donde habéis venido...}{Lo siento, pero no acabáis de gustarme.  Quizás sería mejor si volvéis por donde habéis venido...}{}{}{}{}
+{18}{Sin duda la gente razonable no se comporta así con los demás...}{1}{5}{}{22}{re +10}
+{19}{Por favor, buen señor, ¿no podríamos hablar como iguales?}{0}{5}{}{22}{re +10}
+{20}{Tus modales dejan mucho que desear.  Mi paciencia también...}{}{5}{}{29}{}
+{21}{E:}{}{5}{}{0}{}
+{22}{Sí... Creo que tal vez me haya equivocado con vos. ¿Quizá podamos hablar un rato?}{Sí... Creo que tal vez me haya equivocado con vos. ¿Quizá podamos hablar un rato?}{}{}{}{}
+{23}{Eso me gustaría.  ¿Podría preguntaros quién sois, señor?}{}{5}{me 0}{38}{}
+{24}{Eso estaría bien.  ¿Tenéis un momento, Richard?}{}{5}{me 1}{43}{}
+{25}{E:}{}{5}{}{0}{}
+{29}{[El herrero se aproxima, frunciendo el ceño.]  ¿Cómo dices, chico?  Te recomiendo que mantengas la boca cerrada.  Aquí en Aguastranquilas somos buena gente, pero no dudaré en darte una zurra si creo que la necesitas...}{[El herrero se aproxima, frunciendo el ceño.]  ¿Cómo dices, chica?  Te recomiendo que mantengas la boca cerrada.  Aquí en Aguastranquilas somos buena gente, pero no dudaré en darte una zurra si creo que la necesitas...}{}{}{}{}
+{30}{No creo que sea necesario.  Aceptad mis disculpas, por favor...}{}{5}{}{22}{re +10}
+{31}{Tus malos modales delatan tu origen plebeyo...}{}{5}{}{}{co, fl 34}
+{32}{E:}{}{5}{}{0}{}
+{34}{Siento tener que hacer esto, chico, pero es por tu propio bien...}{Siento tener que hacer esto, chica, pero es por tu propio bien...}{}{}{}{}
+{38}{Hola.  Soy Richard Leeks, herrero de Aguastranquilas.  ¿En qué puedo ayudaros?}{Hola.  Soy Richard Leeks, herrero de Aguastranquilas.  ¿En qué puedo ayudaros?}{}{}{}{}
+{39}{Saludos, Richard.  ¿Podría haceros unas preguntas...?}{}{5}{}{43}{}
+{41}{¡Hola Leeks!  ¡Preguntas!}{}{-4}{}{43}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{¿En qué puedo ayudaros?}{¿En qué puedo ayudaros?}{}{}{}{}
+{44}{¿Qué servicios ofrecéis, Richard?}{}{5}{}{171}{}
+{45}{Háblame de Aguastranquilas...}{}{5}{qu1096 0, lf1 0}{67}{}
+{48}{Yo podría pasarme por donde vuestro amigo, el mago...}{}{5}{qu1096 1, lf1 0}{128}{}
+{49}{Todavía no he encontrado a vuestro amigo, el mago...}{}{5}{qu1096 2, lf1 0, gf2198 0}{141}{}
+{50}{He encontrado a Cyrus... había sido atacado por un ogro bastante desagradable...}{}{5}{qu1096 2, gf2198 1, gf2199 0, lf1 0}{146}{}
+{51}{Le encontré, pero murió... [Le cuentas que ocurrió.]}{}{5}{qu1096 2, gf2198 1, gf2199 1, lf1 0}{165}{}
+{53}{Yo necesitar sir... vi... cios...}{}{-4}{}{171}{}
+{54}{¿Tú tener trubajos, Richard?}{}{-4}{qu1096 0, lf1 0}{181}{}
+{55}{Eh... ¡Talvé yo buscar mago!}{}{-4}{qu1096 1, lf1 0}{181}{}
+{56}{Yo todavía no encontrar mago...}{}{-4}{qu1096 2, lf1 0, gf2198 0}{141}{}
+{57}{¡Encontrado mago!  Él con ogro muy, muy malo...}{}{-4}{qu1096 2, gf2198 1, gf2199 0, lf1 0}{146}{}
+{58}{¡Encontrado mago!  Pero él muerto ahora... [Le cuentas lo que ocurrió.]}{}{-4}{qu1096 2, gf2198 1, gf2199 1, lf1 0}{165}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{¿Hay algo más en lo que pueda ayudaros?}{¿Hay algo más en lo que pueda ayudaros?}{}{}{}{}
+{61}{K:}{}{1}{}{43}{}
+{62}{Sigo necesitando vuestros servicios...}{}{5}{}{171}{}
+{65}{Yo todavía necesitar sir... vi... cios...}{}{-4}{}{171}{}
+{66}{E:}{}{1}{}{0}{}
+{67}{¿Aguastranquilas?  Oh, no es más que un pueblecito.  Antes era un lugar de importancia, cuando Bates hizo su primera máquina de vapor... ¡la gente solía pensar que llegaríamos a ser tan grandes como Tarant!  Pero, como podéis ver, seguimos siendo el mismo Aguastranquilas de siempre... unas pocas tiendas, un poco de gente.  En definitiva, un pueblecito tranquilo...}{¿Aguastranquilas?  Oh, no es más que un pueblecito.  Antes era un lugar de importancia, cuando Bates hizo su primera máquina de vapor... ¡la gente solía pensar que llegaríamos a ser tan grandes como Tarant!  Pero, como podéis ver, seguimos siendo el mismo Aguastranquilas de siempre... unas pocas tiendas, un poco de gente.  En definitiva, un pueblecito tranquilo...}{}{}{}{}
+{68}{¿Hay algo que ver por aquí?}{}{5}{}{72}{}
+{69}{K:}{}{5}{}{43}{}
+{70}{E:}{}{5}{}{0}{}
+{72}{Oh, no mucho.  Tenemos una posada y una taberna, si buscáis donde alojaros.  Aparte de nuestras armas de calidad [Señala a sus mercancías, sonriendo], supongo que lo más famoso aquí es el Gigante de Aguastranquilas.  Oh... Y me imagino que alguna gente encuentra el Culto de Geshtianna un poco curioso...}{Oh, no mucho.  Tenemos una posada y una taberna, si buscáis donde alojaros.  Aparte de nuestras armas de calidad [Señala a sus mercancías, sonriendo], supongo que lo más famoso aquí es el Gigante de Aguastranquilas.  Oh... Y me imagino que alguna gente encuentra el Culto de Geshtianna un poco curioso...}{}{}{}{gf2197 1}
+{73}{¿Qué tienen de especial las armas hechas aquí?}{}{5}{}{78}{}
+{74}{¿Qué es el Gigante de Aguastranquilas?}{}{5}{}{87}{}
+{75}{¿Qué es el Culto de Geshtianna?}{}{5}{}{93}{}
+{76}{E:}{}{5}{}{0}{}
+{78}{Comerciamos mucho con los enanos, tienen el mejor mineral de mithril de todo Arcanum, y con él se fabrican armas bien equilibradas, y con poderosos encantamientos.  Mi familia lleva 400 años fabricando espadas en Aguastranquilas.  No es por alardear, muchacha, pero me sorprendería mucho que hubiera alguien en estas tierras que supiera más de forja que yo...}{Comerciamos mucho con los enanos, tienen el mejor mineral de mithril de todo Arcanum, y con él se fabrican armas bien equilibradas, y con poderosos encantamientos.  Mi familia lleva 400 años fabricando espadas en Aguastranquilas.  No es por alardear, hija, pero me sorprendería mucho que hubiera alguien en estas tierras que supiera más de forja que yo...}{}{}{}{}
+{79}{Eso es un tanto presuntuoso, ¿no creéis?}{}{5}{ch 16, lf2 0}{106}{re +10, lf2 1}
+{80}{Eso es un tanto presuntuoso, ¿no creéis?}{}{5}{ch -15, lf2 0}{98}{re -5, lf2 1}
+{81}{¿También podéis encantar las armas?}{}{5}{lf3 0, qb1096 4}{119}{}
+{82}{¿También podéis encantar las armas?}{}{5}{lf3 1, qb1096 4}{113}{}
+{83}{¿Qué decíais del Gigante de Aguastranquilas...?}{}{5}{}{87}{}
+{84}{¿Qué es el Culto de Geshtianna?}{}{5}{}{93}{}
+{85}{E:}{}{5}{}{0}{}
+{87}{¿El Gigante de Aguastranquilas?  Oh, sólo es una leyenda local, la verdad.  La gente lleva viendo a ese monstruo por ahí suelto durante años, pero yo creo que todo eso es un montón de tonterías.  Si os interesa saber más sobre el tema, hay un hombre llamado Stanley Hippington aquí, en el pueblo, que puede contaros más cosas.}{¿El Gigante de Aguastranquilas?  Oh, sólo es una leyenda local, la verdad.  La gente lleva viendo a ese monstruo por ahí suelto durante años, pero yo creo que todo eso es un montón de tonterías.  Si os interesa saber más sobre el tema, hay un hombre llamado Stanley Hippington aquí, en el pueblo, que puede contaros más cosas...}{}{}{}{}
+{88}{Dijisteis que algunas armas están encantadas... ¿vos hacéis eso?}{}{5}{}{119}{}
+{89}{¿Qué es el Culto de Geshtianna?}{}{5}{}{93}{}
+{90}{E:}{}{5}{}{0}{}
+{93}{¿El Culto?  Oh, es una de esas religiones nuevas que parecen brotar por todos sitios.  Adoran a alguna diosa de la fertilidad, organizan grandes festivales... normalmente dan bastante la lata.  Salvajes, para mi gusto.  Pero, si tenéis interés, podéis hablar con Brigitte sobre el tema... Es una suma sacerdotisa del culto...}{¿El Culto?  Oh, es una de esas religiones nuevas que parecen brotar por todos sitios.  Adoran a alguna diosa de la fertilidad, organizan grandes festivales... normalmente dan bastante la lata.  Salvajes, para mi gusto.  Pero, si tenéis interés, podéis hablar con Brigitte sobre el tema... Es una suma sacerdotisa del culto...}{}{}{}{}
+{94}{¿Dijisteis algo sobre el Gigante de Aguastranquilas...?}{}{5}{}{87}{}
+{95}{¿Qué tienen de especial las armas hechas aquí?}{}{5}{}{78}{}
+{96}{E:}{}{5}{}{0}{}
+{98}{[Se le endurece la expresión.]  ¿Estáis poniendo en duda mi habilidad, hijo?  Os recomiendo que os lo penséis dos veces... Soy tan habilidoso manejando las armas como haciéndolas...}{[Se le endurece la expresión.]  ¿Estáis poniendo en duda mi habilidad, muchacha?  Os recomiendo que os lo penséis dos veces... Soy tan habilidoso manejando las armas como haciéndolas...}{}{}{}{}
+{99}{Perdonadme.  ¿También encantáis las armas?}{}{5}{lf3 0, qb1096 4}{119}{re +5}
+{100}{Perdonadme.  ¿También encantáis las armas?}{}{5}{lf3 1, qb1096 4}{113}{re +5}
+{101}{Por favor, aceptad mis disculpas.  ¿Qué hay del Gigante de Aguastranquilas...?}{}{5}{}{87}{re +5}
+{102}{Lo lamento, señor.  ¿Qué es el Culto de Geshtianna?}{}{5}{}{93}{re +5}
+{103}{Tu manejo de la espada no puede ser mejor que tu burdo trabajo...}{}{5}{}{}{co, fl 34}
+{104}{E:}{}{5}{}{0}{}
+{106}{[Se le endurece la expresión, pero a continuación sonríe.]  Hay pocos hombres que pueden decirme eso sin salir mal parados, pero vos sois un alma distinta... a veces un hombre necesita un pequeño recordatorio de que su cabeza se le está volviendo demasiado grande para los hombros.  Gracias, amigo...}{[Se le endurece la expresión, pero a continuación sonríe.]  Hay pocas personas que pueden decirme eso sin salir mal paradas, pero vos sois un alma distinta... a veces un hombre necesita un pequeño recordatorio de que su cabeza se le está volviendo demasiado grande para los hombros.  Gracias, amiga...}{}{}{}{}
+{107}{¿También encantáis armas?}{}{5}{lf3 0, qb1096 4}{119}{}
+{108}{¿También encantáis armas?}{}{5}{lf3 1, qb1096 4}{113}{}
+{109}{¿Dijisteis algo sobre el Gigante de Aguastranquilas...?}{}{5}{}{87}{}
+{110}{¿Qué es el Culto de Geshtianna?}{}{5}{}{93}{}
+{111}{E:}{}{5}{}{0}{}
+{113}{Ya os lo he dicho... Mi amigo Cyrus encanta las armas para mí.  No he sabido de él desde hace varios días, sin embargo... [Parece preocupado.]}{Ya os lo he dicho... Mi amigo Cyrus encanta las armas para mí.  No he sabido de él desde hace varios días, sin embargo... [Parece preocupado..]}{}{}{}{}
+{114}{Podría pasarme a verle, si queréis...}{}{5}{qb1096 1}{128}{}
+{115}{¿Dijisteis algo sobre el Gigante de Aguastranquilas...?}{}{5}{}{87}{}
+{116}{¿Qué es el Culto de Geshtianna?}{}{5}{}{93}{}
+{117}{E:}{}{5}{}{0}{}
+{119}{No, por aquí vive un mago al que empleo para encantar las armas... Es un viejo testarudo, pero nos llevamos bastante bien.  Se llama Cyrus.  Él pone los hechizos en mis armas, y yo le visito de vez en cuando y hago algún trabajo en su propiedad cuando le hace falta.  Ahora que lo pienso, ¿qué día es hoy...?}{No, por aquí vive un mago al que empleo para encantar las armas... Es un viejo testarudo, pero nos llevamos bastante bien.  Se llama Cyrus.  Él pone los hechizos en mis armas, y yo le visito de vez en cuando y hago algún trabajo en su propiedad cuando le hace falta.  Ahora que lo pienso, ¿Qué día es hoy...?}{}{}{}{}
+{120}{[Se lo dices.]}{}{5}{}{122}{}
+{122}{Qué raro.  Se suponía que el viejo Cyrus iba a bajar por aquí ayer.  No he tenido tiempo de pasarme por allí, y hoy estoy muy ocupado con un pedido de la Guardia de Caladon.  [Richard parece preocupado.]  Espero que se encuentre bien...}{Qué raro.  Se suponía que el viejo Cyrus iba a bajar por aquí ayer.  No he tenido tiempo de pasarme por allí, y hoy estoy muy ocupado con un pedido de la Guardia de Caladon.  [Richard parece preocupado.]  Espero que se encuentre bien...}{}{}{}{lf3 1}
+{123}{Tal vez podría ir a visitarle, de vuestra parte...}{}{5}{}{128}{}
+{124}{¿Dijisteis algo sobre el Gigante de Aguastranquilas...?}{}{5}{}{87}{}
+{125}{¿Qué es el Culto de Geshtianna?}{}{5}{}{93}{}
+{126}{E:}{}{5}{}{0}{}
+{128}{Humm.  Sí, parecéis de fiar.  ¿Os importaría comprobar que no le ha pasado nada malo?  Y, cuando habléis con él, decidle que voy a necesitar de sus servicios tan pronto como sea posible... Este envío tiene que salir para finales de esta semana.  Si hacéis esto, creo que podría encontrar una espada de Aguastranquilas extra para vos.  ¿Qué decís, amigo?}{Humm.  Sí, parecéis de fiar.  ¿Os importaría comprobar que no le ha pasado nada malo?  Y, cuando habléis con él, decidle que voy a necesitar de sus servicios tan pronto como sea posible... Este envío tiene que salir para finales de esta semana.  Si hacéis esto, creo que podría encontrar una espada de Aguastranquilas extra para vos.  ¿Qué decís, amiga?}{}{}{}{qu1096 1}
+{129}{Parece un trato justo.  Así lo haré...}{}{5}{}{135}{qu1096 2}
+{130}{Lo pensaré.  Unas preguntas más...}{}{5}{}{43}{}
+{131}{Ya le he liberado... había sido capturado por un ogro...}{}{5}{gf2198 1, gf2199 0}{146}{}
+{132}{Le encontré, pero murió... [Cuéntale lo ocurrido.]}{}{5}{gf2198 1, gf2199 1}{165}{}
+{133}{E:}{}{5}{}{0}{}
+{135}{Os doy las gracias, desconocido.  Su casa está justo al noroeste de aquí... Simplemente seguid el sendero que sale del pueblo.  Cuando hayáis comprobado que el viejo mago está bien, volved a decírmelo...}{Os doy las gracias, desconocida.  Su casa está justo al noroeste de aquí... Simplemente seguid el sendero que sale del pueblo.  Cuando hayáis comprobado que el viejo mago está bien, volved a decírmelo...}{}{}{}{}
+{136}{K:}{}{1}{}{43}{}
+{137}{E:}{}{1}{}{0}{}
+{141}{Ya veo.  Espero que averigüéis pronto lo que le ha ocurrido...}{Ya veo.  Espero que lo encontréis pronto...}{}{}{}{}
+{142}{K:}{}{1}{}{43}{}
+{143}{E:}{}{1}{}{0}{}
+{146}{¿De verdad?  Debéis hablar del viejo Drog Diente Negro... Lleva viviendo en las colinas mucho tiempo, pero como mucho enseñaba los dientes y poco más... Parece que esta vez el estómago le ha podido.  ¡Bien hecho, amigo!  Aquí está la espada que os prometí. [Te la entrega.]  Que tengas buen día...}{¿De verdad?  Debes de hablar del viejo Drog Diente Negro... Lleva viviendo en las colinas mucho tiempo, pero como mucho enseñaba los dientes y poco más... Parece que esta vez el estómago le ha podido.  ¡Bien hecho, amiga!  Aquí está la espada que te prometí. [Te la entrega.]  Que tengas buen día...}{}{}{}{qu1096 4, lf1 1, in -2018}
+{147}{K:}{}{1}{}{43}{}
+{148}{E:}{}{1}{}{0}{}
+{165}{[Con aspecto desolado.]  Oh, vaya.  Debe haber sido el viejo Drog Diente Negro.  Ese ogro lleva años viviendo en las colinas, pero nunca había atacado a nadie.  Supongo que le traicionó el estómago.  Gracias por intentarlo, amigo.  Me temo que la espada no será tuya...}{[Con aspecto desolado.]  Oh, vaya.  Debe haber sido el viejo Drog Diente Negro.  Ese ogro lleva años viviendo en las colinas, pero nunca había atacado a nadie.  Supongo que le traicionó el estómago.  Gracias por intentarlo, amiga.  Me temo que la espada no será tuya...}{}{}{}{qu1096 6, lf1 1}
+{166}{K:}{}{1}{}{43}{}
+{167}{E:}{}{1}{}{0}{}
+{171}{¿Qué servicios necesitabais?}{¿Qué servicios necesitabais?}{}{}{}{}
+{172}{¿Podríais reparar algo para mí?}{}{5}{}{}{ri}
+{173}{¿Tú re... parar ago pa yo?}{}{-4}{}{}{ri}
+{174}{T: 12}{}{1}{}{60}{}
+{175}{B:}{}{1}{}{60}{}
+{176}{R: $10, 1090-1099}{}{1}{}{60}{}
+{177}{E:}{}{1}{}{0}{}
+{181}{Bueno, para ser sincero... He visto a orugas más listas que tú, pero... tal vez haya algo que puedas hacer por mí.  Yo fabrico espadas aquí, en Aguastranquilas, y tengo a un viejo amigo mago que las encanta.  No he visto al viejo Cyrus desde hace unos días... Si pudieras pasarte por su casa, y comprobar que está bien, estaría dispuesto a darte una estupenda espada de Aguastranquilas...}{Bueno, para ser sincero... He visto a orugas más listas que tú, pero... tal vez haya algo que puedas hacer por mí.  Yo fabrico espadas aquí, en Aguastranquilas, y tengo a un viejo amigo mago que las encanta.  No he visto al viejo Cyrus desde hace unos días... Si pudieras pasarte por su casa, y comprobar que está bien, estaría dispuesto a darte una estupenda espada de Aguastranquilas...}{}{}{}{qu1096 1}
+{182}{¡Vale!  ¡Yo ir y buscar mago! }{}{-4}{}{135}{qu1096 2}
+{183}{Talvé yo hacer.  ¡Tener más preguntas!}{}{-4}{}{43}{}
+

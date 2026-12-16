@@ -1,0 +1,161 @@
+//
+// Multiplayer
+//
+// Index of MessageIDs
+// 0900-0999 : Multiplayer Server Starting Messages
+// 1000-1099 : Multiplayer Control UI Messages
+// 1100-1199 : Multiplayer Notice Messages
+// 1200-1299 : Multiplayer Chat Messages
+// 1900-1999 : Multiplayer Game Saving Messages
+// 2000-2099 : Multiplayer Party Messages
+// 3000-3099 : Multiplayer Internet Messages
+
+// Used with verification of packet info/etc.
+{10}{Exitosa}
+{11}{Fallida}
+
+// Used with (Multiplayer) Preferences Interface
+{50}{Activada}
+{51}{Desactivada}
+
+// Used with (Multiplayer) UI
+{60}{Abierta}
+{61}{Cerrada}
+
+{65}{Pérdida de la conexión}
+
+
+// UI Window Titles
+{75}{Ninguna}
+{76}{Elegir Conexión}
+{77}{Elegir Partida}
+{78}{Preferencias del Jugador}
+{79}{Preferencias del Servidor}
+{80}{Conectando}
+{81}{Iniciando Servidor}
+
+// Choose Connection UI Buttons
+{100}{Jugar en LAN}
+{101}{Jugar vía Internet}
+{102}{Hospedar Partida}
+{103}{Configuración del Jugador}
+{104}{Opciones del Servidor}
+{105}{Anular}
+
+// Choose Game UI Buttons
+{120}{Unirse}
+{121}{Anular}
+
+// Choose Game UI Column Headings
+{170}{Nombre del Servidor}
+{171}{Ping}
+{172}{Número de Jugadores}
+{173}{Escenario}
+{174}{Estado}
+
+
+// Starting Server UI Column Headings
+{180}{Nombre del Servidor}
+{181}{Número de Jugadores}
+{182}{Escenario}
+{183}{Estado}
+
+{185}{Player Name}
+{186}{Ping}
+
+// Starting Server UI Buttons
+{190}{Iniciar}
+{191}{Anular}
+
+
+// Connecting UI Buttons
+{195}{Anular}
+
+
+//
+{200}{Conectando...}
+{201}{Conexión imposible}
+{202}{Servidor Saturado}
+{203}{Has sido baneado de este Servidor}
+
+{240}{Desfase}
+{241}{Conexión con el Servidor interrumpida}
+
+// Joined, transferring startup data
+{300}{Esperando Información de la Partida...}
+{301}{Esperando Información del Escenario...}
+{302}{Esperando Información del Objeto...}
+{303}{Iniciando Partida...}
+
+// Debug information -- Statistical Information
+{350}{Ping: %d}
+{351}{Pérdida de paquetes: %d}
+// Debug Information -- Specific Errors
+{360}{Diferencia Tiempo Juego: %d}
+{361}{Diferencia Rnd: %d}
+
+// (Multiplayer) Server Preferences Interface
+{500}{Cambiar Nombre}
+{501}{Dañar a otros Jugadores}
+{502}{Núm. Máx. Jugadores}
+{503}{Continuar}
+
+// Player Preferences Interface
+{600}{Nombre}
+{601}{Continuar}
+
+// 0900-0999 : Multiplayer Server Starting Messages
+{900}{El módulo %s.dat no ha podido ser localizado. Los clientes que se unan a tu servidor pueden tener problemas si tus datos son diferentes.}
+{901}{No pude cargarse el módulo especificado '%s'. Imposible continuar.}
+{902}{Configuración de inicio no localizable para ese módulo.}
+{903}{No se localizan los datos del personaje. Debe haber un error en tu personaje. Creación de un personaje por defecto.}
+
+// 1000-1099 : Multiplayer Control UI Messages
+{1000}{Estado: %s}
+{1001}{Preparado}
+{1002}{En espera}
+{1003}{Cargando}
+{1090}{Desconectar}
+{1091}{Banear}
+
+// 1100-1199 : Multiplayer Notice  Messages
+{1100}{El jugador %s(%d) ha abandonado la partida.}
+{1101}{El jugador %s(%d) ha sido eliminado de la partida.}
+{1102}{El jugador %s(%d) ha sido baneado, no se permitirán conexiones posteriores desde este servidor.}
+{1103}{Servidor desconectado, esta partida puede no ser accesible.}
+{1104}{Un nuevo jugador se ha unido a la partida.}
+{1105}{Jugador conectado, reasumiendo la partida.}
+{1106}{Paciencia, por favor, un jugador está incorporándose a la partida.}
+
+// 1200-1299 : Multiplayer Chat Messages
+{1200}{%s: %s}
+{1210}{Un personaje muerto no puede hablar.}
+{1211}{Un personaje inconsciente no puede hablar.}
+
+// 1900-1999 : Multiplayer Game Saving Messages
+// 1900 - character that signifies yes in a dialog
+// 1901 - character that signifies no in a dialog
+{1900}{s}
+{1901}{n}
+{1902}{¿Quieres guardar tu personaje?}
+{1903}{¿Quieres exportar tu personaje en modo multijugador?}
+{1904}{El personaje %s ya existe. ¿Deseas sobreescribir el archivo?}
+
+// 2000-2099 : Multiplayer Party Messages
+{2000}{%s se ha incorporado al grupo.}
+{2001}{%s te ha incorporado a su grupo.}
+{2002}{%s ha abandonado el grupo.}
+{2003}{Has abandonado el grupo: %s}
+
+{2005}{Conexión imposible: %s.}
+{2006}{Conexión imposible: %s no puede unirse a ti.}
+{2007}{Conexión imposible: %s ya está en un grupo.}
+
+{2010}{Abandono imposible: %s.}
+{2011}{Abandono imposible: %s no está en ningún grupo.}
+{2012}{Abandono imposible: %s no está en tu grupo.}
+
+{3000}{Esperando una respuesta de los servidores WON.}
+{3001}{Esperando el Mensaje del Día.}
+{3002}{Comprobando actualizaciones de Arcanum.}
+{3003}{Hay una versión más reciente de Arcanum disponible (y puede que sea requerida para jugar por Internet) ¿Quieres actualizar?}

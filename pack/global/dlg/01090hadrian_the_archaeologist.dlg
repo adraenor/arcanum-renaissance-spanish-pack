@@ -1,0 +1,288 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Hola. ¿Y vos quién sois?}{}{5}{lf1 0}{10}{lf1 1}
+{3}{Hola, Hadrian. ¿Podríais dedicarme unos minutos?}{}{5}{lf1 1}{20}{}
+{4}{¡Hola! ¡Yo no ser muy listo! ¿Tú quién?}{}{-4}{lf1 0}{10}{lf1 1}
+{5}{¡Hola, Hagian!  ¡Tener preguntas...!}{}{-4}{lf 1 1}{322}{}
+{6}{E:}{}{5}{}{0}{}
+{7}{E:}{}{-4}{}{0}{}
+{10}{[El hombre que tienes delante es un viejo y curtido gnomo, con el pelo gris alborotado y una barba de tres días. Te mira levantando la cabeza, con una desdentada sonrisa.] ¡Llamadme Hadrian!  Acólito de los Panarii y experto local en arqueología eclesiástica. ¿En qué podría ayudaros hoy?}{[El hombre que tienes delante es un viejo y curtido gnomo, con el pelo gris alborotado y una barba de tres días. Te mira levantando la cabeza, con una desdentada sonrisa.] ¡Llamadme Hadrian!  Acólito de los Panarii y experto local en arqueología eclesiástica. ¿En qué podría ayudaros hoy?}{}{}{}{}
+{11}{Saludos, me llamo @PCNAME@.  ¿Podría hablar con vos un momento?}{}{5}{}{20}{}
+{12}{¡Hola, Hagian!  ¡Bueno verte!  ¡Tener preguntas!}{}{-4}{}{322}{}
+{20}{Desde luego...}{Desde luego...}{}{}{}{}
+{21}{Hablemos de vuestro trabajo...}{}{5}{}{31}{}
+{22}{Todavía tengo algunas preguntas sobre los restos de Nasrudin...}{}{5}{lf11 1, lf2 0, lf3 0, lf4 0, qb1049 1}{116}{}
+{23}{Todavía necesito ver los restos de Nasrudin...}{}{5}{gf2016 0, lf2 1, lf4 0, qb1049 1}{123}{}
+{24}{Todavía necesito ver los restos de Nasrudin...}{}{5}{gf2016 0, lf4 1, lf2 0, qb1049 1}{173}{}
+{25}{Sigo buscando los restos de Nasrudin...}{}{5}{qu1049 2, gf2016 0}{184}{}
+{26}{He vuelto de la cripta...}{}{5}{gf2016 1, lf12 0}{189}{}
+{27}{He vuelto de la cripta...}{}{5}{gf2016 1, lf12 1}{273}{}
+{28}{E:}{}{5}{}{0}{}
+{31}{¿Qué os gustaría saber?}{¿Qué os gustaría saber?}{}{}{}{}
+{32}{Contadme algo de los objetos que tenéis aquí...}{}{5}{}{39}{}
+{33}{¿Qué sabéis de los restos de Nasrudin?}{}{5}{}{46}{}
+{34}{Unas preguntas más generales...}{}{5}{}{20}{}
+{35}{E:}{}{5}{}{0}{}
+{39}{¿Sobre cuál os gustaría saber más cosas?}{¿Sobre cuál os gustaría saber más cosas?}{}{}{}{}
+{40}{¿Qué es eso? ¿El dedo de un esqueleto?}{}{5}{gf2017 1}{280}{}
+{41}{¿Qué es ese artefacto de cristal?}{}{5}{gf2018 1}{307}{}
+{42}{¿Qué es esta gema negra?}{}{5}{gf2019 1}{298}{}
+{43}{¿Están a la venta?}{}{5}{}{400}{}
+{44}{Hablemos de vuestro trabajo...}{}{5}{}{31}{}
+{46}{¿Los restos de Nasrudin? ¿Qué os gustaría saber sobre ellos?}{¿Los restos de Nasrudin? ¿Qué os gustaría saber sobre ellos?}{}{}{}{}
+{47}{¿Dónde están?}{}{5}{}{53}{}
+{48}{¿Los habéis visto?}{}{5}{lf10 0}{64}{lf10 1}
+{49}{¿Quién los encontró?}{}{5}{}{59}{}
+{50}{Unas preguntas más generales sobre vuestro trabajo...}{}{5}{}{31}{}
+{51}{E:}{}{5}{}{0}{}
+{53}{Se encuentran en las antiguas catacumbas, debajo del templo. El Primer Acólito, Alexander, puede indicaros cómo llegar si tenéis problemas para encontrarlas.}{Se encuentran en las antiguas catacumbas, debajo del templo. El Primer Acólito, Alexander, puede indicaros cómo llegar si tenéis problemas para encontrarlas.}{}{}{}{}
+{54}{¿Los habéis visto?}{}{5}{lf10 0}{64}{lf10 1}
+{55}{¿Quién los encontró?}{}{5}{}{59}{}
+{56}{Unas preguntas más generales sobre vuestro trabajo...}{}{5}{}{31}{}
+{57}{E:}{}{5}{}{0}{}
+{59}{La cámara mortuoria y el sarcófago los encontró uno de los elfos de la primera iglesia... no me acuerdo ahora de su nombre, pero si habláis con Gunther Willhelm sobre ello, podría daros los detalles.  La iglesia fue construida más tarde sobre las catacumbas.}{La cámara mortuoria y el sarcófago los encontró uno de los elfos de la primera iglesia... no me acuerdo ahora de su nombre, pero si habláis con Gunther Willhelm sobre ello, podría daros los detalles.  La iglesia fue construida más tarde sobre las catacumbas.}{}{}{}{}
+{60}{¿Los habéis visto?}{}{5}{lf10 0}{64}{lf10 1}
+{61}{Unas preguntas más generales sobre vuestro trabajo...}{}{5}{}{31}{}
+{62}{E:}{}{5}{}{0}{}
+{64}{[Arruga la frente.]  ¡No, y haría cualquier cosa por ver sus viejos huesos! Hay tantas preguntas a las que podría dar respuesta si los viera! Cuándo murió, cómo murió... Quiero saber si la estructura de su esqueleto es igual a la de los demás elfos, o si el uso continuo de magias poderosas lo ha cambiado de alguna manera... ¡Tantas preguntas!  ¡Y nunca he podido verlo!}{[Arruga la frente.]  ¡No, y haría cualquier cosa por ver sus viejos huesos! Hay tantas preguntas a las que podría dar respuesta si los viera! Cuándo murió, cómo murió... Quiero saber si la estructura de su esqueleto es igual a la de los demás elfos, o si el uso continuo de magias poderosas lo ha cambiado de alguna manera... ¡Tantas preguntas!  ¡Y nunca he podido verlo!}{}{}{}{ru 2075}
+{65}{¿Por qué, Hadrian? Vos sois el arqueólogo eclesiástico. Supongo que vos...}{}{5}{}{67}{}
+{67}{Sí, eso es lo lógico, ¿verdad, joven? [Se levanta de su asiento, gesticulando efusivamente...] Quiero decir, cuando los Patriarcas necesitan a alguien para cavar en las húmedas cavernas de las Simas de Bangelia, ¿a quién recurren? ¿O si un pobre tonto se encuentra una tumba sellada con una maldición de sangre Gorgothiana? ¡Llaman al timbre del Viejo Hadrian!}{Sí, eso es lo lógico, ¿verdad, joven? [Se levanta de su asiento, gesticulando efusivamente...] Quiero decir, cuando los Patriarcas necesitan a alguien para cavar en las húmedas cavernas de las Simas de Bangelia, ¿a quién recurren? ¿O si un pobre tonto se encuentra una tumba sellada con una maldición de sangre Gorgothiana? ¡Llaman al timbre del Viejo Hadrian!}{}{}{}{}
+{68}{Pero, ¿por qué no os dejan ver los restos, Hadrian?}{}{5}{}{70}{}
+{70}{¡No tengo ni idea! [Levanta los brazos en el aire, tirando un montón de papeles y lo que parece una copa de cerveza oscura.] Hablan de profanación y sacrilegio, pero... [Baja la voz, inclinándose hacia ti.] ...El hombre está MUERTO. M-U-E-R-T-O. Yo respeto y valoro a Nasrudin y lo que él nos enseñó más que nadie, pero me cuesta creer que se enfadara porque yo astillase un trocito de hueso de sus despojos terrenales...}{¡No tengo ni idea! [Levanta los brazos en el aire, tirando un montón de papeles y lo que parece una copa de cerveza oscura.] Hablan de profanación y sacrilegio, pero... [Baja la voz, inclinándose hacia ti.] ...El hombre está MUERTO. M-U-E-R-T-O. Yo respeto y valoro a Nasrudin y lo que él nos enseñó más que nadie, pero me cuesta creer que se enfadara porque yo astillase un trocito de hueso de sus despojos terrenales...}{}{}{}{}
+{71}{Entiendo lo que queréis decir. A mí también me encantaría echarles un vistazo...}{}{5}{}{75}{}
+{72}{E:}{}{5}{}{0}{}
+{75}{¿De verdad? [Su cara se ilumina] ¿Sois un colega arqueólogo, amigo mío?}{¿De verdad? [Su cara se ilumina] ¿Sois una colega arqueóloga, amiga mía?}{}{}{}{}
+{76}{Eh... Sí, sí. Lo soy. Yo trabajo exclusivamente por cuenta propia, por supuesto...}{}{5}{ps 16, lf4 0, lf2 0}{82}{}
+{77}{Eh... Sí, sí. Lo soy. Yo trabajo exclusivamente por cuenta propia, por supuesto...}{}{5}{ps -15, lf4 0, lf2 0}{85}{}
+{78}{No, pero es una larga historia... [Le cuentas todo lo ocurrido.]}{}{5}{}{157}{lf12 1}
+{79}{No, pero digamos que tengo gran interés sobre el lugar de descanso de Nasrudin...}{}{5}{}{167}{}
+{80}{E:}{}{5}{}{0}{}
+{82}{S-s-i-í... [Te observa un momento, sopesando tus palabras.] Sí parecéis tener el típico aspecto. Seguramente tendréis las uñas un poco sucias, ¿eh? ¡Encantado! ¿Y qué os interesa de los restos de Nasrudin...?}{S-s-i-í... [Te observa un momento, sopesando tus palabras.] Sí parecéis tener el típico aspecto.  Seguramente tendréis las uñas un poco sucias, ¿eh? ¡Encantado! ¿Y qué os interesa de los restos de Nasrudin...?}{}{}{}{}
+{83}{Eh... Estoy pensando en convertirme a la fe, pero necesito alguna prueba...}{}{5}{}{113}{lf11 1}
+{85}{S-s-i-í... [Te observa un momento, sopesando tus palabras.] Sí parecéis tener el típico aspecto, pero cualquiera podría tenerlo. ¿Quizás podríamos hablar de trabajo un momento?}{S-s-i-í... [Te observa un momento, sopesando tus palabras.] Sí parecéis tener el típico aspecto, pero cualquiera podría tenerlo. ¿Quizás podríamos hablar de trabajo un momento?}{}{}{}{}
+{86}{Claro...}{}{5}{}{90}{}
+{87}{Eh, estoy de vacaciones.  Dejé el trabajo en casa y eso...}{}{5}{}{149}{re -5}
+{90}{Hace poco he estado leyendo sobre las Islas de Colaserpiente... ¿Sabéis algo de ellas?}{Hace poco he estado leyendo sobre las Islas de Colaserpiente... ¿Sabéis algo de ellas?}{}{}{}{}
+{91}{Por supuesto... tienen una gran población de Gigantes de Fuego allí...}{}{5}{gf2015 1}{95}{lf11 1}
+{92}{No puedo decir que sepa mucho sobre ESE sitio en particular...}{}{5}{gf2015 0}{149}{re -5}
+{95}{[Obviamente impresionado.] Sí, sí que la tienen. Es un grupo de islas bastante desconocido... debéis de ser algo más que alguien que trabaja por su cuenta, amigo mío...}{[Obviamente impresionado.] Sí, sí que la tienen. Es un grupo de islas bastante desconocido... debéis de ser algo más que alguien que trabaja por su cuenta, amiga mía...}{}{}{}{}
+{96}{Oh... Se intenta, sólo es un pasatiempo. Yo... uh... estudio las gemas de fuego...}{}{5}{}{98}{}
+{98}{[Hadrian se vuelve a animar.] ¿De verdad? ¿Entonces, TENÉIS que haber oído que Franklin Payne se ha hecho con una recientemente...?}{[Hadrian se vuelve a animar.] ¿De verdad? ¿Entonces, TENÉIS que haber oído que Franklin Payne se ha hecho con una recientemente...?}{}{}{}{}
+{99}{Ejem... Puede que uno de mis compañeros lo mencionara de pasada...}{}{5}{}{101}{}
+{101}{Por supuesto, por supuesto. Las operaciones de Payne tienden a ser sensacionalistas, pero nunca he conocido a hombre más intrépido y honorable...}{Por supuesto, por supuesto. Las operaciones de Payne tienden a ser sensacionalistas, pero nunca he conocido a hombre más intrépido y honorable...}{}{}{}{}
+{102}{¿Conocéis al Sr. Payne en persona?}{}{5}{}{106}{gf2294 1}
+{103}{Seguro que lo es. Sobre esos restos...}{}{5}{}{110}{}
+{104}{Hablemos de esto más tarde. Adiós...}{}{5}{}{0}{}
+{106}{Sí... de hecho, ha trabajado en algunas ocasiones para la iglesia. Cuando hay algún objeto particularmente difícil de encontrar, Payne es el hombre al que acudimos. Nadie conoce mejor que él las tierras lejanas...}{Sí... de hecho, ha trabajado en algunas ocasiones para la iglesia. Cuando hay algún objeto particularmente difícil de encontrar, Payne es el hombre al que acudimos. Nadie conoce mejor que él las tierras lejanas...}{}{}{}{}
+{107}{Interesante. Sobre esos restos...}{}{5}{}{110}{}
+{108}{Hablemos de eso más tarde. Adiós...}{}{5}{}{}{}
+{110}{¡Sí! ¡Los restos! ¿Qué interés tenéis VOS en esos restos?}{¡Sí! ¡Los restos! ¿Qué interés tenéis VOS en esos restos?}{}{}{}{}
+{111}{Uh... Estoy pensando en convertirme a la fe, pero necesito alguna prueba...}{}{5}{}{113}{lf11 1}
+{113}{[Te mira, guiñándote el ojo.] Entiendo, amigo mío. La fe es una cosa maravillosa... especialmente si está respaldada por evidencias buenas y convincentes. [Se ríe, hurgando en su escritorio.] He escrito algunas notas sobre el sarcófago durante todos estos años... Aquí están...}{[Te mira, guiñándote el ojo.] Entiendo, amiga mía. La fe es una cosa maravillosa... Especialmente si está respaldada por evidencias buenas y convincentes. [Se ríe, hurgando en su escritorio.] He escrito algunas notas sobre el sarcófago durante todos estos años... Aquí están...}{}{}{}{}
+{114}{¿Qué sabéis, Hadrian?}{}{5}{}{116}{}
+{116}{Veamos. Información general. La piedra es de esta zona, hay caracteres élficos que lo señalan como el lugar de descanso final de Nasrudin... El diseño es Élfico Antiguo, acorde con el periodo final de la Edad de las Leyendas... El trabajo de las runas es exquisito, aunque quizás un poco sobrecargado, en mi opinión. Claro que yo soy más bien conservador...}{Veamos. Información general. La piedra es de esta zona, hay caracteres élficos que lo señalan como el lugar de descanso final de Nasrudin... El diseño es Élfico Antiguo, acorde con el periodo final de la Edad de las Leyendas... El trabajo de las runas es exquisito, aunque quizás un poco sobrecargado, en mi opinión. Claro que yo soy más bien conservador...}{}{}{}{}
+{117}{Pero vos nunca habéis visto el interior. ¿Alguien lo ha hecho?}{}{5}{}{120}{}
+{118}{Hablemos de eso más tarde. Adiós...}{}{5}{}{0}{}
+{120}{Nadie ha roto nunca el sello del sarcófago que yo sepa.}{Nadie ha roto nunca el sello del sarcófago que yo sepa.}{}{}{}{}
+{121}{Muy interesante. REALMENTE me gustaría ver qué hay ahí dentro, Hadrian...}{}{5}{}{123}{}
+{123}{[Se acerca inclinándose e indicándote que hagas lo mismo] ¿Cuantas ganas tenéis de verlos, amigo mío?}{[Se acerca inclinándose e indicándote que hagas lo mismo] ¿Cuantas ganas tenéis de verlos, amiga mía?}{}{}{}{lf2 1}
+{124}{MUCHAS.}{}{5}{}{127}{}
+{125}{No tantas. Quizás hablemos de esto más tarde...}{}{5}{}{0}{}
+{127}{Ya veo... [Mira alrededor cautelosamente.] Mirad, yo soy un miembro importante de esta iglesia... Mi cara es muy conocida. No puedo ir por ahí profanando artefactos sagrados de la iglesia. [Se ríe.] Pero si tuviera un cómplice, quizás podríamos entrar y salir sin que nadie se enterara...}{Ya veo... [Mira alrededor cautelosamente.] Mirad, yo soy un miembro importante de esta iglesia... Mi cara es muy conocida. No puedo ir por ahí profanando artefactos sagrados de la iglesia. [Se ríe.] Pero si tuviera un cómplice, quizás podríamos entrar y salir sin que nadie se enterara...}{}{}{}{lf3 1}
+{128}{Os escucho...}{}{5}{}{130}{}
+{130}{La tumba se encuentra dentro de las antiguas catacumbas, y la entrada a la cámara funeraria está bien protegida. ¡PERO! Hará cosa de un año estaba ojeando las páginas de uno de nuestros textos más antiguos y en ellas encontré una antigua ilustración de las catacumbas, dibujada por el primer guardián de la cripta, aparentemente para su uso propio al recorrerlas...}{La tumba se encuentra dentro de las antiguas catacumbas, y la entrada a la cámara funeraria está bien protegida. ¡PERO! Hará cosa de un año estaba ojeando las páginas de uno de nuestros textos más antiguos y en ellas encontré una antigua ilustración de las catacumbas, dibujada por el primer guardián de la cripta, aparentemente para su uso propio al recorrerlas...}{}{}{}{}
+{131}{¿Y qué aparece en ella, Hadrian?}{}{5}{}{133}{}
+{133}{Todos los pasadizos que conectaban con la cámara funeraria fueron tapiados rápidamente poco después del descubrimiento. ¡Todos excepto uno! ¡Hay un pasadizo que se abre desde el suelo, y está tan bien escondido en la piedra labrada que no se ha detectado en todos estos años! No he compartido esta información con nadie... vos y yo somos las únicas almas vivas que conocen su existencia...}{Todos los pasadizos que conectaban con la cámara funeraria fueron tapiados rápidamente poco después del descubrimiento. ¡Todos excepto uno! ¡Hay un pasadizo que se abre desde el suelo, y está tan bien escondido en la piedra labrada que no se ha detectado en todos estos años!. No he compartido esta información con nadie... vos y yo somos las únicas almas vivas que conocen su existencia...}{}{}{}{}
+{134}{Eso es fascinante. Y creo que ya entiendo vuestro plan...}{}{5}{}{136}{}
+{136}{Bien. Esto es lo que hay que hacer. Entrad a las alcantarillas por la tapa situada justo delante del Templo... Cuando hayáis entrado, estaréis en una pequeña estancia. Hay una grieta en la pared... Lleva a las antiguas catacumbas ubicadas bajo el Templo. Entrad en ellas...}{Bien. Esto es lo que hay que hacer. Entrad a las alcantarillas por la reja situada justo delante del Templo... Cuando hayáis entrado, estaréis en una pequeña estancia. Hay una grieta en la pared... Lleva a las antiguas catacumbas ubicadas bajo el Templo. Entrad en ellas...}{}{}{}{}
+{137}{¿Y después?}{}{5}{}{139}{}
+{139}{Os encontraréis en un pasadizo... Cuando se termine, veréis una puerta en la pared. Pronunciad las palabras "Piedra Carmesí" y se abrirá para vos. Detrás de esta puerta hay un pasillo que lleva a unas escaleras. Esas escaleras llevan a la tumba de Nasrudin.}{Os encontraréis en un pasadizo... Cuando se termine, veréis una puerta en la pared. Pronunciad las palabras "Piedra Carmesí" y se abrirá para vos. Detrás de esta puerta hay un pasillo que lleva a unas escaleras. Esas escaleras llevan a la tumba de Nasrudin.}{}{}{}{gf2046 1}
+{140}{¿Hay algo más que necesite saber?}{}{5}{}{142}{}
+{142}{Una vez hayáis entrado en las catacumbas, veréis pasadizos adyacentes. NO ENTRÉIS en ellos. Están llenos de espíritus oscuros y otras criaturas... si queréis evitarlos, seguid recto por la puerta y subid a la cámara funeraria...}{Una vez hayáis entrado en las catacumbas, veréis pasadizos adyacentes. NO ENTRÉIS en ellos. Están llenos de espíritus oscuros y otras criaturas... si queréis evitarlos, seguid recto por la puerta y subid a la cámara funeraria...}{}{}{}{ru 2077}
+{143}{Lo recordaré. Gracias, Hadrian...}{}{5}{}{145}{}
+{145}{Es un placer. [Guiña el ojo.] Volved conmigo con lo que encontréis. Si es posible, traedme un trozo del esqueleto... Me encantaría poder echarle un vistazo por fin. Juntos, veremos qué nos puede contar el viejo Nasrudin...}{Es un placer. [Guiña el ojo.] Volved conmigo con lo que encontréis. Si es posible, traedme un trozo del esqueleto... Me encantaría poder echarle un vistazo por fin. Juntos, veremos qué nos puede contar el viejo Nasrudin...}{}{}{}{qu1049 1}
+{146}{Lo pensaré y volveré más tarde...}{}{5}{}{180}{}
+{147}{Volveré cuando lo haya conseguido...}{}{5}{}{180}{qu1049 2}
+{149}{Entiendo. [Parece un poco decepcionado, como si se replanteara algo.] Bien, sea como sea... ¿De qué estábamos hablando?}{Entiendo. [Parece un poco decepcionado, como si se replanteara algo.] Bien, sea como sea... ¿De qué estábamos hablando?}{}{}{}{lf4 1}
+{150}{Os decía que podría interesarme ver los restos...}{}{5}{}{167}{}
+{151}{Nada importante. Quizás vuelva luego.}{}{5}{}{0}{}
+{157}{¿El Ser Sublime? ¿Vos? [Se echa hacia atrás, cruzando los brazos.] Creo que eso es de muy mal gusto. ¿Tenéis idea de lo que estáis sugiriendo...?}{¿El Ser Sublime? ¿Vos? [Se echa hacia atrás, cruzando los brazos.] Creo que eso es de muy mal gusto. ¿Tenéis idea de lo que estáis sugiriendo...?}{}{}{}{}
+{158}{Sí... Sé que es difícil de creer, pero...}{}{5}{}{160}{}
+{160}{Sabéis, nos habían dicho que tuviéramos cuidado con alguien como vos... El Sumo Sacerdote dijo que habría un impostor que intentaría hacerse pasar por el Ser Sublime. ¡Tenéis suerte de que no os mande encadenar ahora mismo!}{Sabéis, nos habían dicho que tuviéramos cuidado con alguien como vos... El Sumo Sacerdote dijo que habría una impostora que intentaría hacerse pasar por el Ser Sublime. ¡Tenéis suerte de que no os mande encadenar ahora mismo!}{}{}{}{}
+{161}{¡Esperad, Hadrian!  ¡Esto es importante! Necesito vuestra ayuda...}{}{5}{}{163}{}
+{163}{[Te mira indeciso...]  Mirad, por favor marchaos ya. De todas formas yo tampoco podría ayudaros a ver los restos... Si yo no los he visto nunca, tampoco os van a dejar a VOS...}{[Te mira indeciso...]  Mirad, por favor marchaos ya. De todas formas yo tampoco podría ayudaros a ver los restos... Si yo no los he visto nunca, tampoco os van a dejar a VOS...}{}{}{}{ru 2078}
+{164}{Comprendo. Bien, que tengáis un buen día...}{}{5}{}{259}{}
+{167}{Correcto. Bueno, no puedo decir que pueda ayudaros. Nunca he visto los restos, así que dudo mucho que vayan a permitir que un extraño entre y empiece a remover sus huesos. Lo siento, pero creo que os las tendréis que apañar solo...}{Correcto. Bueno, no puedo decir que pueda ayudaros. Nunca he visto los restos, así que dudo mucho que vayan a permitir que una extraña entre y empiece a remover sus huesos. Lo siento, pero creo que os las tendréis que apañar sola...}{}{}{}{}
+{168}{Comprendo. Bien, que tengáis un buen día...}{}{5}{}{170}{}
+{170}{¡Esperad...!}{¡Esperad...!}{}{}{}{}
+{171}{¿Sí?}{}{5}{}{173}{}
+{173}{Mirad. [Se inclina hacia ti, casi susurrando] Si alguien que buscara un camino discreto hacia la cámara funeraria se encontrase por casualidad en las alcantarillas, quizás encontraría una ruta de entrada a las antiguas catacumbas. ¿Quién sabe lo que podría encontrar allí abajo?}{Mirad. [Se inclina hacia ti, casi susurrando] Si alguien que buscara un camino discreto hacia la cámara funeraria se encontrase por casualidad en las alcantarillas, quizás encontraría una ruta de entrada a las antiguas catacumbas. ¿Quién sabe lo que podría encontrar allí abajo?}{}{}{}{ru 2076}
+{174}{Ah...}{}{5}{}{176}{}
+{176}{Y, si ese alguien encontrara algo, como un trozo del esqueleto de Nasrudin, un arqueólogo concreto estaría interesado en echar un vistazo...}{Y, si ese alguien encontrara algo, como un trozo del esqueleto de Nasrudin, un arqueólogo concreto estaría interesado en echar un vistazo...}{}{}{}{qu1049 1}
+{177}{Miraré por ahí. Si encuentro algo, lo traeré...}{}{5}{}{180}{qu1049 2}
+{178}{Lo pensaré...}{}{5}{}{180}{}
+{180}{Hacedlo, amigo mío [Sonríe.] ¿Algo más?}{Hacedlo, amiga mía [Sonríe.] ¿Algo más?}{}{}{}{}
+{181}{Unas preguntas generales...}{}{5}{}{20}{}
+{182}{Creo que es todo por ahora. Adiós.}{}{5}{}{0}{}
+{184}{Os he contado todo lo que puedo sobre eso, por desgracia. Y bien, ¿algo más?}{Os he contado todo lo que puedo sobre eso, por desgracia. Y bien, ¿algo más?}{}{}{}{}
+{185}{Sí, tengo unas preguntas generales...}{}{5}{}{31}{}
+{186}{No... Volveré más tarde, cuando haya descubierto algo más...}{}{5}{}{0}{}
+{189}{¡Espléndido! ¡Venid! ¡Contadme qué habéis encontrado!}{¡Espléndido! ¡Venid! ¡Contadme qué habéis encontrado!}{}{}{}{qu1049 4}
+{190}{He recuperado el cráneo, y he hecho algunas observaciones interesantes...}{}{5}{in 5615}{194}{}
+{191}{No tengo nada, pero sí he hecho algunas observaciones muy interesantes...}{}{5}{ni 5615}{206}{}
+{192}{E:}{}{5}{}{0}{}
+{194}{¡El cráneo! ¡Maravilloso! ¿Podría examinarlo, por favor?}{¡El cráneo! ¡Maravilloso! ¿Podría examinarlo, por favor?}{}{}{}{}
+{195}{Por supuesto... [Se la das.]}{}{5}{}{197}{in 5615}
+{197}{Gracias. ¡Es un momento apasionante! ¡Seremos las primeras personas en poner los ojos sobre Nasrudin en más de 2.000 años! Las cosas que sabremos... ¡Esperad! Un momento... ¿Qué es esto?}{Gracias. ¡Es un momento apasionante! ¡Seremos las primeras personas en poner los ojos sobre Nasrudin en más de 2.000 años! Las cosas que sabremos... ¡Esperad! Un momento... ¿Qué es esto?}{}{}{}{}
+{198}{¿Qué ocurre, Hadrian...?}{}{5}{}{200}{}
+{200}{Este cráneo... ¿Decís que es el cráneo del sarcófago de la cámara mortuoria? ¿Estáis seguro...?}{Este cráneo... ¿Decís que es el cráneo del sarcófago de la cámara mortuoria? ¿Estáis segura...?}{}{}{}{}
+{201}{Sí, absolutamente. ¿Cuál es el problema?}{}{5}{}{203}{}
+{203}{Este cráneo... ¡No es élfico! ¡Es un cráneo humano! Esto es imposible... [Hadrian sacude la cabeza lentamente, ensimismado.]}{Este cráneo... ¡No es élfico! ¡Es un cráneo humano! Esto es imposible... [Hadrian sacude la cabeza lentamente, ensimismado.]}{}{}{}{gf2033 1, gf2040 1, ru 2079}
+{204}{Hubo más cosas extrañas en lo que vi...}{}{5}{}{206}{}
+{206}{¿Qué? ¿Qué visteis?}{¿Qué? ¿Qué visteis?}{}{}{}{}
+{207}{En el interior del sarcófago había algo dibujado con sangre...}{}{5}{lf6 0, gf2096 1}{210}{lf6 1}
+{208}{Me di cuenta de que al esqueleto le faltaba su dedo índice...}{}{5}{lf5 0}{218}{lf5 1}
+{210}{¿Qué era? ¿Habéis dicho que estaba dibujado con SANGRE?}{¿Qué era? ¿Habéis dicho que estaba dibujado con SANGRE?}{}{}{}{}
+{211}{[Le cuentas lo que viste.]}{}{5}{}{213}{}
+{213}{No... No sé lo que simboliza, ni tampoco porqué estaba ahí. La palabra suena como a antiguo Panarum, un lenguaje antiguo usado por los primeros Patriarcas de la iglesia. No se ha utilizado desde hace siglos, pero Gunther Willhelm es un experto y sabría lo que significa... Si fue dibujado allí por... Oh dios... Lo enterraron VIVO...}{No... No sé lo que simboliza, ni tampoco porqué estaba ahí. La palabra suena como a antiguo Panarum, un lenguaje antiguo usado por los primeros Patriarcas de la iglesia. No se ha utilizado desde hace siglos, pero Gunther Willhelm es un experto y sabría lo que significa... Si fue dibujado allí por... Oh dios... Lo enterraron VIVO...}{}{}{}{ru 2080}
+{214}{Me di cuenta de que al esqueleto le faltaba también su dedo índice...}{}{5}{lf5 0}{218}{lf5 1}
+{215}{¿Creéis que el cuerpo del sarcófago es el mismo Mannox?}{}{5}{lf5 1}{224}{}
+{216}{¿Qué deberíamos hacer ahora, Hadrian?}{}{5}{lf5 1, lf6 1}{229}{}
+{218}{¿Su dedo índice? [La cara de Hadrian palidece.] Sabéis lo que eso significa. Oh, no... no puede ser...}{¿Su dedo índice? [La cara de Hadrian palidece.] Sabéis lo que eso significa. Oh, no... no puede ser...}{}{}{}{}
+{219}{¿Qué, Hadrian? ¿De qué estáis hablando?}{}{5}{lf7 0}{235}{lf8 1, lf7 1}
+{220}{¿Estáis diciendo que el cuerpo del sarcófago es Mannox?}{}{5}{lf5 1, lf7 1}{224}{}
+{221}{Hay algo más... [Le cuentas lo del mensaje escrito con sangre.]}{}{5}{lf6 0, lf7 1, gf2096 1}{213}{}
+{222}{¿Qué deberíamos hacer ahora, Hadrian?}{}{5}{lf5 1, lf7 1}{229}{}
+{224}{No lo sé. Dios mío. [Hadrian mira atontado por la ventana. Obviamente, está en estado de shock.] ¿Por qué? ¿Por qué iban a enterrarle en la tumba de Nasrudin? Yo... sólo... [no acaba la frase...]}{No lo sé. Dios mío. [Hadrian mira atontado por la ventana. Obviamente, está en estado de shock.] ¿Por qué? ¿Por qué iban a enterrarle en la tumba de Nasrudin? Yo... sólo... [no acaba la frase...]}{}{}{}{gf2034 1, gf2040 1, ru 2101}
+{225}{Hadrian, ¿qué vamos a hacer?}{}{5}{lf5 1, lf7 1}{229}{}
+{226}{Hay algo más... [Le cuentas lo del mensaje escrito con sangre.]}{}{5}{lf6 0, gf2096 1}{213}{lf6 1}
+{229}{No tengo ni idea... Este descubrimiento... No tengo palabras. [Se apoya contra el escritorio] 2.000 años... Y nadie nunca se molestó en comprobarlo. ¿Cómo hemos sido tan estúpidos?  [Se endereza] escuchad, amigo mío. Os recomiendo que vayáis a hablar con Gunther de esto. Descubrid lo que significa el mensaje. Yo... Yo no puedo ayudaros más. [Mira fijamente por detrás de ti, ensimismado.]}{No tengo ni idea... Este descubrimiento... No tengo palabras. [Se apoya contra el escritorio] 2.000 años... Y nadie nunca se molestó en comprobarlo. ¿Cómo hemos sido tan estúpidos?  [Se endereza] escuchad, amiga mía. Os recomiendo que vayáis a hablar con Gunther de esto. Descubrid lo que significa el mensaje. Yo... Yo no puedo ayudaros más. [Mira fijamente detrás de ti, ensimismado.]}{}{}{}{}
+{230}{Llegaré hasta el fondo del asunto, Hadrian.  Lo prometo...}{}{5}{}{232}{}
+{232}{[Hadrian ríe, amargamente.] Quizás hubiera sido mejor no levantar esta piedra, amigo mío. No todos los días se enfrenta uno con la negación de sus creencias... [Agacha la cabeza.]}{[Hadrian ríe, amargamente.] Quizás hubiera sido mejor no levantar esta piedra, amiga mía. No todos los días se enfrenta uno con la negación de sus creencias... [Agacha la cabeza.]}{}{}{}{}
+{233}{Lo siento mucho, Hadrian.  Me despido...}{}{5}{}{0}{lf9 1}
+{235}{Uno de los objetos que tengo aquí es el Dedo de Mannox... Hay una leyenda sobre él. Nunca se ha sabido si el dedo era de ese gran Santo... Parece que podría serlo perfectamente...}{Uno de los objetos que tengo aquí es el Dedo de Mannox... Hay una leyenda sobre él. Nunca se ha sabido si el dedo era de ese gran Santo... Parece que podría serlo perfectamente...}{}{}{}{}
+{236}{¿Qué dice la leyenda?}{}{5}{}{289}{}
+{237}{¿Estáis diciendo que el cuerpo del sarcófago es Mannox?}{}{5}{lf5 1}{224}{}
+{239}{[Hadrian levanta la cabeza y te mira. Hay angustia en su mirada, pero no dice nada y agacha la cabeza otra vez.]}{[Hadrian levanta la cabeza y te mira. Hay angustia en su mirada, pero no dice nada y agacha la cabeza otra vez.]}{}{}{}{}
+{242}{[Hadrian levanta la cabeza y te mira. Hay angustia en su mirada...]}{[Hadrian levanta la cabeza y te mira. Hay angustia en su mirada...]}{}{}{}{}
+{243}{Hadrian... he descubierto toda la verdad.}{}{5}{}{245}{}
+{244}{¡Hagian! ¡Yo encontrar diario de Manix!}{}{-4}{}{245}{}
+{245}{[Un débil susurro.] ¿Qué?}{[Un débil susurro.] ¿Qué?}{}{}{}{}
+{246}{[Le cuentas toda la historia de Mannox.]}{}{5}{}{248}{}
+{247}{[Le cuentas lo que dice.]}{}{-4}{}{248}{}
+{248}{[La furia se enciende en los ojos de Hadrian.] Ese hombre fue un verdadero Santo... Un santo y un guerrero. Y parece que nosotros, los Pananii, hemos estado descuidando nuestras verdaderas obligaciones... Eso no volverá a ocurrir. [Pone una mano sobre tu hombro.] Gracias, amigo mío. Habéis prestado un gran servicio a esta iglesia y al mundo...}{[La furia se enciende en los ojos de Hadrian.] Ese hombre fue un verdadero Santo... Un santo y un guerrero. Y parece que nosotros, los Pananii, hemos estado descuidando nuestras verdaderas obligaciones... Eso no volverá a ocurrir. [Pone una mano sobre tu hombro.] Gracias, amiga mía. Habéis prestado un gran servicio a esta iglesia y al mundo...}{}{}{}{}
+{249}{Un placer haber sido de ayuda, Hadrian.}{}{5}{}{251}{}
+{250}{Uh... ¡Claro, Hagian!}{}{-4}{}{251}{}
+{251}{Como muestra de mi aprecio, coged los objetos que deseéis de las vitrinas. No sabría deciros para qué pueden ser útiles, pero son vuestros de todos modos. Las vitrinas estarán abiertas ahora... [Hadrian gesticula rápidamente en dirección a las cajas.]}{Como muestra de mi aprecio, coged los objetos que deseéis de las vitrinas. No sabría deciros para qué pueden ser útiles, pero son vuestros de todos modos. Las vitrinas estarán abiertas ahora... [Hadrian gesticula rápidamente en dirección a las cajas.]}{}{}{}{gf2097 1}
+{252}{Muchas gracias...}{}{5}{}{394}{}
+{253}{¡Gracias!}{}{-4}{}{394}{}
+{259}{¡Esperad...!}{¡Esperad...!}{}{}{}{}
+{260}{¿Sí?}{}{5}{}{262}{}
+{262}{Escuchad... Ya no sé qué pensar... Soy un hombre viejo y muy arraigado en mis creencias. Es mucho más fácil para mí pensar que sois un charlatán que afrontar la alternativa...}{Escuchad... Ya no sé qué pensar... Soy un hombre viejo y muy arraigado en mis creencias. Es mucho más fácil para mí pensar que sois una charlatana que afrontar la alternativa...}{}{}{}{}
+{263}{Lo comprendo, Hadrian. Y lo siento...}{}{5}{}{265}{}
+{265}{Si son los restos lo que buscáis... [Inspira profundamente, mirando alrededor. Su voz baja de tono.] ...quizás queráis deambular por las alcantarillas de la zona. Nunca se sabe que se puede encontrar ahí abajo. Tal vez pudiérais traer cualquier cosa que se cruce en vuestro camino. Tal vez pudiérais traérmelo para que lo viera...}{Si son los restos lo que buscáis... [Inspira profundamente, mirando alrededor. Su voz baja de tono.] ...quizás queráis deambular por las alcantarillas de la zona. Nunca se sabe que se puede encontrar ahí abajo. Tal vez pudiérais traer cualquier cosa que se cruce en vuestro camino. Tal vez pudiérais traérmelo para que lo viera...}{}{}{}{qu1049 1}
+{266}{Miraré por ahí. Si encuentro algo, lo traeré...}{}{5}{}{269}{qu1049 2}
+{267}{Lo pensaré...}{}{5}{}{269}{}
+{269}{Hacedlo.}{Hacedlo, amiga mía. [Sonríe.]  ¿Algo más?}{}{}{}{}
+{270}{Unas preguntas generales...}{}{5}{}{31}{}
+{271}{Creo que eso es todo por ahora. Adiós.}{}{5}{}{0}{}
+{273}{¿Entonces lo habéis encontrado? ¿Y qué habéis visto allí?}{¿Entonces lo habéis encontrado? ¿Y qué habéis visto allí?}{}{}{}{qu1049 4}
+{274}{He traído el cráneo para que lo veáis... [Se lo das.]}{}{5}{in 5615}{277}{in 5615}
+{275}{He descubierto algunas cosas interesantes...}{}{5}{}{206}{}
+{277}{[La actitud de Hadrian hacia ti es fría, pero no puede ocultar una evidente excitación por el cráneo.] Supongo que le echaré un vistazo... Dejadme ver... ¿Qué es esto?}{[La actitud de Hadrian hacia ti es fría, pero no puede ocultar una evidente excitación por el cráneo.] Supongo que le echaré un vistazo... Dejadme ver... ¿Qué es esto?}{}{}{}{}
+{278}{¿Qué ocurre, Hadrian?}{}{5}{}{200}{}
+{280}{Sí... ése es el Dedo del Santo Mannox.}{Sí... ése es el Dedo del Santo Mannox.}{}{}{}{}
+{281}{¿Qué? ¿Quién era el Santo Mannox?}{}{5}{gf2022 0}{284}{}
+{282}{¿Su dedo? ¿Por qué está eso aquí?}{}{5}{}{289}{}
+{284}{El Santo Mannox fue uno de los patriarcas de la iglesia Pananii... Un hombre muy, muy santo. Ha sido el único hombre en la historia de nuestra iglesia que fue 'ascendido' por Nasrudin... Eso significa que su cuerpo fue llevado directamente desde esta vida a la siguiente...}{El Santo Mannox fue uno de los patriarcas de la iglesia Pananii... Un hombre muy, muy santo. Ha sido el único hombre en la historia de nuestra iglesia que fue 'ascendido' por Nasrudin... Eso significa que su cuerpo fue llevado directamente desde esta vida a la siguiente...}{}{}{}{}
+{285}{Entiendo. ¿Y su dedo? ¿Por qué está eso aquí?}{}{5}{}{289}{}
+{289}{Cuenta la leyenda que hubo un tiempo en el que el Santo Mannox fue capturado por los bárbaros... Estaban saqueando los campos de los alrededores, y secuestraron a Mannox para cobrar un rescate. Él le dijo a su gente que rehusaran, así que los bárbaros amenazaron con cortar uno de sus dedos si no cooperaba. Mannox tranquilamente sacó un cuchillo, les dijo que no habría rescate, y se cortó él mismo el dedo.}{Cuenta la leyenda que hubo un tiempo en el que el Santo Mannox fue capturado por los bárbaros... Estaban saqueando los campos de los alrededores, y secuestraron a Mannox para cobrar un rescate. Él le dijo a su gente que rehusaran, así que los bárbaros amenazaron con cortar uno de sus dedos si no cooperaba. Mannox tranquilamente sacó un cuchillo, les dijo que no habría rescate, y se cortó él mismo el dedo.}{}{}{}{}
+{290}{Parece que era un hombre duro...}{}{5}{lf7 0}{293}{}
+{291}{¿Estáis diciendo que el cuerpo del sarcófago es Mannox?}{}{5}{lf7 1}{224}{}
+{292}{¡Tipo duro!}{}{-4}{}{293}{}
+{293}{Sí, lo era cuando tenía que serlo. ¿Os gustaría saber alguna otra cosa?}{Sí, lo era cuando tenía que serlo. ¿Os gustaría saber alguna otra cosa?}{}{}{}{}
+{294}{Sí, me gustaría preguntar más por los objetos...}{}{5}{}{39}{}
+{295}{Unas preguntas generales...}{}{5}{}{31}{}
+{296}{E:}{}{5}{}{0}{}
+{297}{¡Otros ojetos!}{}{-4}{}{385}{}
+{298}{Ése es el ojo de Kraka-tur...}{Ése es el ojo de Kraka-tur...}{}{}{}{}
+{299}{¿De verdad? Es una piedra muy bonita...}{}{5}{}{301}{}
+{300}{¡Piedra bonita!}{}{-4}{}{301}{}
+{301}{¡No...! Quiero decir que es el ojo de Kraka-tur, ¡DE VERDAD! Cuando el consejo le estaba desterrando, opuso mucha resistencia. En algún momento, el monstruo perdió el ojo y alguién lo encontró mientras limpiaba. Una criatura atroz, ese Kraka-tur. Si le preguntáis a Alexander sobre quiénes han sido desterrados a lo largo de los años, os contará la historia...}{¡No...! Quiero decir que es el ojo de Kraka-tur, ¡DE VERDAD! Cuando el consejo le estaba desterrando, opuso mucha resistencia. En algún momento, el monstruo perdió el ojo y alguién lo encontró mientras limpiaba. Una criatura atroz, ese Kraka-tur. Si le preguntáis a Alexander sobre quiénes han sido desterrados a lo largo de los años, os contará la historia...}{}{}{}{}
+{302}{Quizás lo haga. Sobre esos objetos...}{}{5}{}{39}{}
+{303}{Unas preguntas más generales...}{}{5}{}{31}{}
+{304}{E:}{}{5}{}{0}{}
+{305}{¡Otros ojetos!}{}{-4}{}{385}{}
+{306}{¡Preguntas!}{}{-4}{}{322}{}
+{307}{No tenemos ni idea de qué es esto... lo que es seguro es que es bonito, ¿verdad?}{No tenemos ni idea de qué es esto... lo que es seguro es que es bonito, ¿verdad?}{}{}{}{}
+{308}{Hm... supongo. Unas preguntas más sobre los objetos...}{}{5}{}{39}{}
+{309}{Unas preguntas más generales...}{}{5}{}{31}{}
+{310}{E:}{}{5}{}{0}{}
+{311}{¡Otros ojetos!}{}{-4}{}{385}{}
+{312}{¡Preguntas!}{}{-4}{}{322}{}
+{313}{Bien... Echadles un vistazo... Si después tenéis cualquier pregunta sobre ellos, me la podéis hacer...}{Bien... Echadles un vistazo... Si después tenéis cualquier pregunta sobre ellos, me la podéis hacer...}{}{}{}{}
+{314}{Lo haré. ¿Unas preguntas más generales...?}{}{5}{}{31}{}
+{315}{E:}{}{5}{}{0}{}
+{316}{¡Preguntas!}{}{-4}{}{322}{}
+{317}{E:}{}{-4}{}{0}{}
+{320}{Gracias otra vez, amigo mío. Nos habéis prestado un gran servicio...}{Gracias otra vez, amiga mía. Nos habéis prestado un gran servicio...}{}{}{}{}
+{322}{¡Vale! ¿Qué necesitáis?}{¡Vale! ¿Qué necesitáis?}{}{}{}{}
+{323}{¿Qué ser estos ojetos, Hagian?}{}{-4}{}{385}{}
+{324}{¡Yo necesitar encontrar Nasrudin!  ¡Nasrudin!}{}{-4}{qb1049 1, gf2016 0, gf2020 0}{332}{}
+{325}{¡Seguir buscando ataúd!}{}{-4}{qu1049 2, gf2016 0, gf2020 0}{356}{}
+{326}{¡Yo ver ataúd!}{}{-4}{gf2016 1, gf2020 0}{360}{}
+{332}{¡Nasrudin! ¡Yace justo al bajar las escaleras! ¡En un sarcófago, enterrado hace más de 2.000 años! ¡No te preocupes! ¡Echa un vistazo!}{¡Nasrudin! ¡Yace justo al bajar las escaleras! ¡En un sarcófago, enterrado hace más de 2.000 años! ¡No te preocupes! ¡Echa un vistazo!}{}{}{}{}
+{333}{Uh... ¿Sar-c-ófa-gg-o?  ¿Qué ser?}{}{-4}{}{336}{}
+{334}{E:}{}{-4}{}{0}{}
+{336}{¡Ataúd, hijo, ataúd!  ¡No es más que un montón de huesos!}{¡Ataúd, señora, ataúd! ¡No es más que un montón de huesos!}{}{}{}{}
+{337}{Uh... ¿Poder verlo?}{}{-4}{}{340}{}
+{338}{E:}{}{-4}{}{0}{}
+{340}{¡Verlo!, muchacho.  ¡Ni siquiera a MÍ me dejan verlo! Así que no creo que vayas a ver esos viejos huesos en un futuro cercano...}{¡Verlo!, muchacha.  ¡Ni siquiera a MÍ me dejan verlo! Así que no creo que vayas a ver esos viejos huesos en un futuro cercano...}{}{}{}{ru 2075}
+{341}{Uh... Vale... Yo marchar ahora.}{}{-4}{}{343}{}
+{343}{¡Quieto ahí...!}{¡Quieta ahí...!}{}{}{}{}
+{344}{¿Uh...?}{}{-4}{}{346}{}
+{346}{Mira, muchacho, sé que no eres muy inteligente, eso es obvio, pero pareces empeñado en ver al viejo Nasrudin ahí abajo. Así que te voy a decir una cosa. Si por un casual deambulas por las alcantarillas locales, podrías encontrar un camino hacia las viejas catacumbas. Nunca se sabe lo que puedes encontrar ahí abajo, ¿comprendes?}{Mira, muchacha, sé que no eres muy inteligente, eso es obvio, pero pareces empeñada en ver al viejo Nasrudin ahí abajo. Así que te voy a decir una cosa. Si por un casual deambulas por las alcantarillas locales, podrías encontrar un camino hacia las viejas catacumbas. Nunca se sabe lo que puedes encontrar ahí abajo, ¿comprendes?}{}{}{}{ru 2076}
+{347}{¿Al-canta-rodillas?}{}{-4}{}{349}{}
+{349}{Sí, sí... Las alcantarillas. Si te cruzas con un ATAÚD y resulta que hay un esqueleto dentro, ¿podrías traerme un trozo? ¿El cráneo, quizás?}{Sí, sí... Las alcantarillas. Si te cruzas con un ATAÚD y resulta que hay un esqueleto dentro, ¿podrías traerme un trozo? ¿El cráneo, quizás?}{}{}{}{qu1049 1}
+{350}{Uh... vale, Hagian...}{}{-4}{}{352}{qu1049 2}
+{352}{Bien, bien... [Te guiña el ojo.] ¡Buena suerte! Y si alguien te pregunta, ¿eh?, tú nunca has estado aquí, ¿vale?}{Bien, bien... [Te guiña el ojo.] ¡Buena suerte! Y si alguien te pregunta, ¿eh?, tú nunca has estado aquí, ¿vale?}{}{}{}{}
+{353}{¡Más preguntas!}{}{-4}{}{322}{}
+{354}{¡Vale-vale!  ¡A-diós!}{}{-4}{}{0}{}
+{356}{Te he dicho todo lo que podía sobre eso. ¿Algo más?}{Te he dicho todo lo que podía sobre eso. ¿Algo más?}{}{}{}{}
+{357}{¡Más preguntas!}{}{-4}{}{322}{}
+{358}{¡Vale-vale!  ¡A-diós!}{}{-4}{}{0}{}
+{360}{¡Lo conseguiste! ¿Has traído alguna cosa?}{¡Lo conseguiste! ¿Has traído alguna cosa?}{}{}{}{}
+{361}{Uh... no...}{}{-4}{ni 5615}{370}{}
+{362}{¡Sí! ¡Yo encontrar cráneo! [Se lo das.]}{}{-4}{in5615}{364}{in5615}
+{364}{¡Muy bien! Esto es absolutamente increí... ¡Espera un momento! ¿Qué es esto? ¿Estas seguro de que éste es el cráneo de la tumba de Nasrudin?}{¡Muy bien! Esto es absolutamente increí... ¡Espera un momento! ¿Qué es esto? ¿Estas segura de que éste es el cráneo de la tumba de Nasrudin?}{}{}{}{qu1049 4}
+{365}{Sís Hagian... ¿Qué pasar?}{}{-4}{}{367}{}
+{367}{¡Es un cráneo humano! ¡No élfico! ¡Nasrudin era un elfo! ¿Cómo puede ser...? ¿Viste algo más?}{Es un cráneo humano! ¡No élfico! ¡Nasrudin era un elfo! ¿Cómo puede ser...? ¿Viste algo más?}{}{}{}{ru 2079}
+{368}{Uh... ¡Esqueleto sin dedo!}{}{-4}{}{373}{}
+{370}{¡No! Bueno, supongo que eres un poco lento... ¿Viste algo, al menos?}{¡No! Bueno, supongo que eres un poco lento... ¿Viste algo, al menos?}{}{}{}{}
+{371}{Uh... ¡Esqueleto sin dedo!}{}{-4}{}{373}{}
+{373}{[Hadrian se pone blanco...] Sin un dedo. ¿Su dedo índice? [Levanta el suyo y lo señala.]}{[Hadrian se pone blanco...] Sin un dedo.  ¿Su dedo índice? [Levanta el suyo y lo señala.]}{}{}{}{}
+{374}{¡Sí! ¡Sí!}{}{-4}{gf2096 1}{376}{}
+{375}{¡Sí! ¡Sí!}{}{-4}{gf2096 0}{392}{}
+{376}{Dios mío... Ése es el mismo dedo que le falta al Santo Mannox. Una extraña coincidencia... ¿Había algo más?}{Dios mío... Ése es el mismo dedo que le falta al Santo Mannox. Una extraña coincidencia... ¿Había algo más?}{}{}{}{ru 2101}
+{377}{¡ Una pins-tura en sangre!  [Se lo cuentas.]}{}{-4}{}{379}{}
+{379}{¿En SANGRE?  Pero eso querría decir... Oh, dios. Lo enterraron VIVO. [Hadrian vuelve la cabeza, desolado.] Han pasado 2.000 años y nadie nunca se molestó en mirar. Nunca nos lo permitieron...}{¿En SANGRE?  Pero eso querría decir... Oh, dios. Lo enterraron VIVO. [Hadrian vuelve la cabeza, desolado.] Han pasado 2.000 años y nadie nunca se molestó en mirar. Nunca nos lo permitieron...}{}{}{}{}
+{380}{Uh... ¿Hagian?}{}{-4}{}{382}{}
+{382}{Escucha... ve a contarle a Gunther Willhelm lo del mensaje... él te podrá decir qué significan las palabras. [Se distrae de nuevo, delatando en sus ojos una profunda tristeza.] Nos han engañado... nuestra creencia estaba basada en algo falso... [Se queda en silencio.]}{Escucha... ve a contarle a Gunther Willhelm lo del mensaje... él te podrá decir qué significan las palabras. [Se distrae de nuevo, delatando en sus ojos una profunda tristeza.] Nos han engañado... nuestra creencia estaba basada en algo falso... [Se queda en silencio.]}{}{}{}{ru 2080}
+{383}{Vale, Hagian... Yo ir a Guanter... ¿Hagian...?}{}{-4}{}{}{lf9 1, fl 239}
+{385}{¿Sobre cuál te gustaría saber más cosas?}{¿Sobre cuál te gustaría saber más cosas?}{}{}{}{}
+{386}{¿Qué ser eso? ¿Hueso de dedo?}{}{-4}{gf2017 1}{289}{}
+{387}{¡Cosa bonita de cristal!}{}{-4}{gf2018 1}{307}{}
+{388}{¡Piedra negra!  ¡Guapa!}{}{-4}{gf2019 1}{298}{}
+{389}{¿Poder comprar?}{}{-4}{}{400}{}
+{390}{¡Preguntas!}{}{-4}{}{322}{}
+{392}{Escucha... ve a decirle a Gunther Willhelm lo del... [Se distrae de nuevo, delatando en sus ojos una profunda tristeza.] Nos han engañado... nuestra creencia estaba basada en algo falso... [Se queda en silencio.]}{Escucha... ve a decirle a Gunther Willhelm lo del... [Se distrae de nuevo, delatando en sus ojos una profunda tristeza.] Nos han engañado... nuestra creencia estaba basada en algo falso... [Se queda en silencio.]}{}{}{}{}
+{393}{Vale, Hagian... Yo ir a Guanter... ¿Hagian...?}{}{-4}{}{}{lf9 1, fl 239}
+{394}{¿Podríais hacerme un favor? Hablad con Alexander de estas cosas, si todavía no lo habéis hecho. Soy un hombre viejo y cansado... no puedo hacer gran cosa para enderezar esto. Pero Alexander es fuerte, el más fuerte de todos nosotros y sabrá qué hacer. [Sonríe, para sí mismo.] No envidio al hombre que Alexander encuentre como responsable...}{¿Podríais hacerme un favor? Hablad con Alexander de estas cosas, si todavía no lo habéis hecho. Soy un hombre viejo y cansado... no puedo hacer gran cosa para enderezar esto. Pero Alexander es fuerte, el más fuerte de todos nosotros y sabrá qué hacer. [Sonríe, para sí mismo.] No envidio al hombre que Alexander encuentre como responsable...}{}{}{}{ru 2081}
+{395}{Eso haré, Hadrian.}{}{5}{}{0}{lf13 1}
+{396}{¡Yo hablar con 'Sandro', Hagian!  ¡A-diós...!}{}{-4}{}{0}{lf13 1}
+{400}{No... no... Estos son artefactos valiosísimos de la iglesia. No podría separarme de ellos por riquezas mundanas...}{No... no... Estos son artefactos valiosísimos de la iglesia. No podría separarme de ellos por riquezas mundanas...}{}{}{}{}
+{401}{Unas preguntas más generales...}{}{5}{}{31}{}
+{402}{Me gustaría preguntar más sobre los objetos...}{}{5}{}{39}{}
+{403}{¡Más preguntas!}{}{-4}{}{322}{}
+{404}{¡Yo tener preguntas de ojetos!}{}{-4}{}{385}{}
+{405}{E:}{}{1}{}{0}{}
+

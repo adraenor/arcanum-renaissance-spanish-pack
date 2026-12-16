@@ -1,0 +1,40 @@
+{1}{Bienvenido a la Librería de la Universidad.  ¿Os puedo ayudar?}{Hola... ¿Os puedo ayudar?}{}{}{}{}
+{2}{¿Qué tipo de libros vendéis aquí?}{}{5}{}{8}{}
+{3}{Me gustaría comprar algunos manuales técnicos, por favor...}{}{5}{}{20}{}
+{4}{¿Qué ser este sitio?}{}{-4}{}{8}{}
+{5}{Uh... ¿Yo poder comprar libros tecno?}{}{-4}{}{20}{}
+{6}{E:}{}{1}{}{0}{}
+{8}{Bueno, como ya supongo que estáis al corriente, la Universidad de Tarant es una institución dedicada al estudio de las ciencias.  Los libros que vendemos aquí son tanto sobre ciencias como sobre tecnología...}{Bueno, como ya supongo que estáis al corriente, la Universidad de Tarant es una institución dedicada al estudio de las ciencias.  Los libros que vendemos aquí son tanto sobre ciencias como sobre tecnología...}{}{}{}{}
+{9}{Comprendo.  ¿Qué ayuda pueden prestarme esos libros, amigo?}{}{5}{}{15}{}
+{10}{Interesante. Creo que me gustaría comprar algunos manuales técnicos...}{}{5}{}{20}{}
+{11}{Uh... ¿Qué hacer estos libros?}{}{-4}{}{15}{}
+{12}{¡Yo querer comprar libros!}{}{-4}{}{20}{}
+{13}{E:}{}{1}{}{0}{}
+{15}{Los manuales que vendemos son de mucha ayuda para aprender conceptos generales sobre una disciplina técnica en particular.  Si os pasáis la mayor parte del tiempo estudiando electricidad, pero estáis interesado en aprender algo de química, entonces el manual de química os aportará algo más de experiencia añadida sin tener que seguir todo un curso entero de química...}{Los manuales que vendemos son de mucha ayuda para aprender conceptos generales sobre una disciplina técnica en particular.  Si os pasáis la mayor parte del tiempo estudiando electricidad, pero estáis interesado en aprender algo de química, entonces el manual de química os aportará algo más de experiencia añadida sin tener que seguir todo un curso entero de química...}{}{}{}{}
+{16}{Hmmm.  Creo que me gustaría comprar algunos manuales técnicos...}{}{5}{}{20}{}
+{17}{¡Bueno!  ¡Yo querer comprar libros tecno!}{}{-4}{}{20}{}
+{18}{E:}{}{1}{}{0}{}
+{20}{El precio es de 750 monedas por manual. ¿Tenéis suficiente dinero?}{El precio es de 750 monedas por manual. ¿Tenéis suficiente dinero?}{}{}{}{}
+{21}{Sí...}{}{1}{$$750}{25}{}
+{22}{No.  Quizás vuelva más tarde...}{}{1}{$$-749}{0}{}
+{25}{¿Qué manuales queríais comprar?}{¿Qué manuales queríais comprar?}{}{}{}{}
+{26}{Manuales de Química...}{}{1}{}{-2}{$$-750}
+{27}{Manuales de Explosivos...}{}{1}{}{-5}{$$-750}
+{28}{Manuales de Botánica...}{}{1}{}{-8}{$$-750}
+{29}{[Más.]}{}{1}{}{32}{}
+{30}{E:}{}{1}{}{0}{}
+{32}{¿Qué manuales queríais comprar?}{¿Qué manuales queríais comprar?}{}{}{}{}
+{33}{Manuales de Herrería...}{}{1}{}{-11}{$$-750}
+{34}{Manuales de Terapéutica...}{}{1}{}{-14}{$$-750}
+{35}{Armería...}{}{1}{}{-17}{$$-750}
+{36}{[Más.]}{}{1}{}{39}{}
+{37}{E:}{}{1}{}{0}{}
+{39}{¿Qué manuales queríais comprar?}{¿Qué manuales queríais comprar?}{}{}{}{}
+{40}{Manuales de Electricidad...}{}{1}{}{-20}{$$-750}
+{41}{Manuales de Mecánica...}{}{1}{}{-23}{$$-750}
+{42}{[Volver.]}{}{1}{}{25}{}
+{43}{E:}{}{1}{}{0}{}
+{45}{[Te entrega el libro.] ¿Deseabais algo más?}{[Te entrega el libro.] ¿Deseabais algo más?}{}{}{}{}
+{46}{Me gustaría comprar otro manual...}{}{1}{}{20}{}
+{47}{E:}{}{1}{}{0}{}
+

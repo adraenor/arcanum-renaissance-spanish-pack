@@ -1,0 +1,253 @@
+{1}{¿Quién osa molestar al poderoso Kraka-tur? }{¿Quién osa molestar al poderoso Kraka-tur? }{}{}{}{}
+{2}{Supongo que yo... Lo lamento muchísimo...}{}{5}{me 0}{8}{}
+{3}{Yo otra vez.  ¿Podría haceros unas preguntas?}{}{5}{me 1}{21}{}
+{4}{Uh... ¡Yo, suponer!  ¡Sentir si yo molestar!}{}{-4}{me 0}{8}{}
+{5}{¡Hola!  ¡Yo otra vez!  ¿Yo hacer preguntas?}{}{-4}{me 1}{21}{}
+{6}{E:}{}{1}{}{0}{}
+{8}{¿Lo lamentas?  ¿LO LAMENTAS?  ¿Tienes idea de los poderes que puedo invocar contra ti?  ¡La furia de Kraka-tur no conoce límites! }{¿Lo lamentas?  ¿LO LAMENTAS?  ¿Tienes idea de los poderes que puedo invocar contra ti?  ¡La furia de Kraka-tur no conoce límites! }{}{}{}{}
+{9}{No me cabe duda.  ¿Quizás podría haceros unas preguntas, oh poderoso?}{}{5}{}{21}{}
+{10}{Sí, sí... Seguro que sí. Escuchad, necesito algo de ayuda...}{}{5}{}{77}{}
+{11}{Esperad... ¿Habéis dicho Kraka-tur?  He leído vuestro diario...}{}{5}{gf2436 1}{170}{lf2 1}
+{12}{Sois un individuo bastante fastidioso, ¿no?}{}{5}{}{103}{}
+{13}{Uh... ¡Yo necesitar ayuda!}{}{-4}{}{77}{}
+{14}{Tú decir cosas estúpidas.  Tú hacer yo enfadar...}{}{-4}{}{103}{}
+{15}{E:}{}{1}{}{0}{}
+{21}{Supongo que podría dejarte vivir lo suficiente para responder algunas preguntas...}{Supongo que podría dejarte vivir lo suficiente para responder algunas preguntas...}{}{}{}{}
+{22}{¿Por qué no me contáis algo sobre vos, Kraka-tur...?}{}{5}{}{40}{}
+{23}{¿Cuál es vuestra opinión sobre Kerghan el Terrible?}{}{5}{lf4 0, lf5 0, lf6 0, lf7 0, gf2060 1}{87}{}
+{24}{¿Cuál es vuestra opinión sobre Arronax?}{}{5}{lf4 0, lf5 0, lf6 0, lf7 0, gf2060 0}{95}{}
+{25}{¿Tal vez os gustaría ayudarme a destruir a Kerghan?}{}{5}{lf4 0, lf5 0, lf6 0, lf7 0, gf2060 1}{112}{}
+{26}{¿Tal vez os gustaría ayudarme a destruir a Arronax?}{}{5}{lf4 0, lf5 0, lf6 0, lf7 0, gf2060 0}{112}{}
+{27}{¿Estáis seguro de que no queréis uniros a mí, Kraka-tur?}{}{5}{lf4 1}{142}{}
+{28}{¿Estáis seguro de que no queréis uniros a mí, Kraka-tur?  ¿Por vuestra libertad?}{}{5}{lf5 1}{160}{}
+{29}{¿Estáis seguro de que no queréis uniros a mí, Kraka-tur?  ¿Por el diario?}{}{5}{lf6 1}{197}{}
+{30}{¿Estáis seguro de que no queréis uniros a mí, Kraka-tur?  ¿Por vuestro ojo?}{}{5}{lf7 1}{214}{}
+{31}{¡Yo necesitar ayuda!}{}{-4}{}{77}{}
+{32}{Uh... ¿Tú querer unir a yo para matar Kerghan?}{}{-4}{lf4 0, lf5 0, lf6 0, lf7 0, gf2060 1}{87}{}
+{33}{Uh... ¿Tú querer unir a yo para matar Arronax?}{}{-4}{lf4 0, lf5 0, lf6 0, lf7 0, gf2060 0}{95}{}
+{34}{¿Tú querer unir a yo o no?}{}{-4}{lf4 1}{142}{}
+{35}{¿Tú querer unir a yo o no?  ¡Yo llevar a casa!}{}{-4}{lf5 1}{160}{}
+{36}{¿Tú querer unir a yo o no?  ¡Yo devolver diario!}{}{-4}{lf6 1}{197}{}
+{37}{¿Tú querer unir a yo o no?  ¡Yo devolver ojo!}{}{-4}{lf7 1}{214}{}
+{38}{E:}{}{1}{}{0}{}
+{40}{¿Qué quieres saber sobre el temible Kraka-tur?}{¿Qué quieres saber sobre el temible Kraka-tur?}{}{}{}{}
+{41}{Habladme de vuestra vida en Arcanum...}{}{5}{}{47}{}
+{42}{¿Qué ocurrió para que os enviaran aquí?}{}{5}{}{68}{}
+{43}{¿Qué habéis estado haciendo ahí fuera en el Vacío?}{}{5}{}{73}{}
+{44}{Unas preguntas más...}{}{5}{}{21}{}
+{45}{E:}{}{5}{}{0}{}
+{47}{¡Mi vida en Arcanum fue hace milenios!  ¡Así son las vidas de los dioses!  Pero, te diré que hubo un tiempo en el que fui un mero mortal, como tú.  ¡Vivía en un pueblo pequeño donde me ridiculizaban y me menospreciaban, sólo por ser diferente!  Admito que no siempre he sido la persona más fácil para convivir, pero, ¿no son así todos los grandes hombres?  Yo era un visionario, y se burlaban de mí por ello...}{¡Mi vida en Arcanum fue hace milenios!  ¡Así son las vidas de los dioses!  Pero, te diré que hubo un tiempo en el que fui un mero mortal, como tú.  ¡Vivía en un pueblo pequeño donde me ridiculizaban y me menospreciaban, sólo por ser diferente!  Admito que no siempre he sido la persona más fácil para convivir, pero, ¿no son así todos los grandes hombres?  Yo era un visionario, y se burlaban de mí por ello...}{}{}{}{}
+{48}{[Escuchas.]}{}{1}{}{50}{}
+{50}{Así que, yo andaba por ahí de aventuras, como solía... Y me encontré con un antiguo templo en las montañas.  Allí encontré un antiguo pergamino que describía un encantamiento tan poderoso, tan horrible, que todavía creo que estaba escondido allí a propósito.  ¡Antes de mí, no había habido hombre en la historia de Arcanum que pudiera manejar magia tan antigua y poderosa!}{Así que, estaba por ahí de aventuras, como solía... Y me encontré con un antiguo templo en las montañas.  Allí encontré un antiguo pergamino que describía un encantamiento tan poderoso, tan horrible, que todavía creo que estaba escondido allí a propósito.  ¡Antes de mí, no había habido hombre en la historia de Arcanum que pudiera manejar magia tan antigua y poderosa!}{}{}{}{}
+{51}{[Escuchas.]}{}{5}{}{55}{}
+{52}{Esperad... Ya he oído esto antes... Encontré vuestro diario...}{}{5}{gf2436 1}{170}{}
+{53}{E:}{}{1}{}{0}{}
+{55}{Este pergamino describía un encantamiento para transformar a un hombre en una terrible bestia-dragón [Se señala a sí mismo.]  Todo lo que requería eran las palabras adecuadas y una gota de sangre de dragón.  Como ya puedes suponer, la sangre de dragón normalmente escasea bastante...}{Este pergamino describía un encantamiento para transformar a un hombre en una terrible bestia-dragón [Se señala a sí mismo.]  Todo lo que requería eran las palabras adecuadas y una gota de sangre de dragón.  Como ya puedes suponer, la sangre de dragón normalmente escasea bastante...}{}{}{}{}
+{56}{[Escuchas.]}{}{5}{}{59}{}
+{57}{E:}{}{1}{}{0}{}
+{59}{El último dragón en Arcanum fue Bellerogrim... La criatura más temible que ha pisado la tierra.  ¡Así que yo fui directamente a su guarida, y luché con él hasta la muerte para conseguir una simple gota de sangre!  Fue una batalla feroz, pero al final yo salí victorioso.  Incluso como hombre mortal, yo era muy, muy valiente y poderoso...}{El último dragón en Arcanum fue Bellerogrim... La criatura más temible que ha pisado la tierra. ¡Así que yo fui directamente a su guarida, y luché con él hasta la muerte para conseguir una simple gota de sangre!  Fue una batalla feroz, pero al final yo salí victorioso.  Incluso como hombre mortal, yo era muy, muy valiente y poderoso...}{}{}{}{}
+{60}{[Escuchas.]}{}{5}{gf2436 0}{64}{}
+{61}{Eh... disculpad.  ¿No dice vuestro diario que le envenenásteis...?}{}{5}{gf2436 1}{170}{}
+{62}{E:}{}{1}{}{0}{}
+{64}{Así que... ¡Con la sangre del dragón Bellerogrim, utilicé el pergamino y me convertí en el malvado y destructivo Kraka-tur!  ¡El poderoso Kraka-tur!  Saqueador de ciudades, devorador de mujeres y niños!  ¡Y Kraka-tur ruge con...!}{Así que... ¡Con la sangre del dragón Bellerogrim, utilicé el pergamino y me convertí en el malvado y destructivo Kraka-tur!  ¡El poderoso Kraka-tur!  Saqueador de ciudades, devorador de mujeres y niños!  ¡Y Kraka-tur ruge con...!}{}{}{}{}
+{65}{Creo que ya lo entiendo. Unas preguntas más sobre vos...}{}{5}{}{40}{}
+{66}{E:}{}{1}{}{0}{}
+{68}{¡Fui enviado aquí únicamente por los esfuerzos del poderoso Concilio Élfico, dirigido por el mismísimo Nasrudin en persona!  ¡Hubo una batalla colosal entre nosotros, y sólo gracias a que eran muy superiores en número consiguieron finalmente dominar al poderoso Kraka-tur!  ¡Nasrudin se escondió como un cobarde, mientras sus esbirros morían a miles...!  ¡Fui desterrado, pero nunca derrotado! ¡Soy Kraka-tur!  ¡Soy...!}{¡Fui enviado aquí únicamente por los esfuerzos del poderoso Concilio Élfico, dirigido por el mismísimo Nasrudin en persona!  ¡Hubo una batalla colosal entre nosotros, y sólo gracias a que eran muy superiores en número consiguieron finalmente dominar al poderoso Kraka-tur!  ¡Nasrudin se escondió como un cobarde mientras sus esbirros morían a miles...!  Fui desterrado, pero nunca derrotado! ¡Soy Kraka-tur!  ¡Soy...!}{}{}{}{}
+{69}{Vale.  Unas preguntas más sobre vos...}{}{5}{}{40}{}
+{70}{Nasrudin parecía tener una visión diferente de la batalla...}{}{5}{gf2439 1}{182}{}
+{71}{E:}{}{1}{}{0}{}
+{73}{¡He estado sembrando el terror, como hice en Arcanum!  ¡Mira a tu alrededor!  ¡Éste es el valle de la muerte!  ¡Nadie ha sobrevivido a la furia de Kraka-tur!}{¡He estado sembrando el terror, como hice en Arcanum!  ¡Mira a tu alrededor!  ¡Éste es el valle de la muerte!  ¡Nadie ha sobrevivido a la furia de Kraka-tur!}{}{}{}{}
+{74}{Entiendo.  Unas preguntas más...}{}{5}{}{40}{}
+{75}{E:}{}{1}{}{0}{}
+{77}{¿Ayuda?  ¿Qué te haría pensar que el todopoderoso Kraka-tur pudiera rebajarse para ayudar a una criatura tan patética como tú?  ¡Kraka-tur es terrible... Sus sentencias rápidas y mortales!  ¡Yo trituro el mundo con mis talones!  ¡Yo destruyo todo!  Yo...}{¿Ayuda?  ¿Qué te haría pensar que el todopoderoso Kraka-tur pudiera rebajarse para ayudar a una criatura tan patética como tú?  ¡Kraka-tur es terrible... Sus sentencias rápidas y mortales!  ¡Yo trituro el mundo bajo mis talones!  ¡Yo destruyo todo!  Yo...}{}{}{}{}
+{78}{Sí... Ya me hago a la idea.  Esto tiene que ver con Kerghan...}{}{5}{gf2060 1}{87}{}
+{79}{Sí... Ya me hago a la idea.  Esto tiene que ver con Arronax...}{}{5}{gf2060 0}{95}{}
+{80}{Ese discurso es lo más ridículo que he oído nunca...}{}{5}{}{103}{}
+{81}{Uh... ¡Yo necesitar ayuda con Kerghan!}{}{-4}{gf2060 1}{87}{}
+{82}{Uh... ¡Yo necesitar ayuda con Arrobax!}{}{-4}{gf2060 0}{95}{}
+{83}{¡Tú decir cosas graciosas!  ¡Tú hacer reír!}{}{-4}{}{103}{}
+{84}{K:}{}{1}{}{21}{re -5}
+{85}{E:}{}{1}{}{0}{}
+{87}{¿Kerghan?  [La gigantesca criatura frente a ti parece encogerse de miedo.]  ¿Q-qué quieres decir?  ¿Qué tienes que ver con K-kerghan?}{¿Kerghan?  [La gigantesca criatura frente a ti parece encogerse de miedo.]  ¿Q-qué quieres decir?  ¿Qué tienes que ver con K-kerghan?}{}{}{}{}
+{88}{Tengo intención de destruirle.  ¡Necesito la ayuda del poderoso Kraka-tur!}{}{5}{}{112}{re +5}
+{89}{¡Madre mía!  ¡Creo que no he visto nunca a una criatura tan cobarde!}{}{5}{}{103}{re -5}
+{90}{Quizás no seáis tan terrible y depravado como yo pensaba...}{}{5}{}{103}{re -5}
+{91}{¡Yo necesitar matar a él!  ¡Yo necesitar tú ayudar!}{}{-4}{}{112}{}
+{92}{Uh... tú parecer asustado.  ¿Igual tú llorar?}{}{-4}{}{103}{}
+{93}{E:}{}{1}{}{0}{}
+{95}{¿Arronax?  [La gigantesca criatura frente a ti parece encogerse de miedo.]  ¿Q-qué quieres decir?  ¿Qué tienes que ver con A-arronax?}{¿Arronax?  [La gigantesca criatura frente a ti parece encogerse de miedo.]  ¿Q-qué quieres decir?  ¿Qué tienes que ver con A-arronax?}{}{}{}{}
+{96}{Tengo intención de destruirle.  ¡Necesito la ayuda del poderoso Kraka-tur!}{}{5}{}{112}{re +5}
+{97}{¡Madre mía!  ¡Creo que no he visto nunca a una criatura tan cobarde!}{}{5}{}{103}{re -5}
+{98}{Quizás no seáis tan terrible y depravado como yo pensaba...}{}{5}{}{103}{re -5}
+{99}{¡Yo necesitar matar a él!  ¡Yo necesitar tú ayudar!}{}{-4}{}{112}{}
+{100}{Uh... tú parecer asustado.  ¿Igual tú llorar?}{}{-4}{}{103}{}
+{101}{E:}{}{1}{}{0}{}
+{103}{¿Qué?  ¿Osas burlarte de mí?  ¡Soy Kraka-tur!  ¡Destructor de mundos!  ¡Hacedor de viudas y huérfanos!  ¡No soportaré semejantes modales de un mero mortal como tú...!}{¿Qué?  ¿Osas burlarte de mí?  ¡Soy Kraka-tur!  ¡Destructor de mundos!  ¡Hacedor de viudas y huérfanos!  ¡No soportaré semejantes modales de una mera mortal como tú...!}{}{}{}{}
+{104}{¡Por favor, perdonadme, gran Kraka-tur!  ¿Me ayudaréis con Kerghan?}{}{5}{}{112}{re +5}
+{105}{Ahora que lo pienso, lo último que necesito es a un tonto cobarde a mi lado...}{}{5}{}{227}{}
+{106}{¡Esperad, oh gran Kraka-tur!  ¿Podría haceros unas preguntas?}{}{5}{}{21}{}
+{107}{Quizás hablemos de esto más tarde...}{}{5}{}{0}{}
+{108}{Uh... Yo no gustar tú.  ¡Tú comportar como niña!}{}{-4}{}{227}{}
+{109}{Uh... ¿Yo hacer preguntas?}{}{-4}{}{21}{}
+{110}{Tener que ir.  Igual yo volver después...}{}{-4}{}{0}{}
+{112}{Hmmm. Quizás. ¿Qué está ocurriendo exactamente?}{Hmmm. Quizás. ¿Qué está ocurriendo exactamente?}{}{}{}{}
+{113}{[Se lo cuentas.]}{}{1}{gf2060 1}{116}{}
+{114}{[Se lo cuentas.]}{}{1}{gf2060 0}{122}{}
+{116}{Entiendo.  [La criatura se levanta hasta erguirse por completo, con la nariz humeante.]  ¡Entonces!  ¡Pides ayuda al terrible Kraka-tur para combatir al malvado Kerghan!  ¡Combatir al fuego con el fuego!  ¡Destruiré a ese nigromante inútil de un gran zarpazo!  ¡Su sangre correrá mientras el todopoderoso Kraka-tur pasa sentencia!  ¡Todos se acobardarán ante el poder de Kraka-tur!}{Entiendo.  [La criatura se levanta hasta erguirse por completo, con la nariz humeante.]  ¡Entonces!  ¡Pides ayuda al terrible Kraka-tur para combatir al malvado Kerghan!  ¡Combatir al fuego con el fuego!  ¡Destruiré a ese nigromante inútil de un gran zarpazo!  ¡Su sangre correrá mientras el todopoderoso Kraka-tur pasa sentencia!  ¡Todos se acobardarán ante el poder de Kraka-tur!}{}{}{}{}
+{117}{Entonces... ¿Me ayudaréis?}{}{5}{}{138}{}
+{118}{¡Hacéis que parezca muy fácil!  ¿Por qué no lo habéis hecho antes?}{}{5}{}{126}{}
+{119}{¿Entonces tú ayudar?}{}{-4}{}{138}{}
+{120}{E:}{}{5}{}{0}{}
+{122}{Entiendo.  [La criatura se levanta hasta erguirse por completo, la nariz humeante.]  ¡Entonces!  ¡Pides ayuda al terrible Kraka-tur para combatir al malvado Arronax!  ¡Combatir al fuego con el fuego!  ¡Destruiré a ese presumido y torpe elfo con un poderoso golpe!  ¡Me daré un festín con sus huesos!  ¡Masticaré su carne!  ¡Todos se acobardarán ante el poder de Kraka-tur!}{Entiendo.  [La criatura se levanta hasta erguirse por completo, la nariz humeante.]  ¡Entonces!  ¡Pides ayuda al terrible Kraka-tur para combatir al malvado Arronax!  ¡Combatir al fuego con el fuego!  ¡Destruiré a ese presumido y torpe elfo con un poderoso golpe!  ¡Me daré un festín con sus huesos!  ¡Masticaré su carne!  ¡Todos se acobardarán ante el poder de Kraka-tur!}{}{}{}{}
+{123}{Entonces, ¿me ayudaréis?}{}{1}{}{134}{}
+{124}{E:}{}{1}{}{0}{}
+{126}{Bueno, eh, ejem... Ya sabéis cómo son las cosas aquí en el Vacío.  Hay tanto que hacer... err... y, uh...  ¡Y Kerghan es un peón tan insignificante!  ¡Sí, eso es!  ¡No tengo que preocuparme por aplastar a ese pobre tonto!  Pensaba, uh, dejarle esperar... err... ¡que se preguntara cuándo aparecería el poderoso Kraka-tur para arrancarle los miembros uno a uno!}{Bueno, uh, ejem... Ya sabéis cómo son las cosas aquí en el Vacío.  Hay tanto que hacer... err, y... uh...  ¡Y Kerghan es un peón tan insignificante!  ¡Sí, eso es!  ¡No tengo que preocuparme por aplastar a ese pobre tonto!  Pensaba, eh, dejarle esperar... err... ¡que se preguntara cuándo aparecería el poderoso Kraka-tur para arrancarle los miembros uno a uno!}{}{}{}{}
+{127}{Ah.  Ya veo.  ¡Debe de estar muerto de miedo!}{}{5}{}{131}{re +10}
+{128}{Parece que las leyendas no son de fiar. ¡No eres más que un corderito tembloroso!}{}{5}{}{227}{}
+{129}{E:}{}{5}{}{0}{}
+{131}{Eh... ¡Sí! Sé que está como un niñito asustado, temblando de miedo en su gran fortaleza!  ¡Que tiemble!  Puesto que Kraka-tur es todopoderoso, omnipotente, horrible como los grandes dragones de antaño!  ¡Me dejaré caer con alas de furia, barriéndole con fuego ancestral!  Le...}{Eh... ¡Sí! Sé que está como un niñito asustado, temblando de miedo en su gran fortaleza!  ¡Que tiemble!  Puesto que Kraka-tur es todopoderoso, omnipotente, horrible como los grandes dragones de antaño!  ¡Me dejaré caer con alas de furia, barriéndole con fuego ancestral!  Le...}{}{}{}{}
+{132}{Sí, ya lo creo.  Y bien... ¿Me ayudaréis?}{}{5}{}{138}{}
+{134}{Bueno, a ver, no apresuremos las cosas... quiero decir, es de Arronax de quien estamos hablando.  ¡No es que yo vaya a tener problemas en despacharle, por supuesto!  ¡Porque yo soy Kraka-tur!  ¡La devastación del pasado, presente y futuro!  ¡La...!}{Bueno, a ver, no apresuremos las cosas... quiero decir, es de Arronax de quien estamos hablando.  ¡No es que yo vaya a tener problemas en despacharle, por supuesto!  ¡Porque yo soy Kraka-tur!  ¡La devastación del pasado, presente y futuro!  ¡La...!}{}{}{}{}
+{135}{Eh... ¿Qué es lo que queréis?}{}{5}{}{142}{}
+{136}{¿Qué querer tú?}{}{-4}{}{142}{}
+{138}{Bueno, a ver, no apresuremos las cosas... quiero decir, es de Kerghan el Terrible de quien estamos hablando..  ¡No es que yo vaya a tener problemas en despacharle, por supuesto!  ¡Porque yo soy Kraka-tur!  ¡La devastación del pasado, presente y futuro!  ¡La...!}{Bueno, a ver, no apresuremos las cosas... quiero decir, es de Kerghan el Terrible de quien estamos hablando..  ¡No es que yo vaya a tener problemas en despacharle, por supuesto!  ¡Porque yo soy Kraka-tur!  ¡La devastación del pasado, presente y futuro!  ¡La...!}{}{}{}{}
+{139}{¡Sí, por favor!  ¿Qué estáis diciendo?}{}{5}{}{142}{}
+{140}{Uh... ¿De cuálo tú hablar?}{}{-4}{}{142}{}
+{142}{¡Kraka-tur espera un pago por sus servicios!  ¿Pensabas que iría a rescatarte sin ningún tipo de ofrenda de por medio?  ¡Debes presentar tus respetos!  ¡Kraka-tur exige una importante compensación!  ¡Pueblos enteros han sido sacrificados para aplacarme!  ¡Puesto que yo soy...!}{¡Kraka-tur espera un pago por sus servicios!  ¿Pensabas que iría a rescatarte sin ningún tipo de ofrenda de por medio?  ¡Debes presentar tus respetos!  ¡Kraka-tur exige una importante compensación!  ¡Pueblos enteros han sido sacrificados para aplacarme!  ¡Puesto que yo soy...!}{}{}{}{}
+{143}{Veamos.  ¡Esperad!  Creo que tengo vuestro ojo por aquí en alguna parte...}{}{5}{in 5619}{207}{}
+{144}{Bien, tal vez pueda devolveros este diario...}{}{5}{in 5248, lf2 0}{170}{lf3 1}
+{145}{Bien, tal vez pueda devolveros este diario...}{}{5}{in 5248, lf2 1}{197}{lf3 1}
+{146}{¿Y si os digo que podría sacaros de aquí?}{}{5}{}{160}{}
+{147}{Olvidadlo. No seríais de ayuda en la batalla que se avecina. Buenos días...}{}{5}{}{0}{lf4 1}
+{148}{¡Eh!  ¿Éste ser tu ojo, no?  ¡Yo devolver ojo!}{}{-4}{in 5619}{207}{}
+{149}{Uh... Yo tener esto, eh, di-ario... Yo creer ser tuyo...}{}{-4}{in 5248, lf2 0}{170}{lf3 1}
+{150}{Uh... Yo tener esto, eh, di-ario... Yo creer ser tuyo...}{}{-4}{in 5248, lf2 1}{197}{lf3 1}
+{151}{Uh.. ¡Yo poder llevar tú de vuelta A Canum!}{}{-4}{}{160}{}
+{152}{Uh... Yo no necesitar tú.  Yo marchar ahora...}{}{-4}{}{0}{lf4 1}
+{154}{¿Qué ofrenda preferirías darme?}{¿Qué ofrenda preferirías darme?}{}{}{}{}
+{155}{Creo que preferiría daros el ojo...}{}{5}{}{214}{}
+{156}{¿Qué tal si os doy el diario?}{}{5}{}{197}{}
+{157}{Quizás podría ofreceros vuestra liberación del Vacío...}{}{5}{}{160}{}
+{158}{Quizás hablemos de esto más tarde...}{}{5}{}{0}{lf4 1}
+{160}{¿Piensas volver a Arcanum?  ¡Bien, por supuesto!  ¡Así podría continuar mi reinado de terror sobre todas las gentes de la tierra!  ¡Todo Arcanum temblará frente a la furia de Kraka-tur!  ¡El poderoso Kraka-tur!  El...}{¿Piensas volver a Arcanum?  ¡Bien, por supuesto!  ¡Así podría continuar mi reinado de terror sobre todas las gentes de la tierra!  ¡Todo Arcanum temblará frente a la furia de Kraka-tur!  ¡El poderoso Kraka-tur!  El...}{}{}{}{}
+{161}{Vale, vale.  Entonces, ¿te unirás a mí?}{}{5}{}{220}{lf5 1, jo 0 166}
+{162}{Eh... quizás haya hablado muy rápido.  Que tengáis buen día...}{}{5}{}{0}{lf4 1}
+{163}{¡Sí!  ¿Tú unir a yo entonces?}{}{-4}{}{220}{lf5 1, jo 0 166}
+{164}{Uh... igual no. Yo marchar ahora...}{}{-4}{}{0}{lf4 1}
+{166}{¡Sí... a cambio de mi liberación de este infernal lugar, me uniré a ti! ¡Necesitarás mi ayuda para derrotar a ese monstruo!  ¡Caerá ante nuestro poderío!  ¡Quizás ni siquiera necesites la fuerza del poderoso Kraka-tur!  Eh... ¡quizás yo sólo observe mientras tú te ocupas de ese cretino!  ¡De hecho, quizás observe desde la puerta de entrada mientras tú luchas a muerte con él!  Yo...}{¡Sí... a cambio de mi liberación de este infernal lugar, me uniré a ti! ¡Necesitarás mi ayuda para derrotar a este monstruo!  ¡Caerá ante nuestro poderío!  ¡Quizás ni siquiera necesites la fuerza del poderoso Kraka-tur!  Eh... ¡quizás yo sólo observe mientras tú te ocupas de ese cretino!  ¡De hecho, quizás observe desde la puerta de entrada mientras tú luchas a muerte con él!  Yo...}{}{}{}{gf2440 1}
+{167}{Vale, vale.  Vamos, Kraka-tur...}{}{5}{}{0}{}
+{168}{Uh... vale.}{}{-4}{}{0}{}
+{170}{¿Cóm...?  ¿Mi diario?  ¿Quieres decir, mi último testamento?  ¿Dónde lo conseguiste?}{¿Cóm...?  ¿Mi diario?  ¿Quieres decir, mi último testamento?  ¿Dónde lo conseguiste?}{}{}{}{}
+{171}{[Se lo cuentas.]}{}{1}{}{173}{}
+{173}{¡Todavía estaba en la guarida de Bellerogrim después de todos estos años!  ¡Espera!  No recuerdo muy bien lo que escribí... Eso fue la víspera de mi gloriosa batalla contra Nasrudin y el Concilio Élfico!  ¡Qué gran batalla fue!}{¡Todavía estaba en la guarida de Bellerogrim después de todos estos años!  ¡Espera!  No recuerdo muy bien lo que escribí... Eso fue la víspera de mi gloriosa batalla contra Nasrudin y el Concilio Élfico!  ¡Qué gran batalla fue!}{}{}{}{}
+{174}{Nasrudin parecía tener una visión diferente de la batalla...}{}{5}{gf2439 1}{182}{}
+{175}{Qué raro.  Tu diario rezumaba cobardía por todas partes...}{}{5}{}{190}{}
+{176}{¡Seguro que lo fue, poderoso Kraka-tur!  ¿Me ayudaréis ahora?}{}{5}{lf3 0, gf2060 1}{138}{}
+{177}{¡Seguro que lo fue, poderoso Kraka-tur!  ¿Me ayudaréis ahora?}{}{5}{lf3 0, gf2060 0}{134}{}
+{178}{Sí, seguro.  Entonces, ¿me ayudaréis si os lo devuelvo...?}{}{5}{lf3 1}{197}{}
+{179}{Uh... ¿Entonces tú ayudar si yo devolver?}{}{-4}{}{197}{}
+{180}{E:}{}{1}{}{0}{}
+{182}{¿Qué?  ¿Has hablado con Nasrudin?  ¿N-no estará vivo todavía?  ¡Han pasado más de 2.000 años!  Eh... no seguirá resentido por todo aquello, ¿verdad?  Quiero decir... Pelillos a la mar, es lo que yo digo siempre... o sea, eh... ¡que Nasrudin tiemble por el poder de Kraka-tur!  ¡Que se alegre de que el Vacío le separe de mí!  ¡Arrancaría la carne de su...!}{¿Qué?  ¿Has hablado con Nasrudin?  ¿N-no estará vivo todavía?  ¡Han pasado más de 2.000 años!  Eh... no seguirá resentido por todo aquello, ¿verdad?  Quiero decir... Pelillos a la mar, es lo que yo digo siempre... o sea, eh... ¡que Nasrudin tiemble por el poder de Kraka-tur!  ¡Que se alegre de que el Vacío le separe de mí!  ¡Arrancaría la carne de su...!}{}{}{}{}
+{183}{Vale, vale. Unas preguntas más sobre vos...}{}{5}{}{40}{}
+{184}{Sí, ya me hago a la idea. Escuchad... necesito vuestra ayuda con Kerghan...}{}{5}{lf3 0, gf2060 1}{87}{}
+{185}{Sí, ya me hago a la idea. Escuchad... necesito vuestra ayuda con Arronax...}{}{5}{lf3 0, gf2060 0}{95}{}
+{186}{¡Me dijo que lloraste como una mujer cuando te desterraron!}{}{5}{}{190}{re -5}
+{187}{Ya veo, ya veo.  ¿Entonces te unirás a mí o no?}{}{5}{lf3 1}{197}{}
+{188}{E:}{}{5}{}{0}{}
+{190}{¿Qué?  ¡Te mataré sólo por pronunciar esas palabras!  ¡Kraka-tur es como un dios!  Kraka-tur es monstruoso, elevándose sobre las masas lloriqueantes como una tormenta furiosa!  ¡Kraka-tur...!}{¿Qué?  ¡Te mataré sólo por pronunciar esas palabras!  ¡Kraka-tur es como un dios!  Kraka-tur es monstruoso, elevándose sobre las masas lloriqueantes como una tormenta furiosa!  ¡Kraka-tur...!}{}{}{}{}
+{191}{Dios mío.  Escuchad, lo siento. POR FAVOR, ayudadme contra Kerghan...}{}{5}{lf3 0, gf2060 1}{87}{re +5}
+{192}{Dios mío.  Escuchad, lo siento. POR FAVOR, ayudadme contra Arronax...}{}{5}{lf3 0, gf2060 0}{95}{}
+{193}{De acuerdo, de acuerdo... Perdonadme.  Entonces, ¿os uniréis a mí o no?}{}{5}{lf3 1}{197}{re +5}
+{194}{Eres patético y débil, Kraka-tur.  Es así de simple...}{}{5}{}{227}{}
+{195}{Ya no aguanto más esto.  Buenos días.}{}{5}{}{0}{}
+{197}{Hmmm.  ¿Así que me devuelves el diario, y yo te ayudo a derrotarle?  ¿Podrías, eh, asegurarte de no contarle nunca a nadie lo que leíste ahí...?  ¡No es que yo tema a nada ni a nadie!  ¡Kraka-tur es como la luna o el sol!  ¡Intemporal y terrible!  ¡Lo profanaré todo...!}{Hmmm.  ¿Así que me devuelves el diario, y yo te ayudo a derrotarle?  ¿Podrías, eh, asegurarte de no contarle nunca a nadie lo que leíste ahí...?  ¡No es que yo tema a nada ni a nadie!  ¡Kraka-tur es como la luna o el sol!  ¡Intemporal y terrible!  ¡Lo profanaré todo...!}{}{}{}{}
+{198}{Sí, sí. Entonces, ¿os uniréis a mí o no?}{}{5}{}{220}{lf6 1, jo 0 203}
+{199}{Eh... quizás haya hablado muy rápido. Que tengáis buen día...}{}{5}{}{0}{lf4 1}
+{200}{¡Sí!  ¿Tú unir a yo entonces?}{}{-4}{}{220}{lf6 1, jo 0 203}
+{201}{Uh... igual no. Yo marchar ahora...}{}{-4}{}{0}{lf4 1}
+{203}{¡Sí!  ¡Y tú NECESITARÁS mi ayuda para derrotarle!  ¡Caerá ante nuestro poderío!  ¡O, quizás ni siquiera necesitarás la fuerza del poderoso Kraka-tur!  Eh... ¡A lo mejor sólo miraré mientras tú te ocupas de ese cretino!  ¡De hecho, puede que sólo tenga que mirar desde la puerta de entrada mientras tú luchas a muerte contra él!  ¡Puesto que yo soy Kraka-tur, el...!}{¡Sí!  ¡Y tú NECESITARÁS mi ayuda para derrotarle!  ¡Caerá ante nuestro poderío!  ¡O, quizás ni siquiera necesitarás la fuerza del poderoso Kraka-tur!  Eh... ¡A lo mejor sólo miraré mientras tú te ocupas de ese cretino!  ¡De hecho, puede que sólo tenga que mirar desde la puerta de entrada mientras tú luchas a muerte contra él!  ¡Puesto que yo soy Kraka-tur, el...!}{}{}{}{}
+{204}{Oh, dios mío.  Vámonos...}{}{5}{}{0}{}
+{205}{Uh... vale...}{}{-4}{}{0}{}
+{207}{¿Qué?  ¿Mi ojo?  ¿Cómo, en nombre de los dioses, has encontrado eso...?}{¿Qué?  ¿Mi ojo?  ¿Cómo, en nombre de los dioses, has encontrado eso...?}{}{}{}{}
+{208}{[Se lo cuentas.]}{}{1}{}{210}{}
+{210}{Interesante.  ¡Debería matarte sólo por traérmelo de vuelta!  ¡Puesto que soy el impresionante Kraka-tur!  ¡Las doncellas tiemblan al oír mi nombre!  ¡Soy la pesadilla de los niños!  Soy...}{Interesante.  ¡Debería matarte sólo por traérmelo de vuelta!  ¡Puesto que soy el impresionante Kraka-tur!  ¡Las doncellas tiemblan al oír mi nombre!  ¡Soy la pesadilla de los niños!  Soy...}{}{}{}{}
+{211}{¿Tenemos un trato o no?}{}{5}{}{214}{}
+{212}{Uh... ¿Sí o no?}{}{-4}{}{214}{}
+{214}{Hmmm.  Sí... Supongo que llevo tiempo echando de menos mi ojo. Supongo que podría aceptarlo como pago por mis servicios contra... Este...l-loco...}{Hmmm.  Sí... Supongo que llevo tiempo echando de menos mi ojo. Supongo que podría aceptarlo como pago por mis servicios contra... Este...l-loco...}{}{}{}{}
+{215}{Entonces... ¿Os uniréis a mí?}{}{5}{}{220}{lf7 1, jo 0 223}
+{216}{Eh... quizás haya hablado muy rápido. Que tengáis buen día...}{}{5}{}{0}{lf4 1}
+{217}{¡Sí!  ¿Tú unir a yo ahora?}{}{-4}{}{220}{lf7 1, jo 0 223}
+{218}{Uh... igual no. Yo marchar ahora...}{}{-4}{}{0}{lf4 1}
+{220}{¿Necesitabas algo más del poderoso Kraka-tur?}{¿Necesitabas algo más del poderoso Kraka-tur?}{}{}{}{lf1 1}
+{221}{E:}{}{1}{}{0}{}
+{223}{¡Sí!  ¡Necesitarás mi ayuda para derrotarle!  ¡Caerá ante nuestro poderío!  ¡O, quizás ni siquiera necesitarás la fuerza del poderoso Kraka-tur!  Eh... ¡A lo mejor sólo miraré mientras tú te ocupas de ese cretino!  ¡De hecho, puede que sólo tenga que mirar desde la puerta de entrada mientras tú luchas a muerte contra él!  Yo...}{¡Sí!  ¡Necesitarás mi ayuda para derrotarle!  ¡Caerá ante nuestro poderío!  ¡O, quizás ni siquiera necesitarás la fuerza del poderoso Kraka-tur!  Eh... ¡A lo mejor sólo miraré mientras tú te ocupas de ese cretino!  ¡De hecho, puede que sólo tenga que mirar desde la puerta de entrada mientras tú luchas a muerte contra él!  Yo...}{}{}{}{}
+{224}{Vale. Vámonos...}{}{5}{}{0}{}
+{225}{Uh... ¡Vale!  ¡Marchar!}{}{-4}{}{0}{}
+{227}{¿Qu-qué?  ¡Nadie pronuncia tales palabras y sigue vivo!  ¡Tiembla ante el poder de Kraka-tur!  ¡He derramado océanos de sangre!  ¡Montañas de huesos siembran los caminos de mi furia!  ¡Fuego y destrucción...!}{¿Qu-qué?  ¡Nadie pronuncia tales palabras y sigue vivo!  ¡Tiembla ante el poder de Kraka-tur!  ¡He derramado océanos de sangre!  ¡Montañas de huesos siembran los caminos de mi furia!  ¡Fuego y destrucción...!}{}{}{}{}
+{228}{Por favor, perdonadme.  Unas preguntas más...}{}{5}{}{21}{}
+{229}{Tal vez no lo esté diciendo con suficiente claridad. Eres un chiste...}{}{5}{}{233}{}
+{230}{¡Sentir!  ¿Yo hacer más preguntas...?}{}{-4}{}{21}{}
+{231}{Uh... tú oler muy mal, también...}{}{-4}{}{233}{}
+{233}{[Los ojos de la criatura casi se le salen de las órbitas.]  ¡NUNCA HE OÍDO TAL INSOLENCIA!  ¡DEVORARÉ A CIEN GENERACIONES DE TU FAMILIA!  ¡MALDECIRÁN TU NOMBRE POR LA TRAGEDIA QUE LES CAUSASTE ESTE DÍA!  ¡TE...!}{[Los ojos de la criatura casi se le salen de las órbitas.]  ¡NUNCA HE OÍDO TAL INSOLENCIA!  ¡DEVORARÉ A CIEN GENERACIONES DE TU FAMILIA!  ¡MALDECIRÁN TU NOMBRE POR LA TRAGEDIA QUE LES CAUSASTE ESTE DÍA!  ¡TE...!}{}{}{}{}
+{234}{Por favor, perdonadme.  Unas preguntas más...}{}{5}{}{21}{}
+{235}{Vale.  Esto es ridículo.  ¡CREO QUE ERES UN ENCLENQUE!  ¡LUCHA CONMIGO!}{}{5}{}{239}{}
+{236}{¡Yo sentir!  ¿Yo hacer más preguntas...?}{}{-4}{}{21}{}
+{237}{Uh... tú no entender. ¡Yo creer yo querer matar tú, Kraka-tordo!}{}{-4}{}{239}{}
+{239}{[La gran bestia dragón parece sobresaltarse.]  ¡Bien, no dejemos que esto se nos vaya de las manos!  Quiero decir, yo no te he hecho nada... t-tú me has molestado, oye.  Eh... ¡Pero puedo matarte si dices una sola tontería más!  ¡Puesto que soy Kraka-tur!  ¡El más cruel aniquilador de la historia!  ¡Muerte a todo y a todos!  ¡Yo...!}{[La gran bestia dragón parece sobresaltarse.]  ¡Bien, no dejemos que esto se nos vaya de las manos!  Quiero decir, yo no te he hecho nada... t-tú me has molestado, oye.  Eh... ¡Pero puedo matarte si dices una sola tontería más!  ¡Puesto que soy Kraka-tur!  ¡El más cruel aniquilador de la historia!  ¡Muerte a todo y a todos!  ¡Yo...!}{}{}{}{}
+{240}{Por favor, perdonadme.  Unas preguntas más...}{}{5}{}{21}{}
+{241}{¡Lucha conmigo, cobarde!}{}{5}{}{245}{}
+{242}{¡Sentir!  ¿Yo hacer más preguntas...?}{}{-4}{}{21}{}
+{243}{¡Yo sólo querer luchar!  ¡Callar y luchar!}{}{-4}{}{245}{}
+{245}{[Su mole parece encogerse, agacha la cabeza.]  Uh... No parece que estés de buen humor.  ¿Q-qué he hecho yo para merecer este t-trato?  Quiero decir, primero Nasrudin y sus compinches se alían contra mí, y ahora... err, o sea... ¡Pagaréis por esto!  ¡Soy Kraka-tur!  ¡Masticador de millones!  ¡Cenaré sobre tus entrañas...!}{[Su mole parece encogerse, agacha la cabeza.]  Uh... No parece que estés de buen humor.  ¿Q-qué he hecho yo para merecer este t-trato?  Quiero decir, primero Nasrudin y sus compinches se alían contra mí, y ahora... err, o sea... ¡Pagaréis por esto!  ¡Soy Kraka-tur!  ¡Masticador de millones!  ¡Cenaré sobre tus entrañas...!}{}{}{}{}
+{246}{Por favor, perdonadme.  Unas preguntas más...}{}{5}{}{21}{}
+{247}{¡Eres un fanfarrón!  ¡He conocido a nodrizas más temibles que tú!}{}{5}{}{251}{}
+{248}{¡Yo sentir!  ¿Yo hacer más preguntas...?}{}{-4}{}{21}{}
+{249}{Me cansas. Por favor... Sólo lucha. ¡Deja de llorar!}{}{-4}{}{251}{}
+{251}{¡N-no me provoques!  ¡Si sigues por ese camino te d-d-destruiré, y a tus descendientes, y a tus a-a-ancestros también!  ¡S-s-sí!  ¡P-puesto que yo soy el gran y poderoso  Kraka-tur!  ¡No quedará ni un recuerdo de ti!  ¡Puesto que yo controlo el tiempo, y los elementos!  ¡Soy un dios, en forma de dragón!  ¡Soy...!}{¡N-no me provoques!  ¡Si sigues por ese camino te d-d-destruiré, y a tus descendientes, y a tus a-a-ancestros también!  ¡S-s-sí!  ¡P-puesto que yo soy el gran y poderoso  Kraka-tur!  ¡No quedará ni un recuerdo de ti!  ¡Puesto que yo controlo el tiempo, y los elementos!  ¡Soy un dios, en forma de dragón!  ¡Soy...!}{}{}{}{}
+{252}{Por favor, perdonadme.  Unas preguntas más...}{}{5}{}{21}{}
+{253}{¡Arrrggghhhh!  ¡LUCHA CONMIGO YA Y CALLA DE UNA PUTA VEZ!}{}{5}{}{227}{}
+{254}{¡Sentir!  ¿Yo hacer más preguntas...?}{}{-4}{}{21}{}
+{255}{Igual tú no escuchar yo.  ¡¡¡YO MATAR TÚ!!!}{}{-4}{}{227}{}
+{260}{¿Sí?  ¿Qué necesitas del poderoso Kraka-tur?}{¿Sí?  ¿Qué necesitas del poderoso Kraka-tur?}{}{}{}{}
+{261}{B:}{}{1}{wa 0}{}{}
+{263}{Me gustaría saber algunas cosas sobre ti, Kraka-tur...}{}{5}{wa 0}{}{ce}
+{264}{Me gustaría que hicieras algo por mí, Kraka-tur...}{}{5}{wa 0}{275}{}
+{265}{Yo necesitar tú hacer algo, Kraka-tordo.}{}{-4}{wa 0}{275}{}
+{266}{Puedes dejar de esperar ya, Kraka-tur.}{}{5}{wa 1}{302}{uw 0 288}
+{267}{¡Parar de esperar, Kraka-tur!}{}{-4}{wa 1}{302}{uw 0 288}
+{268}{¡Yo querer saber cosas de tú, Kraka-tur!}{}{-4}{wa 0}{}{ce}
+{269}{E:}{}{1}{}{0}{}
+{270}{¿Qué puede Kraka-tur responder por ti?}{¿Qué puede Kraka-tur responder por ti?}{}{}{}{}
+{271}{Me gustaría saber algunas cosas sobre ti, Kraka-tur...}{}{5}{}{}{ce}
+{272}{¡Yo querer saber cosas de tú, Kraka-tur!}{}{-4}{}{}{ce}
+{273}{E:}{}{1}{}{0}{}
+{275}{¿Qué trivialidad requieres del terrible Kraka-tur?}{¿Qué trivialidad requieres del terrible Kraka-tur?}{}{}{}{}
+{276}{Aléjate, Kraka-tur.}{}{5}{}{0}{so}
+{277}{¡Tú poner lejos, Kraka-tur!}{}{-4}{}{0}{so}
+{278}{Ponte un poco más cerca, Kraka-tur.}{}{5}{}{0}{sc}
+{279}{¡Venir aquí, Kraka-tur!}{}{-4}{}{0}{sc}
+{280}{Espera aquí un rato...}{}{5}{wa 0}{291}{wa}
+{281}{Uh... Esperar aquí minuto...}{}{-4}{wa 0}{291}{wa}
+{282}{Ya puedes dejar de esperar, Kraka-tur.}{}{5}{wa 1}{302}{uw 0 288}
+{283}{¡Parar de esperar, Kraka-tur!}{}{-4}{wa 1}{302}{uw 0 288}
+{284}{Creo que será mejor que dejes el grupo.}{}{5}{}{294}{lv}
+{285}{Yo no querer tú en grupo más...}{}{-4}{}{294}{lv}
+{286}{[Volver]}{}{1}{}{260}{}
+{288}{¡Kraka-tur siempre está listo para causar estragos y destrucción!  ¡Vayamos a hacerlo!}{¡Kraka-tur siempre está listo para causar estragos y destrucción!  ¡Vayamos a hacerlo!}{}{}{}{}
+{289}{E:}{}{1}{}{0}{}
+{291}{¿Qué?  ¿Osas hacer esperar a Kraka-tur?  ¡Esto no será olvidado!}{¿Qué?  ¿Osas hacer esperar a Kraka-tur?  ¡Esto no será olvidado!}{}{}{}{}
+{292}{E:}{}{1}{}{0}{}
+{294}{¡NADIE LE DICE AL INCREÍBLE KRAKA-TUR CUÁNDO DEBE IRSE!  ¡SUFRIRÁS UNA ETERNIDAD DE DOLOR POR ESTA ATROCIDAD!  ¡¡¡TE VOY A...!!!}{¡NADIE LE DICE AL INCREÍBLE KRAKA-TUR CUÁNDO DEBE IRSE!  ¡SUFRIRÁS UNA ETERNIDAD DE DOLOR POR ESTA ATROCIDAD!  ¡¡¡TE VOY A...!!!}{}{}{}{lf31 1}
+{295}{E:}{}{1}{}{0}{}
+{297}{Uh... ¡Eeeh!  ¡Eres tú!  ¡Qué alegría verte!... Er, uh.. quiero decir... ¿OSAS APROXIMARTE A LA MORTÍFERA MOLE DE KRAKA-TUR TRAS LA IRREVERENCIA QUE DEMOSTRASTE?  ¡¡¡ESTO NO PUEDE TOLERARSE!!!}{Uh... ¡Eeeh!  ¡Eres tú!  ¡Qué alegría verte!... Er, uh.. quiero decir... ¿OSAS APROXIMARTE A LA MORTÍFERA MOLE DE KRAKA-TUR TRAS LA IRREVERENCIA QUE DEMOSTRASTE?  ¡¡¡ESTO NO PUEDE TOLERARSE!!!}{}{}{}{}
+{298}{¿Me preguntaba si te unirías a mí de nuevo, Kraka-tur?}{}{5}{}{302}{jo 0 305}
+{299}{¿Tú unir a yo otra vez, Kraka-tur?}{}{-4}{}{302}{jo 0 305}
+{300}{E:}{}{1}{}{0}{}
+{302}{¿Necesitabas algo más de Kraka-tur?}{¿Necesitabas algo más de Kraka-tur?}{}{}{}{}
+{303}{E:}{}{1}{}{0}{}
+{305}{¡Fantástico!  ¡Por supuesto que sí...! Eh, er... ¡¡¡SÍ!!!  ¡¡¡ME DIGNARÉ A REBAJARME Y VIAJAR CONTIGO!!!  ¡¡¡CONSIDÉRATE AFORTUNADO!!!}{¡Fantástico!  ¡Por supuesto que sí...! Eh, er... ¡¡¡SÍ!!!  ¡¡¡ME DIGNARÉ A REBAJARME Y VIAJAR CONTIGO!!!  ¡¡¡CONSIDÉRATE AFORTUNADA!!!}{}{}{}{lf31 0}
+{306}{E:}{}{1}{}{0}{}
+{308}{[Snif.]  Tardaste mucho.  ¿Por qué te portas tan ma...? Er... uh...  ¡HAS INVOCADO LA FURIA SANGRIENTA DE KRAKA-TUR!  ¡¡¡LA MUERTE ESTÁ CERCA, ESTÚPIDO E INSOLENTE MORTAL!!!}{[Snif.]  Ya has tardado.  ¿Por qué te portas tan ma...? Err... uh...  ¡HAS INVOCADO LA FURIA SANGRIENTA DE KRAKA-TUR!  ¡¡¡LA MUERTE ESTÁ CERCA, ESTÚPIDA E INSOLENTE MORTAL!!!}{}{}{}{}
+{309}{¿Te gustaría unirte a mí de nuevo, Kraka-tur?}{}{5}{}{302}{jo 0 305}
+{310}{¡Tú unir a yo otra vez!}{}{-4}{}{302}{jo 0 305}
+

@@ -1,0 +1,90 @@
+{1}{¡Alto, elfo! ¡Si tú querer vivir, tú dar dinero! ¡200!}{¡Alto, elfa! ¡Si tú querer vivir, tú dar dinero! ¡200!}{}{}{}{ }
+{2}{¿Y si no pago, qué?}{}{5}{}{145}{re-10 }
+{3}{De acuerdo, aquí tenéis. [Le entregas las monedas.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{4}{Pero yo no querer dar mis monedas.}{}{-4}{}{145}{re-10 }
+{5}{Vale, vale. [Le entregas las monedas.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{9}{No tengo 200 monedas, buen señor.}{}{5}{$$-199}{0}{fl 139  ,co}
+{10}{No tener 200 dineros.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{11}{Entonces tal vez sea mejor que me vaya.}{}{5}{}{145}{ }
+{12}{Yo marchar ahora.}{}{-4}{}{145}{ }
+{13}{¡Preferiría ver tu feo cadáver desangrándose!}{}{5}{}{0}{fl 119 ,co}
+{14}{Yo matar tú ahora. ¿Vale?}{}{-4}{}{0}{fl 119 ,co}
+{20}{¡Alto, comadreja! ¡Si tú querer vivir, tú dar dinero! ¡200!}{¡Alto, comadreja! ¡Si tú querer vivir, tú dar dinero! ¡200!}{}{}{}{ }
+{21}{¿Y si no pago, qué?}{}{5}{}{145}{re-10 }
+{22}{De acuerdo, aquí tenéis. [Le entregas las monedas.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{23}{Pero yo no querer dar mis monedas.}{}{-4}{}{145}{re-10 }
+{24}{Vale, vale. [Le entregas las monedas.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{28}{No tengo 200 monedas, buen señor.}{}{5}{$$-199}{0}{fl 139  ,co}
+{29}{Yo no tener 200 dineros.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{30}{Entonces tal vez sea mejor que me vaya.}{}{5}{}{145}{ }
+{31}{Yo marchar ahora.}{}{-4}{}{145}{ }
+{32}{¡Preferiría ver tu feo cadáver desangrándose!}{}{5}{}{0}{fl 119 ,co}
+{33}{Yo matar tú ahora. ¿Vale?}{}{-4}{}{0}{fl 119 ,co}
+{40}{¡Alto, sapo gnomo! [Te agarra.] ¡Danos 200 monedas si tú querer vivir, pequeñajo esmirriado!}{¡Alto, lagartija gnoma! [Te agarra.] ¡Danos 200 monedas si tú querer vivir, pequeñaja esmirriada!}{}{}{}{ }
+{41}{¿Y si no pago, qué?}{}{5}{}{145}{re-10 }
+{42}{De acuerdo, aquí tenéis. [Le entregas las monedas.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{43}{Pero yo no querer dar mis monedas.}{}{-4}{}{145}{re-10 }
+{44}{Vale, vale. [Le entregas las monedas.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{48}{No tengo 200 monedas, buen señor.}{}{5}{$$-199}{0}{fl 139  ,co}
+{49}{Yo no tener 200 dineros.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{50}{Entonces tal vez sea mejor que me vaya.}{}{5}{}{145}{ }
+{51}{Yo marchar ahora.}{}{-4}{}{145}{ }
+{52}{¡Preferiría ver tu feo cadáver desangrándose!}{}{5}{}{0}{fl 119 ,co}
+{53}{Yo matar tú ahora. ¿Vale?}{}{-4}{}{0}{fl 119 ,co}
+{60}{¡Alto, cerdo humano! ¡Si tú querer vivir, tú dar monedas! ¡200!}{¡Alto, cerda humana! ¡Si tú querer vivir, tú dar monedas! ¡200!}{}{}{}{ }
+{61}{¿Y si no pago, qué?}{}{5}{}{145}{re-10 }
+{62}{De acuerdo, aquí tenéis. [Le entregas las monedas.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{63}{Pero yo no querer dar mis monedas.}{}{-4}{}{145}{re-10 }
+{64}{Vale, vale. [Le entregas las monedas.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{68}{No tengo 200 monedas, buen señor.}{}{5}{$$-199}{0}{fl 139  ,co}
+{69}{Yo no tener 200 dineros.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{70}{Entonces tal vez sea mejor que me vaya.}{}{5}{}{145}{ }
+{71}{Yo marchar ahora.}{}{-4}{}{145}{ }
+{72}{¡Preferiría ver tu feo cadáver desangrándose!}{}{5}{}{0}{fl 119 ,co}
+{73}{Yo matar tú ahora. ¿Vale?}{}{-4}{}{0}{fl 119 ,co}
+{80}{¡Alto, sapo enano! ¡Si tú querer vivir, tú dar monedas! ¡200!}{¡Alto, lagartija enana! ¡Si tú querer vivir, tú dar monedas! ¡200!}{}{}{}{ }
+{81}{¿Y si no pago, qué?}{}{5}{}{145}{re-10 }
+{82}{De acuerdo, aquí tenéis. [Le entregas las monedas.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{83}{Pero yo no querer dar mis monedas.}{}{-4}{}{145}{re-10 }
+{84}{Vale, vale. [Le entregas las monedas.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{88}{No tengo 200 monedas, buen señor.}{}{5}{$$-199}{0}{fl 139  ,co}
+{89}{Yo no tener 200 dineros.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{90}{Entonces tal vez sea mejor que me vaya.}{}{5}{}{145}{ }
+{91}{Yo marchar ahora.}{}{-4}{}{145}{ }
+{92}{¡Preferiría ver tu feo cadáver desangrándose!}{}{5}{}{0}{fl 119 ,co}
+{93}{Yo matar tú ahora. ¿Vale?}{}{-4}{}{0}{fl 119 ,co}
+{100}{Alto, huma... [Se detiene y te mira más de cerca.] ¡Ja, ja! ¡Pensar que tú ser humano! ¡Pero tú ser uno de los nuestros! ¡Puedes seguir, amigo!}{Alto, huma... [Se detiene y te mira más de cerca.] ¡Ja, ja! ¡Pensar que tú ser humana! ¡Pero tú ser una de las nuestras! ¡Puedes seguir, amiga!}{}{}{}{ }
+{101}{Esperad un momento... ¡No me parece bien todo esto! ¡Nos estáis dando mala fama!}{}{5}{}{110}{re-10 }
+{102}{Adiós.}{}{5}{}{0}{lf1 1 }
+{103}{Va-le.}{}{-4}{}{0}{lf1 1 }
+{110}{¡¿Qué?! Tú marchar de aquí, lamebotas, o nosotros dar paliza porque ser orcos de verdad!}{¡¿Qué?! Tú marchar de aquí, lamebotas, o nosotros dar paliza porque ser orcos de verdad!}{}{}{}{ }
+{111}{¡Cerdo! ¡Tú lamerás mis botas antes de que acabemos con esto! }{}{5}{}{0}{fl 119 ,co}
+{112}{Buenas tardes, entonces.}{}{5}{}{0}{lf1 1 }
+{119}{¡¡¡Muere!!!}{¡¡¡Muere!!!}{}{}{}{ }
+{120}{¡Alto, gigantón memo! ¡Si tú querer vivir, tú dar monedas! ¡200!}{¡Alto, gigantona mema! ¡Si tú querer vivir, tú dar monedas! ¡200!}{}{}{}{ }
+{121}{¿Y si no pago, qué?}{}{5}{}{145}{re-10 }
+{122}{De acuerdo, aquí tenéis. [Le entregas las monedas.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{123}{Pero yo no querer dar mis monedas.}{}{-4}{}{145}{re-10 }
+{124}{Vale, vale. [Le entregas las monedas.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{128}{Yo no tener 200 monedas, buen señor.}{}{5}{$$-199}{0}{fl 139  ,co}
+{129}{Yo no tener 200 dineros.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{130}{Entonces tal vez sea mejor que me vaya.}{}{5}{}{145}{ }
+{131}{Yo marchar ahora.}{}{-4}{}{145}{ }
+{132}{¡Preferiría ver tu feo cadáver desangrándose!}{}{5}{}{0}{fl 119 ,co}
+{133}{Yo matar ahora. ¿Vale?}{}{-4}{}{0}{fl 119 ,co}
+{139}{¡Tú pagar con sangre, entonces!}{¡Tú pagar con sangre, entonces!}{}{}{}{ }
+{140}{¡Sal de aquí, idiota!}{¡Sal de aquí, idiota!}{}{}{}{ }
+{145}{¡¡¡Tú dar dinero o morir!!!}{¡¡¡Tú dar dinero o morir!!!}{}{}{}{ }
+{146}{De acuerdo, aquí tenéis. [Le entregas las monedas.]}{}{5}{$$200}{0}{$$-200, fl 140 lf1 1}
+{147}{Vale, vale. [Le entregas las monedas.]}{}{-4}{$$200}{0}{$$-200, fl 140 lf1 1}
+{148}{No tengo 200 monedas, buen señor.}{}{5}{}{0}{fl 139 ,co}
+{149}{Yo no tener 200 dineros.}{}{-4}{}{0}{fl 139 ,co}
+{150}{¡Preferiría ver tu feo cadáver desangrándose!}{}{5}{}{0}{fl 119 ,co}
+{151}{Yo matar ahora. ¿Vale?}{}{-4}{}{0}{fl 119 ,co}
+{160}{¡Sal de aquí!}{¡Sal de aquí!}{}{}{}{ }
+{161}{¿Quién anda ahí?}{¿Quién anda ahí?}{}{}{}{ }
+{170}{¡Buenos días, hermano! Cuídate.}{¡Buenos días, hermana! Cuídate.}{}{}{}{ }
+{171}{Te mataré por pura diversión.}{}{5}{}{0}{fl 119 ,co}
+{172}{Tú no gustar a mí. Yo matarte.}{}{-4}{}{0}{fl 119 ,co}
+{173}{Adiós.}{}{5}{}{0}{lf1 1 }
+{174}{Va-le.}{}{-4}{}{0}{lf1 1 }

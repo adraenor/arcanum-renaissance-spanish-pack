@@ -1,0 +1,201 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Saludos, hermosa dama.  ¿Podríais decirme vuestro nombre y ocupación?}{1}{5}{lf1 0, re 41}{43}{}
+{3}{Saludos, señora.  ¿Podríais decirme vuestro nombre y ocupación?}{0}{5}{lf1 0, re 41}{43}{}
+{4}{¡Saludos, Clarissa!  ¿Podrías atenderme un momento?}{}{5}{lf1 1, re 41}{101}{}
+{5}{¿Un lenguaje como ése en una criatura tan hermosa?}{1}{5}{lf1 0, re -40}{14}{}
+{6}{¡Señora!  ¿Siempre insultáis así a los desconocidos?!}{0}{5}{lf1 0, re -40}{14}{}
+{7}{Perdona mi intromisión.  Sólo necesito que me concedas un momento, bellísima Clarissa.}{1}{5}{lf1 1, re -40}{101}{re+2}
+{8}{Perdona mi intromisión.  Sólo necesito que me concedas un momento, Clarissa.}{0}{5}{lf1 1, re -40}{101}{re+2}
+{9}{Eh...  ¿Yo preguntar algo?}{}{-4}{lf1 1}{101}{}
+{10}{¿Quién ser tú, bonita?}{1}{-4}{lf1 0, re 41}{14}{}
+{11}{¿Quién ser tú?}{0}{-4}{lf1 0, re 41}{14}{}
+{12}{Oh...  Dama bonita no buena.}{}{-4}{lf1 0, re -40}{14}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{¡Fuera de mi vista, enclenque!  ¡No tengo paciencia para perros llorones!}{¡Fuera de mi vista, enclenque!  ¡No tengo paciencia para perros llorones!}{}{}{}{}
+{15}{Por favor, preciosa, sólo quiero hacerte algunas preguntas.}{1}{5}{lf1 0}{37}{re +3}
+{16}{Por favor, gentil dama, sólo quiero haceros algunas preguntas.}{0}{5}{lf1 0}{37}{}
+{17}{Por favor, guerrera...  Necesito vuestra ayuda.}{}{5}{lf1 0}{37}{re +5}
+{18}{Perdonadme si os he ofendido de algún modo, Clarissa, por favor.}{}{5}{lf1 1}{37}{re +3}
+{19}{Incluso un perro llorón puede llegar a morder a veces.}{}{5}{}{23}{re -5}
+{20}{¿Yo hacer malo?  Yo sentir.}{}{-4}{}{32}{re -5}
+{21}{¿Tembleque?  ¡Yo enseñar tú tembleque!}{}{-4}{}{23}{re -10}
+{22}{E:}{}{1}{}{0}{}
+{23}{¡Ja, ja!  ¿No serás tan idiota como para amenazarme... verdad?}{¡Ja, ja!  ¿No serás tan idiota como para amenazarme... verdad?}{}{}{}{}
+{24}{No era mi intención molestar. Mis disculpas por el malentendido.}{}{5}{lf1 0}{37}{re +3}
+{25}{¡Oh, Clarissa!  Tú sabes que nunca me atrevería a amenazarte.}{}{5}{lf1 1}{37}{re +5}
+{26}{¡Bonita o fea, ya me he cansado de tu actitud, medianita!}{1}{5}{ra -7}{}{co, fl 36}
+{27}{¡Ya me he cansado de tu actitud, medianita!}{0}{5}{ra -7}{}{co, fl 36}
+{28}{Prepárate a morir, "hermana"...}{}{5}{ra 7}{}{co, fl 36}
+{29}{Eeh, ¿cuálos?}{}{-4}{}{32}{re -5}
+{30}{¡Yo no ser indiota!  ¡Tú ver!}{}{-4}{}{}{co, fl 36}
+{31}{E:}{}{1}{}{0}{}
+{32}{¡Tampoco tengo tiempo para imbéciles!}{¡Tampoco tengo tiempo para imbéciles!}{}{}{}{}
+{33}{¡Tú señora mala!  Yo sacudir tú, ser no buena...}{}{-4}{}{}{co, fl 36}
+{34}{Yo sentir yo hacer gran dama enfadar.  ¿Yo intentar otro vez?  ¿Por favor?}{}{-4}{}{37}{}
+{35}{E:}{}{-4}{}{0}{}
+{36}{Prepárate para morir, necio insolente...}{Prepárate para morir, necia insolente...}{}{}{}{}
+{37}{Parece que tienes algo de sentido común, a pesar de todo...  ¿Por qué me has interrumpido?}{Parece que tienes algo de sentido común, a pesar de todo...  ¿Por qué me has interrumpido?}{}{}{}{}
+{38}{Gracias por vuestra gentileza.  ¿Podríais decirme vuestro nombre?}{}{5}{lf1 0}{43}{re +2}
+{39}{Gracias, Clarissa.  Tengo un par de preguntas, con tu permiso.}{}{5}{lf1 1}{101}{}
+{40}{Gracias. ¿Cómo te llaman?}{}{-4}{lf1 0}{43}{re +2}
+{41}{Garcias, Clarissa.  ¿Yo poder preguntar argo?}{}{-4}{lf1 1}{101}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{¡Tú debes de ser nuevo por aquí!  ¡Todo el mundo sabe que "yo" soy Clarissa Shalmo, Maestra en armas de Lanzamiento.  Jamás he encontrado a nadie que iguale mi habilidad.  ¿Has oído hablar de mí, verdad?}{¡Tú debes de ser nueva por aquí!  ¡Todo el mundo sabe que "yo" soy Clarissa Shalmo, Maestra en armas de Lanzamiento.  Jamás he encontrado a nadie que iguale mi habilidad.  ¿Has oído hablar de mí, verdad?}{}{}{}{lf1 1}
+{44}{Esto... pues claro, gran maestra.  ¿Qué es lo que haces aquí?}{}{5}{}{53}{}
+{45}{Aah, sí.  Tu destreza es legendaria.  ¿Qué te trae por aquí?}{}{5}{}{53}{re +3}
+{46}{Es un placer, Clarissa.  ¿Podría hacerte un par de preguntas?}{}{5}{}{101}{}
+{47}{¿Y has encontrado a alguien que te iguale en egolatría?}{}{5}{}{}{re -20, co, fl 36}
+{48}{Eh...  ¡Sí...! ¡Claro!  Yo conocer Mastra.  ¿Qué tú hacer aquí?}{}{-4}{}{53}{}
+{49}{Yo oír muchos cosos de tú.  ¿Qué tú hacer aquín?}{}{-4}{}{53}{re +3}
+{50}{Qué bueno encontrar tú.  ¿Yo preguntar tú algo?}{}{-4}{}{101}{}
+{51}{¡Ja!  Tú mucho prezumida, ¿eh?}{}{-4}{}{}{re -20, co, fl 36}
+{52}{E:}{}{1}{}{0}{}
+{53}{En estos momentos trabajo bajo contrato.  Porque al ser "la" Maestra, mis habilidades están muy solicitadas.  Verás, soy excelente con todas las armas de lanzamiento: dagas, bumeranes, chakrams... hasta con granadas.  Mi elegancia y puntería son impecables.  Deberías verme en acción, soy absolutamente increíble.}{En estos momentos trabajo bajo contrato.  Porque al ser "la" Maestra, mis habilidades están muy solicitadas.  Verás, soy excelente con todas las armas de lanzamiento: dagas, bumeranes, chakrams... hasta con granadas.  Mi elegancia y puntería son impecables.  Deberías verme en acción, soy absolutamente increíble.}{}{}{}{lf2 1}
+{54}{Impresionante.  Debe ser todo un honor estar tan demandada.}{}{5}{}{64}{re +2}
+{55}{¿Dominas "todas" las armas de lanzamiento?  ¿No te queda ningún reto?}{}{5}{}{69}{}
+{56}{Tus habilidades parecen extraordinarias, guerrera.}{}{5}{}{64}{re +2}
+{57}{Tienes mucho talento.  ¿Podría hacerte otra pregunta?}{}{5}{}{101}{}
+{58}{¡Tu vanidad es lo que me resulta increíble!}{}{5}{}{}{co, fl 36}
+{59}{Vaaaya.  Haber de ser agradable ser tan importante.}{}{-4}{}{64}{re +2}
+{60}{¿Tú dominar todas?  ¿No quedar ninguna ser reto pa ti?}{}{-4}{}{69}{}
+{61}{Tú parecer gran guerrera.}{}{-4}{}{64}{re +2}
+{62}{Vaaaya.  Qué bueno.  ¿Yo preguntar argo más?}{}{-4}{}{101}{}
+{63}{¡Tú so creía!  ¡So sí parecer mí increíble!}{}{-4}{}{}{co, fl 36}
+{64}{Sí, ser la mejor está muy bien.  Pero, a veces, puede hacerse tedioso.  Entonces es cuando te gustaría encontrar un arma nueva que dominar, aunque quedan muy pocas que puedan suponer un reto para mí.}{Sí, ser la mejor está muy bien.  Pero a veces puede hacerse tedioso.  Entonces es cuando te gustaría encontrar un arma nueva que dominar, aunque quedan muy pocas que puedan suponer un reto para mí.}{}{}{}{}
+{65}{¿Qué arma estás practicando ahora?}{}{5}{}{69}{}
+{66}{Sí.  ¿Cuála tú practicar ahora?}{}{-4}{}{69}{}
+{67}{K:}{}{1}{}{101}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{Tristemente, hace mucho que una nueva arma no resulta reto alguno para mí.  Sin embargo...  Últimamente he oído hablar sobre la Estrella de Azram.   Se dice que es una de las mejores armas arrojadizas jamás forjadas.  Si es cierto lo que he oído, la Estrella será la siguiente arma que yo domine.  [Suspiro]  Pero tendrá que esperar hasta que termine mi contrato.}{Tristemente, hace mucho que una nueva arma no resulta reto alguno para mí.  Sin embargo... Últimamente he oído hablar sobre la Estrella de Azram.   Se dice que es una de las mejores armas de lanzamiento jamás forjadas.  Si es cierto lo que he oído, la Estrella será la siguiente arma que yo domine.  [Suspiro]  Pero tendrá que esperar hasta que termine mi contrato.}{}{}{}{}
+{70}{¿La Estrella de Azram?  Nunca he oído hablar de ella.}{}{5}{}{75}{}
+{71}{En todos mis viajes, nunca he oído hablar sobre esta arma.  ¿Qué es?}{}{5}{}{75}{}
+{72}{¿Estrella?  Yo no oír deso antes.  ¿Qué ser?}{}{-4}{}{75}{}
+{73}{Yo viajar lejos.  Nunca oír de estrella.  Decir más.}{}{-4}{}{75}{}
+{74}{E:}{}{1}{}{0}{}
+{75}{Aparentemente, es un artefacto que data de la Edad de las Leyendas.  Se rumorea que esta pieza tiene no una, sino cinco hojas que sobresalen de su base, ¡y que inflige un daño extraordinario!  Además, he oído que posee el poder de volver a su dueño tras haber golpeado el blanco.  ¡Ésa sí que sería un arma increíble!}{Aparentemente, es un artefacto que data de la Edad de las Leyendas.  Se rumorea que esta pieza tiene no una, sino cinco hojas que sobresalen de su base, ¡y que inflige un daño extraordinario!  Además, he oído que posee el poder de volver a su dueño tras haber golpeado el blanco.  ¡Ésa sí que sería un arma increíble!}{}{}{}{}
+{76}{Un arma como ésa seguramente le haría a cualquiera invencible.}{}{5}{tr3 1}{80}{re +2}
+{77}{Me sorprende que no hayas intentado obtenerla todavía.}{}{5}{tr3 1}{80}{}
+{78}{¿Sa arma hacer mu fuerte?}{}{-4}{tr3 1}{80}{re +2}
+{79}{K:}{}{1}{}{101}{}
+{80}{Um.  Sí...  Es una lástima que tenga un contrato y no me pueda ir.  Creo que incluso he descubierto dónde se encuentra ahora.  [Te mira de arriba a abajo minuciosamente]  Tú podrías ser lo suficientemente hábil...  ¿Tal vez te interesaría recuperar el arma para mí?  ¡Te recompensaría generosamente por un objeto como ése!}{Um.  Sí...  Es una lástima que tenga un contrato y no me pueda ir.  Creo que incluso he descubierto dónde se encuentra ahora.  [Te mira de arriba a abajo minuciosamente]  Tú podrías ser lo suficientemente hábil...  ¿Tal vez te interesaría recuperar el arma para mí?  ¡Te recompensaría generosamente por un objeto como ése!}{}{}{}{qu1097 1}
+{81}{¿Qué tipo de recompensa me ofreces, Clarissa?}{}{5}{}{95}{}
+{82}{Lo pensaré.  Que tengas buen día...}{}{5}{}{0}{}
+{83}{¿Qué dar tú, si yo coger pa tú?}{}{-4}{}{95}{}
+{84}{Yo pensar deso.  Ta luego.}{}{-4}{}{0}{}
+{85}{E:}{}{1}{}{0}{}
+{86}{Hay una antigua mazmorra en lo profundo de los bosques élficos.  Se dice que contiene magia muy antigua y poderosa.  Se dice que ha permanecido intacta durante cientos de años...  Sospecho que será bastante difícil de recuperar.  ¿Estás seguro de estar preparado para una tarea así?}{Hay una antigua mazmorra en lo profundo de los bosques élficos.  Se dice que contiene magia muy antigua y poderosa.  Se dice que ha permanecido intacta durante cientos de años...  Sospecho que será bastante difícil de recuperar.  ¿Estás segura de estar preparada para una tarea así?}{}{}{}{}
+{87}{Permíteme que lo piense un poco más, por favor...}{}{5}{}{0}{}
+{88}{Lo estoy.  ¿Dónde se encuentra?}{}{5}{}{92}{qu1097 2}
+{89}{Yo tener que pensar más deso.  A-diós.}{}{-4}{}{0}{}
+{90}{Eh... ¡Sí!  ¿Dónde estar?}{}{-4}{}{92}{qu1097 2}
+{91}{E:}{}{1}{}{0}{}
+{92}{En las ruinas de K'na Tha.  Muéstrame tu mapa, te lo señalaré.}{En las ruinas de K'na Tha.  Muéstrame tu mapa, te lo señalaré.}{}{}{}{}
+{93}{Toma.  [Revisa tu mapa, marcando el lugar para ti.]}{}{5}{}{123}{mm58}
+{94}{Toma.  [Revisa tu mapa, marcando el lugar para ti.]}{}{-4}{}{123}{mm58}
+{95}{Bueno, no estoy segura de lo hábil que serás con un arma arrojadiza, pero si tienes al menos el nivel de Aprendiz, estaría dispuesta a entrenarte hasta el nivel de Maestría, a cambio de la Estrella de Azram.}{Bueno, no estoy segura de lo hábil que serás con un arma arrojadiza, pero si tienes al menos el nivel de Aprendiz, estaría dispuesta a entrenarte hasta el nivel de Maestría a cambio de la Estrella de Azram.}{}{}{}{}
+{96}{Permíteme que lo piense un poco más, por favor...}{}{5}{}{0}{}
+{97}{¡Trato hecho!  ¿En qué lugar se encuentra?}{}{5}{}{86}{}
+{98}{Yo tener que pensar más deso.  A-diós.}{}{-4}{}{0}{}
+{99}{¡Bien!  ¡Yo coger!  ¿Dónde estar?}{}{-4}{}{86}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Te escucho.}{Te escucho.}{}{}{}{}
+{102}{¿Cuál es tu posición aquí?}{}{5}{lf2 0}{53}{}
+{103}{Intentaré obtener la Estrella de Azram para ti.}{}{5}{qu1097 1, ni 2019}{123}{qu1097 2}
+{104}{Yo también quisiera alcanzar la Maestría en armas de Lanzamiento.}{}{5}{tr3 1, qu1097 0}{127}{}
+{105}{¿Tal vez te interesaría unirte a mí en mi viaje?}{}{5}{re -80, lf13 0}{139}{re +3}
+{106}{Todavía no he conseguido hacerme con la Estrella de Azram.}{}{5}{qu1097 2, ni 2019}{123}{}
+{107}{¡Tengo la Estrella de Azram!}{}{5}{qa1097 1, in 2019}{142}{}
+{108}{Quería agradecerte el entrenamiento.}{}{5}{tr3 3, re -80}{189}{re +2}
+{109}{He estado practicando mi habilidad de Lanzamiento, y he traído dinero...}{}{5}{qu1153 2, $$1000, sk3 18}{184}{}
+{110}{He practicado mi habilidad de Lanzamiento...}{}{5}{qu1153 2, sk3 -17}{182}{}
+{111}{Yo Lanzar muchos cosas y traer dinero tamién...}{}{-4}{qu1153 2, $$1000, sk3 18}{184}{}
+{112}{Yo Lanzar muchos cosas...}{}{-4}{qu1153 2, sk3 -17}{182}{}
+{113}{He practicado mi habilidad de Lanzamiento...}{}{5}{lf14 1, sk3 18}{197}{}
+{114}{¿Qué hacer tú aquín?}{}{-4}{lf2 0}{53}{}
+{115}{Yo intentar traer estrella para tú.}{}{-4}{qu1097 1, ni 2019}{123}{qu1097 2}
+{116}{¿Tú entrenar mí en Maestría, como tú?}{}{-4}{tr3 1, qu1097 0}{127}{}
+{117}{¿Tú venir conmigo?}{}{-4}{re -80}{139}{re +3}
+{118}{Yo no tener estrella todavía...}{}{-4}{qu1097 2, ni 2019}{123}{}
+{119}{¡Yo tener estrella!  ¡Yo tener estrella!}{}{-4}{qa1097 1, in 2019}{142}{}
+{120}{Graszcias tú enseñar yo tirar cosas bien.}{}{-4}{tr3 3, re -80}{189}{re +2}
+{121}{Eh... ¿Yo ser fuerte ahora?}{}{-4}{lf14 1, sk3 18}{197}{}
+{122}{E:}{}{1}{}{0}{}
+{123}{Te agradecería que volvieses rápidamente con ella.  La expectación que siento por dominarla es casi insoportable.}{Te agradecería que volvieses rápidamente con ella.  La expectación que siento por dominarla es casi insoportable.}{}{}{}{}
+{124}{Volveré pronto.}{}{5}{}{0}{}
+{125}{¡Yo volver rápidor!}{}{-4}{}{0}{}
+{126}{E:}{}{1}{}{0}{}
+{127}{Yo, por supuesto, soy plenamente capaz de entrenarte.  Sin embargo, antes me gustaría que hicieras algo por mí.}{Yo, por supuesto, soy plenamente capaz de entrenarte.  Sin embargo, antes me gustaría que hicieras algo por mí.}{}{}{}{}
+{128}{Lo que tú desees, Clarissa.}{}{5}{}{69}{re +2}
+{129}{¿Y de qué se trataría?}{}{5}{}{69}{}
+{130}{¡Ah, ésa no me la esperaba...! ¿Qué quieres, mujer?}{}{5}{}{135}{re -7}
+{131}{¡Yo hacer cuarquier cosa!}{}{-4}{}{69}{re +2}
+{132}{¿Qué tú que yo hacer?}{}{-4}{}{69}{}
+{133}{E:}{}{1}{}{0}{}
+{134}{Si deseas morir, que así sea...  Estúpido.}{Si deseas morir, que así sea...  Estúpida.}{}{}{}{}
+{135}{Te hace falta un cambio de actitud. ¡Más vale que te muerdas la lengua, o pagarás las consecuencias!}{Te hace falta un cambio de actitud. ¡Más vale que te muerdas la lengua, o pagarás las consecuencias!}{}{}{}{}
+{136}{Mis disculpas.  Me he pasado de la raya.  Perdóname, por favor.}{}{5}{}{101}{re +3}
+{137}{¡Vas a pagar las cosencuencias!}{}{-4}{}{}{co, fl 134}
+{138}{E:}{}{-4}{}{0}{re -5}
+{139}{Tu oferta es muy tentadora, @pcname@.  Sin embargo, yo tengo un contrato de larga duración, y mi honor me impide marchar hasta que haya finalizado.}{Tu oferta es muy tentadora, @pcname@.  Sin embargo, yo tengo un contrato de larga duración, y mi honor me impide marchar hasta que haya finalizado.}{}{}{}{lf13 1}
+{140}{K:}{}{1}{}{101}{}
+{141}{E:}{}{1}{}{0}{}
+{142}{¡Oh!  ¡Pensaba que no ibas a volver nunca con ella!  ¡Rápido... déjame verla!}{¡Oh!  ¡Pensaba que no ibas a volver nunca con ella!  ¡Rápido... déjame verla!}{}{}{}{}
+{143}{¡Aquí la tienes!  ¿Me entrenarás ahora, como prometiste, por favor?}{}{5}{sk3 18, tr3 2, tr3 -2}{154}{qu1097 4, in 2019}
+{144}{¡Aquí la tienes!  ¿Me entrenarás ahora, como prometiste, por favor?}{}{5}{sk3 -17, tr3 2, tr3 -2}{192}{qu1097 4, in 2019}
+{145}{¡Aquí la tienes!  ¿Me entrenarás ahora, como prometiste, por favor?}{}{5}{tr3 1, tr3 -1}{162}{qu1097 4, in 2019}
+{146}{En realidad, sólo he regresado para matarte con ella...}{}{5}{tr3 1}{}{co, fl 134}
+{147}{Un momento.  Primero me gustaría recibir mi entrenamiento.}{}{5}{sk3 18, tr3 2, tr3 02, ps 12}{177}{re -5}
+{148}{¡Toma! ¿Tú entrenar mí ahora?}{}{-4}{sk3 18, tr3 2, tr3 -2}{154}{qu1097 4, in 2019}
+{149}{¡Toma! ¿Tú entrenar mí ahora?}{}{-4}{sk3 -17, tr3 2, tr3 -2}{192}{qu1097 4, in 2019}
+{150}{¡Toma! ¿Tú entrenar mí ahora?}{}{-4}{tr3 1, tr3 -1}{162}{qu1097 4, in 2019}
+{151}{No...  Yo solo regresar para matar tú con ella...}{}{-4}{tr3 1}{}{co, fl 134}
+{152}{Esperar.  ¡Yo querer entrenamento antes!}{}{-4}{sk3 18, tr3 2, tr3 02, ps 12}{177}{re -5}
+{153}{E:}{}{1}{}{0}{}
+{154}{¡Qué obra de arte tan extraordinaria!  ¡Con esto voy a ser diez veces mejor guerrera que antes! Sí, sí, te has ganado con creces tu entrenamiento.  ¡Gracias!}{¡Qué obra de arte tan extraordinaria!  ¡Con esto voy a ser diez veces mejor guerrera que antes! Sí, sí, te has ganado con creces tu entrenamiento.  ¡Gracias!}{}{}{}{tr3 3, rq2165, rp1015}
+{155}{Te lo agradezco, Clarissa.}{}{5}{}{0}{}
+{156}{Gracias.  Que la Estrella sea todo lo que tú esperas de ella.}{}{5}{}{0}{}
+{157}{Gracias, estúpida... ¡ahora prepárate para encontrar la horma de tu zapato!}{}{5}{}{}{co, fl 134}
+{158}{Garcia, Clarissa.}{}{-4}{}{0}{}
+{159}{Garcias.  Yo esperar Estrella ser buena que tú querer.}{}{-4}{}{0}{}
+{160}{Gacias, señora etúpida.  ¡Ahora ser tiempo yo matar tú!}{}{-4}{}{}{co, fl 134}
+{161}{E:}{}{1}{}{0}{}
+{162}{¡Qué obra de arte tan extraordinaria!  ¡Con esto voy a ser diez veces mejor guerrera que antes! Sí, sí, te has ganado con creces tu entrenamiento.  [Ella se toma su tiempo revisando tu pose de lanzamiento, haciéndote las correcciones necesarias e indicándote cómo mejorar tu puntería.]  Formalmente te concedo el título de Maestría.  ¡Gracias, @pcname@!}{¡Qué obra de arte tan extraordinaria!  ¡Con esto voy a ser diez veces mejor guerrera que antes! Sí, sí, te has ganado con creces tu entrenamiento.  [Ella se toma su tiempo revisando tu pose de lanzamiento, haciéndote las correcciones necesarias e indicándote cómo mejorar tu puntería.]  Formalmente te concedo el título de Maestría.  ¡Gracias, @pcname@!}{}{}{}{TR3 2}
+{163}{Gracias, Clar... ¡Eh!  ¡Sólo soy Hábil, tú has dicho Maestría!}{}{5}{}{165}{}
+{164}{Garcias, Clar...  ¡Eh!  ¡Yo Jábil!  ¡Tú decir Mastría!}{}{-4}{}{165}{}
+{165}{Antes de que pueda continuar con mis enseñanzas, debes practicar tus nuevas habilidades un tiempo, @pcname@.}{Antes de que pueda continuar con mis enseñanzas, debes practicar tus nuevas habilidades un tiempo, @pcname@.}{}{}{}{}
+{166}{Eso no es lo que habíamos convenido.}{}{5}{}{172}{}
+{167}{¡Eh!  ¡No puedes hacer eso!  ¿Qué hay de tu "honor"?}{}{5}{}{172}{}
+{168}{¡Tal vez debería practicar contigo!}{}{5}{}{}{co, fl 134}
+{169}{¡So no ser que tú decir antes!}{}{-4}{}{172}{}
+{170}{¡Eh!  ¡Tú no poder hacer so!  ¿Tú no tener honor?}{}{-4}{}{172}{}
+{171}{¡Yo pensar que practicar en tú!}{}{-4}{}{}{co, fl 134}
+{172}{¿Te atreves a cuestionarme a mí?  ¿A la Maestra?  Ahora, además de tener que practicar tus habilidades un tiempo, no te entrenaré hasta el nivel de Maestría a menos que me proporciones 1.000 monedas. ¡Sigue molestándome, y serán aún más!}{¿Te atreves a cuestionarme a mí?  ¿A la Maestra?  Ahora, además de tener que practicar tus habilidades un tiempo, no te entrenaré hasta el nivel de Maestría a menos que me proporciones 1.000 monedas. ¡Sigue molestándome, y serán aún más!}{}{}{}{lf3 1}
+{173}{¡Pero...! Pero... Um... Practicaré mis habilidades y volveré con el dinero.}{}{5}{}{0}{qu1153 2}
+{174}{¡Molestarte!  ¡Yo te enseñaré qué es molestia!}{}{5}{}{}{co, fl 134}
+{175}{Eh...  Pero...  Yo...  Dacuerdo.  Yo ir hacer mejor, y traer dinero.}{}{-4}{}{0}{qu1153 2}
+{176}{¡Molestarte!  ¡Yo te enseñaré qué es molestia!}{}{-4}{}{}{co, fl 134}
+{177}{Bueno, esto es un poco heterodoxo, pero comencemos.  [Ella se toma su tiempo revisando tu pose de lanzamiento, haciéndote las correcciones necesarias e indicándote cómo mejorar tu puntería.] Has finalizado tu entrenamiento y has alcanzado la Maestría en el campo de las armas de Lanzamiento...  Ahora, dame el arma.}{Bueno, esto es un poco heterodoxo, pero comencemos.  [Ella se toma su tiempo revisando tu pose de lanzamiento, haciéndote las correcciones necesarias e indicándote cómo mejorar tu puntería.]  Has finalizado tu entrenamiento y has alcanzado la Maestría en el campo de las armas de Lanzamiento...  Ahora, dame el arma.}{}{}{}{tr3 3, rq2165, rp1015}
+{178}{Gracias por honrar nuestro acuerdo.  Aquí está la Estrella.}{}{5}{}{0}{qu1097 4, in 2019}
+{179}{Sí.  ¡Pero un Maestro con la Estrella de Azram puede ser heterodoxo!}{}{5}{}{}{qu1097 5, re -50, co, fl 134}
+{180}{Gracia. Tomar tú.}{}{-4}{}{0}{qu1097 4, in 2019}
+{181}{Ahora yo Maestro con Estrella...  ¡Tiempo que tú morir!}{}{-4}{}{}{qu1097 5, re -50, co, fl 134}
+{182}{Vas a tener que practicar más si esperas dominar la habilidad de Lanzamiento, @pcname@.  ¡Y no me molestes más hasta que estés preparado para alcanzar la Maestría!}{Vas a tener que practicar más si esperas dominar la habilidad de Lanzamiento, @pcname@.  ¡Y no me molestes más hasta que estés preparada para alcanzar la Maestría!}{}{}{}{}
+{183}{E:}{}{1}{}{0}{}
+{184}{Sí.  Veo que tu habilidad ha mejorado sustancialmente.  Muy bien.  [Ella coge tu dinero y se toma un tiempo para revisar tu pose de lanzamiento, haciendo las correcciones necesarias e indicándote cómo mejorar tu puntería.]  Tu entrenamiento se ha completado.  Has alcanzado la Maestría en el campo de armas de Lanzamiento.  De hecho, tu talento en estos momentos es probablemente igual al mío. Te felicito, @pcname@.}{Sí.  Veo que tu habilidad ha mejorado sustancialmente.  Muy bien.  [Ella coge tu dinero y se toma un tiempo para revisar tu pose de lanzamiento, haciendo las correcciones necesarias e indicándote cómo mejorar tu puntería.]  Tu entrenamiento se ha completado.  Has alcanzado la Maestría en el campo de armas de Lanzamiento.  De hecho, tu talento en estos momentos es probablemente igual al mío. Te felicito, @pcname@.}{}{}{}{tr3 3, rq2165, $$-1000, qu1153 4, rp1015}
+{185}{Tu insistencia en que practicase ha sido de inmensa ayuda. Gracias.}{}{5}{}{0}{}
+{186}{De hecho, apostaría a que mi habilidad es mucho mayor que la tuya, puta ladrona.}{}{5}{}{}{co, fl 134}
+{187}{Yo contento yo practicar.  Yo mucho ahora mejor.  Garcias.}{}{-4}{}{0}{}
+{188}{Yo apostar ser mejor tú...  ¡Ladrona!}{}{-4}{}{}{co, fl 134}
+{189}{De nada.}{Tu entrenamiento se ha completado. Ahora tienes la Maestría en el campo de armas arrojadizas.  De hecho, tu talento en estos momentos es probablemente igual al mío.  ¡Felicidades!}{}{}{}{}
+{190}{K:}{}{5}{}{101}{}
+{191}{E:}{}{5}{}{0}{}
+{192}{¡Qué obra de arte tan extraordinaria!  ¡Con esto voy a ser diez veces mejor guerrera que antes! Sí, sí, te has ganado con creces tu entrenamiento...  Sin embargo, no tienes todavía la habilidad necesaria para que yo pueda enseñarte. Debes practicar tus nuevas habilidades un tiempo antes de que pueda completar tu entrenamiento.}{¡Qué obra de arte tan extraordinaria!  ¡Con esto voy a ser diez veces mejor guerrera que antes! Sí, sí, te has ganado con creces tu entrenamiento...  Sin embargo, no tienes todavía la habilidad necesaria para que yo pueda enseñarte. Debes practicar tus nuevas habilidades un tiempo antes de que pueda completar tu entrenamiento.}{}{}{}{}
+{193}{Eso no es lo que habíamos convenido.}{}{5}{}{172}{}
+{194}{Volveré pronto.}{}{5}{}{0}{lf14 1}
+{195}{¡So no que tú decir antes!}{}{-4}{}{172}{}
+{196}{¡Yo volver rápido!}{}{-4}{}{0}{lf14 1}
+{197}{Sí.  Veo que tu habilidad ha mejorado sustancialmente.  Muy bien.  [Ella coge tu dinero y se toma un tiempo para revisar tu pose de lanzamiento, haciendo las correcciones necesarias e indicándote cómo mejorar tu puntería.]  Tu entrenamiento se ha completado.  Has alcanzado la Maestría en el campo de armas de Lanzamiento.  De hecho, tu talento en estos momentos es probablemente igual al mío. Te felicito, @pcname@.}{Sí.  Veo que tu habilidad ha mejorado sustancialmente.  Muy bien.  [Ella coge tu dinero y se toma un tiempo para revisar tu pose de lanzamiento, haciendo las correcciones necesarias e indicándote cómo mejorar tu puntería.]  Tu entrenamiento se ha completado.  Has alcanzado la Maestría en el campo de armas de Lanzamiento.  De hecho, tu talento en estos momentos es probablemente igual al mío. Te felicito, @pcname@.}{}{}{}{tr3 3, rq2165, rp1015}
+{198}{Tu insistencia en que practicase ha sido de inmensa ayuda. Gracias.}{}{5}{}{0}{}
+{199}{Yo contento yo practicar.  Yo mucho ahora mejor.  Graszcias.}{}{-4}{}{0}{}
+{200}{E:}{}{1}{}{0}{}
+

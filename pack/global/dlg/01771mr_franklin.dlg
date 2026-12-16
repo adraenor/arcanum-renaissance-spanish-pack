@@ -1,0 +1,49 @@
+{1}{}{Hola...}{}{}{}{}
+{2}{¿El Sr. Franklin?}{}{5}{lf1 0}{19}{}
+{3}{¿Siñor Franklin?}{}{-4}{lf1 0}{19}{}
+{4}{¿El Sr. Franklin?}{}{5}{lf2 1, lf3 0}{41}{}
+{5}{¿Siñor Franklin?}{}{-4}{lf2 1, lf3 0}{41}{}
+{6}{¿El Sr. Franklin?}{}{5}{lf3 1}{45}{}
+{7}{¿Siñor Franklin?}{}{-4}{lf3 1}{45}{}
+{8}{E:}{}{1}{}{0}{}
+{9}{¿El Sr. Franklin?}{}{5}{QU1129 3}{49}{}
+{10}{¿Siñor Franklin?}{}{-4}{QU1129 3}{49}{}
+{19}{}{¡Ooooo!  ¿Eres la chica de Lil?  [humedeciéndose los labios con la lengua] }{}{}{}{}
+{20}{Uh... Sí.}{}{5}{QU1129 2}{25}{}
+{21}{Sí, lo soy.}{}{5}{QU1129 2}{25}{}
+{22}{Sip... Yo suya.}{}{-4}{QU1129 2}{25}{}
+{23}{}{}{}{}{}{}
+{24}{}{¡Nooo!  ¡Socorro!  ¡Auxilio!}{}{}{}{}
+{25}{}{¡Caramba!  ¡Menudo hallazgo!  ¡Menudo hallazgo!  Esta vez Lil ha hecho un maravilloso trabajo.  ¡Nos lo vamos a pasar muy bien juntos! [frotándose sus grandes y encallecidas palmas]}{}{}{}{re 75, lf1 1}
+{26}{Uh...  Sí.  ¿Comenzamos?}{}{5}{}{33}{}
+{27}{Seguro que sí...}{}{5}{}{33}{}
+{28}{Uh...  un momentito nada más...}{}{5}{}{36}{}
+{29}{Uh...  Sí.  Vamos...  Nosotros comenzar.}{}{-4}{}{33}{}
+{30}{Sí nosotros pasar...}{}{-4}{}{33}{}
+{31}{Uh...  un momento na más...}{}{-4}{}{36}{}
+{32}{}{}{}{}{}{}
+{33}{}{Ahh...  ¡Estoy tan ansioso!  ...Sí.  Comencemos.  Por favor...  Quítate la ropa, cariño.}{}{}{}{}
+{34}{Sí, Sr. Franklin.  [Empiezas a quitarte la ropa para él]}{}{1}{}{-5}{QU1129 3}
+{35}{Uh... Valen Siñor Franklin.  [Empiezas a quitarte la ropa para él]}{}{1}{}{-5}{QU1129 3}
+{36}{}{¿Qué pasa?}{}{}{}{re 75}
+{37}{Uh...  no importa. ¿Comenzamos?}{}{5}{}{33}{}
+{38}{Uh...  No puedo hacerlo, lo siento...}{}{5}{}{0}{lf2 1}
+{39}{Uh...  um...  Vamos...  Nosotros comenzar.}{}{-4}{}{33}{}
+{40}{Uh...  Yo no hacer esto.  Yo sentir.}{}{-4}{}{0}{lf2 1}
+{41}{}{Así que has vuelto, ¿eh?  ¿Estás preparada esta vez?}{}{}{}{}
+{42}{Sí. Empecemos.}{}{5}{}{33}{}
+{43}{Sí.  Vamos...  Nosotros comenzar.}{}{-4}{}{33}{}
+{44}{F:}{}{1}{}{0}{lf3 1}
+{45}{}{Sal de mi vista, puta.  ¡No necesito ninguna tontería de las tuyas!  ¡Informaré a Lil de tu comportamiento, puedes estar segura!}{}{}{}{}
+{46}{¡A mí no me hables así, pervertido!  ¡Ya te cogeré!}{}{5}{}{}{co, fl 24}
+{47}{¡Tú no ser malo con yo!  ¡Yo pillar tú!}{}{-4}{}{}{co, fl 24}
+{48}{E:}{}{1}{}{0}{}
+{49}{}{[Susurrando con satisfacción]  Ya basta, pequeña.  ¡Tres veces es suficiente para cualquier hombre!  Casi has despertado un animal en mí.  Vuélvete con Lil.  Has hecho un excelente trabajo. Adiós.}{}{}{}{}
+{50}{Uh, sí, señor.  Adiós.}{}{5}{}{0}{}
+{51}{Uh...  Sí.  A-diós.}{}{-4}{}{0}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{¡Ugh!  ¡Cerdo!  Sí que me voy...  ¡Para bañarme!}{}{5}{}{55}{}
+{54}{¡Ugh!  ¡Tú ser cerdo!  Yo marchar...  ¡Para tomar baño!}{}{-4}{}{55}{}
+{55}{}{[agitando su mano a modo de rechazo]  No...  Ya basta de tus berrinches y jugueteos.  Estoy cansado.  Adiós.}{}{}{}{}
+{56}{¡Arrgh!  [Sales de la habitación hecha un basilisco]}{}{1}{}{0}{}
+

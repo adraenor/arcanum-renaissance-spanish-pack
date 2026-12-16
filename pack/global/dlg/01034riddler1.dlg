@@ -1,0 +1,35 @@
+{1}{Hola, jovenzuelo, ¿os gustaría jugar a un juego?}{Hola, jovenzuela, ¿os gustaría jugar a un juego?}{}{}{}{}
+{2}{Claro.}{}{5}{}{22}{}
+{3}{¿A qué clase de juego, mediano?}{}{5}{}{7}{}
+{4}{E:}{}{5}{}{0}{}
+{7}{Oh, a un juego antiguo, bien seguro.  Y divertido, si tenéis lo que hay que tener.  ¿Creéis que podéis o no?}{Oh, a un juego antiguo, bien seguro.  Y divertido, si tenéis lo que hay que tener.  ¿Creéis que podéis o no?}{}{}{}{}
+{8}{Te acepto el reto.}{}{5}{}{22}{}
+{9}{¿Cuáles son las reglas?}{}{5}{}{11}{}
+{11}{¿Las reglas?  ¿Reglas?  Bueno, si que tienes que saber... Yo os haré una pregunta, si conocéis la respuesta, el juego continúa.  Si no, el juego se acaba. ¿De acuerdo?}{¿Las reglas?  ¿Reglas?  Bueno, si que tienes que saber... Yo os haré una pregunta, si conocéis la respuesta, el juego continúa.  Si no, el juego se acaba. ¿De acuerdo?}{}{}{}{}
+{12}{¿Qué queréis decir con 'el juego continúa'?}{}{5}{}{16}{}
+{13}{Me parece bien. Comencemos.}{}{5}{}{22}{}
+{14}{E:}{}{5}{}{0}{}
+{16}{Hmmm.  No queréis riesgos, ¿eh?  Bueno, digamos simplemente que si sois un chico listo, conseguiréis poner a prueba a aquellos cerebros... No os digo más por respeto a las viejas costumbres...}{Hmmm.  No queréis riesgos, ¿eh?  Bueno, digamos simplemente que si sois un chica lista, conseguiréis poner a prueba a aquellos cerebros... No os digo más por respeto a las viejas costumbres...}{}{}{}{}
+{17}{Muy bien.  Acepto.}{}{5}{}{22}{}
+{18}{Olvidadlo, no quiero tener nada que ver con las costumbres de los medianos.}{}{5}{}{0}{}
+{22}{¡Ja! ¡Bien! Entonces, comencemos ya mismo.  Haré una pregunta y habrá una respuesta.  El hombre sabio verá lo que el tonto no vio. }{¡Ja! ¡Bien! Entonces, comencemos ya mismo.   Haré una pregunta y habrá una respuesta.  El hombre sabio verá lo que el tonto no vio. }{}{}{}{qu 1009 1}
+{23}{Preguntad.}{}{5}{}{26}{}
+{24}{E:}{}{5}{}{0}{}
+{26}{Una cara pintada, manos sin huesos.  Mi hermano mayor fue hecho de piedras.  ¿Qué soy?}{Una cara pintada, manos sin huesos.  Mi hermano mayor fue hecho de piedras.  ¿Qué soy?}{}{}{}{}
+{27}{Un mural.}{}{5}{}{}{qu 1009 6, fl 33}
+{28}{Un reloj.}{}{5}{}{35}{qu 1009 2}
+{29}{Un espantapájaros.}{}{5}{}{}{qu 1009 6, fl 33}
+{30}{Un cebo de pesca.}{}{5}{}{}{qu 1009 6, fl 33}
+{31}{E:}{}{5}{}{0}{}
+{33}{Mal, amigo mío. ¡Aunque no importa!  ¡No pasa nada!  Sigue tu camino y no serás mas pobre. ¡Buenos días!}{Mal, amiga mía. ¡Aunque no importa!  ¡No pasa nada!  Sigue tu camino y no serás mas pobre. ¡Buenos días!}{}{}{}{}
+{35}{¡Correcto! Todos los relojes tienen manos sin huesos, y sabemos que los relojes de sol estaban hechos de piedra.  Parecéis inteligente. ¿Queréis continuar?}{¡Correcto! Todos los relojes tienen manos sin huesos, y sabemos que los relojes de sol estaban hechos de piedra.  Parecéis inteligente. ¿Queréis continuar?}{}{}{}{}
+{36}{Claro.}{}{5}{}{39}{}
+{37}{No veo claro todo este asunto. Buenos días.}{}{5}{}{0}{}
+{39}{¡Muy bien!  Si seguís hacia el oeste, justo después de pasar el campamento de los ladrones, encontraréis una arboleda que algunos llaman la Arboleda Marchita. Allí aguarda otro de los nuestros. Que tengáis buena suerte...}{¡Muy bien!  Si seguís hacia el oeste, justo después de pasar el campamento de los ladrones, encontraréis una arboleda que algunos llaman la Arboleda Marchita. Allí aguarda otro de los nuestros. Que tengáis buena suerte...}{}{}{}{}
+{40}{Gracias.  Me pondré en camino.}{}{5}{}{0}{}
+{42}{No tengo nada más que deciros... Id al oeste, a la Arboleda Marchita.}{No tengo nada más que deciros... Id al oeste, a la Arboleda Marchita.}{}{}{}{}
+{43}{Para alguien que es tan inteligente como vos, estáis actuando como un completo idiota. Atravesad la Arboleda Marchita, hacia el terreno pedregoso.}{Para alguien que es tan inteligente como vos, estáis actuando como una solemne idiota. Atravesad la Arboleda Marchita, hacia el terreno pedregoso.}{}{}{}{}
+{44}{Bien hecho. Siempre os recordaremos.}{Bien hecho. Siempre os recordaremos.}{}{}{}{}
+{45}{Lo siento, jovenzuelo. Ya habéis hecho vuestra jugada...}{Lo siento, jovenzuela. Ya habéis hecho vuestra jugada...}{}{}{}{}
+{46}{¿Crees que puedes salirte con la tuya en tus crímenes?  ¡Muere!}{¿Crees que puedes salirte con la tuya en tus crímenes?  ¡Muere!}{}{}{}{}
+

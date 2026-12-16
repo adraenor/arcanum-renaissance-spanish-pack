@@ -1,0 +1,760 @@
+// This section is for RUMORS in the game.
+// THESE ONLY GET USED BY THE RUMOR OPCODE
+// start at 20000
+// rumors start at rumor number * 20
+// the first message is the logbook message
+// all others are filled in based on NPC's social class
+
+{20020}{Haber ladrones en afueras norte de Nariz Negra.}
+
+{20060}{Tugal ser tipo-mago.}
+
+
+
+//20400 - 20780 Shrouded Hills rumors (1020-1039)
+
+{20400}{Gente decir Ristrece el Importante saber de cosas ex-sóticas.}
+
+{20420}{Gente decir Alguacil Owens saber muchas cosas de Cocinas Cubiertas.}
+
+{20440}{Gente decir puente para salir de Cocinas Conpuertas tener guardas ladrones.}
+
+{20460}{Gente decir mina de Bessy Tun-tun en Cocinas Conpuertas tener señora fantasma.}
+
+{20480}{Parecer que Lloyd Gurloz el herrero de Cocinas Desiertas ser muy bueno.}
+
+{20500}{Doc Roberts matar tipo que hacer magias porque ser ese tipo ser muy malo.}
+
+{20520}{Jongle Donde el mago rarito estar más rarito porque Alguacil Owens tener vieja máquina de vapores.}
+
+{20540}{Gente decir a yo que haber gente rara en Cocinas Desiertas preguntando por profecías Panaderii y cosas.}
+
+{20560}{Gente decir Doc Roberts ser tipo que poner orden en Cocinas Cubiertas.}
+
+{20580}{Ayuntamiento en Cortinas Cubiertas ser antes Templo de Panaderii.}
+
+{20600}{Todos en Columnas Cubiertas tener dineros en banco nuevo. ¡Estar hecho de ladrillos!}
+
+{20620}{Gente decir Jacob Bens ser tipo escamoso que estar siempre en posada de Cocinas Cubiertas.}
+
+{20640}{¡Fantasma de Bessy Tun-tun estar en su mina! Ella hacer rocas en mina apestar y su hijo Percival estar triste por eso.}
+
+{20660}{Gente decir Gaylin la hierbalista tener muchos papás y mamás elfos de familia.}
+
+
+
+//20800 - 21380 Tarant rumors (1040-1069)
+//(1040-1049 are through story state 6)
+//(1040-1059 are through story state 13)
+//(1040-1069 are through the last story state)
+
+{20800}{Cedric Apolbys odiar Señor Bates y querer destruir a él.}
+
+{20820}{Gentes decir muchos cuadros de pintura ser robados en Tarrant hace poco.}
+
+{20840}{Gentes tener miedo de Pechuler e Higos que ser vendedores de joyas porque pasar cosas raras allí en Camino del Candado de Devon.}
+
+{20860}{Gentes decir Madame Tossabes ser gitana que poder ver futuros.}
+
+{20880}{Gente decir que gentes ricas de Tartant querer cosas antiguas de elfos.}
+
+{20900}{Gente decir ir a Salsa de Archivos de Tarant si querer encontrar personas en Arcanum.}
+
+{20920}{Estación VerMelón ser sitio de tren en Tarrant.}
+
+{20940}{¿Charles Dunston de Planta de Aguas y Eléctricas cerrar partes de cloacas?}
+
+{20960}{Haber gente que decir si yo querer pasar bien ir donde Madam Lil en lado sur de Tarant. ¡Yo siempre querer pasar bien!}
+
+{20980}{Algunas gentes decir tipos muy ricos en Tarrant estar en Club de Cabalieros Wellington.}
+
+{21000}{¡Yo oír que Ed Willosbebe volver a ciudad! Él estar antes en Cala Don, yo creer.}
+
+{21020}{¡Universidad de Tarant tener profesores más listos de todo Arcanum!}
+
+{21040}{Gentes decir que Cala Don querer unir a Reino Unificado.}
+
+{21060}{¡Un montón de orcos y su jefe Don Thrago secuestrar fábrica en Callejón Diez Manos 15 en Tartant!}
+
+{21080}{¡Gente decir Ladrón de Casas de Tartant pasar por todas las trampas!}
+
+
+
+//21400 - 21780 Ashbury rumors (1070-1089)
+
+{21400}{¡Algunas gentes decir haber zombis en cementerio de Ashburri!  Nadie saber por qué pasar.}
+
+{21420}{Algunas gentes decir Ashbuhry querer construir estatua de señor famoso valiente.}
+
+{21440}{¡Haber barco naufregado cerca de costa de Ashburri, arriba!}
+
+{21460}{¡Más arriba de Ashbirria parece que haber castillo encantado!}
+
+{21480}{Gente decir haber cosa extraña en co-ordenadoras 17W, 528S}
+
+{21500}{Alguna gente decir que William Thorpon ser tipo muy raro.}
+
+{21520}{Yo oír que Theo Brightstart Lanzar cosas muy bien.}
+
+{21540}{Haber ruinas viejas al noroeste de Ashburri después de Montañas Grises, ¡y en ruinas haber altar de oro puro!}
+
+{21560}{Algunas gentes decir Kendrick Wales estar escribiendo libro pero no querer decir de qué ir.}
+
+{21580}{¡Yo oír Edwards Teech ser mejor marino de Ashbirria!}
+
+{21600}{Gentes decir mago creído estar delante de cementorio de Assburri.}
+
+
+
+//21800 - 22180 Stillwater rumors (1090-1109)
+
+{21800}{Gentes en Aguas Trancas gustar ahora tipo maloliente que llamar Marley. Antes él no gustar a nadie.}
+
+{21820}{Yo oír herrero Richard Leeks hacer mejores espadas de Aguas Anguilas.}
+
+{21840}{Gentes decir ir donde señora Brigitte para hablar de Culto Gentesana de Aguas Trancas.}
+
+{21860}{Algunas gentes decir haber viejo mago Cyrius que vivir justo norte de Aguas Trancas. Hacer tiempo que nadie ver a él.}
+
+{21880}{Yo oír viejo ogro Drog Diente Magro vivir en colina noroeste de Aguas Anguilas.}
+
+{21900}{Gentes decir haber gran monstruo que llamar Gigante de Aguas Anguilas cerca de Aguas Anguilas.} 
+
+{21920}{Yo oír que nadie saber más de Gigante de Aguas Anguilas que Stanley Hippytonto, ser tipo que vivir justo noroeste de Aguas Anguilas.}
+
+{21940}{Gentes decir elfo raro Mirth vivir en Aguas Trancas.}
+
+{21960}{¡Alma Sirvienta ser buen sitio para oír cosas!}
+
+{21980}{Gente decir que Adkin Chambers estar herido porque tener pasado tragédico.}
+
+
+
+//22200 - 22580 Dernholm rumors (1110-1129)
+
+{22200}{Pozos de Dernholm ser donde encerrar bandidos más peores de todo Arcanum.}
+
+{22220}{Algunas gentes decir que haber algo raro cuando Pralinetor hacerse rey de Cumbria.}
+
+{22240}{Gentes decir Lianta Del Par entrenar con su padre hasta ser gran guerrera.}
+
+{22260}{Jayna Estilos de Duhrnhome estudiar para sanar gente.}
+
+{22280}{Gladys llorar por alguna cosa.}
+
+{22300}{Yo oír Sir Garrulo Tochofuerte ser tipo idiota y no gustar a sus hombres tampoco.}
+
+{22320}{¡Haber antiguo laberinto justo noroeste de Dernholm!}
+
+{22340}{Algunas personas decir haber gnomo extraño en bar de posada Duhrnhome.}
+
+
+
+//22600 - 22880 Tarant Thieves Underground rumors (1130-1144)
+
+{22600}{Ladrones del Clan Destinos querer yo traer tesoros que estar hundidos en costa cerca de Camino Bajo del Bicho.}
+
+
+{22620}{Ladrones del Clan Destinos querer yo traer espejo encantado de casa de Señora Pettibone en Calle Lungsten.}
+
+
+{22640}{Ladrones del Clan Destinos querer yo traer botella de Agua de Nafa de casa de Señora Halster en Candado de Devon.}
+
+
+{22660}{Ladrones del Clan Destinos querer yo traer Esencia de Fuego Fatídico de Piernall.}
+
+
+{22680}{Ladrones del Clan Destinos querer yo traer vial de veneno de Wyvern del Olivo de Suciedad Zoológica.}
+
+
+{22700}{Ladrones del Clan Destinos querer yo traer planos para Pistola de Muchos Cañones de Fábrica Bates.}
+
+
+{22720}{Ladrones del Clan Destinos querer yo traer rabíes enanos que ellos decir estar en barco en Tartant.}
+
+
+{22740}{Ladrones del Clan Destinos querer yo traer medallón de suerte que tener un tipo maloliente de Poone.}
+
+
+{22760}{Ladrones del Clan Destinos querer yo traer espada De Roncar de casa de Señor Appleby.}
+
+
+{22780}{Ladrones del Clan Destinos querer yo traer caja de músicas que llevar Madam Lil.}
+
+
+{22800}{Ladrones del Clan Destinos querer yo traer Olla de Hebe de templo Panaderii.}
+
+
+{22820}{Ladrones del Clan Destinos querer yo traer Anillo de Viruelidad que tener Señor Franklin.}
+
+
+{22840}{Ladrones del Clan Destinos querer yo traer porción de poder oscuro de casa del Señor Fisgueras en Cruce Polton 40.}
+
+
+{22860}{Ladrones del Clan Destinos querer yo traer joyas de Casi que estar en habitación de atrás de Madam Lil.}
+
+
+{22880}{Ladrones del Clan Destinos querer yo traer máquina exprimental que llamar Edema de Garza Real. Estar muy guardada por gente en sitio de Fábrica Bates.}
+
+
+
+//22900 - 23080 Caladon Thieves Underground rumors (1145-1154)
+
+{22900}{Ladrones del Clan Destinos querer yo quitar collar con poder mágico a pareja que estar en Posada de Seta.}
+
+
+{22920}{Ladrones del Clan Destinos querer yo traer reloj del bolsillo de Ryan Sandez.}
+
+
+{22940}{Ladrones del Clan Destinos querer yo traer cofre de oro de barco sufragado al sur de Cala Don antes que guardias llegar a por él.}
+
+
+{22960}{Ladrones del Clan Destinos querer yo traer Arma Dura Cruzada de Cala Don de sitio escondido debajo de casa de guardias.}
+
+
+{22980}{Ladrones del Clan Destinos querer yo traer chivos criminales de Ryan Marsella.}
+
+
+{23000}{Ladrones del Clan Destinos querer yo ir a almacén de muelles y traer cartas que van a Tarrant.}
+
+
+{23020}{Ladrones del Clan Destinos querer yo encontrar sótano secreto en casa de Jonathan Sandez y traer Bastión de Restauración que estar escondido allí.}
+
+
+
+//23100 - 23480 Caladon rumors (1155-1174)
+
+{23100}{¡Asesino Whytechurch asustar a todos y guardias querer coger a él!}
+
+{23120}{Rumores decir que Rey hacer a Daniel MasPerson trabajar mucho en defensas mejores.}
+
+{23140}{Parecer que haber muchos ladrones del Clan Destinos en CalaDinDon.}
+
+{23160}{Gentes decir Ryan Sandez malgastar todos dineros de su padre.}
+
+{23180}{Yo oír Adam Massuel ser tipo sospechoso.}
+
+{23200}{Haber rumores que hombre-lobo terrorizar en afueras de Calidon.}
+
+{23220}{Hironicus Maxim de Cala Don ser famoso inventor pero tipos que él no conocer romper su fábrica.}
+
+{23240}{Haber un paso en montañas norte de Caladindon que conectar medias partes sur de conteniente, y además haber altar viejo de roca allí.}
+
+{23260}{¡Primero Templo de Panaderii estar en Cala Don!}
+
+{23280}{Rumores decir Victor Mus ser famoso recolector de libros y él aparecer en nuevo libro que llamar La Maldicción de Zen Ang.}
+
+{23300}{Yo oír Infestor Henderson ser el jefe de gente para encontrar Asesino de Winsurf.}
+
+
+
+
+//23500 - 23680 Blackroot rumors (1175-1184)
+
+{23500}{¡Percebe Agrario en Nariz Negra ser sitio bueno para cerveza! O para enterar de cosas.}
+
+{23520}{¡Gente decir Herkemer Ogrodoble estar muy entrenado en artes de guerra!}
+
+{23540}{Yo oír Señora Camaron estar triste porque hijo estar perdido.}
+
+{23560}{Gentes decir Kietzel Piercing ser mejor arquero de Arcanum.}
+
+{23580}{Algunas gentes decir Clarisa Salmo buscar poderosa arma antigua.}
+
+{23600}{¡Reís Suegra ser mejor sitio para comprar barco!}
+
+{23620}{Gentes decir Killian Drake ser mejor jugador de Reís Suegra. Él jugar dados en Percebe Agrario.}
+
+{23640}{¡Viejo borracho Sidras hablar de cosas que él ver en sitios!}
+
+{23660}{Algunas gentes decir alcalde de Nariz Negra no gustar ser amigos de Cambrica.}
+
+{23680}{Gruñalde hacer venenos en Nariz Negra.}
+
+
+
+
+//23700 - 24800 Roseborough rumors (1185-1194)
+
+{23700}{¡Parecer que haber ladrones escondidos en montañas cerca de RosaBurro!}
+
+{23720}{Yo oír Anillo de Broncaz estar justo noroeste de RosaBurro.}
+
+{23740}{Gentes decir Posada de RosaBarro ser más mejor de todo Arcanum.}
+
+{23760}{¡Algunas gentes decir hijo de Señora Morgan estar en carcel de Cala Don para siempre porque él querer robar en castillo!}
+
+{23780}{Haber tipo grosero en RosaBurro que nadie gustar.}
+
+{23800}{Ese Jason C. Guay pasar mucho tiempo mirando Arillo de Bodgar.}
+
+{23820}{¡Wyvern del Olivo malo al norte de RosaBurro!}
+
+{23840}{Yo oír haber laguna extraña al norte de RosaBarro y estar cerca de costa.}
+
+{23860}{¡Haber sitio extraño de mucho frío noreste de RosaBurro y algunos decir que oler a viejas magias malas! ¡Puag!}
+
+{23880}{Alguien abrir tumbas en cementerio de RosaBurro.}
+
+
+
+//23900 - 24500 Wheel Clan rumors (1195-1225)
+
+{23900}{Yo oír nadie saber más de Draga que Vegard LavaCaliente, ser minero viejo de Clan Ruido.}
+
+{23920}{Gentes decir que Erik Obsidiana de Clan Ruedo ser historiador de enanos.}
+
+{23940}{Gentes decir que Thraen Corazón de Hierro de Clan Rauda buscar a su hermano Erland.}
+
+{23960}{¡Haber algo malvado en minas de Clan Ronda!}
+
+{23980}{Gentes decir a yo Loghaire Piedra Tunante ser Rey de Enanos y nadie ver a él hace muchos tiempos.}
+
+{24000}{¡Nadie en Clan Ruedo ver a Thorbald Dos Piedras en 200 años!}
+
+{24020}{Yo oír altar de Alberich estar Sitios Reales de Clan Ruidos.}
+
+{24040}{Yo oír gentes decir que haber ciénaga extraña justo noroeste de Clan Raudo, después de montañas.}
+
+
+// This section is for notes taken in the game.
+// THESE SHOULD NEVER GET USED BY THE RUMOR OPCODE
+// start at 40000
+
+{40000}{Yo encontrar tipo viejo raro afuera de Cocinas Cubiertas.}
+
+{40020}{Libro "Mucho Miedo Entre Elfos Malos" ser historia de Terwilliger, que ser capturado y escapar de sitio de Elfos Oscuros, Zen Ang. Nota estúpida dentro de libro decir tipo que escribir gustar mucho Alondra (¿Alondra ser comida?).}
+
+{40040}{¡Yo coger libro en tumba de Victor y ser copia chunga! ¡Yo notar enseguida! En realidad llamar "Cómo Nasruedin Derrotar Mil Arroznas y otras Historias" de Oscar Grande. Algo escrito dentro delante decir "Tienda de Regalos de RosaBurro".}
+
+{40060}{En sitio donde estar Nasruedin haber huesos que parecer ser tipo envuelto en túnicas, pero faltar dedo de mano.}
+
+{40080}{¡Yo encontrar palabras en sitio donde enterrar Nasruedin y luego encontrar agujero en suelo porque yo saber lo que querer decir palabras! ¡Yo encontrar en agujero libro de Manos que decir Kan Guay ser Elfo Oscuro malo y él traicionar Manos! ¡Yo encontrar también espada bonita!}
+
+{40100}{Libro en agujero donde enterrar Philip Mus ser otro de "Zen Ang: Pasar Miedo entre Elfos Malos." ¡Tener mapa bonito dentro que decir dónde estar sitio de Elfos Oscuros!}
+
+{40120}{¡Yo encontrar papel que decir Pijamin Bates comprar anillo caro para hijo Gilbert Bates!}
+
+{40140}{Yo encontrar recibo de papel para compras de Peschuger e Higos en despacho de Risottez. Decir que ellos estar en Tartant.}
+
+{40160}{Yo tener nota para Lograr Piedra Tunante de elfa Mi Gorra que decir Clan Migraña Negra tener que ir a Isla De Suaparición. Yo creer nota venir de Ke Tabarra donde vivir elfos.}
+
+{40180}{Papel de Gunter Wilhelm decir qué cosas ser distintas entre copias de Achaqueon vieja y nueva. ¡Gunter decir Nasrudin no descansar en Cala Don sino en Thanatorios!}
+
+{40200}{Yo encontrar carta de amor muas-muas de Terwoollijer a Atolondra. Terwoolijer también decir que buscar elfos oscuros.}
+
+{40220}{¡Yo ver cosas escritas en sangre! Estar dentro de tapa de piedra donde enterrar Nasfrutin. Ser dibujo de círculo roto con X dentro y 2 palabras que yo no saber qué ser.}
+
+{40240}{Piedra grande donde caer dirigible decir: "Y su espíritu renacer en ollas de fuego en cocina cubierta de niebla. Archaeon 5:16"}
+
+{40260}{¡Yo ser sola persona que salir viva de Zafiro! ¡Cosas raras volando disparar dirigible y hacer boom y salir fuego y todo! Gnomo raro casi muerto dar a yo anillo bonito y decir yo encontrar un chico para dar anillo a él. Ser raro, él decir que cosas malas venir, y él escapar, y otras cosas. Luego morir. Ser raro. Y morir.}
+
+{40280}{Gnomo raro muerto ser Preston Radkiff. ¡Yo saber porque yo encontrar algo de él que decir eso!}
+
+{40300}{¡Haber ogro muerto debajo de chatarras de cosas voladoras que disparar a dirigible y hacer chocar! Él tener cosa rara con ojo dentro de estrella, además.}
+
+{40320}{Presson Radkif no ser gnomo, ser enano que llamar Estrena Cortadora de Roca. ¡Él cortar sus barbas antes! Él muuy delgado también. Yo apostar que él comer poco para parecer tipo gnomo.}
+
+{40340}{¡Ese Gilburt Bates hablar mucho! ¡Él hablar y hablar y hablar! ¡Él contar que él hacer primera máquina de vapores pero ser una que él traer de donde enanos! Él decir ser por eso que Clan Ventana Negra no estar ya aquí, pero él querer saber dónde estar. ¡Él decir señores con túnicas decir que él no deber hablar nunca de enanos y máquinas de vapores o si no ellos ser malos con Gili-bert!} 
+
+{40360}{Gili-bert Bates enviar a yo a Ashburri a encontrar capitán de mar Edward Teech. Teech ser amigo de Bates que hacer cosas especiales para él. Ser pirata, yo creer, ¡pero él llevar yo a Isla De Superación! Allí mandar a gente muy mala y eso.} 
+
+{40380}{Algún asesino raro intentar matar a Gilburt, él llevar cosa con ojo dentro de estrella. La cosa del ojo estrellado significar que ser gente de Mano Molusquea, ¡que antes ser asesinos hace 500 años! Ellos desaparecer luego, eso creer. Bates no saber si ser gente de Mano o no ser.}
+
+{40400}{¡Alguien atacar a yo! Él llevar cosa con ojo estrellado, como el ogro que estar debajo de cosa voladora.}
+
+{40420}{¡Algún tipo atacar a yo! ¡Él llevar cosa con ojo estrellado!}
+
+{40440}{Yo encontrar a loco Gudmun Forjamonas escondido en minas de Clan Migraña Negra. Él hablar tonterías y tener miedo que gente venir a coger a él. ¡Él poner trampas por todo! Él esconder para no destierrar a Isla De Superación con resto de Clan.}
+
+{40460}{Yo leer piedra pilar en Clan Pestaña Negra y ahí decir que ellos tener que marchar a Isla Desuperación porque Bates robar máquina a ellos. Yo no entender por qué elfos estar allí...}
+
+{40480}{Ogdin ser perro guardia de Thorvald y decir yo tener que luchar en foso para poder hablar con Torfal. Yo tener que buscar a Gorrino el jefe de foso para tener hora.}
+
+{40500}{Sólo haber un enano en Isla De Superación y él mandar, llamarse Torfal.}
+
+{40520}{Thorvald decir él ser único enano que vivir en Isla De Separación. Clan Migraña Suegra nunca estar allí.}
+
+{40540}{Torfal decir yo necesitar gafas especiales hechas de lonchas finas de cristal Karton para poder ver dónde entrar a Clan Ruedo. Yo no saber de qué hablar él.}
+
+{40560}{Stanley Xavier Hippytonto dar a yo pequeña trampa y bote de "Esencia de Gigante de Aguas Trancas" para yo poder cazar gigante. Él decir yo tener que ir sin ropa y echar esencia encima así yo cazar gigante cuando él parecer conejito azul, antes que él ponerse grande y comer a yo.}
+
+{40580}{Yo tener que llevar Gigante de Aguas Anguilas en caja donde Doctor Tristón Fenwick de Suciedad Zoológica en Tarant, y él decir si ser de verdad. Yo creer ser de verdad. Yo no saber qué estar yo haciendo, de verdad.}
+
+{40600}{Algoacil Owens decir Ristrece el Importente a lo mejor decir algo a yo de dónde venir anillo.}
+
+{40620}{Ristrece el Importente decir Pechuger e Higos estar en Camino del Con Dados Debo 44 en ciudad de Tortan. ¡Él marcar mapa de yo! ¡Qué suerte!}
+
+{40640}{Yo conocer enano que llamar Magnus afuera de Pechuger e Higos y él decir ellos hacer ahí dentro cosas raras.}
+
+{40660}{Magnus y yo trabajar juntos mientras mirar qué pasar en Peschuguer e Higos, él decir él tener brazalete que ser de su clan y que venir de Peschuger.}
+
+{40680}{Yo encontrar antiguo sitio de enterrar enanos debajo de Peschuger e Higos donde ellos usar pobres muertos para trabajar en negocios.}
+
+{40700}{Yo encontrar 3 hermanos Pechuger: Winston, Niles y Edward, en fondo de sitio de enterrar enanos. Ellos ser gente mágica que usar muertos y encontrar cosas de muertos.}
+
+{40720}{Yo decir yo no contar a nadie lo que hacer Pechuger e Higos con gente muerta, y ellos decir a yo quién ser dueño de anillo.}
+
+{40740}{Yo decir yo no contar a nadie lo que hacer Pechuger e Higos con gente muerta, y ellos decir a yo quién ser dueño de anillo, pero Magnus enfadar y tener que morir. ¡Pero yo saber a quién tener que llevar anillo!}
+
+{40760}{Pelones Schuler ser padre muerto de Winston y otros hermanos, ¡y yo hablar con fantasma de él! ¡Y él decir respuestas a preguntas sobre anillo y decir Gilber Bates ser dueño!}
+
+{40780}{Yo conocer capitán de barco Edward Teach. Él decir barco suyo ser para alquilar (¿qué ser eso?) pero sólo si Bates decir vale.}
+
+{40800}{Edard Teech contar a yo cómo él tener barco Samba Juliana, que antes ser de Yak Esqueleton, que ser muerto por fantasma de Pete el Perfideos, ¡que ser tipo más malo que haber nunca!} 
+
+{40820}{Yo conocer a Randver, hijo de Lograire Pedrada Tronchante, que marchar en Exhilio. Randver ser Aspirador a Rey de Clan Rauda. Yo no saber qué aspirar él. ¿Y dónde estar Exhilio?}
+
+{40840}{Randver contar a yo que elfos tener algo que ver con desentierro de Clan Pestaña Negra, pero él no saber lo qué, y su papá que sí saber estar en Exhilio después que ellos ser destierrados.}
+
+{40860}{Randver decir Loghare meterse en Droga, que ser antiguas monas enanas, y allí haber cosas malas ahora.}
+
+{40880}{Randver contar a yo de Foca y de Pernil (?), que ser Jilisofía enana y yo no entender nada de nada, pero Lograire una vez traicionar y por eso él marchar.}
+
+{40900}{Randver enseñar camino secreto que él usar para poder ver papá.}
+
+{40920}{Log aire Piedra Tunante contar de unos elfos que ser de Dama de Lata y decir que ellos venir depués que Bates haber hecho máquina de vapores, porque ellos enfadar mucho porque no gustar tecnolejías que cortar sus árboles y eso, y ellos querer castigar a aguien por eso.}
+
+{40940}{Log air decir que elfos decir haber guerra si Plan Castaña Suegra no tener castigo, y elfos decir que ellos llevar enanos de Clan Castaña Suegra a Isla de Suspiración. Esto ser todo tontadas y yo no entender por qué elfos ser tan malos y por qué enanos importar.}
+
+{40960}{Lograir decir él dejar elfos ser malos porque él no querer guerra mala con elfos.}
+
+{40980}{Yo decir a Log air que Roca ser buena todavía y que él deber ser rey otra vez.}
+
+{41000}{Log air decir que Mi Gorda ser elfa que decir él tener que destierrar Plan Migraña Suegra, y yo tener que buscar a Mi Gorda en sitio de elfos Ke Tabarra. Gentes de Aguas Anguilas igual saber dónde estar y luego yo volver para contar a él qué pasar con Plan Migraña Suegra, si yo descubrir.}
+
+{41020}{Log air poner triste cuando yo contar cosas de Plan Castaña Negra y él dar nota y decir que yo tener que encontrar sitio de elfos Ke Tabarra. Él decir igual gentes en Aguas Anguilas saber dónde estar.}
+
+{41040}{¡Yo conocer Alondra, y Dama de Lata ser su mamá! Yo contar a ella que tener que hablar con mamá, pero ella decir yo tener que hacer gente salir de Pupa de Halcón que ser sitio santo de elfos al borde de Bosque. Yo no tener que hacer sangrar a gente para hacer eso.}
+
+{41060}{Yo contar Alondra todo que pasar a yo, ella no conocer a Mi Gorda pero decir yo hablar con su mamá sobre cosas y luego volver a hablar con Alondra.}
+
+{41080}{Yo hablar con Alondra de cosas raras que su mamá decir. ¡Min Gorrro igual ser elfo malo!}
+
+{41100}{Alondra decir yo tener que encontra tipo Turwillijer, que ser señor que buscar Elfos Oscuros y poder saber dónde estar Elfos Oscuros.}
+
+{41120}{Alondra decir yo tener que mirar en Calenton para poder preguntar más cosas de Nasurdin allí porque Primer Templo Panaderii estar allí y sacerdotes saber mucho de Hayrroñas y de cosas.}
+
+{41140}{Yo hablar con Dama de Planta y preguntar sobre Min Gorda y ella hablar y hablar y yo no entender nada que ella decir y ahora cabeza doler.}
+
+{41160}{Yo preguntar Dama de Planta qué tener yo que hacer ahora que saber Elfos Oscuros ser gente que destierrar Clan Migraña Suegra, y ella decir respuestas de yo estar con Nasurdin. ¿Qué querer decir eso? Yo no gustar hablar con Dama de Planta porque ella lianta.}
+
+{41180}{Alexander Primer Atónito de Panaderii contar a yo que huesos de Nasurdin estar debajo de templo aquí en Cala Don.}
+
+{41200}{Alexander decir yo tener que hablar con Gunter Wildhelmet que ser histeriador iglesiástico y con Hadrian que ser excavador de artes iglesiástico, para saber de huesos y cosas de Nasurdin.}
+
+{41220}{Alexander Primero de los Panaderiis saber que yo ser persona que no morir en choque de dirigible. ¡Él poner contento! Él decir yo ser Sublime porque yo no morir, pero él decir Zumo Sacerdote no creer eso. Yo no entender, porque yo ya saber que yo no morir, y Zumo Sacerdote contar a todos en iglesia que yo ser timo. Pero yo saber seguro que yo vivir así que no entender nada.}
+
+{41240}{Alexander decir que yo tener cuidado con quién yo contar que yo ser persona no muerta de accidente, él decir Gunter igual creer pero Hadrian igual no, así que cuidadito.}
+
+{41260}{Alexander contar a yo sobre Santo Monas, tipo especial en Iglesia Panaderii.}
+
+{41280}{Alexander contar cómo Monas el especial ser ascindido a otro sitio por Nasurdin y esto sólo pasar esa vez.}
+
+{41300}{Alexander enseñar dónde poder ver copia de Achordeon, libro más santo de religión Panderii.}
+
+{41320}{Yo contar a Alexander que yo descubrir Manos ser matado por Kan Puaj. ¡Él enfadar!}
+
+{41340}{Yo hablar con Guanter Wildhelm el histeriador iglesiástico y él contar que trabajar en traducciones de copia muy muy vieja de Achordeon que no encontrar antes, y él decir Panderiis querer decir otra cosa ahora.}
+
+{41360}{Yo contar Guanter sobre accidente dirigible y él decir que él ayudar en todo que él poder.}
+
+{41380}{Guanter decir Alexander desencender de Santo Manos.}
+
+{41400}{Ser raro que tipo que ver Manos marchar con Nasfrutin ser mismo tipo que descubrir huesos de Nasfrutin y llamarse Kan Puaj.}
+
+{41420}{Guanter Wildhelm decir yo tener cuidado cuando yo contar a Hadrian que yo ser persona viva del accidente, pero Hadrian ser mejor tipo para hablar sobre huesos de Nasurden.}
+
+{41440}{Guanter contar a yo qué querer decir palabras dentro de tapa de sitio de muertos. Primera palabra querer decir "contrario" y segunda "verdad" y él no saber que querer decir círculo roto.}
+
+{41460}{Guanter encontrar otra cosa rara en Achordeon muy muy viejo. Él decir esto querer decir Huesos de Nasurdin estar en Thanatorios, no en Caladon.}
+
+{41480}{Yo contar a Gunter cosa que yo leer en libro de Manos. Él decir yo tener que contar a Alexander antes de posibles.}
+
+{41500}{Yo hablar con Hadrian el ciencioso excavador sobre huesos de Nasurdin. Él decir tampoco él poder ir ver huesos.}
+
+{41520}{Hadrian decir si yo mirar en clocacas locales yo igual encontrar forma de entrar y ver huesos de Nasfrudin.}
+
+{41540}{Hadrian decir él saber camino para ver huesos de Nafrudin. Haber puerta secreta que llevar donde él estar enterrado, pero estar sillada con magia, pero él decir palabra de peso ser Piedra Carmesí.}
+
+{41560}{Yo contar a Hadrian sobre accidente dirigible pero él enfadar mucho y no hablar más a yo.}
+
+{41580}{Yo traer cráneo que yo encontrar en sitio de enterrar de Nasurdin para Hadrian, y él decir ser de humano y no de elfo, y él ponerse triste por algo.}
+
+{41600}{Yo contar a Hadrian sobre cosas escritas en sangre dentro de piedra de sitio de enterrar, pero él no saber qué querer decir, pero él decir yo hablar con Guanter porque él igual saber cosas.}
+
+{41620}{Yo contar a Hadrian sobre cosas que yo saber de cómo Monas morir y él decir yo tener que hablar con Alexander sobre eso ya mismo.}
+
+{41640}{Yo encontrar a Edard Teech en Percebe Agrario en Reís Suegra cuando yo buscar forma de llegar a Thanatorios. Él decir él perder Samba Juliana en juego con Killian Drake.}
+
+{41660}{Edard Teech decir haber tres formas de yo llegar a Thantontos: yo ganar Samba de Killian Drake, yo comprar barco con dinero o yo intentar robar barco de fantasma de pete superfideo.}
+
+{41680}{Yo conocer tipo borracho en Percebe Agrario en Reís Suegra. Él tener mapa de sitio secreto de Pete Superfideo.}
+
+{41700}{Yo encontrar sitio secreto de Pete Superfideo donde estar sus huesos.}
+
+{41720}{Yo hablar con fantasma de Pete Superfideo porque yo querer barco de él, pero él estar maldecido para siempre jamás.}
+
+{41740}{Pete Superfideo decir igual haber forma de romper maledición, y si yo hacer eso él dar barco a yo.}
+
+{41760}{Yo hablar con Kargan el terrible en casa de él, y él contar cómo ser destierrado por Cecilio élfico porque él hacer experimentos con cosas muertas.}
+
+{41780}{Kargon parecer que ser más fuerte en Vacío y tiempo aquí no pasar como en Arcanum.}
+
+{41800}{Kegordon decir vidas ser cosas muy malas y no ser partes de orden natural, ¡y él querer matar todas las vidas en Vacío y en Arcanum porque así todos estar en paz y bien!}
+
+{41820}{Viuda de Victor Mus decir él estar raro antes que él morir por culpa de libro nuevo que llamar "Maledición de Zen Ang", que decir él tener última copia de otro libro que llamar "Mucho miedo entre Elfos Malos".}
+
+{41840}{Victor Mus morir sólo días antes que yo llegar aquí y él estar debajo de tierra en Cementario de Calenton.}
+
+{41860}{La viuda Mus decir ella no saber quién decir Victor tener libro de Elfos Oscuros. Igual yo tener que preguntar sobre esto. O igual yo tener que olvidar cosas que poner dolor de cabeza.}
+
+{41880}{Yo preguntar a viuda Mus qué querer decir para ella ciudad y tienda de regalos de RosaBurro, y ella decir que nada, sólo que el papá del señor Mus estar entierrado en cementorio de RosaBurro, igual que Victor estar en Cala Don, ¡así que yo creer eso querer decir algo porque los dos estar dejajo de tierra!}
+
+{41900}{Viejo enano Bingham Chulofeo en Cementorio de Caladon decir que él conocer a Magnus, y Magnus decir que no, pero enfadar cuando yo preguntar más cosas de eso.}
+
+{41920}{¡Bingham Chulofeo ser tipo malo de Mano Mosqueos! Magnus parecer triste.}
+
+{41940}{Señora en Salsa de Archivos decir que Renferd Terwiluhjer estar muerto pero él escribir libro que llamar "Zen Ang: Mucho Miedo Entre Elfos Malos."  Ella decir yo igual tener copia de libro en libroteca de Tartant.}
+
+{41960}{Librero en Tartant decir "Zen Ang: Mucho Miedo Entre Elfos Malos" ser muy muy raro y no haber copia para ver. Ella dar libro nuevo que llamar "La Maledición de Zen Ang".}
+
+{41980}{"La Maledición de Zen Ang" tratar de cosas raras sobre Renfurd Terwoolijer y su libro "Mucho Miedo Entre Elfos Malos". También decir único tipo que estar vivo y tener libro ser Victor Mus y él vivir en Cala Don.}
+
+{42000}{Yo hablar con Alondra de Mi Gorda y parecer que igual ser elfo oscuro, Min Gorda no Alondra.}
+
+{42020}{Yo contar a Hadrian que yo ver Nasurdin donde él estar enterrado y ver que faltar un dedo, y él enfadar porque él pensar que ser Manos y no Nasurdin.}
+
+{42040}{Doctor Triston Fenwick decir a yo que Gigante de Aguas Anguilas ser timo porque ser sólo conejito pintado azul.}
+
+{42060}{Doctor Fenwick decir HT Piernall tener piel falsa de Gigante de Aguas Anguilas en museo.}
+
+{42080}{Mi Gorda decir elfos oscuros pensar mucho tiempo cómo destierrar algunos enanos para poder hacer puerta para que Arroznas volver.} 
+
+{42100}{Min Gorda decir que Stennar escapar vivo por puerta porque él no ser mágico.}
+
+{42120}{¡Yo unir a elfos oscuros! Mi Gorra ser amiga ahora y yo tener que hablar con Kan Puaj en Templo Panaderii en Caladon y él ser mi amigo también, ¡y él ser Zumo Sacerdote!}
+
+{42140}{Yo tener nota de Kan Puaj para Mi Gorda que decir Plan Castaña Suegra estar en Vacío y Stennar escapar de allí porque él usar puerta que ellos hacer pero no acabar, y que enanos ser esclavos y tener que hacer puerta para que Hayrroñax volver a Arcanum. También decir que querer Cacharro de Ven y Digos, de cualquier formas.}
+
+{42160}{Kan Puaj decir elfos oscuros hacerse jefes de religión Panderii para confundir gentes, y ser verdad porque yo ahora confundir todo.} 
+
+{42180}{Kan Puaj decir secretos de él estar con Nasurdin pero no decir nada más cuando yo preguntar más.}
+
+{42200}{Kan Puaj decir religión Panderii ya no mantener defensas y así defensas estar débiles porque no mantener.}
+
+{42220}{¡Arroznas ser hijo de Nasuerdin!}
+
+{42240}{Kan Puaj contar a yo sobre distierro de Arroznax. Ven y Digos hace cosa para matar Arroznax cuando él decir que ellos no hacer más cosas de tecnolejía, así que él matar a ellos porque ellos querer matar a él, y los elfos en Cecilio ser débiles y él tener que luchar con ellos también. Él perder porque su gente ser débil  pero Arroznax poder haber matado todos si él haber tenido amigos fuertes, pero no tener. ¡Y entonces él ser destierrado, pero hacer agujero grande y tener que cerrarlo con defensas!} 
+
+{42260}{Yo escuchar historia de Kuergan el Terrible, ser único humano de Cecilio Élfico. Cuando él hacer artes con muertos Cecilio pedir que no seguir, porque ellos pensar él poder ser muy malo. Cuando Arroznax saber que Kuergan jugar con espíritus de gentes, él hacer que cecilio destierrar Kuergan. Kuergan no protestar, y eso que él tener mucho poder.} 
+
+{42280}{Yo escuchar historia de destierro de Maledición de Crin, que ser guerrero pomada malo, y tener gran ejercitio y matar muchas gentes hasta mujeres y nenes en Crin. Nasurdin no gustar así que destierrar él sólo y eso hacer Nasurdin famoso.}
+
+{42300}{Krakatúa ser cosa fea medio dragón medio hombre y él matar mucha gente y ser destierrado después de lucha muy grande.}
+
+{42320}{Yo escuchar historia de destierro de Gorgoritos, que ser bestia mala con mucha hambre. Cecilio coger a él después de lucha que durar días y tener que destierrar después porque ser muy malo.}
+
+{42340}{¡Nasfrudin estar vivo! ¡Yo encontrar a él en Thanatorios y él contar historia sobre destierro de Arroznax! Arroznax decir él matara Vendrigos si ellos no parar de hacer tecnolejía, así que ellos hacer cacharro para luchar con él, ¡y él matar todos y dejar todo arrosado! Nasfrudin ser primero que querer destierrar a Arroznax que ser su hijo, pero haber guerra muy muy grande y salir gran agujero cuando ellos destierrar a él, así que tener que hacer defensas para cerrar agujero.}
+
+{42360}{Cacharro de Ventigres ser hecho para drenarrar fuerza de vida de mago cuando él estar en cáscara de regenerar.} 
+
+{42380}{¡Arroznax decir él estar atrampado por Jergan casi dos mil años!}
+
+{42400}{Jergan engañar a elfos oscuros para que ellos creer que él ser Arrobax, así ellos ayudar a él a volver a Arcanum.}
+
+{42420}{Arrobax decir yo tener que hablar con Kardigan así yo ver que él estar loco y creer a Arrobax.}
+
+{42440}{Hayrroñax pedir que yo soltar a él así él poder ayudar a luchar con Kardigan, pero él no saber cómo abrir burbuja de magia.}
+
+{42460}{Unused}
+
+{42480}{¡Arroznax decir yo tener que encontrar tipos que ayudar para luchar con Kardigan!}
+
+{42500}{Yo tener que saber cómo poder mover por Vacío.}
+
+{42520}{Después que yo no morir en accidente dirigible Zafio monje con túnica venir donde yo y decir yo ser tipo importente de religión Panaderii, porque yo rencaminación de "Ser Sublime".}
+
+{42540}{Parecer que "Don Sublime" ser Rencarminación de Elfo que llamar Nasfrutin, que ser mago elfo ponderoso.}
+
+{42560}{Yo tener nota de tipo raro en club Wellington de Tarant que decir: Callejón de Hueso de Menester 57.}
+
+{42580}{¡Yo conocer hoy enano raro! Ser Jormundo y él vivir en Ke Tabarra, ¡y hasta decir que él ser mago entrenadado por elfos! Pero él no querer acabar contrato porque él no contento y no gustar elfo malo Bechinche.}
+
+{42600}{Yo conocer cosa que llamar Ke Kereis y él ser jefe de Beodoklan, que ser cosas lagarto que vivir en Cienaguas Oscuras. Él estar enfadado porque otors hacer daño a gente de él.}
+
+{42620}{¡Furtivos matar Gentes lagarto!}
+
+{42640}{Yo hablar con Ke Kereis y decir que él no tener que enfadar con todas las gentes, y él decir yo tener que llevar guerrero suyo que llamar Warroman.}
+
+{42660}{Bechinche ser asesinado con veneno. Yo tener que hablar con Sharpe el tipo que hacer y vender venenos en Ke Tabarra.}
+
+{42680}{¡Treat el tipo serpiente ser familia de Legión Negra, que ser hecha por Zalakar en Edad de Leyendas! ¡Y por eso él hacerse cosa serpiente cuando yo intentar matar a él!}
+
+{42700}{Yo tener que saber cómo Pollos entrar y salir de casa de él para poder matar a él.}
+
+{42720}{Tipo que oler mal decir que yo tener que hablar con Caprychoso, que ser enano vestido guay en bar de hervidero, si yo querer unir a Clan Miau.}
+
+{42740}{¡Zombis sin morir atacar a yo cuando yo entrar en Clan CortaRueca! Erland Comezón de Hierro hacer zombis sin querer con cosas que él encontrar en laboratorio viejo.}
+
+{42760}{Yo conocer Edward Willoughsby y él decir él ser presidiente de Ajuntamiento Torrentiano, y él decir yo deber hablar con él en oficina de ajuntamiento.}
+
+{42780}{Unused.}
+
+{42800}{Edward Wilusbebe decir yo ser tipo que mediar entre Cala Don y Tartant y yo tener que hablar con chicos de Tarant para que ellos ser amigos con Cala Don. Yo tener que hablar con Renard delante de Castillo cuando yo llegar a Caladon.}
+
+{42820}{Jefe Henderson querer que yo dar prisa y matar demonio asesino para que Peine no venir a matar demonio y hacer a Henderson parecer tonto.}
+
+{42840}{Hinrik Jenks querer yo matar Rey Farras de Cala Don porque yo ser persona que mediar con Cala Don y yo poder entrar en castillo, cuando entrar yo tener que hablar con Vernon y él contar más cosas.}
+
+{42860}{Hinrik Jenks querer que yo matar Rey Farras de Cala Don, y si yo ser persona que mediar con Cala Don yo tener que entrar en castillo y entonces hablar con Vernon, y él contar más cosas. O si no, tener que hablar con Bulldogs en muelles de Cala Don y él meter a yo en castillo así yo poder hablar con Vernon.}
+
+{42880}{Hinrik Jenks querer que yo matar Rey Farras de Cala Don y yo tener que hablar con Bulldogs en muelles de Cala Don y él meter a yo en castillo así yo poder hablar con Vernon.}
+
+{42900}{Haber dos tipos muertos en habitación de Patricarca Joachim en Cocinas Cubiertas, y los dos tener puestas cosas con ojo dentro de estrella.}
+
+{42920}{Patricarca Joachim dejar nota a Virgin que decir nosotros tener que mirar oficina de telegrajos en Tartant para ver mensaje de él, cuando nosotros llegar allí.}
+
+{42940}{Thordus Minur decir yo poder hacerme de ladrones clan destinos si yo robar mapa de clocacas debajo de Tardant del Ayuntamiento y después yo dar a él.}
+
+{42960}{Salsa de Archivos decir que Rorry Limes tener una casa que estar en Callejón de Hueso de Madrastra 57.}
+
+{42980}{Telegrima de Patricarca Joaquim decir que él infestigar asesinos que querer matar yo, y que nosotros tener que ir a Posada de Rosa Singuante en Aguas Anguilas para poder hablar con posadero de cómo poder encontrar Joachim.}
+
+{43000}{Joachim dar a yo libro viejo sobre Mano de Molusqueos que decir ellos dejar Derian Kas porque ellos descubrir cosas de Kardigan, un viejo mágico de muertos que ellos pensar que gustar antes pero ya no.}
+
+{43020}{Vergel marchar sin yo en cementorio y yo encontrar delante de tumba de Lawrence Brumas, y Vergel decir él ser viejo amigo de Tartant pero yo creer que yo tener que pensar luego más sobre eso.}
+
+{43040}{Yo hablar con señora en Tarant y ella decir si yo querer trabajo yo ir a casa de ella en calle Lungsten 3.}
+
+{43060}{Tipo raro en Tartant decir yo tener que ver a Tadeus Minur, que ser ladrón clan destino y vivir en esquina de Westrel South y Quilton Bend.}
+
+{43080}{Gilibert Bates decir yo deber ir a templo Panaderii en lado norte de Ronda Cabeza de León.}
+
+{43100}{Jorian el Adivinante decir que yo tener que mirar pintura moral antes que él dejar yo hablar con Simio Toro, jefe de Tuya.} 
+
+{43120}{Simio Toro hablar con yo de viejo mágico Pelogios, que ser tipo que hacer Tuya y él pintar y hacer poesías y saber de cosas que pasar después más tarde.}
+
+{43140}{Señor Wilosbee ser Maestro en Persiadir y él estar en Tarant.}
+
+{43160}{Tadeus Minur decir yo poder comprar y vender cosas en peritas de Camino de Abajo Del Bicho 11, ¡porque ahora yo ser de ladrones clan destinos también!}
+
+{43180}{Jason C. Guay querer saber si yo encontrar tecnolejías viejas por ahí.}
+
+{43200}{Sammie White poder entrenar a yo en Carterizta y él estar donde Estación Metro en Tartant.}
+
+{43220}{Si yo querer tener Maestría en Silijo yo tener que encontrar maestro con pistas que estar en nota que yo tener después de ser Jálbil.}
+
+{43240}{¡Kieres Taladren poder entrenar a yo en Maestría de Arco! Él estar en Reís Suegra.}
+
+{43260}{¡Adkin Chambers poder entrenar a yo hasta Maestría en Esquivar! Él ser ermitañido afuera de Aguas Trancas.}
+
+{43280}{¡Sir Garrik Tochofuerte poder entrenar a yo hasta Maestría en Cuerpo con Cuerpo! Él ser capitán de guardias en Dernholm.}
+
+{43300}{¡Clarissa Salmo poder entrenar a yo hasta Maestría en Lanzar! Ella ser mercedaria en Raíz Magra.}
+
+{43320}{¡Doctor Edmun Craig poder entrenar a yo hasta Maestría en Puñalear! Pero él ir a esconder después que él matar otro doctor en Tarareant. Yo tener que encontrar.}
+
+{43340}{¡Fred Fitzguerras poder entrenar a yo hasta Maestría en Detestar Trampas! Él estar en Tarant en Posada que llamar Bridesdale.}
+
+{43360}{¡Gurin Rastrillapoca poder entrenar a yo hasta Maestría en Jugar! Él estar en Club de Cabalieros de Tarant.}
+
+{43380}{¡Jota Eme Moras poder entrenar a yo hasta Maestría en Regatear! Él deber estar en bar de Tarant.}
+
+{43400}{¡Pardillah poder entrenar a yo hasta Maestría en Curar! ¡Ella estar en Ke Tabarra!}
+
+{43420}{Hieronymus Maxim poder entrenar a yo hasta Maestría en Reparar. Él estar en fábrica en Caladon.}
+
+{43440}{William Troncos poder entrenar a yo hasta Maestría en Armas de Fuego. Él estar en Ashburri.}
+
+{43460}{Jota Te Morgan poder entrenar a yo hasta Maestría en Arbir Cerrasduras. Él estar en prisión muy muy cerrada de Caladon.}
+
+{43480}{Daniel McPherson poder entrenar a yo hasta Maestría en Desarmir Trampaz. Él estar en Cala Don.}
+
+{43500}{Hieronymous Maxim decir si yo llevar a él mecanismo de recargar y rifle Clarington, él hacer arma mecánica.}
+
+{43520}{Tipo extraño atacar a yo en lugar de accidente y él querer saber qué hacer yo allí, ¡y luego atacar a yo! Entonces yo matar a él.}
+
+{43540}{Tipo extraño preguntar cosas a yo en lugar de accidente pero Virgo ser malo con él y él marchar. Yo creer que él querer ser malo con yo pero Virgo hacer que él irse.}
+
+{43560}{Poder entrenar hasta Jálbil en Esquivar en Reís Suegra o Ke Tabarra.}
+
+{43580}{Poder entrenar hasta Jálbil en Cuerpo a cuerpo en Maíz Negra o Isla Desaparición.}
+
+{43600}{Poder entrenar hasta Jálbil en Lanzar en Durnhome o Ashpuri.}
+
+{43620}{Poder entrenar hasta Jálbil en Ver Trampas en Reís Suegra o Clan Ronda.}
+
+{43640}{Poder entrenar hasta Jálbil en Armas de Fuego en Raíz Magra o Cocinas Conpuertas.}
+
+{43660}{Poder entrenar hasta Jálbil en Arbir Cerrasduras en Cala Dn o Reís Suegra.}
+
+{43680}{Poder entrenar hasta Jálbil en Quitar Trampas en Calamon, RosaBurro o Clan Ronda.}
+
+{43700}{Lukan SinHumor contar a yo algo sobre Ladrones del Clan Destino y que yo poder encontrar en Tartant.}
+
+{43720}{¡Yo engañar Lukan! Él creer que yo ser de Tarant y de los Ladrones del Clan Delfino, y yo igual tener que enterar qué ser ellos, mejor.}
+
+{43740}{Cosa de metal brillante en máquina voladora rota poner "Maquinaria Maxim, Caladon".}
+
+{43760}{Sacerdote Panolii hablar a yo de Arrobax, que ser elfo malo que luchar con Nasurdin y Concirio Élfico en Edad de Leyendas. Ése deber ser tipo que yo tener que pelear en "batalla final".}
+
+{43780}{Sacerdote Panaderii contar a yo sobre Nasurdin, ser jefe bueno de Concirio Élfico que vivir hace mucho en Edad de Leyendas. Los Panaderii pensar que él ser muy bueno y eso estar bien porque yo ser persona que rencarnece a él y ser lo mismo que Nasurfin. Yo creer algo de eso pero no saber seguro.}
+
+{43800}{Sacerdote Panolii contar a yo sobre Archordeon, que ser libro donde Nasfrutin escribir y estar en templo principal de Cala Don.}
+
+{43820}{Ahora que yo ser miembro de Clan Miau yo poder hablar con Damian Miau, que estar en el Bentley, que ser hotel viejo encima de Hervivero Norte.}
+
+{43840}{Yo encontrar papel que decir Elmer Burboton deber 500 monedas a Wesley, que ser mayordomo de Lillian Mus, pero no decir por qué ser deuda.}
+
+{43860}{Yo preguntar por Elmer Burnboton en Salsa de Archivos en Tarant y ellos decir que él estar en Ashburberry, en Calzado Trellis 14.}
+
+{43880}{Cuando yo entrar en casa de Elmer Burboton yo ver tipo en telepuerta irse y luego yo hablar con Berboten antes que él morir, porque tipo hacer mucho daño a él, y él decir él escribir "La Maledición de Zen Ang", pero en libro poner Kendrick Wales. También decir que él pagar a mayordomo por información de dónde estar Victor Mus.}
+
+{43900}{Tarareus Minor decir Cedric Appleby, que vivir en Camino Bajo del Bicho 29, querer cosa robada de casa de Gilburt Bates.}
+
+{43920}{Thorvald decir si yo llevar a él botella de licor quesero de Noria, él contar dónde estar Clan Ruedo.}
+
+{43940}{Madam Todossabe decir cuadro Garrinburg estar en Callejón de Hueso de Menester 57.}
+
+{43960}{Gentes decir yo tener que hablar con Cedric Appleby porque él ser estúpido y raro y estar en Camino Bajo del Bicho 29, y además ser más risa si yo hablar a él de Bates.}
+
+{43980}{Gilburt Bates vivir en Avenida Lado Este 50 en final de Kensington Broadway.}
+
+{44000}{Simio Toro contar a yo que Peloscian ser gran artista y él pintar Moral de Iluminación. Él también decir que meditar con esos cuadros ayudar a gente a tener claravivencia, o algo de eso.}
+
+{44020}{Simio Torpe decir que proesías de Pelegian revelar su ser de adentro pero que ser difícil de entender. Pero nadie saber seguro porque nadie tener proesías de el, sólo haber cosas que otros escribir de él. Y ser verdad, porque yo no entender.}
+
+{44040}{Pelegion haber sido clarobediente y ver futuros, y su fantasma contar a yo dónde estar Ven y Digos, da igual si él nunca ver antes.}
+
+{44060}{Nadie saber qué querer decir símbolo en mitad de Moral de Iluminación, pero alguna gente decir que ser símbolo de colegio perdido de Magia.}
+
+{44080}{Yo tener que ir a Posada Hongo en Camino del Rey 23 en Cala Don para ver nuevo sitio donde asesino de Winsurf matar gente.}
+
+{44100}{Yo tener que mirar habitaciones de sitios donde asesino de Winsurf matar gente. Ser: Retirada del Dragon 21 (cerca de Camino del Templo) y Whytechurch Landing 1 (entre Calle del Lobo Gris y Camino del Templo).}
+
+{44120}{Sarah Toone decir que su madre querer mina quedar en familia.}
+
+{44140}{Gente nueva que mandar ahora en Mina de Bessie Toone ser Importantes Stanton, que estar en Ronda Cabeza de León 25 en Tartant.}
+
+{44160}{Yo leer libro de Thorvad Dos Piedras y ahora creer que Clan Migraña Suegra nunca estar en Isla De Superación.}
+
+{44180}{Doctor Gershwin querer yo traer cráneo de semaneses gemelos Rentar de mausolarium en Cementorio de Tarant.}
+
+{44200}{Percival Toone decir que su hermana estar en Durnhome.}
+
+{44220}{Arthur Tyron escapar de Reís Suegra porque en sus papeles poner que ellos acercarse. Yo no saber dónde estar él ahora.}
+
+{44240}{Gladys la señora que llorar porque perder anillo, decir que ese Achibald igual saber de anillo y que él vivir cerca de muelles en Durnhome.}
+
+{44260}{Ellos no dejar que yo entrar en Club de Cabalieros porque yo ser chica. Tipo malo de puerta decir yo tener que hablar con Wendell Wellington, pero no decir dónde vivir él.}
+
+{44280}{Señora en sitio de Archivos decir que Wendell vivir en Calzado VerMelon 42.}
+
+{44300}{Una máquina rara, yo creer ser de Clan Hierro, decir que yo tener que encontrar Libro de Verdad de Durin.}
+
+{44320}{Yo ver a maestro de arco. Él querer que yo buscar a chico Dudley Tostón, y si yo encontrar yo decir a chico que maestro ir a Cala Don por cosa de rey.}
+
+{44340}{Rey Catetor decir tecnolejía ser lo que hacer su reino triste y débil.}
+
+{44360}{Rey Praetor decir que señores mágicos contar a él mentiras sobre tecnolejía, decir que ser débil y eso no ser verdad.}

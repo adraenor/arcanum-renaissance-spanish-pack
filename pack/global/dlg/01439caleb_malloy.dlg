@@ -1,0 +1,148 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Quizás. ¿Podría saber quién sois, señor?}{}{5}{me 0, re 41}{27}{}
+{3}{Hola, Caleb. ¿Tienes un momento?}{}{5}{me 1, re 41}{84}{}
+{4}{¡Señor! ¿Qué he hecho para recibir semejante trato?}{}{5}{me 0, re -40}{11}{}
+{5}{¿Qué ocurre, Caleb? ¿He hecho algo para ofenderte?}{}{5}{me 1, re -40}{11}{}
+{7}{Uh... Yo no tener muchas luces. ¿Quién tú?}{}{-4}{me 0}{27}{}
+{8}{¡Hola, Caleb! Tener preguntas...}{}{-4}{me 1}{84}{}
+{9}{E:}{}{-4}{}{0}{}
+{11}{Simplemente, no me gustas. Eso es todo lo que tengo que decir al respecto.}{Simplemente no me gustas, desconocida. Eso es todo lo que tengo que decir al respecto.}{}{}{}{}
+{12}{No quiero causar problemas, únicamente me gustaría hablar contigo...}{}{5}{me 0}{23}{re +10}
+{13}{¡Caleb! ¿Todavía estamos así?}{}{5}{me 1}{23}{re +10}
+{14}{Te recomiendo que controles tu lengua, tabernero...}{}{5}{}{16}{re -5}
+{15}{E:}{}{5}{}{0}{}
+{16}{[Frunce el ceño. De algún modo, su gesto de desagrado se acentúa aún más.] ¿He oído bien? ¿Me estás amenazando en mi propio bar, muchacho?  No tienes ni idea del error que acabas de cometer...}{[Frunce el ceño. De algún modo, su gesto de desagrado se acentúa aún más.] ¿He oído bien? ¿Me estás amenazando en mi propio bar, muchacha?  No tienes ni idea del error que acabas de cometer...}{}{}{}{}
+{17}{Quizás me he precipitado. Aceptad mis disculpas, señor...}{}{5}{}{23}{re +10}
+{18}{¿Eres el dueño de este sitio? Menuda cloaca...}{}{5}{}{}{co, fl 21}
+{19}{E:}{}{5}{}{0}{}
+{21}{Se acabó, chico. Nadie le habla así a Caleb Malloy...}{Se acabó, muchacha. Nadie le habla así a Caleb Malloy...}{}{}{}{}
+{23}{[Se frota la barbilla, mirándote con los ojos entornados.]  Bueno, quizá no seas tan malo después de todo, muchacho. ¿Qué necesitas?}{[Se frota la barbilla, mirándote con los ojos entornados.] Bueno, quizá no seas tan mala después de todo, muchacha. ¿Qué necesitas?}{}{}{}{}
+{24}{¿Podría empezar preguntándote quién eres?}{}{5}{me 0}{27}{re +5}
+{25}{Espléndido, Caleb. ¿Podría hacerte algunas preguntas?}{}{5}{me 1}{84}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{[El hombre que se encuentra ante ti es grueso, con el torso como un barril, lleva un delantal y lo que parece un permanente ceño fruncido. Te mira serenamente.] Soy Malloy... Caleb Malloy, y éste es mi bar.}{[El hombre que se encuentra ante ti es grueso, con el torso como un barril, lleva un delantal y lo que parece un permanente ceño fruncido. Te mira serenamente.] Soy Malloy... Caleb Malloy, y éste es mi bar.}{}{}{}{}
+{28}{Un placer conocerte, Caleb.}{}{5}{}{33}{}
+{30}{¡Hola, Caleb!}{}{-4}{}{33}{}
+{31}{E:}{}{1}{}{0}{}
+{33}{Lo mismo digo, muchacho. [Mira a su alrededor, y después se inclina un poco más hacia ti.]  Oye, tú eres nuevo aquí... un hombre sabe quién conoce el Hervidero y quién no con sólo mirarlo. Este no es un sitio agradable para ir de visita, sobre todo cuando no sabes cómo funciona el tema...}{Lo mismo digo, señorita. [Mira a su alrededor, y después se inclina un poco más hacia ti.]  Oye, tú eres nueva aquí... un hombre sabe quién conoce el Hervidero y quién no con sólo mirarlo. Este no es un sitio agradable para ir de visita, sobre todo cuando no sabes cómo funciona el tema...}{}{}{}{}
+{34}{¿Qué es eso del 'Hervidero'?}{}{5}{lf1 0}{41}{}
+{35}{Gracias por el consejo, pero creo que puedo arreglármelas...}{}{5}{}{191}{re -5}
+{37}{Uh... ¿Qué querer decir 'Hervidero'?}{}{-4}{}{41}{}
+{38}{E:}{}{1}{}{0}{}
+{41}{El Hervidero, así es como se le llama a este asqueroso vecindario. [Se ríe, limpiando la barra.] Una maldita guarida de ladrones, bandoleros y asesinos. Alguna familia pobre aquí y allá, la mayoría intentando ganarse la vida sin cruzarse en el camino del Clan Maug y la Banda de Pollock.}{El Hervidero, así es como se le llama a este asqueroso vecindario. [Se ríe, limpiando la barra.] Una maldita guarida de ladrones, bandoleros y asesinos. Alguna familia pobre aquí y allá, la mayoría intentando ganarse la vida sin cruzarse en el camino del Clan Maug y la Banda de Pollock.}{}{}{}{}
+{42}{El Clan Maug y la Banda de Pollock... ¿Quiénes son?}{}{5}{lf1 0}{159}{}
+{43}{¿Puedes contarme algo más sobre el Hervidero?}{}{5}{lf1 0}{145}{}
+{44}{Estoy buscando trabajo...}{}{5}{}{54}{}
+{45}{Uh... ¿Quién ser Clan Miau y Banda de Pollos...?}{}{-4}{}{159}{}
+{53}{Yo necesitar trabajo...}{}{-4}{}{54}{}
+{54}{Bueno, podrías hablar con alguno de estos chicos del bar. Claro que eso significaría que tendrías que decidir a qué banda te quieres unir... la de Maug o la de Pollock... y entonces la otra banda iría a por ti. La cosa está complicada por aquí. [Se ríe entre dientes.]}{Bueno, podrías hablar con alguno de estos chicos del bar. Claro que eso significaría que tendrías que decidir a qué banda te quieres unir... la de Maug o la de Pollock... y entonces la otra banda iría a por ti. La cosa está complicada por aquí. [Se ríe entre dientes.]}{}{}{}{}
+{55}{¿Y esos Maug y Pollock, quiénes son?}{}{5}{lf1 0}{159}{}
+{56}{¿Hay alguna otra alternativa?}{}{5}{}{60}{}
+{57}{¿Quién ser Miau y Pollos?}{}{-4}{}{159}{}
+{58}{¿Cuál otro poder hacer, Caleb?}{}{-4}{}{60}{}
+{60}{Hmmm. [Te mira de arriba a abajo.]  Tengo un trabajo pendiente. Podría ser fácil o complicarse. Aquí, en el Hervidero, nunca se sabe...}{Hmmm. [Te mira de arriba a abajo.]  Tengo un trabajo pendiente. Podría ser fácil o complicarse. Aquí, en el Hervidero, nunca se sabe...}{}{}{}{}
+{61}{Me interesaría saber más...}{}{5}{}{68}{}
+{62}{¿Cuálo trabajo?}{}{-4}{}{68}{}
+{63}{K:}{}{1}{}{84}{}
+{64}{E:}{}{1}{}{0}{}
+{68}{Bueno, casi todas las semanas me llega un buen cargamento de whisky. Sólo que últimamente, una de las bandas me lo ha estado robando. Yo no suelo tener ningún problema con ellos, y tampoco lo ha reconocido nadie porque saben que alguien va a acabar con el cráneo aplastado cuando lo descubra...}{Bueno, casi todas las semanas me llega un buen cargamento de whisky. Sólo que últimamente, una de las bandas me lo ha estado robando. Yo no suelo tener ningún problema con ellos, y tampoco lo ha reconocido nadie porque saben que alguien va a acabar con el cráneo aplastado cuando lo descubra...}{}{}{}{}
+{69}{Entiendo. ¿Qué es lo que necesitas de mí?}{}{5}{}{74}{}
+{70}{Preferiría no involucrarme. ¿Podría hacerte unas preguntas?}{}{5}{}{0}{}
+{71}{¿Qué necesitar de yo, Caleb?}{}{-4}{}{74}{}
+{72}{Uh... no gustar eso. ¡Yo hacer más preguntas!}{}{-4}{}{0}{}
+{74}{Bueno, necesito que alguien vaya a recoger el whisky por mí. Estoy agotando mis existencias. Tú vas a recogerlo, y yo te daré 500 piezas de oro cuando lo traigas de vuelta. ¿Qué te parece?}{Bueno, necesito que alguien vaya a recoger el whisky por mí. Estoy agotando mis existencias. Tú vas a recogerlo, y yo te daré 500 piezas de oro cuando lo traigas de vuelta. ¿Qué te parece?}{}{}{}{qu1086 1}
+{75}{Suena bien. ¿Qué tengo que hacer?}{}{5}{}{80}{qu1086 2, gf2178 1}
+{76}{No me interesa. Unas preguntas más...}{}{5}{}{84}{}
+{77}{¡Claro! ¿Dónde recoger?}{}{-4}{}{80}{qu1086 2, gf2178 1}
+{78}{Yo no hacer eso, pero tener más preguntas.}{}{-4}{}{84}{}
+{80}{El hombre se llama Biggs. Te estará esperando en medio del Puente de Garrillon, en las torres. Enviaré a un chico allí, y le diré que te espere. Ve con cuidado, muchacho, el Hervidero no es lugar para andar distraído, ¿me oyes?}{El hombre se llama Biggs. Te estará esperando en medio del Puente de Garrillon, en las torres. Enviaré un chico allí, y le diré que te espere. Ve con cuidado, muchacha, el Hervidero no es lugar para andar distraída, ¿me oyes?}{}{}{}{}
+{81}{E:}{}{1}{}{0}{}
+{84}{Por supuesto. ¿En qué puedo ayudarte...?}{Por supuesto. ¿En qué puedo ayudarte...?}{}{}{}{}
+{86}{¿Qué me puedes contar sobre 'el Hervidero'?}{}{5}{lf1 0}{145}{}
+{87}{¿Se puede conseguir trabajo por aquí?}{}{5}{qu1086 0}{54}{}
+{88}{¿Me comentabas que podrías tener un trabajo recogiendo nosequé whisky...?}{}{5}{qu1086 1}{68}{}
+{90}{Todavía no he recogido tu whisky, Caleb...}{}{5}{qu1086 2, ni 5647, gf2179 0}{104}{}
+{91}{Ya he recogido tu whisky, Caleb... aquí está...}{}{5}{qu1086 2, in 5647}{109}{in 5647}
+{92}{Intenté recoger el whisky, pero me atracaron...}{}{5}{qu1086 2, gf2179 1, ni 5647}{114}{}
+{94}{¡Tú contar sobre Hervidero, Caleb!}{}{-4}{}{145}{}
+{95}{Yo necesitar trabajo, Caleb...}{}{-4}{qu1086 0}{54}{}
+{96}{¿Tú decir tú tener trabajo para yo, Caleb...?}{}{-4}{qu1086 1}{68}{}
+{97}{No recoger whiskis, Caleb...}{}{-4}{qu1086 2, ni 5647, gf2179 0}{104}{}
+{98}{¡Tener whiskis, Caleb!  ¡Aquí estar...!}{}{-4}{qu1086 2, in 5647}{109}{in 5647}
+{99}{¡Yo intentar recoger whiskis, pero hombres malos llevar...!}{}{-4}{qu1086 2, gf2179 1, ni 5647}{114}{}
+{100}{E:}{}{1}{}{0}{}
+{104}{Cuanto antes lo hagas, mejor, chico. A los muchachos no les gusta que el viejo Caleb se quede sin whisky...}{Cuanto antes lo hagas, mejor, chica. A los muchachos no les gusta que el viejo Caleb se quede sin whisky...}{}{}{}{}
+{105}{K:}{}{1}{}{84}{}
+{106}{E:}{}{1}{}{0}{}
+{109}{¡Lo tienes! Eso es estupendo, muchacho. Muchas gracias por la ayuda. Aquí tienes el dinero... [Te da un puñado de monedas de oro.]  Eres bienvenido al Malloy cuando quieras...}{¡Lo tienes! Eso es estupendo, muchacha. Muchas gracias por la ayuda. Aquí tienes el dinero... [Te da un puñado de monedas de oro.]  Eres bienvenida al Malloy cuando quieras...}{}{}{}{qu1086 4, $$500}
+{110}{K:}{}{1}{}{84}{}
+{111}{E:}{}{1}{}{0}{}
+{114}{¿De verdad? Es una lástima, muchacho. Me imaginaba que ocurriría algo así. ¿Pudiste ver quién lo hizo?}{¿De verdad? Es una lástima, muchacha. Me imaginaba que ocurriría algo así. ¿Pudiste ver quién lo hizo?}{}{}{}{qu1086 6}
+{115}{No... uh, no lo dijeron...}{}{5}{}{120}{}
+{116}{Sí... fue Malek Nebbs, del Clan Maug...}{}{5}{}{125}{gf2180 1}
+{117}{Uh... no saber...}{}{-4}{}{120}{}
+{118}{¡Sí-í! ¿Hombre llamar Malo Nens?}{}{-4}{}{125}{gf2180 1}
+{120}{Lo siento mucho, chico. Gracias por intentar ayudarme, de todos modos... aquí tienes 100 monedas de oro por las molestias...}{Lo siento mucho, muchacha. Gracias por intentar ayudarme, de todos modos... aquí tienes 100 monedas de oro por las molestias...}{}{}{}{$$100}
+{121}{K:}{}{1}{}{84}{}
+{122}{E:}{}{1}{}{0}{}
+{125}{¡Nebbs! Ese hijo de... ¡Le mataré!  ¡Lo juro!}{¡Nebbs! Ese hijo de... ¡Le mataré!  ¡Lo juro!}{}{}{}{}
+{126}{¡Shhh!  ¡Caleb!  ¡Baja la voz!}{}{5}{}{135}{}
+{127}{¡De acuerdo!  Estoy contigo, Caleb... ¡Acabemos con ese cabrón!}{}{5}{}{-2}{}
+{128}{Quizás debería marcharme... que tengas un buen día, Caleb...}{}{5}{}{-2}{}
+{130}{¡Caleb!  ¡Callar!  Aquí hombres malos...}{}{-4}{}{135}{}
+{132}{¡Sí!  ¡Machacar Nebbs!}{}{-4}{}{-2}{}
+{133}{E:}{}{-4}{}{-2}{}
+{134}{}{}{}{}{}{}
+{135}{¡Estos muchachos no me asustan!  ¡A Caleb Malloy no se le roba!  ¡Nebbs acaba de cometer un gran error!}{¡Estos muchachos no me asustan!  ¡A Caleb Malloy no se le roba!  ¡Nebbs acaba de cometer un gran error!}{}{}{}{}
+{136}{No quiero saber nada más de esto... buenos días, Caleb...}{}{5}{}{-2}{}
+{137}{Uh... ¡Yo marchar!  ¡A-diós!}{}{-4}{}{-2}{}
+{138}{El viejo Nebbs tiene suerte de no estar aquí. ¡La próxima vez que le vea, es hombre muerto!  ¡Y me importa un huevo el Clan Maug!}{El viejo Nebbs tiene suerte de no estar aquí. ¡La próxima vez que le vea, es hombre muerto!  ¡Y me importa un huevo el Clan Maug!}{}{}{}{}
+{139}{K:}{}{1}{}{84}{}
+{140}{E:}{}{1}{}{0}{}
+{143}{¡Ahí estás, Nebbs!  ¡Te voy a partir tu raquítico cuello!}{¡Ahí estás, Nebbs!  ¡Te voy a partir tu raquítico cuello!}{}{}{}{}
+{145}{¿Qué quieres saber sobre el Hervidero?}{¿Qué quieres saber sobre el Hervidero?}{}{}{}{}
+{146}{¿Quiénes son el Clan Maug y la Banda de Pollock?}{}{5}{}{159}{}
+{147}{¿Hay alguna tienda en el Hervidero?}{}{5}{}{175}{}
+{148}{¿Dónde se puede uno alojar en el Hervidero?}{1}{5}{}{183}{}
+{149}{¿Dónde se puede alojar una mujer en el Hervidero?}{0}{5}{}{183}{}
+{150}{Tengo algunas preguntas más generales...}{}{5}{}{84}{}
+{152}{Uh... ¿Quién Clan Miau y Banda Pollos...?}{}{-4}{}{159}{}
+{153}{¿Dónde comprar cosas en Hervidero?}{}{-4}{}{175}{}
+{154}{¿Dónde yo dormir en Hervidero?}{}{-4}{}{183}{}
+{155}{Uh... otras preguntas...}{}{-4}{}{84}{}
+{156}{E:}{}{1}{}{0}{}
+{159}{Pollock es un medio-ogro que dirige a una mezcolanza de Gamberros aquí, en el Hervidero... no están muy organizados, entiéndeme, pero son depravados y crueles.}{Pollock es un medio-ogro que dirige a una mezcolanza de Gamberros aquí, en el Hervidero... no están muy organizados, entiéndeme, pero son depravados y crueles.}{}{}{}{}
+{160}{¿Y el Clan Maug?}{}{5}{}{163}{}
+{161}{¿Y qué pascha con el Clan Mug?}{}{-4}{}{163}{}
+{163}{El Clan de Darian Maug está compuesto sobre todo por orcos y semiorcos. Él actúa con más disimulo, pero es tan de fiar como una víbora Bangeliana.}{El Clan de Darian Maug está compuesto sobre todo por orcos y semiorcos. Él actúa con más disimulo, pero es tan de fiar como una víbora Bangeliana. De todos modos, si te unes a alguna, la otra banda irá a por tu pellejo. Hay que tener cuidado con quién se trabaja en el Hervidero...}{}{}{}{}
+{164}{¿Con cuál de las bandas se trabaja mejor?}{}{5}{}{167}{}
+{165}{¿Cuál mejor para trabajar?}{}{-4}{}{167}{}
+{167}{Bueno, eso es difícil de decir, muchacho. Si te unes a alguna, la otra banda irá a por tu pellejo. Hay que tener cuidado con quién se trabaja en el Hervidero... una vez te decidas, no hay vuelta atrás...}{Bueno, eso es difícil de decir, muchacha. Si te unes a alguna, la otra banda irá a por tu pellejo. Hay que tener cuidado con quién se trabaja en el Hervidero... una vez te decidas, no hay vuelta atrás...}{}{}{}{}
+{168}{Entiendo. Unas preguntas más sobre el Hervidero...}{}{5}{}{145}{}
+{169}{Unas preguntas más generales...}{}{5}{}{84}{}
+{171}{¡Va-le! Más preguntas de Hervidero...}{}{-4}{}{145}{}
+{172}{Uh... otras preguntas...}{}{-4}{}{84}{}
+{173}{E:}{}{1}{}{0}{}
+{175}{No hay mucho que comprar por aquí. El viejo Mellin Bungerton, el mediano, tiene un carromato con mercancías por aquí cerca. Normalmente tiene cosas en venta, y la mayoría son robadas...}{No hay mucho que comprar por aquí. El viejo Mellin Bungerton, el mediano, tiene un carromato con mercancías por aquí cerca. Normalmente tiene cosas en venta, y la mayoría son robadas...}{}{}{}{}
+{176}{Ya veo. Unas preguntas más sobre el Hervidero...}{}{5}{}{145}{}
+{177}{Unas preguntas más generales...}{}{5}{}{84}{}
+{179}{¡Va-le! Más preguntas de Hervidero...}{}{-4}{}{145}{}
+{180}{Uh... otras preguntas...}{}{-4}{}{84}{}
+{181}{E:}{}{1}{}{0}{}
+{183}{Aquí en el Hervidero no hay muchos sitios donde un desconocido pueda echar una cabezada, muchacho. A lo mejor puedes intentarlo con la vieja Madre Tilley... tiene una chabola justo al oeste de aquí. A veces acoge a uno o dos huéspedes, si se fía de ellos...}{Aquí en el Hervidero no hay muchos sitios donde una desconocida pueda echar una cabezada, muchacha. A lo mejor puedes intentarlo con la vieja Madre Tilley... tiene una chabola justo al oeste de aquí. A veces acoge a uno o dos huéspedes, si se fía de ellos...}{}{}{}{}
+{184}{Entiendo. Unas preguntas más sobre el Hervidero...}{}{5}{}{145}{}
+{185}{Unas preguntas más generales...}{}{5}{}{84}{}
+{187}{¡Va-le! Más preguntas de Hervidero...}{}{-4}{}{145}{}
+{188}{Uh... otras preguntas...}{}{-4}{}{84}{}
+{189}{E:}{}{1}{}{0}{}
+{191}{[Se ríe socarronamente.] ¿No me digas? Crees que te las puedes arreglar solito por el Hervidero, ¿eh?  Entonces supongo que no necesitarás mis consejos. Creo que me callaré la boca sobre las cosas que pasan por aquí...}{[Se ríe socarronamente.] ¿No me digas? Crees que te las puedes arreglar solita por el Hervidero, ¿eh?  Entonces supongo que no necesitarás mis consejos. Creo que me callaré la boca sobre las cosas que pasan por aquí...}{}{}{}{}
+{192}{Mejor así. Y ahora, ¿se puede conseguir algún trabajo por aquí?}{}{5}{}{54}{lf1 1}
+{193}{¡Espera! Quizás he hablado demasiado rápido, Caleb...}{}{5}{}{196}{re +5}
+{194}{E:}{}{5}{}{0}{}
+{196}{[Se ríe, y da una palmada en la barra con la mano.] Quizá no seas tan estúpido como pareces, muchacho. No te iría mal escuchar lo que el viejo Caleb tiene que decir sobre el Hervidero...}{[Se ríe, y da una palmada en la barra con la mano.] Quizá no seas tan estúpida como pareces, muchacha. No te iría mal escuchar lo que el viejo Caleb tiene que decir sobre el Hervidero...}{}{}{}{}
+{197}{K:}{}{5}{}{84}{}
+{198}{E:}{}{5}{}{0}{}
+{200}{[Caleb examina el cadáver de Nebbs.]  Je. Parece que alguien se ha encargado ya de él. El cabrón se llevó su merecido...}{[Caleb examina el cadáver de Nebbs.]  Je. Parece que alguien se ha encargado ya de él. El cabrón se llevó su merecido...}{}{}{}{}
+{201}{K:}{}{5}{}{84}{}
+{202}{E:}{}{5}{}{0}{}
+

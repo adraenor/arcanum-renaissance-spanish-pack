@@ -1,0 +1,208 @@
+{1}{¿Qué?  ¿Quién sois vos para entrar ilegalmente en las estancias de nuestro establecimiento comercial?  ¡Identifícaos inmediatamente!}{¿Qué?  ¿Quién sois vos para entrar ilegalmente en las estancias de nuestro establecimiento comercial?  ¡Identifícaos inmediatamente!}{}{}{}{}
+{2}{Disculpad la intromisión, pero necesito cierta información desesperadamente.}{}{5}{lf7 0}{10}{lf7 1}
+{3}{¿Establecimiento comercial?  ¡Esto es una casa de los horrores!}{}{5}{lf1 0}{118}{re -5, lf1 1}
+{4}{Creo que después de lo que he visto, será mejor que seáis VOS el que os identifiquéis.}{}{5}{lf2 0}{127}{lf2 1}
+{5}{Yo de vos controlaría mi lengua, mago.}{}{5}{}{223}{lc2 1}
+{6}{Lo siento mucho, buen hombre.  Ahora mismo tomaré el camino hasta la puerta...}{}{5}{}{146}{}
+{7}{Ohh... ¿Quién tú?  Yo no muy listo...}{}{-4}{}{}{co, fl 273}
+{10}{¿Información?  Habéis invadido nuestra casa y nuestro negocio por necesitar cierta información?  ¡Eso es absolutamente ridículo!}{¿Información?  Habéis invadido nuestra casa y nuestro negocio por necesitar cierta información?  ¡Eso es absolutamente ridículo!}{}{}{}{lc1 1}
+{11}{Sí, y lo lamentaréis si no sois comunicativo.}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{12}{Volved a hablar con descaro, y os las veréis con Magnus.}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{13}{Sí, y lo lamentaréis si no sois comunicativo.}{}{5}{lc2 1, pa -6411}{}{co, fl 238}
+{14}{Volved a hablar con descaro, y os las veréis con Magnus.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{15}{Puedo aseguraros que es de la máxima importancia.}{}{5}{}{20}{}
+{16}{¿Esto también es vuestra casa?  ¡Fijaos, hombre!  ¡Si es una cripta!}{}{5}{lf1 0}{118}{re -5, lf1 1}
+{17}{Tal vez tengáis razón.  Con tu permiso.}{}{5}{}{146}{}
+{20}{¡Seré yo quien juzgue lo que es importante en mi propia casa!  ¡Qué podríais tener que saber que justifique este ultraje!}{¡Seré yo quien juzgue lo que es importante en mi propia casa!  ¡Qué podríais tener que saber que justifique este ultraje!}{}{}{}{}
+{21}{Vuestra actitud deja mucho que desear, mago.}{}{5}{lc2 0}{223}{lc2 1}
+{22}{Vuestra actitud deja mucho que desear, mago.}{}{5}{lc2 1}{}{co, fl 238}
+{23}{¿Exactamente qué está pasando aquí?}{}{5}{lf2 0}{127}{lf2 1}
+{24}{Necesito averiguar la identidad de uno de vuestros clientes...}{}{5}{}{28}{}
+{25}{Tal vez tengáis razón.  Con tu permiso.}{}{5}{}{146}{}
+{28}{¡Imposible!  Incluso en el caso de que estuvierais aquí por negocios legítimos, ¡nosotros en P. Schuyler e Hijos nunca traicionaríamos la confidencialidad de nuestros clientes!  Ni pensarlo siquiera...}{¡Imposible!  Incluso en el caso de que estuvierais aquí por negocios legítimos, ¡nosotros en P. Schuyler e Hijos nunca traicionaríamos la confidencialidad de nuestros clientes!  Ni pensarlo siquiera...}{}{}{}{}
+{29}{Como si este espectáculo de Monstruos S.A. tuviera algo que ver con la legitimidad... }{}{5}{lf1 0}{118}{lf1 1}
+{30}{¿Cuál ES vuestro negocio, señor?}{}{5}{lf2 0}{127}{lf2 1}
+{31}{Estoy extremadamente cerca de dejaros en QUIEBRA.}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{32}{Mi amigo Magnus y yo vamos a dejaros en QUIEBRA.}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{33}{Estoy extremadamente cerca de dejaros en QUIEBRA.}{}{5}{lc2 1, pa -6411}{}{co, fl 238}
+{34}{Mi amigo Magnus y yo vamos a dejaros en QUIEBRA.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{35}{Escuchad, no estoy aquí para causar problemas, pero HE VISTO bastante...}{}{5}{}{38}{}
+{36}{Creo que ya es hora de irse.}{}{5}{}{146}{}
+{38}{Sííí, habéis visto, ¿verdad?  Me habéis puesto en un buen aprieto.  Supongo que habrá algo que se pueda decir para encontrar la mejor salida a una mala situación.  Y vos sois insistente, os concederé eso...}{Sííí, habéis visto, ¿verdad?  Me habéis puesto en un buen aprieto.  Supongo que habrá algo que se pueda decir para encontrar la mejor salida a una mala situación.  Y vos sois insistente, os concederé eso...}{}{}{}{}
+{39}{Un autentico aprieto, sí.  Uno que solamente podría costaros...}{}{5}{lf3 0}{163}{lf3 1}
+{40}{Habéis hablado como el auténtico lameculos que sois, señor.}{}{5}{pa -6411, lc2 0}{223}{lc2 1}
+{41}{Magnus y yo os tenemos encasillado como lameculos, mago.}{}{5}{pa 6411, lc2 1}{}{co, fl 238}
+{42}{Apreciaría cualquier conocimiento que podáis tener en relación a un anillo.}{}{5}{in 2804}{46}{}
+{43}{Sólo preguntaba por cierta información sobre un anillo que tuve una vez.}{}{5}{ni 2804}{46}{}
+{44}{Creo que tomaré el camino hasta la puerta.}{}{5}{}{146}{}
+{46}{¿Un anillo?  ¿Por qué pensáis que podría saber algo sobre semejante cosa?  Hemos vendido miles de anillos...  ¿Qué distinguiría a éste de los demás?}{¿Un anillo?  ¿Por qué pensáis que podría saber algo sobre semejante cosa?  Hemos vendido miles de anillos...  ¿Qué distinguiría a éste de los demás?}{}{}{}{}
+{47}{Por favor, señor.  Echadle simplemente un vistazo. [Le enseñas el anillo.]}{}{5}{in 2804}{50}{}
+{48}{¿Podrías escuchar un momento por favor?  [Le describes el anillo.]}{}{5}{ni 2804}{50}{}
+{50}{Ah sí. Ya veo... un anillo con sello.  Y esas letras G.B... Muy probablemente pertenecen al individuo que nos compró el anillo.}{Ah sí. Ya veo... un anillo con sello.  Y esas letras G.B... Muy probablemente pertenecen al individuo que nos compró el anillo.}{}{}{}{lc1 2}
+{51}{¡Dejad de exponer lo que es obvio!  ¡Decid el nombre del propietario!}{}{5}{}{168}{}
+{52}{Yo supuse lo mismo.  ¿Podríais decirme la identidad del propietario?}{}{5}{}{56}{}
+{53}{Ya estoy hasta la coronilla de vuestros pomposos balbuceos.}{}{5}{lc2 0}{223}{lc2 1}
+{54}{Ya estoy hasta la coronilla de vuestros pomposos balbuceos.}{}{5}{lc2 1}{}{co, fl 238}
+{56}{Bien, parece que estamos ante una encrucijada, amigo mío.  Nosotros, la familia Schuyler, hemos sido comerciantes durante más de 400 años.  Nunca en todo este tiempo hemos traicionado la confianza de un cliente.  ¡Y a pesar de todo aquí estáis, y habéis visto demasiado!}{Bien, parece que estamos ante una encrucijada, amigo mío.  Nosotros, la familia Schuyler, hemos sido comerciantes durante más de 400 años.  Nunca en todo este tiempo hemos traicionado la confianza de un cliente.  ¡Y a pesar de todo aquí estáis, y habéis visto demasiado!}{}{}{}{lc1 3}
+{57}{¿Pero QUÉ he visto exactamente?  ¿Qué está pasando aquí abajo?}{}{5}{}{65}{}
+{58}{Sería mucho más interesante para vos que me diérais lo que quiero.}{}{5}{lf3 0}{163}{lf3 1}
+{59}{Tengo una solución permanente para vuestra perversidad, Schuyler.}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{60}{Magnus y yo os ofrecemos una solución permanente para vuestra perversidad.}{}{5}{lc2 0, pa 6411}{223}{lc21}
+{61}{Tengo una solución permanente para vuestra perversidad, Schuyler.}{}{5}{lc2 1, pa -6411}{}{co, fl 238}
+{62}{Magnus y yo os ofrecemos una solución permanente para vuestra perversidad.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{63}{Realmente debo irme...}{}{5}{}{146}{}
+{65}{Supongo que no habrá nada malo en decíroslo ahora.  Soy Winston Schuyler, y estos son mis hermanos, Edward y Niles.  El apellido Schuyler es un apellido antiguo... una de las familias más antiguas de todo Arcanum... nuestro linaje se remonta a la Era de las Leyendas y más allá.  Y siempre, desde el mismísimo principio, hemos practicado las más oscuras artes...}{Supongo que no habrá nada malo en decíroslo ahora.  Soy Winston Schuyler, y estos son mis hermanos, Edward y Niles.  El apellido Schuyler es un apellido antiguo... una de las familias más antiguas de todo Arcanum... nuestro linaje se remonta a la Era de las Leyendas y más allá.  Y siempre, desde el mismísimo principio, hemos practicado las más oscuras artes...}{}{}{}{lc1 4}
+{66}{¿Qué queréis decir exactamente con las 'más oscuras artes'?}{}{5}{}{74}{}
+{67}{Los viejos linajes deben terminar en algún momento, Winston.}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{68}{Magnus y yo terminaremos con el linaje de los Schuyler, aquí mismo.}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{69}{Los viejos linajes deben terminar en algún momento, Winston.}{}{5}{lc2 1, pa -6411}{}{co, fl 238}
+{70}{Magnus y yo terminaremos con el linaje de los Schuyler, aquí mismo.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{71}{Tal vez será mejor que me vaya.}{}{5}{}{146}{}
+{74}{Nigromancia, mi curioso amigo.  Conjurar a los espíritus, hablar con fantasmas, la animación de muertos incurables.  Los Schuylers son una familia que emplea su tiempo en tierras crepusculares, encapuchados por la muerte y las sombras... }{Nigromancia, mi curiosa amiga.  Conjurar a los espíritus, hablar con fantasmas, la animación de muertos incurables.  Los Schuylers son una familia que emplea su tiempo en tierras crepusculares, encapuchados por la muerte y las sombras... }{}{}{}{lc1 5, lf8 1}
+{75}{Ya veo.  Eso explica los zombis enanos.  Son obra vuestra.}{}{5}{}{83}{}
+{76}{¿Nigromancia?  ¿Ése habéis sido siempre el negocio de la familia?}{}{5}{lf6 0}{173}{}
+{77}{¡Ah! ¿Y qué me decís si os envío a las tierras del crepúsculo para siempre?}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{78}{¡Ah! ¿Y qué me decís si Magnus y yo os enviamos a las tierras del crepúsculo para siempre?}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{79}{¡Ah! ¿Y qué me decís si os envío a las tierras del crepúsculo para siempre?}{}{5}{lc2 1, pa -6411}{}{co, fl 238}
+{80}{¡Ah! ¿Y qué me decís si Magnus y yo os enviamos a las tierras del crepúsculo para siempre?}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{81}{¡Bueno, bueno!  ¡Mirad que hora es!  Hora de irse.}{}{5}{}{146}{}
+{83}{Sí.  No es tan cruel como pudierais pensar... Estos cuerpos hace mucho tiempo que ya no son útiles para nadie.  No tienen alma y son muy buenos para cavar.  Y teniendo en cuenta la recompensa que hemos hallado aquí, en esta tumba de enanos, han sido extremadamente útiles...}{Sí.  No es tan cruel como pudierais pensar... Estos cuerpos hace mucho tiempo que ya no son útiles para nadie.  No tienen alma y son muy buenos para cavar.  Y teniendo en cuenta la recompensa que hemos hallado aquí, en esta tumba de enanos, han sido extremadamente útiles...}{}{}{}{lc1 6}
+{84}{¿Así que, pensáis que profanar a los enanos muertos está bien?}{}{5}{lf4 0}{208}{lf4 0}
+{85}{¿Y vuestra familia siempre habéis estado en el negocio de la nigromancia?}{}{5}{lf8 0}{173}{}
+{86}{¿Y construisteis vuestra tienda sobre esta tumba de enanos?}{}{5}{}{90}{}
+{87}{Ya me iba...}{}{5}{}{146}{}
+{90}{Sí... descubrimos la tumba hace más de 150 años, antes de que Tarant llegara a ser una gran ciudad.  Así que nuestra familia abandonó su domicilio en la vieja Caladon y se trasladó aquí.  No nos apenaría dejar esto... algunos de los residentes han empezado a sospechar de nuestras actividades.}{Sí... descubrimos la tumba hace más de 150 años, antes de que Tarant llegara a ser una gran ciudad.  Así que nuestra familia abandonó su domicilio en la vieja Caladon y se trasladó aquí.  No nos apenaría dejar esto... algunos de los residentes han empezado a sospechar de nuestras actividades.}{}{}{}{lc1 7}
+{91}{No quiero ofender, pero puedo entender porqué podrían estar un poco suspicaces...}{}{5}{}{94}{}
+{92}{¿Sospechar?  ¡Sois unos monstruos!  ¡Por supuesto que sospechan!}{}{5}{lf4 0}{200}{lf4 1}
+{94}{Desgraciadamente, entiendo vuestro punto de vista.  El mundo, para alguien como nosotros, se está quedando pequeño.  De manera que muy pocos recuerdan ya las viejas costumbres, cuando la magia era parte de todo y de todos. Hubo un tiempo en el que éramos legítimos comerciantes, y nadie prestaba atención a nuestras operaciones...}{Desgraciadamente, entiendo vuestro punto de vista.  El mundo, para alguien como nosotros, se está quedando pequeño.  De manera que muy pocos recuerdan ya las viejas costumbres, cuando la magia era parte de todo y de todos. Hubo un tiempo en el que éramos legítimos comerciantes, y nadie prestaba atención a nuestras operaciones...}{}{}{}{lc1 8}
+{95}{Por desgracia, no puedo ignorar lo que habéis hecho aquí.}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{96}{Magnus y yo hemos venido a enmendar la tragedia de estos enanos.}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{97}{Por desgracia, no puedo ignorar lo que habéis hecho aquí.}{}{5}{lc2 1, pa -6411}{}{co, fl 238}
+{98}{Magnus y yo hemos venido a enmendar la tragedia de estos enanos.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{99}{Parece, como dijisteis, que estamos ante una encrucijada.  ¿Adónde ir?}{}{5}{}{103}{}
+{100}{Te dejo con vuestro mundo, señor.  Es hora de decir adiós...}{}{5}{}{146}{}
+{103}{Sí  ¿A dónde?  Parece que yo tengo algo que vos necesitáis, y vos retenéis algo nuestro también... nuestro anonimato.  Aquí no hemos estado causando ningún mal a nadie... Las almas de estos enanos se fueron hace mucho, y nosotros somos los propietarios de la tierra sobre la que yace esta tumba...}{Sí  ¿A dónde?  Parece que yo tengo algo que vos necesitáis, y vos retenéis algo nuestro también... nuestro anonimato.  Aquí no hemos estado causando ningún mal a nadie... Las almas de estos enanos se fueron hace mucho, y nosotros somos los propietarios de la tierra sobre la que yace esta tumba...}{}{}{}{lc1 9}
+{104}{¿No creéis que los enanos podrían considerar todo esto una atrocidad?}{}{5}{}{208}{}
+{105}{¿Cómo podéis pensar que haría la vista gorda ante vuestros crímenes?}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{106}{Magnus y yo no tenemos ganas de negociar.  Parad y dejadlo.}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{107}{¿Cómo podéis pensar que haría la vista gorda ante vuestros crímenes?}{}{5}{lc2 1, pa -6411}{}{co, fl 238}
+{108}{Magnus y yo no tenemos ganas de negociar.  Parad y dejadlo.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{110}{Sí, creo que eso sería posible.  Si accedéis a no decir nada sobre nuestras operaciones comerciales, yo averiguaré para vos a quién pertenece este anillo. ¿Estamos de acuerdo?}{Sí, creo que eso sería posible.  Si accedéis a no decir nada sobre nuestras operaciones comerciales, yo averiguaré para vos a quién pertenece este anillo. ¿Estamos de acuerdo?}{}{}{}{}
+{111}{De acuerdo.}{}{5}{pa -6411}{274}{ru 2036, gf2345 1}
+{112}{De acuerdo.}{}{5}{pa 6411}{-10}{}
+{113}{Lo siento, pero no puedo dejar que continúe esta farsa.}{}{5}{ pa -6411}{}{co, fl 238}
+{114}{¡Estúpido!  ¡Como si yo fuera a traicionar a Magnus y a su pueblo enano!}{}{5}{pa 6411}{}{co, fl 238}
+{118}{¿Irrumpís en mi casa, y aún tenéis el descaro de insultarme?  ¿Tenéis alguna idea de los poderes que puedo invocar para resistiros, desconocido?  ¡Tenebrosos ríos de imágenes y sueños distorsionados, fragmentos de pesadillas, los desgarrados y crispados gritos de los desesperados y los condenados...!}{¿Irrumpís en mi casa, y aún tenéis el descaro de insultarme?  ¿Tenéis alguna idea de los poderes que puedo invocar para resistiros, desconocida?  ¡Tenebrosos ríos de imágenes y sueños distorsionados, fragmentos de pesadillas, los desgarrados y crispados gritos de los desesperados y los condenados...!}{}{}{}{}
+{119}{Mis disculpas.  Sólo necesito el nombre de uno de vuestros clientes...}{}{5}{}{28}{}
+{120}{Amenazadme de nuevo, mago, y estáis acabado.}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{121}{A Magnus y a mí no nos preocupan demasiado vuestras amenazas, mago.}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{122}{Amenazadme de nuevo, mago, y estáis acabado.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{123}{A Magnus y a mí no nos preocupan demasiado vuestras amenazas, mago.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{124}{Comprendo.  Tal vez podrías decirme quién sois...}{}{5}{}{127}{}
+{125}{Creo que es hora de tomar la salida...}{}{5}{}{146}{}
+{127}{Seré yo quien haga las preguntas aquí.  Es evidente que no tenéis NI idea de con quienes habéis tropezado... Y vuestra situación sólo está empeorando.  No voy a preguntarlo de nuevo. ¿POR QUÉ ESTÁIS AQUÍ?}{Seré yo quien haga las preguntas aquí.  Es evidente que no tenéis NI idea de con quienes habéis tropezado... Y vuestra situación sólo está empeorando.  No voy a preguntarlo de nuevo. ¿POR QUÉ ESTÁIS AQUÍ?}{}{}{}{}
+{128}{De acuerdo, de acuerdo.  Tengo una imperiosa necesidad de cierta información...}{}{5}{lf7 0}{10}{lf7 1}
+{129}{Bien.  Echadle un vistazo a este anillo, por favor... [Le enseñas el anillo.]}{}{5}{in 2804, lc1 1}{50}{}
+{130}{Bien.  Yo solía tener este anillo, sabéis... [Describes el anillo.]}{}{5}{ni 2804, lc1 1}{50}{}
+{131}{Por favor, sólo necesito conocer la identidad del propietario del anillo...}{}{5}{lc1 2}{56}{}
+{132}{Muy bien, pero me gustaría saber qué está pasando aquí abajo.}{}{5}{lc1 3}{65}{}
+{133}{Bien.  ¿Pero antes dijisteis algo sobre las más oscuras artes?}{}{5}{lc1 4}{74}{}
+{134}{De acuerdo.  ¿Estos zombis... Son obra vuestra?}{}{5}{lc1 5}{83}{}
+{135}{De acuerdo... ¡Pero y esta tienda! ¿La construisteis justo encima de la tumba de los enanos?}{}{5}{lc1 6}{90}{}
+{136}{Bien.  ¿Pero podéis entender porqué la gente puede pensar que sois un poco extraño?}{}{5}{lc1 7}{103}{}
+{137}{Muy bien.  Parece que estamos en un punto muerto.  ¿Adónde vamos?}{}{5}{lc1 8}{110}{}
+{138}{Es oportuno que estemos en una tumba.  Váis a necesitar una.}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{139}{Magnus y yo vamos a enterraros aquí, bufón.}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{140}{Es oportuno que estemos en una tumba.  Váis a necesitar una.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{141}{Magnus y yo vamos a enterraros aquí, bufón.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{142}{No estamos de acuerdo.  Quizás será mejor que me vaya...}{}{5}{}{146}{}
+{146}{En eso estáis equivocado, desconocido.  No vais a ir a NINGÚN SITIO hasta que me hayáis dicho exactamente porqué estáis aquí. Cualquier intento por vuestra parte de salir antes de eso encontrará una ENORME resistencia.}{En eso estáis equivocada, desconocida.  No vais a ir a NINGÚN SITIO hasta que me hayáis dicho exactamente porqué estáis aquí. Cualquier intento por vuestra parte de salir antes de eso encontrará una ENORME resistencia.}{}{}{}{}
+{147}{De acuerdo, de acuerdo.  Necesito desesperadamente cierta información...}{}{5}{lf7 0}{10}{lf7 1}
+{148}{Bien.  Echadle un vistazo a este anillo, por favor...  [Le enseñas el anillo.]}{}{5}{in 2804, lc1 1}{50}{}
+{149}{Bien.  Yo solía tener este anillo, sabéis... [Describes el anillo.]}{}{5}{ni 2804, lc1 1}{50}{}
+{150}{Por favor, sólo necesito conocer la identidad del propietario del anillo...}{}{5}{lc1 2}{56}{}
+{151}{Muy bien, pero me gustaría saber que está pasando aquí abajo.}{}{5}{lc1 3}{65}{}
+{152}{Bien.  ¿Pero antes dijisteis algo sobre las más oscuras artes?}{}{5}{lc1 4}{74}{}
+{153}{De acuerdo.  ¿Estos zombis... Son obra vuestra?}{}{5}{lc1 5}{83}{}
+{154}{De acuerdo... ¡Pero y esta tienda! ¿La construisteis justo encima de la tumba de los enanos?}{}{5}{lc1 6}{90}{}
+{155}{Bien.  ¿Pero podéis entender porqué la gente puede pensar que sois un poco extraño?}{}{5}{lc1 7}{94}{}
+{156}{Muy bien.  Parece que estamos en un punto muerto.  ¿Adónde vamos?}{}{5}{lc1 8}{103}{}
+{157}{Bien.  ¿Podemos llegar a algún tipo de acuerdo?}{}{5}{lc1 9}{110}{}
+{158}{Me temo que sois VOS quien habéis cometido una terrible equivocación...}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{159}{Creo que ya estamos hartos de ti, necio.}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{160}{Me temo que sois VOS quien habéis cometido una terrible equivocación...}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{161}{Creo que ya estamos hartos de ti, necio.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{163}{Y ahora un chantaje, ¿verdad?  Mi paciencia se está acabando cada vez más.  Tal vez la hora de las palabras haya pasado...}{Y ahora un chantaje, ¿verdad?  Mi paciencia se está acabando cada vez más.  Tal vez la hora de las palabras haya pasado...}{}{}{}{}
+{164}{Sólo estoy tratando de conseguir algunas respuestas...}{}{5}{}{127}{}
+{165}{Yo diría que esa hora lleva retraso.  VUESTRA hora, también.}{}{5}{lc2 0}{223}{}
+{166}{Yo diría que esa hora lleva retraso.  VUESTRA hora, también.}{}{5}{lc2 1}{}{co, fl 238}
+{168}{No estáis en disposición de pedir nada, estúpido.  Tranquilizaos, o me veré forzado a tranquilizaros yo.}{No estáis en disposición de pedir nada, estúpida.  Tranquilizaos, o me veré forzado a tranquilizaros yo.}{}{}{}{}
+{169}{Disculpad mi temeridad, por favor.  Tengo una gran inquietud por resolver esto...}{}{5}{}{56}{}
+{170}{Esto no tiene sentido.  No recibiré ordenes de alguien como vos...}{}{5}{lc2 0}{223}{}
+{171}{Esto no tiene sentido.  No recibiré ordenes de alguien como vos...}{}{5}{lc2 1}{}{co, fl 238}
+{173}{Sí... durante tantas generaciones como las que han sido registradas en nuestro volumen familiar, los Schuyler han caminado con las almas de los muertos.  Mi tatara-tatara-tatarabuelo fue un Conjurador-Testigo de los jefes de la Guerra de Clanes, cuando las grandes máquinas de los enanos demolieron ciudades y montañas...}{Sí... durante tantas generaciones como las que han sido registradas en nuestro volumen familiar, los Schuyler han caminado con las almas de los muertos.  Mi tatara-tatara-tatarabuelo fue un Conjurador-Testigo de los jefes de la Guerra de Clanes, cuando las grandes máquinas de los enanos demolieron ciudades y montañas...}{}{}{}{}
+{174}{Interesante... Continuad, por favor...}{}{5}{}{177}{}
+{175}{Comprendo.  Hablemos sobre estos zombis.  ¿Son obra vuestra?}{}{5}{}{83}{}
+{177}{Como os dije antes, podemos remontar nuestra historia hasta la Era de las Leyendas, donde los grandes Nigromantes gobernaban con el Concilio Élfico. Los días en que el poderoso Kerghan, tal vez el primero de nuestra especie, combatió la Maldición de Kree en las Brechas de la Muerte, y hasta las mismas piedras ardieron allí por tres días durante su fallecimiento...}{Como os dije antes, podemos remontar nuestra historia hasta la Era de las Leyendas, donde los grandes Nigromantes gobernaban con el Concilio Élfico. Los días en que el poderoso Kerghan, tal vez el primero de nuestra especie, combatió la Maldición de Kree en las Brechas de la Muerte, y hasta las mismas piedras ardieron allí por tres días durante su fallecimiento...}{}{}{}{}
+{178}{Eso es fascinante.  ¿Cómo entrasteis en el negocio?}{}{5}{}{181}{}
+{179}{¿Y estos zombis?  ¿Sois vos el responsable?}{}{5}{}{83}{}
+{181}{Oh, es simplemente tal y como vienen las cosas.  Mi abuelo, Basil Schuyler, decidió que estaba cansado del estigma que se había alzado sobre nuestra familia.  Ya sabéis, por regla general la mayoría de la gente tiende a apartarse de los Nigromantes...}{Oh, es simplemente tal y como vienen las cosas.  Mi abuelo, Basil Schuyler, decidió que estaba cansado del estigma que se había alzado sobre nuestra familia.  Ya sabéis, por regla general la mayoría de la gente tiende a apartarse de los Nigromantes...}{}{}{}{}
+{182}{Sí, puedo entender por qué.  ¿Y entonces?}{}{5}{}{184}{}
+{184}{Bueno, se trasladó a Caladon y abrió allí un pequeño negocio.  P. Schuyler e Hijos.  Mi padre y mi tío eran los dos aún bastante jóvenes, pero poderosos en las artes.  Usaron sus poderes para localizar artefactos perdidos, e hicieron negocios vendiendo joyas raras y únicas.  Como podéis ver, el negocio nos ha ido bastante bien.}{Bueno, se trasladó a Caladon y abrió allí un pequeño negocio.  P. Schuyler e Hijos.  Mi padre y mi tío eran los dos aún bastante jóvenes, pero poderosos en las artes.  Usaron sus poderes para localizar artefactos perdidos, e hicieron negocios vendiendo joyas raras y únicas.  Como podéis ver, el negocio nos ha ido bastante bien.}{}{}{}{ru 2035}
+{185}{Yo diría que sí.  ¿Construyó vuestra familia esta tienda sobre la tumba?}{}{5}{}{90}{}
+{186}{¿Y qué hay de ese negocio con los Cinco Ciegos?}{}{5}{gf1025 1, lf9 0}{189}{lf9 1}
+{187}{He oído rumores sobre un comerciante de gemas de Arland...}{}{5}{gf1025 1, lf10 0}{193}{lf10 1}
+{189}{El de los Cinco Ciegos fue un caso extraño... uno que nunca fue resuelto por las autoridades, y sólo se relacionó con nosotros debido a la venta de unos colgantes de rubíes.  Nosotros no tuvimos absolutamente nada que ver con los asesinatos.  Puede que los hubieran asesinado simplemente para atraer hacia nosotros una atención no deseada... a veces los hombres de negocios son aún peores que los más curtidos criminales...}{El de los Cinco Ciegos fue un caso extraño... uno que nunca fue resuelto por las autoridades, y sólo se relacionó con nosotros debido a la venta de unos colgantes de rubíes.  Nosotros no tuvimos absolutamente nada que ver con los asesinatos.  Puede que los hubieran asesinado simplemente para atraer hacia nosotros una atención no deseada... a veces los hombres de negocios son aún peores que los más curtidos criminales...}{}{}{}{}
+{190}{Ya veo.  ¿Y el comerciante de gemas de Arland?}{}{5}{lf10 0}{193}{lf10 1}
+{191}{Extraño, debo decir.  ¿Construyó vuestra familia esta tienda sobre la tumba?}{}{5}{}{90}{}
+{193}{Ese hombre estaba enfermo antes de que ni siquiera le viéramos.  Nuestro encuentro fue una legitima transacción comercial.  Por desgracia, su muerte posterior fue provocada inevitablemente por su débil constitución.}{Ese hombre estaba enfermo antes de que siquiera le viéramos.  Nuestro encuentro fue una legitima transacción comercial.  Por desgracia, su muerte posterior fue provocada inevitablemente por su débil constitución.}{}{}{}{}
+{194}{¿Y los Cinco Ciegos?}{}{5}{lf9 0}{189}{lf9 1}
+{195}{Comprendo.  ¿Entonces, vuestra familia construyó esta tienda sobre la tumba enana? }{}{5}{}{90}{}
+{200}{¿En serio?  ¿Hay algo más monstruoso que los leñadores que talan los árboles habitados por los espíritus de los elfos sagrados?  ¿O los grandes industriales que abren túneles de trenes con explosivos, atravesando las rocas de sangre sagradas de las antiguas tribus de Ogros?  Aquí, a nuestra pequeña empresa apenas se le puede llamar monstruosa...}{¿En serio?  ¿Hay algo más monstruoso que los leñadores que talan los árboles habitados por los espíritus de los elfos sagrados?  ¿O los grandes industriales que abren túneles de trenes con explosivos, atravesando las rocas de sangre sagradas de las antiguas tribus de Ogros?  Aquí, a nuestra pequeña empresa apenas se le puede llamar monstruosa...}{}{}{}{}
+{201}{Cierto.  Cierto.  Aunque vuestro negocio aquí está un poco en el lado de los extraños.}{}{5}{}{94}{}
+{202}{Vuestras justificaciones son poco consistentes.  Yo diría que vuestra valía también lo es.}{}{5}{lc2 0}{223}{}
+{203}{Vuestras justificaciones son poco consistentes.  Yo diría que vuestra valía también lo es.}{}{5}{lc2 1}{}{co, fl 238}
+{208}{Esta tumba es de un clan olvidado hace mucho... El mero hecho de que yazca aquí, en las tierras bajas, y no en las montañas, indica que lo más probable es que se les considerara un pueblo enano inferior.  De hecho, es muy posible que fueran desterrados... Ya sabéis que el verdadero hogar de un enano está SIEMPRE en las cavernas labradas a mano en la roca de las montañas...}{Esta tumba es de un clan olvidado hace mucho... El mero hecho de que yazca aquí, en las tierras bajas, y no en las montañas, indica que lo más probable es que se les considerara un pueblo enano inferior.  De hecho, es muy posible que fueran desterrados... Ya sabéis que el verdadero hogar de un enano está SIEMPRE en las cavernas labradas a mano en la roca de las montañas...}{}{}{}{}
+{209}{Bien, me habéis convencido.  ¿Tal vez podamos llegar a un acuerdo?}{}{5}{}{110}{}
+{210}{No acepto eso.  ¿Cómo podéis estar seguro?}{}{5}{pa -6411}{213}{}
+{211}{Mi amigo Magnus, aquí presente, puede ofenderse por vuestras palabras.}{}{5}{pa 6411}{213}{}
+{213}{Lo siento, pero mirad las evidencias.  La calidad de los trabajos en piedra que hay aquí son de baja calidad, la mayor parte de las joyas que hemos sacado de aquí están tan mal hechas que hemos tenido que fundirlas para nuestros propios usos, ¡y mirad!... no hay escritos en los muros... Estos enanos podrían muy bien haber sido analfabetos...}{Lo siento, pero mirad las evidencias.  La calidad de los trabajos en piedra que hay aquí son de baja calidad, la mayor parte de las joyas que hemos sacado de aquí están tan mal hechas que hemos tenido que fundirlas para nuestros propios usos, ¡y mirad!... no hay escritos en los muros... Estos enanos podrían muy bien haber sido analfabetos...}{}{}{}{}
+{214}{Es un sólido argumento.  ¿Podemos llegar a un acuerdo?}{}{5}{}{110}{}
+{215}{¡Alto!  ¡Estáis hablando de un pueblo antiguo y orgulloso!}{}{5}{pa -6411}{218}{}
+{216}{¡Alto ahí!  ¡Estos eran los antepasados de Magnus!}{}{5}{pa 6411}{218}{}
+{218}{¡Lo siento, pero la evidencia es irrefutable!  Mirad a esos zombis enanos... todos tienen la frente hundida, muchos tienen defectos físicos como dedos de más en los pies, los ojos muy juntos.  ¡Probablemente, ningún enano afirmaría que estos extravagantes enanos son su pueblo!}{¡Lo siento, pero la evidencia es irrefutable!  Mirad a esos zombis enanos... todos tienen la frente hundida, muchos tienen defectos físicos como dedos de más en los pies, los ojos muy juntos.  ¡Probablemente, ningún enano afirmaría que estos extravagantes enanos son su pueblo!}{}{}{}{}
+{219}{Me habéis convencido.  ¿Podemos llegar a un acuerdo?}{}{5}{}{110}{}
+{220}{¡Dios mío!  ¡No escucharé más!  ¡Prepárate para morir!}{}{5}{pa -6411}{}{co, fl 207}
+{221}{¡Qué!  ¡Magnus y yo vengaremos a estos enanos!  ¡Al ataque!}{}{5}{pa 6411}{}{co, fl 207}
+{223}{No me pongáis a prueba, desconocido.  Aquí no toleraré tanta insolencia.  Volved a insultarme o a amenazarme, y os destruiré...}{No me pongáis a prueba, desconocida.  Aquí no toleraré tanta insolencia.  Volved a insultarme o a amenazarme, y os destruiré...}{}{}{}{}
+{224}{De acuerdo, de acuerdo.  Necesito desesperadamente cierta información...}{}{5}{lf7 0}{10}{lf7 1}
+{225}{Bien.  Echadle un vistazo a este anillo, por favor...  [Le enseñas el anillo.]}{}{5}{lc1 1, in 2804}{50}{}
+{226}{Bien.  Yo solía tener este anillo, sabéis... [Describes el anillo.]}{}{5}{lc1 1, ni 2804}{50}{}
+{227}{Por favor, sólo necesito conocer la identidad del propietario del anillo...}{}{5}{lc1 2}{56}{}
+{228}{Muy bien, pero me gustaría saber que está pasando aquí abajo.}{}{5}{lc1 3}{65}{}
+{229}{Bien.  ¿Pero antes dijisteis algo sobre las más oscuras artes?}{}{5}{lc1 4}{74}{}
+{230}{De acuerdo.  ¿Estos zombis...son obra vuestra?}{}{5}{lc1 5}{83}{}
+{231}{De acuerdo... ¡Pero y esta tienda! ¿La construisteis justo encima de la tumba de los enanos?}{}{5}{lc1 6}{90}{}
+{232}{Bien.  ¿Pero podéis entender porqué la gente puede pensar que sois un poco extraño?}{}{5}{lc1 7}{94}{}
+{233}{Muy bien.  Parece que estamos en un punto muerto.  ¿Adónde vamos?}{}{5}{lc1 8}{103}{}
+{234}{Bien.  ¿Podemos llegar a algún tipo de acuerdo?}{}{5}{lc1 9}{110}{}
+{235}{Quizás no me expliqué con claridad.  Vos no me interesáis.}{}{5}{pa -6411}{}{co, fl 237}
+{236}{Quizás no me expliqué con claridad.  Vos no me interesáis.}{}{5}{pa 6411}{}{co, fl 237}
+{238}{¡Ya basta!  ¡Vos os lo habéis buscado!  ¡Rendíos a la oscuridad...!}{¡Ya basta!  ¡Vos os lo habéis buscado!  ¡Rendíos a la oscuridad...!}{}{}{}{}
+{244}{Lo siento muchísimo por vuestro amigo, pero son las contingencias de los negocios.  ¡Bien!  Para que lo sepáis.  Nuestros archivos aquí abajo son muy extensos, así que podríamos tardar horas en encontrar lo que estamos buscando.  Tengo una forma mejor.  Le preguntaremos a mi padre, Pelonious Schuyler.}{Lo siento muchísimo por vuestro amigo, pero son las contingencias de los negocios.  ¡Bien!  Para que lo sepáis.  Nuestros archivos aquí abajo son muy extensos, así que podríamos tardar horas en encontrar lo que estamos buscando.  Tengo una forma mejor.  Le preguntaremos a mi padre, Pelonious Schuyler.}{}{}{}{ru 2037, gf2345 1}
+{245}{¿Vuestro padre?  ¿Y donde está?}{}{5}{}{247}{}
+{247}{Bien, él está y no está aquí.  Como podéis ver, hemos preservado sus despojos terrenales aquí abajo... ése de ahí es su cuerpo, sentado en su silla acolchada apoyada contra la pared.}{Bien, él está y no está aquí.  Como podéis ver, hemos preservado sus despojos terrenales aquí abajo... ése de ahí es su cuerpo, sentado en su silla acolchada apoyada contra la pared.}{}{}{}{}
+{248}{Hmmm.  Me he desorientado... ¿Es ésta una práctica nigromántica corriente?}{}{5}{}{250}{}
+{250}{En realidad no.  Pero en su testamento mi padre insistió en que le... err... exhibiéramos así.  Siempre tuvo una actitud muy protectora con el negocio, y ésta fue su manera de recordarnos las pautas de los Schuyler...}{En realidad no.  Pero en su testamento, mi padre insistió en que le... err... exhibiéramos así.  Siempre tuvo una actitud muy protectora con el negocio, y ésta fue su manera de recordarnos las pautas de los Schuyler...}{}{}{}{}
+{251}{Sin ánimo de ofender, pero, ¿cómo es de comunicativo un... err... cadáver putrefacto?}{}{5}{}{253}{}
+{253}{Excepto en los casos de reanimación, el nigromante raramente trata con la carne... nosotros conversamos con los espíritus de los muertos.  Estos despojos actúan sólo como un medio para nuestra inminente conversación.  Nuestro padre tiene tan poco que hacer con su cuerpo como vuestro espíritu con las ropas que lleváis vos ahora mismo.  ¿Comprendéis?}{Excepto en los casos de reanimación, el nigromante raramente trata con la carne... nosotros conversamos con los espíritus de los muertos.  Estos despojos actúan sólo como un medio para nuestra inminente conversación.  Nuestro padre tiene tan poco que hacer con su cuerpo como vuestro espíritu con las ropas que lleváis vos ahora mismo.  ¿Comprendéis?}{}{}{}{}
+{254}{Por supuesto.  En un poco inquietante, pero creo que podré manejarlo.}{}{5}{}{256}{}
+{256}{Muy bien.  Procedamos.  Ahora invocaremos al otro lado, al lugar de las sombras y tinieblas... acudimos a vos, espíritu de Pelonious Schuyler, quien anda ahora donde nosotros sólo podemos mirar.  ¿Nos escucháis...?}{Muy bien.  Procedamos.  Ahora invocaremos al otro lado, al lugar de las sombras y tinieblas... acudimos a vos, espíritu de Pelonious Schuyler, quien anda ahora donde nosotros sólo podemos mirar.  ¿Nos escucháis...?}{}{}{}{}
+{257}{Sí, sí... Continuad con ello, entonces...}{}{5}{}{-15}{}
+{263}{Ha sido un placer hacer negocios con vos.  Buena suerte a donde quiera que os lleven vuestros viajes.}{Ha sido un placer hacer negocios con vos.  Buena suerte a donde quiera que os lleven vuestros viajes.}{}{}{}{}
+{273}{¡Por los dioses!  ¡Un idiota de solemnidad ha violado nuestro santuario interior, hermanos míos!  ¡No podemos permitirlo!  ¡Matémosle de inmediato!}{¡Por los dioses!  ¡Una idiota de solemnidad ha violado nuestro santuario interior, hermanos míos!  ¡No podemos permitirlo!  ¡Matémosle de inmediato!}{}{}{}{}
+{274}{¡Muy bien!  Y para que lo sepáis.  Nuestros archivos aquí abajo son muy extensos, así que podríamos tardar horas en encontrar lo que estamos buscando.  Tengo una forma mejor.  Le preguntaremos a mi padre, Pelonious Schuyler.}{¡Muy bien!  Ahora, sobre vuestra información.  Nuestros archivos aquí abajo son muy extensos, así que podríamos tardar horas en encontrar lo que estamos buscando.  Tengo una forma mejor.  Le preguntaremos a mi padre, Pelonious Schuyler.}{}{}{}{}
+{275}{¿Vuestro padre?  ¿Y donde está?}{}{5}{}{247}{}
+{276}{Me temo que vais a tener que encargaros de vuestro amigo Magnus antes de que podamos continuar hablando, amigo mío...}{Me temo que vais a tener que encargaros de vuestro amigo Magnus antes de que podamos continuar hablando, amiga mía...}{}{}{}{}
+{277}{Por favor hablad con mi padre... os espera...}{Por favor hablad con mi padre... os espera...}{}{}{}{}
+

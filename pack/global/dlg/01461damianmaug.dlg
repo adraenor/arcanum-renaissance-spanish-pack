@@ -1,0 +1,110 @@
+{1}{[Ante ti se encuentra un hombre guapo y vestido de forma impecable. Aunque es de constitución delgada, parece rodearle un aura amenazante.] Ahh, el hombre nuevo. Por favor, entra, entra. He oído lo que has hecho con Morfo. Debe haber sido un trabajo difícil. Todos los de esa..."clase" suelen ser unos adversarios astutos.}{[Ante ti se encuentra un hombre guapo y vestido de forma impecable. Aunque es de constitución delgada, parece rodearle un aura amenazante.] Ahh, la mujer nueva. Por favor, entra, entra. He oído lo que has hecho con Morfo. Debe haber sido un trabajo difícil. Todos los de esa..."clase" suelen ser unos adversarios astutos.}{}{}{}{}
+{2}{¿De su "clase"? ¿Qué era exactamente?}{}{5}{}{15}{lf0 0, lf6 1}
+{3}{Él, hombre serpiente que nunca ver antes.}{}{-4}{}{15}{lf0 0, lf6 1}
+{4}{No creo que fuera tan difícil de matar.}{}{5}{ch15, lf4 0}{95}{re+10, lf0 0}
+{5}{He oído que podríais tener un trabajo para mi.}{}{5}{}{25}{lf0 0, re+5}
+{6}{¿Tener trabajo y pagar?}{}{-4}{}{25}{}
+{14}{E:}{}{1}{}{0}{lf0 1}
+{15}{Era un descendiente de la Legión Negra. Hace tiempo, durante la Edad de las Leyendas, Zalakar el atrevido creó la Legión Negra. Era un mago excepcional de verdad. ¡Cogió a un montón de Orcos y les dio la habilidad de transformarse en unas criaturas temibles! ¡Es brillante! [Sacude su cabeza con tristeza.] Hoy en día la gente carece de tal ingenio.}{Era un descendiente de la Legión Negra. Hace tiempo, durante la Edad de las Leyendas, Zalakar el atrevido creó la Legión Negra. Era un mago excepcional de verdad. ¡Cogió a un montón de Orcos y les dio la habilidad de transformarse en unas criaturas temibles! ¡Es brillante! [Sacude su cabeza con tristeza.] Hoy en día la gente carece de tal ingenio.}{}{}{}{ru2134}
+{16}{Habéis demostrado un ingenio increíble al crear aquí vuestro imperio.}{}{5}{ch15, lf5 0}{115}{re+5}
+{17}{Estoy de acuerdo. Demasiados imitadores, no hay casi nada que sea nuevo.}{}{5}{ch15, lf5 0}{115}{re+10}
+{18}{He oído que podríais tener un trabajo para mi.}{}{5}{lf5 0}{25}{re+5}
+{19}{¿Tener trabajo y pagar?}{}{-4}{}{25}{}
+{20}{He oído que podríais tener un trabajo para mi.}{}{5}{lf5 1}{105}{}
+{24}{E:}{}{1}{}{0}{lf1 1}
+{25}{¿Directo al grano, eh? Me gusta vuestro estilo directo, señor. Bueno, ¿quizás conozcáis a mi homólogo antagonista, Pollock? Un individuo desdichado. Sin estilo, sin originalidad. Muy tosco. Bueno, ya estoy cansado de que sea la espina en mi costado, ¿me seguís?}{¿Directa al grano, eh? Me gusta vuestro estilo directo, señora. Bueno, ¿quizás conozcáis a mi homólogo antagonista, Pollock? Un individuo desdichado. Sin estilo, sin originalidad. Muy tosco. Bueno, ya estoy cansado de que sea la espina en mi costado, ¿me seguís?}{}{}{}{qu1090 1}
+{26}{Por supuesto. Os gustaría que "desapareciera".}{}{5}{}{35}{}
+{27}{¿Seguiros a dónde? ¿Vamos a alguna parte? Me gusta ir a los sitios.}{}{-4}{}{135}{}
+{35}{Exacto. El trabajo serán 1.500 monedas. ¿Os interesa?}{Exacto. El trabajo serán 1.500 monedas. ¿Os interesa?}{}{}{}{}
+{36}{Lo intentaré. ¿Qué he de saber?}{}{5}{ha-14, gf2187 0}{45}{qu1090 2}
+{37}{Un trabajo así de peligroso os costará 1.600 monedas, como mínimo.}{}{5}{ha15, gf2187 0}{65}{}
+{38}{¿Quizás pueda persuadiros de que me suministréis un arma?}{}{5}{ps12, gf2187 0}{-15}{}
+{39}{Ya me he encargado del Sr. Pollock.}{}{5}{gf2187 1}{155}{}
+{40}{Un trabajo así de peligroso os costará 1.600 monedas, como mínimo.}{}{5}{ha-14, gf2187 0}{210}{}
+{44}{No lo creo, pero gracias por la oferta. Buenos días.}{}{5}{}{0}{lf2 1}
+{45}{Por ser maldito con la falta de estilo, el muy cretino escoge encerrarse dentro de su casa. Pero, ¿qué se puede experar de un medio-orco? Hemos tenido agentes vigilando su casa durante horas hasta tarde y nunca lo hemos visto poner un pié fuera de la casa, aunque durante esas horas, se le ha visto por la ciudad. Es muy curioso. Su casa está al sur del Hervidero, pero yo no recomendaría un asalto directo.}{Por ser maldito con la falta de estilo, el muy cretino escoge encerrarse dentro de su casa. Pero, ¿qué se puede experar de un medio-orco? Hemos tenido agentes vigilando su casa durante horas hasta tarde y nunca lo hemos visto poner un pié fuera de la casa, aunque durante esas horas, se le ha visto por la ciudad. Es muy curioso. Su casa está al sur del Hervidero, pero yo no recomendaría un asalto directo.}{}{}{}{}
+{47}{Entonces, ¿cómo entro en su casa?}{}{5}{}{55}{}
+{55}{Quizás podáis usar la misma entrada que usa él para entrar y salir de su casucha. Pero sobre la naturaleza de esta entrada, no puedo imaginar cuál es.}{Quizás podáis usar la misma entrada que usa él para entrar y salir de su casucha. Pero sobre la naturaleza de esta entrada, no puedo imaginar cuál es.}{}{}{}{ru2135}
+{56}{Regresaré cuando nuestro amigo, el Sr. Pollock, ya no exista.}{}{5}{}{-18}{}
+{57}{Quería preguntaros sobre Morfo antes de irme.}{}{5}{lf6 0, gf2186 1}{240}{lf6 1}
+{65}{[Su cara se reaviva con una sonrisa siniestra.] Una negociación hábil no os dará nada más que mi respeto, amigo mío. [Piensa durante un momento.] 1.600 monedas es un precio justo por sacarme de encima a ese parásito, ya tenéis un trato.}{[Su cara se reaviva con una sonrisa siniestra.] Una negociación hábil no os dará nada más que mi respeto, amiga mía. [Piensa durante un momento.] 1.600 monedas es un precio justo por sacarme de encima a ese parásito, ya tenéis un trato.}{}{}{}{}
+{66}{Regresaré cuando nuestro amigo, el Sr. Pollock, ya no exista.}{}{5}{}{-18}{lf3 1, qu1090 2}
+{67}{Quería preguntaros sobre Morfo antes de irme.}{}{5}{lf6 0, gf2186 1}{240}{lf6 1}
+{75}{Normalmente no haría esto, pero me siento obligado a ayudaros por alguna razón. Aquí tenéis un invento moderno que he adquirido recientemente. Se llama un rifle de repetición - tiene toda la potencia de un rifle, pero con una cadencia de disparo increíble.}{Normalmente no haría esto, pero me siento obligado a ayudaros por alguna razón. Aquí tenéis un invento moderno que he adquirido recientemente. Se llama un rifle de repetición - tiene toda la potencia de un rifle, pero con una cadencia de disparo increíble.}{}{}{}{}
+{76}{Os agradezco esto, pero no estoy interesado por la tecnología.}{}{5}{ta-30}{85}{}
+{77}{Regresaré cuando nuestro amigo, el Sr. Pollock, ya no exista.}{}{5}{}{-18}{qu1090 2}
+{78}{Quería preguntaros sobre Morfo antes de irme.}{}{5}{lf6 0, gf2186 1}{240}{lf6 1}
+{85}{Bueno, entonces, debería ser una tarea sencilla llevarlo a Tarant y venderlo allí. Es un arma valiosa, deberías obtener un buen precio por ella.}{Bueno, entonces, debería ser una tarea sencilla llevarlo a Tarant y venderlo allí. Es un arma valiosa, deberías obtener un buen precio por ella.}{}{}{}{}
+{86}{Regresaré cuando nuestro amigo, el Sr. Pollock, ya no exista.}{}{5}{}{-18}{qu1090 2}
+{95}{¡Bravíssimo! ¡Excelente! Me gusta vustro estilo, señor. Es tan raro que conozca a alguien con la facilidad para los negocios, como en este caso.}{¡Bravíssimo! ¡Excelente! Me gusta vustro estilo, señora. Es tan raro que conozca a alguien con la facilidad para los negocios, como en este caso.}{}{}{}{}
+{96}{He oído que podríais tener un trabajo para mi.}{}{5}{}{105}{}
+{97}{Era un pájaro extraño, de veras. Mira que transformarse en una serpiente como esa.}{}{5}{}{15}{lf5 1}
+{104}{Gracias por vuestro tiempo, debo irme.}{}{5}{}{0}{lf4 1}
+{105}{¿Directo al grano, eh? Me gusta vuestro estilo directo, señor. Bueno, ¿quizás conozcáis a mi homólogo antagonista, Pollock? Un individuo desdichado. Sin estilo, sin originalidad. Muy tosco. Bueno, ya estoy cansado de que sea la espina en mi costado, ¿me seguís?}{¿Directa al grano, eh? Me gusta vuestro estilo directo, señora. Bueno, ¿quizás conozcáis a mi homólogo antagonista, Pollock? Un individuo desdichado. Sin estilo, sin originalidad. Muy tosco. Bueno, ya estoy cansado de que sea la espina en mi costado, ¿me seguís?}{}{}{}{}
+{106}{Por supuesto. Os gustaría que "desapareciera".}{}{5}{}{35}{}
+{115}{¡Bravíssimo! ¡Excelente! Me gusta vustro estilo, señor. Es tan raro que conozca a alguien con la facilidad para los negocios, como en este caso.}{¡Bravíssimo! ¡Excelente! Me gusta vustro estilo, señora. Es tan raro que conozca a alguien con la facilidad para los negocios, como en este caso.}{}{}{}{}
+{116}{He oído que podríais tener un trabajo para mi.}{}{5}{}{125}{}
+{124}{Gracias por vuestro tiempo, debo irme.}{}{5}{}{0}{lf4 1}
+{125}{¿Directo al grano, eh? Me gusta vuestro estilo directo, señor. Bueno, ¿quizás conozcáis a mi homólogo antagonista, Pollock? Un individuo desdichado. Sin estilo, sin originalidad. Muy tosco. Bueno, ya estoy cansado de que sea la espina en mi costado, ¿me seguís?}{¿Directa al grano, eh? Me gusta vuestro estilo directo, señora. Bueno, ¿quizás conozcáis a mi homólogo antagonista, Pollock? Un individuo desdichado. Sin estilo, sin originalidad. Muy tosco. Bueno, ya estoy cansado de que sea la espina en mi costado, ¿me seguís?}{}{}{}{}
+{126}{Por supuesto. Os gustaría que "desapareciera".}{}{5}{}{35}{}
+{135}{Creía que quizás teníais algún tipo de dificultad para conversar, pero ahora veo que mis sospechas iniciales eran correctas. Sois un completo imbécil. [Suspira.] ¿QUERÉIS MATAR HOMBRE MALO POR MI?}{Creía que quizás teníais algún tipo de dificultad para conversar, pero ahora veo que mis sospechas iniciales eran correctas. Sois una completa imbécil. [Suspira.] ¿QUERÉIS MATAR HOMBRE MALO POR MI?}{}{}{}{}
+{136}{Vale.}{}{-4}{gf2187 0}{145}{qu1090 2}
+{137}{No.}{}{-4}{gf2187 0}{0}{lf2 1}
+{138}{Ya matar tipo.}{}{-4}{gf2187 1}{165}{}
+{145}{Os pagaré 1.000 monedas por matar a Pollock. Necesitaréis encontrar la forma de entrar en su casa, hacia el sur del Hervidero, ya que nunca se marcha de ahí y...[te mira] oh, olvídadlo. Lo más seguro es que rompáis la puerta principal. Volved cuando esté muerto. Buenos días.}{Os pagaré 1.000 monedas por matar a Pollock. Necesitaréis encontrar la forma de entrar en su casa, hacia el sur del Hervidero, ya que nunca se marcha de ahí y...[te mira] oh, olvídadlo. Lo más seguro es que rompáis la puerta principal. Volved cuando esté muerto. Buenos días.}{}{}{}{}
+{146}{Grooar.}{}{-4}{}{-18}{}
+{155}{Me gustáis más cada minuto que pasa. Aquí tenéis las 1.500 monedas. Ahora, si me perdonáis, soy un hombre ocupado y debo volver a mi trabajo.}{Me gustáis más cada minuto que pasa. Aquí tenéis las 1.500 monedas. Ahora, si me perdonáis, soy un hombre ocupado y debo volver a mi trabajo.}{}{}{}{$$1500, qu1090 4}
+{156}{Gracias y buenos días.}{}{5}{}{0}{}
+{165}{Me gustáis más cada minuto que pasa. Aquí tenéis las 1.000 monedas. Ahora, si me perdonáis, soy un hombre ocupado y debo volver a mi trabajo.}{Me gustáis más cada minuto que pasa. Aquí tenéis las 1.000 monedas. Ahora, si me perdonáis, soy un hombre ocupado y debo volver a mi trabajo.}{}{}{}{$$1000, qu1090 4}
+{166}{E:}{}{-4}{}{0}{}
+{175}{¿Qué estáis haciendo aquí? Habéis cometido un error gravísimo, y ahora lo pagaréis con vuestra vida.}{¿Qué estáis haciendo aquí? Habéis cometido un error gravísimo, y ahora lo pagaréis con vuestra vida.}{}{}{}{}
+{180}{Veo que habéis vuelto.}{Veo que habéis vuelto.}{}{}{}{}
+{181}{He oído que podríais tener un trabajo para mi.}{}{5}{qu1090 1}{35}{}
+{182}{He oído que podríais tener un trabajo para mi.}{}{5}{qu1090 0}{25}{}
+{183}{¿Tener trabajo y pagar?}{}{-4}{qu1090 1}{35}{}
+{184}{¿Tener trabajo y pagar?}{}{-4}{qu1090 0}{25}{}
+{185}{Pollock no os molestará más.}{}{5}{gf2187 1, qu1090 2}{220}{}
+{186}{Tipo malo muerto.}{}{-4}{gf2187 1, qu1090 2}{220}{}
+{187}{He reconsiderado vuestra oferta.}{}{5}{lf2 1, qu1090 1}{200}{}
+{188}{Mataré a hombre malo.}{}{-4}{lf2 1, qu1090 1}{145}{}
+{189}{Quería preguntaros sobre la transformación de Morfo.}{}{5}{lf6 0, gf2186 1}{250}{lf6 1}
+{199}{E:}{}{1}{}{0}{}
+{200}{El trabajo serán 1.500 monedas, ¿es una suma aceptable?}{El trabajo serán 1.500 monedas, ¿es una suma aceptable?}{}{}{}{}
+{201}{Lo intentaré. ¿Qué he de saber?}{}{5}{ha-14, gf2187 0}{45}{}
+{202}{Un trabajo así de peligroso os costará 1.600 monedas, como mínimo.}{}{5}{ha15, gf2187 0}{65}{}
+{203}{¿Quizás pueda persuadiros de que me suministréis un arma?}{}{5}{ps12, gf2187 0}{-15}{}
+{204}{Ya me he encargado del Sr. Pollock.}{}{5}{gf2187 1}{155}{}
+{205}{Un trabajo así de peligroso os costará 1.600 monedas, como mínimo.}{}{5}{ha-14, gf2187 0}{210}{}
+{209}{No lo creo, pero gracias por la oferta. Buenos días.}{}{5}{}{0}{lf2 1}
+{210}{No lo creo. Mi oferta se mantiene.}{No lo creo. Mi oferta se mantiene.}{}{}{}{}
+{211}{Lo intentaré. ¿Qué he de saber?}{}{5}{ha-14, gf2187 0}{45}{qu1090 2}
+{212}{No importa, ya está muerto.}{}{5}{gf2187 1}{155}{}
+{213}{¿Quizás pueda persuadiros de que me suministréis un arma?}{}{5}{ps12, gf2187 0}{-15}{}
+{219}{Entonces tendré que pensármelo. Buenos días.}{}{5}{}{0}{}
+{220}{Me gustáis más cada minuto que pasa. Aquí tenéis las 1.500 monedas. Ahora, si me perdonáis, soy un hombre ocupado y debo volver a mi trabajo.}{Me gustáis más cada minuto que pasa. Aquí tenéis las 1.500 monedas. Ahora, si me perdonáis, soy un hombre ocupado y debo volver a mi trabajo.}{}{}{}{qu1090 4}
+{221}{E:}{}{-4}{}{0}{$$1000}
+{222}{Gracias y buenos días.}{}{5}{lf3 1}{0}{$$1600}
+{223}{Gracias y buenos días.}{}{5}{lf3 0}{0}{$$1500}
+{224}{Quería preguntaros sobre Morfo antes de irme.}{}{5}{lf6 0, gf2186 1}{265}{lf6 1}
+{230}{¿Y hoy cómo está mi asesino favorito?}{¿Y hoy cómo está mi asesina favorita?}{}{}{}{}
+{240}{Era un descendiente de la Legión Negra. Hace tiempo, durante la Edad de las Leyendas, Zalakar el atrevido creó la Legión Negra. Era un mago excepcional de verdad. ¡Cogió a un montón de Orcos y les dio la habilidad de transformarse en unas criaturas temibles! ¡Es brillante! [Sacude su cabeza con tristeza.] Hoy en día la gente carece de tal ingenio.}{Era un descendiente de la Legión Negra. Hace tiempo, durante la Edad de las Leyendas, Zalakar el atrevido creó la Legión Negra. Era un mago excepcional de verdad. ¡Cogió a un montón de Orcos y les dio la habilidad de transformarse en unas criaturas temibles! ¡Es brillante! [Sacude su cabeza con tristeza.] Hoy en día la gente carece de tal ingenio.}{}{}{}{ru2134}
+{241}{Acepto. Y pronto le faltará al mundo un Sr. Pollock.}{}{5}{}{-18}{}
+{250}{Era un descendiente de la Legión Negra. Hace tiempo, durante la Edad de las Leyendas, Zalakar el atrevido creó la Legión Negra. Era un mago excepcional de verdad. ¡Cogió a un montón de Orcos y les dio la habilidad de transformarse en unas criaturas temibles! ¡Es brillante! [Sacude su cabeza con tristeza.] Hoy en día la gente carece de tal ingenio.}{Era un descendiente de la Legión Negra. Hace tiempo, durante la Edad de las Leyendas, Zalakar el atrevido creó la Legión Negra. Era un mago excepcional de verdad. ¡Cogió a un montón de Orcos y les dio la habilidad de transformarse en unas criaturas temibles! ¡Es brillante! [Sacude su cabeza con tristeza.] Hoy en día la gente carece de tal ingenio.}{}{}{}{ru2134}
+{251}{He oído que podríais tener un trabajo para mi.}{}{5}{qu1090 1}{35}{}
+{252}{He oído que podríais tener un trabajo para mi.}{}{5}{qu1090 0}{25}{}
+{253}{¿Tener trabajo y pagar?}{}{-4}{qu1090 1}{35}{}
+{254}{¿Tener trabajo y pagar?}{}{-4}{qu1090 0}{25}{}
+{255}{Pollock no os molestará más.}{}{5}{gf2187 1, qu1090 2}{220}{}
+{256}{Tipo malo muerto.}{}{-4}{gf2187 1, qu1090 2}{220}{}
+{257}{He reconsiderado vuestra oferta.}{}{5}{lf2 1, qu1090 1}{200}{}
+{258}{Mataré a hombre malo.}{}{-4}{lf2 1, qu1090 1}{145}{}
+{259}{E:}{}{1}{}{0}{}
+{265}{Era un descendiente de la Legión Negra. Hace tiempo, durante la Edad de las Leyendas, Zalakar el atrevido creó la Legión Negra. Era un mago excepcional de verdad. ¡Cogió a un montón de Orcos y les dio la habilidad de transformarse en unas criaturas temibles! ¡Es brillante! [Sacude su cabeza con tristeza.] Hoy en día la gente carece de tal ingenio.}{Era un descendiente de la Legión Negra. Hace tiempo, durante la Edad de las Leyendas, Zalakar el atrevido creó la Legión Negra. Era un mago excepcional de verdad. ¡Cogió a un montón de Orcos y les dio la habilidad de transformarse en unas criaturas temibles! ¡Es brillante! [Sacude su cabeza con tristeza.] Hoy en día la gente carece de tal ingenio.}{}{}{}{ru2134}
+{266}{Muy interesante. Ha sido un placer hacer negocios, señor.}{}{5}{}{0}{}
+{267}{}{}{}{}{}{}
+{268}{}{}{}{}{}{}
+{269}{}{}{}{}{}{}
+{270}{Oh, qué bien volverte a ver de nuevo, Virgil. [Sonríe con sarcasmo.] Ha pasado tiempo desde que no muestras tu cara por el Hervidero.}{Oh, qué bien volverte a ver de nuevo, Virgil. [Sonríe con sarcasmo.] Ha pasado tiempo desde que no muestras tu cara por el Hervidero.}{}{}{}{lf10 1}
+{271}{¿Virgil? ¿De qué está hablando? ¿Le conoces?}{}{5}{}{-22}{}
+{272}{¿De qué hablar, Voigool?}{}{-4}{}{-22}{}
+

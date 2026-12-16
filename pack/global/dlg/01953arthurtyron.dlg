@@ -1,0 +1,114 @@
+{1}{¿Qué queréis? ¿Qué estáis haciendo aquí? Trabajáis para ellos, ¿no es así?}{¿Qué queréis? ¿Qué estáis haciendo aquí? Trabajáis para ellos, ¿no es así?}{}{}{}{ }
+{2}{¿Que trabajo para quién?}{}{5}{}{10}{lf3 1 }
+{3}{Sí, trabajo para ellos.}{}{5}{}{100}{lf3 1 }
+{4}{¿Hurgh?}{}{-4}{}{10}{lf3 1 }
+{9}{E:}{}{1}{}{0}{ }
+{10}{[Se queda callado un segundo, mirando a todas partes, tal vez buscando la mejor vía de escape.] Vos ya sabéis quién. Al fin ha llegado el día, ¿verdad? ¿Arthur Tyron se ha hecho tan peligroso para que no se le permita seguir con vida?}{[Se queda callado un segundo, mirando a todas partes, tal vez buscando la mejor vía de escape.] Vos ya sabéis quién. Al fin ha llegado el día, ¿verdad? ¿Arthur Tyron se ha hecho tan peligroso para que no se le permita seguir con vida?}{}{}{}{gf2605 1 }
+{11}{¿Sois Arthur Tyron? De Cesare me envió.}{}{5}{qa1155 1}{225}{ }
+{12}{¿De qué habláis? Me he perdido.}{}{5}{qu1155 0}{20}{lf3 0 }
+{13}{Oofah. Gurg.}{}{-4}{}{20}{ }
+{14}{Exactamente. Espero que hayáis rezado vuestras oraciones.}{}{5}{}{130}{ }
+{20}{No tenéis ni idea, ¿no? Si no sois uno de ellos, ¿qué estáis haciendo aquí?}{No tenéis ni idea, ¿no? Si no sois una de ellos, ¿qué estáis haciendo aquí?}{}{}{}{ }
+{21}{Simplemente estoy de viaje, buscando aventuras.}{}{5}{}{0}{fl 221}
+{22}{Yo buscar alventa... ¡Venturas!}{}{-4}{}{30}{ }
+{28}{Yo irme.}{}{-4}{}{0}{ }
+{29}{Nada, sólo pasaba por aquí. Que tengáis un buen día.}{}{5}{}{0}{ }
+{30}{¿Buscando aventuras, decís? [Baja la voz.] Si estáis hablando en serio, ¡tengo una aventura cuyas ramificaciones pueden derrocar al gobierno de Tarant!}{¿Buscando aventuras, decís? [Baja la voz.] Si estáis hablando en serio, ¡tengo una aventura cuyas ramificaciones pueden derrocar al gobierno de Tarant!}{}{}{}{ }
+{34}{¿Hurgh?}{}{-4}{ra-8}{40}{ }
+{35}{¿Hurgh?}{}{-4}{ra8}{150}{ }
+{39}{E:}{}{-4}{}{0}{lf1 1 }
+{40}{[Vuelve a mirar a todas partes, con recelo.] ¿Os habéis preguntado de dónde provienen todos esos Medio-Ogros? Hace cien años, un Medio-Ogro era algo raro, habitualmente era el resultado de violaciones y pillaje. Pero las mujeres humanas no estaban... preparadas para dar a luz a un bebé del tamaño de un Medio-Ogro.}{[Vuelve a mirar a todas partes, con recelo.] ¿Os habéis preguntado de dónde provienen todos esos Medio-Ogros? Hace cien años, un Medio-Ogro era algo raro, habitualmente era el resultado de violaciones y pillaje. Pero las mujeres humanas no estaban... preparadas para dar a luz a un bebé del tamaño de un Medio-Ogro.}{}{}{}{ }
+{41}{Eso es algo bastante extraño, nunca hubiera pensado en eso antes.}{}{5}{}{50}{ }
+{42}{¿Qué significar nacer?}{}{-4}{}{50}{ }
+{50}{[Se acerca a ti, sudando profusamente.] ¡Los están criando! Están esclavizando mujeres y las obligan a aparearse con Ogros. ¡Como lo oís!}{[Se acerca a ti, sudando profusamente.] ¡Los están criando! Están esclavizando mujeres y las obligan a aparearse con Ogros. ¡Como lo oís!}{}{}{}{ }
+{52}{¿Quién? ¿Quién está haciendo eso?}{}{5}{}{60}{ }
+{53}{¿Quién estar en eso?}{}{-4}{}{60}{ }
+{60}{¡Los gnomos! ¡Los gnomos del Ayuntamiento Industrial de Tarant! ¿No os habéis dado cuenta de que cada gnomo parece tener siempre por lo menos uno o dos Medio-Ogros siguiéndolo a todas partes? Los han estado criando a cambio de protección.}{¡Los gnomos! ¡Los gnomos del Ayuntamiento Industrial de Tarant! ¿No os habéis dado cuenta de que cada gnomo parece tener siempre por lo menos uno o dos Medio-Ogros siguiéndolo a todas partes? Los han estado criando a cambio de protección.}{}{}{}{ }
+{61}{¿Cómo os habéis enterado de todo eso?}{}{5}{}{70}{ }
+{62}{¿Qué tiene que ver todo esto con los cráneos?}{}{5}{}{245}{ }
+{63}{[Gorgoteo]}{}{-4}{}{80}{ }
+{70}{Oh, he estado tras la pista desde hace mucho tiempo. Y ahora que me habéis traído los cráneos, tengo lo que necesito para poder encontrar una prueba palpable para poder inculparles. Sólo que... bueno, yo no soy muy fuerte físicamente. Necesito a alguien en quien pueda confiar para recoger la evidencia por mí, ya que no creo que pudiera sobrevivir. ¡Seguro que es un empeño lleno de peligros!}{Oh, he estado tras la pista desde hace mucho tiempo. Y ahora que me habéis traído los cráneos, tengo lo que necesito para poder encontrar una prueba palpable para poder inculparles. Sólo que... bueno, yo no soy muy fuerte físicamente. Necesito a alguien en quien pueda confiar para recoger la evidencia por mí, ya que no creo que pudiera sobrevivir. ¡Seguro que es un empeño lleno de peligros!}{}{}{}{ }
+{71}{¿Qué tiene que ver todo esto con los cráneos?}{}{5}{}{245}{ }
+{72}{En ese caso, el asunto no me interesa. Que tengáis un buen día.}{}{5}{}{0}{lf2 1 }
+{80}{Gracias a mis investigaciones, he descubierto que el lugar más probable donde crían a los Medio-Ogros es una pequeña isla a la que he llamado "La Isla de los Medio-Ogros", cerca de Thanatos. ¡Tendréis que encontrar la manera de entrar en sus laboratorios y traerme alguna prueba que pueda usar para desenmascararlos ante todo el mundo!}{Gracias a mis investigaciones, he descubierto que el lugar más probable donde crían a los Medio-Ogros es una pequeña isla a la que he llamado "La Isla de los Medio-Ogros", cerca de Thanatos. ¡Tendréis que encontrar la manera de entrar en sus laboratorios y traerme alguna prueba que pueda usar para desenmascararlos ante todo el mundo!}{}{}{}{qu1143 1 }
+{81}{Me interesa, lo haré.}{}{5}{}{90}{qu1143 2 }
+{82}{¿Cuánto me pagaréis por hacerlo?}{}{5}{}{170}{ }
+{83}{¿Sí?}{}{-4}{}{90}{qu1143 2 }
+{84}{No.}{}{-4}{}{0}{ }
+{85}{¿Por qué no lo hace De Cesare?}{}{5}{}{275}{ }
+{89}{Toda esta empresa me parece un tanto arriesgada para mí. Buenos días, señor.}{}{5}{}{0}{ }
+{90}{¡Perfecto! Dadme, dejadme que marque en vuestro mapa la localización de la isla. Y no habléis con nadie de este asunto, puede ser... peligroso, tanto para vos como para mí.}{¡Perfecto! Dadme, dejadme que marque en vuestro mapa la localización de la isla. Y no habléis con nadie de este asunto, puede ser... peligroso, tanto para vos como para mí.}{}{}{}{mm45 }
+{91}{De acuerdo.  Volveré con la prueba.}{}{5}{}{0}{ }
+{100}{[Se queda callado un segundo, mirando a todas partes, tal vez buscando la mejor vía de escape.] Vos ya sabes quién. Al fin ha llegado el día, ¿verdad? ¿Arthur Tyron se ha hecho tan peligroso para que no se le permita seguir con vida?}{[Se queda callado un segundo, mirando a todas partes, tal vez buscando la mejor vía de escape.] Vos ya sabes quién. Al fin ha llegado el día, ¿verdad? ¿Arthur Tyron se ha hecho tan peligroso para que no se le permita seguir con vida?}{}{}{}{gf2605 1 }
+{101}{¿Qué? No, estoy, uhm, trabajando para los uh... ¿Panarii?}{}{5}{qu1155 0}{110}{ }
+{102}{¿Sois Arthur Tyron? Me envía De Cesare.}{}{5}{qa1155 1}{225}{ }
+{103}{Exactamente.}{}{5}{}{130}{ }
+{110}{[Se tranquiliza un poco.] ¿Qué queréis?}{[Se tranquiliza un poco.] ¿Qué queréis?}{}{}{}{lf3 0 }
+{111}{Nada, sólo soy alguien que viaja buscando aventuras.}{}{5}{}{0}{fl 221}
+{112}{Estoy, uh, pidiendo limosna.}{}{5}{}{0}{fl 221}
+{120}{¡He descubierto una trama cuyas ramificaciones podrían derrocar al gobierno de Tarant! Pero necesitaría vuestra ayuda para completar mi investigación...}{¡He descubierto una trama cuyas ramificaciones podrían derrocar al gobierno de Tarant! Pero necesitaría vuestra ayuda para completar mi investigación...}{}{}{}{ }
+{121}{¿De verdad?}{}{5}{ra-8}{40}{ }
+{122}{¿De verdad?}{}{5}{ra8}{150}{ }
+{123}{¿Por qué iba a tener yo algún interés en ese asunto?}{}{5}{}{180}{ }
+{130}{Si éste tiene que ser mi destino, que así sea. Puede que no tenga mucho de guerrero, ¡pero lucharé contra vos hasta mi último aliento!}{Si éste tiene que ser mi destino, que así sea. Puede que no tenga mucho de guerrero, ¡pero lucharé contra vos hasta mi último aliento!}{}{}{}{ }
+{131}{Pues vamos a liquidarte entonces. Es hora de morir.}{}{5}{}{0}{  co}
+{132}{Solamente estaba bromeando con vos. No estoy aquí para mataros, señor.}{}{5}{}{140}{ }
+{140}{[Te observa detenidamente, pero está visiblemente aliviado.] Eso no tiene gracia. ¿Qué es lo que queréis, si no estáis aquí para matarme?}{[Te observa detenidamente, pero está visiblemente aliviado.] Eso no tiene gracia. ¿Qué es lo que queréis, si no estáis aquí para matarme? }{}{}{}{ }
+{141}{Sólo viajo de aquí para allá, buscando aventuras.}{}{5}{qu1155 0}{0}{lf3 0, fl 221}
+{142}{Os buscaba para traeros estas calaveras.}{}{5}{qa1155 1, in5629}{235}{ }
+{143}{Me mandaron que os trajera estos cráneos.}{}{5}{}{0}{lf10 1, fl 222}
+{148}{}{}{}{}{}{ }
+{149}{Nada, sólo pasaba por aquí. Que tengáis un buen día.}{}{5}{}{0}{lf3 0 }
+{150}{[Vuelve a mirar a todas partes, con recelo.] Vos sois un Medio-Ogro.  ¿Nunca os habéis preguntado de dónde provienen todos esos Medio-Ogros? Hace cien años, un Medio-Ogro era algo raro, normalmente el resultado de violaciones y pillaje. Pero las mujeres humanas no estaban... preparadas para dar a luz a un bebé del tamaño de un Medio-Ogro.}{[Vuelve a mirar a todas partes, con recelo.] Vos sois una Medio-Ogro.  ¿Nunca os habéis preguntado de dónde provienen todos esos Medio-Ogros? Hace cien años, un Medio-Ogro era algo raro, normalmente el resultado de violaciones y pillaje. Pero las mujeres humanas no estaban... preparadas para dar a luz a un bebé del tamaño de un Medio-Ogro.}{}{}{}{ }
+{151}{Yo conocí a mis padres, ¡y os aseguro que yo no fui el resultado de una violación, señor!}{}{5}{gf2353 1}{160}{ }
+{152}{Sí, siempre me pareció sospechoso.}{}{5}{gf2353 0}{50}{ }
+{153}{Pero yo conocer mamá y papá.}{}{-4}{gf2353 1}{160}{ }
+{154}{¿Qué significar nacer?}{}{-4}{gf2353 0}{50}{ }
+{160}{Oh... bueno, muchos de vuestra especie no. [Se acerca a ti, sudando profusamente.] ¡Están criando a los de vuestra especie, señor! ¡Tienen esclavizadas a mujeres humanas y las obligan a aparearse con ogros!}{Oh... bueno, muchos de vuestra especie no. [Se acerca a ti, sudando profusamente.] ¡Están criando a los de vuestra especie, señora! ¡Tienen esclavizadas a mujeres humanas y las obligan a aparearse con ogros!}{}{}{}{ }
+{162}{¿Quién? ¿Quién está haciendo eso?}{}{5}{}{60}{ }
+{163}{¿Quién estar en eso?}{}{-4}{}{60}{ }
+{170}{¡La recompensa para un trabajo de esta naturaleza no tiene precio! ¡Saber que habéis frustrado las malvadas maquinaciones de un gobierno corrupto es suficiente para hacer que vuestra vida valga la pena! ¡Pensad en la emoción de todo este asunto!}{¡La recompensa para un trabajo de esta naturaleza no tiene precio! ¡Saber que habéis frustrado las malvadas maquinaciones de un gobierno corrupto es suficiente para hacer que vuestra vida valga la pena! ¡Pensad en la emoción de todo este asunto!}{}{}{}{ }
+{171}{Me interesa, lo haré.}{}{5}{}{90}{qu1143 2 }
+{172}{¿Por qué no lo hace De Cesare?}{}{5}{}{275}{ }
+{179}{Mi vida vale más que eso. Buenos días.}{}{5}{}{0}{ }
+{180}{¿Es que la libertad personal de la gente no os importa? ¿El cumplimiento de las leyes? ¿La responsabilidad de un gobierno hacia su pueblo?}{¿Es que la libertad personal de la gente no os importa? ¿El cumplimiento de las leyes? ¿La responsabilidad de un gobierno hacia su pueblo?}{}{}{}{ }
+{181}{Así que vos estáis haciendo el trabajo de los honrados, ¿eh?}{}{5}{ra-8}{40}{ }
+{182}{No especialmente. Yo elijo mi trabajo según el dinero que me reporta.}{}{5}{}{190}{ }
+{183}{Así que vos estáis haciendo el trabajo de los honrados, ¿eh?}{}{5}{ra8}{150}{ }
+{189}{No. Que tenga un buen día.}{}{5}{}{0}{lf1 1 }
+{190}{Oh, entiendo, un mercenario. Bueno, este trabajo no os reportará ninguna recompensa material, pero os dará fama. ¡La fama del cruzado que derrocó un gobierno! Eso hará que lluevan ofertas de trabajo muy bien pagadas.}{Oh, ya veo, una mercenaria. Bueno, este trabajo no os reportará recompensas materiales, pero os dará fama. ¡La fama de la justiciera que derrocó a un gobierno! Eso hará que os lluevan ofertas de trabajo muy bien pagadas.}{}{}{}{ }
+{192}{De acuerdo, decidme lo que sepáis.}{}{5}{ra-8}{40}{ }
+{193}{De acuerdo, decidme lo que sepáis.}{}{5}{ra8}{150}{ }
+{199}{Prefiero tener garantías de pago por mi trabajo. Buenos días.}{}{5}{}{0}{lf1 1 }
+{200}{¿Qu... qué pasa? ¿Para qué habéis vuelto?}{¿Qu... qué pasa? ¿Para qué habéis vuelto?}{}{}{}{ }
+{201}{He vuelto para que me expliquéis más cosas sobre la búsqueda a la que me mandasteis.}{}{5}{lf1 1, ra-8}{40}{ }
+{202}{¿Qué tendría que hacer si elijo ayudaros?}{}{5}{lf2 1}{80}{ }
+{203}{He decidido aceptar vuestra "oferta de trabajo".}{}{5}{qu1143 1}{90}{qu1143 2 }
+{204}{Aún no he ido a la Isla de los Medio-Ogros.}{}{5}{qu1143 2}{0}{fl 211}
+{205}{He vuelto para que me expliquéis más cosas sobre la búsqueda a la que me mandasteis.}{}{5}{lf1 1, ra8}{150}{ }
+{206}{Hoogah.}{}{-4}{qu1143 0}{30}{ }
+{207}{Yo querer aventoraz.}{}{-4}{qu1143 1}{90}{qu1143 2 }
+{208}{Hoogah.}{}{-4}{qu1143 2}{0}{fl 211}
+{210}{E:}{}{1}{}{0}{ }
+{211}{¿A qué esperáis? ¡Incluso ahora se están acercando cada vez más al lugar donde me escondo! ¡Estamos en peligro inminente de ser descubiertos! ¡Debéis daros prisa!}{¿A qué esperáis? ¡Incluso ahora se están acercando cada vez más al lugar donde me escondo! ¡Estamos en peligro inminente de ser descubiertos! ¡Debéis daros prisa!}{}{}{}{ }
+{221}{Bueno, aquí no encontraréis nada. Me gusta, uh, cuidar de mí mismo. Que tengáis un buen día.}{Bueno, aquí no encontraréis nada. Me gusta, uh, cuidar de mí mismo. Que tengáis un buen día.}{}{}{}{ }
+{222}{¿Qué? ¿Teníais los cráneos pero las perdisteis? ¡Por favor, conseguidlos y traédmelos lo antes posible!}{¿Qué? ¿Teníais los cráneos pero las perdisteis? ¡Por favor, conseguidlos y traédmelos lo antes posible!}{}{}{}{ }
+{225}{[Te coge del brazo.] ¡Los cráneos! ¿Habéis traído los cráneos?}{[Te coge del brazo.] ¡Los cráneos! ¿Habéis traído los cráneos?}{}{}{}{ }
+{226}{Sí, aquí están.}{}{5}{in5629}{235}{ }
+{227}{No los tengo conmigo.}{}{5}{ni5629}{0}{lf10 1, fl 222}
+{235}{[Los examina, apenas conteniendo su entusiasmo.] ¡Sí, sí! Ahora todo encaja.}{[Los examina, apenas conteniendo su entusiasmo.] ¡Sí, sí! Ahora todo encaja.}{}{}{}{in-5629, qu1155 4 }
+{236}{¿El qué?}{}{5}{}{120}{ }
+{245}{¡Los gemelos siameses fueron el resultado del primer error que cometieron en sus experimentos de crianza! Intentaron mezclar elfos con orcos para producir una raza de magos extremadamente poderosos y resistentes que pudieran controlar. Eso fue antes de que fuera obvio que la tecnología acabaría dominando Arcanum algún día, desde luego.}{¡Los gemelos siameses fueron el resultado del primer error que cometieron en sus experimentos de crianza! Intentaron mezclar elfos con orcos para producir una raza de magos extremadamente poderosos y resistentes que pudieran controlar. Eso fue antes de que fuera obvio que la tecnología acabaría dominando Arcanum algún día, desde luego.}{}{}{}{ }
+{246}{¿Y qué ocurrió entonces?}{}{5}{}{255}{ }
+{255}{Los gemelos fueron las únicas crías viables que salieron de esos experimentos. Fueron programados para morir, pero desaparecieron del laboratorio antes de que su eliminación tuviera lugar. Aparecieron en la alta sociedad unos 20 años después. Creemos que algún poderoso aliado nuestro en el consejo debe estar protegiéndolos de algún modo para que hayan podido sobrevivir tanto tiempo.}{Los gemelos fueron las únicas crías viables que salieron de esos experimentos. Fueron programados para morir, pero desaparecieron del laboratorio antes de que su eliminación tuviera lugar. Aparecieron en la alta sociedad unos 20 años después. Creemos que algún poderoso aliado nuestro en el consejo debe estar protegiéndolos de algún modo para que hayan podido sobrevivir tanto tiempo.}{}{}{}{ }
+{256}{Probablemente pueda ayudaros. ¿Qué es lo que tengo que hacer?}{}{5}{}{80}{ }
+{257}{¿Quién es ese aliado vuestro en el consejo?}{}{5}{}{265}{ }
+{265}{Nadie lo sabe. Me comuniqué con él en el pasado a través de códigos en el periódico y otros métodos disimulados.}{Nadie lo sabe. Me comuniqué con él en el pasado a través de códigos en el periódico y otros métodos disimulados.}{}{}{}{ }
+{266}{Probablemente pueda ayudaros. ¿Qué es lo que tengo que hacer?}{}{5}{}{80}{ }
+{275}{Sir M. De Cesare está muerto.}{Sir M. De Cesare está muerto.}{}{}{}{gf2601 1 }
+{276}{Bueno, entonces supongo que no tengo otra alternativa, ¿no?}{}{5}{}{90}{qu1143 2 }
+{289}{Bueno, yo prefiero mantenerme con vida. Adiós.}{}{5}{}{0}{ }
+{295}{Bueno, ¿me habéis traído los cráneos?}{Bueno, ¿me habéis traído los cráneos?}{}{}{}{ }
+{296}{Sí, aquí los tenéis.}{}{5}{in5629}{235}{lf10 0, gf2601 1 }
+{297}{No los tengo conmigo.}{}{5}{ni5629}{0}{fl 292}
+

@@ -1,0 +1,260 @@
+{1}{G:}{G:}{}{1}{}{}
+{2}{Hola, señora. ¿Podríais decirme quién sois?}{}{5}{me 0, re 41}{47}{}
+{3}{Saludos, Z'an Al'urin. ¿Podríais prestarme vuestra atención un momento?}{}{5}{me 1, re 41}{12}{}
+{5}{¿Disculpad, señora? ¿Por qué decís tal cosa?}{}{5}{me 0, re -40}{23}{}
+{6}{¡Z'an Al'urin! ¿He hecho algo para ofenderos?}{}{5}{me 1, re -40}{23}{}
+{7}{E:}{}{5}{me 1}{0}{}
+{8}{Eh... ¿Quién, tú?}{}{-4}{}{19}{}
+{9}{E:}{}{-4}{}{0}{}
+{12}{¿Sí? ¿Necesitáis algo?}{¿Sí?  ¿Necesitáis algo?}{}{2}{}{}
+{13}{Ibais a contarme algo sobre los Elfos Oscuros...}{}{5}{lf1 1, lf2 0}{133}{}
+{14}{¿Podéis decirme qué es lo que están haciendo los Elfos Oscuros?}{}{5}{lf2 1, lf3 0}{165}{}
+{15}{Estaba pensando que tal vez os gustaría uniros a mí...}{}{5}{lf4 1, lf3 0}{183}{}
+{16}{¿Estáis segura de que no queréis uniros a mí?}{}{5}{lf3 1}{192}{jo 0 198}
+{17}{E:}{}{5}{}{0}{}
+{19}{[La mujer elfa que está ante ti, al percibir tu estado mental, te mira con repulsión casi tangible.] Aggh.  Déjame en paz.  No tengo nada que decirle a alguien como tú.}{[La mujer elfa que está ante ti, al percibir tu estado mental, te mira con repulsión casi tangible.] Aggh.  Déjame en paz, mujer.  No tengo nada que decirle a alguien como tú.}{}{3}{}{}
+{20}{Eh... No gustar tus palabros. ¡Yo creer que matar mujer elfa estúpida...!}{}{-4}{}{}{co, fl 35}
+{21}{E:}{}{-4}{}{0}{}
+{23}{¡Criatura patética! ¿Por qué me haces perder el tiempo con tus memeces?! Obviamente, no eres digno de hablar conmigo... ¡Fuera de aquí!}{¡Criatura patética!  ¡¿Por qué me haces perder el tiempo con tus memeces?! Obviamente, no eres digna de hablar conmigo... ¡Fuera de aquí!}{}{4}{}{}
+{24}{Creo que tal vez hayáis hecho un juicio precipitado, señora...}{}{5}{ch 15}{42}{re +15}
+{25}{¡Señora!  ¡Debe de haber algo que yo pueda hacer para convenceros…!}{}{5}{me 0}{37}{re +15}
+{26}{¡Z'an Al'urin!  Creía que estábamos ya por encima de esto...}{}{5}{me 1}{37}{re +15}
+{27}{Elfa, como sigas hablando así no te va a ir nada bien...}{}{5}{}{30}{re -5}
+{28}{E:}{}{5}{me 1}{0}{}
+{30}{¿Qué?  ¿Vos, un extranjero, os atrevéis a amenazar a una Elfa Oscura aquí, en T'sen-Ang?  ¡Podría hacer que os matasen ahora mismo sólo por pensar algo así! Quizás lo haga yo con mis propias manos...}{¿Qué?  ¿Vos, una extranjera, os atrevéis a amenazar a una Elfa Oscura aquí, en T'sen-Ang?  ¡Podría hacer que os matasen aquí mismo sólo por pensar algo así!  Quizás lo haga yo con mis propias manos...}{}{5}{}{}
+{31}{Tal vez me haya excedido un poco. Aceptad mis disculpas...}{}{5}{}{37}{re +15}
+{32}{Los preparativos para tu funeral serán más sencillos estando tan cerca de casa...}{}{5}{}{}{co, fl 35}
+{33}{E:}{}{5}{me 1}{0}{}
+{35}{Idiota.  No tienes ni idea de dónde te estás metiendo...}{Idiota.  No tienes ni idea de dónde te estás metiendo...}{}{6}{}{}
+{37}{[Te mira con altanería.] Quizás me digne a hablar con vos un momento.  Consideraos afortunado...}{[Te mira con altanería.] Quizás me digne a hablar con vos un momento.  Consideraos afortunada...}{}{7}{}{}
+{38}{¡Muchísimas gracias!  ¿Podría preguntar quién sois?}{}{5}{me 0}{47}{re +5}
+{39}{Os lo agradezco enormemente, Z'an Al'urin.  ¿Tenéis un momento?}{}{5}{me 1}{12}{}
+{40}{E:}{}{5}{me 1}{0}{}
+{42}{[La Elfa Oscura parece un poco sorprendida de sus propias palabras.]  Eh... quizás tengáis razón.  Puede que mi primera impresión de vos haya sido algo precipitada.  Tal vez podríamos hablar un momento...}{[La Elfa Oscura parece un poco sorprendida de sus propias palabras.]  Eh... quizás tengáis razón.  Puede que mi primera impresión de vos haya sido algo precipitada.  Tal vez podríamos hablar un momento...}{}{8}{}{}
+{43}{Eso me alegra mucho.  ¿Podríais decirme vuestro nombre?}{}{5}{me 0}{47}{}
+{44}{Bien, Z'an Al'urin.  ¿Podríamos hablar un rato?}{}{5}{me 1}{12}{}
+{45}{E:}{}{5}{me 1}{0}{}
+{47}{Soy Z'an Al'urin, guerrera-sacerdotisa de los Elfos Oscuros.  [Te mira vacilante, con expresión calculadora.]  ¿Y quién sois vos, desconocido?  Vos no habíais visto nunca antes los árboles de T'sen-Ang... De eso estoy segura...}{Soy Z'an Al'urin, guerrera-sacerdotisa de los Elfos Oscuros.  [Te mira vacilante, con expresión calculadora.]  ¿Y quién sois vos, desconocida?  Vos no habíais visto nunca antes los árboles de T'sen-Ang... De eso estoy segura...}{}{9}{}{}
+{48}{Me llamo @PCNAME@.}{}{5}{}{52}{re +5}
+{49}{El nombre rara vez importa, señora...}{}{5}{}{77}{}
+{50}{Quién soy y qué hago aquí es asunto MÍO...}{}{5}{}{92}{}
+{52}{[Asiente con aprobación.]  Hmmm.  Sois sincero.  Me sorprendéis.  Os arriesgáis mucho revelándoos ante mí... Sobre todo teniendo en cuenta lo que sois...}{[Asiente con aprobación.]  Hmmm.  Sois sincera.  Me sorprendéis  Os arriesgáis mucho revelándoos ante mí... Sobre todo teniendo en cuenta lo que sois...}{}{10}{}{}
+{53}{¿Qué queréis decir con eso, exactamente?}{}{5}{}{115}{}
+{54}{Creo que me confundís con otra persona...}{}{5}{}{59}{}
+{55}{Siempre he creído que la sinceridad es la única vía de llegar a la verdad...}{}{5}{}{64}{re +10}
+{56}{¿Quién ha hablado de sinceridad?}{}{5}{}{73}{}
+{59}{[Te escruta, algo confusa, y aparentemente toma una decisión.]  Quizás tengáis razón, y más de lo que creéis, @PCNAME@.  Incluso yo me equivoco a veces... tal vez no sois la persona que yo creía que erais.  Que tengáis un buen día, entonces...}{[Te escruta, algo confusa, y aparentemente toma una decisión.]  Quizás tengáis razón, y más de lo que creéis, @PCNAME@.  Incluso yo me equivoco a veces... tal vez no sois la persona que yo creía que erais.  Que tengáis un buen día, entonces...}{}{11}{}{}
+{60}{¡Esperad!  ¿Qué queréis decir?  ¿Quién creéis que soy?}{}{5}{}{115}{}
+{61}{Y yo no tengo nada más que deciros, Elfa Oscura.  Buenos días...}{}{5}{}{0}{lf6 1}
+{64}{Impresionante, @PCNAME@.  Ésa es una lección que pocos aprenden en esta vida, a pesar de que parece tan sumamente sencilla.  A menudo, caminamos en la sombra mientras intentamos ver la luz, temerosos de enfrentarnos a ella antes de comprenderla realmente.  Sin embargo, tanto el viaje como la meta final son importantes, y difícilmente podemos separarlos...}{Impresionante, @PCNAME@.  Esa es una lección que pocos aprenden en esta vida, a pesar de que parece tan sumamente sencilla.  A menudo, caminamos en la sombra mientras intentamos ver la luz, temerosos de enfrentarnos a ella antes de comprenderla realmente.  Sin embargo, tanto el viaje como la meta final son importantes, y difícilmente podemos separarlos...}{}{12}{}{}
+{65}{Estoy de acuerdo.  ¿Y vos?  ¿Qué es lo que VOS buscáis?}{}{5}{}{127}{}
+{66}{No estoy de acuerdo. A veces el fin justifica los medios...}{}{5}{}{69}{}
+{69}{¿De verdad?  Eso me parece un poco triste, @PCNAME@.  No creo que se pueda separar a una creación de su materia prima... una hermosa estatua tallada en piedra defectuosa acabará rompiéndose, para terminar inacabada y ruinosa.  La forma de vivir nuestras vidas no es diferente...}{¿De verdad?  Eso me parece un poco triste, @PCNAME@.  No creo que se pueda separar a una creación de su materia prima... una hermosa estatua tallada en piedra defectuosa acabará rompiéndose, para terminar inacabada y ruinosa.  La forma de vivir nuestras vidas no es diferente...}{}{13}{}{}
+{70}{Quizás estéis en lo cierto.  Pero, ¿por qué es eso importante para vos...?}{}{5}{}{127}{re +5}
+{71}{Lo importante no es el camino, sólo lo que aguarda al final.}{}{5}{}{}{}
+{73}{Veo que no sois quien yo creía que erais.  Adiós, @PCNAME@... no tenemos nada más que decirnos...}{Veo que no sois quien yo creía que erais.  Adiós, @PCNAME@... no tenemos nada más que decirnos...}{}{14}{}{}
+{74}{¡Esperad!  ¿Qué queréis decir?  ¿Quién creéis que soy?}{}{5}{}{115}{}
+{75}{Y yo no tengo nada más que deciros, Elfa Oscura.  Buenos días...}{}{5}{}{0}{lf6 1}
+{77}{[Sonríe irónicamente, arqueando una ceja.]  Oh, ¿de verdad?  Yo diría que estáis muy, pero que muy equivocado.  El nombre es a menudo el reflejo de lo que cada uno es, o lo que cada uno hace.  Conocer el nombre de alguien permite ejercer poder sobre él; dar a conocer tu nombre es a menudo un acto de confianza...}{[Sonríe irónicamente, arqueando una ceja.]  Oh, ¿de verdad?  Yo diría que estáis muy, pero que muy equivocada.  El nombre es a menudo el reflejo de lo que cada uno es, o lo que cada uno hace.  Conocer el nombre de alguien permite ejercer poder sobre él; dar a conocer tu nombre es a menudo un acto de confianza...}{}{15}{}{}
+{78}{No temo que nadie ejerza su poder sobre mí.  Me llamo @PCNAME@.}{}{5}{}{86}{}
+{79}{La confianza debe ser otorgada con prudencia.  Me llamo @PCNAME@.}{}{5}{}{52}{re +5}
+{82}{En cualquier caso, yo no doy mi nombre a cualquiera...}{}{5}{}{92}{re -5}
+{86}{[Se ríe de ti.]  Hay muchos motivos para compartir secretos, @PCNAME@, pero la bravuconería es el peor.  Y, si yo fuera vos, me daría miedo que CUALQUIERA de aquí averiguase vuestro nombre.}{[Se ríe de ti.]  Hay muchos motivos para compartir secretos, @PCNAME@, pero la bravuconería es el peor.  Y, si yo fuera vos, me daría miedo que CUALQUIERA de aquí averiguase vuestro nombre.}{}{16}{}{}
+{87}{¿Y por qué decís eso, Z'an Al'urin?}{}{5}{}{115}{}
+{88}{Esto me aburre, y vos también.  Adiós, Elfa Oscura.}{}{5}{}{0}{lf6 1}
+{90}{No tenemos nada más que decirnos...}{No tenemos nada más que decirnos...}{}{17}{}{}
+{92}{La cautela es el manto de los sabios... [Se ríe. Suena como una música lenta, tenebrosa.]... y de los vivos.  Siento respeto por el hombre que guarda cerca de su corazón lo que ama.  Y creo que vos tenéis mucho que guardar, desconocido.  Muchos pensamientos, y muchos secretos... }{La cautela es el manto de los sabios... [Se ríe.  Suena como una música lenta, tenebrosa.]... y de los vivos.  Siento respeto por la mujer que guarda cerca de su corazón lo que ama.  Y creo que vos tenéis mucho que guardar, desconocida.  Muchos pensamientos, y muchos secretos...}{}{18}{}{}
+{94}{No tengo nada que ocultar.  Me llamo @PCNAME@.}{}{5}{}{52}{}
+{95}{Vos no parecéis ajena a los mantos y los secretos, señora.}{}{5}{}{99}{}
+{96}{No presumáis entender quién soy yo. No tenéis ni idea...}{}{5}{}{111}{}
+{99}{Estáis en lo cierto.  No soy ajena a esas artes.  Yo también guardo en mi corazón muchas cosas ocultas a los ojos del mundo.  No es frecuente encontrar a alguien con quien poder compartirlas... [Te mira con intensidad. Parece debatir sus próximas palabras, luego sacude la cabeza.]  Quizá será mejor que me vaya...}{Estáis en lo cierto.  No soy ajena a esas artes.  Yo también guardo en mi corazón muchas cosas ocultas a los ojos del mundo.  No es frecuente encontrar a alguien con quien poder compartirlas... [Te mira con intensidad. Parece debatir sus próximas palabras, luego sacude la cabeza.]  Quizá será mejor que me vaya...}{}{19}{}{}
+{100}{Esperad.  Mi nombre es @PCNAME@.}{}{5}{}{52}{re +5}
+{108}{Sí.  Algunos secretos es mejor no contarlos...}{}{5}{}{59}{}
+{111}{¿De verdad?  Puede que os sorprendáis.  ¿Me equivoco si asumo que buscáis respuestas a preguntas que conducen a otras preguntas?  ¿No soportáis una gran responsabilidad, que a veces no parece en absoluto una responsabilidad?  ¿Me equivoco?}{¿De verdad?  Puede que os sorprendáis.  ¿Me equivoco si asumo que buscáis respuestas a preguntas que conducen a otras preguntas?  ¿No soportáis una gran responsabilidad, que a veces no parece en absoluto una responsabilidad?  ¿Me equivoco?}{}{20}{}{}
+{112}{Hmmm.  Sois sumamente perspicaz.  ¿Qué más?}{}{5}{}{115}{}
+{113}{Falso y falso. No veis nada...}{}{5}{}{59}{}
+{115}{No sé exactamente quién sois, @PCNAME@, pero sí sé que no pertenecéis aquí.  En ocasiones, yo... Yo veo cosas que otros no pueden ver.  Sé que habéis recorrido un largo camino, y que os habéis puesto en grave peligro por venir aquí.  [Te lanza una mirada sombría.]  Supongo que podría decirse que encontrarme a mí ha aumentado ese peligro...}{No sé exactamente quién sois, @PCNAME@, pero sí sé que no pertenecéis aquí.  En ocasiones, yo... Yo veo cosas que otros no pueden ver.  Sé que habéis recorrido un largo camino, y que os habéis puesto en grave peligro por venir aquí.  [Te lanza una mirada sombría.]  Supongo que podría decirse que encontrarme a mí ha aumentado ese peligro...}{}{21}{}{}
+{116}{¿En serio?  No sé por qué, pero no siento que vos seáis una amenaza...}{}{5}{}{124}{}
+{118}{Tal vez tengáis razón.  Puede que me vea en la obligación de solucionar ese problema...}{}{5}{}{120}{}
+{120}{[Se ríe, echando la cabeza hacia atrás.]  No seáis estúpido, @PCNAME@.  Si yo fuera una amenaza para vos, ya estaríais muerto.  Llevo vuestros secretos en mi mente, y en mi corazón. No tengo intención de compartirlos con nadie... de momento...}{[Se ríe, echando la cabeza hacia atrás.]  No seáis estúpida, @PCNAME@.  Si yo fuera una amenaza para vos, ya estaríais muerta.  Llevo vuestros secretos en mi mente, y en mi corazón. No tengo intención de compartirlos con nadie... de momento...}{}{22}{}{}
+{121}{¿Qué queréis decir?  ¿Qué secretos?}{}{5}{}{127}{}
+{122}{Eso es verdad.  Porque vas a estar muerta...}{}{5}{}{}{co, fl 35}
+{124}{[Te dirige una mirada dura y prolongada.]  Eso está aún por ver, @PCNAME@.  Pero, al contrario que muchos de mis hermanos y hermanas aquí, yo busco respuestas a preguntas difíciles.  La devoción ciega a una causa es el camino más fácil de seguir, y el más absurdo.  Yo deseo arrojar luz sobre el camino que hay ante mí y elegir la mejor forma de recorrerlo.  Esas respuestas, creo, comienzan con vos...}{[Te dirige una mirada dura y prolongada.]  Eso está aún por ver, @PCNAME@.  Pero, al contrario que muchos de mis hermanos y hermanas aquí, yo busco respuestas a preguntas difíciles.  La devoción ciega a una causa es el camino más fácil de seguir, y el más absurdo.  Yo deseo arrojar luz sobre el camino que hay ante mí y elegir la mejor forma de recorrerlo.  Esas respuestas, creo, comienzan con vos...}{}{23}{}{}
+{125}{¿De verdad?  ¿Y por qué creéis eso, Z'an Al'urin...?}{}{5}{}{127}{}
+{127}{Yo... Yo veo cosas.  Cuando entrasteis en T'sen-Ang, vi algo a vuestro alrededor... Una gran celosía de hierro y madera, y soportaba un gran peso que no pesaba nada en absoluto.  Esas son las visiones que tengo, @PCNAME@.  Lo que significan, no siempre lo sé, pero sí sé que VOS sois de alguna forma importante para mí...}{Yo... Yo veo cosas.  Cuando entrasteis en T'sen-Ang, vi algo a vuestro alrededor... Una gran celosía de hierro y madera, y soportaba un gran peso que no pesaba nada en absoluto.  Esas son las visiones que tengo, @PCNAME@.  Lo que significan, no siempre lo sé, pero sí sé que VOS sois de alguna forma importante para mí...}{}{24}{}{}
+{128}{¿Por qué?  ¿Qué respuestas buscáis VOS, Z'an Al'urin...?}{}{5}{}{133}{}
+{133}{[Permanece un rato en silencio, observándote con sus ojos oscuros.  Luego...]  ¿Qué sabéis de los Elfos Oscuros, @PCNAME@?  ¿Conocéis las diferencias entre nosotros y nuestros primos en Qintarra?}{[Permanece un rato en silencio, observándote con sus ojos oscuros.  Luego...]  ¿Qué sabéis de los Elfos Oscuros, @PCNAME@?  ¿Conocéis las diferencias entre nosotros y nuestros primos en Qintarra?}{}{25}{}{}
+{134}{Sí, conozco las diferencias filosóficas...}{}{5}{}{156}{}
+{135}{No sé apenas nada de los Elfos Oscuros...}{}{5}{}{138}{}
+{136}{Hablemos de esto más tarde...}{}{5}{}{0}{lf1 1}
+{138}{Ya veo.  Bueno, los Elfos Oscuros difieren del resto de los elfos en un aspecto importante. Ellos creen que sólo los elfos están preparados para gobernar, que la razón de que el mundo se encuentre en este estado es debido al hecho de que los elfos ya no guían al resto de las razas como hicieron antaño. Creen que Arronax tenía razón cuando hizo la guerra contra Nasrudin hace tantos años...}{Ya veo.  Bueno, los Elfos Oscuros difieren del resto de los elfos en un aspecto importante. Ellos creen que sólo los elfos están preparados para gobernar, que la razón de que el mundo se encuentre en este estado es debido al hecho de que los elfos ya no guían al resto de las razas como hicieron antaño. Creen que Arronax tenía razón cuando hizo la guerra contra Nasrudin hace tantos años...}{}{26}{}{}
+{139}{¿Qué importancia tienen Arronax y Nasrudin?}{}{5}{}{144}{}
+{140}{Seguís hablando de "ellos".  ¿No sois vos una Elfa Oscura, Z'an Al'urin?}{}{5}{}{159}{}
+{141}{Hablemos de esto más tarde...}{}{5}{}{0}{lf1 1}
+{144}{Arronax y Nasrudin son elfos que, según se dice, vivieron durante la Edad de las Leyendas.  Algunos elfos se preguntan si no fueron un mito, una historia forjada para dotar de estructura a la doctrina y a la ideología.  Yo, personalmente, creo que fueron reales...}{Arronax y Nasrudin son elfos que, según se dice, vivieron durante la Edad de las Leyendas.  Algunos elfos se preguntan si no fueron un mito, una historia forjada para dotar de estructura a la doctrina y a la ideología.  Yo, personalmente, creo que fueron reales...}{}{27}{}{}
+{145}{Pero, ¿qué importancia tienen?  ¿Qué creían ellos?}{}{5}{}{150}{}
+{150}{Nasrudin era el líder del Concilio Élfico, y ese consejo gobernaba todo Arcanum y administraba la ley a todas las razas.  Nasrudin creía en el orden natural de todas las cosas vivas, y en que ninguna estaba por encima de las demás. En todo caso, se veía destinado a gobernar sólo por su filosofía libre de prejuicios...}{Nasrudin era el líder del Concilio Élfico, y ese consejo gobernaba todo Arcanum y administraba la ley a todas las razas.  Nasrudin creía en el orden natural de todas las cosas vivas, y en que ninguna estaba por encima de las demás. En todo caso, se veía destinado a gobernar sólo por su filosofía libre de prejuicios...}{}{28}{}{}
+{151}{¿Y Arronax...?}{}{5}{}{153}{}
+{153}{Arronax creía que las demás razas eran seres indefensos, desventurados que destruirían Arcanum si se les dejaba sin control.  Nasrudin y él se declararon la guerra, y Arronax fue derrotado... desterrado para siempre al Vacío.  Los Elfos Oscuros creen en lo que Arronax defendía... desean que los elfos, y sólo los elfos, gobiernen Arcanum...}{Arronax creía que todas las otras razas eran seres indefensos, desventurados que destruirían Arcanum si se les dejaba de controlar.  Nasrudin y él se declararon la guerra, y Arronax fue derrotado... desterrado para siempre al Vacío.  Los Elfos Oscuros creen en lo que Arronax defendía... desean que los elfos, y sólo los elfos, gobiernen Arcanum...}{}{29}{}{}
+{154}{Seguís diciendo "ellos".  ¿No sois vos una Elfa Oscura, Z'an Al'urin?}{}{5}{}{159}{}
+{156}{Entonces sabéis que los Elfos Oscuros, como Arronax, quieren que Arcanum sea gobernado de nuevo por elfos, y sólo por elfos.  No se detendrán ante nada para hacer que esto suceda.  [Casi parece estremecerse.]  Ya han hecho mucho, y siguen haciéndolo...}{Entonces sabes que los Elfos Oscuros, como Arronax, quieren que Arcanum sea gobernado de nuevo por elfos, y sólo por elfos.  No se detendrán ante nada para hacer que esto suceda.  [Casi parece estremecerse.]  Ya han hecho mucho, y siguen haciéndolo...}{}{30}{}{}
+{157}{Seguís diciendo "ellos".  ¿No sois vos una Elfa Oscura, Z'an Al'urin?}{}{5}{}{159}{}
+{159}{Sí... Sí, lo soy.  [Baja la mirada.]  Soy una Elfa Oscura.  Y eso a veces es una carga, @PCNAME@.  Yo... Ya no sé exactamente qué creer.  Tengo visiones, y esas visiones me dicen que hay algo muy malo en lo que los Elfos Oscuros tratan de conseguir, en las cosas que han hecho...}{Sí... Sí, lo soy.  [Baja la mirada.]  Soy una Elfa Oscura.  Y eso a veces es una carga, @PCNAME@.  Yo... Ya no sé exactamente qué creer.  Tengo visiones, y esas visiones me dicen que hay algo muy malo en lo que los Elfos Oscuros tratan de conseguir, en las cosas que han hecho...}{}{31}{}{}
+{160}{¿Por qué?  ¿Qué han hecho?}{}{5}{}{165}{}
+{161}{Entonces tal vez vuestro lugar no esté aquí entre ellos...}{}{5}{}{170}{}
+{162}{Decir eso es una cobardía.  Vuestra vida es sólo vuestra...}{}{5}{}{177}{re -5}
+{163}{Hablemos de esto más tarde...}{}{5}{}{0}{lf2 1}
+{165}{[Su expresión se vuelve dura, hermética.]  No puedo decir nada más.  Sólo puedo deciros que no sé si mi lugar está aquí, entre ellos, y que de alguna forma mis respuestas se encuentran en vos y en el camino que vos seguís.  Pero no os voy a mentir sobre mi lealtad, @PCNAME@.  Al final, son mis propias respuestas las que busco.  Cuando haya tomado mi decisión, eso será lo más importante...}{[Su expresión se vuelve dura, hermética.]  No puedo decir nada más.  Sólo puedo decir que no sé si mi lugar está aquí, entre ellos, y que de alguna forma mis respuestas se encuentran en vos y en el camino que vos seguís.  Pero no os voy a mentir sobre mi lealtad, @PCNAME@.  Al final, son mis propias respuestas las que busco.  Cuando haya tomado mi decisión, eso será lo más importante...}{}{32}{}{}
+{166}{Ya que vos y yo buscamos respuestas, ¿por qué no os unís a mí?}{}{5}{}{183}{}
+{167}{Entiendo.  No creo que vos y yo tengamos nada más de que hablar...}{}{5}{}{}{lf4 1, fl 188}
+{168}{Hablemos de eso más tarde...}{}{5}{}{0}{lf2 1}
+{170}{Tal vez no.  No deseo traicionarles, ni traicionarme a mí misma...o a vos, @PCNAME@.  Y no puedo asegurar que, al final, no traicionaré a nadie.  [Agacha la cabeza, hundiendo los hombros.]  Quizás sea mejor que olvide todo esto...}{Tal vez no.  No deseo traicionarles, ni traicionarme a mí misma...o a vos, @PCNAME@.  Y no puedo asegurar que, al final, no traicionaré a nadie.  [Agacha la cabeza, hundiendo los hombros.]  Quizás sea mejor que olvide todo esto...}{}{33}{}{}
+{171}{Ya que vos y yo buscamos respuestas, ¿por qué no os unís a mí?}{}{5}{}{183}{}
+{172}{Si no puedo confiar en vos, no tenemos nada más de que hablar...}{}{5}{}{}{lf4 1, fl 188}
+{175}{Hablemos de esto más tarde...}{}{5}{}{0}{lf2 1}
+{177}{[Sus ojos se encienden.]  ¿Qué?  ¿Os atrevéis a llamarme cobarde?  ¡Os voy a...! [Se detiene, se serena.]  No, creo que tenéis razón.  Necesito encontrar mi propio camino, y no está aquí, entre los ciegos.  Quizás yo también esté ciega... Tengo visiones sobre vos, y sobre adónde vais, pero no puedo ver las decisiones que yo tomaré.  Os deseo suerte en vuestra misión, @PCNAME@...}{[Sus ojos se encienden.]  ¿Qué?  ¿Os atrevéis a llamarme cobarde?  ¡Os voy a...! [Se detiene, se serena.]  No, creo que tenéis razón.  Necesito encontrar mi propio camino, y no está aquí, entre los ciegos.  Quizás yo también esté ciega... Tengo visiones sobre vos, y sobre adónde vais, pero no puedo ver las decisiones que yo tomaré.  Os deseo suerte en vuestra misión, @PCNAME@...}{}{34}{}{}
+{178}{Ya que ambos buscamos respuestas, ¿por qué no os unís a mí?}{}{5}{}{183}{}
+{179}{Si no puedo confiar en vos, no tenemos nada más de qué hablar...}{}{5}{}{}{lf4 1, fl 188}
+{181}{Hablemos de esto más tarde...}{}{5}{}{0}{lf2 1}
+{183}{¿Me aceptaríais, sabiendo que no puedo haceros ninguna promesa?  ¿Sabiendo que mis respuestas me importan más que las vuestras?  [Niega con la cabeza.]  No tenéis la menor idea de adónde vamos, @PCNAME@... Y yo no os lo diré.  Aún no... no, hasta que esté segura de tomar la decisión correcta...}{¿Me aceptaríais, sabiendo que no puedo haceros ninguna promesa?  ¿Sabiendo que mis respuestas me importan más que las vuestras?  [Niega con la cabeza.]  No tenéis la menor idea de adónde vamos, @PCNAME@... Y yo no os lo diré.  Aún no... no, hasta que esté segura de tomar la decisión correcta...}{}{35}{}{}
+{184}{Sí. ¿Vendréis conmigo?}{}{5}{}{192}{jo 0 198}
+{186}{Sí. ¿Vendréis conmigo?}{}{5}{pa 6426}{}{}
+{187}{Pensándolo mejor, preferiría que no vinierais...}{}{5}{}{}{lf4 1, fl 188}
+{188}{Sí, es mejor así.  Adiós, @PCNAME@...}{Sí, es mejor así.  Adiós, @PCNAME@...}{}{36}{}{}
+{190}{Dejadme, @PCNAME@.  Debo seguir mi propio camino...}{Dejadme, @PCNAME@.  Debo seguir mi propio camino...}{}{37}{}{}
+{192}{¿Queríais algo más, @PCNAME@?}{¿Queríais algo más, @PCNAME@?}{}{38}{}{}
+{195}{Unas preguntas más...}{}{5}{}{12}{lf3 1}
+{196}{E:}{}{5}{}{0}{lf3 1}
+{198}{[Permanece callada largo tiempo.]  Sí, @PCNAME@, os acompañaré en vuestra misión.  Es posible que pueda ayudaros... Ruego, por vuestro bien, que no sea yo vuestra perdición, o la del mundo...}{[Permanece callada largo tiempo.]  Sí, @PCNAME@, os acompañaré en vuestra misión.  Es posible que pueda ayudaros... Ruego, por vuestro bien, que no sea yo vuestra perdición, o la del mundo...}{}{39}{}{}
+{200}{E:}{}{5}{}{0}{}
+{202}{¿Qué es lo que necesitas?}{¿Qué es lo que necesitas?}{}{40}{}{}
+{203}{B:}{}{5}{wa 0}{}{}
+{204}{Tengo algunas preguntas para ti, Z'an Al'urin...}{}{5}{wa 0}{210}{}
+{205}{Me gustaría que hicieras algo por mí, Z'an Al'urin...}{}{5}{wa 0}{323}{}
+{206}{Puedes dejar de esperar ya, Z'an Al'urin.}{}{5}{wa 1, pa -6426}{345}{uw 0 331}
+{207}{Puedes dejar de esperar ya, Z'an Al'urin.}{}{5}{wa 1, pa 6426}{-16}{}
+{208}{E:}{}{5}{}{0}{}
+{209}{Ehh...}{}{-4}{}{}{fl 520}
+{210}{¿Qué quieres saber, @PCNAME@?}{¿Qué quieres saber, @PCNAME@?}{}{41}{}{}
+{211}{Me gustaría saber algo sobre ti, Z'an Al'urin...}{}{1}{}{}{ce}
+{225}{¿Qué sabes sobre Arronax, Z'an Al'urin?}{}{1}{ss 15, ss -15}{500}{}
+{226}{¿Sabes algo de Nasrudin?}{}{1}{ss 16, ss -16}{504}{}
+{230}{¿Cómo podríamos encontrar a Arronax, Z'an Al'urin?}{}{1}{ss 20, ss -20}{508}{}
+{231}{¿Qué sabes del Vacío, Z'an Al'urin?}{}{1}{ss 21, ss -21}{512}{}
+{234}{¡Z'an Al'urin!  ¿Qué vamos a hacer ahora?}{}{1}{ss 24, ss -24}{516}{}
+{235}{¿Qué sabes de este lugar? [Colinas Cubiertas.]}{}{1}{ia 1}{366}{}
+{236}{¿Qué sabes de este lugar? [Tarant.]}{}{1}{ia 21}{371}{}
+{238}{¿Qué sabes de este lugar? [Caladon.]}{}{1}{ia 4}{375}{}
+{239}{¿Qué sabes de este lugar? [Dernholm.]}{}{1}{ia 5}{379}{}
+{240}{¿Qué sabes de este lugar? [Qintarra.]}{}{1}{ia 6}{383}{}
+{243}{¿Qué sabes de este lugar? [Clan Rueda.]}{}{1}{ia 9}{387}{}
+{245}{¿Qué sabes de este lugar? [Tulla.]}{}{1}{ia 11}{391}{}
+{247}{¿Qué sabes de este lugar? [Anillo de Brodgar.]}{}{1}{ia 13}{395}{}
+{248}{¿Qué sabes de este lugar? [T'sen-Ang.]}{}{1}{ia 16}{399}{}
+{251}{¿Qué sabes de este lugar? [Ruinas de Vendigroth.]}{}{1}{ia 22}{403}{}
+{252}{¿Qué sabes de este lugar? [Thanatos.]}{}{1}{ia 23, gf2374 0}{407}{}
+{253}{Z'an Al'urin, pareces enfadada conmigo.  ¿Hay algo que yo pueda hacer?}{}{1}{re -20}{300}{}
+{254}{E:}{}{1}{}{0}{}
+{300}{¿Te sorprende que esté enfadada, con la forma en que estás actuando?  ¿Cómo puedes ser tan increíblemente obtuso?  A veces creo que no tienes remedio.  Supongo que si pudieras encontrar algo de Agua de Manantial Élfico para mí, podría perdonarte tus defectos...}{¿Te sorprende que esté enfadada, con la forma en que estás actuando?  ¿Cómo puedes ser tan increíblemente obtusa?  A veces creo que no tienes remedio.  Supongo que si pudieras encontrar algo de Agua de Manantial Élfico para mí, podría perdonarte tus defectos...}{}{68}{}{}
+{301}{Mi querida Z'an Al'urin... ¿Realmente estás TAN molesta?}{}{1}{ch 20}{307}{re +20}
+{302}{¡Ah!  ¡Tengo un poco aquí mismo!  Por favor, acepta este pequeño obsequio...}{}{1}{in 3615, ch -19}{-39}{re +20}
+{303}{Haré todo lo que pueda por conseguirte algo...}{}{1}{ni 3615, ch -19}{317}{}
+{304}{Bueno, no podemos tener todo lo que queremos.  Sigamos...}{}{1}{}{}{re -5, fl 320}
+{307}{[Z'an Al'urin intenta resistirse a tu evidente encanto, pero no lo consigue.]  Hmmm.  Supongo que estaba equivocada contigo.  Tal vez aún haya esperanza para ti.  ¿Nos ponemos en marcha?}{[Z'an Al'urin intenta resistirse a tu evidente encanto, pero no lo consigue.]  Hmmm.  Supongo que estaba equivocada contigo.  Tal vez aún haya esperanza para ti.  ¿Nos ponemos en marcha?}{}{69}{}{}
+{308}{Sí, hagámoslo...}{}{1}{}{0}{}
+{310}{[Z'an Al'urin toma la botella que le ofreces, bebiéndosela toda.]  Mmmm.  Eso está mucho mejor.  Tal vez haya sido un poco brusca contigo antes.  Perdóname.  ¿Continuamos?}{[Z'an Al'urin toma la botella que le ofreces, bebiéndosela toda.]  Mmmm.  Eso está mucho mejor.  Tal vez haya sido un poco brusca contigo antes.  Perdóname.  ¿Continuamos?}{}{70}{}{}
+{311}{¿Me preguntaba si querrías unirte a mí de nuevo, Z'an Al'urin?}{}{1}{pa -6426, pa -6613}{345}{jo 0 348}
+{312}{¿Me preguntaba si querrías unirte a mí de nuevo, Z'an Al'urin?}{}{1}{pa 6426, pa -6613}{-16}{}
+{313}{Sí.  Vámonos...}{}{1}{}{0}{}
+{317}{Creo que te convendría mucho hacerlo, amigo mío.}{Creo que te convendría mucho hacerlo, amiga mía.}{}{71}{}{}
+{318}{Entiendo. Vamos...}{}{1}{}{0}{}
+{320}{[Furiosa.]  Estás jugando con la mujer equivocada, amigo mío.  No toleraré esta insensibilidad mucho más tiempo...}{[Furiosa.]  Estás jugando con la mujer equivocada, amiga mía.  No toleraré esta insensibilidad mucho más tiempo...}{}{72}{}{}
+{323}{¿Qué querías que hiciera?}{¿Qué querías que hiciera?}{}{42}{}{}
+{324}{Aléjate, Z'an Al'urin.}{}{1}{}{0}{so}
+{325}{Acércate un poco, Z'an Al'urin.}{}{1}{}{0}{sc}
+{326}{Espera aquí un rato...}{}{1}{wa 0}{334}{wa}
+{327}{Puedes dejar de esperar ya, Z'an Al'urin.}{}{1}{wa 1, pa -6426}{345}{uw 0 331}
+{328}{Puedes dejar de esperar ya, Z'an Al'urin.}{}{1}{wa 1, pa 6426}{-16}{}
+{329}{Creo que es mejor que abandones el grupo.}{}{1}{}{337}{lv}
+{330}{[Volver]}{}{1}{}{202}{}
+{331}{Por supuesto. [Sus ojos oscuros destellan, aunque no estás seguro con qué emoción.]  Estoy lista para partir en cuanto tú lo estés...}{Por supuesto. [Sus ojos oscuros destellan, aunque no estás segura con qué emoción.]  Estoy lista para partir en cuanto tú lo estés...}{}{43}{}{}
+{332}{E:}{}{1}{}{0}{}
+{334}{Esperaré aquí, @PCNAME@.  Con suerte, seguiré aquí cuando vuelvas...}{Esperaré aquí, @PCNAME@.  Con suerte, seguiré aquí cuando vuelvas...}{}{44}{}{}
+{335}{E:}{}{1}{}{0}{}
+{337}{¿De verdad?  Bueno, lo cierto es que no puedo culparte.  [Te extiende la mano, mirándote fijamente.]  Espero sinceramente que ambos encontremos lo que estamos buscando.  Quizás algún día nos veamos de nuevo...}{¿De verdad?  Bueno, lo cierto es que no puedo culparte.  [Te extiende la mano, mirándote fijamente.]  Espero sinceramente que ambas encontremos lo que estamos buscando.  Quizás algún día nos veamos de nuevo...}{}{45}{}{lf31 1}
+{338}{E:}{}{1}{}{0}{}
+{339}{Bueno, @PCNAME@, parece que nuestros caminos se cruzan de nuevo.  ¿Qué te trae por aquí?}{Bueno, @PCNAME@, parece que nuestros caminos se cruzan de nuevo.  ¿Qué te trae por aquí?}{}{46}{}{}
+{340}{¿Me preguntaba si querrías unirte a mí de nuevo, Z'an Al'urin?}{}{5}{pa -6426}{345}{jo 0 348}
+{341}{¿Me preguntaba si querrías unirte a mí de nuevo, Z'an Al'urin?}{}{5}{pa 6426}{-16}{}
+{342}{Z'an Al'urin, pareces enfadada conmigo.  ¿Hay algo que yo pueda hacer?}{}{5}{re -20}{300}{}
+{343}{E:}{}{5}{}{0}{}
+{344}{Eeh...}{}{-4}{}{}{fl 520}
+{345}{¿Algo más?}{¿Algo más?}{}{47}{}{}
+{346}{E:}{}{1}{}{0}{}
+{348}{[Sus ojos reflejan un fuego ignoto.  Su cara permanece inescrutable.]  Sí, @PCNAME@.  Te acompañaré.  Y debemos llegar hasta el final...}{[Sus ojos reflejan un fuego ignoto.  Su cara permanece inescrutable.]  Sí, @PCNAME@.  Te acompañaré.  Y debemos llegar hasta el final...}{}{48}{}{lf31 0}
+{349}{E:}{}{1}{}{0}{}
+{350}{Creí que no volvería a verte de nuevo, @PCNAME@.  Pensaba que tal vez habías decidido seguir sin mí.  Quizás habría sido lo mejor...}{Creí que no volvería a verte de nuevo, @PCNAME@.  Pensaba que tal vez habías decidido seguir sin mí.  Quizás habría sido lo mejor...}{}{49}{}{}
+{351}{Lamento mucho que pienses así. Esperaba que te unieras de nuevo a mí...}{}{5}{pa -6426}{345}{jo 0 361}
+{352}{Lamento mucho que pienses así. Esperaba que te unieras de nuevo a mí...}{}{5}{pa 6426}{-16}{}
+{353}{Z'an Al'urin, pareces enfadada conmigo.  ¿Hay algo que yo pueda hacer?}{}{5}{re -20}{300}{}
+{354}{E:}{}{5}{}{0}{}
+{355}{Eeh...}{}{-4}{}{}{fl 520}
+{356}{[Z'an Al'urin sonríe misteriosamente.]  Ella tiene razón, pese a ser tan estúpida e ignorante.  Ya te he dicho que al final yo debo buscar mis propias respuestas.  Parece que tienes que decidirte por una de nosotras...}{[Z'an Al'urin sonríe misteriosamente.]  Ella tiene razón, pese a ser tan estúpida e ignorante.  Ya te he dicho que al final yo debo buscar mis propias respuestas.  Parece que tienes que decidirte por una de nosotras...}{}{50}{}{}
+{357}{No. Tengo el convencimiento de que Alondra podrá superar esto...}{}{1}{ch 20}{-22}{}
+{358}{Te elijo a ti.  Parece que Alondra debe encontrar su propio camino...}{}{1}{}{-28}{}
+{359}{Entonces elijo a Alondra.  Adiós, Z'an Al'urin...}{}{1}{}{0}{}
+{361}{[Sus ojos reflejan un fuego ignoto.  Su cara permanece inescrutable.]  Sí, @PCNAME@.  Te acompañaré.  Y debemos llegar hasta el final...}{[Sus ojos reflejan un fuego ignoto.  Su cara permanece inescrutable.]  Sí, @PCNAME@.  Te acompañaré.  Y debemos llegar hasta el final...}{}{51}{}{lf31 0}
+{362}{E:}{}{1}{}{0}{}
+{363}{¿Sí...?}{¿Sí...?}{}{73}{}{}
+{364}{¿Te unirás a mí?}{}{1}{}{345}{jo 0 361}
+{365}{E:}{}{1}{}{0}{}
+{366}{[Cierra los ojos.]  Veo... una antigua casa de los Defensores... un espíritu inquieto... un lugar de profecía.  [Sus ojos se abren de nuevo.]  ¿Significa eso algo para ti, @PCNAME@...?}{[Cierra los ojos.]  Veo... una antigua casa de los Defensores... un espíritu inquieto... un lugar de profecía.  [Sus ojos se abren de nuevo.]  ¿Significa eso algo para ti, @PCNAME@...?}{}{52}{}{}
+{367}{K:}{}{1}{}{202}{}
+{368}{E:}{}{1}{}{0}{}
+{371}{[Cierra los ojos.]  Veo... al muchacho que cambió el mundo, una familia que se comunica con los muertos, y alguien que podría cambiar el mundo de nuevo.  A veces las visiones son confusas.  Ojalá entendiera mejor su significado...}{[Cierra los ojos.]  Veo... al muchacho que cambió el mundo, una familia que se comunica con los muertos, y alguien que podría cambiar el mundo de nuevo.  A veces las visiones son confusas.  Ojalá entendiera mejor su significado...}{}{53}{}{}
+{372}{K:}{}{1}{}{202}{}
+{373}{E:}{}{1}{}{0}{}
+{375}{[Cierra los ojos.]  Veo a un hombre que puede volar, y una mentira que ha sido enterrada.  [Sus ojos se abren de nuevo.]  Interesante, como mínimo...}{[Cierra los ojos.]  Veo a un hombre que puede volar, y una mentira que ha sido enterrada.  [Sus ojos se abren de nuevo.]  Interesante, como mínimo...}{}{54}{}{}
+{376}{K:}{}{1}{}{202}{}
+{377}{E:}{}{1}{}{0}{}
+{379}{[Cierra los ojos.]  No está claro... veo una antigua traición, y un lugar de almas perdidas.  [Abre los ojos.]  Creo que éste es un lugar muy triste, sin duda...}{[Cierra los ojos.]  No está claro... veo una antigua traición, y un lugar de almas perdidas.  [Abre los ojos.]  Creo que este es un lugar muy triste, sin duda...}{}{55}{}{}
+{380}{K:}{}{1}{}{202}{}
+{381}{E:}{}{1}{}{0}{}
+{383}{[Mira a su alrededor, despectivamente.]  Esto es Qintarra, el hogar de los elfos.  Bueno, de ALGUNOS elfos.  Tengo poco más que decir al respecto...}{[Mira a su alrededor, despectivamente.]  Esto es Qintarra, el hogar de los elfos.  Bueno, de ALGUNOS elfos.  Tengo poco más que decir al respecto...}{}{56}{}{}
+{384}{K:}{}{1}{}{202}{}
+{385}{E:}{}{1}{}{0}{}
+{387}{[Cierra los ojos.]  Veo un gran hacha, y el dolor del que la empuña.  También veo una bandada de aves oscuras que hablan con dos bocas.  [Abre los ojos.]  Me pregunto lo que eso significa...}{[Cierra los ojos.]  Veo un gran hacha, y el dolor del que la empuña.  También veo una bandada de aves oscuras que hablan con dos bocas.  [Abre los ojos.]  Me pregunto lo que eso significa...}{}{57}{}{}
+{388}{K:}{}{1}{}{202}{}
+{389}{E:}{}{1}{}{0}{}
+{391}{[Cierra los ojos.]  Veo donde confluyen todos los grandes ríos. Hay alguien más, también... observando, esperando... buscando una señal... [Abre los ojos.]  Eso es todo lo que puedo decirte...}{[Cierra los ojos.]  Veo donde confluyen todos los grandes ríos. Hay alguien más, también... observando, esperando... buscando una señal... [Abre los ojos.]  Eso es todo lo que puedo decirte...}{}{58}{}{}
+{392}{K:}{}{1}{}{202}{}
+{393}{E:}{}{1}{}{0}{}
+{395}{[Cierra los ojos.]  Veo una gran herida que presiona contra sus vendajes. Veo la tristeza de un padre.  Y veo una antigua verdad esperando a ser descubierta.  [Abre los ojos.]  Este es un lugar poderoso, lleno de dolor y magia.  Hay mucho que aprender aquí...}{[Cierra los ojos.]  Veo una gran herida que presiona contra sus vendajes. Veo la tristeza de un padre.   Y veo una antigua verdad esperando a ser descubierta.  [Abre los ojos.]  Este es un lugar poderoso, lleno de dolor y magia.  Hay mucho que aprender aquí...}{}{59}{}{}
+{396}{K:}{}{1}{}{202}{}
+{397}{E:}{}{1}{}{0}{}
+{399}{Esto es T'sen-Ang, el hogar de los Elfos Oscuros.  Te recomiendo que te andes con cuidado por aquí...}{Esto es T'sen-Ang, el hogar de los Elfos Oscuros.  Te recomiendo que te andes con cuidado por aquí...}{}{60}{}{}
+{400}{K:}{}{1}{}{202}{}
+{401}{E:}{}{1}{}{0}{}
+{403}{[Cierra los ojos.]  ¡Ahh!  ¡Es tan vívido!  ¡Veo una gran tormenta, y todo lo que se ha perdido en su fragor!  Veo algo más... algo con muerte.  [Abre los ojos.]  Es demasiado, no puedo mirar más...}{[Cierra los ojos.]  Ahh!  ¡Es tan vívido!  ¡Veo una gran tormenta, y todo lo que se ha perdido en su fragor!  Veo algo más... algo con muerte.  [Abre los ojos.]  Es demasiado, no puedo mirar más...}{}{61}{}{}
+{404}{K:}{}{1}{}{202}{}
+{405}{E:}{}{1}{}{0}{}
+{407}{[Cierra los ojos.]  Veo...  veo...  [Abre los ojos.]   Lo que veo es imposible.  Preferiría... Preferiría no hablar de ello...}{[Cierra los ojos.]  Veo...  veo...  [Abre los ojos.]   Lo que veo es imposible.  Preferiría... Preferiría no hablar de ello...}{}{62}{}{}
+{408}{K:}{}{1}{}{202}{}
+{409}{E:}{}{1}{}{0}{}
+{500}{Sólo lo que te he dicho antes.  Y parece que él es el responsable de lo que te está sucediendo... de lo que le está sucediendo a todo el mundo.  Creo que Arronax tiene mucho de que responder...}{Sólo lo que te he dicho antes.  Y parece que él es el responsable de lo que te está sucediendo... de lo que le está sucediendo a todo el mundo.  Creo que Arronax tiene mucho de que responder...}{}{63}{}{}
+{501}{K:}{}{1}{}{202}{}
+{502}{E:}{}{1}{}{0}{}
+{504}{¿Nasrudin?  Un elfo muy poderoso.  Fue él quien castigó a Arronax, enviándole al Vacío.  Durante mucho tiempo, se me enseñó que Nasrudin era débil, y que fue él quien maldijo el destino de Arcanum.  Ahora... Ya no estoy tan segura.  Ya no estoy segura de nada...}{¿Nasrudin?  Un elfo muy poderoso.  Fue él quien castigó a Arronax, enviándole al Vacío.  Durante mucho tiempo, se me enseñó que Nasrudin era débil, y que fue él quien maldijo el destino de Arcanum.  Ahora... Ya no estoy tan segura.  Ya no estoy segura de nada...}{}{64}{}{}
+{505}{K:}{}{1}{}{202}{}
+{506}{E:}{}{1}{}{0}{}
+{508}{No lo sé.  Si la leyenda es cierta, entonces Arronax está en el Vacío.  No sé como, pero vamos a tener que encontrar una forma de que nos destierren allí.  No conozco a nadie que tenga esa clase de poder...}{No lo sé.  Si la leyenda es cierta, entonces Arronax está en el Vacío.  No sé como, pero vamos a tener que encontrar una forma de que nos destierren allí.  No conozco a nadie que tenga esa clase de poder...}{}{65}{}{}
+{509}{K:}{}{1}{}{202}{}
+{510}{E:}{}{1}{}{0}{}
+{512}{[Cierra los ojos.]  No puedo ver nada... o quizás sea mejor decir que hay demasiadas cosas que ver.  [Abre los ojos.]  Pero creo que estamos muy cerca de las respuestas que buscamos.  El viaje está a punto de terminar para ambos...}{[Cierra los ojos.]  No puedo ver nada... o quizás sea mejor decir que hay demasiadas cosas que ver.  [Abre los ojos.]  Pero creo que estamos muy cerca de las respuestas que buscamos.  El viaje está a punto de terminar para ambos...}{}{66}{}{}
+{513}{K:}{}{1}{}{202}{}
+{514}{E:}{}{1}{}{0}{}
+{516}{[Cierra los ojos.]  Veo... te veo apagando tu ordenador.  El juego ha terminado.  Ya no tienes que seguir jugando...}{[Cierra los ojos.]  Veo... te veo apagando tu ordenador.  El juego ha terminado.  Ya no tienes que seguir jugando...}{}{67}{}{}
+{517}{K:}{}{1}{}{202}{}
+{518}{E:}{}{1}{}{0}{}
+{520}{[Z'an Al'urin te lanza una mirada fulminante, asqueada por tu actual estado mental.  No dice nada.]}{[Z'an Al'urin te lanza una mirada fulminante, asqueada por tu actual estado mental.  No dice nada.]}{}{}{}{}
+

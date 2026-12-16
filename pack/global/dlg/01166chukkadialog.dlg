@@ -1,0 +1,33 @@
+{1}{[Este ogro sumamente grande te gruñe sin cambiar su dura mirada bajo unos gruesos párpados.] Hurgh.}{[Este ogro sumamente grande te gruñe sin cambiar su dura mirada bajo unos gruesos párpados.] Hurgh.}{}{}{}{ }
+{2}{¡Chukka matar!}{¡Chukka matar!}{}{}{}{ }
+{3}{¡Nadie herir a Bates!}{¡Nadie herir a Bates!}{}{}{}{ }
+{4}{¿Sí, amo?}{¿Sí, amo?}{}{}{}{ }
+{5}{B:}{}{1}{wa 0}{0}{ }
+{6}{Me gustaría saber una cosa o dos sobre ti, Chukka...}{}{1}{wa 0}{0}{ce }
+{7}{Me gustaría que hicieses algo por mí, Chukka...}{}{1}{wa 0}{50}{ }
+{8}{Pareces un poco molesto, Chukka.}{}{1}{re-20}{60}{ }
+{10}{Chukka, ya puedes dejar de esperar.}{}{1}{wa 1}{21}{uw 0 15}
+{11}{E:}{}{1}{}{0}{ }
+{15}{Sí. Chukka unir. ¿Más para Chukka hacer?}{Sí. Chukka unir. ¿Más para Chukka hacer?}{}{}{}{ }
+{16}{Sí.}{}{1}{}{4}{ }
+{17}{No.}{}{1}{}{0}{ }
+{20}{Sí, amo.}{Sí, amo.}{}{}{}{ }
+{21}{Urgh.}{Urgh.}{}{}{}{ }
+{22}{E:}{}{1}{}{0}{ }
+{30}{[Este ogro sumamente grande te gruñe.] Hurgh.}{[Este ogro sumamente grande te gruñe.] Hurgh.}{}{}{}{ }
+{31}{¿Qué dices, viejo amigo? ¿Te apetece unirte a mí?}{}{5}{}{40}{jo 0 15}
+{40}{No. Chukka no unir.}{No. Chukka no unir.}{}{}{}{ }
+{41}{E:}{}{5}{}{0}{ }
+{50}{¿Qué hacer Chukka por amo?}{¿Qué hacer Chukka por amo?}{}{}{}{ }
+{51}{Aléjate.}{}{1}{}{0}{so }
+{52}{Acércate.}{}{1}{}{0}{sc }
+{53}{Chukka, espera aquí.}{}{1}{wa 0}{0}{wa, fl  20}
+{54}{Chukka, ya puedes dejar de esperar.}{}{1}{wa 1}{21}{uw 0 15}
+{55}{Chukka, creo que es mejor que vuelvas con el Sr. Bates.}{}{1}{}{0}{ lv, fl  20}
+{56}{Nada de momento.}{}{1}{}{0}{ }
+{60}{Chukka no gustar lo que tú estar haciendo.}{Chukka no gustar lo que tú estar haciendo.}{}{}{}{ }
+{61}{Desde luego, debe haber algo que yo pueda hacer...}{}{1}{ch-16}{0}{70 }
+{62}{Oh, venga, tú no estás realmente enfadado, ¿verdad?}{}{1}{ch17}{}{re+10, fl 65}
+{65}{No. Chukka no gran enfado. Estar bien.}{No. Chukka no gran enfado. Estar bien.}{}{}{}{ }
+{70}{No. Tú no gustar mucho Chukka. Él dejar tú pronto si tú no cambiar.}{No. Tú no gustar mucho Chukka. Él dejar tú pronto si tú no cambiar.}{}{}{}{ }
+

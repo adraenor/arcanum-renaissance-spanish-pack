@@ -1,0 +1,30 @@
+{1}{Edwin Harrow, agente inmobiliario. Puedo enseñarle nuestras propiedades o ayudarle con una que ya haya adquirido.}{Edwin Harrow, agente inmobiliario. Puedo enseñarle nuestras propiedades o ayudarle con una que ya haya adquirido.}{}{}{0}{}
+{2}{Enséñeme las propiedades.}{}{1}{}{1000}{}
+{3}{Adiós.}{}{1}{}{0}{}
+{1000}{Este es nuestro catálogo. ¿Qué propiedad le interesa?}{Este es nuestro catálogo. ¿Qué propiedad le interesa?}{}{}{0}{}
+{1001}{Casa del Bosque - De categoría - 10.000 monedas}{}{1}{}{-100}{}
+{1005}{Adiós.}{}{1}{}{0}{}
+{3000}{Casa del Bosque - De categoría. Casa de campo amueblada y bien equipada entre Colinas Brumosas y Tarant, lejos del camino principal. Dispone de cómodas habitaciones y espacio de almacenamiento. Precio de 10.000 monedas.}{Casa del Bosque - De categoría. Casa de campo amueblada y bien equipada entre Colinas Brumosas y Tarant, lejos del camino principal. Dispone de cómodas habitaciones y espacio de almacenamiento. Precio de 10.000 monedas.}{}{}{0}{}
+{3001}{Me gustaría comprarla.}{}{1}{}{3010}{}
+{3002}{Volver al catálogo.}{}{1}{}{1000}{}
+{3010}{El lobo domesticado del dueño anterior aún vive allí. Es inofensivo y se quedará en la casa. La compra cuesta 10.000 monedas e incluye la llave. ¿Está de acuerdo?}{El lobo domesticado del dueño anterior aún vive allí. Es inofensivo y se quedará en la casa. La compra cuesta 10.000 monedas e incluye la llave. ¿Está de acuerdo?}{}{}{0}{}
+{3011}{Sí, comprar por 10.000 monedas.}{}{1}{}{-101}{}
+{3012}{Me lo pensaré.}{}{1}{}{1000}{}
+{3020}{La propiedad Casa del Bosque ya es suya. ¿Necesita otra llave?}{La propiedad Casa del Bosque ya es suya. ¿Necesita otra llave?}{}{}{0}{}
+{3021}{Sí, otra llave, por favor.}{}{1}{}{-102}{}
+{3022}{Volver al catálogo.}{}{1}{}{1000}{}
+{3030}{Trato hecho. Aquí tiene la llave. La casa es suya.}{Trato hecho. Aquí tiene la llave. La casa es suya.}{}{}{0}{}
+{3031}{Volver al catálogo.}{}{1}{}{1000}{}
+{3032}{Adiós.}{}{1}{}{0}{}
+{3040}{Necesita 10.000 monedas. Vuelva cuando las tenga.}{Necesita 10.000 monedas. Vuelva cuando las tenga.}{}{}{0}{}
+{3041}{Volver al catálogo.}{}{1}{}{1000}{}
+{3042}{Adiós.}{}{1}{}{0}{}
+{3050}{No he podido entregarle la llave. La compra se ha cancelado y no se le ha cobrado nada.}{No he podido entregarle la llave. La compra se ha cancelado y no se le ha cobrado nada.}{}{}{0}{}
+{3051}{Volver al catálogo.}{}{1}{}{1000}{}
+{3052}{Adiós.}{}{1}{}{0}{}
+{3060}{Ya tiene la llave de esta propiedad.}{Ya tiene la llave de esta propiedad.}{}{}{0}{}
+{3061}{Volver al catálogo.}{}{1}{}{1000}{}
+{3062}{Adiós.}{}{1}{}{0}{}
+{3070}{Aquí tiene una copia de la llave, sin coste alguno.}{Aquí tiene una copia de la llave, sin coste alguno.}{}{}{0}{}
+{3071}{Volver al catálogo.}{}{1}{}{1000}{}
+{3072}{Adiós.}{}{1}{}{0}{}

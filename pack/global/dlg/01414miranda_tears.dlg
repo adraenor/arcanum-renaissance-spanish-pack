@@ -1,0 +1,76 @@
+{1}{[La mujer que tienes delante es alta, de complexión fuerte, con un par de cicatrices que van desde el rabillo de cada ojo hasta la parte inferior de la mandíbula.  Esto hace que parezca que llora.]  ¿Qué queréis?  ¿Tenéis alguna razón para molestarme, o solo queréis jugarosla con mi daga, la vieja Rasguños?}{[La mujer que tienes delante es alta, de complexión fuerte, con un par de cicatrices que van desde el rabillo de cada ojo hasta la parte inferior de la mandíbula.  Esto hace que parezca que llora.]  ¿Qué queréis?  ¿Tenéis alguna razón para molestarme, o solo queréis jugarosla con mi daga, la vieja Rasguños?}{}{}{}{}
+{2}{Si estáis deduciendo que mi vida está en peligro, estáis en un error.}{}{5}{}{9}{re -10}
+{3}{Uno de vuestros hombres me dijo que podríais tener algún trabajo que ofrecer...}{}{5}{gf2172 1}{19}{}
+{4}{Yo creer que tú decir cosa estúpida, señora...}{}{-4}{}{9}{}
+{5}{Hombre decir que yo poder pedir trabajo a tú...}{}{-4}{gf2172 1}{19}{}
+{6}{E:}{}{1}{}{}{lf1 1, fl 17}
+{9}{¿De verdad?  [Como un torbellino, un par de cuchillas aparecen en sus manos.]  ¿Queréis probar vuestra teoría, extraño?  Os destriparé más rápido que a un perro marino Morbihano...}{¿De verdad?  [Como un torbellino, un par de cuchillas aparecen en sus manos.]  ¿Queréis probar vuestra teoría, mozuela?  Os destriparé más rápido que a un perro marino Morbihano...}{}{}{}{}
+{10}{Eso me encantaría, señora...}{}{5}{}{}{co, fl 15}
+{11}{No, creo que mejor me iré, gracias...}{}{5}{}{}{lf1 1, fl 17}
+{12}{¡Sí!  ¡A Luchar!}{}{-4}{}{}{co, fl 15}
+{13}{E:}{}{-4}{}{}{lf1 1, fl 17}
+{15}{Valientes palabras para un muerto...}{Valientes palabras para una muerta...}{}{}{}{}
+{17}{Sí... arrastraos fuera de aquí, perro.  Volved a molestarme sin ninguna excusa, y os arrepentiréis...}{Sí... arrastraos fuera de aquí, fulana.  Volved a molestarme sin ninguna excusa, y os arrepentiréis...}{}{}{}{}
+{19}{¿Ah eso os han dicho?  [Te mira de arriba a abajo.]  Hmmm.  Puede que tenga un trabajo o dos para vos.  ¿Sabéis para quién vais a trabajar...?}{¿Ah eso os han dicho?  [Te mira de arriba a abajo.]  Hmmm.  Puede que tenga un trabajo o dos para vos.  ¿Sabéis para quién vais a trabajar...?}{}{}{}{}
+{20}{Sí... Mencionó a un medio-ogro llamado Pollock...}{}{5}{}{23}{}
+{21}{Eh... ¿Po-l-l-ak-k?}{}{-4}{}{23}{}
+{23}{Sí, su nombre es Pollock, y no es un ogro muy comprensivo, no sé si me entendéis.  [Dos cuchillas idénticas relampaguean bajo su armadura.]  Uno comete un fallo con Pollock, y ya no hay más fallos.  ¿Estamos hablando el mismo idioma, señor?}{Sí, su nombre es Pollock, y no es un ogro muy comprensivo, no sé si me entendéis.  [Dos cuchillas idénticas relampaguean bajo su armadura.]  Uno comete un fallo con Pollock, y ya no hay más fallos.  ¿Estamos hablando el mismo idioma, señorita?}{}{}{}{}
+{24}{Por supuesto...}{}{5}{}{29}{}
+{25}{No creo que quiera involucrarme en asuntos de esta calaña...}{}{5}{}{0}{lf1 1, fl 17}
+{26}{¡Sí!}{}{-4}{}{29}{}
+{27}{Eh... A mí no gustar esto.  Yo creer que yo irme...}{}{-4}{}{0}{lf1 1, fl 17}
+{29}{Bien.  Porque lo que estoy intentando contaros es que no os metáis en negocios con un hombre como Pollock a menos que vayáis hasta el final.  Muchos muchachos pensaron que querían estar en la banda de Pollock, luego vieron demasiado y se asustaron, y trataron de huir.  [Sonríe, maliciosamente.]  Aquí es donde entro yo...}{Bien.  Porque lo que estoy intentando contaros es que no os metáis en negocios con un hombre como Pollock a menos que vayáis hasta el final.  Muchos muchachos pensaron que querían estar en la banda de Pollock, luego vieron demasiado y se asustaron, y trataron de huir.  [Sonríe, maliciosamente.]  Aquí es donde entro yo...}{}{}{}{}
+{30}{¿Y quién podríais ser vos?}{}{5}{}{35}{}
+{31}{No estoy seguro de querer involucrarme en asuntos de esta calaña...}{}{5}{}{0}{lf1 1, fl 17}
+{32}{¿Quién ser tu, señora?}{}{-4}{}{35}{}
+{33}{Eh... A mí no gustar esto.  Yo creer que yo irme...}{}{-4}{}{0}{lf1 1, fl 17}
+{35}{Mi nombre es Lágrimas... Miranda Lágrimas.  Me encargo de cosas para Pollock, todo tipo de cosas.  Como asegurarme que no tenga a ningún blandengue trabajando para él. Si a Pollock no le gusta algo o alguien [Te mira directamente a los ojos], entonces Miranda se encarga de ellos.}{Mi nombre es Lágrimas... Miranda Lágrimas.  Me encargo de cosas para Pollock, todo tipo de cosas.  Como asegurarme que no tenga a ningún blandengue trabajando para él. Si a Pollock no le gusta algo o alguien [Te mira directamente a los ojos], entonces Miranda se encarga de ellos.}{}{}{}{}
+{36}{Bueno.  ¿Cuándo cortas el rollo y me das un trabajo?}{}{5}{ch 15}{43}{re +5}
+{37}{Bueno.  ¿Cuándo cortas el rollo y me das un trabajo?}{}{5}{ch -14}{46}{re -10}
+{38}{Claro, Miranda.  ¿Podemos hablar sobre mi empleo?}{}{5}{}{50}{}
+{39}{No estoy seguro de querer involucrarme en asuntos de esta calaña...}{}{5}{}{}{lf1 1, fl 17}
+{40}{¡Vale!  ¡Yo querer trabajo!}{}{-4}{}{50}{}
+{41}{Eh...A mi no gustar esto.  Yo creer que yo irme...}{}{-4}{}{}{lf1 1, fl 17}
+{43}{[Se te queda mirando, pensativa y luego se ríe.]  Creo que dais la talla para la banda de Pollock, amigo.  Podéis estar un poco verde, pero parece que sabréis cuidaros.  Creo que podemos hacer negocios...}{[Se te queda mirando, pensativa y luego se ríe.]  Creo que dais la talla para la banda de Pollock.  Podéis estar un poco verde, pero parece que sabréis cuidaros.  Creo que podemos hacer negocios...}{}{}{}{}
+{44}{Pongámonos a ello entonces...}{}{5}{}{50}{}
+{46}{[Te agarra por la pechera, una cuchilla relampaguea hacia tu garganta.]  Puede que creáis saber como funcionan las cosas aquí en el Hervidero, señor, pero con Miranda Lágrimas no se juega. Cuándo me habléis, mostrad respeto, ¿me seguís?}{[Te agarra por la pechera, una cuchilla relampaguea hacia tu garganta.]  Puede que creáis saber como funcionan las cosas aquí en el Hervidero, señor, pero con Miranda Lágrimas no se juega. Cuándo me habléis, mostrad respeto, ¿me seguís?}{}{}{}{}
+{47}{Por supuesto, Miranda.  Perdonad mi descaro.  Sobre aquel trabajo...}{}{5}{}{50}{re +5}
+{48}{Si merecieras respeto te lo daría, puta.}{}{5}{}{}{co, fl 15}
+{50}{Sí, el trabajo.  Bueno, no es muy difícil, especialmente para alguien que tenga cerebro.  Nos estamos quedando sin cerveza por aquí, y a Pollock no le gusta nada cuando no tiene su cerveza...}{Sí, el trabajo.  Bueno, no es muy difícil, especialmente para alguien que tenga cerebro.  Nos estamos quedando sin cerveza por aquí, y a Pollock no le gusta nada cuando no tiene su cerveza...}{}{}{}{}
+{51}{Ya veo.  ¿Qué tengo que hacer?}{}{5}{}{54}{}
+{52}{Uh... vale.  ¿Dónde yo conseguir más cerveza?}{}{-4}{}{54}{}
+{54}{Aquí, en el Hervidero, hay un pequeño almacén unas cuantas casas más al norte de aquí.  Es propiedad del Clan Maug, y está repleto de cerveza.  Normalmente hay un guardia en la puerta, y otro patrullando por los alrededores.  Traed una caja de cerveza y hablaremos de más oportunidades laborales...}{Aquí, en el Hervidero, hay un pequeño almacén unas cuantas casas más al norte de aquí.  Es propiedad del Clan Maug, y está repleto de cerveza.  Normalmente hay un guardia en la puerta, y otro patrullando por los alrededores.  Traed una caja de cerveza y hablaremos de más oportunidades laborales...}{}{}{}{qu1085 1}
+{55}{Así lo haré.}{}{5}{}{66}{qu1085 2, rp 1003}
+{56}{Olvidadlo.  No voy a hacer recados, ni para vos NI para Pollock.}{}{5}{}{60}{}
+{57}{¡Vale!  Yo ir coger cerveza...}{}{-4}{}{66}{qu1085 2, rp 1003}
+{58}{Uh... tú olvidar.  Yo no querer hacer tu estúpido trabajo...}{}{-4}{}{60}{}
+{60}{¿Qué? [Se inclina sobre ti, con ojos amenazantes.]  Os recomiendo que cambiéis de opinión, señor.  Es un poco tarde para acobardarse y echarse atrás.  ¿Así pues que elegís?}{¿Qué? [Se inclina sobre ti, con ojos amenazantes.]  Os recomiendo que cambiéis de opinión, señora.  Es un poco tarde para acobardarse y echarse atrás.  ¿Así pues que elegís?}{}{}{}{}
+{61}{No os lo voy a repetir.  RECHAZO el trabajo...}{}{5}{}{}{co, fl 15}
+{62}{Bien.  Lo haré...}{}{5}{}{66}{qu1085 2, rp 1003}
+{63}{Eh... tú cansar a mí, señora.  Yo machacar tu cabeza, ahora...}{}{-4}{}{}{co, fl 15}
+{64}{Vaale, Miriinda, yo hacer trabajo...}{}{-4}{}{66}{qu1085 2, rp 1003}
+{66}{Bien.  Volved cuando tengáis la cerveza.  Jugad bien vuestras cartas, y quizás conozcáis a Pollock en persona...}{Bien.  Volved cuando tengáis la cerveza.  Jugad bien vuestras cartas, y quizás conozcáis a Pollock en persona...}{}{}{}{}
+{67}{Lo estoy deseando.  Buenos días...}{}{5}{}{0}{lf1 1}
+{68}{E:}{}{-4}{}{0}{lf1 1}
+{70}{¿Qué os trae A VOS de vuelta ya?}{¿Qué os trae A VOS de vuelta ya?}{}{}{}{}
+{71}{Nada en particular...}{}{5}{}{}{co, fl 84}
+{72}{Uno de vuestros hombres me dijo que podríais tener algún trabajo que ofrecer...}{}{5}{gf 2172 1, qu1085 0}{19}{}
+{73}{Aún trabajo en el asunto de la cerveza...}{}{5}{ni 5646, qu1085 2, lf2 0}{86}{}
+{74}{Aún trabajo en el asunto de la cerveza...}{}{5}{ni 5646, qu1085 2, lf2 1}{}{co, fl 84}
+{75}{He traído la caja de cerveza... aquí está...}{}{5}{in 5646, qu1085 2}{90}{in 5646}
+{76}{Eh... Yo no saber...}{}{-4}{}{}{co, fl 84}
+{77}{Hombre decir que yo poder pedir tú un trabajo...}{}{-4}{gf 2172 1, qu1085 0}{19}{}
+{78}{Yo aún buscar cerveza...}{}{-4}{ni 5646, qu1085 2, lf2 0}{86}{}
+{79}{Yo aún buscar cerveza...}{}{-4}{ni 5646, qu1085 2, lf2 1}{}{co, fl 84}
+{80}{Yo traer cerveza... ¡Toma!}{}{-4}{in 5646, qu1085 2}{90}{in 5646}
+{84}{Os dije que no volvieseis sin excusa.  Ahora pagaréis el precio...}{Os dije que no volvieseis sin excusa.  Ahora pagaréis el precio...}{}{}{}{}
+{86}{Bueno, ¿y por qué estáis aquí y no resolviendo nuestro problema?  [Te empuja hacia fuera.]  Salid de aquí, y no volváis a menos que tengáis una buena razón...}{Bueno, ¿y por qué estáis aquí y no resolviendo nuestro problema?  [Te empuja hacia fuera.]  Salid de aquí, y no volváis a menos que tengáis una buena razón...}{}{}{}{}
+{87}{Bien.  Volveré cuando la tenga.}{}{5}{}{0}{lf2 1}
+{88}{E:}{}{-4}{}{0}{lf2 1}
+{90}{¿La has traído?  Bien hecho.  Bienvenido a la Banda de Pollock.  Le he hablado de ti, y quiere conocerte lo antes posible.  Si vas al Hervidero Sur, encontrarás donde vive. Dile al guardia que Miranda dice que puedes entrar.  Ten cuidado, y no hagáis ninguna estupidez.  Pollock estará esperando...}{¿La has traído?  Bien hecho.  Bienvenido a la Banda de Pollock.  Le he hablado de ti, y quiere conocerte lo antes posible.  Si vas al Hervidero Sur, encontrarás donde vive. Dile al guardia que Miranda dice que puedes entrar.  Ten cuidado, y no hagáis ninguna estupidez.  Pollock estará esperando...}{}{}{}{qu1085 4, gf2189 1}
+{91}{Así haré, Miranda.  Buenos días...}{}{5}{}{0}{lf3 1}
+{92}{E:}{}{-4}{}{0}{lf3 1}
+{94}{Ve a hablar con Pollock... dile que Miranda te envía...}{Ve a hablar con Pollock... dile que Miranda te envía...}{}{}{}{}
+{95}{[Te mira ferozmente, con las dagas brillando entre sus puños.]  Sé que eres del Clan Maug.  Empieza a correr, antes de que resultes herido...}{[Te mira ferozmente, con las dagas brillando entre sus puños.]  Sé que eres del Clan Maug.  Empieza a correr, antes de que resultes herida...}{}{}{}{}
+{100}{[La mujer te mira ferozmente.]  ¿No te has enterado?  El jefe ha muerto.  La banda de Pollock desaparece y yo también.  [Se aleja de ti sacudiendo la cabeza.] Sal de mi vista...}{[La mujer te mira ferozmente.]  ¿No te has enterado?  El jefe ha muerto.  La banda de Pollock desaparece y yo también.  [Se aleja de ti sacudiendo la cabeza.] Sal de mi vista...}{}{}{}{}
+

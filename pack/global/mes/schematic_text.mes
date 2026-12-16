@@ -1,0 +1,311 @@
+// Some text used in schematic UI
+
+{0}{Te falta algún objeto(s) necesario(s).}
+{1}{Careces de la experiencia para combinar estos objetos.}
+{2}{Has combinado con éxito estos objetos consiguiendo un nuevo objeto.}
+{3}{Este botón te permite tratar de combinar los objetos del esquema actual para crear un nuevo objeto.}
+{4}{Este botón te permite acceder a los esquemas que ya conoces. Son los esquemas que recibes cuando compras grados tecnológicos.}
+{5}{Este botón te mostrará los esquemas adquiridos. Son los planes que has ido descubriendo por el mundo.}
+
+// Text for use in schematic names and descriptions
+
+
+//Herbology
+{10}{Ungüento Curativo}
+{11}{¡Cura las heridas con rapidez y facilidad! Aprovechando al máximo las propiedades curativas naturales de la Raíz de Ginka y del Tallo de Kadura, este elixir restablece la salud y las energías biológicas sin necesidad de descanso o de hospitalización prolongada.}
+{12}{Recuperador}
+{13}{Los avances en la ciencia de la botánica han hecho posible la recuperación de la vitalidad y el vigor en apenas un momento. Combinando las hojas de las plantas de Coca y Tabaco, se consigue un elixir de poderes regenerativos superiores a los proporcionados por cualquier hechizo o encantamiento mágico.}
+{14}{Antídoto}
+{15}{Se vuelven a utilizar las propiedades reconstituyentes del Tallo de Kadura, esta vez para un antídoto de acción rápida. Es un preparado que incluye al propio veneno contra el que se combate. ¡Este líquido es imprescindible para cualquier tecnólogo aventurero que precise rápidamente un antídoto! ¡Y además no sabe a nada de nada! ¡Va perfecto para acompañar al café matutino!}
+{16}{Reductor de Cansancio}
+{17}{¿Otra vez te has quedado sin energía justo antes de ese combate crucial? ¡Olvídate de tus problemas de una vez por todas! ¡Gracias a la mezcla del vigorizante Recuperador con las Hierbas Matabrujas, podemos crear un suero sin igual que permite dosificar la energía de forma más eficaz! ¡Asestarás el golpe final con tanta facilidad como el primero! ¡Increíble! }
+{18}{Acelerador Curativo}
+{19}{El cuerpo es una máquina increíble que tiene sus propios mecanismos internos de curación. Por desgracia, casi nunca disponemos de tiempo suficiente para que la naturaleza haga su trabajo. Pues bien, si mezclamos Ungüento Curativo con Hojas de Coca podemos darle un empujoncito a la naturaleza. ¡Observa la cara de sorpresa de tu enemigo mientras te partes de risa ante lo que hubiera sido un irremediable destripamiento!}
+{20}{Medicina Maravillosa}
+{21}{En este nuevo mundo lleno de charlatanes y remedios que lo curan todo, a menudo nos topamos con un producto que promete milagros y luego no hace nada de nada. ¡No es éste el caso de la Medicina Maravillosa! ¡Combinando el Acelerador Curativo con Flores de Adormidera se crea un producto regenerativo que restablece salud y energía a la vez! ¡Totalmente garantizado!}
+{22}{Panacea}
+{23}{En contadas ocasiones surge un avance científico que cambia nuestra manera de ver las cosas para siempre. La Panacea es uno de esos avances. Si a la Medicina Maravillosa digna de toda confianza, se le añade una parte de Grasa de Serpiente, se obtiene un asombroso remedio: la Panacea. ¡Restablece la energía y la salud por completo! ¡Cura cualquier tipo de envenenamiento! ¡Increíble pero cierto!}
+
+//Chemistry
+
+{24}{Veneno Potente}
+{25}{La química es la base de toda la biología, y los últimos experimentos nos han proporcionado este eficaz veneno líquido. A través de la combinación de artículos caseros normales, como el Limpiador Monroe y el Agua de Vida de Varham, hasta el científico más incompetente puede obtener un veneno capaz de dar cuenta de cualquier plaga, ya sea de orcos o de lo que sea.}
+{26}{Batería}
+{27}{La investigación exhaustiva de las propiedades químicas de líquidos y metales ha dado lugar a esta maravilla de la era tecnológica. Una Solución Electrolítica cargada alojada entre Plácas Metálicas permite incluso al más esporádico de los usuarios gozar de las ventajas que proporciona una fuente de energía móvil.}
+{28}{Olor Animal}
+{29}{A ningún viajero que se encuentre en remotas regiones lejos de la civilización le gusta ser atacado por animales salvajes. ¡Una aplicación del asombroso Olor Animal, mezcla de Bromuro y del Perfume Estrella del Alba, permite que una persona se pasee sin miedo entre los más terribles moradores del bosque! [Se recomienda no utilizarlo en primavera.]}
+{30}{Ácido Corrosivo}
+{31}{El científico ambulante necesita a menudo soluciones sencillas para problemas complejos. Demos paso al Ácido Corrosivo. Este virulento compuesto, fabricado con Fenol de Pete y Píldoras de Azufre, corroe en cuestión de segundos todo aquello que toca. ¡Reflexiona durante unos instantes y verás con claridad las innumerables aplicaciones de este producto!}
+{32}{Alucinita}
+{33}{Los misterios del espíritu quedan desvelados gracias a la Alucinita, un increíble producto obtenido a partir de una mezcla de Hongos y Agua de Vida de Varham. Cuando se utiliza contra un enemigo, la Alucinita provoca en él una avalancha de ilusiones fantásticas y aterradoras. ¡Conviértete en una auténtica pesadilla neurológica con este fenomenal producto!}
+{34}{Paralizante}
+{35}{A menudo, la muerte no tiene por qué ser la única solución, ¡y el "Paralizante" se creó con esta intención! Combinando Cloruro Potásico y Veneno Potente, este líquido neutraliza a tus enemigos, mientras decides su suerte. ¡Clemencia o tortura, la decisión es tuya! ¡Sea cual sea tu elección, la victoria está asegurada!}
+{36}{Anestésico}
+{37}{¿Te estás preguntando cómo desviar la atención de ese centinela que no te quita el ojo de encima? ¡Nosotros tenemos la solución! ¡Combinando Alucinita y Bromuro, el tecnólogo astuto puede crear un Anestésico de una eficacia sin igual. ¡Con una única dosis de este fabuloso elixir, harás dormir a tus víctimas durante días! ¡Extraordinario!}
+
+//Electrical
+{38}{Lámpara Eléctrica}
+{39}{La fuerza más impresionante de la naturaleza se concentra en este pequeño y maravilloso dispositivo, compuesto únicamente por un Filamento Pequeño y un Farol casero vulgar y corriente. Los flujos eléctricos quedan atrapados en el filamento, y así una persona puede llevar la luz a los lugares más oscuros sin sufrir las molestias causadas por el humo y las chispas de las antorchas.}
+{40}{Anillo Electroactivo}
+{41}{Los experimentos han demostrado los ventajosos efectos de la electricidad sobre el sistema nervioso humano, y esta maravilla de la ciencia es fiel testimonio de este hecho. Fabricado con un Anillo de Cobre y un Condensador Eléctrico, este circuito cargado proporciona a quien lo lleva un increíble poder y unos reflejos fantásticos.}
+{42}{Espectrómetro de Flujo}
+{43}{La investigación ha demostrado la innegable relación que existe entre la electricidad y la magia, ¡lo que ha dado como resultado al fabuloso Espectrómetro de Flujo! La combinación de una Brújula y algunas Piezas Eléctricas Pequeñas dan lugar a un dispositivo sensible a toda clase de trampas por taimadas que sean, ¡incluso las de tipo mágico! ¡Formidable!}
+{44}{Bastón Eléctrico}
+{45}{¡Con tecnología, hasta los objetos más simples se transforman en temibles armas de destrucción! Uniendo un Condensador Eléctrico Grande a cualquier Bastón normal, se obtienen los poderes del Bastón Eléctrico. ¡Un toque de esta maravilla tecnológica desencadena una vorágine eléctrica de pesadilla!}
+{46}{Chistera de Inversión Magnética}
+{47}{En otros tiempos, los guerreros sólo tenían que enfrentarse a una espada bien blandida, pero hoy en día una simple bala puede acabar con el combatiente más temible. ¡No te preocupes más! ¡Combinando un Sombrero de Copa con una Bobina Eléctrica, la Chistera de Inversión Magnética genera un poderoso campo magnético! ¡Evita las balas y las flechas con facilidad!}
+{48}{Chaqueta Regeneradora}
+{49}{¿Necesitas un poco de vigor y vitalidad extras mientras estás de aventuras? ¡No busques más, con la Chaqueta Regeneradora ya lo tienes! ¡Parecido al Anillo Electroactivo, esta maravillosa obra de la tecnología utiliza los impulsos eléctricos propios del cuerpo para aumentar la tasa de curación y regeneración! ¡Y además es muy elegante!}
+{50}{Bastón Tesla}
+{51}{Durante muchos años, los hombres se han maravillado con el poder de las tormentas eléctricas, y las investigaciones más recientes han permitido condensar ese poder en el Bastón Tesla. ¡Este avance tecnológico del Bastón Eléctrico lanza rayos de pura energía a los confiados adversarios! ¡Las profundas quemaduras y las parálisis son sólo el principio!}
+
+//Explosives
+{52}{Cóctel Molotov}
+{53}{¿Estás hasta la coronilla de repetir siempre las mismas típicas reyertas de bar? ¿Quieres dar algo más de sabor a esos tediosos duelos tuyos? ¡En ese caso el Cóctel Molotov es justo lo que necesitas! ¡Con este numerito, combinando Combustible con un Trapo corriente, cualquier situación se convierte en un espectáculo explosivo! ¡Pruébalo hoy mismo!}
+{54}{Granada Cegadora}
+{55}{Muchas veces lo que te hace ganar es el elemento sorpresa y no la fuerza. ¡Este hecho queda perfectamente ilustrado por la nueva Granada Cegadora! ¡Este asombroso utensilio, ligero y versátil al mismo tiempo utiliza las propiedades explosivas del Magnesio para cegar y confundir a tus adversarios! ¡Golpéales mientras se encogen confusos y atemorizados!}
+{56}{Granada de Humo}
+{57}{¡La eficaz Granada de Humo, fabricada a partir de Abono y Azúcar, siembra la confusión y el caos entre tus adversarios! Al explotar, este maravilloso dispositivo libera una densa nube de humo que aturde a tus enemigos, ¡lo que te brindará el tiempo suficiente para elegir entre un ataque sorpresa o una retirada rápida!}
+{58}{Granada Aturdidora}
+{59}{¿Quieres conseguir una ventaja decisiva antes de la lucha? ¡No busques más! ¡La Granada Aturdidora, resultado de combinar Ácido Esteárico y Salitre, te proporcionará la ventaja que necesitas! ¡La detonación de esta versátil obra de la tecnología aturde a tus enemigos, permitiéndote darles un buen repaso tranquilamente! ¡Increíble!}
+{60}{Granada Explosiva}
+{61}{Los avances de la investigación han revelado la violenta reactividad del TNT, y la Granada Explosiva aprovecha al máximo dichas propiedades. ¡Combinando Pólvora Negra con un Bote Metálico, el tecnólogo ingenioso puede crear un arma de un poder destructivo inigualable! ¡Con un único lanzamiento podrás ver como los cuerpos caen como leños!}
+{62}{Obstáculo de Fuego}
+{63}{¡Los últimos avances en la disciplina de los Explosivos nos han permitido descubrir el asombroso Obstáculo de Fuego! Una simple mezcla de Jabón Líquido y Queroseno, y el Obstáculo de Fuego levantará un abrasador muro de llamas entre tú y tus enemigos, ¡manteniéndoles a raya mientras seleccionas el arma que utilizarás para ocuparte de ellos!}
+{64}{Dinamita}
+{65}{Al igual que la Granada Explosiva, este nuevo y fascinante invento utiliza las propiedades reactivas del TNT. La dinamita, mezcla de Nitroglicerina y Salitre, se puede adherir a puertas y envases de todo tipo. ¡Imagínate la cara de sorpresa del ladrón que abre tu tocador y descubre que ha perdido la mano sin saber cómo! ¡Genial!}
+
+//Gun Smithy
+{66}{Pistola de Chispa Artesanal}
+{67}{Un tecnólogo tiene que usar frecuentemente lo que tiene a mano. ¡Combinando una Pistola de Chispa Rota y un Tubo de Metal Pequeño, un tecnólogo astuto puede crear la Pistola de Chispa Artesanal! ¡Perfecta cuando no se tiene otra cosa a mano!}
+{68}{Revólver Magnífico}
+{69}{Los avances en la Metalurgia han ayudado al progreso de la armería en los últimos años, y esta pistola equilibrada y elegante se ha erigido como la primera elección entre científicos y profanos de todo el mundo. Con unas Piezas y una Recámara de Revólver, esta arma ha demostrado funcionar perfectamente, gozando de una mayor resistencia mágica.}
+{70}{Rifle de Repetición}
+{71}{La satisfactoria unión del rifle y la pistola alcanza su punto culminante en el Rifle de Repetición. ¡Combinando una Recámara de Revólver con la estabilidad que da la culata más larga de la Carabina de Caza, esta arma es perfecta tanto para su uso profesional como informal! ¡Con su mayor alcance, se asegura al usuario un rendimiento mejorado a la hora de enfrentarse a bestias mágicas y gamberros! ¡Fantástico!}
+{72}{Revólver Silencioso}
+{73}{Durante años, los tecnólogos se vieron forzados a elegir entre potencia de fuego o sigilo. ¡Se acabó! ¡Combinando el Revólver Magnífico y un Artefacto Silenciador, el Revólver Silencioso ofrece la comodidad de un arma de fuego sin tener que sacrificar el elemento sorpresa! ¡El silencio es oro y ahora además mortal!}
+{74}{Rifle con Espejo}
+{75}{¡Los tiradores de primera y los asesinos nunca habían estado tan contentos! ¡Combinando el Rifle de Precisión y un Espejo, el Rifle con Espejo nos proporciona un alcance y una precisión sin igual! ¡Los verás corriendo por las colinas mientras los vas eliminando desde lejos como si fueran patos en un estanque!}
+{76}{Cañón Portátil}
+{77}{¿Necesitas gran potencia de fuego, pero tienes muy poco espacio disponible? ¡El Cañón Portátil es lo que andas buscando! ¡Combinando el Rifle Clarington con la Pistola de Lujo obtendrás todo un arsenal que podrás sujetar con una sola mano! ¡Disfruta de tu pipa vespertina, mientras tus enemigos caen como si fueran bolos! ¡Absolutamente fantástico!}
+{78}{Escopeta de Elefantes}
+{79}{A veces surgen situaciones en las que la única solución es la fuerza, y en grandes dosis. La Escopeta de Elefantes se creó para poder responder ante este tipo de situaciones. Combinando un Tubo Grande con una Carabina de Caza, se crea un arma con el suficiente poder para detener a un paquidermo en estampida, ¡así como a varias especies de orcos y ogros!}
+
+//Mechanical
+{80}{Trampa de Púas}
+{81}{Este simple dispositivo, capaz de detener a los adversarios más feroces y maleducados, es perfecto incluso para el mecánico más novato. La utilización de las fuerzas físicas más básicas garantiza que el muelle impulse a las púas a atravesar casi cualquier cosa que se pose sobre él. ¡Sus posibilidades de uso son innumerables y fascinantes!}
+{82}{Disparador de Trampa}
+{83}{¿Has sido víctima de una trampa colocada taimadamente? ¿Has perdido algún dedo o cualquier otro miembro debido a la acción de estas trampas? ¡Deja de preocuparte! ¡El Disparador de Trampas, hecho con una Caja metálica y un Muelle Pequeño, se coloca sobre cualquier puerta o recipiente sospechoso, haciendo saltar las trampas mecánicas mientras el usuario cauteloso observa desde una distancia prudencial!}
+{84}{Llave Maestra Automática}
+{85}{Los secretos de los cerrajeros quedan al descubierto cuando se utiliza la Llave Maestra Automática. Concebida para adaptarse a las especificaciones generales de la mayoría de mecanismos de cierre conocidos, esta sencilla herramienta aumenta las posibilidades de abrir prácticamente cualquier cerradura convencional. [Somos conscientes de las consecuencias que se derivan del uso de tal dispositivo y esperamos que se utilice con sensatez y buen criterio.]}
+{86}{Anteojos Mecánicos}
+{87}{¿Tu vista ya no es tan buena como antes? ¿Pierdes combates importantes porque no ves venir los ataques? ¡En ese caso, los Anteojos Mecánicos son perfectos para ti! ¡Montando Piezas de Reloj de Bolsillo en unas Gafas normales, los Anteojos Mecánicos permiten aumentar la percepción visual tanto de día como durante la noche! ¡Se acabó el estar a merced de una discapacidad ocular!}
+{88}{Trampa para Osos}
+{89}{La clave de una cacería exitosa radica en la inmovilización de la presa. ¡La Trampa para Osos, creada ensamblando un Cepo Metálico y un Muelle Grande, hace eso y mucho más! ¡Este sorprendente dispositivo no sólo atrapa a tu presa, sino que le ocasiona un daño considerable al mismo tiempo! ¡Extraordinario!}
+{90}{Señuelo Mecánico}
+{91}{El sello característico del tecnólogo moderno es el ingenio, un hecho claramente probado con la invención del Señuelo Mecánico. Esta maravilla mecánica está equipada con un poderoso mecanismo de muelles, ¡y es perfecta para crear distracciones y confundir hasta al enemigo más peligroso! ¡Acaba con ellos a tu antojo, mientras están distraídos!}
+{92}{Arácnido Mecánico}
+{93}{Esta maravilla de la nueva era científica está provista de una estructura hidráulica de piezas mecánicas alimentadas por una Máquina de Vapor Pequeña y controlada por un Piñón Grande. Además, está equipada con unas grandes garras retractiles que ayudan a dominar a cualquier adversario, y se pliega en un pequeño paquete compacto para facilitar su transporte.}
+
+//Smithy
+{94}{Mineral Puro}
+{95}{Las técnicas de fundición han mejorado tanto en el último siglo que es posible crear un mineral tan puro que el uso de cualquier otro sería una farsa y una vergüenza para la disciplina de la Herrería. Tales son las propiedades del Mineral Puro, una amalgama de hierro y acero que permite mayor fuerza y ligereza a la vez.}
+{96}{Espada Equilibrada}
+{97}{Aprovechando al máximo las propiedades metalúrgicas del Mineral Puro, la Espada Equilibrada ofrece una velocidad mortífera y una formidable precisión en combate, así como mayor comodidad gracias a su excelente empuñadura. Te garantizamos que podrás abandonar el campo de batalla mientras tus adversarios, heridos o mutilados, quedan sobrecogidos ante la exhibición de tu armamento.}
+{98}{Hacha Ultraligera}
+{99}{Los tecnólogos enanos nos proveen con frecuencia de objetos especialmente innovadores y prácticos. El Hacha Ultraligera no es una excepción. ¡Mediante la combinación de Mineral Enano y un Mango de Hacha de Roble normal, se crea un hacha que solamente pesa la mitad que un hacha común! ¡Mutilar y decapitar nunca ha sido tan fácil!}
+{100}{Guanteletes Enanos}
+{101}{¡Una vez más, el genio de los enanos nos brinda un dispositivo tecnológico sin igual! ¡Los Guanteletes Enanos, producto de la unión de una Hoja Metálica con los Guantes de Cuero, proporcionan a quien se los pone un mayor poder cuando es necesario luchar cuerpo a cuerpo! ¡Cuando tu vieja espada acabe por romperse, tus Guanteletes Enanos seguirán resistiendo para permitirte alcanzar la victoria!}
+{102}{Yelmo de Visión}
+{103}{¿Las oscuras mazmorras te han costado la vida? ¿Has sufrido emboscadas en bosques con niebla? ¡Pues bien, esos días se han acabado! ¡El Yelmo de Visión, combinación de un Yelmo Colosal con Correas de Cuero permite que te beneficies de una visión sin igual y, sobre todo despejada, llegado el momento!}
+{104}{Cota de Mallas Ultraligera}
+{105}{La Cota de Mallas siempre han sido la preferida por los aventureros exigentes y que prefieren la movilidad ante todo. Ahora con la Cota de Mallas Ultraligera, hecha combinando una Bobina de Alambre Grueso con una Armadura de Cuero, esos mismos aventureros pueden ir al combate con la misma protección, ¡pero con la mitad de peso! ¡Después de haber hecho picadillo a tus lentos adversarios, no podrás prescindir de ella nunca más!}
+{106}{Coraza de Élite}
+{107}{¡Por fin se han desvelado los secretos de los armeros enanos! La Coraza de Élite, producto de combinar Acero Enano y una Cota de Mallas Ultraligera, proporciona a quien la lleva una protección corporal incomparable, al tiempo que le permite moverse con menos ruidos y molestias que la Coraza ordinaria. ¡Nunca has tenido tanta protección ni has sido tan mortífero!}
+
+//Therapeutics
+{108}{Elixir de Persuasión}
+{109}{¿El arte de la retórica no es tu punto fuerte? ¿Tienes problemas para convencer hasta a un memo de solemnidad de que el cielo es azul? ¡Entonces, el Elixir de Persuasión está hecho a tu medida! ¡Mezclando el mercurio de un Termómetro y el Antimigrañoso del Dr. Rose a partes iguales, serás capaz de dar lecciones hasta al más inteligente de los eruditos! ¡Es fantástico!}
+{110}{Elixir de Proeza Física}
+{111}{La fuerza corporal es absolutamente esencial para realizar con éxito muchas tareas y ahora, con ayuda de este sorprendente elixir, ¡puedes contar con un aumento de fuerza y vigor en cualquier momento! ¡Gracias a la mezcla de Alcanfor con las milagrosas Píldoras para la Circulación, un único trago de este elixir te convertirá en una maravilla de la musculación!}
+{112}{Líquido de Percepción}
+{113}{¿Has estado alguna vez en una mazmorra especialmente repugnante y de pronto se te acaba la antorcha? ¿Qué hacer entonces? ¡Ahora, con el Líquido de Percepción creado al combinar el Antimigrañoso con Glicerina Doolittle, no tendrás que volver a preocuparte! ¡Una sola dosis de este elixir, y dispondrás de la agudeza visual necesaria para poder salir de estas peliagudas situaciones!}
+{114}{Tónico Estimulador de Reflejos}
+{115}{¿Tus lentos reflejos te han jugado una mala pasada alguna vez? ¡Esos días han llegado a su fin! ¡Cualquier tecnólogo competente puede producir el inigualable Tónico Estimulador de Reflejos combinando Tintura de Árnica con Antirreumático! ¡Antes de que tus adversarios se percaten de que les has desmembrado ya estarás limpiando tu espada!}
+{116}{Concentrado de Neuronas}
+{117}{Tras descubrir el Elixir de Persuasión, los científicos decidieron dar el siguiente paso y crear el Concentrado de Neuronas. Producto de la mezcla de Calmantes con Elixir de Persuasión, este suero cerebral aumenta el rendimiento del cerebro y permite la consecución de mayores proezas mentales, aumentando la resistencia mental y mejorando la percepción cuando es necesario.}
+{118}{Vigorizante}
+{119}{¿Tu mente es fuerte pero tu carne es débil? ¿Te falta fuerza y resistencia para terminar esa última etapa del viaje? ¡Entonces, aquí tienes el Vigorizante! ¡Este tónico, mezcla de Quinina con Elixir de Proeza Física, te proporcionará una talla física sin igual! ¡Pasa de infeliz a Héroe en cuestión de segundos!}
+{120}{Estimulante}
+{121}{Los científicos quizás hayan realizado el descubrimiento tecnológico más sorprendente de nuestro tiempo... ¡el Estimulante! ¡Mezcla de Concentrado de Neuronas y Vigorizante, el Estimulante te permitirá realizar milagros físicos y mentales! ¡Conviértete en una fuerza física imparable, mientras mueves montañas con la mente! ¡Asombroso!}
+
+//Found Schematics 500 - 999
+
+//Herbology (500-559)
+{500}{Tonificante}
+{501}{¿Esa gran batalla de hace poco te ha dejado un poco débil? ¿Te preguntas cómo te las vas a arreglar para superar el próximo duelo a muerte? ¡Bueno, no busques más, lo único que necesitas es el incomparable Tonificante! ¡Combinando el Recuperador con el Acelerador Curativo, conseguirás un empuje físico insuperable!}
+{502}{Reanimador}
+{503}{[Este esquema está impreso en un extraño tipo de papel, y parece muy antiguo. La escritura se ha descolorido hasta ser casi ilegible.] Experimentos sobre la fuerza vital.......... compuestos químicos regenerativos........... resultados increíbles....... completamente revivido y funcionando con normalidad..... progresos.... ciencia Vendigrothiana.....}
+{504}{Médico Mecánico}
+{505}{¿Alguna vez, en mitad del combate, te has encontrado sin tiempo para descorchar esa poción curativa? De ser así, ¡el Médico Mecánico es justo lo que estabas buscando! ¡Creado a partir de un Señuelo Mecánico normal y la Medicina Maravillosa, este pequeño milagro detecta cuándo necesitas curación y aplica la dosis apropiada! ¡Increíble!}
+{506}{Cura Milagrosa}
+{507}{¡Justo cuando pensabas que ya lo habías visto todo... aquí llega la Cura Milagrosa! Combinando la Medicina Maravillosa con el Reconstituyente, este extraordinario elixir no sólo te cura completamente, ¡sino que también aumenta temporalmente tu ritmo de curación! ¿Es que no se acaban los milagros?}
+
+//Chemistry (560-619)
+{560}{Inhibidor Mental}
+{561}{¿Buscando una ventaja extra contra esos hostiles hechiceros? No sigas buscando, aquí tienes el asombroso Inhibidor Mental. ¡Mediante la combinación de Ácido con el Concentrado de Neuronas, puedes crear una insidiosa arma para embotar la fuerza de voluntad del mago! ¡Habrás dado cuenta de él antes de que consiga recordar el más básico de sus hechizos!}
+{562}{Necromizador}
+{563}{¿Eres siempre la última persona que queda en pie? ¿Acabas rodeado de los cadáveres de compañeros que no dieron la talla? Bien, ¡con el asombroso Necromizador, puedes darles un buen uso a esos camaradas! ¡Combinando el Reconstituyente con un Condensador Grande puedes reanimar incluso a los cadáveres más mutilados para que luchen a tu lado!}
+{564}{Reconstituyente}
+{565}{¿Sientes decaimiento justo antes de ese esencial duelo a muerte? ¿Necesitas echar una siestecita precisamente antes de la batalla decisiva? ¡Pues tienes a tu alcance el Reconstituyente! ¡Combinando una botella de Vino corriente con el Agua de Vida de Varham, puedes crear un elixir para devolverte la energía, y hacer de ti un oponente más formidable! ¡Fascinante!}
+{568}{Poción de Parálisis}
+{569}{A menudo, la muerte no tiene por qué ser la única solución, ¡y la Poción de Parálisis se creó con esta intención! Combinando el Veneno Potente con Vino, este líquido letal este líquido neutraliza a tus enemigos, mientras decides su suerte. ¡Clemencia o tortura, la decisión es tuya! ¡Sea cual sea tu elección, la victoria está asegurada!}
+{570}{Combustible}
+{571}{El tecnólogo de hoy en día necesita a menudo una fuente de combustible rápida y de fácil acceso, y gracias a los conocimientos de la química esto ya es una realidad. Utilizando objetos fáciles de encontrar, como una botella de Vino y Levadura de Cerveza, podemos crear un combustible eficaz. [Advertencia: no se recomienda el consumo personal de combustible.]}
+
+//Electrical (620-679)
+{620}{Espada Electroactiva}
+{621}{¿Buscas algo para darle algo más de mordiente a tu antigua y fiel espada? ¡No busques más! ¡Combinando un Condensador Grande con una Espada Equilibrada, el guerrero astuto puede hacer uso de la Espada Electroactiva! ¡Cada golpe de esta maravilla eléctrica libera un auténtico torrente de energía de alta tensión! ¡Maravilloso!}
+{622}{Disruptor de Flujo}
+{623}{Hasta hace muy poco no habíamos descubierto las propiedades mágico-disruptoras de la electricidad. ¡Y estas propiedades se aprovechan al máximo en el Disruptor de Flujo! Este increíble escudo, creado combinando un Arnés Eléctrico y un Escudo de Hierro de Calidad, no sólo te protege de los ataques físicos, ¡sino que también interfiere con los hechizos que te lanzan a ti! ¡Estupendo!}
+{624}{Fusil Tesla}
+{625}{¡Contempla la combinación de las dos disciplinas tecnológicas más poderosas del mundo! ¡El Fusil Tesla! ¡Combinando el Bastón Tesla con el Rifle con Espejo, el Fusil Tesla es capaz de disparar rayos de pura energía más precisos y a mayor distancia que cualquier otra arma conocida hasta ahora! ¡Absolutamente fenomenal!}
+{626}{Timbre}
+{627}{¿Buscas un señuelo disimulado para poder escabullirte de la patrulla? ¡En ese caso, el Timbre es justo lo que necesitas! Este pequeño y maravilloso dispositivo, hecho con un Condensador y Piezas de Reloj, viene con un temporizador, ¡así que mientras distrae al guardia curioso, tú estás pasando furtivamente a sus espaldas para hacerte con las mercancías! ¡Asombroso!}
+{628}{Electro-Armadura}
+{629}{Hay muchas armas eléctricas mortales hoy en día, y el tecnólogo inteligente debe protegerse como corresponde. ¡La Electro-Armadura se creó con este propósito! ¡Gracias a la combinación de un Arnés Eléctrico y una Coraza, no existe mejor defensa contra ataques eléctricos! ¡Y además es elegante!}
+{630}{Baterías de Citro-Patata}
+{631}{Hoy en día los tecnólogos tienen que ser flexibles, ¡a menudo nos encontramos lejos del territorio urbano que nos proporciona nuestras mercancías! ¡Pero ningún problema! ¡Combinando productos típicamente agrarios como Limón y Patata, puedes producir una solución energética con frutos del campo! ¡Espléndido!}
+{632}{Hacha Electroactiva}
+{633}{¿Buscando algo para electrocutar a tus enemigos? ¡No busques más, ya lo has encontrado! ¡Al combinar un Condensador Grande con un Hacha Ultraligera, puedes fabricar un arma que te permitirá cortar en pedazos y freír a tus enemigos en el mismo instante! ¡Es estupenda!}
+
+//Explosives (680-739)
+{680}{Arco Pirotécnico}
+{681}{¿Las viejas flechas de madera de siempre ya no bastan? Bueno, ¡nosotros tenemos la solución! El increíble Arco Pirotécnico que se consigue al combinar el Obstáculo de Fuego con un Arco Compuesto dispara flechas llameantes que no sólo causan más daño físico, ¡sino que también son perfectas para quemar ese poblado orco al que le tienes ganas desde hace tiempo! ¡Inaudito!}
+{682}{Granada de Gas Somnífero}
+{683}{Muchos tecnólogos han disfrutado con los potentes efectos de la Granada Aturdidora, ¡pero ahora se ha dado otro paso más! ¡Damas y caballeros, contemplad la inefable Granada de Gas Somnífero! ¡Combinando la Granada Aturdidora con el Somnífero se crea un arma que deja completamente inconsciente a todos los que se encuentran dentro de su radio de efecto! ¡Inverosímil, pero cierto!}
+{684}{Granada Alucinógena}
+{685}{El miedo es siempre tu mejor aliado. ¡Con la Granada Alucinógena, te aseguramos que también es el más explosivo! ¡Combinando la Granada de Humo con Alucinita puedes crear un arma que, tras detonar, sumerge a tu enemigo más terrible en una horrible pesadilla! ¡Déjale lloriqueando o pon fin a su sufrimiento! ¡De ti depende!}
+{686}{Granada Eléctrica}
+{687}{Desgraciadamente, algunas criaturas están bien protegidas contra la fuerza bruta de una granada explosiva normal. ¡Para esas ocasiones especiales he aquí la Granada Eléctrica! ¡Combinando una Granada Cegadora con un Condensador Grande, puedes sorprenderlas con una explosión eléctrica que debería dejarlas marchitas y lloriqueando!}
+{688}{Lanzagranadas}
+{689}{Con sutilezas, a veces no vamos a ninguna parte. ¡Para esas ocasiones, nada como el Lanzagranadas! ¡Producto de la combinación de la Escopeta de Elefantes y la Granada Explosiva, esta terrible arma de fuego lanza proyectiles explosivos a tus enemigos! ¿Necesitas que te describamos el resultado? ¡Maravilloso!}
+{690}{Bomba de Relojería}
+{691}{¿Te preocupa perder un miembro o dos por culpa de una mecha rápida? ¡Esas preocupaciones ya están pasadas de moda! ¡Con la Bomba de Relojería, puedes colocarte a una razonable distancia antes de la fatal explosión! ¡Combinando Dinamita con Piezas de Reloj, podrás contemplar cómodamente la destrucción totalmente a salvo! ¡Genial!}
+{692}{Granada de Fragmentación}
+{693}{¿No sabes cómo herir gravemente a esos molestos ogros? ¡En ese caso, la Granada de Fragmentación es precisamente lo que te hace falta! Asociando una Granada Explosiva y una Hoja Metálica, la Granada de Fragmentación ha sido creada para el tecnólogo que necesita ese pequeño extra de seguridad. ¡Tus enemigos ya no se levantarán más después de que los hayan hecho pedazos! ¡Excepcional!}
+{694}{Granada Paralizante}
+{695}{A veces la muerte no tiene por qué ser la única solución, ¡y la Granada Paralizante se creó con esta intención! Combinando la Granada Aturdidora con Veneno, la Granada Paralizante dejará sus cuerpos completamente incapacitados mientras decides su suerte. ¡Clemencia o tortura, la decisión es tuya! ¡Sea cual sea tu elección, la victoria está asegurada!}
+{696}{Granada de Gas Mostaza}
+{697}{Desarrollada recientemente por las brillantes mentes científicas de nuestra era, ¡la Granada de Gas Mostaza desmoraliza a nuestros oponentes al quemar las mismísimas membranas de sus pulmones! ¡Ya no tendrás problemas para despachar a esos magos maníacos mientras mueren por asfixia! ¡Absolutamente fascinante!}
+{698}{Explosivo Plástico}
+{699}{[Sólo para uso con Detonador.] Modo de empleo: Pon el Explosivo Plástico sobre el objeto que desees destruir. Aléjate del Explosivo Plástico tan rápido como puedas. Colócate el protector visual. Acciona el Detonador. Observa los resultados.}
+{700}{Detonador}
+{701}{[Sólo para uso con Explosivo Plástico.] Modo de empleo: Pon el Explosivo Plástico sobre el objeto que desees destruir. Aléjate del Explosivo Plástico tan rápido como puedas. Colócate el protector visual. Acciona el Detonador. Observa los resultados.}
+{702}{Lanzallamas}
+{703}{¿Acabas de descubrir que tu viejo revolver de siempre ya no da la talla contra esos molestos guerreros no-muertos? Bien, ¡el Lanzallamas es justo lo que estabas esperando! Creado combinando el Rifle de Repetición y el Obstáculo de Fuego, esta maravilla pirotécnica provoca un infierno sin igual que lo consume todo, ¡no-muertos o lo que sea!}
+{704}{Balas}
+{705}{Con los últimos avances obtenidos en el campo de la Armería, es de suponer que deben darse pasos similares en cuanto a munición y explosivos. Haciendo uso de las propiedades reactivas del Carbón Vegetal y del Salitre, se pueden fabricar balas nuevas y mejores de forma rápida y barata. Pueden utilizarse eficazmente tanto en pistolas como en rifles.}
+
+//Gun Smithy (740-799)
+{740}{Ametralladora}
+{741}{¡El armamento de hoy en día ha alcanzado el summum de la tecnología! ¡He aquí la Ametralladora! Creada mediante la combinación de una Recámara automática y el Rifle de Repetición, ¡este terror tecnológico descargará un aluvión de balas sobre tus enemigos en menos de lo que tardas en untar tu tostada con mantequilla! ¡Fantástico!}
+{742}{Pistola de Bronwyck}
+{743}{[Este esquema está impreso en un extraño tipo de papel, y parece muy antiguo. La escritura se ha descolorido hasta ser casi ilegible.] De Bronwyck........... montura poderosa........ Diseño incomparable....... propiedades químicas del mithril......... reacciones violentas........ destrucción controlada........ los armeros de Vendigroth......}
+{744}{Fusil de Ácido}
+{745}{¿No me digas que tienes miedo de acercarte demasiado a tu temible adversario para lanzarle ese ácido? ¡Entonces el Fusil de Ácido es imprescindible para ti! Combinando el Rifle de Repetición con Ácido corriente, ¡puedes disparar munición ácida sobre tus más fieros contrincantes sin tener que preocuparte más que por el olor! ¡Maravilloso!}
+{746}{Fusil Acelerador Electroactivo}
+{747}{A menudo, velocidad es igual a fuerza. El Fusil Acelerador Electroactivo ilustra esto, de manera clara y mortal. Usando las fuerzas magnéticas de una Bobina Eléctrica con el fiel Rifle de Repetición, ¡esta asombrosa arma dispara la munición a mayor distancia y con más poder destructivo que ninguna otra arma hasta la fecha! ¡Increíble, pero cierto!}
+{748}{Pistola Pirotécnica}
+{749}{Las investigaciones han demostrado que las balas sobrecalentadas hacen mucho más daño que la munición convencional, y la Pistola Pirotécnica aprovecha al máximo este hecho. ¡Rociando a tus enemigos con sus proyectiles ardientes, sufren tanto el impacto como las posteriores quemaduras! ¡Redobla tu inteligencia y multiplica tu poder de destrucción!}
+{750}{Lanzacuchillas}
+{751}{Ya sea una piel del Wyvern o la armadura de un guerrero, hay cosas que una simple bala no puede perforar. Demos paso al Lanzacuchillas. Combinando una Escopeta de Elefantes y una Daga de Acero Magnífica, el Lanzacuchillas evita ese problema utilizando munición más grande. ¡Con la velocidad de una bala y el filo de una daga, no quedará nada en pie!}
+{752}{Pistola de Alta Velocidad}
+{753}{Velocidad es poder, ¡y nada demuestra esto mejor que la increíble Pistola de Alta Velocidad! Combinando un Fusil Acelerador con la Pistola de Lujo, ¡esta maravillosa arma de fuego acelera tu munición a velocidades tan increíbles que hacen un daño muy superior al impactar! ¡Nunca antes se había visto tanto poder contenido en un artilugio tan pequeño!}
+{754}{Pistola Multicañón de Schreck}
+{755}{Dicho de forma simple, a veces cuanto más, mejor. Si una bala está bien, ¡entonces seis deben ser aún mejor! Con la Pistola Multicañón de Schreck, nunca perderás esa batalla por no disparar suficientes balas. ¡Con su exclusivo cañón multidisparo, esta maravilla tecnológica puede disparar seis balas a la vez! ¡Atraviesa todos los órganos vitales de un sólo gatillazo!}
+{756}{Pistola de Largo Alcance}
+{757}{En el pasado, los francotiradores se veían obligados a depender de voluminosos rifles para ejercer su oficio. ¡Esos días han quedado atrás! Con la Pistola de Largo Alcance, una combinación del Rifle con Espejo y una Montura de Arma, ¡el asesino itinerante puede seguir disparando a larga distancia con la comodidad de una pistola de mano! ¡Absolutamente maravilloso!}
+{758}{Pistola Tranquilizante}
+{759}{En la mayoría de los casos, un guardia dormido atrae menos la atención que uno con un agujero de bala en la frente. ¡Demos paso al Arma Tranquilizante! Combinación del Rifle de Precisión y el Anestésico, ¡esta pequeña arma de fuego permite sumergir a la víctima en la inconsciencia sin los inconvenientes inevitables de las armas de fuego convencionales! ¡Soñarán en vez de gritar!}
+{760}{Guerreador de Droch}
+{761}{[La escritura en este esquema está descolorida, apenas legible.]...... incomparablemente mortífero..... Feramin Droch, maestro armero, ha creado...... poder incluso más allá del....... manejar con cuidado.....}
+
+//Mecahnical (800-859)
+
+{800}{Arácnido Venenoso}
+{801}{Esta nueva versión del popular Arácnido Mecánico viene completamente equipada con cuchillas envenenadas. Su veneno de acción rápida no sólo debilita a los adversarios, ¡sino que lo hace más rápidamente que la mayoría de los venenos disponibles hoy en día! ¡Con un blindaje reforzado más duradero y un sistema hidráulico mejorado para ofrecer una mayor velocidad, el Arácnido Venenoso es esencial para el tecnólogo de hoy en día!}
+{802}{Autómata}
+{803}{¡El futuro ha llegado! Las más grandes mentes en la disciplina de la Mecánica han colaborado para dar lugar a la creación tecnológica más inaudita e inigualable de todos los tiempos. ¡Aclamemos al Autómata! ¡Con incluso más blindaje y fuerza que el Arácnido Mecánico, este gigante bípedo es la fuerza destructora definitiva!}
+{804}{Arco Compuesto}
+{805}{¡Incluso nuestras más genuinas y probadas armas tradicionales pueden beneficiarse de una pequeña mejora tecnológica! Con el nuevo Arco Compuesto, una combinación de Poleas con un Arco Grande, puedes disparar con tanta fuerza y precisión como con el mejor de los arcos élficos de caza, ¡y con sólo una pequeña parte de la potencia de brazo! ¡Extraordinario!}
+{806}{Arco Envenenado}
+{807}{Desgraciadamente, no siempre podemos confiar en la precisión de nuestros disparos durante el combate. Para aquellos con la vista borrosa o mal pulso, aquí está el Arco Envenenado. Recubriendo las puntas de sus flechas con veneno antes de lanzarlas, ¡el Arco Envenenado permite al tecnólogo torpe un margen de error desconocido hasta la fecha! ¡Asombroso!}
+{808}{Arácnido Medicinal}
+{809}{¿Necesitas un aliado tecnológico con el poder curativo de los más grandes magos de Tulla? Ya tienes aquí al Arácnido Medicinal. ¡Combinando el Arácnido Mecánico con la Medicina Maravillosa, consigues un compañero solidario sin sufrir las inevitables quejas y molestias de un mago quejica! ¡Mantener la buena salud nunca ha sido tan fácil, ni tan agradable!}
+{810}{Señuelo Luminoso}
+{811}{¿Las mazmorras oscuras te deprimen? ¿Ya no puedes soportar más las sombras de esas espeluznantes catacumbas? ¡Aclara un poco la situación! ¡Y para eso, nada mejor que el Señuelo Luminoso! ¡Combinando el Señuelo Mecánico con una Lámpara Eléctrica vulgar, puedes iluminar hasta los túneles más tenebrosos!}
+{812}{Señuelo Explosivo}
+{813}{Una distracción está bien, ¡pero una distracción mortal es mejor aún! ¡He aquí el Señuelo Explosivo! Usando la misma tecnología que impulsa al incomparable Señuelo Mecánico, ¡este aparatito asombroso incluye una potente Granada Explosiva, para hacerlo aún más goloso! ¡La curiosidad no les durará mucho!}
+{814}{Artillero Autómata}
+{815}{¡El arma tecnológica más poderosa de todos los tiempos acaba de hacerse más poderosa aún! ¡Combinando el Autómata con una Escopeta de Elefantes, los Tecnólogos más entendidos pueden crear un Artillero Autómata invencible! ¡Con toda la fuerza y velocidad de su predecesor, esta máquina tiene también una increíble potencia de fuego! ¡Imposible, pero cierto!}
+{816}{Yelmo de Percepción}
+{817}{¿Tienes necesidad de aumentar tu percepción? ¡Tus oraciones han sido escuchadas! ¡El increíble Yelmo de Percepción, la combinación de los Anteojos Mecánicos con el Yelmo de Visión, aumentará tu percepción más allá de lo que nadie creía posible! ¡Absolutamente alucinante!}
+{818}{Coraza Mecanizada}
+{819}{¡He aquí lo último en armaduras: La Coraza Mecanizada! Funcionando gracias a un Generador de Vapor Pequeño, este milagro tecnológico se sirve de una Coraza de Élite para sus propiedades defensivas, mientras aumenta la fuerza del portador y su resistencia a la mayoría de ataques. ¡Esta armadura es un arma en sí misma!}
+
+//Smithy (860-919)
+
+{860}{Anteojos del Clan Rueda}
+{861}{La Rueda no puedes hallar,
+Con tu visión natural.
+Sólo con ojos de cristal,
+Nacidos de la tierra ejemplar.
+}
+{862}{Espada Envenenada}
+{863}{Ser un maestro espadachín no sólo significa saber manejar tu arma, sino también saber qué arma usar. ¡Para el guerrero sagaz encontramos la Espada Envenenada! ¡Esta excelente espada, creada combinando una Espada Equilibrada y Veneno, te asegura que cada estocada sea potencialmente mortal! ¡Toda seguridad es poca!}
+{864}{Hacha Envenenada}
+{865}{¿Tu antigua y fiel hacha está en las últimas? ¡En ese caso, el Hacha Envenenada es justo lo que necesitas! Combinando el Hacha Ultraligera con Veneno, puedes tener un arma que es fiable en combate cuerpo a cuerpo, ¡y que garantiza que tus enemigos caigan incluso por la más insignificante y superficial de las heridas!}
+{866}{Casco de Minero}
+{867}{¿Alguna vez te has preguntado cómo ven tan bien los enanos en sus cavernas? ¡No te lo preguntes más! ¡Este auténtico Casco de Minero, una combinación del Yelmo de Visión con una Lámpara Eléctrica, te permitirá ver en esas oscuras cavernas como el más experimentado minero enano! ¡Y además es muy cómodo!}
+{868}{Hacha Pirotécnica}
+{869}{¡Olvida a esos incontrolables Elementales de Fuego que siempre te atacan a ti en vez de a tus enemigos! Con el Hacha Pirotécnica, creada combinando el Hacha Ultraligera con Combustible, ¡puedes olvidarte de tus quebraderos de cabeza mágicos y convertirte en un ardiente dios del infierno en persona! ¡Asombroso!}
+{870}{Rifle de Postas}
+{871}{¿Cuántos de nosotros hemos visto nuestra munición rebotar sobre una armadura especialmente resistente? ¡Con el Rifle de Postas no volverás a verlo! Esta feroz arma de fuego, creada combinando Mineral Puro con un Fusil Acelerador Electroactivo, ¡dispara balas especiales antiblindaje que los hará caer como bolos antes de que consigan empuñar sus espadas!}
+{872}{Daga Mecánica}
+{873}{¿Padeces flojedad de muñeca por naturaleza o debido a lesiones? ¿Te falta el vigor o el empuje para asestar el golpe de gracia? ¡Entonces, la Daga Mecánica es lo tuyo! ¡Creada combinando una Daga de Acero Magnífica con las Piezas de Reloj, esta maravilla tecnológica convierte cada golpe en mortal! ¡Lo nunca visto!}
+{874}{Guanteletes de Batalla Vendigrothianos}
+{875}{[La escritura en este esquema está descolorida, apenas legible.].... ingeniería.... probados en combate e implacables...... letales en la mayoría de los casos...... artesanía sin igual........}
+{876}{Llave de Hierro}
+{877}{[La escritura en este esquema está descolorida, apenas legible.] Busca..... Lugar del Hierro... donde yace la Piedra...... Voces...... Libro de la Verdad...... de cristal que abre...... apenas creíble...... poder, tal poder......}
+
+
+//Therapeutics (920-999)
+{920}{Elixir de Sugestión Hipnótica}
+{921}{¡La Ciencia ha descifrado por fin los secretos más profundos de la mente! Con el Elixir de Sugestión Hipnótica, creado a partir de la combinación del Elixir de Persuasión con Alucinita, ¡puedes controlar fácilmente tanto a amigos como a enemigos sólo con el sonido de tu voz! ¡Serán completamente incapaces de resistirse a tus órdenes! ¡Absolutamente fantástico!}
+{922}{Estimulante Cerebral}
+{923}{¿Has llegado a la conclusión de que tus habilidades de combate no son lo que habías previsto? ¿Lamentas no haber hincado los codos un poco más? ¡No hay problema! ¡Con el Estimulante Cerebral, una combinación del Fenol de Pete y el Concentrado de Neuronas, puedes obtener esa materia gris a costa de un poco de tu destreza física! ¡Maravilloso!}
+{924}{Estimulante Muscular}
+{925}{¿Tienes cerebro, pero te hace falta fuerza física? ¡Lo único que necesitas es el asombroso Estimulante Muscular! Combinando Batería con el Elixir de Proeza Física, ¡puedes usar este elixir para convertirte al instante en un coloso al tiempo que te despojas de parte de ese innecesario intelecto! ¡Absolutamente brillante!}
+{926}{Vivificador}
+{927}{[La escritura en este esquema está descolorida, apenas legible.]..... capacidades regenerativas más allá incluso del más........ todas las características físicas y mentales....... los sujetos se vuelven más rápidos, más fuertes, más listos y más.....}
+
+
+//Title Schematics 1000 - 
+{1000}{Botánica}
+{1001}{¡La Ciencia de la Botánica puede rescatar a los heridos de las fauces de la muerte! ¡No te dejes MATAR sin la capacidad de aprovechar el poder de las plantas para devolverte del abismo de una derrota segura!}
+{1002}{Química}
+{1003}{¡El dominio de las Ciencias químicas revela las maravillas de las sustancias que brotan de la mente del hombre moderno! Desde el Combustible hasta la Batería, desde el Ácido Corrosivo al Olor Animal, ¡las maravillas de la Química nunca dejan de asombrar!}
+{1004}{Electricidad}
+{1005}{¡Aquellos que conocen bien la electricidad nunca volverán a encontrarse a oscuras! ¡Domina los mismísimos rayos de los dioses con las puntas de tus dedos, o cura las más mutilantes heridas en un santiamén, dominando el desatado poder de la naturaleza domesticado por el hombre!}
+{1006}{Explosivos}
+{1007}{La emoción que procura investigar nuevas e inestables sustancias aguarda al bravo individuo que ose desafiar el reino de la Disciplina de Explosivos. ¡Hará falta observar el efecto de estas creaciones sobre los tejidos vivos para creerlo!}
+{1008}{Armería}
+{1009}{¡Matar a distancia ya no está reservado únicamente a los hábiles con el arco! ¡Conviértete en armero y experimenta la emoción de montar estas novedosas Maravillas Tecnológicas de la Ingeniería que, utilizadas por alguien con la habilidad adecuada, hacen que la hechicería se vuelva completamente obsoleta!} 
+{1010}{Mecánica}
+{1011}{¡Estudia las teorías de la Disciplina de la Mecánica y el mecanismo de relojería del universo se revelará ante tus propios ojos! ¡Crea máquinas cuya función misma burla la voluntad de los dioses!}
+{1012}{Herrería}
+{1013}{¡Las artes de la Herrería se han revolucionado con la tecnología! ¡Nunca más será necesario encerrarse en unas oscuras y misteriosas mazmorras para crear la mejor armadura jamás conocida en Arcanum! La gente dirá que hay Magia de por medio, pero nosotros sabemos que no es así, ¿verdad?}
+{1014}{Terapéutica}
+{1015}{¡Las leyes de la Física dejarán de tener importancia para ti, una vez que hayas descubierto los misterios de la Terapéutica! ¿Sientes confusión a menudo? ¿Te cuesta reaccionar cuando el mal muestra su rostro? ¡Con un sólido conocimiento en Terapéutica, éstas y otras deficiencias no te volverán a preocupar!}
+

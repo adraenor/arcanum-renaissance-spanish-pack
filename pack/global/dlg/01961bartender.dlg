@@ -1,0 +1,103 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Hola camarero.}{}{5}{re 41}{25}{}
+{3}{[Asientes con la cabeza como respuesta]}{}{5}{re 41}{25}{}
+{4}{Eee...  vale...}{}{5}{re-40}{25}{}
+{5}{[Mira al camarero con el ceño fruncido]}{}{5}{re-40}{25}{}
+{6}{Me gustaría llegar a ser Hábil en Jugar.}{}{5}{tr8-1}{43}{et8 94}
+{7}{Me gustaría llegar a ser Hábil en Regatear.}{}{5}{tr9-1}{43}{et9 104}
+{13}{Eh... hola.}{}{-4}{re 41}{25}{}
+{14}{[Asientes con la cabeza como respuesta]}{}{-4}{re 41}{25}{}
+{15}{Eh...}{}{-4}{re-40}{25}{}
+{16}{[Miras al camarero con el ceño fruncido]}{}{-4}{re-40}{25}{}
+{17}{Yo querer ser Jábil en Jiugar...}{}{-4}{tr8-1}{43}{et8 94}
+{18}{Yo querer ser Jábil en Rogatiar...}{}{-4}{tr9-1}{43}{et9 104}
+{24}{E:}{}{1}{}{0}{}
+{25}{¿Qué puedo hacer por vos?}{¿Qué puedo hacer por vos?}{}{}{}{}
+{26}{Quiero una copa, gracias.}{}{5}{}{79}{}
+{27}{Ponme una copa.}{}{5}{}{79}{}
+{30}{Yo querer bebida porfa.}{}{-4}{}{79}{}
+{31}{Ponme una copa.}{}{-4}{}{79}{}
+{32}{R:$0,1020-1033}{}{1}{lf1 1}{43}{}
+{33}{R:$0,1040-1049}{}{1}{lf2 1, ss-6}{43}{}
+{34}{R:$0,1040-1049}{}{1}{lf2 1, ss7, ss-13}{43}{}
+{35}{R:$0,1040-1049}{}{1}{lf2 1, ss14}{43}{}
+{36}{R:$0, 1070-1080}{}{1}{lf3 1}{43}{}
+{37}{R:$0, 1090-1099}{}{1}{lf4 1}{43}{}
+{38}{R:$0, 1155-1165}{}{1}{lf5 1}{43}{}
+{39}{R:$0, 1175-1184}{}{1}{lf6 1}{43}{}
+{40}{R:$0,1110-1117}{}{1}{lf7 1}{43}{}
+{41}{C:}{}{1}{lf8 1}{43}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{¿Queréis algo más?}{¿Queréis algo más?}{}{}{}{}
+{44}{Quiero una copa, por favor.}{}{5}{}{79}{}
+{45}{Ponme una copa.}{}{5}{}{79}{}
+{48}{Yo querer bebida porfa.}{}{-4}{}{79}{}
+{49}{Tú dar bebida.}{}{-4}{}{79}{}
+{50}{R:$0,1020-1033}{}{1}{lf1 1}{43}{}
+{51}{R:$0,1040-1049}{}{1}{lf2 1, ss-6}{43}{}
+{52}{R:$0,1040-1049}{}{1}{lf2 1, ss7, ss-13}{43}{}
+{53}{R:$0,1040-1049}{}{1}{lf2 1, ss14}{43}{}
+{54}{R:$0, 1070-1080}{}{1}{lf3 1}{43}{}
+{55}{R:$0, 1090-1099}{}{1}{lf4 1}{43}{}
+{56}{R:$0, 1155-1165}{}{1}{lf5 1}{43}{}
+{57}{R:$0, 1175-1184}{}{1}{lf6 1}{43}{}
+{58}{R:$0,1110-1117}{}{1}{lf7 1}{43}{}
+{59}{C:}{}{1}{lf8 1}{43}{}
+{60}{E:}{}{1}{}{0}{}
+{61}{¿Algo más?}{¿Algo más?}{}{}{}{}
+{62}{Quiero una copa, por favor.}{}{5}{}{79}{}
+{63}{Ponme otra.}{}{5}{}{79}{}
+{66}{Querer otra bebida porfa.}{}{-4}{}{79}{}
+{67}{Ponme utra.}{}{-4}{}{79}{}
+{68}{R:$0,1020-1033}{}{1}{lf1 1}{43}{}
+{69}{R:$0,1040-1049}{}{1}{lf2 1, ss-6}{43}{}
+{70}{R:$0,1040-1049}{}{1}{lf2 1, ss7, ss-13}{43}{}
+{71}{R:$0,1040-1049}{}{1}{lf2 1, ss14}{43}{}
+{72}{R:$0, 1070-1080}{}{1}{lf3 1}{43}{}
+{73}{R:$0, 1090-1099}{}{1}{lf4 1}{43}{}
+{74}{R:$0, 1155-1165}{}{1}{lf5 1}{43}{}
+{75}{R:$0, 1175-1184}{}{1}{lf6 1}{43}{}
+{76}{R:$0,1110-1117}{}{1}{lf7 1}{43}{}
+{77}{C:}{}{1}{lf8 1}{43}{}
+{78}{E:}{}{1}{}{0}{}
+{79}{Son 2 monedas.}{Son 2 monedas.}{}{}{}{}
+{80}{Desde luego.  Aquí tenéis, señor.  [Le das las monedas]}{}{5}{$$ 2}{84}{$$-2}
+{81}{Eh...  Vale.  Toma.  [Le das las monedas]}{}{-4}{$$ 2}{84}{$$-2}
+{82}{[Le das las monedas]}{}{1}{$$ 2}{84}{$$-2}
+{83}{F:}{}{1}{}{0}{re-1}
+{84}{Aquí tenéis, señor...  Que aproveche.  [Te pone una copa]}{Aquí tenéis señora...}{}{}{}{}
+{85}{Gracias.  [Te la bebes de un trago]}{}{5}{}{-26}{}
+{86}{[Beberse el vaso]}{}{5}{}{-26}{}
+{87}{Uh...  Graszcias  [Te la bebes de un trago]}{}{-4}{}{-26}{}
+{88}{[Apuras el vaso]}{}{-4}{}{-26}{}
+{89}{¡Ehh!  ¡No quiero nada de eso aquí dentro!}{¡Ehh!  ¡No quiero nada de eso aquí dentro!}{}{}{}{}
+{90}{Si vais a seguir con esto, voy a tener que pediros que os marchéis...}{Si vais a seguir con esto, voy a tener que pediros que os marchéis...}{}{}{}{}
+{91}{¡Parad esto!  ¿Queréis que llame a los guardias?}{¡Parad esto!  ¿Queréis que llame a los guardias?}{}{}{}{}
+{92}{¡Os estoy avisando!  ¡Alejaos de mis clientes!}{¡Os estoy avisando!  ¡Alejaos de mis clientes!}{}{}{}{}
+{93}{¡Ehh!  ¡Nada de eso!  ¿Qué tipo de negocio creéis que llevo aquí?}{¡Ehh!  ¡Nada de eso!  ¿Qué tipo de negocio creéis que llevo aquí?}{}{}{}{}
+{94}{Podría enseñároslo.  Cobro 500 monedas.  ¿Las tenéis?}{Podría enseñároslo.  Cobro 500 monedas.  ¿Las tenéis?}{}{}{}{}
+{95}{Sí.  Aquí tenéis. [Le das las monedas]}{}{5}{$$500}{100}{}
+{96}{Volveré cuando tenga más monedas.}{}{5}{$$-499}{0}{}
+{97}{Eh...  sí.  Toma  [Le das las monedas]}{}{-4}{$$500}{100}{}
+{98}{Yo ir conseguir más monedas.  Volver.}{}{-4}{$$-499}{0}{}
+{99}{F:}{}{1}{}{0}{}
+{100}{Gracias.  [Pasa algo de tiempo explicándote los sutiles matices del juego.]  Ahora sois Hábil en Jugar.  Si queréis llegar a alcanzar la Maestría, tendréis que hablar con Gurin Rastrillarroca.  Vive en Tarant, pero, conociéndole, lo encontraréis muy posiblemente en el Club de Caballeros, no en casa.}{Gracias.  [Pasa algo de tiempo explicándote los sutiles matices del juego.]  Ahora sois Hábil en Jugar.  Si queréis llegar a alcanzar la Maestría, tendréis que hablar con Gurin Rastrillarroca.  Vive en Tarant, pero, conociéndole, lo encontraréis muy posiblemente en el Club de Caballeros, no en casa.}{}{}{}{tr8 2, ru2168, $$-500}
+{101}{Gracias.}{}{5}{}{43}{}
+{102}{Graszcias.}{}{-4}{}{43}{}
+{103}{E:}{}{1}{}{0}{}
+{104}{Puedo entrenaros.  Os costará 500 monedas, aunque...  ¿Las tenéis?}{Puedo entrenaros.  Os costará 500 monedas, aunque...  ¿Las tenéis?}{}{}{}{}
+{105}{Sí.  Aquí tenéis. [Le das las monedas]}{}{5}{$$500}{110}{}
+{106}{Volveré cuando tenga más monedas.}{}{5}{$$-499}{0}{}
+{107}{Eh...  sí.  Toma  [Le das las monedas]}{}{-4}{$$500}{110}{}
+{108}{Yo ir conseguir más monedas.  Volver.}{}{-4}{$$-499}{0}{}
+{109}{F:}{}{1}{}{0}{}
+{110}{Gracias.  [Se toma algo de tiempo para discutir tus técnicas de regateo, proporcionando consejos y sugerencias por el camino.]  Ahora sois Hábil en Regatear.  Si deseáis alcanzar la Maestría, tendréis que hablar con J.M. Morat.  Él vive en Tarant, pero, conociéndole, lo encontraréis muy probablemente en una de las tabernas, no en casa.}{Gracias.  [Se toma algo de tiempo para discutir tus técnicas de regateo, proporcionando consejos y sugerencias por el camino.]  Ahora sois Hábil en Regatear.  Si deseáis alcanzar la Maestría, tendréis que hablar con J.M. Morat.  Él vive en Tarant, pero, conociéndole, lo encontraréis muy probablemente en una de las tabernas, no en casa.}{}{}{}{tr9 2, ru2169, $$-500}
+{111}{Gracias.}{}{5}{}{0}{}
+{112}{Graszcias.}{}{-4}{}{0}{}
+{113}{E:}{}{1}{}{0}{}
+{114}{}{}{}{}{}{}
+{115}{}{}{}{}{}{}
+{116}{}{}{}{}{}{}
+{117}{¡Ehh!  No toleraré esa clase de cosas en mi establecimiento!}{¡Ehh!  No toleraré esa clase de cosas en mi establecimiento!}{}{}{}{}
+{118}{¡Se acabó!  ¡Ya has matado a suficientes clientes míos!  ¡Defiéndete!}{¡Se acabó!  ¡Ya has matado a suficientes clientes míos!  ¡Defiéndete!}{}{}{}{}
+

@@ -1,0 +1,159 @@
+{1}{¡Saludos!  ¡Me alegro de verte de nuevo!  Y, de nuevo, te doy las gracias... he asumido el lugar que me correspondía como Rey de los enanos... he hecho las paces con mi pasado, pero no he olvidado sus lecciones.  Dime, ¿has averiguado algo sobre el paradero del Clan Montaña Negra?}{¡Saludos!  ¡Me alegro de verte de nuevo!  Y, de nuevo, te doy las gracias... he asumido el lugar que me correspondía como Rey de los enanos... he hecho las paces con mi pasado, pero no he olvidado sus lecciones.  Dime, ¿has averiguado algo sobre el paradero del Clan Montaña Negra?}{}{1}{}{}
+{2}{Sí... Sé lo que les ocurrió... [Díselo.]}{}{5}{qu1016 4, pa 6613}{41}{}
+{3}{Sí... Sé lo que les ocurrió... [Díselo.]}{}{5}{qu1016 4, pa 6426, pa -6613}{11}{}
+{4}{Sí... Sé lo que les ocurrió... [Díselo.]}{}{5}{qu1016 4, pa -6426, pa -6613}{20}{}
+{5}{No... todavía sigo investigando...}{}{5}{qb1016 3}{}{fl 9}
+{6}{E:}{}{5}{}{0}{}
+{9}{¡Bien, que tengas suerte entonces!  Y vuelve aquí si lo averiguas...}{¡Bien, que tengas suerte entonces!  Y vuelve aquí si lo averiguas...}{}{2}{}{}
+{11}{[Se queda callado un momento, luego mira a Alondra.]  Una historia interesante.  Y veo que has traído contigo a la princesa Alondra.  Saludos, princesa...}{[Se queda callado un momento, luego mira a Alondra.]  Una historia interesante.  Y veo que has traído contigo a la princesa Alondra.  Saludos, princesa...}{}{3}{}{}
+{12}{[Escuchas.]}{}{5}{}{-11}{}
+{14}{No, nunca nos hemos visto. En verdad, nunca conocí a tu madre, tampoco. Como ya sabes, las relaciones entre elfos y enanos han sido siempre... bueno, tensas, por decir algo...}{No, nunca nos hemos visto. En verdad, nunca conocí a tu madre, tampoco. Como ya sabes, las relaciones entre elfos y enanos han sido siempre... bueno, tensas, por decir algo...}{}{4}{}{}
+{15}{[Escuchas.]}{}{5}{}{-20}{}
+{17}{[Loghaire sonríe.]  Te lo agradezco, princesa Alondra.  Quizás esto podría ser un punto de inflexión entre el Clan Rueda y los elfos de Qintarra.  Una vez nos hayamos ocupado de esta maldad, por supuesto...}{[Loghaire sonríe.]  Te lo agradezco, princesa Alondra.  Quizás esto podría ser un punto de inflexión entre el Clan Rueda y los elfos de Qintarra.  Una vez nos hayamos ocupado de esta maldad, por supuesto...}{}{5}{}{}
+{18}{¿Qué queréis decir con "hayamos", Loghaire?}{}{5}{}{20}{}
+{20}{Esto va mucho más allá de lo que yo imaginaba. El destino mismo de Arcanum pende de un hilo. Al parecer, me corresponde otra vez a mí enderezar las cosas.}{Esto va mucho más allá de lo que yo imaginaba. El destino mismo de Arcanum pende de un hilo. Al parecer, me corresponde otra vez a mí enderezar las cosas.}{}{6}{}{}
+{21}{¿Qué queréis decir, Loghaire?}{}{5}{pa -6411}{37}{}
+{22}{¿Qué queréis decir, Loghaire?}{}{5}{pa 6411}{25}{}
+{25}{[Se percata de la presencia de Magnus.]  Quiero decir que este amigo vuestro no es el único enano de Arcanum dispuesto a tomar parte en esta misión.  Dime, mi joven hermano... ¿Quién eres?}{[Se percata de la presencia de Magnus.]  Quiero decir que este amigo vuestro no es el único enano de Arcanum dispuesto a tomar parte en esta misión.  Dime, mi joven hermano... ¿Quién eres?}{}{7}{}{}
+{26}{[Escuchas.]}{}{5}{}{-28}{}
+{28}{Magnus Puño esquisto, ¿eh?  Es un placer conocerte, Magnus.  Creo que nunca había oído el nombre de Puño de esquisto... ¿De qué clan eres?}{Magnus Puño esquisto, ¿eh?  Es un placer conocerte, Magnus.  Creo que nunca había oído el nombre de Puño esquisto... ¿De qué clan eres?}{}{8}{}{}
+{29}{[Escuchas.]}{}{5}{}{-37}{}
+{31}{Comprendo.  [Loghaire coloca una mano en su hombro.]  Escucha, chico.  Un enano lleva a su clan en el corazón.  No hay tiempo ni distancia que pueda separarle de ellos y, al final, un enano siempre vuelve a casa.  ¿Lo entiendes, Magnus...?}{Comprendo.  [Loghaire coloca una mano en su hombro.]  Escucha, chico.  Un enano lleva a su clan en el corazón.  No hay tiempo ni distancia que pueda separarle de ellos y, al final, un enano siempre vuelve a casa.  ¿Lo entiendes, Magnus...?}{}{9}{}{}
+{32}{[Escuchas.]}{}{5}{}{-45}{}
+{34}{Ya lo estás haciendo, chico.  [Loghaire te señala.] Has hecho lo suficiente para enorgullecer a cualquier clan. Arcanum necesita héroes, y tú has respondido a la llamada. [Vuelve a mirarte a ti.]  Yo también estoy listo para responder a esa llamada...}{Ya lo estás haciendo, chico.  [Loghaire te señala.] Has hecho lo suficiente para enorgullecer a cualquier clan. Arcanum necesita héroes, y tú has respondido a la llamada. [Vuelve a mirarte a ti.]  Yo también estoy listo para responder a esa llamada...}{}{10}{}{}
+{35}{¿Qué estáis diciendo, Loghaire?}{}{5}{}{37}{}
+{37}{Estoy diciendo que pretendo hacer lo que sea necesario para vengar a mi gente, y salvar a nuestro mundo...}{Estoy diciendo que pretendo hacer lo que sea necesario para vengar a mi gente, y salvar a nuestro mundo...}{}{11}{}{}
+{38}{Espléndido. ¿Os uniréis a mí?}{}{5}{}{81}{jo 0 73}
+{39}{E:}{}{5}{}{0}{}
+{41}{Ya veo.  Hemos sido traicionados, engañados por esos... Elfos Oscuros...[Escupe las palabras, y por primera vez parece reparar en Z'an Al'urin.]  ¿Y quién es ésta?  ¿No es una elfa esta muchacha?  Su vestimenta no es la de los elfos de Qintarra... ¿Quién es...?}{Ya veo.  Hemos sido traicionados, engañados por esos... Elfos Oscuros...[Escupe las palabras, y por primera vez parece reparar en Z'an Al'urin.]  ¿Y quién es ésta?  ¿No es una elfa esta muchacha?  Su vestimenta no es la de los elfos de Qintarra... ¿Quién es...?}{}{12}{}{}
+{49}{Su nombre es Z'an Al'urin... Ella... es una Elfa Oscura...}{}{5}{}{51}{}
+{51}{¿QUÉ?  ¿Te atreves a traer hasta nuestro hogar a una de los traidores?  ¡Los crímenes que han cometido contra mi gente son imperdonables!  ¡Exijo venganza!}{¿QUÉ?  ¿Te atreves a traer hasta nuestro hogar a una de los traidores?  ¡Los crímenes que han cometido contra mi gente son imperdonables!  ¡Exijo venganza!}{}{13}{}{}
+{52}{¡Esperad, Loghaire!  ¡No lo entendéis!}{}{5}{pa 6411}{-53}{}
+{53}{¡Esperad!  ¡No lo entendéis!  ¡Ella es diferente! Ella no es...}{}{5}{pa -6411}{-78}{}
+{55}{[Se vuelve hacia Magnus.]  ¿Vas a defender a esta mujer malvada, hermano?  ¿Cómo te llamas?  ¿De qué clan eres?  ¡Habla!}{[Se vuelve hacia Magnus.]  ¿Vas a defender a esta mujer malvada, hermano?  ¿Cómo te llamas?  ¿De qué clan eres?  ¡Habla!}{}{14}{}{}
+{56}{[Escuchas.]}{}{5}{}{-62}{}
+{58}{[La expresión de Loghaire se suaviza.]  Ya veo, chico.  Perdona... Perdóname por mi arrebato.  ¡Pero esta elfa!  Ha traicionado a nuestra gente, Magnus Puño Esquisto!  ¿Puedes negarlo?  ¡Es necesario hacer algo!}{[La expresión de Loghaire se suaviza.]  Ya veo, chico.  Perdona... Perdóname por mi arrebato.  ¡Pero esta elfa!  Ha traicionado a nuestra gente, Magnus Puño Esquisto!  ¿Puedes negarlo?  ¡Es necesario hacer algo!}{}{15}{}{}
+{59}{[Escuchas.]}{}{5}{}{-70}{}
+{61}{[Loghaire parece confuso.]  No lo entiendo... ¿Vives entre ellos y, sin embargo, no crees lo que ellos creen?  ¡Eso no tiene sentido!  ¿Por qué debería confiar en ti más que en ellos?}{[Loghaire parece confuso.]  No lo entiendo... ¿Vives entre ellos y, sin embargo, no crees lo que ellos creen?  ¡Eso no tiene sentido!  ¿Por qué debería confiar en ti más que en ellos?}{}{16}{}{}
+{62}{[Escuchas.]}{}{5}{}{-85}{}
+{64}{¡Lorek!  ¿Cómo te atreves a mencionar aquí ese nombre!  ¡Es una blasfemia!  ¡Su traición de la Roca de los enanos fue un crimen mayor incluso que el de tu gente!}{¡Lorek!  ¿Cómo os atrevéis a mencionar aquí ese nombre!  ¡Es una blasfemia!  ¡Su traición de la Roca de los enanos fue un crimen mayor incluso que el de vuestra gente!}{}{17}{}{}
+{65}{[Escuchas.]}{}{5}{}{-93}{}
+{67}{¡No consiento que nadie de tu raza me cuestione, elfa!  ¡Eso no tiene nada que ver con lo que TU gente ha hecho, en absoluto...!}{¡No consiento que nadie de tu raza me cuestione, elfa!  ¡Eso no tiene nada que ver con lo que TU gente ha hecho, en absoluto...!}{}{18}{}{}
+{68}{[Escuchas.]}{}{5}{}{-101}{}
+{70}{[Loghaire se queda un momento en silencio, luego suspira ruidosamente.]  Sí, tienes razón.  Soy viejo, y a veces es duro para un anciano admitir verdades nuevas. Perdóname, Z'an Al'urin... Si tus compañeros confían en ti, entonces yo también.  Sé bienvenida al Clan Rueda.  [Se vuelve hacia ti.]  Y ahora es el momento de que yo también juegue mi papel en esto...}{[Loghaire se queda un momento en silencio, luego suspira ruidosamente.]  Sí, tienes razón.  Soy viejo, y a veces es duro para un anciano admitir verdades nuevas. Perdóname, Z'an Al'urin... Si tus compañeros confían en ti, entonces yo también.  Sé bienvenida al Clan Rueda.  [Se vuelve hacia ti.]  Y ahora es el momento de que yo también juegue mi papel en esto...}{}{19}{}{}
+{71}{¿Qué estáis diciendo, Loghaire?}{}{5}{}{37}{}
+{73}{Sí, creo que tú serías un buen compañero. Ya he hecho preparativos... ¿Deberíamos irnos ya?}{Sí,sí... Creo que tú serías una buena compañera. Ya he hecho preparativos... ¿Deberíamos irnos ya?}{}{20}{}{}
+{74}{No hay momento como el presente... vámonos...}{}{5}{}{77}{}
+{77}{Sí... hacia lo que sea que nos espera...}{Sí... hacia lo que sea que nos espera...}{}{21}{}{}
+{78}{E:}{}{5}{}{0}{}
+{81}{¿Necesitas algo más?}{¿Necesitas algo más?}{}{22}{}{lf1 1}
+{82}{E:}{}{5}{}{0}{}
+{85}{Hola, amigo mío... ¿En qué puedo ayudarte?}{Hola, amiga mía... ¿En qué puedo ayudarte?}{}{23}{}{}
+{86}{¿Reconsideraríais mi oferta de uniros a mí?  Nos seríais muy útil...}{}{5}{}{81}{jo 0 73}
+{116}{¿Qué es lo que necesitas?}{¿Qué es lo que necesitas?}{}{24}{}{}
+{117}{B:}{}{5}{wa 0}{}{}
+{118}{K:}{}{5}{wa 0}{140}{}
+{119}{Me gustaría que hicieras algo por mí, Loghaire...}{}{5}{wa 0}{237}{}
+{123}{Ahora ya puedes dejar de esperar, Loghaire...}{}{5}{wa 1}{259}{jo 0 245}
+{124}{E:}{}{5}{}{0}{}
+{125}{Duh...}{}{-4}{}{}{fl 130}
+{130}{[Loghaire no dice nada, burlándose desdeñosamente de tu deterioro mental.]}{[Loghaire no dice nada, burlándose desdeñosamente de tu deterioro mental.]}{}{}{}{}
+{140}{¿Qué quieres saber?}{¿Qué quieres saber?}{}{25}{}{}
+{141}{Me gustaría saber algo sobre ti, Loghaire...}{}{1}{}{}{ce}
+{142}{¿Qué sabes sobre este lugar?}{}{1}{ia 1}{278}{}
+{143}{¿Qué sabes sobre este lugar?}{}{1}{ia 21}{282}{}
+{144}{¿Qué sabes sobre este lugar?}{}{1}{ia 4}{274}{}
+{145}{¿Qué sabes sobre este lugar?}{}{1}{ia 6}{285}{}
+{147}{¿Qué sabes sobre este lugar?}{}{1}{ia 9}{288}{}
+{148}{¿Qué sabes sobre este lugar?}{}{1}{ia 11}{294}{}
+{149}{¿Qué sabes sobre este lugar?}{}{1}{ia 16}{297}{}
+{150}{¿Alguna idea sobre la situación actual, Loghaire?}{}{1}{ss 15, ss -15}{300}{}
+{151}{¿Qué estas pensando, Loghaire?}{}{1}{ss 16, ss -16}{303}{}
+{152}{¿Tienes alguna información útil que compartir conmigo?}{}{1}{ss 17, ss -17}{306}{}
+{153}{¿Qué piensas sobre esta misión de Vendigroth?}{}{1}{ss 18, ss -18}{313}{}
+{154}{¡Estamos en el Vacío! Es una cosa bastante extraña, ¿no, Loghaire?}{}{1}{ss 20}{316}{}
+{155}{Loghaire, pareces molesto conmigo.  ¿Hay algo que yo pueda hacer?}{}{1}{re -20}{210}{}
+{156}{E:}{}{1}{}{0}{}
+{210}{La paciencia es sin duda una virtud de reyes, pero tus acciones últimamente han sido cuestionables. Aun así, incluso un rey tiene sus vicios. Si me encontraras algo de buen rapé de enanos, podrías persuadirme para que pasara por alto algunas cosas...}{La paciencia es sin duda una virtud de reyes, pero tus acciones últimamente han sido cuestionables. Aun así, incluso un rey tiene sus vicios. Si me encontraras algo de buen rapé de enanos, podrías persuadirme para que pasara por alto algunas cosas...}{}{48}{}{}
+{211}{Venga ya, Loghaire... ¿De verdad es eso necesario?}{}{5}{ch 20}{217}{re +20}
+{212}{Ya lo creo, Loghaire... tengo algo aquí mismo...}{}{5}{in 3614, ch -19}{-111}{re +20}
+{213}{Trataré de hacerme con algo para vos, Alteza...}{}{5}{ni 3614, ch -19}{223}{}
+{214}{La verdad, me disgustaría alentar un vicio tan basto. Vayámonos...}{}{5}{}{}{re -5, fl 226}
+{217}{[Los ojos de Loghaire se encienden de ira, pero se rinde ante tu fuerte personalidad.]  Sí, bueno... Supongo que incluso un rey puede equivocarse de vez en cuando. Olvidemos que hemos hablado de ello...}{[Los ojos de Loghaire se encienden de ira, pero se rinde ante tu fuerte personalidad.]  Sí, bueno... Supongo que incluso un rey puede equivocarse de vez en cuando. Olvidemos que hemos hablado de ello...}{}{49}{}{}
+{218}{De acuerdo, vuestra Alteza. Vamos...}{}{5}{}{0}{}
+{220}{[Loghaire toma el rapé que le ofreces, inhalando un buen pellizco.]  Sniff... ¡Ah!  ¡Qué buen rapé, amigo mío! ¡Soy un enano nuevo!  Continuemos...}{[Loghaire toma el rapé que le ofreces, inhalando un buen pellizco.]  Sniff... ¡Ah!  ¡Qué buen rapé, amiga mía! ¡Soy un enano nuevo!  Continuemos...}{}{50}{}{}
+{221}{Me alegro, Loghaire.  ¿Os gustaría uniros a mí?}{}{5}{pa 6557}{259}{jo 0 270}
+{222}{Me alegro de que lo hayas disfrutado, Loghaire.  ¿Qué tal si...?}{}{5}{pa -6557}{0}{}
+{223}{Bueno, bueno. No sé cuanto tiempo puedo tolerar esta situación...}{Bueno, bueno. No sé cuanto tiempo puedo tolerar esta situación...}{}{51}{}{}
+{224}{Entiendo, Loghaire.  Vamos...}{}{5}{}{0}{}
+{226}{[Gruñendo.]  ¡Bueno!  ¡Ésa no es una actitud aceptable ante el Rey de los Enanos!  No soportaré tal comportamiento mucho tiempo...}{[Gruñendo.]  ¡Bueno!  ¡Ésa no es una actitud aceptable ante el Rey de los Enanos!  No soportaré tal comportamiento mucho tiempo...}{}{52}{}{}
+{237}{¿Sí?  ¿Qué ocurre?}{¿Sí?  ¿Qué ocurre?}{}{26}{}{}
+{238}{Aléjate un poco, Loghaire.}{}{5}{}{0}{so}
+{239}{Acércate un poco más, Loghaire.}{}{5}{}{0}{sc}
+{240}{Espera aquí durante un rato...}{}{5}{wa 0}{248}{wa}
+{241}{Ahora ya puedes dejar de esperar, Loghaire.}{}{5}{wa 1}{259}{uw 0 245}
+{242}{Creo que lo mejor será que dejes el grupo.}{}{5}{}{251}{lv}
+{243}{[Volver]}{}{5}{}{116}{}
+{245}{Sí, continuemos este viaje...}{Sí, continuemos este viaje...}{}{27}{}{}
+{246}{E:}{}{1}{}{0}{}
+{248}{Te esperaré aquí, pero no tardes mucho. Los Enanos no son famosos por su paciencia...}{Te esperaré aquí, pero no tardes mucho. Los Enanos no son famosos por su paciencia...}{}{28}{}{}
+{249}{E:}{}{1}{}{0}{}
+{251}{No creo que ésa sea una iniciativa acertada, amigo mío.  Siempre es interesante contar con la fuerza y la sabiduría de los enanos.  Pero supongo que debes tomar tus propias decisiones. Adiós...}{No creo que ésa sea una iniciativa acertada, amiga mía.  Siempre es interesante contar con la fuerza y la sabiduría de los enanos.  Pero supongo que debes tomar tus propias decisiones. Adiós...}{}{29}{}{lf31 1}
+{252}{E:}{}{1}{}{0}{}
+{254}{Saludos, amigo mío. ¿Has pensado mejor lo de llevarme contigo...?}{Saludos, amiga mía. ¿Has pensado mejor lo de llevarme contigo...?}{}{30}{}{}
+{255}{Sí... ¿Te gustaría unirte de nuevo a mí, Loghaire?}{}{5}{}{259}{jo 0 262}
+{256}{Loghaire, pareces molesto conmigo. ¿Hay algo que yo pueda hacer?}{}{5}{re -20}{210}{}
+{257}{E:}{}{5}{}{0}{}
+{258}{Duh...}{}{-4}{}{}{fl 130}
+{259}{¿Alguna cosa más?}{¿Alguna cosa más?}{}{31}{}{}
+{260}{E:}{}{1}{}{0}{}
+{262}{Por supuesto que lo haré... Arcanum vive su momento más tenebroso, y los enanos no se tumban a la bartola cuando se les necesita.  Vámonos...}{Por supuesto que lo haré... Arcanum vive su momento más tenebroso, y los enanos no se tumban a la bartola cuando se les necesita.  Vámonos...}{}{32}{}{lf31 0}
+{263}{E:}{}{1}{}{0}{}
+{265}{[Loghaire parece enfadado.]  ¿Así que haciendo esperar al Rey de los Enanos, eh?  Como si yo fuera a quedarme sentado hasta que el sol se ponga para siempre... ¡Yo! ¡Loghaire Piedra Tronante!  ¿No sientes ningún respeto por mí?}{[Loghaire parece enfadado.]  ¿Así que haciendo esperar al Rey de los Enanos, eh?  Como si yo fuera a quedarme sentado hasta que el sol se ponga para siempre... ¡Yo! ¡Loghaire Piedra Tronante!  ¿No sientes ningún respeto por mí?}{}{33}{}{}
+{266}{Disculpadme, alteza.  ¿Os gustaría uniros a mí de nuevo?}{}{5}{}{259}{jo 0 270}
+{267}{Loghaire, pareces molesto conmigo. ¿Hay algo que yo pueda hacer?}{}{5}{re -20}{210}{}
+{268}{E:}{}{5}{}{0}{}
+{269}{Duh...}{}{-4}{}{}{fl 130}
+{270}{[Frunce el ceño un momento, luego asiente con brusquedad.]  Sí... Mientras que no se te ocurra dejarme otra vez esperando...}{[Frunce el ceño un momento, luego asiente con brusquedad.]  Sí... Mientras que no se te ocurra dejarme otra vez esperando...}{}{34}{}{}
+{271}{E:}{}{1}{}{0}{}
+{274}{Caladon es una ciudad orgullosa. Hace tiempo... Cuando los enanos tomaban una parte más activa en los asuntos mundiales, nosotros ayudamos a construir esta magnífica ciudad. El castillo real fue diseñado por un enano, sin ir más lejos. Han destruido las formas originales diseñadas por los enanos añadiendo toda esa desastrosa tecnología humana. Vergonzoso.}{Caladon es una ciudad orgullosa. Hace tiempo... Cuando los enanos tomaban una parte más activa en los asuntos mundiales, nosotros ayudamos a construir esta magnífica ciudad. El castillo real fue diseñado por un enano, sin ir más lejos. Han destruido las formas originales diseñadas por los enanos añadiendo toda esa desastrosa tecnología humana. Vergonzoso.}{}{35}{}{}
+{275}{Unas preguntas más...}{}{1}{}{116}{}
+{276}{E:}{}{1}{}{0}{}
+{278}{Esto parece Colinas Cubiertas... un pequeño pueblo minero, si mal no recuerdo.  Me acuerdo de que hubo una batalla cerca de aquí, durante la Guerra de los Clanes...}{Esto parece Colinas Cubiertas... un pequeño pueblo minero, si mal no recuerdo.  Me acuerdo de que hubo una batalla cerca de aquí, durante la Guerra de los Clanes...}{}{36}{}{}
+{279}{Unas preguntas más...}{}{1}{}{116}{}
+{280}{E:}{}{1}{}{0}{}
+{282}{¿No es esto Tarant?  Nunca he estado aquí, pero he oído que, de todos los lugares de Arcanum, Tarant es el que más se ha beneficiado de la tecnología. }{¿No es esto Tarant?  Nunca he estado aquí, pero he oído que, de todos los lugares de Arcanum, Tarant es el que más se ha beneficiado de la tecnología. }{}{37}{}{}
+{283}{Unas preguntas más...}{}{1}{}{116}{}
+{284}{E:}{}{1}{}{0}{}
+{285}{Esto es Qintarra. Es una locura vivir tan lejos del suelo, en mi opinión. La verdad, no me gusta esto. Puedo sentir la magia en el aire, y me pone enfermo.}{Esto es Qintarra. Es una locura vivir tan lejos del suelo, en mi opinión. La verdad, no me gusta esto. Puedo sentir la magia en el aire, y me pone enfermo.}{}{38}{}{}
+{286}{Unas preguntas más...}{}{1}{}{116}{}
+{287}{E:}{}{1}{}{0}{}
+{288}{¿Que qué sé de este lugar?  ¡Debes estar de broma, el Clan Rueda es mi hogar!  Lo sé todo de este lugar.}{¿Que qué sé de este lugar?  ¡Debes estar de broma, el Clan Rueda es mi hogar!  Lo sé todo de este lugar.}{}{39}{}{}
+{292}{K:}{}{1}{}{116}{}
+{293}{E:}{}{1}{}{0}{}
+{294}{[Loghaire rechina los dientes.] Tulla. Creí ponerme enfermo en Qintarra, pero esto es casi insoportable. No puedo tragar toda esta magia. Empiezo a desear que este lugar fuera sólo un mito.}{[Loghaire rechina los dientes.] Tulla. Creí ponerme enfermo en Qintarra, pero esto es casi insoportable. No puedo tragar toda esta magia. Empiezo a desear que este lugar fuera sólo un mito.}{}{40}{}{}
+{295}{K:}{}{1}{}{116}{}
+{296}{E:}{}{1}{}{0}{}
+{297}{[Loghaire parece furioso, a punto de ponerse berserk.] ¡Elfos Oscuros! Éste es su hogar. [Escupe.] ¡T'sen-Ang! ¡Te escupo a la cara!}{[Loghaire parece furioso, a punto de ponerse berserk.] ¡Elfos Oscuros! Éste es su hogar. [Escupe.] ¡T'sen-Ang! ¡Te escupo a la cara!}{}{41}{}{}
+{298}{K:}{}{1}{}{116}{}
+{299}{E:}{}{1}{}{0}{}
+{300}{Señor, no puedo describir la furia que me atenaza en estos momentos. ¡Tendré una satisfacción de estos Elfos Oscuros, eso os lo prometo!}{Señora, no puedo describir la furia que me atenaza en estos momentos. ¡Tendré una satisfacción de estos Elfos Oscuros, eso os lo prometo!}{}{42}{}{}
+{301}{K:}{}{1}{}{116}{}
+{302}{E:}{}{1}{}{0}{}
+{303}{Creo que deberíamos buscar la tumba de ese viejo elfo. Hay algo en todo esto que no me cuadra, pero no consigo saber qué es.}{Creo que deberíamos buscar la tumba de ese viejo elfo. Hay algo en todo esto que no me cuadra, pero no consigo saber qué es.}{}{43}{}{}
+{304}{K:}{}{1}{}{116}{}
+{305}{E:}{}{1}{}{0}{}
+{306}{Puedo decirte que Thanatos no es un paseo por el parque.  Yo, por mi parte, estoy deseando sentir la genuina emoción del combate contra un enemigo aparentemente insuperable. Será una muerte gloriosa, ¿eh?}{Puedo decirte que Thanatos no es un paseo por el parque.  Yo, por mi parte, estoy deseando sentir la genuina emoción del combate contra un enemigo aparentemente insuperable. Será una muerte gloriosa, ¿eh?}{}{44}{}{}
+{307}{Eso es muy reconfortante, Loghaire.}{}{1}{}{310}{}
+{308}{K:}{}{1}{}{116}{}
+{309}{E:}{}{1}{}{0}{}
+{310}{¡Ja! [Te da una palmada en la espalda.] ¡Me gusta tu sentido del humor, muchacho! No te lo tomes tan en serio, hay una pequeña posibilidad de que sobrevivamos.}{¡Ja! [Te da una palmada en la espalda.] ¡Me gusta tu sentido del humor, señorita! No te lo tomes tan en serio, hay una pequeña posibilidad de que sobrevivamos.}{}{45}{}{}
+{311}{K:}{}{1}{}{116}{}
+{312}{E:}{}{1}{}{0}{}
+{313}{Los Yermos tienen fama de ser el trecho de tierra más peligroso de todo Arcanum.}{Los Yermos tienen fama de ser el trecho de tierra más peligroso de todo Arcanum.}{}{46}{}{}
+{314}{K:}{}{1}{}{116}{}
+{315}{E:}{}{1}{}{0}{}
+{316}{Ya sé que se supone que estamos buscando a Arronax, pero no debemos olvidarnos del Clan Montaña Negra. Sólo si conseguimos encontrar el modo de devolverlos a Arcanum podré empezar a pagar mi deuda con ellos por mi lamentable error.}{Ya sé que se supone que estamos buscando a Arronax, pero no debemos olvidarnos del Clan Montaña Negra. Sólo si conseguimos encontrar el modo de devolverlos a Arcanum podré empezar a pagar mi deuda con ellos por mi lamentable error.}{}{47}{}{}
+{317}{K:}{}{1}{}{116}{}
+{318}{E:}{}{1}{}{0}{}
+

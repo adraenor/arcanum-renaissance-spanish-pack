@@ -1,0 +1,162 @@
+{1}{G:}{}{}{}{}{} 
+{2}{Hola, señor. ¿Podríais decirme vuestro nombre?}{}{5}{me0, re 41, lf4 0, qb1138 4, qb1137 4}{35}{} 
+{3}{Eh... Me preguntaba quién sois y que hacéis aquí.}{}{5}{me0, re-40, lf4 0, qb1138 4, qb1137 4}{35}{} 
+{4}{Hola otra vez, David. ¿Puedo preguntaros algunas cosas?}{}{5}{me1, re 41, lf4 0, qb1138 4, qb1137 4}{69}{} 
+{5}{¡Mmm! Tenía algunas preguntas, David...}{}{5}{me1, re-40, lf4 0, qb1138 4, qb1137 4}{69}{} 
+{6}{Aún no he averiguado qué está matando a vuestros conejos...}{}{5}{QU1137 2}{93}{} 
+{7}{He descubierto qué les estaba pasando a vuestros conejos...}{}{5}{QU1137 3}{97}{} 
+{8}{Hola David.}{}{5}{QU1137 4, lf4 0, gf2377 1, qb1138 5}{}{fl 151} 
+{9}{Hola otra vez, David. ¿Puedo preguntaros algunas cosas?}{}{5}{lf4 1, gf2377 1}{}{co, fl 143} 
+{10}{Aún no he encontrado una cura para Cynthia...}{}{5}{QU1138 2, ni3605}{152}{} 
+{11}{¡He encontrado una cura para Cynthia!}{}{5}{qa1138 1, in3605}{156}{} 
+{12}{Hola David.}{}{5}{QU1138 4}{166}{} 
+{13}{Hola David.}{}{5}{QU1138 6}{}{co, fl 143} 
+{14}{Eh... hola. ¿Yo preguntar tu nombre?}{}{-4}{me0, re 41, lf4 0, qb1138 4, qb1137 4}{35}{} 
+{15}{Eh... ¿Cuál tu nombre?}{}{-4}{me0, re-40, lf4 0, qb1138 4, qb1137 4}{35}{} 
+{16}{Eh... Hola David. ¿Yo preguntar algo?}{}{-4}{me1, re 41, lf4 0, qb1138 4, qb1137 4}{69}{} 
+{17}{Eh... ¿Yo preguntar algo a David?}{}{-4}{me1, re-40, lf4 0, qb1138 4, qb1137 4}{69}{} 
+{18}{Yo no saber todavía que hacer daño a conejito...}{}{-4}{QU1137 2}{93}{} 
+{19}{Yo saber que hacer daño a conejito...}{}{-4}{QU1137 3}{97}{} 
+{20}{Eh... Hola David.}{}{-4}{QU1137 4, lf4 0, gf2377 1}{}{fl 151} 
+{21}{Eh... Hola David. ¿Yo preguntar algo?}{}{-4}{lf4 1, gf2377 1}{}{co, fl 143} 
+{22}{Yo no tener nada para tu niña todavía...}{}{-4}{QU1138 2, ni3605}{152}{} 
+{23}{¡Yo tener algo para tu niña!}{}{-4}{qa1138 1, in3605}{156}{} 
+{24}{Eh... Hola David.}{}{-4}{QU1138 4}{166}{} 
+{25}{Eh... Hola David.}{}{-4}{QU1138 6}{}{co, fl 143} 
+{26}{E:}{}{1}{}{0}{} 
+{35}{Bien, soy David Wit, propietario de esta granja.}{Bien, soy David Wit, propietario de esta granja.}{}{}{}{lf1 1} 
+{36}{¿Qué cultiváis aquí?}{}{5}{}{39}{} 
+{37}{¿Qué tú plantar?}{}{-4}{}{39}{} 
+{38}{E:}{}{1}{}{0}{} 
+{39}{Je. De hecho no cultivo nada. Ésta es una granja de pieles ...crío conejos. Mis pieles están consideradas como las más suaves y las de más fina calidad en toda la región. Encontraréis mis productos en adornos y filigranas de toda clase... preparadas para el vestido de fiesta de una dama, como el forro de la capa de invierno de un caballero, o incluso envolviendo a un noble recién nacido.}{Je. De hecho no cultivo nada. Ésta es una granja de pieles ...crío conejos. Mis pieles están consideradas como las más suaves y las de más fina calidad en toda la región. Encontraréis mis productos en adornos y filigranas de toda clase... preparadas para el vestido de fiesta de una dama, como el forro de la capa de invierno de un caballero, o incluso envolviendo a un noble recién nacido.}{}{}{}{} 
+{40}{Vaya. Suena como si os las apañarais muy bien solo.}{}{5}{}{45}{} 
+{41}{¡Pieles! ¿Tenéis muchos manifestantes?}{}{5}{}{87}{} 
+{42}{Vaya. ¿Tú ser rico?}{}{-4}{}{45}{} 
+{43}{¡Pieles! ¿Tú encontrar a muchos que no gustar tú herir conejito?}{}{-4}{}{87}{} 
+{44}{E:}{}{1}{}{0}{} 
+{45}{Sí... Todo lo hice por mi hija y por mí. Al menos... así era...}{Sí... Todo lo hice por mi hija y por mí. Al menos... así era...}{}{}{}{} 
+{46}{¿Así era? ¿Qué ha pasado?}{}{5}{}{49}{} 
+{47}{¿Qué pasar?}{}{-4}{}{49}{} 
+{48}{E:}{}{1}{}{0}{} 
+{49}{Algo muy extraño ha estado ocurriendo últimamente. Todas las noches uno de mis conejos es asesinado y parcialmente devorado. Las señales indican una especie de enorme bestia, pero nadie más de por aquí está siendo molestado o ha visto nada extraño. Si estáis disponible, apreciaría de verdad cualquier ayuda para resolver esto.}{Algo muy extraño ha estado ocurriendo últimamente. Todas las noches uno de mis conejos es asesinado y parcialmente devorado. Las señales indican una especie de enorme bestia, pero nadie más de por aquí está siendo molestado o ha visto nada extraño. Si estáis disponible, apreciaría de verdad cualquier ayuda para resolver esto.}{}{}{}{QU1137 1} 
+{50}{Lo intentaré. ¿Hace cuánto que ocurre esto?}{}{5}{}{53}{QU1137 2} 
+{51}{Yo intentar. ¿Eso pasar hace mucho?}{}{-4}{}{53}{QU1137 2} 
+{52}{F:}{}{1}{}{0}{} 
+{53}{Las muertes se han estado sucediendo durante casi un ciclo lunar completo. Si las cosas siguen así, ¡estaré arruinado en otros dos! Los conejos crecen deprisa, ¡pero no tanto!}{Las muertes se han estado sucediendo durante casi un ciclo lunar completo. Si las cosas siguen así, ¡estaré arruinado en otros dos! Los conejos crecen deprisa, ¡pero no tanto!}{}{}{}{} 
+{54}{¿Y un perro?  ¿Tenéis un perro? ¿...o quizá se trate de un lobo?}{}{5}{}{59}{} 
+{55}{¿Vivís aquí solo?}{}{5}{}{65}{} 
+{56}{¿Tú tener perro? ¿...o lobo?}{}{-4}{}{59}{} 
+{57}{¿Tú solo aquí?}{}{-4}{}{65}{} 
+{58}{E:}{}{1}{}{0}{} 
+{59}{No hay ningún lobo en muchos kilómetros. No tengo perro...  lo intenté, demasiados problemas intentando que no asustaran a los conejos.. Pero tampoco tuve ninguno que se los comiera...}{No hay ningún lobo en muchos kilómetros. No tengo perro...  lo intenté, demasiados problemas intentando que no asustaran a los conejos.. Pero tampoco tuve ninguno que se los comiera...}{}{}{}{} 
+{60}{¿Vive alguien más aquí con vos?}{}{5}{}{65}{} 
+{61}{Mmm...  Extraño. ¿Hay alguien más con quien pueda hablar?}{}{5}{}{65}{} 
+{62}{¿Tú solo aquí?}{}{-4}{}{65}{} 
+{63}{Mmm... Ser raro. ¿Yo hablar con otro alguien?}{}{-4}{}{65}{} 
+{64}{E:}{}{1}{}{0}{} 
+{65}{Mi hija vive conmigo. Podéis hablar con ella, si queréis. Ha estado ausente muchas noches... Sospecho que ha estado saliendo a escondidas para ver a su prometido. [Hace un guiño]  Ahh... Ser joven otra vez...}{Mi hija vive conmigo. Podéis hablar con ella, si queréis. Ha estado ausente muchas noches... Sospecho que ha estado saliendo a escondidas para ver a su prometido. [Hace un guiño]  Ahh... Ser joven otra vez...}{}{}{}{lf3 1} 
+{66}{Dejadme hablar con ella. Veré si puedo descubrir algo más.}{}{5}{}{0}{} 
+{67}{Yo hablar con ella. Igual ella ver algo.}{}{-4}{}{0}{} 
+{68}{E:}{}{1}{}{0}{} 
+{69}{¿Qué puedo hacer por vos @pcname@?}{¿Qué puedo hacer por vos @pcname@?}{}{}{}{} 
+{70}{¿Qué ha estado pasando en la granja?}{}{5}{QB1137 1}{49}{} 
+{71}{Con la creciente conciencia social, ¿tenéis muchos manifestantes?}{}{5}{lf2 0}{87}{} 
+{72}{¿Vive alguien más con vos?}{}{5}{lf3 0}{65}{} 
+{73}{¿Alguna cosa pasar aquí?}{}{-4}{QB1137 1}{49}{} 
+{74}{¿Tú ver muchos que no gustar tú herir conejitos?}{}{-4}{lf2 0}{87}{} 
+{75}{¿Tú solo aquí?}{}{-4}{lf3 0}{65}{} 
+{76}{T:15, 13, 12}{}{1}{}{78}{} 
+{77}{E:}{}{1}{}{0}{} 
+{78}{¿Hay algo más?}{¿Hay algo más?}{}{}{}{} 
+{79}{¿Qué ha estado pasando en la granja?}{}{5}{QB1137 1}{49}{} 
+{80}{Con la creciente conciencia social, ¿tenéis muchos manifestantes?}{}{5}{lf2 0}{87}{} 
+{81}{¿Vive alguien más con vos?}{}{5}{lf3 0}{65}{} 
+{82}{¿Algo pasar aquí?}{}{-4}{QB1137 1}{49}{} 
+{83}{¿Tú ver a muchos que no gustar tú herir conejitos?}{}{-4}{lf2 0}{87}{} 
+{84}{¿Tú solo aquí?}{}{-4}{lf3 0}{65}{} 
+{85}{T:15, 13, 12}{}{1}{}{78}{} 
+{86}{E:}{}{1}{}{0}{} 
+{87}{Yo ya sé cómo tratar a esos malditos presumidos...  [Da unos golpecitos a la pistola enfundada en su cadera]}{Yo ya sé cómo tratar a esos malditos presumidos...  [Da unos golpecitos a la pistola enfundada en su cadera]}{}{}{}{} 
+{88}{Santo cielo...}{}{5}{}{78}{} 
+{89}{I:}{}{1}{}{78}{re-5} 
+{90}{Me habéis adivinado el pensamiento...}{}{5}{}{78}{} 
+{91}{Uh...  ¡Oh!}{}{-4}{}{78}{} 
+{92}{Estar bien...  ¡Mí gustar!}{}{-4}{}{78}{} 
+{93}{¡Es tan frustrante!  ...No consigo entenderlo.  Si no se descubre algo pronto, estaré arruinado...}{¡Es tan frustrante!  ...No consigo entenderlo.  Si no se descubre algo pronto, estaré arruinado...}{}{}{}{} 
+{94}{Seguiré buscando.  Adiós.}{}{5}{}{0}{} 
+{95}{Yo buscar más.}{}{-4}{}{0}{} 
+{96}{E:}{}{1}{}{0}{} 
+{97}{¿Lo sabéis? ¿Qué? ¿Qué es?}{¿Lo sabéis? ¿Qué? ¿Qué es?}{}{}{}{} 
+{98}{Me temo que es vuestra hija...}{}{5}{gf2377 0}{103}{} 
+{99}{Me temo que fue un hombre-lobo...}{}{5}{gf2377 1}{125}{} 
+{100}{Yo sentir...  Ser vuestra hija...}{}{-4}{gf2377 0}{103}{} 
+{101}{Yo sentir...  Fue hambre lobo...}{}{-4}{gf2377 1}{125}{} 
+{102}{E:}{}{1}{}{0}{} 
+{103}{[Incrédulo] ¡Mi hija! ¿De qué estáis hablando, señor?}{[Incrédulo] ¡Mi hija! ¿De qué estáis hablando, señora?}{}{}{}{} 
+{104}{Siento tener que deciros esto... Pero se ha convertido en un hombre-lobo.}{}{5}{}{107}{} 
+{105}{Ella uh...  uh...  Ella un hambre lobo.}{}{-4}{}{107}{} 
+{106}{E:}{}{1}{}{0}{} 
+{107}{¡Un hombre-lobo!  ¡Oh no! ¡Mi niña no! ¡No puede ser!  ¿Qué vamos a hacer?}{¡Un hombre-lobo!  ¡Oh no! ¡Mi niña no! ¡No puede ser!  ¿Qué vamos a hacer?}{}{}{}{qu1137 4} 
+{108}{Probablemente tendremos que matarla...}{}{5}{}{110}{} 
+{109}{Ella tener que morir...}{}{-4}{}{110}{} 
+{110}{¡No! ¡No le hagáis daño! Ella es todo lo que me queda en este mundo desde que su madre murió...  ¡Por favor!  Vos sois un viajero... ¿A lo mejor habéis oído algo sobre alguna cura?}{¡No! ¡No le hagáis daño! Ella es todo lo que me queda en este mundo desde que su madre murió...  ¡Por favor!  Vos sois una viajera... ¿A lo mejor habéis oído algo sobre alguna cura?}{}{}{}{} 
+{111}{No.  No he oído nada.}{}{5}{}{116}{} 
+{112}{No.  No he oído nada.  ¡Debemos matarla antes de que haga daño a alguien!}{}{5}{}{116}{} 
+{113}{No.  Yo no.}{}{-4}{}{116}{} 
+{114}{No.  Yo no.  ¡Ella deber morir! No daño a nadie más...}{}{-4}{}{116}{} 
+{115}{E:}{}{1}{}{0}{} 
+{116}{Por favor, señor, si por casualidad encontrarais una cura en vuestros viajes, pensad en nosotros.  Tengo entendido que en Tulla, la gran ciudad de los magos, hay curas asombrosas.  Quizás si buscáis allí... ¡Pero no le hagáis daño!  ¡Os juro que la encerraré con llave por las noches! ¡Os juro que lo haré! No le hará daño a nadie.}{Por favor, señora, si por casualidad encontrarais una cura en vuestros viajes, pensad en nosotros.  Tengo entendido que en Tulla, la gran ciudad de los magos, hay curas asombrosas.  Quizás si buscáis allí... ¡Pero no le hagáis daño!  ¡Os juro que la encerraré con llave por las noches! ¡Os juro que lo haré! No le hará daño a nadie.}{}{}{}{QU1138 1} 
+{117}{No le haré daño. Si alguna vez encuentro una cura, volveré con ella.}{}{5}{}{122}{QU1138 2} 
+{118}{¡Es demasiado peligroso! ¡Ella tiene que morir!}{}{5}{}{}{co, fl 124} 
+{119}{Vale. Yo no herir. Si yo encontrar... Yo traer de vuelta.}{}{-4}{}{122}{QU1138 2} 
+{120}{¡No! ¡Ella herirá a alguien! ¡Ella tener que morir!}{}{-4}{}{}{co, fl 124} 
+{121}{E:}{}{1}{}{0}{} 
+{122}{¡Oh gracias @pcname@!  ¡Muchísimas gracias!  Ahora tengo que despedirme de vos.  Debo ir a hablar con Cynthia. Esto será muy penoso para ella. Rezo por que volváis con nosotros dentro de poco. Adiós.}{¡Oh gracias @pcname@!  ¡Muchísimas gracias!  Ahora tengo que despedirme de vos.  Debo ir a hablar con Cynthia. Esto será muy penoso para ella. Rezo por que volváis con nosotros dentro de poco. Adiós.}{}{}{}{} 
+{123}{E:}{}{1}{}{0}{} 
+{124}{¡Por encima de mi cadáver!}{¡Por encima de mi cadáver!}{}{}{}{} 
+{125}{¡Un hombre-lobo!  ¡Santo cielo!  Eso explicaría por qué nadie veía nada durante el día.  ¡No podían! ¿Espero que destruyerais a la bestia?}{¡Un hombre-lobo!  ¡Santo cielo!  Eso explicaría por qué nadie veía nada durante el día.  ¡No podían! ¿Espero que destruyerais a la bestia?}{}{}{}{} 
+{126}{Lo hice.  Pero...}{}{5}{}{131}{qu1137 4} 
+{127}{Lo hice.  Ya no os molestará más.  Debo seguir mi camino...}{}{5}{}{145}{qu1137 4} 
+{128}{Sí, sí.  Pero...}{}{-4}{}{131}{qu1137 4} 
+{129}{Sí, sí.  Ya no hacer daño más conejitos.  Yo tener que marchar ahora...}{}{-4}{}{145}{qu1137 4} 
+{130}{E:}{}{1}{}{0}{} 
+{131}{¿Pero? ¿Pero qué?  [La comprensión aparece en su rostro]  ¡No! ¡Decidme que no era ella! ¿Quién era el hombre lobo?}{¿Pero? ¿Pero qué?  [La comprensión aparece en su rostro]  ¡No! ¡Decidme que no era ella! ¿Quién era el hombre lobo?}{}{}{}{} 
+{132}{Me temo que es tal y como suponíais. Cynthia era el hombre lobo...}{}{5}{}{137}{} 
+{133}{Cuando destruí a la bestia, se transformó en vuestra hija...}{}{5}{}{137}{} 
+{134}{Sí.  Ser hija tuya...}{}{-4}{}{137}{} 
+{135}{Yo matar hambre lobo, eso volverse en hija tuya...}{}{-4}{}{137}{} 
+{136}{E:}{}{1}{}{0}{} 
+{137}{[Completamente destrozado por el dolor]  ¡NOOOO!  ¡No puede ser! ¡ Mi niña no!  ¡Mi querida y dulce pequeña!  [Volviéndose de pronto hacia ti con lo ojos desencajados]  ¡Tú!  ¡Tú mataste a mi pequeña!}{[Completamente destrozado por el dolor]  ¡NOOOO!  ¡No puede ser! ¡ Mi niña no!  ¡Mi querida y dulce pequeña!  [Volviéndose de pronto hacia ti con lo ojos desencajados]  ¡Tú!  ¡Tú mataste a mi pequeña!}{}{}{}{} 
+{138}{¡Lo siento mucho!  Yo no sabía que fuera ella...}{}{5}{}{}{fl 144} 
+{139}{¡Ella era un hombre-lobo!  ¡Tenía que morir!}{}{5}{}{}{co, fl 143} 
+{140}{¡Yo sentir!  Yo no saber ser ella...}{}{-4}{}{}{fl 144} 
+{141}{¡Ella hambre lobo!  ¡Ella tener morir!}{}{-4}{}{}{co, fl 143} 
+{142}{E:}{}{1}{}{0}{} 
+{143}{[Claramente trastornado por el dolor]  ¡Tú mataste a mi pequeña!  ¡Tú mataste a mi pequeña!}{[Claramente trastornado por el dolor]  ¡Tú mataste a mi pequeña!  ¡Tú mataste a mi pequeña!}{}{}{}{} 
+{144}{[Llorando desconsoladamente]  Lo sé... Sé que no fue culpa vuestra...  ¿Cómo ha podido pasar esto?  Por favor... ¡Marchaos! ¡Sólo marchaos!  Necesito estar solo... }{[Llorando desconsoladamente]  Lo sé... Sé que no fue culpa vuestra...  ¿Cómo ha podido pasar esto?  Por favor... ¡Marchaos! ¡Sólo marchaos!  Necesito estar solo... }{}{}{}{} 
+{145}{¿Tan pronto?  ¡Esperad! Tomad. Por ayudarme, aquí tenéis 350 monedas. Sé que no es mucho, pero es lo menos que puedo hacer. ¡Habéis sido de tan gran ayuda!  ¡Cynthia estará tan contenta de que sus queridos conejos estén ahora a salvo! Os deseo un buen viaje. ¡Gracias, @pcname@!}{¿Tan pronto?  ¡Esperad! Tomad. Por ayudarme, aquí tenéis 350 monedas. Sé que no es mucho, pero es lo menos que puedo hacer. ¡Habéis sido de tan gran ayuda!  ¡Cynthia estará tan contenta de que sus queridos conejos estén ahora a salvo! Os deseo un buen viaje. ¡Gracias, @pcname@!}{}{}{}{$$350} 
+{146}{Uh...  sí... Seguro que lo estará.  Adiós.}{}{5}{}{0}{} 
+{147}{Uh... Gracias.  El hombre-lobo no os molestará.  Pero...}{}{5}{}{131}{lf4 1} 
+{148}{Uh... Sí, sí.  Ella estar contenta.  Uh...  A-diós.}{}{-4}{}{0}{} 
+{149}{Uh... Graszcias.  Eso no herir a conejitos más.  Pero...}{}{-4}{}{131}{lf4 1} 
+{150}{E:}{}{1}{}{0}{} 
+{151}{¡Fuera!  Sé que solamente hicisteis lo que yo os pedí... Pero nunca os perdonaré por la muerte de Cynthia. Salid de aquí @pcname@.}{¡Fuera!  Sé que solamente hicisteis lo que yo os pedí... Pero nunca os perdonaré por la muerte de Cynthia. Salid de aquí @pcname@.}{}{}{}{} 
+{152}{¡Tiene que haber una cura por alguna parte!  Seguid buscando, por favor, @pcname@.}{¡Tiene que haber una cura por alguna parte!  Seguid buscando, por favor, @pcname@.}{}{}{}{} 
+{153}{Seguiré buscando.}{}{5}{}{0}{} 
+{154}{Yo buscar más.}{}{-4}{}{0}{} 
+{155}{E:}{}{1}{}{0}{} 
+{156}{¿La encontrasteis? ¿Dónde?  ¿Dónde estaba?  ¡Dejadme verla! [Te coge la poción.]}{¿La encontrasteis? ¿Dónde?  ¿Dónde estaba?  ¡Dejadme verla! [Te coge la poción.]}{}{}{}{in3605, qu1138 4, fp} 
+{157}{Estaba en Tulla, como vos sospechabais.}{}{5}{}{160}{} 
+{158}{En Tulla... Como tú decir.}{}{-4}{}{160}{} 
+{159}{E:}{}{1}{}{0}{} 
+{160}{¡Los caminos de la magia nunca dejarán de asombrarme!  Tomad @pcname@.  He estado ahorrando, esperando que tuvierais algo para ayudar a mi Cynthia. Aquí tenéis mil monedas. Espero que sea suficiente como recompensa. [Parece estar lleno de alegría]  ¡Iré a dársela enseguida! ¡Adiós y de nuevo muchas gracias!}{¡Los caminos de la magia nunca dejarán de asombrarme!  Tomad @pcname@.  He estado ahorrando, esperando que tuvierais algo para ayudar a mi Cynthia. Aquí tenéis mil monedas. Espero que sea suficiente como recompensa. [Parece estar lleno de alegría]  ¡Iré a dársela enseguida! ¡Adiós y de nuevo muchas gracias!}{}{}{}{$$1000} 
+{161}{¡Eso es muy generoso!  ¡Gracias!}{}{5}{}{0}{} 
+{162}{Fue un viaje lleno de dificultades. Gracias por el dinero, será de gran ayuda.}{}{5}{}{0}{} 
+{163}{¡Hala!  ¡Graszcias!}{}{-4}{}{0}{} 
+{164}{Ser difícil de obtener.  Eszte dinero ayudar un poco.  Graszcias.}{}{-4}{}{0}{} 
+{165}{E:}{}{1}{}{0}{} 
+{166}{Muchísimas gracias por curar a mi hija @pcname@.  ¿Hay algo que pueda hacer por vos?}{Muchísimas gracias por curar a mi hija @pcname@.  ¿Hay algo que pueda hacer por vos?}{}{}{}{} 
+{167}{A:}{}{1}{re-80}{78}{re+5} 
+{168}{T:15, 13, 12}{}{1}{}{78}{} 
+{169}{E:}{}{1}{}{0}{} 
+

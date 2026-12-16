@@ -1,0 +1,41 @@
+// item type strings
+
+{0}{Flecha}
+{1}{Bala}
+{2}{Batería}
+{3}{Combustible}
+{4}{Torso}
+{5}{Escudo}
+{6}{Casco}
+{7}{Guanteletes}
+{8}{Botas}
+{9}{Anillo}
+{10}{Medallón}
+
+// item cannot messages start past 100
+
+{101}{El objeto es demasiado pesado.}
+{102}{No hay espacio para ese objeto.}
+{103}{El objeto no es adecuado para esa casilla.}
+{104}{No hay ninguna mano libre para utilizar ese objeto.}
+{105}{Un brazo herido impide empuñar ese objeto.}
+{106}{El objeto no puede utilizarse.}
+{107}{El objeto está roto.}
+{108}{La vestimenta o la armadura no son de la talla adecuada y no puede usarse.}
+{109}{No se puede empuñar el objeto.}
+{110}{La vestimenta o la armadura es del sexo opuesto y no puede usarse.}
+{111}{El objeto no puede tirarse.}
+{112}{El objeto está maldito y no se puede soltar.}
+{113}{El pergamino requiere una Inteligencia de 5 o más para ser utilizado.}
+{114}{No puedes recoger objetos mágicos.}
+{115}{No puedes recoger objetos tecnológicos.}
+{116}{No puedes usar objetos mágicos.}
+{117}{No puedes usar objetos tecnológicos.}
+{118}{No puedes empuñar objetos mágicos.}
+{119}{No puedes empuñar objetos tecnológicos.}
+
+
+// miscellaneous item messages start at 200
+
+{200}{¡Has empuñado un objeto maldito!}
+{201}{No notas ningún efecto.}

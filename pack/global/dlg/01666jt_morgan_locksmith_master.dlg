@@ -1,0 +1,73 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{¿JT Morgan?}{}{5}{qu1112 2, re 41}{11}{}
+{3}{Ésa no es forma de hablar a alguien que va a liberaros...}{}{5}{qu1112 2, re -40}{18}{}
+{4}{¿Quién sois vos?}{}{5}{qu1112 0}{51}{}
+{5}{¿El Sr. Morgan?}{}{5}{qu1112 4}{69}{}
+{6}{¿Jota Té Murga?}{}{-4}{qu1112 2, re 41}{11}{}
+{7}{¡Eso no ser lindo!  ¡Yo sacar tú fuera!}{}{-4}{qu1112 2, re -40}{18}{}
+{8}{¿Quién ser tú?}{}{-4}{qu1112 0}{51}{}
+{9}{¿Jota Té?}{}{-4}{qu1112 4}{69}{}
+{10}{E:}{}{1}{}{0}{}
+{11}{Soy yo. ¿Puedo ayudaros en algo?}{Soy yo. ¿Puedo ayudaros en algo?}{}{}{}{}
+{12}{Me envía vuestra madre. Tengo vuestras herramientas.}{}{5}{}{22}{}
+{13}{¿No os informó vuestra madre acerca de mi llegada?}{}{5}{}{22}{}
+{14}{Creo que soy yo quien puede ayudaros...}{}{5}{}{45}{}
+{15}{Tu mamá dar herramientas para tú...}{}{-4}{}{22}{}
+{16}{Yo creer poder ayudar tú...}{}{-4}{}{45}{}
+{17}{E:}{}{1}{}{0}{}
+{18}{¡Oh!  Debéis ser la persona de la que me habló mi madre. Por favor, aceptad mis disculpas. En el futuro trataré de no ser tan brusco cuando conozca a alguien. Estoy impresionado. Tenéis una gran habilidad, si habéis llegado hasta aquí...}{¡Oh!  Debéis ser la persona de la que me habló mi madre. Por favor, aceptad mis disculpas. En el futuro trataré de no ser tan brusco cuando conozca a alguien. Estoy impresionado. Tenéis una gran habilidad, si habéis llegado hasta aquí...}{}{}{}{}
+{19}{¿Os informó vuestra madre de nuestro acuerdo?}{}{5}{}{27}{}
+{20}{¿Ella decir a tú qué querer yo?}{}{-4}{}{27}{}
+{21}{E:}{}{1}{}{0}{}
+{22}{¡Oh! Sí. Ella me avisó de vuestra llegada. Estoy impresionando con vuestra habilidad, por haber llegado hasta aquí...}{¡Oh! Sí. Ella me avisó de vuestra llegada. Estoy impresionando con vuestra habilidad, por haber llegado hasta aquí...}{}{}{}{}
+{23}{¿Os informó vuestra madre de nuestro acuerdo?}{}{5}{}{27}{}
+{24}{¿Ella decir a tú qué querer yo?}{}{-4}{}{27}{}
+{25}{E:}{}{1}{}{0}{}
+{26}{¡Socorro!  ¡Socorro!  ¡¡¡GUARDIAS!!!}{¡Socorro!  ¡Socorro!  ¡¡¡GUARDIAS!!!}{}{}{}{}
+{27}{Sí. A cambio de mi juego de herramientas de cerrajero, yo os entrenaré hasta que alcancéis la Maestría en este arte. Es lo menos que puedo hacer.}{Sí. A cambio de mi juego de herramientas de cerrajero, yo os entrenaré hasta que alcancéis la Maestría en este arte. Es lo menos que puedo hacer.}{}{}{}{}
+{28}{Muy bien. Aquí están vuestras herramientas.}{}{5}{}{31}{in 5659}
+{29}{Sí-í. Aquí estar tus herramientas...}{}{-4}{}{31}{in 5659}
+{30}{E:}{}{1}{}{0}{}
+{31}{Gracias. [Se para un momento a revisarlas] Sí. Están todas aquí. Muy bien. Y ahora, en cuanto a vuestro entrenamiento...}{Gracias. [Se para un momento a revisarlas] Sí. Están todas aquí. Muy bien. Y ahora, en cuanto a vuestro entrenamiento...}{}{}{}{qu1112 4, gf2277 1}
+{32}{¿Sí?}{}{5}{}{35}{}
+{33}{¿Sí?}{}{-4}{}{35}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Al conseguir traerme estas herramientas, habéis demostrado tener ya la Maestría en Abrir Cerraduras. Vuestra habilidad es impresionante. Me atrevería a decir que rivaliza con la mía. Permitidme que os conceda formalmente el grado de Maestría en Abrir Cerraduras. Os lo habéis ganado.}{Al conseguir traerme estas herramientas, habéis demostrado tener ya la Maestría en Abrir Cerraduras. Vuestra habilidad es impresionante. Me atrevería a decir que rivaliza con la mía. Permitidme que os conceda formalmente el grado de Maestría en Abrir Cerraduras. Os lo habéis ganado.}{}{}{}{tr14 3, rq2173, rp1021}
+{36}{Gracias. ¿Nos vamos ya este miserable lugar?}{}{5}{}{39}{}
+{37}{Gra-cias. ¿Tú listo para ir?}{}{-4}{}{39}{}
+{38}{E:}{}{1}{}{0}{}
+{39}{Debéis retroceder sobre vuestros pasos y marcharos solo. Yo esperaré un rato, para permitir que salgáis sano y salvo. Una vez me asegure que os habéis ido, me escaparé. No tiene sentido que nos capturen a los dos, si la alarma sonase. Tened cuidado. ¡Ahora marchaos!}{Debéis retroceder sobre vuestros pasos y marcharos sola. Yo esperaré un rato, para permitir que salgáis sana y salva. Una vez me asegure que os habéis ido, me escaparé. No tiene sentido que nos capturen a los dos, si la alarma sonase. Tened cuidado. ¡Ahora marchaos!}{}{}{}{}
+{40}{Me voy. Ha sido un placer conoceros, señor. Adiós.}{}{5}{}{0}{}
+{41}{Creo que no debería haber dos Maestros... Sólo yo. Lo siento mucho...}{}{5}{}{}{co, fl 26}
+{42}{Yo ir. Gra-cias. A-diós.}{}{-4}{}{0}{}
+{43}{No deber haber dos Maestros yo pensar. A-diós...}{}{-4}{}{}{co, fl 26}
+{44}{E:}{}{1}{}{0}{}
+{45}{¿Qué queréis decir?  ¡¿¡Quién sois vos!?!}{¿Qué queréis decir?  ¡¿¡Quién sois vos!?!}{}{}{}{}
+{46}{¿No os informó vuestra madre sobre mi llegada?}{}{5}{}{22}{}
+{47}{Me envía vuestra madre. Tengo vuestras herramientas.}{}{5}{}{22}{}
+{48}{¿Tu mamá no decir a tú que yo venir aquí?}{}{-4}{}{22}{}
+{49}{Tu mamá dar herramientas para tú...}{}{-4}{}{22}{}
+{50}{E:}{}{1}{}{0}{}
+{51}{Pues yo soy JT Morgan, Maestro cerrajero.}{Pues yo soy JT Morgan, Maestro cerrajero.}{}{}{}{}
+{52}{Un Maestro, ¿eh?  ¿Cómo habéis acabado aquí?}{}{5}{}{59}{}
+{53}{Maestro, ¿eh?  Bueno, he venido a liberaros.  Venid conmigo...}{}{5}{}{63}{}
+{54}{Y yo soy tu peor pesadilla...}{}{5}{}{}{co, fl 26}
+{55}{Maestro, ¿eh?  ¿Por qué tú aquí?}{}{-4}{}{59}{}
+{56}{Maestro, ¿eh?  Yo sacar tú de aquí.  Tú venir con yo...}{}{-4}{}{63}{}
+{57}{Yo ser tu muerte...}{}{-4}{}{}{co, fl 26}
+{58}{E:}{}{1}{}{0}{}
+{59}{Fui capturado mientras robaba en el palacio real. ¡El maldito sistema tecnológico nuevo me detectó enseguida! Estoy aquí desde entonces.}{Fui capturado mientras robaba en el palacio real. ¡El maldito sistema tecnológico nuevo me detectó enseguida! Estoy aquí desde entonces.}{}{}{}{}
+{60}{Qué lástima. ¿Por qué no venís conmigo?}{}{5}{}{63}{}
+{61}{Eso no bueno. ¿Tú venir con yo?}{}{-4}{}{63}{}
+{62}{E:}{}{1}{}{0}{}
+{63}{No puedo. Las defensas que han instalado aquí para retenerme son impenetrables. He intentado todo lo que sé. Nada funciona.}{No puedo. Las defensas que han instalado aquí para retenerme son impenetrables. He intentado todo lo que sé. Nada funciona.}{}{}{}{}
+{64}{No os preocupéis. Os sacaré de aquí...}{}{5}{}{0}{}
+{65}{Hmmm.  Entonces supongo que tendré que matarte a través de estos barrotes...}{}{5}{}{}{co, fl 26}
+{66}{Estar bien. Yo sacar tú fuera...}{}{-4}{}{0}{}
+{67}{Que pena. Yo entonces matar tú entre barrotes...}{}{-4}{}{}{co, fl 26}
+{68}{E:}{}{1}{}{0}{}
+{69}{¿Sí}{¿Sí?}{}{}{}{}
+{70}{Gracias de nuevo por el entrenamiento. Que os vaya bien en la huida.}{}{5}{}{0}{}
+{71}{Gra-cias. Yo esperar tú escapar bien. A-diós.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+

@@ -1,0 +1,155 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{re41, lf1 0}{12}{lf1 1 }
+{3}{Por favor, os pido con humildad un momento de vuestro tiempo, señor.}{}{5}{re-40, ch-14}{140}{re41 }
+{4}{¿Como decís? Creo que no os he entendido bien.}{}{5}{re-40, ch15}{150}{re50 }
+{5}{¡No me gusta vuestro tono de voz, estúpido!}{}{5}{re-40}{160}{re-10 }
+{6}{He traído una cámara con imágenes de vuestras máquinas en vuelo.}{}{5}{in5607, qa1141 1, qb1141 2}{200}{qu1141 4, in5607 }
+{7}{Dijísteis que fabricaríais un arma mecánica para mí.}{}{5}{in5678, in2026, qu1141 4, lf15 0}{-2}{lf15 1 }
+{8}{Si os trajera pruebas, ¿querríais entrenarme para alcanzar la Maestría en Reparar?}{}{5}{lf2 1, qu1141 0, tr12 2, sk12 18}{52}{ }
+{9}{¿Qué tipo de pruebas necesitaríais para demostrar que vuestros aviones vuelan?}{}{5}{lf2 1, qu1141 0, tr12 -1}{81}{ }
+{10}{K:}{}{5}{lf1 1, re41, qa1141 2}{22}{ }
+{11}{E:}{}{5}{}{0}{ }
+{12}{Soy Hieronymous Maxim, inventor del arma mecánica y del aeroplano desaparecido recientemente, una máquina voladora más pesada que el aire. [Por un momento parece distraído, y luego extiende su mano hacia ti.] Oh, tendréis que perdonar mi distracción, sólo estaba deleitándome en las ruinas de mi vida.}{Soy Hieronymous Maxim, inventor del arma mecánica y del aeroplano desaparecido recientemente, una máquina voladora más pesada que el aire. [Por un momento parece distraído, y luego extiende su mano hacia ti.] Oh, tendréis que perdonar mi distracción, sólo estaba deleitándome en las ruinas de mi vida.}{}{}{}{ }
+{13}{¿Vos sois Maxim? Desearía alcanzar la Maestría en mi habilidad de Reparar.}{}{5}{tr12 2, sk12 18}{32}{lf3 1 }
+{14}{¿Qué le ocurrió a vuestra fábrica?}{}{5}{ra-8}{42}{ }
+{15}{¿Qué le ocurrió a vuestra fábrica?}{}{5}{ra 8}{62}{ }
+{16}{¿Vos sois Maxim? Desearía alcanzar la Maestría en mi habilidad de Reparar.}{}{5}{tr12 2, sk12 -17}{350}{ }
+{22}{¿Qué preguntas tenéis para mí?}{¿Qué preguntas tenéis para mí?}{}{}{}{ }
+{23}{¿Podéis reparar unos objetos para mí?}{}{5}{}{0}{ri }
+{27}{¿Os interesa saber que he visto volar vuestras máquinas?}{}{5}{lf4 0, qb1141 3}{220}{lf4 1 }
+{28}{¿Por qué robaron los ogros vuestras máquinas voladoras?}{}{5}{ra8, qb1141 3}{250}{ }
+{29}{¿Por qué robaron los ogros vuestras máquinas voladoras?}{}{5}{ra-8, qb1141 3}{270}{ }
+{30}{¿Me entrenaríais para alcanzar la Maestría en Reparar?}{}{5}{tr12 -2, sk12 18, qu1141 4}{330}{ }
+{31}{E:}{}{5}{}{0}{ }
+{32}{Me encantaría ayudaros, pero debo abandonar la ciudad en breve, antes de que me metan en la cárcel.}{Me encantaría ayudaros, pero debo abandonar la ciudad en breve, antes de que me metan en la cárcel.}{}{}{}{ }
+{33}{¿Qué ha ocurrido?}{}{5}{ra-8}{42}{ }
+{34}{¿Qué ha ocurrido?}{}{5}{ra8}{62}{ }
+{42}{Esos ogros imbéciles robaron mis prototipos de máquina voladora e incendiaron mi fábrica. Y para ponerle la guinda al pastel, también me dejaron inconsciente de una paliza. Ahora los consejeros del Rey dicen que soy un fraude, que es imposible volar con más peso que el aire. Dicen que yo organicé todo el montaje para ocultar mi fracaso. Sin pruebas, mis días aquí han acabado.}{Esos ogros imbéciles robaron mis prototipos de máquina voladora e incendiaron mi fábrica. Y para ponerle la guinda al pastel, también me dejaron inconsciente de una paliza. Ahora los consejeros del Rey dicen que soy un fraude, que es imposible volar con más peso que el aire. Dicen que yo organicé todo el montaje para ocultar mi fracaso. Sin pruebas, mis días aquí han acabado.}{}{}{}{lf2 1 }
+{43}{¿Si os trajera las pruebas, me entrenaríais?}{}{5}{lf3 1, sk12 18}{52}{qu1141 1 }
+{44}{¿Qué tipo de pruebas necesitáis?}{}{5}{lf3 0}{81}{qu1141 1 }
+{45}{¿Por que no construís otra, simplemente?}{}{5}{}{210}{ }
+{46}{Yo he visto volar vuestras máquinas.}{}{5}{lf4 0}{220}{lf4 1 }
+{47}{¿Por qué robaron vuestras máquinas voladoras?}{}{5}{ra8}{250}{ }
+{48}{Si os trajera pruebas, ¿me entrenaríais para alcanzar la Maestría en Reparar?}{}{5}{lf3 0, tr12 2, sk12 18}{52}{qu1141 1 }
+{49}{¿Por qué robaron vuestras máquinas voladoras?}{}{5}{ra-8}{270}{ }
+{51}{E:}{}{5}{}{0}{ }
+{52}{Sin duda alguna. Preferiría con mucho hacer quedar como tontos a esos consejeros idiotas que escapar. Pero, ¿cómo podríais probar que volaban?}{Sin duda alguna. Preferiría con mucho hacer quedar como tontos a esos consejeros idiotas que escapar. Pero, ¿cómo podríais probar que volaban?}{}{}{}{qu1141 2 }
+{53}{¿Qué tal si os trajese una cámara con fotografías suyas en vuelo?}{}{15}{ni5607}{72}{ }
+{54}{No lo sé, pero encontraré algún tipo de prueba.}{}{-14}{ni5607}{101}{ }
+{55}{Ya lo he hecho. Aquí tenéis una cámara con fotografías suyas en vuelo.}{}{5}{in5607}{131}{in5607 }
+{62}{Algunos de vuestros hermanos ogros de pura sangre robaron mis prototipos de máquinas voladoras e incendiaron mi fábrica. Y para ponerle la guinda al pastel, también me dejaron inconsciente de una paliza. Ahora los consejeros del Rey dicen que soy un fraude, que es imposible volar con más peso que el aire. Dicen que yo organicé todo el montaje para ocultar mi fracaso. Sin pruebas, mis días aquí han acabado.}{Algunos de vuestros hermanos ogros de pura sangre robaron mis prototipos de máquinas voladoras e incendiaron mi fábrica. Y para ponerle la guinda al pastel, también me dejaron inconsciente de una paliza. Ahora los consejeros del Rey dicen que soy un fraude, que es imposible volar con más peso que el aire. Dicen que yo organicé todo el montaje para ocultar mi fracaso. Sin pruebas, mis días aquí han acabado.}{}{}{}{lf2 1 }
+{63}{¿Si os trajera pruebas, me entrenaríais?}{}{5}{lf3 1}{52}{qu1141 1 }
+{64}{¿Qué tipo de pruebas necesitáis?}{}{5}{lf3 0}{81}{qu1141 1 }
+{65}{Yo las he visto volar.}{}{5}{lf4 0}{220}{lf4 1 }
+{66}{¿Por qué robaron vuestras máquinas voladoras?}{}{5}{}{250}{ }
+{67}{¿Por que no construís otra, simplemente?}{}{5}{}{210}{ }
+{71}{E:}{}{5}{}{0}{ }
+{72}{[Sonríe.] Eso sería suficiente. Desde luego que os entrenaría, si me trajeseis pruebas fotográficas.}{[Sonríe.] Eso sería suficiente. Desde luego que os entrenaría, si me trajeseis pruebas fotográficas.}{}{}{}{ }
+{73}{Volveré con las pruebas, entonces.}{}{5}{}{0}{ }
+{81}{Cualquier cosa que pruebe que eran capaces de volar.}{Cualquier cosa que pruebe que eran capaces de volar.}{}{}{}{ }
+{82}{Supongamos que encuentro pruebas para vos. ¿Qué me daríais por eso?}{}{5}{}{320}{qu1141 1 }
+{90}{E:}{}{5}{}{0}{ }
+{91}{Bueno, se vendería por una suma nada despreciable en el mercado, si no la queréis para vuestro uso personal.}{Bueno, se vendería por una suma nada despreciable en el mercado, si no la queréis para vuestro uso personal.}{}{}{}{ }
+{92}{Vale, entonces. ¿Por dónde empiezo a buscar?}{}{-14}{ni5607}{116}{qu1141 2 }
+{93}{¿Sería suficiente un registro fotográfico suyo en vuelo?}{}{15}{ni5607}{111}{qu1141 2 }
+{99}{Aquí tenéis una cámara con fotografías suyas en vuelo. ¿Os sirve?}{}{5}{in5607}{121}{in5607 }
+{100}{Creo que no. Buenos días.}{}{5}{}{0}{ }
+{101}{Espero que tengáis éxito, por el bien de ambos.}{Espero que tengáis éxito, por el bien de ambos.}{}{}{}{ }
+{102}{Volveré con las pruebas.}{}{5}{}{0}{ }
+{111}{[Sonríe.] Eso es suficiente.}{[Sonríe.] Eso es suficiente.}{}{}{}{ }
+{112}{Volveré con las pruebas.}{}{5}{}{0}{ }
+{116}{No tengo ni la menor idea de por donde podéis empezar.}{No tengo ni la menor idea de por donde podéis empezar.}{}{}{}{ }
+{117}{Mejor me pongo a buscar ya, entonces.}{}{5}{}{0}{ }
+{121}{¡Sí! ¡Mi rehabilitación! Os lo agradezco. No sólo podré continuar con mi trabajo, ¡sino que además haré que esos consejeros queden en ridículo! [Escarba en varias partes del suelo.] Y aquí tenéis el arácnido medicinal que os prometí. Oh, y también podéis quedaros con sus planos por si los necesitarais.}{¡Sí! ¡Mi rehabilitación! Os lo agradezco. No sólo podré continuar con mi trabajo, ¡sino que además haré que esos consejeros queden en ridículo! [Escarba en varias partes del suelo.] Y aquí tenéis el arácnido medicinal que os prometí. Oh, y también podéis quedaros con sus planos por si los necesitarais.}{}{}{}{qu1141 4, in-5679, re+10, in-5253 }
+{122}{Gracias.}{}{5}{}{126}{qu1141 4 }
+{123}{¿Podríais entrenarme para alcanzar la Maestría en Reparar, también?}{}{5}{tr12 2, sk12 18}{310}{qu1141 4 }
+{124}{¿Podríais entrenarme para alcanzar la Maestría en Reparar, también?}{}{5}{tr12 2, sk12 -17}{360}{ }
+{125}{}{}{}{}{}{ }
+{126}{Oh, y ya que habéis sido tan amable de ayudarme, si alguna vez necesitáis construir un arma mecánica, simplemente traedme las partes y yo lo haré. ¿Había mencionado que también inventé el arma mecánica?}{Oh, y ya que habéis sido tan amable de ayudarme, si alguna vez necesitáis construir un arma mecánica, simplemente traedme las partes y yo lo haré. ¿Había mencionado que también inventé el arma mecánica?}{}{}{}{ }
+{130}{¿Qué partes necesitaría?}{}{5}{}{300}{ }
+{131}{¡Sí! ¡Mi rehabilitación! Os lo agradezco. No sólo podré continuar con mi trabajo, ¡sino que además haré que esos consejeros queden en ridículo! ¡Y ahora, estaré encantado de instruiros para dominar las maravillas de la reparación!}{¡Sí! ¡Mi rehabilitación! Os lo agradezco. No sólo podré continuar con mi trabajo, ¡sino que además haré que esos consejeros queden en ridículo! ¡Y ahora, estaré encantado de instruiros para dominar las maravillas de la reparación!}{}{}{}{tr12 3, re+10, rq2171, rp1019 }
+{132}{Gracias.}{}{5}{}{126}{qu1141 4 }
+{140}{Oh, por favor, nada de servilismos. Me disculpo por mi descortesía, en realidad estoy pasando un mal momento. Bien, ¿en qué puedo ayudaros?}{Oh, por favor, nada de servilismos. Me disculpo por mi descortesía, en realidad estoy pasando un mal momento. Bien, ¿en qué puedo ayudaros?}{}{}{}{ }
+{141}{W:}{}{5}{lf1 0}{12}{lf1 1 }
+{142}{K:}{}{5}{lf1 1}{22}{ }
+{143}{¡Me resarciré con tu pellejo, idiota!}{}{5}{}{0}{fl 315 ,co}
+{149}{E:}{}{5}{}{0}{ }
+{150}{Oh, lo lamento muchísimo. Os confundí con una de esas sanguijuelas que vienen por aquí de tanto en tanto. ¿Qué podría hacer para demostraros como lamento no haberos tratado con el debido respeto?}{Oh, lo lamento muchísimo. Os confundí con una de esas sanguijuelas que vienen por aquí de tanto en tanto. ¿Qué podría hacer para demostraros como lamento no haberos tratado con el debido respeto?}{}{}{}{ }
+{151}{No pasa nada, de verdad. ¿Podría saber vuestro nombre?}{}{5}{lf1 0}{12}{lf1 1 }
+{152}{K:}{}{5}{lf1 1}{22}{ }
+{153}{¡Ya puedes suplicar por tu vida, perro pulgoso!}{}{5}{}{0}{fl 315 ,co}
+{159}{E:}{}{5}{}{0}{ }
+{160}{¡Ni a mí el tuyo, perro! ¡Márchate de mi vista antes de que te eche la bronca!}{¡¡Ni a mí el tuyo, perro! ¡Márchate de mi vista antes de que te eche la bronca!}{}{}{}{ }
+{161}{Por favor, perdonad mi arrebato. Tengo un transtorno mental.}{}{5}{}{170}{re+5 }
+{162}{¡Puedes intentarlo cuando quieras, y morir cuando quieras también!}{}{5}{}{0}{fl 315 ,co}
+{169}{E:}{}{5}{}{0}{ }
+{170}{¿Transtorno mental? Debería haberlo supuesto. Tenéis el mismo aspecto que los asquerosos y sucios despojos que se ven en el manicomio.}{¿Transtorno mental? Debería haberlo supuesto. Tenéis el mismo aspecto que los asquerosos y sucios despojos que se ven en el manicomio.}{}{}{}{ }
+{171}{Sí, señor, solo soy una bestia mestiza callejera con inestabilidad mental.}{}{5}{}{180}{re+5 }
+{172}{¡Tú sí que pronto vas a tener la pinta de los que se ven en el depósito de cadáveres!}{}{5}{}{0}{fl 315 ,co}
+{179}{E:}{}{5}{}{0}{ }
+{180}{Supongo que no hay que echarle en cara a uno su enfermedad. Eres como los dioses te han hecho, ¿eh?}{Supongo que no hay que echarle en cara a uno su enfermedad. Eres como los dioses te han hecho, ¿eh?}{}{}{}{ }
+{181}{W:}{}{5}{lf1 0}{12}{lf1 1 }
+{182}{K:}{}{5}{lf1 1}{22}{ }
+{183}{¡Alguien con demencia maníaca y homicida que te va a arrancar el corazón!}{}{5}{}{0}{fl 315 ,co}
+{189}{E:}{}{5}{}{0}{ }
+{190}{[Sus manos vuelan con una velocidad, agilidad y gracia increíbles sobre las partes mecánicas que le has entregado.] Aquí tenéis, señor.}{[Sus manos vuelan con una velocidad, agilidad y gracia increíbles sobre las partes mecánicas que le has entregado.] Aquí tenéis, señora.}{}{}{}{ }
+{191}{A:}{}{5}{}{0}{ }
+{200}{¡Sí! ¡Mi rehabilitación! Os lo agradezco. No sólo podré continuar con mi trabajo, ¡sino que además haré que esos consejeros queden en ridículo! Estoy en deuda con vos por vuestra ayuda.}{¡Sí! ¡Mi rehabilitación! Os lo agradezco. No sólo podré continuar con mi trabajo, ¡sino que además haré que esos consejeros queden en ridículo! Estoy en deuda con vos por vuestra ayuda.}{}{}{}{ }
+{201}{¿Me entrenaríais para alcanzar la Maestría en Reparar?}{}{5}{tr12 2, sk12 18}{330}{ }
+{202}{Creo que me debéis un arácnido médico.}{}{5}{tr12 -1}{340}{ }
+{203}{¿Me entrenaríais para alcanzar la Maestría en Reparar?}{}{5}{tr12 2, sk12 -17}{360}{ }
+{210}{Yo no tengo dinero. Todo esto fue financiado por el Rey. Por eso sus consejeros quieren mi cabeza, y no puedo conseguir más fondos sin pruebas. Todo un círculo vicioso, ya lo creo.}{Yo no tengo dinero. Todo esto fue financiado por el Rey. Por eso sus consejeros quieren mi cabeza, y no puedo conseguir más fondos sin pruebas. Todo un círculo vicioso, ya lo creo.}{}{}{}{ }
+{211}{¿Si os consiguiera pruebas, me entrenaríais?}{}{5}{lf3 1, qu1141 0}{52}{qu1141 1 }
+{212}{¿Qué tipo de pruebas necesitaríais?}{}{5}{lf3 0, qu1141 0}{81}{qu1141 1 }
+{219}{E:}{}{5}{}{0}{ }
+{220}{¿Los habéis visto volar? ¿Dónde? ¿Dónde están mis aeroplanos?}{¿Los habéis visto volar? ¿Dónde? ¿Dónde están mis aeroplanos?}{}{}{}{ }
+{221}{Los ogros los estrellaron tras echar abajo el Céfiro a tiros.}{}{5}{ra-8}{230}{ }
+{222}{Los ogros los estrellaron tras echar abajo el Céfiro a tiros.}{}{5}{ra8}{290}{ }
+{230}{¡Esas bestias estúpidas, ignorantes y endogámicas! ¡Destrozaron mis obras maestras! ¡¿Y para qué, para matar a gente inocente?! ¡Serán cabrones!}{¡Esas bestias estúpidas, ignorantes y endogámicas! ¡Destrozaron mis obras maestras! ¡¿Y para qué, para matar a gente inocente?! ¡Serán cabrones!}{}{}{}{ }
+{231}{Yo puedo decir que he visto volar vuestras máquinas. ¿Ayudaría eso?}{}{5}{}{240}{ }
+{240}{Lamento decir que desgraciadamente vuestra palabra no sería suficiente. Necesito una evidencia tangible que no pueda ser refutada.}{Lamento decir que desgraciadamente vuestra palabra no sería suficiente. Necesito una evidencia tangible que no pueda ser refutada.}{}{}{}{ }
+{241}{Si os trajera pruebas, ¿me entrenaríais para alcanzar la Maestría en Reparar?}{}{5}{lf3 0, tr12 2, qu1141 0, sk12 18}{52}{qu1141 1 }
+{242}{¿Si os trajera pruebas, me entrenaríais?}{}{5}{lf3 1, qu1141 0}{52}{qu1141 1 }
+{243}{¿Por qué robaron vuestras máquinas voladoras?}{}{5}{ra8}{250}{ }
+{244}{¿Por qué no construís otra, simplemente?}{}{5}{}{210}{ }
+{245}{¿Qué tipo de prueba necesitaríais?}{}{5}{lf3 0, tr12 -1, qu1141 0}{81}{qu1141 1 }
+{246}{¿Por qué robaron vuestras máquinas voladoras?}{}{5}{ra-8}{270}{ }
+{249}{Debo irme.}{}{5}{}{0}{ }
+{250}{No lo sé, pero dudo que les resultara fácil. La verdad es que es bastante fácil emprender el vuelo con esas máquinas, pero aterrizar es otra cosa muy distinta.}{No lo sé, pero dudo que les resultara fácil. La verdad es que es bastante fácil emprender el vuelo con esas máquinas, pero aterrizar es otra cosa muy distinta.}{}{}{}{ }
+{251}{Yo les vi volando en vuestras máquinas.}{}{5}{lf4 0}{220}{lf4 1 }
+{260}{Si os trajera pruebas de que volaban, ¿me entrenaríais?}{}{5}{lf3 1, qu1141 0}{52}{qu1141 1 }
+{261}{Si os trajera pruebas, ¿me entrenaríais para alcanzar la Maestría en Reparar?}{}{5}{lf3 0, tr12 2, qu1141 0, sk12 18}{52}{qu1141 1 }
+{262}{¿Qué tipo de prueba os ayudaría?}{}{5}{lf3 0, tr12 -1, qu1141 0}{81}{qu1141 1 }
+{269}{E:}{}{5}{}{0}{ }
+{270}{No lo sé, pero dudo que les resultara fácil. La verdad es que es bastante fácil emprender el vuelo con esas máquinas, pero aterrizar es otra cosa muy distinta, especialmente para seres con cerebros tan inferiores.}{No lo sé, pero dudo que les resultara fácil. La verdad es que es bastante fácil emprender el vuelo con esas máquinas, pero aterrizar es otra cosa muy distinta, especialmente para seres con cerebros tan inferiores..}{}{}{}{ }
+{271}{Yo les vi volando en vuestras máquinas.}{}{5}{lf4 0}{220}{lf4 1 }
+{280}{Si os trajera pruebas de que volaban, ¿me entrenaríais?}{}{5}{lf3 1, qu1141 0}{52}{qu1141 1 }
+{281}{Si os trajera pruebas, ¿me entrenaríais para alcanzar la Maestría en Reparar?}{}{5}{lf3 0, tr12 2, qu1141 0, sk12 18}{52}{qu1141 1 }
+{282}{¿Qué tipo de prueba os ayudaría?}{}{5}{lf3 0, tr12 -1, qu1141 0}{81}{qu1141 1 }
+{289}{E:}{}{5}{}{0}{ }
+{290}{¡Esos cabrones! ¿Como pudieron usar mis obras maestras para semejante destrucción sin sentido?}{¡Esos cabrones! ¿Como pudieron usar mis obras maestras para semejante destrucción sin sentido?}{}{}{}{ }
+{291}{Puedo decir que he visto volar vuestras máquinas. ¿Ayudaría eso?}{}{5}{}{240}{ }
+{300}{Tendríais que traerme un mecanismo de recarga y un rifle Clarington.}{Tendríais que traerme un mecanismo de recarga y un rifle Clarington.}{}{}{}{ru2175 }
+{301}{Resulta que llevo esas partes conmigo.}{}{5}{in5678, in2026}{-2}{ }
+{302}{Lo recordaré. Buenos días.}{}{5}{}{0}{ }
+{310}{¡Por supuesto! ¡Lo que sea para el tipo que evitó que me expulsaran de la ciudad! [Procede a entrenarte en la Maestría en Reparar.]}{¡Por supuesto! ¡Lo que sea para el tipo que evitó que me expulsaran de la ciudad! [Procede a entrenarte en la Maestría en Reparar.]}{}{}{}{tr12 3, rp1019 }
+{311}{Gracias.}{}{5}{}{126}{ }
+{315}{¡Entonces luchemos a muerte, perro miserable!}{¡Entonces luchemos a muerte, perra miserable!}{}{}{}{ }
+{320}{Podría daros un arácnido medicinal experimental que he estado desarrollando. Es muy útil llevarlo encima en las peleas, ¡os curará automáticamente!}{Podría daros un arácnido medicinal experimental que he estado desarrollando. Es muy útil llevarlo encima en las peleas, ¡os curará automáticamente!}{}{}{}{ }
+{321}{¿Sería suficiente un registro fotográfico con ellos volando?}{}{15}{ni5607}{111}{qu1141 2 }
+{322}{¿Alguna idea de por donde empezar a buscar?}{}{-14}{ni5607}{116}{qu1141 2 }
+{323}{Aquí tenéis una cámara con fotografías suyas volando. ¿Servirá?}{}{5}{in5607}{121}{in5607 }
+{329}{Creo que no le sacaría partido a un instrumento de ese tipo.}{}{5}{}{91}{ }
+{330}{Sería un placer para mí enseñaros a dominar las maravillas de la reparación. [Procede a entrenarte hasta alcanzar la Maestría en Reparar.]}{Sería un placer para mí enseñaros a dominar las maravillas de la reparación. [Procede a entrenarte hasta alcanzar la Maestría en Reparar.]}{}{}{}{tr12 3, re+10, rq2171, rp1019 }
+{331}{Gracias.}{}{5}{lf15 0}{126}{qu1141 4 }
+{332}{Gracias.}{}{5}{lf15 1}{0}{qu1141 4 }
+{340}{[Escarba varias partes en el suelo.] Estaba por aquí... ¡Ah, sí! ¡Aquí está, el primer arácnido medicinal del mundo! [Te lo entrega.] Oh, y podéis coger también sus planos por si acaso los necesitarais.}{[Escarba varias partes en el suelo.] Estaba por aquí... ¡Ah, sí! ¡Aquí está, el primer arácnido medicinal del mundo! [Te lo entrega.] Oh, y podéis coger también sus planos por si acaso los necesitarais.}{}{}{}{qu1141 4, in-5679, re+10, in-5253 }
+{342}{¿Podríais entrenarme también hasta alcanzar la Maestría en Reparar?}{}{5}{tr12 2, sk12 18}{330}{qu1141 4 }
+{343}{¿Podríais entrenarme también hasta alcanzar la Maestría en Reparar?}{}{5}{tr12 2, sk12 -17}{360}{ }
+{349}{Gracias.}{}{5}{}{0}{ }
+{350}{Os falta bastante habilidad para que se os pueda entrenar para alcanzar la Maestría. Además, me temo que tendré que abandonar en breve la ciudad, antes de que me manden a la cárcel.}{Os falta bastante habilidad para que se os pueda entrenar para alcanzar la Maestría. Además, me temo que tendré que abandonar en breve la ciudad, antes de que me manden a la cárcel.}{}{}{}{ }
+{351}{¿Por qué? ¿Qué ha ocurrido?}{}{5}{ra-8}{42}{ }
+{352}{¿Por qué? ¿Qué ha ocurrido?}{}{5}{ra 8}{62}{ }
+{360}{Por supuesto. Volved cuando vuestra habilidad esté al nivel adecuado.}{Por supuesto. Volved cuando vuestra habilidad esté al nivel adecuado.}{}{}{}{ }
+{361}{E:}{}{1}{}{0}{ }
+

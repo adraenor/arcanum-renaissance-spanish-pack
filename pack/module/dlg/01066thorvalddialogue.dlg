@@ -1,0 +1,476 @@
+{1}{G:}{G:}{}{}{}{gf2727 1}
+{2}{Hola, desearía hablar con Thorvald.}{}{5}{gf1036 1,me 0,gf1037 1}{29}{}
+{3}{Hola, desearía hablar con Thorvald.}{}{5}{gf1036 1,me 0,gf1037 0,gf1059 1}{36}{}
+{4}{Hola, desearía hablar con Thorvald.}{}{5}{gf1036 1,me 0,gf1038 1,gf1059 0}{297}{}
+{5}{Debo hablar con Thorvald.}{}{5}{gf1036 0,me 0}{317}{gf1061 1}
+{6}{¿Podría hablar contigo?}{}{5}{me 1, re 41}{526}{}
+{7}{¿Podría hablar contigo?}{}{5}{me 1, re -20}{551}{}
+{8}{¿Podría hablar contigo?}{}{5}{me 1, re 21, re -40}{317}{}
+{9}{Yo buscar más hombrecitos pequeños, como tú.}{}{-4}{gf1035 0}{563}{}
+{10}{¡Hula!}{}{-4}{gf1035 1}{683}{}
+{11}{Aquí está tu dinero. Ahora, por favor, el emplazamiento del Clan Rueda.}{}{5}{$$1500,lf20 1,gf2526 0}{26}{$$-1500,lf20 0}
+{12}{Aquí está tu dinero. Ahora, por favor, el emplazamiento del Clan Rueda.}{}{5}{$$-1499,lf20 1,gf2526 0}{452}{}
+{13}{Aquí está tu dinero. Ahora, por favor, el emplazamiento del Clan Rueda.}{}{5}{$$1000,lf21 1,gf2526 0}{26}{$$-1000,lf21 0}
+{14}{Aquí está tu dinero. Ahora, por favor, el emplazamiento del Clan Rueda.}{}{5}{$$-999,lf21 1,gf2526 0}{452}{}
+{15}{Aquí está tu dinero. Ahora, por favor, el emplazamiento del Clan Rueda.}{}{5}{$$500,lf22 1,gf2526 0}{26}{$$-500,lf22 0}
+{16}{Aquí está tu dinero. Ahora, por favor, el emplazamiento del Clan Rueda.}{}{5}{$$-499,lf22 1,gf2526 0}{452}{}
+{17}{Aquí tienes un jarro con licor casero de Norian. Ahora, la información...}{}{5}{in 3602, lf24 1,gf2526 0}{463}{in 3602}
+{18}{Está bien, te doy mi palabra, les hablaré al Clan Rueda sobre ti.}{}{5}{lf23 1,ch -14,gf2526 0}{26}{lf23 0}
+{19}{Está bien, te doy mi palabra, les hablaré al Clan Rueda sobre ti.}{}{5}{lf23 1,ch 15,gf2526 0}{133}{lf23 0}
+{20}{E:}{}{5}{me 1}{0}{}
+{26}{Muy bien, déjame ver tu mapa.}{Muy bien, déjame ver tu mapa.}{}{}{}{}
+{27}{[Le muestras tu mapa]}{}{1}{}{467}{}
+{28}{E:}{}{5}{}{0}{}
+{29}{¿Qué asunto te trae por aquí?}{¿Qué asunto te trae por aquí?}{}{}{}{}
+{30}{Ogdin me permitió entrar.}{}{5}{}{32}{}
+{31}{Busco hablar con Thorvald.}{}{5}{}{41}{}
+{32}{Por la maza de Alberich, ¿para qué tendré un guardia? Ese maldito mestizo intelectual deja entrar a todo el mundo.}{Por la maza de Alberich, ¿para qué tendré un guardia? Ese maldito mestizo intelectual deja entrar a todo el mundo.}{}{}{}{}
+{33}{Necesito hablar con Thorvald. ¿Tú eres él?}{}{5}{}{41}{}
+{34}{No he visto a ningún otro enano en la isla, ¿eres tú el único?}{}{5}{}{48}{}
+{35}{E:}{}{5}{}{0}{}
+{36}{Ahhh. Eres tú. El primero en vencer a Borag. Debo confesarlo, estoy impresionado con tu actuación.}{Ahhh. Eres tú. La primera en vencer a Borag. Debo confesarlo, estoy impresionado con tu actuación.}{}{}{}{}
+{37}{Fue un formidable oponente.}{}{5}{}{39}{}
+{38}{Sus anteriores oponentes deben haber sido débiles. No representó ningún inconveniente.}{}{5}{}{39}{re -2}
+{39}{Deseabas hablar conmigo. ¿En qué puedo ayudarte?}{Deseabas hablar conmigo. ¿En qué puedo ayudarte?}{}{}{}{}
+{40}{Necesito hablar con Thorvald. ¿Tú eres él?}{}{5}{}{41}{}
+{41}{Estás hablando con él.}{Estás hablando con él.}{}{}{}{}
+{42}{¿Eres el único enano en esta isla?}{}{5}{}{48}{}
+{43}{¿Cómo llegaste a ser el líder de esta gente?}{}{5}{}{45}{}
+{44}{E:}{}{5}{}{0}{}
+{45}{Fui el primer desgraciado en ser abandonado en esta isla. Esta primavera deben cumplirse casi 100 años de estar aquí. Pasaron unos 5 años bien buenos antes de que exiliaran a algún otro a sufrir conmigo. Supongo que la mayoría de ellos, supusieron que yo estaba al mando, ya que fui el primero.}{Fui el primer desgraciado en ser abandonado en esta isla. Esta primavera deben cumplirse casi 100 años de estar aquí. Pasaron unos 5 años bien buenos antes de que exiliaran a algún otro a sufrir conmigo. Supongo que la mayoría de ellos, supusieron que yo estaba al mando, ya que fui el primero.}{}{}{}{}
+{46}{¿Entonces dónde está el Clan Montaña Negra?}{}{5}{}{58}{}
+{47}{¿Cómo terminaste aquí?}{}{5}{lf3 0}{245}{re +5}
+{48}{He sido el único enano aquí en los últimos 100 años. Enviado aquí injustamente, además.}{He sido el único enano aquí en los últimos 100 años. Enviado aquí injustamente, además.}{}{}{}{}
+{49}{¿Dónde está el resto del Clan Montaña Negra?}{}{5}{lf0 0}{58}{}
+{50}{¿Injustamente? ¿No es eso lo que dice aquí todo el mundo?}{}{5}{}{52}{}
+{51}{E:}{}{5}{}{0}{}
+{52}{Yo he actuado con justicia ante los ojos de Alberich. Eso es todo lo que me importa.}{Yo he actuado con justicia ante los ojos de Alberich. Eso es todo lo que me importa.}{}{}{}{}
+{53}{¿Qué sucedió?}{}{5}{}{245}{}
+{54}{Dime entonces, ¿dónde está el resto del Clan Montaña Negra?}{}{5}{lf0 0}{58}{}
+{58}{¿Clan Montaña Negra? No hay nadie de ese clan aquí, yo soy el único enano que ha vivido alguna vez en esta roca.}{¿Clan Montaña Negra? No hay nadie de ese clan aquí, yo soy el único enano que ha vivido alguna vez en esta roca.}{}{}{}{ru2026}
+{59}{¿Tú no eres del Clan Montaña Negra?}{}{5}{}{68}{lf0 1}
+{68}{Yo soy Thorvald Dos Piedras del Clan Rueda. Estás un poco desorientado, el Clan Montaña Negra está en la región más al norte de las Montañas Infranqueables.}{Yo soy Thorvald Dos Piedras del Clan Rueda. Estás un poco desorientado, el Clan Montaña Negra está en la región más al norte de las Montañas Infranqueables.}{}{}{}{}
+{69}{He estado allí. Sus minas están desiertas.}{}{5}{}{79}{}
+{78}{Es evidente que no vas a serme de ninguna utilidad alguna. Buenos días.}{}{5}{}{0}{re -10}
+{79}{Qué raro. ¿Pero por qué crees que están aquí?}{Qué raro. ¿Pero por qué crees que están aquí?}{}{}{}{}
+{80}{Fueron desterrados aquí. Por orden del Clan Rueda.}{}{5}{}{89}{}
+{81}{Por qué no me lo dices tú. Fue tu clan quien los desterró aquí.}{}{5}{}{82}{lf1 1,re -5}
+{82}{¡Eso es ridículo! ¿De dónde sacaste una idea tan absurda como ésa?}{¡Eso es ridículo! ¿De dónde sacaste una idea tan absurda como ésa?}{}{}{}{}
+{83}{Me lo dijo un enano solitario y ermitaño, en lo más profundo de las minas de las Montañas Negras.}{}{5}{}{367}{}
+{89}{¿Quién te lo dijo?}{¿Quién te lo dijo?}{}{}{}{}
+{90}{Un enano mentalmente incapacitado oculto en lo más profundo de sus minas.}{}{5}{}{99}{}
+{99}{¿Cuál era su nombre?}{¿Cuál era su nombre?}{}{}{}{}
+{100}{Dijo que su nombre era Gudmund.}{}{5}{}{109}{}
+{109}{¿Gudmund? Gudmund Forjamenas y yo éramos amigos, pero él no estaba mentalmente incapacitado, de ninguna manera. Era uno de los más valientes guerreros que conocí. Me cuesta mucho imaginar que su mente se haya deteriorado en tan poco tiempo.}{¿Gudmund? Gudmund Forjamenas y yo éramos amigos, pero él no estaba mentalmente incapacitado, de ninguna manera. Era uno de los más valientes guerreros que conocí. Me cuesta mucho imaginar que su mente se haya deteriorado en tan poco tiempo.}{}{}{}{}
+{110}{La historia que contó era muy inquietante.}{}{5}{}{111}{}
+{111}{¿Qué te contó?}{¿Qué te contó?}{}{}{}{}
+{112}{[Le cuentas la historia de Gudmund acerca del destierro.]}{}{5}{}{121}{}
+{121}{¿Todo el clan ha desaparecido, mi clan involucrándose con magia? ¡¿Nada de esto tiene sentido?! ¿Has hablado con el Clan Rueda sobre esto?}{¿Todo el clan ha desaparecido, mi clan involucrándose con magia? ¡¿Nada de esto tiene sentido?! ¿Has hablado con el Clan Rueda sobre esto?}{}{}{}{qu1017 2}
+{122}{Ni siquiera sé dónde se encuentra el Clan Rueda. ¿Tú sí?}{}{5}{gf1040 0, re 41}{131}{}
+{123}{Sé dónde está. ¿Pero hay alguna cosa en especial que debería saber?}{}{5}{gf1040 1,gf1035 0}{142}{}
+{124}{Ni siquiera sé dónde se encuentra el Clan Rueda. ¿Tú sí?}{}{5}{gf1040 0, re -40}{407}{}
+{131}{Por supuesto que lo sé. Mira, lo indicaré en tu mapa. Pero conocer su emplazamiento no bastará.}{Por supuesto que lo sé. Mira, lo indicaré en tu mapa. Pero conocer su emplazamiento no bastará.}{}{}{}{mm 9, gf 1040 1, ss7, qu1015 4, gf2701 1}
+{132}{¿Qué quieres decir?}{}{5}{}{142}{}
+{133}{Muy bien, déjame ver tu mapa. Pero conocer su emplazamiento no bastará.}{Muy bien, déjame ver tu mapa. Pero conocer su emplazamiento no bastará.}{}{}{}{mm 9}
+{134}{¿Qué quieres decir?}{}{5}{}{142}{}
+{142}{Para mantener alejados a los extraños, nuestro clan creó una ilusión óptica a gran escala usando vidrios y espejos, lo que hace que la entrada a nuestras minas parezca como si nunca hubiera existido.}{Para mantener alejados a los extraños, nuestro clan creó una ilusión óptica a gran escala usando vidrios y espejos, lo que hace que la entrada a nuestras minas parezca como si nunca hubiera existido.}{}{}{}{}
+{143}{¿Entonces cómo consigues entrar?}{}{5}{}{152}{}
+{152}{Con un par de anteojos hechos a propósito y que usan unas delgadas láminas de cristal de Kathorn como lentes. Cada miembro del Clan Rueda tiene un par. Yo aún tengo el mío.}{Con un par de anteojos hechos a propósito y que usan unas delgadas láminas de cristal de Kathorn como lentes. Cada miembro del Clan Rueda tiene un par. Yo aún tengo el mío.}{}{}{}{gf1035 1, gf2526 1, ru2027, gf2701 1}
+{153}{Necesito esos anteojos para conseguir entrar en el Clan Rueda. ¿Puedo usarlos?}{}{5}{}{162}{}
+{154}{Te sacaré de esta isla si me haces entrar en el Clan Rueda.}{}{5}{}{162}{}
+{155}{Gracias por tu ayuda. Adiós.}{}{5}{}{0}{}
+{162}{No... no creo que vayas a abandonar esta isla jamás. Al menos con vida.}{No... no creo que vayas a abandonar esta isla jamás. Al menos con vida.}{}{}{}{}
+{163}{¿Por qué dices eso?}{}{5}{}{172}{}
+{172}{¿Creíste que podías atracar un bote en esta isla sin que nadie lo supiera? Estoy seguro de que ya ha sido capturado, y tu capitán arrojado a los tiburones...}{¿Creíste que podías atracar un bote en esta isla sin que nadie lo supiera? Estoy seguro de que ya ha sido capturado, y tu capitán arrojado a los tiburones...}{}{}{}{gf1043 1}
+{173}{Entonces ven conmigo. Contigo a mi lado ellos nos permitirán pasar.}{}{5}{}{182}{}
+{174}{Ése es mi problema. Pero sigo necesitando tus anteojos...}{}{5}{}{195}{}
+{182}{Suena tentador, pero es demasiado arriesgado. Aquí estoy en una buena posición y no quiero ponerla en peligro. Si los hombres descubrieran que me he unido a ti y que planeaba abandonarlos aquí para que se pudran, nos costaría a ambos la cabeza.}{Suena tentador, pero es demasiado arriesgado. Aquí estoy en una buena posición y no quiero ponerla en peligro. Si los hombres descubrieran que me he unido a ti y que planeaba abandonarlos aquí para que se pudran, nos costaría a ambos la cabeza.}{}{}{}{}
+{183}{Entonces dame los anteojos. No tienes nada que perder.}{}{8}{}{195}{lf5 1}
+{184}{¿Eres un Enano o un Gnomo? ¿Quieres salir de esta roca o no?}{}{5}{ps 9, ra -5}{701}{jo 1 693}
+{185}{Haz lo que quieras. Yo saldré de esta roca, de un modo u otro.}{}{8}{}{186}{}
+{186}{¿Bien?... Si llegaras a salir de esta "roca"... ¿Podrías hacerme un favor?}{¿Bien?... Si llegaras a salir de esta "roca"... ¿Podrías hacerme un favor?}{}{}{}{}
+{187}{Y:}{}{5}{}{190}{lf8 1}
+{188}{Quizás. ¿De qué se trata?}{}{5}{}{190}{}
+{189}{Olvídalo.}{}{5}{}{0}{re -10}
+{190}{Si consigues entrar en el Clan Rueda, por favor, diles que estoy aquí.}{Si consigues entrar en el Clan Rueda, por favor, diles que estoy aquí.}{}{}{}{}
+{191}{Claro. [Verdad]}{}{5}{}{222}{qu1042 2}
+{192}{Claro. [Mentira]}{}{5}{}{222}{al -30}
+{193}{Dame los anteojos y trato hecho.}{}{5}{lf8 0,ha 9}{225}{}
+{194}{Si me ayudaras de verdad, podría considerarlo. Buenos días.}{}{5}{lf8 0}{0}{re -10}
+{195}{¿Nada que perder?... ¿Mi vida? ¿Los anteojos? ¿Eres tonto?}{¿Nada que perder?... ¿Mi vida? ¿Los anteojos? ¿Eres tonta?}{}{}{}{}
+{196}{No, escúchame sin interrumpirme.}{}{5}{}{205}{}
+{205}{Continúa...}{Continúa...}{}{}{}{}
+{206}{Umm... Ya pensaré en algo.}{}{-12}{}{208}{}
+{207}{Si fracaso en regresar al barco, dile a tus hombres que los robé.}{}{9}{}{212}{}
+{208}{Lo dudo. ¿Algo más?}{Lo dudo. ¿Algo más?}{}{}{}{}
+{209}{¿Puedo hacerte algunas preguntas más?}{}{5}{re 41}{526}{}
+{210}{¿Puedo hacerte algunas preguntas más?}{}{5}{re -40}{}{}
+{211}{E:}{}{5}{}{0}{}
+{212}{[Piensa un momento]}{[Piensa un momento]}{}{}{}{}
+{213}{¿Thorvald?... El tiempo es crucial, debo regresar mi nave. Por favor.}{}{5}{}{218}{}
+{214}{[Esperas]}{}{5}{}{215}{}
+{215}{Muy bien, ¿pongamos que sales de la isla? ¿Y entonces qué?}{Muy bien, ¿pongamos que sales de la isla? ¿Y entonces qué?}{}{}{}{}
+{216}{Hablaré con tu clan de tu situación, y vendrán en tu ayuda.}{}{5}{ps 5}{225}{}
+{217}{Hablaré con tu clan de tu situación, y vendrán en tu ayuda.}{}{5}{ps -4}{218}{}
+{218}{No. No puedes convencerme. Es arriesgar demasiado. El cristal de Kathorn es común. Tú puedes fabricarte tus propios anteojos.}{No. No puedes convencerme. Es arriesgar demasiado. El cristal de Kathorn es común. Tú puedes fabricarte tus propios anteojos.}{}{}{}{}
+{219}{Bien. Aun así haré que los de tu clan sepan de ti.}{}{5}{}{222}{al +50,qu1042 2}
+{220}{¿Bien, entonces puedo hacerte otra pregunta?}{}{5}{}{526}{}
+{221}{E:}{}{5}{}{0}{}
+{222}{Te lo agradezco, y que tengas buena suerte.}{Te lo agradezco, y que tengas buena suerte.}{}{}{}{}
+{223}{¿Puedo hacerte algunas preguntas más?}{}{5}{}{526}{}
+{224}{E:}{}{5}{}{0}{}
+{225}{Te daré los anteojos, pero debes jurar que hablarás con mi clan sobre mi situación aquí.}{Te daré los anteojos, pero debes jurar que hablarás con mi clan sobre mi situación aquí.}{}{}{}{}
+{226}{Lo juro. [Mentira]}{}{5}{}{235}{al -10}
+{227}{Lo juro. [Verdad]}{}{5}{}{235}{qu1042 2}
+{228}{E:}{}{5}{}{0}{}
+{229}{Por favor háblale a mi clan sobre mi aprieto.}{Por favor háblale a mi clan sobre mi aprieto.}{}{}{}{}
+{235}{Aquí tienes. [Te entrega los anteojos.]}{Aquí tienes. [Te entrega los anteojos..]}{}{}{}{in-2806}
+{236}{¿Puedo hacerte algunas preguntas más?}{}{5}{}{526}{}
+{237}{E:}{}{5}{}{0}{}
+{245}{Yo estaba defendiendo el honor de mi clan. Los gnomos cabezones y sus leyes me enviaron a esta roca. }{Yo estaba defendiendo el honor de mi clan. Los gnomos cabezones y sus leyes me enviaron a esta roca. }{}{}{}{}
+{246}{Seguro que tendrían sus razones. ¿Qué hiciste?}{}{5}{lf3 0}{256}{re -2}
+{247}{Continúa...}{}{5}{lf3 1}{256}{re +2}
+{248}{¿Tú y tu clan no fuisteis desterrados por compartir vuestra tecnología?}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0}{287}{}
+{249}{Tal vez defender el honor de tu clan no valía la pena.}{}{5}{}{511}{re -5}
+{256}{Yo estaba en una taberna pensando en mis propios asuntos cuando escuché a un mercader gnomo diciendo a voz en grito que los del Clan Rueda no eran más que un montón de cavazanjas que no tenían donde caerse muertos.}{Yo estaba en una taberna pensando en mis propios asuntos cuando escuché a un mercader gnomo diciendo a voz en grito que los del Clan Rueda no eran más que un montón de cavazanjas que no tenían donde caerse muertos.}{}{}{}{}
+{257}{Continúa...}{}{5}{}{266}{}
+{258}{Eso es fascinante, pero, ¿dónde está el resto de tu clan?}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0}{287}{lf3 1,re -5}
+{266}{Me enfrenté a él y le dije que se disculpara. Él no quiso. En vez de eso, dejó que su licor hablara por él, así que dejé que mi puño lo hiciera por mí.}{Me enfrenté a él y le dije que se disculpara. Él no quiso. En vez de eso, dejó que su licor hablara por él, así que dejé que mi puño lo hiciera por mí.}{}{}{}{}
+{267}{Continúa...}{}{5}{lf3 0}{277}{re +10}
+{268}{Continúa...}{}{5}{lf3 1}{277}{}
+{269}{Sí, sí, eso es fascinante. ¿Dónde está el resto de tu clan?}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0}{287}{lf3 1,re -5}
+{277}{Sólo le dí un golpe, y lo tumbé. Lo tumbé para siempre. Cabrones flojuchos. El día siguiente fui enviado a esta roca.}{Sólo le dí un golpe, y lo tumbé. Lo tumbé para siempre. Cabrones flojuchos. El día siguiente fui embarcado a esta roca.}{}{}{}{}
+{278}{¿A dónde fue el resto de tu clan cuando fueron desterrados?}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0}{287}{lf3 1}
+{279}{¿Sabes dónde podría encontrar al Clan Montaña Negra?}{}{5}{lf0 1,gf1040 0,lf7 0,lf2 0,lf3 0,lf10 0}{555}{lf3 1}
+{280}{¿Podría hacerte algunas preguntas más?}{}{5}{re -40}{317}{lf3 1}
+{281}{¿Podría hacerte algunas preguntas más?}{}{5}{re 41}{526}{lf3 1}
+{286}{E:}{}{5}{}{0}{lf3 1}
+{287}{¿De qué estás hablando? Yo soy el único de mi clan aquí.}{¿De qué estás hablando? Yo soy el único de mi clan aquí.}{}{}{}{}
+{288}{¿Pero dónde está el resto del Clan Montaña Negra?}{}{5}{}{58}{}
+{297}{Yo soy Thorvald. Pero dime, ¿por qué tenías que matar a Borag? Él era un buen amigo.}{Yo soy Thorvald. Pero dime, ¿por qué tenías que matar a Borag? Él era un buen amigo.}{}{}{}{}
+{298}{Eso no me concierne. Las reglas del Pozo son las que son.}{}{5}{}{317}{}
+{299}{Esas fueron las reglas que me impusieron. Yo no quería hacerlo, créeme.}{}{5}{}{-17}{}
+{307}{[Suspira] Entiendo. ¿En qué puedo ayudarte?}{[Suspira] Entiendo. ¿En qué puedo ayudarte?}{}{}{}{re +20}
+{308}{¿Eres el único enano en esta isla?}{}{5}{}{48}{}
+{309}{Tu sensiblería me recuerda a una mujer anciana.}{}{5}{}{0}{co,fl 522}
+{317}{¿Qué quieres? Rápido.}{¿Qué quieres? Rápido.}{}{}{}{}
+{318}{¿Eres el único enano en esta isla?}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0,lf3 0}{336}{}
+{319}{Estoy buscando a los enanos del Clan Montaña Negra.}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0,lf3 0}{330}{}
+{320}{Hay algo que necesito, para entrar al Clan Rueda.}{}{5}{gf1035 0,gf1040 1}{325}{}
+{321}{Me gustaría hacerte algunas preguntas más.}{}{5}{lf0 1, gf1040 0,lf7 1,lf2 1,lf3 1}{526}{}
+{322}{¿Cómo llegaste aquí?}{}{5}{lf0 1, gf1040 1,lf7 1,lf2 1,lf3 1}{0}{fl 523}
+{323}{Puedo romperte el cuello bastante rápido.}{}{5}{}{0}{co, fl 523}
+{324}{No importa.}{}{5}{me 1}{0}{}
+{325}{Sí, un par de anteojos con lentes de Cristal Kathorn. Y no, no puedes tener los míos. Ni me preguntes siquiera, ya me has molestado bastante.}{Sí, un par de anteojos con lentes de Cristal Kathorn. Y no, no puedes tener los míos. Ni me preguntes siquiera, ya me has molestado bastante.}{}{}{}{gf1035 1, gf2526 1, ru2027, gf2701 1}
+{326}{¿Puedo hacerte otra pregunta?}{}{5}{}{0}{fl 523}
+{327}{Por favor. ¿Al menos me podrías decir dónde puedo conseguir otro par?}{}{5}{}{471}{}
+{328}{¡Quizá simplemente tenga que coger los tuyos!}{}{5}{}{0}{co,fl 522}
+{329}{Adiós.}{}{5}{}{0}{}
+{330}{Aquí nunca ha habido gente del Clan Montaña Negra. Ni ningún otro enano excepto yo.}{Aquí nunca ha habido gente del Clan Montaña Negra. Ni ningún otro enano excepto yo.}{}{}{}{ru2026}
+{331}{¿Y tú qué? ¿Tú no eres del Clan Montaña Negra?}{}{5}{lf3 0}{338}{}
+{332}{Me dijeron que fueron desterrados a esta isla.}{}{5}{}{333}{}
+{333}{¿Quién te dijo semejante cosa?}{¿Quién te dijo semejante cosa?}{}{}{}{}
+{334}{Conseguí mi información de un enano ermitaño.}{}{5}{}{367}{}
+{335}{Tenía cierta incapacidad mental, pero dijo que su nombre era Gudmund.}{}{5}{}{109}{re 45}
+{336}{Yo soy el único enano que ha existido jamás en esta isla.}{Yo soy el único enano que ha existido jamás en esta isla.}{}{}{}{ru2026}
+{337}{¿Pero dónde se encuentra el resto del Clan Montaña Negra?}{}{5}{}{338}{}
+{338}{¿Eres idiota? ¿Qué tiene que ver esto con el Clan Montaña Negra? No soy uno de ellos.}{¿Eres idiota? ¿Qué tiene que ver esto con el Clan Montaña Negra? Yo no soy uno de ellos.}{}{}{}{lf0 1}
+{339}{¿Entonces, dónde se encuentra el Clan Montaña Negra?}{}{5}{}{347}{}
+{340}{Por favor, perdóname, no era mi intención ofenderte.}{}{5}{ps 5}{68}{re 41}
+{341}{Por favor, perdóname, no era mi intención ofenderte.}{}{5}{ps -4}{347}{}
+{347}{Cualquier tonto sabe que el Clan Montaña Negra reside en la región más al norte de las Montañas Infranqueables. Cualquier tonto, excepto tú, obviamente.}{Cualquier tonto sabe que el Clan Montaña Negra reside en la región más al norte de las Montañas Infranqueables. Cualquier tonto, excepto tú, obviamente.}{}{}{}{}
+{348}{He estado allí, está desierto.}{}{5}{}{357}{}
+{349}{¡Cuida tu lengua! ¡O te la cortaré!}{}{5}{}{0}{co,fl 522}
+{357}{Eso es muy extraño. ¿Pero por qué crees tú que están aquí?}{Eso es muy extraño. ¿Pero por qué crees tú que están aquí?}{}{}{}{}
+{358}{Un enano ermitaño me dijo que el clan fue desterrado aquí.}{}{5}{}{367}{}
+{367}{¿Qué te dijo exactamente?}{¿Qué te dijo exactamente?}{}{}{}{}
+{368}{[Le cuentas la historia de Gudmund del destierro.]}{}{5}{}{377}{}
+{369}{Tenía la mente algo deteriorada, pero dijo que su nombre era Gudmund.}{}{5}{lf1 0}{109}{re 45}
+{377}{¿Todo el clan desaparecido, enanos involucrándose con magia? Toda la historia es absurda.}{¿Todo el clan desaparecido, enanos involucrándose con magia? Toda la historia es absurda.}{}{}{}{}
+{378}{Debo encontrar al Clan Montaña Negra a pesar de todo. }{}{5}{}{387}{}
+{387}{¿Has hablado con el Clan Rueda sobre esto?}{¿Has hablado con el Clan Rueda sobre esto?}{}{}{}{qu1017 2}
+{388}{¿Sabes donde podría encontrarlos?}{}{5}{gf1040 0}{407}{}
+{407}{Hay dos cosas que necesitarás. Te diré todo lo que tendrás que saber por un precio.}{Hay dos cosas que necesitarás. Te diré todo lo que tendrás que saber por un precio.}{}{}{}{lf10 1}
+{408}{¿Qué es lo que quieres?}{}{5}{}{411}{}
+{409}{Preferiría arrancarte las respuestas a golpes.}{}{5}{}{0}{co,fl 522}
+{410}{No me interesa. Adiós.}{}{5}{}{0}{}
+{411}{1500 monedas y tu palabra de que les dirás a mi clan que estoy aquí, pagarán la información que necesitas.}{1500 monedas y tu palabra de que les dirás a mi clan que estoy aquí, pagarán la información que necesitas.}{}{}{}{lf20 1}
+{412}{Que así sea.}{}{5}{$$1500}{467}{$$-1500,lf7 1}
+{413}{Muy bien, pero tendré que traértelo más tarde.}{}{5}{$$-1499}{0}{lf2 1,lf7 1,fl 525}
+{414}{¿1500? Eso es un poco caro, en mi opinión.}{}{5}{}{416}{}
+{415}{Olvídalo.}{}{5}{}{0}{lf7 1}
+{416}{Tal vez demasiado caro para tus bolsillos. ¿Qué tienes?}{Tal vez demasiado caro para tus bolsillos. ¿Qué tienes?}{}{}{}{lf7 1}
+{417}{Bien, 1500, aquí están.}{}{5}{$$1500, ha -4}{467}{}
+{418}{Bien, 1500, aquí están.}{}{5}{$$-1499, ha -4}{452}{}
+{419}{1.000 monedas.}{}{5}{ha 5, ha -8}{426}{lf21 1,lf20 0}
+{420}{500 monedas.}{}{5}{ha 9}{432}{lf22 1,lf20 0}
+{421}{Me parece que una oportunidad de libertad sería suficiente.}{}{5}{ha 13}{438}{lf23 1,lf20 0}
+{422}{Me parece que una oportunidad de libertad sería suficiente.}{}{5}{ha -12}{445}{}
+{423}{Tengo esta botella de licor casero de Norian... [Se la das.]}{}{5}{in 3602,ps 9,lf24 1}{463}{in -3602}
+{424}{¿Qué más vas a querer?}{}{5}{ps 9,lf24 0,lf11 0}{458}{lf24 1,lf20 0}
+{425}{Olvídalo.}{}{5}{}{0}{}
+{426}{Hmm. Si juras hablar con el Clan Rueda de mi destino, aceptaré tu oferta.}{Hmm. Si juras hablar con el Clan Rueda de mi destino, aceptaré tu oferta.}{}{}{}{lf2 1}
+{427}{Te doy mi palabra. [Verdad]}{}{5}{$$1000}{26}{$$-1000,qu1042 2}
+{428}{Te doy mi palabra. [Mentira]}{}{5}{$$1000}{26}{al -100,$$-1000}
+{429}{Te doy mi palabra. [Verdad]}{}{5}{$$-999}{452}{qu1042 2}
+{430}{Te doy mi palabra. [Mentira]}{}{5}{$$-999}{452}{al -100}
+{431}{E:}{}{5}{}{0}{}
+{432}{[Piensa por un momento] Muy bien. Acepto tu oferta, si juras hablar con el Clan Rueda de mi destino.}{[Piensa por un momento] Muy bien. Acepto tu oferta, si juras hablar con el Clan Rueda de mi destino.}{}{}{}{lf2 1}
+{433}{Te doy mi palabra. [Verdad]}{}{5}{$$500}{26}{$$-500qu1042 2}
+{434}{Te doy mi palabra. [Mentira]}{}{5}{$$500}{26}{al -100,$$-500}
+{435}{Te doy mi palabra. [Verdad]}{}{5}{$$-499}{452}{qu1042 2}
+{436}{Te doy mi palabra. [Mentira]}{}{5}{$$-499}{452}{al -100}
+{437}{E:}{}{5}{}{0}{}
+{438}{[Piensa por un momento]}{[Piensa por un momento]}{}{}{}{lf2 1}
+{439}{Thorvald, por favor. El tiempo es esencial.}{}{5}{}{0}{lf20 1,lf23 0,re -10,fl 474}
+{440}{¿Thorvald?}{}{5}{}{441}{}
+{441}{El pensamiento de libertad es muy persuasivo. [Piensa por un momento] Muy bien, acepto tu oferta, si juras hablar con el Clan Rueda de mi destino.}{El pensamiento de libertad es muy persuasivo. [Piensa por un momento] Muy bien, acepto tu oferta, si juras hablar con el Clan Rueda de mi destino.}{}{}{}{}
+{442}{Te doy mi palabra. [Verdad]}{}{5}{}{26}{qu1042 2}
+{443}{Te doy mi palabra. [Mentira]}{}{5}{}{26}{al -100}
+{444}{Nah... he decidido que no quiero tu ayuda.}{}{5}{}{0}{lf20 1,lf23 0, re -10,fl 474}
+{445}{No te burles de mí. El precio es 1500. Tómalo o déjalo.}{No te burles de mí. El precio es 1500. Tómalo o déjalo.}{}{}{}{lf20 1,lf2 1}
+{446}{Que sean 1500 entonces, y ya hablaré con el clan sobre tu situación. [Verdad]}{}{5}{$$1500}{467}{qu1042 2}
+{447}{Que sean 1500 entonces, y ya hablaré con el clan sobre tu situación. [Mentira]}{}{5}{$$1500}{467}{al -100}
+{448}{Que sean 1500 entonces, y ya hablaré con el clan sobre tu situación. [Verdad]}{}{5}{$$-1499}{452}{}
+{449}{Que sean 1500 entonces, y ya hablaré con el clan sobre tu situación. [Mentira]}{}{5}{$$-1499}{452}{}
+{450}{Me lo pensaré y ya regresaré...}{}{5}{}{0}{}
+{451}{¡Olvídalo!}{}{5}{}{0}{re -5}
+{452}{Tú no tienes el dinero, amigo. Si no hay dinero, no hay información.}{Tú no tienes el dinero, pequeña. Si no hay dinero, no hay información.}{}{}{}{lf2 1}
+{453}{¿Puedo hacerte algunas preguntas más?}{}{5}{}{526}{}
+{454}{¿Hay alguna otra cosa que tomarías a cambio?}{}{5}{ps9}{458}{}
+{456}{Muy bien, regresaré cuando tenga el dinero.}{}{5}{}{0}{}
+{457}{E:}{}{5}{}{0}{}
+{458}{Hmmm.  Hay un tipo en la ciudad, llamado Norian, que elabora su propio licor casero de patatas. Tráeme una botella de ese licor, y podría pensármelo...}{Hmmm.  Hay un tipo en la ciudad, llamado Norian, que elabora su propio licor casero de patatas. Tráeme una botella de ese licor, y podría pensármelo...}{}{}{}{lf20 1, ru2196,lf11 1,lf24 1}
+{459}{A decir verdad, tengo una botella justo aquí.  [Se la das.]}{}{5}{in 3602}{463}{in 3602}
+{460}{¿Puedo hacerte algunas preguntas más?}{}{5}{}{526}{}
+{461}{Me lo pensaré y ya regresaré...}{}{5}{}{0}{}
+{462}{Hmmm. Hablemos sobre las otras opciones...}{}{5}{}{416}{}
+{463}{¿Así que has convencido al viejo Norian para que se desprenda de una botella? Hasta yo tuve problemas para conseguir este brebaje.  [Bebe un largo trago, haciendo una mueca de dolor.]  Uggghh. Lo cierto es que nunca acabas de acostumbrarte a esto...}{¿Así que has convencido al viejo Norian para que se desprenda de una botella? Hasta yo tuve problemas para conseguir este brebaje.  [Bebe un largo trago, haciendo una mueca de dolor.]  Uggghh. Lo cierto es que nunca acabas de acostumbrarte a esto...}{}{}{}{}
+{464}{Ya veo. Bueno, ibas a hablarme del Clan Rueda...}{}{5}{ch -14}{26}{}
+{465}{Ya veo. Bueno, ibas a hablarme del Clan Rueda...}{}{5}{ch 15}{133}{}
+{467}{El Clan Rueda está ubicado aquí. (Pone una señal en tu mapa) Necesitarás conseguir además un par de anteojos con lentes hechas de cristal de Kathorn para poder ver la entrada.}{El Clan Rueda está ubicado aquí. (Pone una señal en tu mapa) Necesitarás conseguir además un par de anteojos con lentes hechas de cristal de Kathorn para poder ver la entrada..}{}{}{}{gf1040 1, mm 9, ru2027, gf2526 1, ss7,gf1035 1, qu1015 4, gf2701 1}
+{468}{¿Dónde puedo encontrar unos anteojos así?}{}{5}{}{471}{}
+{469}{E:}{}{5}{}{0}{}
+{471}{Ése es tu problema. Además, ni siquiera vas a salir de esta isla con vida.}{Ése es tu problema. Además, ni siquiera vas a salir de esta isla con vida.}{}{}{}{}
+{472}{¿Por qué dices eso?}{}{5}{}{481}{}
+{473}{E:}{}{5}{}{0}{}
+{474}{Olvídalo. ¡El trato es éste! ¡1500, tómalo o déjalo!}{Olvídalo. ¡El trato es éste! ¡1500, tómalo o déjalo!}{}{}{}{}
+{481}{¿De verdad piensas que puedes atracar un barco en esta isla sin que nadie se entere? Estoy seguro de que ya ha sido capturado, y tu capitán arrojado a los tiburones...}{¿De verdad piensas que puedes atracar un barco en esta isla sin que nadie se entere? Estoy seguro de que ya ha sido capturado, y tu capitán arrojado a los tiburones...}{}{}{}{gf1043 1}
+{482}{Bueno, tendré simplemente que recuperarlo yo, ¿no?}{}{5}{}{0}{fl 492}
+{483}{Si ése es el caso, ¿no sería mejor para ti que me ayudaras?}{}{5}{}{501}{}
+{484}{E:}{}{5}{}{0}{}
+{491}{Buena suerte.}{Buena suerte.}{}{}{}{}
+{492}{¿Sí?... Buena suerte, la vas a necesitar.}{¿Sí?... Buena suerte, la vas a necesitar.}{}{}{}{}
+{501}{Lo dudo. Aquí yo sólo sigo siendo el jefe mientras mantenga el respeto de los hombres. Si pensaran que estaba actuando en su contra, dispondrían de mí tan deprisa como al siguiente compañero.}{Lo dudo. Aquí yo sólo sigo siendo el jefe mientras mantenga el respeto de los hombres. Si pensaran que estaba actuando en su contra, dispondrían de mí tan deprisa como al siguiente compañero.}{}{}{}{}
+{502}{Seguro que no es nada que yo no pueda manejar. Que pases un buen día.}{}{5}{}{0}{fl 492}
+{511}{Tal vez sea mejor no perder el tiempo hablando contigo.}{Tal vez sea mejor no perder el tiempo hablando contigo.}{}{}{}{}
+{512}{Por favor no te enojes. Todo era una broma.}{}{5}{ps 9}{256}{}
+{513}{Por favor no te enojes. Todo era una broma.}{}{5}{ps -8}{0}{re -10,fl 523}
+{519}{Sólo dime donde se encuentra el resto del Clan Montaña Negra.}{}{5}{gf1040 0, lf0 0}{338}{lf3 1}
+{521}{E:}{}{5}{}{0}{}
+{522}{¡Ya he tenido suficiente! Basta de charla.}{¡Ya he tenido suficiente! Basta de charla.}{}{}{}{}
+{523}{Se acabó el hablar contigo.}{Se acabó el hablar contigo.}{}{}{}{}
+{524}{G:}{G:}{}{}{}{}
+{525}{Adiós.}{Adiós.}{}{}{}{}
+{526}{Sí, ¿qué deseas saber?}{Sí, ¿qué deseas saber?}{}{}{}{}
+{527}{¿Sabes donde podría encontrar al Clan Montaña Negra?}{}{5}{re 41,gf1040 0,lf2 0,lf7 0,lf0 0,lf10 0}{58}{}
+{528}{¿Sabes donde podría encontrar al Clan Montaña Negra?}{}{5}{re 41,gf1040 0,lf2 0,lf7 0,lf10 1}{407}{}
+{529}{¿Cómo fue que llegaste aquí?}{}{5}{re 41,}{245}{}
+{530}{Pensaba que los enanos no revelaban sus apellidos.}{}{5}{re 41,pa -6411, lf9 0, gf2712 1}{712}{lf9 1}
+{531}{Pensaba que los enanos no revelaban sus apellidos.}{}{5}{re 41,pa 6411, lf9 0, gf2712 1}{857}{lf9 1}
+{532}{¿Cuanto me costará conocer la ubicación del Clan Rueda?}{}{5}{lf7 1,gf1040 0,lf20 1}{411}{}
+{533}{Hay algo que necesito para conseguir entrar en el Clan Rueda.}{}{5}{gf1040 0,gf1040 1}{152}{}
+{534}{¿Cuanto me costará conocer la ubicación del Clan Rueda?}{}{5}{lf20 1,lf12 1}{411}{}
+{535}{¿Cuanto me costará conocer la ubicación del Clan Rueda?}{}{5}{lf21 1,gf1040 0}{539}{}
+{536}{¿Cuanto me costará conocer la ubicación del Clan Rueda?}{}{5}{lf22 1,gf1040 0}{545}{}
+{537}{¿Dijiste algo sobre "licor casero" por la información?}{}{5}{lf24 1,gf1040 0}{458}{}
+{538}{Nada, olvídalo.}{}{5}{}{0}{}
+{539}{1.000 monedas y tu palabra de que pondrás en conocimiento de mi clan mi apremiante situación.}{1.000 monedas y tu palabra de que pondrás en conocimiento de mi clan mi apremiante situación.}{}{}{}{}
+{540}{Muy bien, aquí están tus monedas. Ahora la información.}{}{5}{$$1000,lf21 1}{26}{}
+{541}{Tendré que regresar cuando tenga las monedas.}{}{5}{$$-999,lf21 1}{0}{fl 525}
+{542}{¿Podría convencerte de que fueran 500?}{}{5}{ha 9,$$500}{26}{lf21 0,lf22 1}
+{545}{500 monedas y tu palabra de que pondrás en conocimiento de mi clan mi apremiante situación.}{500 monedas y tu palabra de que pondrás en conocimiento de mi clan mi apremiante situación.}{}{}{}{}
+{546}{Muy bien, aquí están tus monedas. Ahora la información.}{}{5}{$$500,lf22 1}{26}{}
+{547}{Tendré que regresar cuando tenga las monedas.}{}{5}{$$-499,lf22 1}{0}{fl 525}
+{548}{Por favor, le diré a tu clan que estás aquí. ¿Puedes ponerle un precio a eso?}{}{5}{ha 13}{26}{lf22 0,lf23 1}
+{551}{No tengo nada que decirte.}{No tengo nada que decirte.}{}{}{}{}
+{552}{S:}{}{5}{ps 5}{526}{re 40}
+{553}{S:}{}{5}{ps -4}{0}{fl 523}
+{554}{E:}{}{5}{}{0}{}
+{555}{¿El Clan Montaña Negra? Están en la porción más al norte de las Montañas Infranqueables.}{¿El Clan Montaña Negra? Están en la porción más al norte de las Montañas Infranqueables.}{}{}{}{}
+{556}{He estado allí. Sus minas están desiertas.}{}{5}{}{79}{}
+{557}{E:}{}{5}{}{0}{}
+{558}{Realmente no quiero desperdiciar mi tiempo hablando con gente como tú.}{Realmente no quiero desperdiciar mi tiempo hablando con gente como tú.}{}{}{}{}
+{559}{S:}{}{5}{ps 5}{526}{}
+{560}{S:}{}{5}{ps -4}{0}{fl 523}
+{561}{I:}{}{5}{}{0}{co, fl 522}
+{562}{E:}{}{5}{}{0}{}
+{563}{Qué quieres decir, ¿tipos pequeños como yo? ¿Enanos?}{Qué quieres decir, ¿tipos pequeños como yo? ¿Enanos?}{}{}{}{}
+{564}{¡Oh sí! ¡Sí! ¿Dónde estar?}{}{-4}{}{573}{}
+{573}{Yo soy el único enano aquí, amigo.}{Yo soy el único enano aquí, amiga mía.}{}{}{}{ru2026}
+{574}{Noooo... Clan Montaña aquí. Yo saber.}{}{-4}{}{583}{}
+{583}{¿El Clan Montaña Negra? Estás completamente desorientado. Ellos están en la parte más al norte de las Montañas Infranqueables.}{¿El Clan Montaña Negra? Estás completamente desorientada. Ellos están en la parte más al norte de las Montañas Infranqueables.}{}{}{}{}
+{584}{Una pequeña persona allí. Yo buscar más.}{}{-4}{}{593}{}
+{593}{Se me ocurre una idea. Tú vas hasta mi clan, el Clan Rueda, y les dices que Thorvald Dos Piedras está atrapado en la Isla de la Desesperación, y ellos te ayudarán a encontrar al Clan Montaña Negra.}{Se me ocurre una idea. Tú vas hasta mi clan, el Clan Rueda, y les dices que Thorvald Dos Piedras está atrapado en la Isla de la Desesperación, y ellos te ayudarán a encontrar al Clan Montaña Negra.}{}{}{}{}
+{594}{Valennn. Yo hacer eso.}{}{-4}{}{603}{qu1042 2}
+{603}{¿Qué vas a decirles?}{¿Qué vas a decirles?}{}{}{}{}
+{604}{Dos piedras del Thotald estar atrapadas en desesperación.}{}{-4}{}{622}{}
+{622}{¿¿¿Qué??? Oh bueno, hazlo lo mejor que puedas.}{¿¿¿Qué??? Oh bueno, hazlo lo mejor que puedas.}{}{}{}{}
+{623}{Vale, yo ir ahora.}{}{-4}{}{632}{}
+{632}{¡No espera! Tienes que saber donde queda.}{¡No espera! Tienes que saber donde queda.}{}{}{}{}
+{633}{¡Uh! ¡Ah sí!}{}{-4}{}{642}{}
+{642}{Aquí, lo marcaré en tu mapa. También tendrás que conseguirte un par de anteojos como estos. [Te muestra un par de anteojos rudimentarios con lentes de Cristal de Kathorn] Sin ellos no serás capaz de ver la entrada a las minas del Clan Rueda.}{Aquí, lo marcaré en tu mapa. También tendrás que conseguirte un par de anteojos como estos. [Te muestra un par de anteojos rudimentarios con lentes de Cristal de Kathorn] Sin ellos no serás capaz de ver la entrada a las minas del Clan Rueda.}{}{}{}{gf2526 1, gf1035 1,mm 9, ru2027, ss7, gf1040 1, qu1015 4, gf2701 1, qu1017 2}
+{643}{Yo querer tus cositas para ojos.}{}{-4}{ps 4}{673}{}
+{652}{Yo querer tus cositas para ojos.}{}{-4}{ps -3}{662}{}
+{662}{Lo siento, estos son míos, tendrás que encontrar los tuyos.}{Lo siento, estos son míos, tendrás que encontrar los tuyos.}{}{}{}{}
+{663}{Vale, yo ir ahora.}{}{-4}{}{0}{}
+{672}{¡NO! ¡¡¡Tú dar mí AHORA!!!}{}{-4}{}{675}{re -5}
+{673}{Muy bien, pero debes prometerme que les hablarás de mí.}{Muy bien, pero debes prometerme que les hablarás de mí.}{}{}{}{}
+{674}{Dacuerdo, yo prometer.}{}{-4}{}{0}{in-2806, qu1042 2}
+{675}{¿Me estás amenazando?}{¿Me estás amenazando?}{}{}{}{}
+{676}{¡¡¡Tú dar mí cosita ojos YA!!!}{}{-4}{lf4 1}{0}{co, fl 522}
+{677}{¡¡¡Tú dar mí cosita ojos YA!!!}{}{-4}{lf4 0}{681}{}
+{678}{¡¡¡Yo necesitaaar cosita ojos!!!}{}{-4}{ps 15}{673}{}
+{679}{¡¡¡Yo necesitaaar cosita ojos!!!}{}{-4}{ps -14}{662}{re -5}
+{680}{Ya conseguiré mías. Taluego.}{}{-4}{}{0}{}
+{681}{Ten, cógelos. No quiero problemas.}{Ten, cógelos. No quiero problemas.}{}{}{}{}
+{682}{Uuuuu cosiiita ojos...}{}{-4}{}{0}{}
+{683}{Hola mi bobo amigo.}{Hola mi boba amiga.}{}{}{}{}
+{684}{Hula.}{}{-4}{re 21}{686}{}
+{685}{Hula.}{}{-4}{re -20}{689}{}
+{686}{Hola.}{Hola.}{}{}{}{}
+{687}{Hula.}{}{-4}{}{696}{re -2}
+{688}{No importar.}{}{-4}{}{0}{fl 700}
+{689}{Ya me estoy cansando de esto.}{Ya me estoy cansando de esto.}{}{}{}{}
+{690}{Hula.}{}{-4}{re 5}{0}{re -5}
+{691}{Hula.}{}{-4}{re -4}{0}{co, fl 699}
+{692}{Vale, yo ir ahora.}{}{-4}{}{0}{fl 700}
+{693}{Bien, vamos. Ya he estado aquí demasiado tiempo.}{Bien, vamos. Ya he estado aquí demasiado tiempo.}{}{}{}{}
+{694}{Vamos.}{}{5}{}{0}{}
+{695}{Tú no eres el tipo de persona con el que yo me veo viajando.}{Tú no eres el tipo de persona con el que yo me veo viajando.}{}{}{}{}
+{696}{¿Sí?}{¿Sí?}{}{}{}{}
+{697}{Hula.}{}{-4}{}{0}{re -2,fl 700}
+{698}{No importar.}{}{-4}{}{0}{fl 700}
+{699}{Basta. Ya he tenido bastante de todo esto.}{Basta. Ya he tenido bastante de todo esto.}{}{}{}{}
+{700}{Adiós.}{Adiós.}{}{}{}{}
+{701}{...Y yo te aseguro que soy un enano, y son comentarios como estos los que me convencen de que estoy tomando la decisión correcta diciendo: No, No Voy A Unirme A Ti. Así que no vuelvas a preguntarlo.}{...Y yo te aseguro que soy un enano, y son comentarios como estos los que me convencen de que estoy tomando la decisión correcta diciendo: No, No Voy A Unirme A Ti. Así que no vuelvas a preguntarlo.}{}{}{}{re -15}
+{702}{¿Puedo tener los anteojos entonces?}{}{10}{lf5 0}{732}{}
+{703}{Entonces puedes morir en una agudísima agonía.}{}{5}{}{0}{co,fl 522}
+{704}{Siento que digas eso. ¿Puedo hacerte algunas preguntas?}{}{5}{re 41}{526}{}
+{705}{Siento que digas eso. ¿Puedo hacerte algunas preguntas?}{}{5}{re -40}{317}{}
+{711}{E:}{}{5}{}{0}{}
+{712}{¿Qué? Eso es ridículo. ¿Dónde escuchaste semejante cosa?}{¿Qué? Eso es ridículo. ¿Dónde escuchaste semejante cosa?}{}{}{}{}
+{713}{De un enano que conocí en la ciudad.}{}{5}{}{714}{}
+{714}{Típico de un enano de ciudad.}{Típico de un enano de ciudad.}{}{}{}{}
+{721}{¿Puedo hacerte otra pregunta?}{}{5}{re 41}{526}{}
+{722}{¿Puedo hacerte otra pregunta?}{}{5}{re -40}{317}{}
+{723}{E:}{}{5}{}{0}{}
+{732}{No, tendrás que buscar los tuyos.}{No, tendrás que buscar los tuyos.}{}{}{}{}
+{733}{Pero te aseguro que no tienes nada que perder. Por favor escúchame.}{}{10}{}{195}{}
+{742}{E:}{}{5}{}{0}{}
+{743}{¿Por qué? Por qué sucedió esto, Alberich, por favor...}{¿Por qué? Por qué sucedió esto, Alberich, por favor...}{}{}{}{}
+{744}{Debes responderme una pregunta.}{}{5}{gf1035 0}{749}{}
+{745}{Debes responderme una pregunta.}{}{5}{gf1035 1}{830}{}
+{749}{¿Preguntas?}{¿Preguntas?}{}{}{}{}
+{750}{¿Dónde están los enanos del Clan Montaña Negra?}{}{5}{gf1035 0}{755}{}
+{751}{¿Dónde está tu clan? El Clan Rueda.}{}{5}{lf0 1}{799}{}
+{755}{Se fue...}{Se fue...}{}{}{}{}
+{756}{¿Se fue a dónde? ¿A alguna parte de la isla?}{}{5}{}{760}{}
+{757}{¿Dónde está tu clan? El Clan Rueda.}{}{5}{lf0 1}{799}{}
+{760}{Nunca en la isla...}{Nunca en la isla...}{}{}{}{ru2026}
+{761}{¿Entonces dónde están?}{}{5}{}{773}{}
+{773}{Lejos...  En nombre de Alberich, por favor, déjame descansar...}{Lejos...  En nombre de Alberich, por favor, déjame descansar...}{}{}{}{}
+{774}{¿Pero dónde están?}{}{5}{}{755}{}
+{779}{A qué clan perteneces.}{}{5}{lf0 0}{789}{}
+{780}{¿Dónde está tu clan? El Clan Rueda.}{}{5}{lf0 1}{799}{}
+{781}{Necesito respuestas.}{}{5}{}{789}{}
+{782}{E:}{}{5}{}{0}{}
+{789}{El Clan de la Rueda...}{El Clan de la Rueda...}{}{}{}{}
+{790}{¿Dónde puedo encontrar al Clan Rueda?}{}{5}{}{799}{}
+{799}{En las profundidades de las Montañas Grises... allí. [Señala la ubicación en tu mapa.]}{En las profundidades de las Montañas Grises... allí. [Señala la ubicación en tu mapa.]}{}{}{}{mm 9, gf1040 1, ss7, qu1015 4, gf2701 1}
+{800}{¿Hay algo que deba saber antes de ir allí?}{}{5}{}{809}{}
+{809}{Sí...}{Sí...}{}{}{}{}
+{810}{¿Qué es lo que necesito saber?}{}{5}{}{819}{}
+{811}{E:}{}{5}{}{0}{}
+{819}{Para entrar... Debes tener ojos nuevos...}{Para entrar... Debes tener ojos nuevos...}{}{}{}{}
+{820}{¿Quieres decir anteojos?}{}{12}{}{826}{}
+{821}{No comprendo. ¿Qué quieres decir?}{}{5}{}{823}{}
+{822}{E:}{}{5}{}{0}{}
+{823}{Ojos nuevos...de vidrio...}{Ojos nuevos...de vidrio...}{}{}{}{}
+{824}{¿Quieres decir anteojos?}{}{12}{}{826}{}
+{825}{Tengo otra pregunta.}{}{5}{}{830}{}
+{826}{Sí...  Kathorn...}{Sí...  Kathorn...}{}{}{}{gf1035 1, gf2526 1, ru2027, gf2701 1}
+{827}{Tengo otra pregunta.}{}{5}{}{830}{}
+{828}{E:}{}{5}{}{0}{}
+{830}{No tengo respuestas...}{No tengo respuestas...}{}{}{}{}
+{831}{Conozco la ubicación de tu clan.}{}{5}{}{833}{}
+{832}{E:}{}{5}{}{0}{}
+{833}{¿Preguntas?}{¿Preguntas?}{}{}{}{}
+{834}{Voy a matarlos a todos, y es por tu culpa.}{}{5}{}{842}{al -2}
+{835}{E:}{}{5}{}{0}{}
+{836}{¿Sabes de alguna cosa que necesite antes de ir allí?}{}{5}{gf1035 0}{823}{}
+{842}{¡¡¡NO!!! [El espíritu de Thorvald se retuerce de dolor.]}{¡¡¡NO!!! [El espíritu de Thorvald se retuerce de dolor.]}{}{}{}{}
+{843}{Y dejaré su cuerpo al aire libre.}{}{5}{lf6 0}{846}{lf6 1, al -10}
+{844}{Será hermoso. Cientos de enanos muertos.}{}{5}{lf61}{846}{al -10}
+{845}{E:}{}{5}{}{0}{}
+{846}{¡¡¡ MI PUEBLO !!! [El espíritu de Thorvald se retuerce y grita de dolor.]}{¡¡¡ MI PUEBLO !!! [El espíritu de Thorvald se retuerce y grita de dolor.].]}{}{}{}{}
+{848}{Ahora me pondré en marcha. Tengo que matar a algunos enanos.}{}{5}{}{0}{al -20,fl 846}
+{854}{No me detendré hasta que esté muerto hasta el último.}{}{5}{}{842}{al -10}
+{855}{E:}{}{5}{}{0}{}
+{857}{¿Qué? ¡Un enano no mantiene su nombre en secreto! Está orgulloso de él, ¡y se lo dirá a todo el mundo! ¿Quién te dijo semejante estupidez?}{¿Qué? ¡Un enano no mantiene su nombre en secreto! Está orgulloso de él, ¡y se lo dirá a todo el mundo! ¿Quién te dijo semejante estupidez?}{}{}{}{}
+{858}{Uh... ¿Magnus? ¿Cómo explicas esto?}{}{5}{}{-24}{}
+{869}{¿Sí? ¿Qué es lo que querías?}{¿Sí? ¿Qué es lo que querías?}{}{}{}{}
+{870}{B:}{}{1}{wa 0}{}{}
+{871}{K:}{}{1}{wa 0}{878}{}
+{872}{Thorvald, me gustaría que hicieras algo por mí...}{}{5}{wa 0}{886}{}
+{873}{Thorvald, yo necesitar tú hacer algo.}{}{-4}{wa 0}{886}{}
+{874}{Ya puedes dejar de esperar, Thorvald.}{}{5}{wa 1}{913}{uw 1 899}
+{875}{¡Deja de esperar, Thorvald!}{}{-4}{wa 1}{913}{uw 1 899}
+{876}{E:}{}{1}{}{0}{}
+{878}{¿Qué necesitas saber?}{¿Qué necesitas saber?}{}{}{}{}
+{879}{Thorvald, me gustaría saber algunas cosas sobre ti...}{}{5}{}{}{ce}
+{880}{¿Qué deberíamos hacer ahora?}{}{5}{}{923}{}
+{881}{Thorvald, ¡yo querer saber cosas tuyas!}{}{-4}{}{}{ce}
+{882}{Thorvald, ¿qué tú pensar nosotros hacer ahora?}{}{-4}{}{923}{}
+{883}{¿Qué sabes de este lugar?}{}{5}{ia-9}{927}{}
+{884}{¿Qué sabes de este lugar?}{}{5}{ia 9}{930}{}
+{885}{E:}{}{1}{}{0}{}
+{886}{Yo no soy alguien que acepte órdenes, pero supongo que podría hacer una excepción...}{Yo no soy alguien que acepte órdenes, pero supongo que podría hacer una excepción...}{}{}{}{}
+{887}{Muévete Thorvald.}{}{5}{}{0}{so}
+{888}{¡Tú irte lejos Thorvald!}{}{-4}{}{0}{so}
+{889}{Acércate un poco, Thorvald.}{}{5}{}{0}{sc}
+{890}{¡Venir aquí, Thorvald!}{}{-4}{}{0}{sc}
+{891}{Espera aquí un momento...}{}{5}{}{902}{wa}
+{892}{Uh... Yo esperar acá minuto...}{}{-4}{}{902}{wa}
+{895}{Creo que será mejor que abandones el grupo.}{}{5}{}{905}{lv}
+{896}{Yo no querer más tú en grupo...}{}{-4}{}{905}{lv}
+{897}{[Volver.]}{}{1}{}{869}{}
+{899}{Listo para partir cuando gustes...}{Listo para partir cuando gustes...}{}{}{}{}
+{900}{E:}{}{1}{}{0}{}
+{902}{Bueno, no esperaré mucho. Date prisa con eso...}{Bueno, no esperaré mucho. Date prisa con eso...}{}{}{}{}
+{903}{E:}{}{1}{}{0}{}
+{905}{Hmmph. Ya debería saber lo que pasa al unirse a un extranjero. Me las arreglo mejor solo de todos modos. Por fin te me he sacado de encima...}{Hmmph. Ya debería saber lo que pasa al unirse a una extranjera. Me las arreglo mejor solo de todos modos. Por fin te me he sacado de encima...}{}{}{}{lf31 1}
+{906}{E:}{}{1}{}{0}{}
+{908}{Así que... ¿Has decidido volver? ¿Qué buscas por aquí muchacho?}{Así que... ¿Has decidido volver? ¿Qué buscas por aquí muchacha?}{}{}{}{}
+{909}{Me preguntaba si... ¿Podrías volver a unirte a mí Thorvald?}{}{5}{}{913}{jo 1 916}
+{910}{Thorvald, ¿tú querer unir con mí otra vez?}{}{-4}{}{913}{jo 1 916}
+{911}{E:}{}{1}{}{0}{}
+{913}{¿Hay algo más que necesites muchacho?}{¿Hay algo más que necesites muchacha?}{}{}{}{}
+{914}{E:}{}{1}{}{0}{}
+{916}{Sí, pero vayamos hasta el maldito Clan Rueda, y deprisa...}{Sí, pero vayamos hasta el maldito Clan Rueda, y deprisa...}{}{}{}{lf31 0}
+{917}{E:}{}{1}{}{0}{}
+{919}{¿Qué demonios? ¿Qué te hace pensar que me puedes dejar esperando por tanto tiempo? He descerebrado a hombres por mucho menos...}{¿Qué demonios? ¿Qué te hace pensar que me puedes dejar esperando por tanto tiempo? He descerebrado a hombres por mucho menos...}{}{}{}{}
+{920}{¿Thorvald, te gustaría unirte a mí otra vez?}{}{5}{}{913}{jo 1 916}
+{921}{¡Tú unir con mí otra vez!}{}{-4}{}{913}{jo 1 916}
+{923}{Ahora mismo, será mejor que comencemos a regresar al Clan Rueda. No estaré esperándote toda la vida...}{Ahora mismo, será mejor que comencemos a regresar al Clan Rueda. No estaré esperándote toda la vida...}{}{}{}{}
+{924}{K:}{}{1}{}{869}{}
+{925}{E:}{}{1}{}{0}{}
+{927}{Hasta donde yo sé muchacho, éste no es el verdadero Clan Rueda. Será mejor que lleguemos al de VERDAD pronto...}{Hasta donde yo sé muchacha, éste no es el verdadero Clan Rueda. Será mejor que lleguemos al de VERDAD pronto...}{}{}{}{}
+{928}{K:}{}{1}{}{869}{}
+{929}{E:}{}{1}{}{0}{}
+{930}{Sí. Esto es mi hogar... el Clan Rueda. Cuanto tiempo...}{Sí. Esto es mi hogar... el Clan Rueda. Cuanto tiempo...}{}{}{}{}
+{931}{K:}{}{1}{}{869}{}
+{932}{E:}{}{1}{}{0}{}
+{933}{¡Ahhh! ¡Es verdaderamente maravilloso estar fuera de esa horrible isla! ¡Venga, vayamos hasta el Clan Rueda!}{¡Ahhh! ¡Es verdaderamente maravilloso estar fuera de esa horrible isla! ¡Venga, vayamos hasta el Clan Rueda!}{}{}{}{}
+{934}{¿Qué estamos haciendo aquí? Me gustaría ir a casa, al Clan Rueda. ¡He estado lejos demasiado tiempo!}{¿Qué estamos haciendo aquí? Me gustaría ir a casa, al Clan Rueda. ¡He estado lejos demasiado tiempo!}{}{}{}{}
+{935}{Está muy claro que no tienes ninguna intención de llevarme de vuelta a mi clan, así que me pondré en camino yo solo. Gracias por rescatarme.}{Está muy claro que no tienes ninguna intención de llevarme de vuelta a mi clan, así que me pondré en camino yo solo. Gracias por rescatarme..}{}{}{}{}

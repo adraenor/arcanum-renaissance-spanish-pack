@@ -1,0 +1,40 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:9, 11}{}{1}{}{25}{}
+{4}{¿Qué clase de mercancías lleváis aquí?}{}{5}{}{30}{}
+{5}{Uh...  ¿Qué tener tú aquí?}{}{-4}{}{30}{}
+{6}{C:}{}{1}{}{25}{}
+{7}{E:}{}{1}{}{0}{}
+{8}{Ahh...  Percibo que tengo ante mí a un gran mago.  Me siento muy honrado.  ¿Cómo puedo ayudaros, buen señor?}{Ahh...  Percibo que tengo ante mí a una gran maga.  Me siento muy honrado.  ¿Cómo puedo ayudaros, señora?}{}{}{}{re +10}
+{9}{T:9, 11}{}{1}{}{25}{}
+{10}{¿Qué clase de mercancías lleváis aquí?}{}{5}{}{30}{}
+{11}{Uh...  ¿Qué tener tú aquí?}{}{-4}{}{30}{}
+{12}{B:}{}{1}{}{25}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{Me honráis al volver, @pcname@.  Muchas gracias, teneros como cliente es un generoso presente por vuestra parte.  ¿Estáis interesado en algo en particular en esta visita?}{Me honráis al volver, @pcname@.  Muchas gracias, teneros como cliente es un generoso presente por vuestra parte.  ¿Estáis interesada en algo en particular en esta visita?}{}{}{}{}
+{15}{T:9, 11}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{C:}{}{1}{}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Ahh...  Percibo que tengo ante mí a un hombre de una gran sabiduría.  Me siento muy honrado al conocer a un tecnólogo tan prestigioso.  ¿En qué puedo ayudaros?}{Ahh...  Percibo que tengo ante mí a una mujer de una gran sabiduría.  Me siento muy honrado al conocer a una tecnóloga tan prestigiosa.  ¿En qué puedo ayudaros?}{}{}{}{re +10}
+{20}{T:9, 11}{}{1}{}{25}{}
+{21}{¿Qué clase de mercancías lleváis aquí?}{}{5}{}{30}{}
+{22}{Uh...  ¿Qué tener tú aquí?}{}{-4}{}{30}{}
+{23}{B:}{}{1}{}{25}{}
+{24}{E:}{}{1}{}{0}{}
+{25}{¿Hay algo más que pueda hacer por vos, señor?}{¿Hay algo más que pueda hacer por vos, señora?}{}{}{}{}
+{26}{T:9, 11}{}{1}{}{25}{}
+{27}{C:}{}{1}{}{25}{}
+{28}{B:}{}{1}{}{25}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Yo vendo una extensa variedad de productos de todo tipo.  Todos ellos de una calidad y manufactura excelentes.  ¡Ya veo que estáis asombrado por mi selección! Pero no lo estéis.  Miradlo bien todo, y si precisáis de mi ayuda, hacédmelo saber.}{Yo vendo una extensa variedad de productos de todo tipo.  Todos ellos de una calidad y manufactura excelentes.  ¡Ya veo que estáis asombrada por mi selección! Pero no lo estéis.  Miradlo bien todo, y si precisáis de mi ayuda, hacédmelo saber.}{}{}{}{}
+{31}{T:9, 11}{}{1}{}{25}{}
+{32}{C:}{}{1}{}{25}{}
+{33}{B:}{}{1}{}{25}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{¿Qué es lo que queréis, señor?}{¿Qué es lo que queréis, señora?}{}{}{}{}
+{36}{T:9, 11}{}{1}{}{25}{}
+{37}{B:}{}{1}{}{25}{}
+{38}{C:}{}{1}{}{25}{}
+{39}{E:}{}{1}{}{0}{}
+

@@ -1,0 +1,216 @@
+{1}{¡¡¡Ahhhhh!!!  ¡¡¡Sí!!!  ¡¡¡Mi carne ha sido restaurada!!! [El hombre ante ti ríe de manera siniestra.]  Había olvidado los placeres, los sentimientos, el flujo de la sangre por mis venas.  ¡Es todo un éxtasis...!}{¡¡¡Ahhhhh!!!  ¡¡¡Sí!!!  ¡¡¡Mi carne ha sido restaurada!!! [El hombre ante ti ríe de manera siniestra.]  Había olvidado los placeres, los sentimientos, el flujo de la sangre por mis venas.  ¡Es todo un éxtasis...!}{}{1}{}{}
+{2}{¿Quién sois?}{}{5}{}{5}{}
+{3}{Uh... ¿Quién ser tú?}{}{-4}{}{5}{}
+{5}{[Te mira sorprendido, como si hubiese olvidado que estabas allí.]  ¿Yo?  Soy Torian Kel, Comandante de las Legiones Grises de la Derian-Ka.  [Mira a su alrededor, a ti y al templo circundante.]  ¿Cuántos años han pasado...?  Todo esto, y tú... tan desconocido...}{[Te mira sorprendido, como si hubiese olvidado que estabas allí.]  ¿Yo?  Soy Torian Kel, Comandante de las Legiones Grises de la Derian-Ka.  [Mira a su alrededor, a ti y al templo circundante.]  ¿Cuántos años han pasado...?  Todo esto, y tú... tan desconocido...}{}{2}{}{}
+{6}{No lo sé... ¿Cuánto tiempo lleváis en ese estado?}{}{5}{}{9}{}
+{7}{¿Cuánto tiempo tú ser esqueleto...?}{}{-4}{}{9}{}
+{9}{Yo... no lo sé.  Yo era un guerrero, invocado desde la tumba para servir en las legiones de muertos vivientes de la Derian-Ka.  Luchamos una gran batalla con el... ¿Qué era...? Hace tantos años, y yo soy el único que queda... [Un gran dolor se refleja en sus facciones.]  Solo, tan solo...}{Yo... no lo sé.  Yo era un guerrero, invocado desde la tumba para servir en la legión de muertos vivientes de la Derian-Ka.  Luchamos una gran batalla con el... ¿Qué era...? Hace tantos años, y yo soy el único que queda... [Un gran dolor se refleja en sus facciones.]  Solo, tan solo...}{}{3}{}{}
+{10}{Torian Kel... Tengo muchas preguntas.  ¿Podríais responderlas?}{}{5}{}{15}{}
+{11}{Entiendo.  Bien, que tengáis suerte.  Buenos días.}{}{5}{}{0}{}
+{12}{Uh... Yo no entender.  ¿Yo hacer tú preguntas...?}{}{-4}{}{15}{}
+{13}{Bueno, ¡al menos tú ahora tener piel!  A-diós...}{}{-4}{}{0}{}
+{15}{[El guerrero sale de su trance con un ligero estremecimiento, volviéndose hacia ti.]  Perdonadme.  Tengo una deuda de gratitud con vos.  [Apoya un brazo sobre su pecho, inclinándose levemente.]  ¿Qué preguntas tenéis?}{[El guerrero sale de su trance con un ligero estremecimiento, volviéndose hacia ti.]  Perdonadme.  Tengo una deuda de gratitud con vos.  [Apoya un brazo sobre su pecho, inclinándose levemente.]  ¿Qué preguntas tenéis?}{}{4}{}{lf4 1}
+{16}{La verdad, tengo unas cuantas.  ¿Tenéis unos minutos?}{}{5}{}{25}{}
+{18}{¡Yo tener montón de preguntas!}{}{-4}{}{25}{}
+{19}{E:}{}{1}{}{0}{}
+{21}{¿Sí?  ¿Qué es lo que queréis, desconocido?}{¿Sí?  ¿Qué es lo que queréis, desconocida?}{}{5}{}{}
+{22}{K:}{}{1}{}{25}{}
+{23}{E:}{}{1}{}{0}{}
+{25}{Por supuesto...}{Por supuesto...}{}{6}{}{}
+{26}{Tengo algunas preguntas sobre la Derian-Ka...}{}{5}{}{37}{}
+{27}{¿Qué lugar es éste?}{}{5}{}{113}{}
+{28}{¿Qué vais a hacer ahora, Torian Kel?}{}{5}{lf3 1}{117}{}
+{29}{¿Estáis seguro de que no queréis uniros a mí?}{}{5}{lf2 1}{123}{}
+{31}{¿Qué querer decir... De-ron-car?}{}{-4}{}{37}{}
+{32}{¿Qué ser este lugar?}{}{-4}{}{113}{}
+{33}{¿Qué hacer tú ahora, Tardan?}{}{-4}{}{117}{}
+{34}{¿Tú querer venir con yo?}{}{-4}{}{123}{}
+{35}{E:}{}{1}{}{0}{}
+{37}{¿Qué es lo que queréis saber sobre la Derian-Ka?}{¿Qué es lo que queréis saber sobre la Derian-Ka?}{}{7}{}{}
+{38}{¿Quiénes eran?}{}{5}{}{49}{}
+{39}{¿Qué eran las Legiones Grises?}{}{5}{}{74}{}
+{40}{¿Qué decíais sobre una gran batalla?}{}{5}{}{80}{}
+{41}{Habéis dicho que sois 'el último'... ¿Qué significa eso?}{}{5}{lf1 1}{92}{}
+{42}{Unas preguntas más generales...}{}{5}{}{25}{}
+{43}{¿Quién ser ellos?}{}{-4}{}{49}{}
+{44}{¿Qué ser 'Le-g-g-iones Gr-rises'?}{}{-4}{}{74}{}
+{45}{¿Tú decir tú estar en gran batalla...?}{}{-4}{}{80}{}
+{46}{Uh... tú decir 'el último'...}{}{-4}{lf1 1}{92}{}
+{47}{¡Otras preguntas!}{}{-4}{}{25}{}
+{49}{La Derian-Ka era la antigua Orden de los Muertos, formada por los discípulos del gran nigromante, Kerghan, en los años que siguieron a su destierro.  Era una sociedad secreta, desconocida durante años, que practicaba las artes de la Nigromancia Negra...}{La Derian-Ka era la antigua Orden de los Muertos, formada por los discípulos del gran nigromante, Kerghan, en los años que siguieron a su destierro.  Era una sociedad secreta, desconocida durante años, que practicaba las artes de la Nigromancia Negra...}{}{8}{}{}
+{50}{¿Por qué era tan secreta?  ¿Qué hacían?}{}{5}{pa 6577, lf5 0}{56}{lf5 1}
+{51}{¿Por qué era tan secreta?  ¿Qué hacían?}{}{5}{pa -6577, lf5 0}{60}{}
+{52}{¿Por qué era tan secreta?  ¿Qué hacían?}{}{5}{pa 6577, lf5 1}{56}{lf5 1}
+{53}{¿Por qué era tan secreta?  ¿Qué hacían?}{}{5}{pa -6577, lf5 1}{60}{}
+{54}{¿Por qué tan secreta?  ¿Ellos hacer cosas malas?}{}{-4}{}{60}{}
+{56}{[Mira a Geoffrey, inclinándose levemente.]  Quizás deberíais preguntarle a vuestro compañero.  Él es de la Derian-Ka... Puedo sentirlo.  Saludos, señor...}{[Mira a Geoffrey, inclinándose levemente.]  Quizás deberíais preguntarle a vuestro compañero.  Él es de la Derian-Ka... Puedo sentirlo.  Saludos, señor...}{}{9}{}{}
+{57}{¿Eh... Geoffrey?  ¿De qué está hablando...?}{}{5}{}{-13}{}
+{60}{Quizás las cosas sean diferentes ahora, pero la práctica de las artes nigrománticas oscuras estuvo prohibida durante muchos años.  La Derian-Ka vivió en las sombras durante siglos, esgrimiendo su magia oscura tras puertas cerradas, descubriendo los secretos del mundo de los espíritus... Envenenamiento de almas, alzamiento de muertos vivientes [Se señala a sí mismo.], conversaciones con los espíritus del más allá...}{Quizás las cosas sean diferentes ahora, pero la práctica de las artes nigrománticas oscuras estuvo prohibida durante muchos años.  La Derian-Ka vivió en las sombras durante siglos, esgrimiendo su magia oscura tras puertas cerradas, descubriendo los secretos del mundo de los espíritus... Envenenamiento de almas, alzamiento de muertos vivientes [Se señala a sí mismo.], conversaciones con los espíritus del más allá...}{}{10}{}{}
+{61}{¿Qué les ocurrió? }{}{5}{}{64}{}
+{62}{¿Qué ocurrir a ellos?}{}{-4}{}{64}{}
+{64}{Hubo un gran cisma en la Orden.  Dentro de la Derian-Ka había una orden de asesinos.  Se les llamaba La Mano de los Moloqueos, y durante siglos fueron el arma silenciosa de la Derian-Ka, una defensa letal contra el mundo y sus prejuicios.  Pero un día, la Mano se volvió contra la Orden, y hubo una guerra entre ellos...}{Hubo un gran cisma en la Orden.  Dentro de la Derian-Ka había una orden de asesinos.  Se les llamaba La Mano de los Moloqueos, y durante siglos fueron el arma silenciosa de la Derian-Ka, una defensa letal contra el mundo y sus prejuicios.  Pero un día, la Mano se volvió contra la Orden, y hubo una guerra entre ellos...}{}{11}{}{}
+{65}{¿Y entonces?  ¿Qué causó el cisma...?}{}{5}{}{68}{}
+{66}{Uh... ¿Qué pasar a Mano?}{}{-4}{}{68}{}
+{68}{Nunca supe qué causó esa ruptura.  Pero, a causa de ella, las Legiones Grises fueron invocadas...}{Nunca supe qué causó esa ruptura.  Pero, a causa de ella, las Legiones Grises fueron invocadas...}{}{12}{}{}
+{69}{¿Qué eran las Legiones Grises?}{}{5}{}{74}{}
+{70}{¿Qué ser 'Lec-ch-ch-iones Gr-rises'?}{}{-4}{}{74}{}
+{71}{K:}{}{1}{}{37}{}
+{72}{E:}{}{1}{}{0}{}
+{74}{Las Legiones Grises eran un gran ejército de muertos vivientes, alzados por la Derian-Ka para protegerse de la Mano de los Moloqueos.  Nuestro único propósito era erradicar cualquier vestigio de la Mano, de modo que la Orden pudiera continuar...}{Las Legiones Grises eran un gran ejército de muertos vivientes, alzados por la Derian-Ka para protegerse de la Mano de los Moloqueos.  Nuestro único propósito era erradicar cualquier vestigio de la Mano, de modo que la Orden pudiera continuar...}{}{13}{}{}
+{75}{¿Qué decíais sobre una gran batalla?}{}{5}{}{80}{}
+{76}{¿Tú decir tú estar en gran batalla...?}{}{-4}{}{80}{}
+{77}{K:}{}{1}{}{37}{}
+{78}{E:}{}{1}{}{0}{}
+{80}{[Torian Kel parece ensimismado, sus ojos perdidos en la lejanía.]  Éramos 10.000, fuertes, audaces y unidos.  En pie sobre aquel campo de batalla, con el cielo oscurecido reflejándose en nuestra negra y bruñida Armadura del Horror... Los Sementales Sombríos de la caballería pateando el suelo tras las interminables columnas de los piqueros de rostro imperturbable. Hacía frío, pero no teníamos aliento... El aire estaba tan inmóvil...}{Torian Kel parece ensimismado, sus ojos perdidos en la lejanía.]  Éramos 10.000, fuertes, audaces y unidos.  En pie sobre aquel campo de batalla, con el cielo oscurecido reflejándose en nuestra negra y bruñida Armadura del Horror... Los Sementales Sombríos de la caballería pateando el suelo tras las interminables columnas de los piqueros de rostro imperturbable. Hacía frío, pero no teníamos aliento... El aire estaba tan inmóvil...}{}{14}{}{}
+{81}{¿Y la Mano?}{}{5}{}{84}{}
+{82}{¿Qué pasar con Mano Memosquea?}{}{-4}{}{84}{}
+{84}{¿La Mano?  Sí, la Mano... [Una mirada de dolor y remordimiento.]  Los de La Mano eran los más grandes guerreros de su época.  Rápidos, letales, precisos. Estaban frente a nosotros, en la vertiente opuesta.  Armaduras ligeras, rostros enmascarados... Sus arqueros armados con grandes arcos élficos, casi tan altos como ellos.  [Su voz es ahora un susurro.]  Y fuego, desconocido, muchísimo fuego...}{¿La Mano?  Sí, la Mano... [Una mirada de dolor y remordimiento.]  Los de La Mano eran los más grandes guerreros de su época.  Rápidos, letales, precisos. Estaban frente a nosotros, en la vertiente opuesta.  Armaduras ligeras, rostros enmascarados... Sus arqueros armados con grandes arcos élficos, casi tan altos como ellos.  [Su voz es ahora un susurro.]  Y fuego, desconocida, muchísimo fuego...}{}{15}{}{}
+{85}{¿Y hubo una batalla?}{}{5}{}{88}{}
+{86}{¿Luchasteis contra ellos?}{}{-4}{}{88}{}
+{88}{Oh, sí... hubo una batalla como Arcanum nunca había conocido y quizás nunca vuelva a conocer otra igual.  La Mano se lanzó contra nosotros, los sin muerte, una y otra vez.  Cortaban el brazo que blandía la espada, quemaban el cuerpo que sostenía el brazo, destruían las almas dentro de esos cuerpos... veréis, ellos tampoco desconocían las artes mágicas...}{Oh, sí... hubo una batalla como Arcanum nunca había conocido y quizás nunca vuelva a conocer otra igual.  La Mano se lanzó contra nosotros, los sin muerte, una y otra vez.  Cortaban el brazo que blandía la espada, quemaban el cuerpo que sostenía el brazo, destruían las almas dentro de esos cuerpos... veréis, ellos tampoco desconocían las artes mágicas...}{}{16}{}{}
+{89}{¿Y las Legiones Grises fueron derrotadas?}{}{5}{}{92}{}
+{90}{¿Mano ganar a Legiones Grises?}{}{-4}{}{92}{}
+{92}{Sí... Las Legiones Grises cayeron ese día, pero también lo hicieron muchos de la Mano de los Moloqueos.  Apenas un puñado de soldados de ambos bandos salieron tambaleándose del campo de batalla, y la historia les olvidó.  Nunca más se volvió a saber nada sobre la Derian-Ka...}{Sí... Las Legiones Grises cayeron ese día, pero también lo hicieron muchos de la Mano de los Moloqueos.  Apenas un puñado de soldados de ambos bandos salieron tambaleándose del campo de batalla, y la historia les olvidó.  Nunca más se volvió a saber nada sobre la Derian-Ka...}{}{17}{}{lf1 1}
+{93}{Habéis dicho que sois 'el último'... ¿Qué significa eso?}{}{5}{}{98}{}
+{94}{Uh... tú decir 'el último'...}{}{-4}{}{98}{}
+{95}{K:}{}{1}{}{37}{}
+{96}{E:}{}{1}{}{0}{}
+{98}{Como dije antes, hubo un puñado de Legionarios Grises que sobrevivió.  Como éramos muertos vivientes, vagamos por las tierras de Arcanum durante siglos, tratando de mantenernos ocultos a los ojos del hombre.  Pero la carne, incluso la carne de los muertos vivientes, no dura eternamente.  Poco a poco, año tras año, nuestros envoltorios terrenales se pudrieron...}{Como dije antes, hubo un puñado de Legionarios Grises que sobrevivió.  Como éramos muertos vivientes, vagamos por las tierras de Arcanum durante siglos, tratando de mantenernos ocultos a los ojos del hombre.  Pero la carne, incluso la carne de los muertos vivientes, no dura eternamente.  Poco a poco, año tras año, nuestros envoltorios terrenales se pudrieron...}{}{18}{}{}
+{99}{De ahí que fueseis un esqueleto hasta hace unos momentos...}{}{5}{}{102}{}
+{100}{¡Por eso tú ser antes esqueleto!}{}{-4}{}{102}{}
+{102}{Sí... Y yo tuve suerte.  ¿Veis esos montones de polvo dispersos por ahí?  Son los últimos restos de mis compañeros.  Muertos, pero no fallecidos... veréis, sus almas aún se encuentran atrapadas en este plano.  Atadas para siempre a sus restos terrenales.  Una maldición... una cruel y despiadada maldición...}{Sí... Y yo tuve suerte.  ¿Veis esos montones de polvo dispersos por ahí?  Son los últimos restos de mis compañeros.  Muertos, pero no fallecidos... veréis, sus almas aún se encuentran atrapadas en este plano.  Atadas para siempre a sus restos terrenales.  Una maldición... una cruel y despiadada maldición...}{}{19}{}{}
+{103}{¿No hay nada que pueda hacerse?}{}{5}{}{106}{}
+{104}{¿Qué poder hacer?}{}{-4}{}{106}{}
+{106}{No hay nada que yo pueda hacer.  El estanque de Sangre de Dragón puede restaurar la carne, pero incluso eso tiene límites.  Nada podrá alzar jamás a mis camaradas desde el polvo.  Ellos seguirán viviendo... sin voz, sin sueños, sin visión...}{No hay nada que yo pueda hacer.  El estanque de Sangre de Dragón puede restaurar la carne, pero incluso eso tiene límites.  Nada podrá alzar jamás a mis camaradas desde el polvo.  Ellos seguirán viviendo... sin voz, sin sueños, sin visión...}{}{20}{}{lf3 1}
+{107}{¿Qué haréis vos ahora, Torian?}{}{5}{}{117}{}
+{108}{¿Qué hacer tú ahora, Tardan?}{}{-4}{}{117}{}
+{109}{K:}{}{1}{}{25}{}
+{110}{E:}{}{1}{}{0}{}
+{113}{Éste fue el templo más importante de la Derian-Ka.  Cuando la batalla entre la Legión Gris Y la Mano de los Moloqueos hubo terminado, volvimos aquí con la esperanza de encontrar a nuestros amos.  Nunca regresaron...}{Éste fue el templo más importante de la Derian-Ka.  Cuando la batalla entre la Legión Gris Y la Mano de los Moloqueos hubo terminado, volvimos aquí con la esperanza de encontrar a nuestros amos.  Nunca regresaron...}{}{21}{}{}
+{114}{Esperad... tengo unas preguntas sobre la Derian-Ka...}{}{5}{}{37}{}
+{115}{K:}{}{1}{}{25}{}
+{116}{E:}{}{1}{}{0}{}
+{117}{¿Ahora?  No lo sé... Yo no pertenezco aquí... Esto no se parece en nada al mundo que yo recuerdo.  Todo lo que conozco es guerra y muerte... incluso después de todos estos siglos, todavía sigo sintiendo la sed de sangre, la necesidad de luchar.  Pero, sobre todo, deseo liberar al resto de mis compañeros como yo he sido liberado.  Quizás intente encontrar la manera de hacerlo...}{¿Ahora?  No lo sé... Yo no pertenezco aquí... Esto no se parece en nada al mundo que yo recuerdo.  Todo lo que conozco es guerra y muerte... incluso después de todos estos siglos, todavía sigo sintiendo la sed de sangre, la necesidad de luchar.  Pero, sobre todo, deseo liberar al resto de mis compañeros como yo he sido liberado.  Quizás intente encontrar la manera de hacerlo...}{}{22}{}{}
+{118}{Hmmm.  Quizás deberíais venir conmigo...}{}{5}{}{123}{}
+{119}{Os deseo suerte, Torian Kel.  Que tengáis un buen día...}{}{5}{}{0}{}
+{120}{Uh... ¿Igual tú querer quedar con yo...?}{}{-4}{}{123}{}
+{121}{¡Vale!  A-diós...}{}{-4}{}{0}{}
+{123}{¿Ir con vos?  ¿Pero, por qué?  Tú y yo somos de mundos diferentes, desconocido.  Yo soy un guerrero sin muerte, alzado para derramar sangre en defensa de una orden desaparecida ya hace mucho.  Lo único que me queda son mis recuerdos, y mi misión desesperada...}{¿Ir con vos?  ¿Pero, por qué?  Tú y yo somos de mundos diferentes, desconocida.  Yo soy un guerrero sin muerte, alzado para derramar sangre en defensa de una orden desaparecida ya hace mucho.  Lo único que me queda son mis recuerdos, y mi misión desesperada...}{}{23}{}{lf2 1}
+{124}{Yo también estoy buscando algo. Quizás podamos encontrar las respuestas juntos.}{}{5}{}{129}{}
+{125}{Tenéis razón.  Que tengáis un buen día...}{}{5}{}{0}{}
+{126}{Uh... ¡Igual encontrar cosas juntos!}{}{-4}{}{129}{}
+{127}{Uh... Yo pensar tú tener razón.  A-diós...}{}{-4}{}{0}{}
+{129}{[Se queda en silencio un rato, considerándolo.]  Quizás tengáis razón...}{[Se queda en silencio un rato, considerándolo.]  Quizás tengáis razón...}{}{24}{}{}
+{130}{¿Entonces... os uniréis a mí?}{}{5}{}{140}{jo 0 133}
+{131}{¿Entonces... tú querer venir con yo?}{}{-4}{}{140}{jo 0 133}
+{133}{Sí.  Puede que incluso encontremos nuestras respuestas en el mismo lugar.  Iré con vos, y lucharé a vuestro lado.  ¿Cuál es vuestro nombre, desconocido?}{Sí.  Puede que incluso encontremos nuestras respuestas en el mismo lugar.  Iré con vos, y lucharé a vuestro lado.  ¿Cuál es vuestro nombre, desconocida?}{}{25}{}{}
+{134}{Me llamo @PCNAME@.}{}{5}{}{137}{}
+{135}{Yo llamar @PCNAME@.}{}{-4}{}{137}{}
+{137}{Ya que estoy en deuda contigo, @PCNAME@, me comprometo a luchar a tu lado hasta... bueno, hasta que ya no pueda hacerlo...}{Ya que estoy en deuda contigo, @PCNAME@, me comprometo a luchar a tu lado hasta... bueno, hasta que ya no pueda hacerlo...}{}{26}{}{}
+{138}{E:}{}{1}{}{0}{}
+{140}{¿Alguna cosa más?}{¿Alguna cosa más?}{}{27}{}{}
+{141}{K:}{}{1}{}{25}{}
+{142}{E:}{}{1}{}{0}{}
+{145}{¿Qué necesitas?}{¿Qué necesitas?}{}{28}{}{}
+{146}{B:}{}{1}{wa 0}{}{}
+{147}{Me gustaría que hicieras algo por mí, Torian Kel...}{}{5}{wa 0}{264}{}
+{148}{¡Tú hacer algo por yo!}{}{-4}{wa 0}{325}{}
+{149}{Tengo que hacerte algunas preguntas, Torian Kel...}{}{5}{wa 0}{170}{}
+{150}{¡Yo tener preguntas, Torian Kel!}{}{-4}{wa 0}{170}{}
+{151}{Ya puedes dejar de esperar, Torian Kel...}{}{5}{pa -6411, wa 1}{286}{jo 0 289}
+{152}{Ya puedes dejar de esperar, Torian Kel...}{}{5}{pa 6411, wa 1}{-25}{}
+{153}{¡Tú poder parar de esperar, Tardan!}{}{-4}{pa -6411, wa 1}{286}{jo 0 289}
+{154}{¡Tú poder parar de esperar, Tardan!}{}{-4}{pa 6411, wa 1}{-25}{}
+{155}{E:}{}{1}{}{0}{}
+{170}{Intentaré responderlas...}{Intentaré responderlas...}{}{29}{}{}
+{171}{Me gustaría saber algunas cosas sobre ti, Torian...}{}{5}{}{}{ce}
+{172}{¡Yo querer saber cosas de tú, Tardan!}{}{-4}{}{}{ce}
+{173}{¿Qué sabes sobre este lugar?}{}{5}{ia 17}{305}{}
+{174}{¿Qué sabes sobre este lugar?}{}{5}{ia 21}{309}{}
+{175}{¿Qué sabes sobre este lugar?}{}{5}{ia 4}{301}{}
+{176}{¿Qué sabes sobre este lugar?}{}{5}{ia 6}{313}{}
+{177}{¿Qué sabes sobre este lugar?}{}{5}{ia 43}{316}{}
+{178}{¿Qué crees tú que debería hacer ahora, Torian Kel?}{}{5}{ss6, ss-7}{319}{}
+{179}{¿Algún consejo estratégico, Torian Kel?}{}{5}{ss17, ss-17}{322}{}
+{180}{¿Qué sabes sobre este lugar?}{}{-4}{ia 17}{305}{}
+{181}{¿Qué sabes sobre este lugar?}{}{-4}{ia 21}{309}{}
+{182}{¿Qué sabes sobre este lugar?}{}{-4}{ia 4}{301}{}
+{183}{¿Qué sabes sobre este lugar?}{}{-4}{ia 6}{313}{}
+{184}{¿Qué sabes sobre este lugar?}{}{-4}{ia 43}{316}{}
+{185}{¿Qué crees tú que debería hacer ahora, Torian Kel?}{}{-4}{ss6, ss-7}{319}{}
+{186}{¿Algún consejo estratégico, Torian Kel?}{}{-4}{ss17, ss-17}{322}{}
+{187}{Pareces molesto conmigo, Torian.}{}{5}{re-20}{340}{}
+{188}{¿Por qué tú enfadar con yo?}{}{-4}{re-20}{340}{}
+{263}{E:}{}{1}{}{0}{}
+{264}{¿Sí?  ¿Qué pasa?}{¿Sí?  ¿Qué pasa?}{}{30}{}{}
+{265}{Aléjate...}{}{5}{}{0}{so}
+{266}{Acércate...}{}{5}{}{0}{sc}
+{267}{Espera aquí...}{}{5}{wa 0}{275}{wa}
+{268}{Deja de esperar...}{}{5}{wa 1}{286}{uw 0 272}
+{269}{Abandona el grupo...}{}{5}{}{278}{lv}
+{270}{[Volver]}{}{5}{}{145}{}
+{272}{Sí, por supuesto.  Estoy listo para proseguir la marcha cuando quieras...}{Sí, por supuesto.  Estoy listo para proseguir la marcha cuando quieras...}{}{31}{}{}
+{273}{E:}{}{1}{}{0}{}
+{275}{Aquí estaré, @PCNAME@.  No me tengas esperando mucho tiempo...}{Aquí estaré, @PCNAME@.  No me tengas esperando mucho tiempo...}{}{32}{}{}
+{276}{E:}{}{1}{}{0}{}
+{278}{Por supuesto.  Parece que nuestros caminos se separan en este punto. [Apoya un brazo sobre su pecho, inclinándose profundamente.]  Te agradezco que me hayas restaurado.  Ojalá encuentres las respuestas que buscas...}{Por supuesto.  Parece que nuestros caminos se separan en este punto. [Apoya un brazo sobre su pecho, inclinándose profundamente.]  Te agradezco que me hayas restaurado.  Ojalá encuentres las respuestas que buscas...}{}{33}{}{lf31 1}
+{279}{E:}{}{1}{}{0}{}
+{281}{¿Qué te trae por aquí?  ¿Tan rápido has terminado tu misión?}{¿Qué te trae por aquí?  ¿Tan rápido has terminado tu misión?}{}{34}{}{}
+{282}{¿Te unirías a mí...?}{}{1}{pa -6411}{286}{jo 0 289}
+{283}{¿Te unirías a mí...?}{}{1}{pa 6411}{-25}{}
+{284}{¿Estás molesto conmigo...?}{}{1}{re-20}{340}{}
+{285}{E:}{}{1}{}{0}{}
+{286}{¿Alguna otra cosa?}{¿Alguna otra cosa?}{}{35}{}{}
+{287}{E:}{}{1}{}{0}{}
+{289}{Sí, creo que sería bueno que continuáramos juntos.  Mi espada está, nuevamente, a tu servicio...}{Sí, creo que sería bueno que continuáramos juntos.  Mi espada está, nuevamente, a tu servicio...}{}{36}{}{lf31 0}
+{290}{E:}{}{1}{}{0}{}
+{292}{He esperado mucho tiempo, @PCNAME@.  Pensé que quizás habías caído, sin mi protección.}{He esperado mucho tiempo, @PCNAME@.  Pensé que quizás habías caído, sin mi protección.}{}{37}{}{}
+{293}{¿Te unirías a mí...?}{}{1}{pa -6411}{286}{jo 0 297}
+{294}{¿Te unirías a mí...?}{}{1}{pa 6411}{-25}{}
+{295}{¿Estás molesto conmigo...?}{}{1}{re-20}{340}{}
+{296}{E:}{}{1}{}{0}{}
+{297}{Por supuesto.  Nuestro viaje es similar, y encuentro agradable luchar a tu lado.  Vámonos...}{Por supuesto.  Nuestro viaje es similar, y encuentro agradable luchar a tu lado.  Vámonos...}{}{38}{}{}
+{298}{E:}{}{1}{}{0}{}
+{301}{Este lugar... No se parece en nada a lo que yo he visto.  Tantas cosas han cambiado...}{Este lugar... No se parece en nada a lo que yo he visto.  Tantas cosas han cambiado...}{}{39}{}{}
+{302}{K:}{}{1}{}{145}{}
+{303}{E:}{}{1}{}{0}{}
+{305}{Me parece que nosotros atravesamos este lugar de camino a la batalla contra la Mano de los Moloqueos.  No recuerdo su nombre...}{Me parece que nosotros atravesamos este lugar de camino a la batalla contra la Mano de los Moloqueos.  No recuerdo su nombre...}{}{40}{}{}
+{306}{K:}{}{1}{}{145}{}
+{307}{E:}{}{1}{}{0}{}
+{309}{No conozco nada de este lugar, pero qué lugar tan maravilloso. Nunca había visto tanta gente, o tantos edificios extraños. El mundo ha cambiado tanto...}{No conozco nada de este lugar, pero qué lugar tan maravilloso. Nunca había visto tanta gente, o tantos edificios extraños. El mundo ha cambiado tanto...}{}{41}{}{}
+{310}{K:}{}{1}{}{145}{}
+{311}{E:}{}{1}{}{0}{}
+{313}{Nunca antes había visto este lugar, pero he oído algunas historias... Los recuerdos de mi vida... Una vez tuve una amante elfa, todavía recuerdo su rostro cuando la dejé para luchar en la batalla que me arrebataría la vida.}{Nunca antes había visto este lugar, pero he oído algunas historias... Los recuerdos de mi vida... Una vez tuve una amante elfa, todavía recuerdo su rostro cuando la dejé para luchar en la batalla que me arrebataría la vida.}{}{42}{}{}
+{314}{K:}{}{1}{}{145}{}
+{315}{E:}{}{1}{}{0}{}
+{316}{Esto es Kree. Era la ciudad más hermosa de Arcanum. Sé que he estado muerto mucho tiempo, pero, ¿cómo ha podido transformarse en esto? Un desastre natural, quizás...}{Esto es Kree. Era la ciudad más hermosa de Arcanum. Sé que he estado muerto mucho tiempo, pero, ¿cómo ha podido transformarse en esto? Un desastre natural, quizás...}{}{43}{}{}
+{317}{K:}{}{1}{}{145}{}
+{318}{E:}{}{1}{}{0}{}
+{319}{[Parece distraído.] Oh, discúlpame, señor.  Estaba sumido en mis pensamientos, de nuevo. Yo te sigo, mi opinión no tiene importancia. Por mis venas corre la sangre de un soldado, no la de un general.}{[Parece distraído.] Oh, discúlpame, señora.  Estaba sumido en mis pensamientos, de nuevo. Yo te sigo, mi opinión no tiene importancia. Por mis venas corre la sangre de un soldado, no la de un general.}{}{44}{}{}
+{320}{K:}{}{1}{}{145}{}
+{321}{E:}{}{1}{}{0}{}
+{322}{Luchar, hasta la muerte si es necesario. Estoy preparado para dar mi vida por ti, y la Isla de la Muerte parece un lugar apropiado para hacerlo.}{Luchar, hasta la muerte si es necesario. Estoy preparado para dar mi vida por ti, y la Isla de la Muerte parece un lugar apropiado para hacerlo.}{}{45}{}{}
+{323}{K:}{}{1}{}{145}{}
+{324}{E:}{}{1}{}{0}{}
+{325}{¿Sí?  ¿Qué pasa?}{¿Sí?  ¿Qué pasa?}{}{46}{}{}
+{326}{Tú estar muy cerca. Poner lejos.}{}{-4}{}{0}{so}
+{327}{Tú estar muy lejos. Poner cerca.}{}{-4}{}{0}{sc}
+{328}{Tú esperar.}{}{-4}{wa 0}{275}{wa}
+{329}{Tú parar de esperar.}{}{-4}{wa 1, pa -6411}{286}{uw 0 272}
+{330}{Tú parar de esperar.}{}{-4}{wa 1, pa 6411}{-25}{}
+{331}{Tú marchar. Ahora. Del todo.}{}{-4}{}{278}{lv}
+{332}{[Volver]}{}{-4}{}{145}{}
+{340}{Tus acciones recientes no son las de un buen comandante, señor. Debo decirlo, yo... no estoy de acuerdo.}{Tus acciones recientes no son las de una buena comandante, señora. Debo decirlo, yo... no estoy de acuerdo.}{}{}{}{}
+{341}{¿Qué puedo hacer para mejorar las cosas entre nosotros?}{}{5}{ch-16}{0}{fl 350}
+{342}{¿Qué hacer yo para tú ser feliz?}{}{-4}{ch-16}{0}{fl 350}
+{343}{Tengo mis motivos. Espero que puedas entenderlo.}{}{5}{ch17}{355}{re+20}
+{344}{No me interesa lo que piensas. Cállate y sigue mis órdenes.}{}{5}{}{0}{fl 360}
+{345}{No importa qué pensar tú. Tú callar.}{}{-4}{}{0}{fl 360}
+{350}{No hay nada que puedas hacer para aliviar la situación. Un comandante se mantiene firme en sus decisiones, y tú ya has tomado las tuyas. Si deseas que continúe siguiéndote, de todas formas, sugiero que cambies tu manera de actuar en el futuro.}{No hay nada que puedas hacer para aliviar la situación. Una comandante se mantiene firme en sus decisiones, y tú ya has tomado las tuyas. Si deseas que continúe siguiéndote, de todas formas, sugiero que cambies tu manera de actuar en el futuro.}{}{}{}{}
+{355}{Por supuesto, señor. No pretendía cuestionar tu mando. Por favor, perdona mi impertinencia.}{Por supuesto, señora. No pretendía cuestionar tu mando. Por favor, perdona mi impertinencia.}{}{}{}{}
+{356}{¿Te unirías de nuevo a mí?}{}{5}{pa-6616}{286}{jo 0 289}
+{357}{No tiene importancia. Vamos.}{}{5}{pa6616}{0}{}
+{358}{¿Tú seguir yo? ¿Vale?}{}{-4}{pa-6616}{286}{jo 0 289}
+{359}{Ahora nosotros marchar.}{}{-4}{pa6616}{0}{}
+{360}{Así lo haré por ahora, pero no por mucho más tiempo si ésa es tu actitud.}{Así lo haré por ahora, pero no por mucho más tiempo si ésa es tu actitud.}{}{}{}{}
+

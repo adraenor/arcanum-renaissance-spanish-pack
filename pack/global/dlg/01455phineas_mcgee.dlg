@@ -1,0 +1,130 @@
+{1}{G:}{G:}{}{}{}{lf 16 0}
+{2}{¿Qué podéis contarme de Ashbury?}{}{5}{lf 12 0 , re 41}{27}{lf 12 1}
+{3}{Perdonadme, no he debido entenderos bien...}{}{5}{re-40, ch9}{19}{re50}
+{4}{Por favor, disculpadme, señor. No quise molestaros, señor.}{}{5}{re-40, ch-8}{23}{}
+{5}{Otro comentario como ése y os aseguro que será el último.}{}{5}{lf 10 0, re-40, sk2 10}{11}{re45, lf 10 1}
+{6}{¡No tengo por qué soportar eso de alguien como tú!}{}{5}{lf 10 1, re-40, sk2 10}{15}{re45}
+{7}{K:}{}{1}{re 41}{27}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{¡Socorro! ¡Socorro! ¡Guardias!}{¡Socorro! ¡Socorro! ¡Guardias!}{}{}{}{ } 
+{11}{[Se suaviza contigo.] Hmmm... Nunca os había visto antes... ¿Qué queréis de mí?}{[Se suaviza contigo.] Hmmm... Nunca os había visto antes... ¿Qué queréis de mí?}{}{}{}{}
+{12}{¡Quiero que pagues por tu falta de respeto, idiota!}{}{5}{}{}{co, fl 10}
+{13}{Solamente un poco de vuestro tiempo.}{}{5}{}{27}{} 
+{14}{Nada. Adiós.}{}{5}{}{0}{ } 
+{15}{Oh, sois vos... de nuevo.}{Oh, sois vos... de nuevo.}{}{}{}{}
+{16}{¡Es hora de que pagues por tu falta de respeto, gusano!}{}{5}{}{}{co, fl 10}
+{17}{Tengo un par de cosas que hablar con vos.}{}{5}{}{27}{} 
+{18}{F:}{}{5}{}{0}{ } 
+{19}{¿Eh? [Te mira como si se hubiera dado cuenta de algo que se le había escapado antes.] Vos, eh, me habéis cogido por sorpresa y, eh, me habéis dado un buen susto. Os pido disculpas por mi comentario, señor.}{¿Eh? [Te mira como si se hubiera dado cuenta de algo que se le había escapado antes.] Vos, eh, me habéis cogido por sorpresa y, eh, me habéis dado un buen susto. Os pido disculpas por mi comentario, señora.}{}{}{}{ } 
+{21}{Ya está olvidado.}{}{5}{}{27}{ } 
+{22}{E:}{}{5}{}{0}{ } 
+{23}{[Parece muy impaciente contigo.] ¿Por qué debería dignarme a hablar con alguien que tiene vuestra... educación... o más bien, que carece de ella?}{[Parece muy impaciente contigo.] ¿Por qué debería dignarme a hablar con alguien que tiene vuestra... educación... o más bien, que carece de ella?}{}{}{}{ } 
+{24}{Por favor, señor, sólo os pido un minuto de vuestro tiempo.}{}{5}{}{27}{re41} 
+{26}{E:}{}{5}{}{0}{ } 
+{27}{¿Qué es lo que pasa?}{¿Qué es lo que pasa?}{}{}{}{}
+{28}{W:}{}{1}{lf 11 0}{38}{}
+{29}{C:}{}{1}{lf 16 0}{32}{lf 16 1}
+{30}{R:($0, 1070-1075)}{}{1}{lf 15 0}{32}{lf 15 1}
+{31}{E:}{}{1}{}{0}{}
+{32}{¿Algo más?}{¿Algo más?}{}{}{}{}
+{33}{W:}{}{1}{lf 11 0}{38}{}
+{34}{C:}{}{1}{lf 16 0}{32}{lf 16 1}
+{35}{Parece que no estáis de suerte, "Amigo".}{}{5}{sk 5 10, lf4 0, lf 11 1}{43}{}
+{36}{R:($0, 1070-1075)}{}{1}{lf 15 0}{32}{lf 15 1}
+{37}{E:}{}{1}{}{0}{}
+{38}{Podéis llamarme "amigo" por ahora. No me gusta contestar a demasiadas preguntas, puede ser peligroso para la salud.}{Podéis llamarme "amigo" por ahora. No me gusta contestar a demasiadas preguntas, puede ser peligroso para la salud.}{}{}{}{lf 11 1}
+{39}{Parece que no estáis de suerte, "amigo".}{}{5}{sk 5 10, lf4 0, lf 11 1}{43}{}
+{40}{K:}{}{1}{}{32}{}
+{41}{E:}{}{1}{}{0}{}
+{43}{La he tenido mejor, eso es cierto. ¿Cómo os llamáis, señor?}{La he tenido mejor, eso es cierto. ¿Cómo os llamáis, señora?}{}{}{}{lf4 1}
+{44}{Me llamo @pcname@.}{}{5}{re -49}{60}{}
+{45}{Me llamo @pcname@.}{}{5}{re 50}{47}{}
+{46}{Mi nombre no es importante.}{}{5}{}{60}{}
+{47}{[Te examina.] Dejad que os dé un consejo, @pcname@. En este tipo de trabajo, ir contando muchas cosas de tu vida a desconocidos no es precisamente muy aconsejable. [Percibe tu incomodidad.] ¡Pero podéis dormir tranquilo, muchachito, con Phineas McGee estáis a salvo! [Se ríe.] ¿No habréis conocido a un amigo mío llamado Pollock en Tarant?}{[Te examina.] Dejad que os dé un consejo, @pcname@. En este tipo de trabajo, ir contando muchas cosas de tu vida a desconocidos no es precisamente muy aconsejable. [Percibe tu incomodidad.] ¡Pero podéis dormir tranquila, jovencita, con Phineas McGee estáis a salvo! [Se ríe.] ¿No habréis conocido a un amigo mío llamado Pollock en Tarant?}{}{}{}{}
+{48}{No, creo que no he tenido el placer.}{}{5}{}{67}{}
+{49}{Sí, he oído hablar de él.}{}{5}{qa 1089 1}{54}{re -5}
+{50}{¡Ja! ¡Ese cerdo está a dos metros bajo tierra!}{}{5}{gf2187 1}{127}{re + 15, lf 13 1}
+{51}{Se podría decir que hemos tenido... negocios.}{}{5}{qa 1089 2}{54}{re -5}
+{52}{¡Sí, conozco a ese asqueroso gusano traidor!}{}{5}{qa 1089 1}{69}{re + 10}
+{53}{E:}{}{5}{}{0}{}
+{54}{[De repente se pone nervioso.] Bien, eh, yo siempre digo que un amigo de Pollock es amigo mío. Ehhh... ¿En qué puedo ayudaros?}{[De repente se pone nervioso.] Bien, eh, yo siempre digo que una amiga de Pollock es amiga mía. Ehhh... ¿En qué puedo ayudaros?}{}{}{}{lf 17 1}
+{55}{R:($0, 1070-1075)}{}{5}{}{133}{}
+{56}{Dije que conocía a Pollock... NO que fuera mi amigo.}{}{5}{}{67}{lf 17 0}
+{57}{C:}{}{5}{}{133}{}
+{58}{E:}{}{1}{}{0}{}
+{59}{}{}{}{}{}{}
+{60}{Hmm... No creo que nos hayamos visto antes. ¿Conocéis a un amigo mío llamado Pollock?}{Hmm... No creo que nos hayamos visto antes. ¿Conocéis a un amigo mío llamado Pollock?}{}{}{}{}
+{61}{No, creo que no he tenido ese placer.}{}{5}{}{67}{}
+{62}{Sí, he oído hablar de él.}{}{5}{qa 1089 1}{54}{}
+{63}{¡Ja! ¡Ese cerdo está a dos metros bajo tierra!}{}{5}{gf2187 1}{127}{re + 15, lf 13 1}
+{64}{Se podría decir que hemos hecho... negocios.}{}{5}{qa 1089 2}{54}{}
+{65}{¡Sí, conozco a ese asqueroso gusano traidor!}{}{5}{qa 1089 1}{69}{}
+{66}{E:}{}{5}{}{0}{}
+{67}{Bueno... ¿En qué puedo ayudaros?}{Bueno... ¿En qué puedo ayudaros?}{}{}{}{}
+{68}{¿Qué le pasó a vuestra suerte, "amigo"?}{}{5}{}{72}{}
+{69}{¡Yo tampoco le tengo ningún aprecio!}{¡Yo tampoco le tengo ningún aprecio!}{}{}{}{}
+{70}{¿Qué tenéis en contra de Pollock?}{}{5}{}{72}{}
+{71}{¿Qué podéis contarme de Ashbury?}{}{5}{}{117}{}
+{72}{Bueno, es una larga historia, pero Pollock fue quien acabó con mi carrera profesional. ¡Maldito sea él y el día en que nació!}{Bueno, es una larga historia, pero Pollock fue quien acabó con mi carrera profesional. ¡Maldito sea él y el día en que nació!}{}{}{}{}
+{73}{Ya veo, ¿podríais contarme algo más sobre eso?}{}{5}{}{76}{}
+{74}{Mala suerte amigo. Tengo un par de preguntas más, de todos modos...}{}{5}{}{117}{}
+{76}{En parte fue culpa mía, lo reconozco. Yo era nuevo en Tarant y no estaba enterado de nada, sobre todo del tema de las bandas en el Hervidero. Así que allí estaba yo, en una taberna llamada Caleb Malloy, ejerciendo mi profesión con los lugareños, y entonces veo a un enorme Medio-Ogro con pinta de tonto y con un monedero a punto de estallar, diciendo "cógeme".}{En parte fue culpa mía, lo reconozco. Yo era nuevo en Tarant y no estaba enterado de nada, sobre todo del tema de las bandas en el Hervidero. Así que allí estaba yo, en una taberna llamada Caleb Malloy, ejerciendo mi profesión con los lugareños, y entonces veo a un enorme Medio-Ogro con pinta de tonto y con un monedero a punto de estallar, diciendo "cógeme".}{}{}{}{}
+{77}{Habría sido difícil resistirse a semejante oportunidad.}{}{5}{}{80}{}
+{78}{En esas circunstancias, es aconsejable obrar con cautela.}{}{5}{}{80}{}
+{79}{E:}{}{1}{}{0}{}
+{80}{Bueno, pues el Medio-Ogro no era tan tonto como parecía. Cuando iba a rajarle el monedero, él se dio cuenta enseguida y, en un abrir y cerrar de ojos, me tenía boca abajo agarrado de los tobillos, chillando que me iba a enseñar una lección, ¡que iba a enseñarles a todos que nadie se pasa un pelo con Pollock!}{Bueno, pues el Medio-Ogro no era tan tonto como parecía. Cuando iba a rajarle el monedero, él se dio cuenta enseguida y, en un abrir y cerrar de ojos, me tenía boca abajo agarrado de los tobillos, chillando que me iba a enseñar una lección, ¡que iba a enseñarles a todos que nadie se pasa un pelo con Pollock!}{}{}{}{}
+{81}{Oh, dios mío. ¡Qué horror!}{}{5}{}{85}{}
+{82}{Dejadme adivinar... esta historia no terminó bien para vos.}{}{5}{}{85}{}
+{83}{E:}{}{1}{}{0}{}
+{85}{¡Yo no sabía qué iba a hacer conmigo, pero empecé a pedir clemencia! ¡Ya sabéis, a rogar por mi vida! Y a Pollock se le puso esa sonrisa de Medio-Ogro loco, y me dijo, "¡Tú nunca vas a volver a robar nada más!"}{¡Yo no sabía qué iba a hacer conmigo, pero empecé a pedir clemencia! ¡Ya sabéis, a rogar por mi vida! Y a Pollock se le puso esa sonrisa de Medio-Ogro loco, y me dijo, "¡Tú nunca vas a volver a robar nada más!"}{}{}{}{}
+{86}{¿Qué quería decir con eso?}{}{5}{}{90}{}
+{87}{[Ves sus manos deformadas.] Ya entiendo.}{}{5}{pe 13}{95}{}
+{88}{E:}{}{1}{}{0}{}
+{90}{[Alza sus manos en alto.] ¡Esto es lo que quería decir! Me agarró las manos, y empezó a estrujarlas con todas sus fuerzas de Medio-Ogro. ¡Y mientras, se reía! Todavía puedo ver su horrible cara sonriendo, mientras me machacaba las manos... ¡Maldito cerdo! Mirad, me... ¡me rompió todos los huesos!}{[Alza sus manos en alto.]¡Esto es lo que quería decir! Me agarró las manos, y empezó a estrujarlas con todas sus fuerzas de Medio-Ogro. ¡Y mientras, se reía! Todavía puedo ver su horrible cara sonriendo, mientras me machacaba las manos... ¡Maldito cerdo! Mirad, me... ¡me rompió todos los huesos!}{}{}{}{}
+{91}{¿Hay algo que pueda hacer para ayudaros?}{}{5}{}{95}{}
+{92}{Una dura lección, amigo mío.}{}{5}{}{95}{}
+{93}{E:}{}{5}{}{0}{}
+{95}{No es tan terrible... Todavía me las puedo arreglar. Sólo tengo que ser más precavido con mis proyectos, e intentar no salir mucho tampoco. No quiero más problemas con la banda de Pollock. ¡Je, je! Ashbury es como un hogar de jubilados comparado con el Hervidero.}{No es tan terrible... Todavía me las puedo arreglar. Sólo tengo que ser más precavido con mis proyectos, e intentar no salir mucho tampoco. No quiero más problemas con la banda de Pollock. ¡Je, je! Ashbury es como un hogar de jubilados comparado con el Hervidero.}{}{}{}{lf3 1}
+{96}{¿De qué tipo de proyectos estáis hablando?}{}{5}{}{102}{}
+{97}{¿Qué daríais por ver muerto a Pollock?}{}{5}{gf2187 0, lf 12 0}{110}{lf 12 1}
+{98}{Tengo noticias para vos, Pollock ha fallecido.}{}{5}{gf2187 1, lf 13 0}{114}{lf 13 1}
+{99}{Sí, este lugar es mucho más agradable.}{}{5}{}{117}{}
+{100}{E:}{}{1}{}{0}{}
+{102}{Bueno, por ejemplo, sólo asumo tareas de bajo riesgo. Como trabajar entre la muchedumbre de Tarant, o en estas patéticas reunioncitas ciudadanas que hay aquí, en Ashbury. La gente está distraída y no vigila sus bolsillos. ¡Je! Incluso con estas manos, todavía puedo birlar un monedero o dos. Sólo haya que evitar ser muy avaricioso, ¡y asegurarse de salir de ahí antes de que termine la reunión!}{Bueno, por ejemplo, sólo asumo tareas de bajo riesgo. Como trabajar entre la muchedumbre de Tarant, o en estas patéticas reunioncitas ciudadanas que hay aquí, en Ashbury. La gente está distraída y no vigila sus bolsillos. ¡Je! Incluso con estas manos, todavía puedo birlar un monedero o dos. Sólo haya que evitar ser muy avaricioso, ¡y asegurarse de salir de ahí antes de que termine la reunión!}{}{}{}{lf0 1}
+{103}{Muy interesante.}{}{5}{}{106}{}
+{104}{E:}{}{1}{}{0}{}
+{106}{Veréis, cuando las personas tienen la mirada fija en otra cosa, ¡es coser y cantar, amigo mío! Uno simplemente tiene que ser rápido, y no quedarse por allí para ver qué pasa.}{Veréis, cuando las personas tienen la mirada fija en otra cosa, ¡es coser y cantar, amiga mía! Uno simplemente tiene que ser rápido, y no quedarse por allí para ver qué pasa.}{}{}{}{}
+{107}{Gracias por la lección, Phineas.}{}{5}{}{117}{}
+{108}{¿Qué podéis contarme de la próxima reunión?}{}{5}{}{124}{}
+{109}{E:}{}{1}{}{}{}
+{110}{¡Eh, un momento, no quiero tener más problemas con Pollock o con su banda, para el caso! Pero podría deciros que, si me contarais que está muerto, me alegraría mucho de oír esa noticia.}{¡Eh, un momento, no quiero tener más problemas con Pollock o con su banda, para el caso! Pero podría deciros que, si me contarais que está muerto, me alegraría mucho de oír esa noticia.}{}{}{}{lf1 1}
+{111}{No os culpo. Esa banda es un problema.}{}{5}{}{117}{}
+{112}{Bien, tengo buenas noticias, señor. Pollock, de hecho, está muerto.}{}{5}{gf2187 1}{114}{lf 13 1}
+{114}{¡Pollock, muerto! ¡Ésas son las mejores noticias que he oído en mucho tiempo! Ji, ji, ji. ¡Sólo espero que su muerte haya sido lenta y dolorosa!}{¡Pollock, muerto! ¡Ésas son las mejores noticias que he oído en mucho tiempo! Ji, ji, ji. ¡Sólo espero que su muerte haya sido lenta y dolorosa!}{}{}{}{}
+{115}{A veces la gente tiene lo que se merece.}{}{5}{}{117}{}
+{116}{Su muerte era inevitable. Fue una pena.}{}{5}{}{133}{}
+{117}{Bien, ¿qué os gustaría saber?}{Bien, ¿qué os gustaría saber?}{}{}{}{}
+{118}{¿Qué hay del proyecto del que estabais hablando?}{}{5}{lf0 0, lf3 1}{102}{}
+{119}{¿Qué daríais vos por ver muerto a Pollock?}{}{5}{gf2187 0, lf 12 0}{110}{lf 12 1}
+{120}{Tengo noticias para vos, Pollock ha fallecido.}{}{5}{gf2187 1, lf 13 0}{114}{lf 13 1}
+{121}{R:($0, 1070-1075)}{}{5}{}{133}{}
+{122}{E:}{}{1}{}{0}{}
+{124}{¿Próximo encuentro? ¿Quién creéis que soy? ¿La secretaria del Alcalde? Je, je, je. Están todo el tiempo con esas absurdas reuniones. Preguntadle simplemente al Alcalde, él os lo dirá.}{¿Próximo encuentro? ¿Quién creéis que soy? ¿La secretaria del Alcalde? Je, je, je. Están todo el tiempo con esas absurdas reuniones. Preguntadle simplemente al Alcalde, él os lo dirá.}{}{}{}{}
+{125}{A:}{}{5}{}{117}{}
+{127}{¡Pollock, muerto! ¡Ésas son las mejores noticias que he oído en mucho tiempo! Ji, ji, ji. ¡Sólo espero que su muerte haya sido lenta y dolorosa!}{¡Pollock, muerto! ¡Ésas son las mejores noticias que he oído en mucho tiempo! Ji, ji, ji. ¡Sólo espero que su muerte haya sido lenta y dolorosa!}{}{}{}{}
+{128}{¿Qué? No os entiendo. Pensé que erais amigos.}{}{5}{}{130}{}
+{130}{Pollock y yo nos cruzamos hace tiempo. A veces pienso que todavía me persigue, así que ando con cuidado con los desconocidos. Si alguien dice que le conoce, yo intento averiguar de qué lado está antes de decir lo que pienso. Entre Pollock y yo no ha habido nada más que rencor.}{Pollock y yo nos cruzamos hace tiempo. A veces pienso que todavía me persigue, así que ando con cuidado con los desconocidos. Si alguien dice que le conoce, yo intento averiguar de qué lado está antes de decir lo que pienso. Entre Pollock y yo no ha habido nada más que rencor.}{}{}{}{}
+{131}{Nunca está de más ir con cuidado. ¿Qué pasó?}{}{5}{}{72}{}
+{133}{¿Algo más?}{¿Algo más?}{}{}{}{}
+{134}{R:($0, 1070-1075)}{}{5}{lf 17 0}{133}{}
+{135}{E:}{}{5}{}{0}{}
+{136}{[Tiembla nerviosamente, de puro miedo.] Uh, hola, de nuevo, uhhh... ¿En qué os puedo ayudar?}{[Tiembla nerviosamente, de puro miedo.] Uh, hola, de nuevo, uhhh... ¿En qué os puedo ayudar?}{}{}{}{re -10}
+{137}{R:($0, 1070-1075)}{}{5}{}{140}{}
+{138}{E:}{}{5}{}{0}{ fl  139}
+{139}{[Parece aliviado] Adiós.}{[Con aspecto aliviado] Adiós.}{}{}{}{}
+{140}{[Su cuerpo todavía sigue temblando de miedo] eso es todo lo que sé... de verdad... ¡Por favor, no me hagáis daño!}{[Su cuerpo todavía sigue temblando de miedo] eso es todo lo que sé... de verdad... ¡Por favor, no me hagáis daño!}{}{}{}{}
+{143}{E:}{}{1}{}{0}{ fl  139}
+{144}{}{}{}{}{}{}
+{145}{}{}{}{}{}{}
+{146}{}{}{}{}{}{}
+

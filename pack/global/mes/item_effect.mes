@@ -1,0 +1,748 @@
+// this file holds the descriptions of item effects that the player
+// will see when he or she hovers over the item
+// NOTE: leave the first message 0 blank
+
+{0}{}
+
+//Weapons
+{6029}{}
+{6030}{}
+{6031}{}
+{6032}{}
+{6033}{}
+{6034}{}
+{6035}{}
+{6036}{}
+{6037}{}
+{6038}{}
+{6039}{}
+{6040}{DE:10-40 Requiere Batería}Tesla Rod 
+{6041}{}
+{6042}{}
+{6043}{}
+{6044}{}
+{6045}{}
+{6046}{}
+{6047}{}
+{6048}{}
+{6049}{}
+{6050}{}
+{6051}{}
+{6052}{}
+{6053}{}
+{6054}{D:1-4 FT:1-2 (Mana 10)}
+{6055}{D:1-4 FT:1-2 (Veloc. +4)}
+{6056}{}
+{6057}{}
+{6058}{}
+{6059}{}
+{6060}{}
+{6061}{}
+{6062}{}
+{6063}{}
+{6064}{D:1-8 FT:1-4 (CA +15)}
+{6065}{D:1-8(+4) FT:1-4 (Convoca Animal)}
+{6066}{}
+{6067}{}
+{6068}{}
+{6069}{}
+{6070}{D:1-12(+10 No Muertos) FT:1-9}Reaper's Axe 
+{6071}{D:1-12 FT:1-9 (FU:+1 CN:+1)}Axe of Strength 
+{6072}{}
+{6073}{}
+{6074}{}
+{6075}{}
+{6076}{}
+{6077}{}
+{6078}{D:1-8 FT:1-10 (Golpe Crítico +10%)}Crushing Hammer 
+{6079}{}
+{6080}{}
+{6081}{}
+{6082}{}
+{6083}{}
+{6084}{}
+{6085}{}
+{6086}{}
+{6087}{}
+{6088}{}
+{6089}{}
+{6090}{}
+{6091}{}
+{6092}{}
+{6093}{}
+{6094}{D:4-16 FT:3-11 (Peso 20)}
+{6095}{}
+{6096}{}
+{6097}{}
+{6098}{}
+{6099}{D:1-10 FT:2-5 (Golpe Crítico +50% Animales) ALC:15}
+{6100}{D:1-12 FT:3-9 (Riesgo de Miedo 5%) ALC:20}
+{6101}{}
+{6102}{}
+{6103}{}
+{6104}{}
+{6105}{}
+{6106}{}
+{6107}{}
+{6108}{}
+{6109}{}
+{6110}{DE:5-10 Requiere Batería}
+{6111}{}
+{6112}{D:1-8 FT:3-12 Curación Mayor}
+{6113}{D:1-8 FT:3-12 Curac. Mayor, Hech. Animal, Regeneración}
+{6114}{D:1-8 FT:3-12 (Mana 50) Iluminar, Escudo Ancestral}
+{6115}{}
+{6116}{}
+{6117}{}
+{6118}{}
+{6119}{}
+{6120}{D:1-8(+12) FT:1-4 Efecto Golpe Crít.:+50%, Fallo Crít.:+20%}
+{6123}{D:1-4(+6) FT:1-2(+1) (Mana 5)}
+{6124}{D:1-4(+9) FT:1-2(+2) (Mana 10)}
+{6125}{D:1-6(+12) FT:1-2(+4) (Mana 20)}
+{6128}{D:1-8(+8) FT:1-4(+2) (Mana 4)}
+{6129}{D:1-8(+12) FT:1-4(+4) (Mana 8)}
+{6130}{D:1-8(+16) FT:1-4(+8) (Mana 16)}
+{6135}{D:1-12(+10) FT:1-9(+3) (Mana 4)}
+{6136}{D:1-13(+15) FT:1-9(+6) (Mana 8)}
+{6137}{D:3-14(+20) FT:2-10(+9) (Mana 16)}
+{6138}{D:1-5(+4) FT:1-9(+2) (Mana 8)}
+{6139}{D:2-5(+8) FT:2-9(+4) (Mana 16)}
+{6140}{D:1-9(+12) FT:1-12(+8) (Mana 24)}
+{6141}{D:3-9(+16) FT:3-12(+12) (Mana 32)}
+{6142}{D:4-16(+4) FT:3-11(+4) (Mana 8)}
+{6143}{D:4-16(+8) FT:3-11(+8) (Mana 12)}
+{6144}{D:4-16(+12) FT:3-11(+12) (Mana 16)}
+{6145}{D:4-16(+16) FT:3-11(+16) (Mana 20)}
+{6154}{DE:10-80 Requiere Batería} Tesla Gun
+{6160}{D:1-8 FT:3-12(+6) (Mana 20)}
+{6161}{D:1-8 FT:3-12(+12) (Mana 40)}
+{6162}{D:1-8 FT:3-12(+18) (Mana 60)}
+{6163}{D:1-8 FT:3-12(+24) (Mana 80)}
+{6164}{}
+{6165}{}
+{6166}{}
+{6167}{}
+{6168}{}
+{6169}{}
+{6170}{}
+{6171}{}
+{6172}{}
+{6173}{}
+{6174}{}
+{6175}{}
+{6176}{D:3-6 Ignora CA/RD}Stiletto
+
+
+//Ammo
+{7038}{Flecha}
+{7039}{Bala}
+{7040}{Batería}
+{7041}{Combustible}
+
+//Armour
+{8042}{}
+{8043}{}
+{8044}{}
+{8045}{}
+{8046}{}
+{8047}{}
+{8048}{}
+{8049}{}
+{8050}{}
+{8051}{CA:2 RD:5 PE:-1}
+{8052}{}
+{8053}{}
+{8054}{}
+{8055}{}
+{8056}{}
+{8057}{DZ:+2}
+{8058}{}
+{8059}{}
+{8060}{}
+{8061}{}
+{8062}{}
+{8063}{}
+{8064}{}
+{8065}{}
+{8066}{}
+{8067}{}
+{8068}{}
+{8069}{}
+{8070}{}
+{8071}{CA:9 RD:16 RF:5 Sigilo, Carterista, Det. Trampas +1}
+{8072}{}
+{8073}{}
+{8074}{CA:5 RD:7 RF:3 Sigilo +2}
+{8075}{}
+{8076}{}
+{8077}{CA:2 RD:1 Reacción +20}
+{8078}{}
+{8079}{CA:9 RD:14 RF:5 RU:+5 Sigilo, Carter., Det. Trampas +1}
+{8080}{}
+{8081}{}
+{8082}{CA:5 RD:7 RF:3 Sigilo +2}
+{8083}{}
+{8084}{}
+{8085}{CA:2 RD:1 Reacción +20}
+{8086}{}
+{8087}{CA:9 RD:18 RF:5 RU:-5 Sigilo, Carter., Det. Trampas +1} 
+{8088}{}
+{8089}{CA:2 RD:1 Reacción +20}
+{8090}{}
+{8091}{}
+{8092}{}
+{8093}{}
+{8094}{}
+{8095}{}
+{8096}{}
+{8097}{}
+{8098}{}
+{8099}{}
+{8100}{}
+{8101}{}
+{8102}{}
+{8103}{}
+{8104}{}
+{8105}{}
+{8106}{}
+{8107}{}
+{8108}{}
+{8109}{}
+{8110}{}
+{8111}{}
+{8112}{}
+{8113}{}
+{8114}{}
+{8115}{}
+{8116}{}
+{8117}{}
+{8118}{}
+{8119}{}
+{8120}{}
+{8121}{}
+{8122}{}
+{8123}{}
+{8124}{}
+{8125}{}
+{8126}{}
+{8127}{}
+{8128}{}
+{8129}{}
+{8130}{}
+{8131}{}
+{8132}{}
+{8133}{}
+{8134}{}
+{8135}{}
+{8136}{CA:2 RD:1 Reacción +20}
+{8137}{CA:2 RD:1 Reacción +20}
+{8138}{CA:2 RD:1 Reacción +20}
+{8139}{}
+{8140}{}
+{8141}{}
+{8142}{}
+{8143}{}
+{8144}{}
+{8145}{}
+{8146}{}
+{8147}{}
+{8148}{CA:8 RD:+14 RF:+5 Acel. Curación, Requiere Batería}
+{8149}{CA:8 RD:+14 RF:+5 Acel. Curación, Requiere Batería}
+{8150}{CA:8 RD:+14 RF:+5 Acel. Curación, Requiere Batería}
+{8151}{}
+{8152}{}
+{8153}{}
+{8154}{CA:10 RD/RF:+5 RU:-10(+15) Puñalada, Sigilo +2}
+{8155}{}
+{8156}{}
+{8157}{}
+{8158}{}
+{8159}{}
+{8160}{BE:+2}
+{8161}{RM:+40}
+{8162}{}
+{8163}{}
+{8164}{}
+{8165}{Riesgo Golpe Crit.:+5, Jugar +1}
+{8166}{}
+{8167}{}
+{8168}{}
+{8169}{}
+{8170}{}
+{8171}{}
+{8172}{}
+{8173}{}
+{8174}{CA:5 RD:+6 RU:-10 Velocidad +5} 
+{8175}{}
+{8176}{}
+{8177}{} 
+{8178}{}
+{8179}{RD:+5 Bonus Carterista}
+{8180}{RD:+5 DZ:+2}
+{8181}{CA:6 RD:9 PE:-1}
+{8182}{CA:10 RD:12 PE:-1}
+{8183}{PE:+2}Eye Gear 
+{8184}{PE:<8 +1 ó -1}
+{8185}{}
+{8186}{}
+{8187}{RD:+20}
+{8188}{CA:3 RD:7 PE:-1 Iluminar}
+{8189}{CA:3(+15) RD:7 PE:-1}
+{8190}{}
+{8191}{}
+{8192}{}
+{8193}{} Kite Shield 
+{8194}{Detectar Trampas, Requiere Batería} 
+{8195}{CA:30 DE:1-10 al Atacante}
+{8196}{CA:10 CA = Alineamiento Malvado/10} 
+{8197}{}
+{8198}{}  
+{8199}{CA:3 RD:7 PE:-1}
+{8200}{CA:2 RD:+1 RU:-10 Reacción +20}
+{8201}{} Officer's Uniform 
+{8202}{} Small Officer's Uniform 
+{8203}{Máx. Seguidores +1, Ajuste Reacción Aumentado} 
+{8204}{CA:6 RD:9 PE:-1 Aptitud Mágica:+20 Alineam. -20} 
+{8205}{CA:3, Carga +1000, VO:-2} 
+{8206}{Purgación Veneno x2, Ajuste Mala Reacción -5} 
+{8207}{}
+{8208}{}
+{8209}{}
+{8210}{}
+{8211}{}
+{8212}{}
+{8213}{}
+{8214}{}
+{8215}{}
+{8216}{}
+{8217}{}
+{8218}{}
+{8219}{}
+{8220}{}
+{8221}{CA:12(+5) RD:23 RF:5 RE:-10 Todas Resist.(+5)}
+{8222}{CA:12(+5) RD:10 RF:5 RE:-10 Todas Resist.(+5)}
+{8223}{CA:12(+10) RD:23 RF:5 RE:-10 Todas Resist.(+10)}
+{8224}{CA:12(+10) RD:10 RF:5 RE:-10 Todas Resist.(+10)}
+{8225}{CA:12(+15) RD:23 RF:5 RE:-10 Todas Resist.(+15)}
+{8226}{CA:12(+15) RD:10 RF:5 RE:-10 Todas Resist.(+15)}
+{8227}{CA:12(+20) RD:23 RF:5 RE:-10 Todas Resist.(+20)}
+{8228}{CA:12(+20) RD:21 RF:5 RE:-10 Todas Resist.(+20)}
+{8229}{}
+{8230}{}
+{8231}{}
+{8232}{CA:3 RD:3 RF:2(+10) Otras Resistencias (+10)}
+{8233}{CA:3 RD:3 RF:2(+10) Otras Resistencias (+10)}
+{8234}{CA:3 RD:3 RF:2(+20) Otras Resistencias (+20)}
+{8235}{CA:3 RD:3 RF:2(+20) Otras Resistencias (+20)}
+{8236}{CA:3 RD:3 RF:2(+35) Otras Resistencias (+35)}
+{8237}{CA:3 RD:3 RF:2(+35) Otras Resistencias (+35)}
+{8238}{CA:3 RD:3 RF:2(+50) Otras Resistencias (+50)}
+{8239}{CA:3 RD:3 RF:2(+50) Otras Resistencias (+50)}
+{8240}{}
+{8241}{}
+{8242}{}
+{8243}{}
+{8244}{}
+{8245}{}
+{8246}{}
+{8247}{}
+{8248}{}
+{8249}{}
+{8250}{CA:15(+4) RD:36 RF:10 RE:-20 Todas Resist.(+4)}
+{8251}{CA:15(+4) RD:32 RF:10 RE:-20 Todas Resist.(+4)}
+{8252}{CA:15(+6) RD:36 RF:10 RE:-20 Todas Resist.(+6)}
+{8253}{CA:15(+6) RD:32 RF:10 RE:-20 Todas Resist.(+6)}
+{8254}{CA:15(+8) RD:36 RF:10 RE:-20 Todas Resist.(+8)}
+{8255}{CA:15(+8) RD:32 RF:10 RE:-20 Todas Resist.(+8)}
+{8256}{CA:15(+10) RD:36 RF:10 RE:-20 Todas Resist.(+10)}
+{8257}{CA:15(+10) RD:32 RF:10 RE:-20 Todas Resist.(+10)}
+{8258}{}
+{8259}{}
+{8260}{}
+{8261}{}
+{8262}{}
+{8263}{}
+{8264}{CA:10(+4) RD:12(+2) PE:-1}
+{8265}{CA:10(+6) RD:12(+4) PE:-1}
+{8266}{CA:10(+8) RD:12(+6) PE:-1}
+{8267}{CA:10(+10) RD:12(+8) PE:-1}
+{8268}{}
+{8269}{}
+{8270}{}
+{8271}{}
+{8272}{}
+{8273}{}
+{8274}{}
+{8275}{}
+{8276}{}
+{8277}{}
+{8278}{}
+{8279}{}
+{8280}{}
+{8281}{}
+{8282}{}
+{8283}{}
+{8284}{}
+{8285}{}
+{8286}{}
+{8287}{}
+{8288}{}
+{8289}{}
+{8290}{CA:6 RD:9 PE:+3}
+
+//Gold
+{9056}{}
+
+// Food
+{10057}{}
+{10058}{}
+{10059}{Cura Heridas Leves}
+{10060}{}
+{10061}{}
+{10062}{}
+{10063}{}
+{10064}{}
+{10065}{}
+{10066}{}
+{10067}{}
+{10068}{}
+{10069}{}
+{10070}{}
+{10071}{}
+{10072}{}
+{10073}{}
+{10074}{Cura hasta 20 pts de Salud}
+{10075}{}Strong Poison
+{10076}{Cura hasta 60 puntos de Salud y Fatiga}
+{10077}{Reduce los niveles de veneno}
+{10078}{}Fatigue Limiter
+{10079}{}Heal Accelerator
+{10080}{}
+{10081}{}
+{10082}{}
+{10083}{}
+{10084}{}Wonder Drug
+{10085}{}
+{10086}{}
+{10087}{}
+{10088}{}
+{10089}{}
+{10090}{}Potion of Paralysis
+{10091}{}
+{10092}{}
+{10093}{}
+{10094}{}
+{10095}{}
+{10096}{}
+{10097}{}Revitalizer
+{10098}{}Mind Marvel
+{10099}{}Tonic of Increased Reflexes
+{10100}{}Energizer
+{10101}{}
+{10102}{}
+{10103}{}Liquid of Awareness
+{10104}{}
+{10105}{}
+{10106}{}
+{10107}{}
+{10108}{}
+{10109}{}
+{10110}{}
+{10111}{}Elixir of Hypnotic Suggestion
+{10112}{}Brain Builder
+{10113}{}Muscle Maker
+{10114}{}Invigorator
+{10115}{}Reanimator
+{10116}{}Miracle Cure
+{10117}{}Mental Inhibitor
+{10118}{}Necromizer
+{10119}{}Fortifier
+{10120}{}Sleep Aid
+{10121}{}Potion of Paralysis
+{10122}{}
+{10123}{}
+{10124}{}
+{10125}{}
+{10126}{}
+{10127}{}
+{10128}{}
+{10129}{}
+{10130}{}
+{10131}{}
+{10132}{}Vendigrothian Elixir
+{10133}{}Vivifier
+{10134}{Cura hasta 80 puntos de salud.}
+{10135}{Repone hasta 30 puntos de fatiga.}
+{10136}{Repone hasta 70 puntos de fatiga.}
+{10137}{Cura hasta 120 puntos de veneno.}
+{10138}{Cura hasta 120 puntos de salud, veneno y fatiga.}
+{10139}{Reduce la aparición de fatiga.}
+{10140}{Aumenta la Inteligencia.}
+{10141}{Aumenta la Velocidad.}
+{10142}{Aumenta la Resistencia al Daño.}
+{10143}{Aumenta la Resistencia al Veneno.}
+{10144}{Devuelve la vida al objetivo.}
+
+//Scrolls
+
+{11059}{Desarma a tu oponente.}
+{11060}{Permite abrir puertas y contenedores.}
+{11061}{Empuja a un oponente lejos de ti.}
+{11062}{Permite teleportarte a las inmediaciones.}
+{11063}{Permite teleportarte a lugares conocidos.}
+{11064}{Permite identificar el alineamiento de una criatura.}
+{11065}{Permite ver el contenido de un cofre.}
+{11066}{Permite conocer las características de una criatura.}
+{11067}{Permite ver trampas ocultas y criaturas invisibles.}
+{11068}{Permite identificar objetos desconocidos.}
+{11069}{Aumenta la constitución del objetivo.}
+{11070}{Crea una Nube Venenosa.}
+{11071}{Levanta un viento mágico que barre a tus enemigos.}
+{11072}{Transforma al objetivo en un Elemental de Aire.}
+{11073}{Invoca a un Elemental de Aire.}
+{11074}{Aumenta la fuerza del objetivo.}
+{11075}{Lanza una roca mágica a tus enemigos.}
+{11076}{Crea un muro mágico de piedra.}
+{11077}{Transforma al objetivo en un Elemental de Tierra.}
+{11078}{Invoca a un Elemental de Tierra.}
+{11079}{Aumenta la destreza del objetivo.}
+{11080}{Crea un muro mágico de fuego.}
+{11081}{Lanza una bola mágica de fuego a tus enemigos.}
+{11082}{Transforma al objetivo en un Elemental de Fuego}
+{11083}{Invoca a un Elemental de Fuego.}
+{11084}{Aumenta la belleza del objetivo.}
+{11085}{Crea un banco de niebla para confundir a tus enemigos.}
+{11086}{Crea una brutal tormenta de hielo.}
+{11087}{Transforma al objetivo en un Elemental de Agua.}
+{11088}{Invoca a un Elemental de Agua.}
+{11089}{Crea a escudo mágico.}
+{11090}{Electrocuta a cualquier oponente a pocos metros del lanzador.}
+{11091}{Crea un muro mágico de fuerza.}
+{11092}{Lanza un rayo}
+{11093}{Desintegra tanto a objetos como a enemigos.}
+{11094}{Aumenta la reacción de los demás hacia ti.}
+{11095}{Aturde a tus enemigos por unos minutos.}
+{11096}{Reduce la voluntad de tus enemigos.}
+{11097}{Hace huir de miedo a tus enemigos.}
+{11098}{Transforma a tus enemigos en dóciles esclavos.}
+{11099}{Aumenta la resistencia mágica del objetivo.}
+{11100}{Anula todos los hechizos en el objetivo.}
+{11101}{Aumenta significativamente la resistencia mágica del objetivo.}
+{11102}{Prohíbe que el objetivo lance hechizos mágicos.}
+{11103}{Reenvía el hechizo al que lo ha lanzado.}
+{11104}{Aumenta los niveles de daño de los ataques sin armas.}
+{11105}{Reduce la fuerza del objetivo.}
+{11106}{Encoge al objetivo.}
+{11107}{Cambia al objetivo en piedra.}
+{11108}{Transforma al objetivo en un animal.}
+{11109}{Amansa a cualquier animal.}
+{11110}{Invoca a una enredadera mágica para que atrape a los enemigos.}
+{11111}{Invoca un familiar animal mágico.}
+{11113}{Aumenta el ritmo de curación tuyo y de tu grupo.}
+{11114}{Daña al objetivo, reduciendo su vitalidad.}
+{11115}{Permite al usuario hablar con los muertos.}
+{11116}{Invoca a un seguidor no muerto desde la ultratumba.}
+{11117}{Cualquier cadáver cercano se convierte en un seguidor no muerto.}
+{11118}{Mata al objetivo, robándole el alma.}
+{11119}{Aumenta la vitalidad del objetivo.}
+{11120}{Cura los Venenos que contenga el objetivo.}
+{11121}{Aumenta la vitalidad del objetivo.}
+{11122}{Permite al objetivo caminar entre los muertos.}
+{11123}{Resucita al objetivo de entre los muertos.}
+{11124}{Proyecta una luz alrededor del objetivo.}
+{11125}{Ciega a tus enemigos.}
+{11126}{Hace que el objetivo sea más difícil de acertar.}
+{11127}{Invoca a un monstruo irreal.}
+{11128}{Hace invisible al objetivo.}
+{11129}{Invoca un enjambre de insectos mágicos.}
+{11130}{Invoca a un terrorífico orco para que luche a tu lado.}
+{11131}{Invoca a un ogro colosal para que luche a tu lado..}
+{11132}{Invoca a un terrible demonio para que luche a tu lado..}
+{11133}{Invoca a un familiar poderoso para que luche a tu lado..}
+{11134}{Cierra mágicamente puertas y cofres.}
+{11135}{Ralentiza a tus enemigos.}
+{11136}{Aumenta la velocidad del objetivo.}
+{11137}{Inmoviliza al objetivo.}
+{11138}{Aumenta tu velocidad, y ralentiza a tus enemigos.}
+{11139}{}
+{11140}{}
+{11141}{}
+
+// Keys
+{12060}{}
+
+// Key Rings
+{13061}{}
+
+// Written
+{14062}{}
+{14063}{}
+{14064}{}
+{14065}{}
+{14066}{}
+{14067}{}
+{14068}{}
+{14069}{}
+{14070}{}
+{14071}{}
+
+// Items
+{15065}{}
+{15066}{}
+{15067}{}
+{15068}{}
+{15069}{}
+{15070}{}
+{15071}{}
+{15072}{}
+{15073}{}
+{15074}{}
+{15075}{}
+{15076}{}
+{15077}{}
+{15078}{}
+{15079}{}
+{15080}{}
+{15081}{}
+{15082}{}
+{15083}{}
+{15084}{}
+{15085}{}
+{15086}{}
+{15087}{}
+{15088}{}
+{15089}{}
+{15090}{}
+{15091}{}
+{15092}{}
+{15093}{}
+{15094}{}
+{15095}{}
+{15096}{}
+{15097}{Esta cámara fotográfica algo calcinada parece haber visto ya sus mejores días.}
+{15098}{}
+{15099}{}
+{15100}{}
+{15101}{}
+{15102}{}
+{15103}{}
+{15104}{}
+{15105}{}
+{15106}{}
+{15107}{}
+{15108}{}
+{15109}{}
+{15110}{}
+{15111}{}
+{15112}{Crea una cortina de fuego}Fire Obstruction
+{15113}{}
+{15114}{}
+{15115}{}
+{15116}{}
+{15117}{}
+{15118}{}
+{15119}{}
+{15120}{}
+{15121}{}
+{15122}{}
+{15123}{}
+{15124}{}
+{15125}{}
+{15126}{}
+{15127}{}
+{15128}{}
+{15129}{}
+{15130}{}
+{15131}{}
+{15132}{D:5-30 Fatiga:5-30}Explosive Grenade
+{15133}{}
+{15134}{D:100-200 Fatiga:5-20}Dynamite
+{15135}{}
+{15136}{}
+{15137}{}
+{15138}{}
+{15139}{}
+{15140}{}
+{15141}{}
+{15142}{}
+{15143}{}
+{15144}{}
+{15145}{}
+{15146}{}
+{15147}{}
+{15148}{}
+{15149}{}
+{15150}{Ciega al objetivo}Flash Grenade
+{15151}{Crea una cortina de humo}Smoke Grenade
+{15152}{Aturde al objetivo}Stun Grenade
+{15153}{Barrera de Fuego}Fire Obstruction
+{15154}{}
+{15155}{}
+{15156}{}
+{15157}{Primer elemento requerido para crear un Objeto Tecnológico}
+{15158}{Segundo elemento requerido para crear un Objeto Tecnológico}
+{15159}{Lanza un hechizo aleatorio}
+{15160}{}
+{15161}{Deja inconsciente al objetivo}Knock Out Gas Grenade
+{15162}{Hace huir al objetivo}Hallucination Grenade
+{15163}{D:1-5 Daño eléctrico:5-30}Electrocution Grenade
+{15164}{D:25-50 Fatiga:10-20}Concussion Grenade
+{15165}{Paraliza al objetivo}Paralysis Grenade
+{15166}{Crea una cortina de veneno}Mustard Gas Grenade
+{15167}{}
+{15168}{}
+{15169}{}
+{15170}{}
+{15171}{}
+{15172}{}
+{15173}{}
+{15174}{}
+{15175}{}
+{15176}{}
+{15177}{}
+{15178}{}
+{15179}{}
+{15180}{}
+{15181}{}
+{15182}{}
+{15183}{}
+{15184}{}
+{15185}{}
+{15186}{}
+{15187}{}
+{15188}{Otorga una bonificación de conocimientos igual a la Inteligencia. Acumulable.}
+{15189}{Otorga una bonificación de conocimientos igual a la Inteligencia. Acumulable.}
+{15190}{Otorga una bonificación de conocimientos igual a la Inteligencia. Acumulable.}
+{15191}{Otorga una bonificación de conocimientos igual a la Inteligencia. Acumulable.}
+{15192}{Otorga una bonificación de conocimientos igual a la Inteligencia. Acumulable.}
+{15193}{Otorga una bonificación de conocimientos igual a la Inteligencia. Acumulable.}
+{15194}{Otorga una bonificación de conocimientos igual a la Inteligencia. Acumulable.}
+{15195}{Otorga una bonificación de conocimientos igual a la Inteligencia. Acumulable.}
+{15196}{}
+{15197}{}
+{15198}{}
+{15199}{}
+{15200}{}
+{15201}{}
+{15202}{}
+{15203}{}
+{15204}{}
+{15205}{}
+{15206}{}
+{15207}{}
+{15208}{}
+{15209}{D:3-15 Fatiga:3-15}Molotov Cocktail
+{15210}{}
+{15211}{}
+{15212}{}
+{15213}{Comparte tu experiencia con el resto del grupo}
+
+
+// Traps
+
+// Basic Unique NPC's
+
+
+// Monsters
+

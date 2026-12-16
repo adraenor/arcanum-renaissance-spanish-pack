@@ -1,0 +1,166 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Hola señor.  ¿Puedo preguntaros vuestro nombre?}{}{5}{re 41, lf1 0}{25}{}
+{3}{Saludos @npcname@.  Tengo algo que estáis buscando.}{}{5}{re 41, lf1 1, rp1001}{43}{}
+{4}{Err...  vale...  ¿Puedo preguntaros vuestro nombre?}{}{5}{re -40, lf1 0}{25}{}
+{5}{Eh... Tengo algo que estáis buscando, @npcname@.}{}{5}{re -40, lf1 1, rp1001}{43}{}
+{6}{Hola Sr. Razzia.  Tengo algunas preguntas...}{}{5}{rp-1001, lf1 1}{}{fl 101}
+{7}{¿Podéis entrenarme para ser Hábil en Carterista?}{}{5}{rp1001, tr5 -1}{35}{et5 102}
+{8}{¿Podéis entrenarme para ser Hábil en Sigilo?}{}{5}{rp1001, tr6 -1}{35}{et6 114}
+{9}{Eh... Tengo algo que estáis buscando, @npcname@.}{}{5}{GF2386 1}{}{co, fl 126}
+{10}{Tengo algunas preguntas sobre un pasaporte que hicisteis...}{}{5}{GF2410 1, lf5 0}{127}{}
+{11}{¿Podéis entrenarme para ser Hábil en Puñalada?}{}{5}{rp1001, tr4 -1}{35}{et4 158}
+{13}{Eh... Hola.  ¿Cuálo nombre tú?}{}{-4}{lf1 0}{25}{}
+{14}{Uh... Señó Black...  Yo tener algo que tú tal vez querer..}{}{-4}{re 41, lf1 1, rp1001}{43}{}
+{15}{¡Ehh!  Eso ser mala educación Seño Black...  Yo tener algo que tú tal vez querer.}{}{-4}{re -40, lf1 1, rp1001}{43}{}
+{16}{Eh...  Hola Señor Blas.  ¿Yo preguntar algo?}{}{-4}{rp-1001, lf1 1}{}{fl 101}
+{17}{Mí querrer entrenar pa' ser Jálbil en Cartirista...}{}{-4}{rp1001, tr5 -1}{35}{et5 102}
+{18}{Mí querrer entrenar pa' ser Jálbil en Silijo...}{}{-4}{rp1001, tr6 -1}{35}{et6 114}
+{19}{Eh... Señor Black...  Yo tener algo tú quizá querer.}{}{-4}{GF2386 1}{}{co, fl 126}
+{20}{Mí querrer entrenar pa' ser Jálbil en Puñilada...}{}{-4}{rp1001, tr4 -1}{35}{et4 158}
+{24}{E:}{}{1}{}{0}{}
+{25}{Yo soy el Sr. Razzia.  ... ¿Qué queréis?}{Soy el Sr. Razzia.  ... ¿Qué queréis?}{}{}{}{lf1 1}
+{26}{Tengo algo en lo que podríais estar interesado.}{}{5}{rp1001}{43}{}
+{27}{¿Qué podéis decirme acerca de este lugar?}{}{5}{rp-1001}{}{fl 101}
+{28}{¿Podéis entrenarme para ser Hábil en Carterista?}{}{5}{rp1001, tr5 1, tr5 -1, sk5 10}{102}{}
+{29}{¿Podéis entrenarme para ser Hábil en Sigilo?}{}{5}{rp1001, tr6 1, tr6 -1, sk6 10}{114}{}
+{30}{Yo tener algo que tú tal vez querer...}{}{-4}{rp1001}{43}{}
+{31}{¿Tú hablar mí sobre esze szitio?}{}{-4}{rp-1001}{}{fl 101}
+{32}{Mí querrer entrenar para ser Jálbil en Cartirista...}{}{-4}{rp1001, tr5 1, tr5 -1, sk5 10}{102}{}
+{33}{Mí querrer entrenar para ser Jálbil en Silijo...}{}{-4}{rp1001, tr6 1, tr6 -1, sk6 10}{114}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{¿Algo más?}{¿Algo más?}{}{}{}{}
+{36}{Tengo algo en lo que podríais estar interesado.}{}{5}{rp1001}{43}{}
+{37}{¿Podéis entrenarme para ser Hábil en Carterista?}{}{5}{rp1001, tr5 1, tr5 -1, sk5 10}{102}{}
+{38}{¿Podéis entrenarme para ser Hábil en Sigilo?}{}{5}{rp1001, tr6 1, tr6 -1, sk6 10}{114}{}
+{39}{Yo tener algo que tú tal vez querer...}{}{-4}{rp1001}{43}{}
+{40}{Mí querrer entrenar para ser Jálbil en Cartirista...}{}{-4}{rp1001, tr5 1, tr5 -1, sk5 10}{102}{}
+{41}{Mí querrer entrenar para ser Jálbil en Silijo...}{}{-4}{rp1001, tr6 1, tr6 -1, sk6 10}{114}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{¿Qué tenéis?}{¿Qué tenéis?}{}{}{}{}
+{44}{Tengo el Amuleto que pertenece a la pareja de La Seta.}{}{5}{ru1145, rq-1145, in2851}{59}{}
+{45}{He recuperado el reloj de bolsillo de Ryan Sander.}{}{5}{ru1146, rq-1146, in5689}{65}{}
+{46}{He recuperado el cofre de oro del naufragio.}{}{5}{ru1147, rq-1147, in5674}{71}{}
+{47}{He conseguido un traje de la Armadura de Cruzado de Caladon.}{}{5}{ru1148, rq-1148, in2850}{77}{}
+{48}{Tengo el archivo criminal de Ryan Marshall.}{}{5}{ru1149, rq-1149, in5690}{83}{}
+{49}{Tengo la bolsa postal que se dirigía a Tarant.}{}{5}{ru1150, rq-1150, in5676}{89}{}
+{50}{He recuperado el Bastón de Restauración de Jonathan Sander.}{}{5}{ru1151, rq-1151, in2028}{95}{}
+{51}{Yo tener el muleto de la gente de la seta.}{}{-4}{ru1145, rq-1145, in2851}{59}{}
+{52}{Yo tener el reló.}{}{-4}{ru1146, rq-1146, in5689}{65}{}
+{53}{Yo tener oro del barco.}{}{-4}{ru1147, rq-1147, in5674}{71}{}
+{54}{Yo tener armadura de casa bajo los guardias.}{}{-4}{ru1148, rq-1148, in2850}{77}{}
+{55}{Yo tener papeles poli sobre Rian Marshall.}{}{-4}{ru1149, rq-1149, in5690}{83}{}
+{56}{Yo tener bolsa de cartas.}{}{-4}{ru1150, rq-1150, in5676}{89}{}
+{57}{Yo tener bastón de bajo casa de Sandur.}{}{-4}{ru1151, rq-1151, in2028}{95}{}
+{58}{F:}{}{1}{}{0}{}
+{59}{Sí...  hemos estado aguardando la llegada de esa pieza.  Gracias por recuperarla para nosotros.  Los Clandestinos pagan unos honorarios de 250 monedas por ella a quien la encuentre.  Aquí tenéis @pcname@.  Buen trabajo.}{Sí...  hemos estado aguardando la llegada de esa pieza.  Gracias por recuperarla para nosotros.  Los Clandestinos pagan unos honorarios de 250 monedas por ella a quien la encuentre.  Aquí tenéis @pcname@.  Buen trabajo.}{}{}{}{$$250, rq1145, in2851, xp4}
+{60}{Un placer.  Adiós @npcname@.}{}{5}{}{0}{}
+{61}{Gracias.  Tengo algo más...}{}{5}{}{43}{}
+{62}{G'acias.  A-diós.}{}{-4}{}{0}{}
+{63}{G'acias.  Yo tener más...}{}{-4}{}{43}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Sí...  hemos estado aguardando la llegada de esa pieza.  Gracias por recuperarla para nosotros.  Los Clandestinos pagan unos honorarios de 300 monedas por ella a quien la encuentre.  Aquí tenéis @pcname@.  Buen trabajo.}{Sí...  hemos estado aguardando la llegada de esa pieza.  Gracias por recuperarla para nosotros.  Los Clandestinos pagan unos honorarios de 300 monedas por ella a quien la encuentre.  Aquí tenéis @pcname@.  Buen trabajo.}{}{}{}{$$300, rq1146, in5689, xp4}
+{66}{Un placer.  Adiós @npcname@.}{}{5}{}{0}{}
+{67}{Gracias.  Tengo algo más...}{}{5}{}{43}{}
+{68}{G'acias.  A-diós.}{}{-4}{}{0}{}
+{69}{G'acias.  Yo tener más...}{}{-4}{}{43}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{Sí...  hemos estado aguardando la llegada de esa pieza.  Gracias por recuperarla para nosotros.  Los Clandestinos pagan unos honorarios de 700 monedas por ella a quien la encuentre.  Aquí tenéis @pcname@.  Buen trabajo.}{Sí...  hemos estado aguardando la llegada de esa pieza.  Gracias por recuperarla para nosotros.  Los Clandestinos pagan unos honorarios de 700 monedas por ella a quien la encuentre.  Aquí tenéis @pcname@.  Buen trabajo.}{}{}{}{$$700, rq1147, in5674, xp2}
+{72}{Un placer.  Adiós @npcname@.}{}{5}{}{0}{}
+{73}{Gracias.  Tengo algo más...}{}{5}{}{43}{}
+{74}{G'acias.  A-diós.}{}{-4}{}{0}{}
+{75}{G'acias.  Yo tener más...}{}{-4}{}{43}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Sí...  hemos estado aguardando la llegada de esa pieza.  Gracias por recuperarla para nosotros.  Los Clandestinos pagan unos honorarios de 400 monedas por ella a quien la encuentre.  Aquí tenéis @pcname@.  Buen trabajo.}{Sí...  hemos estado aguardando la llegada de esa pieza.  Gracias por recuperarla para nosotros.  Los Clandestinos pagan unos honorarios de 400 monedas por ella a quien la encuentre.  Aquí tenéis @pcname@.  Buen trabajo.}{}{}{}{$$400, rq1148, in2850, xp7}
+{78}{Un placer.  Adiós @npcname@.}{}{5}{}{0}{}
+{79}{Gracias.  Tengo algo más...}{}{5}{}{43}{}
+{80}{G'acias.  A-diós.}{}{-4}{}{0}{}
+{81}{G'acias.  Yo tener más...}{}{-4}{}{43}{}
+{82}{E:}{}{1}{}{0}{}
+{83}{Sí...  hemos estado aguardando la llegada de esa pieza.  Gracias por recuperarla para nosotros.  Los Clandestinos pagan unos honorarios de 300 monedas por ella a quien la encuentre.  Aquí tenéis @pcname@.  Buen trabajo.}{Sí...  hemos estado aguardando la llegada de esa pieza.  Gracias por recuperarla para nosotros.  Los Clandestinos pagan unos honorarios de 300 monedas por ella a quien la encuentre.  Aquí tenéis @pcname@.  Buen trabajo.}{}{}{}{$$300, rq1149, in5690, xp10}
+{84}{Un placer.  Adiós @npcname@.}{}{5}{}{0}{}
+{85}{Gracias.  Tengo algo más...}{}{5}{}{43}{}
+{86}{G'acias.  A-diós.}{}{-4}{}{0}{}
+{87}{G'acias.  Yo tener más...}{}{-4}{}{43}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Sí...  hemos estado aguardando la llegada de esa pieza.  Gracias por recuperarla para nosotros.  Los Clandestinos pagan unos honorarios de 350 monedas por ella a quien la encuentre.  Aquí tenéis @pcname@.  Buen trabajo.}{Sí...  hemos estado aguardando la llegada de esa pieza.  Gracias por recuperarla para nosotros.  Los Clandestinos pagan unos honorarios de 350 monedas por ella a quien la encuentre.  Aquí tenéis @pcname@.  Buen trabajo.}{}{}{}{$$350, rq1150, in5676, xp6}
+{90}{Un placer.  Adiós @npcname@.}{}{5}{}{0}{}
+{91}{Gracias.  Tengo algo más...}{}{5}{}{43}{}
+{92}{G'acias.  A-diós.}{}{-4}{}{0}{}
+{93}{G'acias.  Yo tener más...}{}{-4}{}{43}{}
+{94}{E:}{}{1}{}{0}{}
+{95}{Sí...  hemos estado aguardando la llegada de esa pieza.  Gracias por recuperarla para nosotros.  Los Clandestinos pagan unos honorarios de 500 monedas por ella a quien la encuentre.  Aquí tenéis @pcname@.  Buen trabajo.}{Sí...  hemos estado aguardando la llegada de esa pieza.  Gracias por recuperarla para nosotros.  Los Clandestinos pagan unos honorarios de 500 monedas por ella a quien la encuentre.  Aquí tenéis @pcname@.  Buen trabajo.}{}{}{}{$$500, rq1151, in2028, xp9}
+{96}{Un placer.  Adiós @npcname@.}{}{5}{}{0}{}
+{97}{Gracias.  Tengo algo más...}{}{5}{}{43}{}
+{98}{G'acias.  A-diós.}{}{-4}{}{0}{}
+{99}{G'acias.  Yo tener más...}{}{-4}{}{43}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{[Parece enfadado]  Escucha amigo... No tengo tiempo para tus interrupciones.  Si necesitas ayuda, habla con el tendero.  Adiós.}{[Parece enfadado]  Escucha mujer... No tengo tiempo para tus interrupciones.  Si necesitas ayuda, habla con el tendero.  Adiós.}{}{}{}{}
+{102}{Sí.  De hecho yo puedo daros un entrenamiento para ser un Carterista Hábil.  Los honorarios son 500 monedas.  ¿Os interesa?}{Sí.  De hecho yo puedo daros un entrenamiento para ser una Carterista Hábil.  Los honorarios son 500 monedas.  ¿Os interesa?}{}{}{}{}
+{103}{Sí.  Aquí están las monedas. [Darle las monedas]}{}{5}{$$500}{108}{}
+{104}{Necesito reunir unas pocas monedas primero.  Volveré.}{}{5}{$$-499}{0}{}
+{105}{Eh...  sí.  Toma monedas.  [Darle las monedas]}{}{-4}{$$500}{108}{}
+{106}{Yo no tener monedas.  Yo volver.}{}{-4}{$$-499}{0}{}
+{107}{F:}{}{1}{}{0}{}
+{108}{Gracias @pcname@.  [Se toma unos momentos para estudiar tus habilidades y demostrar algunas técnicas nuevas]  Ahora ya sois un Carterista Hábil.  Si queréis llegar a tener la Maestría en el oficio, tendréis que buscar a Sammie White.  Vive en Tarant y normalmente se le puede encontrar cerca de la Estación Metro.  ... Que vuestras recién adquiridas habilidades os traigan mucho dinero.}{Gracias @pcname@.  [Se toma unos momentos para estudiar tus habilidades y demostrar algunas técnicas nuevas]  Ahora ya sois una Carterista Hábil.  Si queréis llegar a tener la Maestría en el oficio, tendréis que buscar a Sammie White.  Vive en Tarant y normalmente se le puede encontrar cerca de la Estación Metro.  ... Que vuestras recién adquiridas habilidades os traigan mucho dinero.}{}{}{}{$$-500, tr5 2, ru2160}
+{109}{Gracias.  Adiós.}{}{5}{}{0}{}
+{110}{Gracias.  Tengo algo en lo que podríais estar interesado.}{}{5}{}{43}{}
+{111}{G'acias.  A-diós.}{}{-4}{}{0}{}
+{112}{G'acias.  Yo quizá tener algo tú querer.}{}{-4}{}{43}{}
+{113}{E:}{}{1}{}{0}{}
+{114}{Sí.  Puedo daros un entrenamiento Hábil en Sigilo.  Los honorarios son 500 monedas. ¿Os interesa?}{Puedo daros un entrenamiento Hábil en Sigilo.  Los honorarios son 500 monedas. ¿Os interesa?}{}{}{}{}
+{115}{Sí.  Aquí están las monedas. [Darle las monedas]}{}{5}{$$500}{120}{}
+{116}{Necesito reunir unas pocas monedas primero.  Volveré.}{}{5}{$$-499}{0}{}
+{117}{Eh...  sí.  Toma monedas.  [Darle las monedas]}{}{-4}{$$500}{120}{}
+{118}{Yo no tener dinero.  Yo volver.}{}{-4}{$$-499}{0}{}
+{119}{F:}{}{1}{}{0}{}
+{120}{Gracias @pcname@.  [Se toma unos momentos para estudiar tus habilidades y demostrar algunas técnicas nuevas]  Ahora sois Hábil en Sigilo.  Tomad, coged esta nota.  Si alguna vez queréis llegar a tener la Maestría en Sigilo, tendréis que seguir las indicaciones de la nota para localizar al Maestro instructor.  Buena suerte, @pcname@.  Estoy seguro de que vuestras recién adquiridas habilidades impresionarán a Los Clandestinos.}{Gracias @pcname@.  [Se toma unos momentos para estudiar tus habilidades y demostrar algunas técnicas nuevas]  Ahora sois Hábil en Sigilo.  Tomad, coged esta nota.  Si alguna vez queréis llegar a tener la Maestría en Sigilo, tendréis que seguir las indicaciones de la nota para localizar al Maestro instructor.  Buena suerte, @pcname@.  Estoy seguro de que vuestras recién adquiridas habilidades impresionarán a Los Clandestinos.}{}{}{}{$$-500, tr6 2, ru2161, in-5233}
+{121}{Gracias.  Adiós.}{}{5}{}{0}{}
+{122}{Gracias.  Tengo algo en lo que podríais estar interesado.}{}{5}{}{43}{}
+{123}{G'acias.  A-diós.}{}{-4}{}{0}{}
+{124}{G'acias.  Yo quizá tener algo tú querer.}{}{-4}{}{43}{}
+{125}{E:}{}{1}{}{0}{}
+{126}{¡Asesino!  ¡Morirás por lo que le hiciste al Sr. Black!}{¡Asesina!  ¡Morirás por lo que le hiciste al Sr. Black!}{}{}{}{}
+{127}{No sé de qué que estáis hablando.  Yo no "hago" pasaportes...  va en contra de la ley.}{No sé de qué que estáis hablando.  Yo no "hago" pasaportes...  va en contra de la ley.}{}{}{}{}
+{128}{El Sr. Preston Radcliffe siente no estar de acuerdo... [Le enseñas el pasaporte]}{}{5}{in5701}{132}{}
+{129}{Vamos Sr. Razzia...  "Soy" de los tuyos...}{}{5}{rp1001, ni5701}{136}{}
+{130}{¿El nombre de Preston Radcliffe os refresca la memoria?}{}{5}{ni5701}{154}{}
+{131}{E:}{}{1}{}{0}{}
+{132}{[Parece impresionado, y algo asustado]  ¿Dónde habéis conseguido eso?}{[Parece impresionado, y algo asustado]  ¿Dónde habéis conseguido eso?}{}{}{}{}
+{133}{Lo encontré en su cuerpo entre los restos del IFS Céfiro.}{}{5}{}{136}{}
+{134}{De un cuerpo cerca del IFS Céfiro.  Necesito algo de información sobre él.}{}{5}{}{136}{}
+{135}{E:}{}{1}{}{0}{}
+{136}{[Mirándote con recelo]  ¿Quién era ese hombre, de todas maneras?  No sois la única persona que ha estado preguntando...}{[Mirándote con recelo]  ¿Quién era ese hombre, de todas maneras?  No sois la única persona que ha estado preguntando...}{}{}{}{}
+{137}{¿Quién más ha estado aquí?}{}{5}{}{140}{}
+{138}{¿Ha habido otros buscándolo?}{}{5}{}{140}{}
+{139}{E:}{}{1}{}{0}{}
+{140}{Un par de matones me visitaron poco después de que el Céfiro abandonara Caladon.  Querían información sobre él.  Cuando rehusé hablar, decidieron que necesitaba un pequeño estímulo [Ves el dolor en sus ojos] No sé quienes eran...}{Un par de matones me visitaron poco después de que el Céfiro abandonara Caladon.  Querían información sobre él.  Cuando rehusé hablar, decidieron que necesitaba un pequeño estímulo [Ves el dolor en sus ojos] No sé quienes eran...}{}{}{}{}
+{141}{¿Qué les dijisteis?}{}{5}{}{144}{}
+{142}{¿Qué os sacaron?}{}{5}{}{144}{}
+{143}{E:}{}{1}{}{0}{}
+{144}{Les dije que le había hecho un pasaporte... que había elegido como nombre el de Preston Radcliffe, un gnomo de Tarant.  También les informé de que habían llegado demasiado tarde...  Acababa de marcharse en el Céfiro y no había nada que ellos pudieran hacer...  o eso creía yo...}{Les dije que le había hecho un pasaporte... que había elegido como nombre el de Preston Radcliffe, un gnomo de Tarant.  También les informé de que habían llegado demasiado tarde...  Acababa de marcharse en el Céfiro y no había nada que ellos pudieran hacer...  o eso creía yo...}{}{}{}{}
+{145}{¿Qué hicieron?}{}{5}{}{147}{}
+{146}{E:}{}{1}{}{0}{}
+{147}{"Insistieron" en que les informara de cómo llegar al Céfiro.  Reí amargamente y les dije que estaban locos...  Ese viejo loco de Maxim había construido al Céfiro en su fábrica de las afueras de la ciudad, y era único en su género...}{"Insistieron" en que les informara de cómo llegar al Céfiro.  Reí amargamente y les dije que estaban locos...  El viejo loco Maxim, había construido el Céfiro en su fábrica de las afueras del pueblo, y era único en su género...}{}{}{}{}
+{148}{¿Les dijisteis dónde estaba la fábrica?}{}{5}{}{150}{}
+{149}{E:}{}{1}{}{0}{}
+{150}{No lo pensé.  Todo el mundo sabía dónde estaba la fábrica de Maxim...  Fue aquella misma noche cuando quedó reducida a cenizas.  Es todo lo que sé.}{No lo pensé.  Todo el mundo sabía dónde estaba la fábrica de Maxim...  Fue aquella misma noche cuando quedó reducida a cenizas.  Es todo lo que sé.}{}{}{}{lf5 1}
+{151}{Gracias.  Habéis sido de mucha ayuda.}{}{5}{}{0}{}
+{152}{Gracias.}{}{5}{}{0}{}
+{153}{E:}{}{1}{}{0}{}
+{154}{Como ya he dicho, no sé de qué estáis hablando.  Os agradecería que os marcharais.}{Como ya he dicho, no sé de qué estáis hablando.  Os agradecería que os marcharais.}{}{}{}{}
+{155}{[Amenazando]  "No" me forcéis a recurrir a la violencia, "señor"...}{}{5}{}{136}{}
+{156}{[Amenazando]  Quiero algunas respuestas...  ¡Ahora!}{}{5}{}{136}{}
+{157}{E:}{}{1}{}{0}{}
+{158}{Sí. Puedo daros un entrenamiento Hábil en Puñalada.  Los honorarios son 500 monedas. ¿Os interesa?}{Sí. Puedo daros un entrenamiento Hábil en Puñalada.  Los honorarios son 500 monedas. ¿Os interesa?}{}{}{}{}
+{159}{Sí.  Aquí están las monedas. [Darle las monedas]}{}{5}{$$500}{164}{}
+{160}{Necesito reunir unas pocas monedas primero.  Volveré.}{}{5}{$$-499}{0}{}
+{161}{Eh...  sí.  Toma monedas.  [Darle las monedas]}{}{-4}{$$500}{164}{}
+{162}{Yo no tener dinero.  Yo volver.}{}{-4}{$$-499}{0}{}
+{163}{F:}{}{1}{}{0}{}
+{164}{Gracias @pcname@.  [Se toma unos momentos para estudiar y hacer un comentario de tus habilidades, luego demuestra algunas técnicas nuevas para ti.]  Ahora sois Hábil en Puñalada. Si queréis llegar a alcanzar la Maestría, tenéis que localizar al Dr. Edmund Craig. Está escondido en alguna parte, después de un incidente reciente en Tarant. Pero no sé donde...}{ Gracias @pcname@.  [Se toma unos momentos para estudiar y hacer un comentario de tus habilidades, luego demuestra algunas técnicas nuevas para ti.]  Ahora sois Hábil en Puñalada. Si queréis llegar a alcanzar la Maestría, tenéis que localizar al Dr. Edmund Craig. Está escondido en alguna parte, después de un incidente reciente en Tarant. Pero no sé donde...}{}{}{}{$$-500, tr4 2, ru2166}
+{165}{Gracias.  Adiós.}{}{5}{}{0}{}
+{166}{Gracias.  Tengo algo en lo que podríais estar interesado.}{}{5}{}{43}{}
+{167}{Asias.  A-diós.}{}{-4}{}{0}{}
+{168}{Asias.  Yo quizá tener algo tú querer.}{}{-4}{}{43}{}
+{169}{E:}{}{1}{}{0}{}
+

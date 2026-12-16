@@ -1,0 +1,297 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{re41}{52}{lf1 1 }
+{3}{H:}{}{1}{re41}{46}{ }
+{4}{Disculpad mi intrusión, señor. No era mi intención molestar.}{}{5}{re-40, ch-9}{12}{ }
+{5}{Creo que vuestra actitud es injustificada, señor.}{}{5}{re-40, ch10}{27}{re50 }
+{6}{Vuestra actitud no es de mi agrado, señor.}{}{5}{re-40, ch-9}{32}{re-10 }
+{7}{¿Podéis entrenarme para ser Hábil en Armas de Fuego, señor?}{}{5}{tr13 -1, re41}{46}{et13 310 }
+{8}{¿Puedo preguntaros algo, señor?}{}{-4}{}{12}{ }
+{9}{Tú ser mezquino. Mi no gustar tú.}{}{-4}{re-40}{32}{ }
+{10}{T:10,13}{}{1}{re41}{46}{ }
+{11}{E:}{}{1}{}{0}{ }
+{12}{No suelo hablar con los de tu especie, hijo.}{No suelo hablar con los de tu especie, mujer.}{}{}{}{ }
+{13}{Os lo agradecería mucho si os dignarais a hacer una excepción conmigo.}{}{5}{}{18}{re41 }
+{14}{No hablarás con nadie más cuando te corte la lengua.}{}{5}{}{0}{fl 137 ,co}
+{15}{¿Por favoooor?}{}{-4}{}{18}{re41 }
+{16}{Mí no gustar tu estúpida boca. ¡Yo matar tú!}{}{-4}{}{0}{fl 137 ,co}
+{17}{E:}{}{1}{}{0}{ }
+{18}{Muy bien. Veo que sabes cual es tu lugar. ¿Qué puedo hacer por ti?}{Muy bien. Veo que sabes cual es tu lugar.  ¿Qué puedo hacer por ti?}{}{}{}{ }
+{19}{W:}{}{1}{lf1 0}{52}{lf1 1 }
+{20}{H:}{}{1}{}{46}{ }
+{21}{Mi lugar es bailar sobre tu tumba, ¡perro!}{}{5}{}{0}{fl 137 ,co}
+{22}{Yo no conocer mi lugar. Yo zurrar tú, tipo antipático.}{}{-4}{}{0}{fl 137 ,co}
+{23}{T:10,13}{}{1}{}{46}{ }
+{24}{¿Podéis entrenarme para ser Hábil en Armas de Fuego, señor?}{}{5}{tr13 -1}{46}{et13 310 }
+{25}{¡Yo querer ser Jábil en Piztolas!}{}{-4}{tr13 -1}{46}{et13 310 }
+{26}{E:}{}{1}{}{0}{ }
+{27}{¡Oh, dispensadme, señor! Yo, uhm... ¡Os pido disculpas si os he ofendido! Por favor, ¿qué puedo hacer por vos?}{¡Oh, dispensadme, damisela! Yo, uhm... ¡Os pido disculpas si os he ofendido! Por favor, ¿qué puedo hacer por vos?}{}{}{}{ }
+{28}{W:}{}{1}{lf1 0}{52}{lf1 1 }
+{29}{H:}{}{1}{}{46}{ }
+{30}{Deberíais tener más cuidado con vuestras maneras en el futuro, señor.}{}{5}{ch13}{37}{ }
+{31}{E:}{}{1}{}{0}{ }
+{32}{¡No me importa lo que hagas o dejes de hacer, chico! Te sugiero que te marches de aquí antes que te saque yo de la oreja!}{¡No me importa lo que hagas o dejes de hacer, niña! Te sugiero que te marches de aquí ¡O te sacaré yo de la oreja!}{}{}{}{ }
+{33}{Por favor, disculpad mi insolencia. No merezco vuestro respeto.}{}{5}{}{18}{re41 }
+{34}{[Lo miras fijamente hasta que desvía la mirada.] ¿Me estáis poniendo a prueba, señor? ¡Exijo vuestro respeto!}{}{5}{sk13 4}{430}{re50 }
+{35}{[Lo miras fijamente hasta que desvía la mirada.] ¿Me estáis poniendo a prueba, señor? ¡Exijo vuestro respeto!}{}{5}{sk2 4, sk13 -3}{430}{re50 }
+{36}{Te sugiero que lo intentes, ¡perro baboso!}{}{5}{sk2 -3, sk13 -3}{0}{fl 137 ,co}
+{37}{Por supuesto. No volverá a ocurrir. ¿En qué puedo ayudaros, buen hombre?}{Por supuesto. No volverá a ocurrir. ¿En qué puedo ayudaros, buena mujer?}{}{}{}{ }
+{38}{W:}{}{1}{lf1 0}{52}{lf1 1 }
+{39}{H:}{}{1}{}{46}{ }
+{40}{E:}{}{1}{}{0}{ }
+{46}{¿Querréis alguna otra cosa?}{¿Querréis alguna otra cosa?}{}{}{}{ }
+{47}{¿Puedo preguntaros vuestro nombre?}{}{5}{lf1 0}{52}{lf1 1 }
+{48}{¿Quién ser tú?}{}{-4}{lf1 0}{52}{lf1 1 }
+{49}{T:10,13}{}{1}{}{46}{ }
+{50}{H:}{}{1}{}{46}{ }
+{51}{N:}{}{1}{}{0}{ }
+{52}{Por aquí todos me conocen como Doc Roberts. ¿Quién sois vos?}{Por aquí todos me conocen como Doc Roberts. ¿Quién sois vos?}{}{}{}{ }
+{53}{Me llamo @pcname@.}{}{5}{qu1059 0}{57}{ }
+{54}{Yo ser yo.}{}{-4}{qu1059 0}{199}{ }
+{55}{Me llamo @pcname@.}{}{5}{qa1059 1}{380}{ }
+{56}{Yo ser yo.}{}{-4}{qa1059 1}{380}{ }
+{57}{Bien, @pcname@, si no hay más que tratar, agradecería que os marchaseis.}{Bien, @pcname@, si no hay más que tratar, agradecería que os marchaseis.}{}{}{}{ }
+{58}{¿Hay algo que hacer en esta zona?}{}{5}{gf2106 0, qu1060 0}{63}{ }
+{59}{Yo necesitar trabajo.}{}{-4}{gf2106 0, qu1060 0}{67}{ }
+{60}{¿Podéis entrenarme para ser Hábil en Armas de Fuego, señor?}{}{5}{tr13 -1}{46}{et13 310 }
+{61}{T:10,13}{}{1}{}{57}{ }
+{62}{E:}{}{1}{}{0}{ }
+{63}{[Este hombre viejo y curtido te mira de arriba a abajo, como si estuviera evaluando cualquier potencial que pudieras tener por casualidad.] Podría haber algo, si no os importa poner vuestro pellejo en peligro.}{[Este hombre viejo y curtido te mira de arriba a abajo, como si estuviera evaluando cualquier potencial que pudieras tener por casualidad.] Podría haber algo, si no os importa poner vuestro pellejo en peligro.}{}{}{}{ }
+{64}{Yo no le hago ascos a un poco de peligro, sobretodo si está bien pagado.}{}{5}{}{72}{ }
+{65}{Prefiero alejarme de situaciones violentas. Que tengáis un buen día.}{}{5}{}{0}{lf2 1 }
+{67}{[Este hombre viejo y curtido te mira de arriba a abajo, como si estuviera evaluando cualquier potencial que pudieras tener por casualidad.] Tú eres un poco corto, ¿no, chico? Bueno, de todas formas, podrías ser de ayuda, si no te importa correr un pequeño riesgo.}{[Este hombre viejo y curtido te mira de arriba a abajo, como si estuviera evaluando cualquier potencial que pudieras tener por casualidad.] Eres un poco corta, ¿no, niña? Bueno, de todas formas, podrías ser de ayuda, si no te importa correr un pequeño riesgo.}{}{}{}{ }
+{68}{Yo no tener miedo si tú pagar mucho dinero.}{}{-4}{}{72}{ }
+{69}{Yo no gustar cosas que asustan. Adiós.}{}{-4}{}{0}{lf2 1 }
+{72}{Me han dicho que la banda de Bowen va a robar el banco. Que pena para ellos que mi dinero esté allí también.}{Me han dicho que la banda de Bowen va a robar el banco. Que pena para ellos que mi dinero esté allí también.}{}{}{}{qu1060 1 }
+{73}{Así que, ¿para qué me necesitáis?}{}{5}{}{82}{ }
+{74}{¿Para qué tú necesitar yo?}{}{-4}{}{82}{ }
+{75}{Un borracho en la taberna me preguntó si quería robar un banco para él.}{}{5}{qa1059 1, qb1059 3}{138}{qu1059 6, al+15 }
+{76}{Tipo apestoso preguntar yo para robar dinero en banco.}{}{-4}{qa1059 1, qb1059 3}{138}{qu1059 6, al+15 }
+{77}{¿Si tenéis tan malas pulgas porqué no detuvisteis a los ladrones en el puente?}{}{5}{qa1032 1, gv1005 -3}{144}{ }
+{78}{Si tú ser tan formidable, ¿cómo tú no detener ladrones en puente?}{}{-4}{qa1032 1, gv1005 -3}{144}{ }
+{79}{No mencionasteis nada acerca del pago.}{}{5}{}{90}{ }
+{80}{¿Cuánto dinero tú dar yo?}{}{-4}{}{90}{ }
+{82}{Podría contratar a alguien para que me protegiera, y no hay nadie que valga un pimiento en este pueblo.}{Podría contratar a alguien para que me protegiera, y no hay nadie que valga un pimiento en este pueblo.}{}{}{}{ }
+{83}{Suena intrigante. ¿Cuánto me pagaréis por mi ayuda?}{}{5}{}{90}{ }
+{84}{¿Tú querer que yo traer pimiento?}{}{-4}{}{127}{ }
+{90}{Bueno, depende, @pcname@. ¿Presumís de ser un mago o un científico?}{Bueno, depende, @pcname@. ¿Presumís de ser una maga o una científica?}{}{}{}{ }
+{91}{Se me conoce por hacer mis pinitos en las artes mágicas.}{}{5}{}{97}{ }
+{92}{Tengo debilidad por las novedades de la tecnología.}{}{5}{}{102}{ }
+{93}{Trato de no estar ni con unos ni con otros, por así decirlo.}{}{5}{}{107}{ }
+{94}{Yo no saber.}{}{-4}{}{107}{ }
+{97}{Sucede que hace un rato he entrado en posesión de una espada mágica. Cierto estúpido intentó engañarme con ella y me vi forzado a enseñarle lo equivocado de su comportamiento, si entendéis lo que quiero decir. Si me respaldaseis cuando empiece el conflicto, yo os la daría después.}{Sucede que hace un rato he entrado en posesión de una espada mágica. Cierto estúpido intentó engañarme con ella y me vi forzado a enseñarle lo equivocado de su comportamiento, si entendéis lo que quiero decir. Si me respaldaseis cuando empiece el conflicto, yo os la daría después.}{}{}{}{lf3 1 }
+{98}{Vuestra oferta me intriga. ¿Qué es lo que tengo que hacer?}{}{5}{}{-32}{ }
+{99}{Todo este asunto no lo tengo muy claro. Necesito pensarlo mejor.}{}{5}{}{122}{ }
+{100}{De acuerdo. ¿Qué hacer yo?}{}{-4}{}{-32}{ }
+{101}{Yo no saber que hacer. Yo volver después.}{}{-4}{}{122}{ }
+{102}{Bien, en ese caso, tengo una pistola de extraordinaria factura que podríais tener después, si me respaldaseis cuando empiece el conflicto.}{Bien, en ese caso, tengo una pistola de extraordinaria factura que podríais tener después, si me respaldaseis cuando empiece el conflicto.}{}{}{}{lf4 1 }
+{103}{Vuestra oferta me intriga. ¿Qué es lo que tengo que hacer?}{}{5}{}{-32}{ }
+{104}{Todo este asunto no lo tengo muy claro. Necesito pensarlo mejor.}{}{5}{}{122}{ }
+{105}{De acuerdo. ¿Qué hacer yo?}{}{-4}{}{-32}{ }
+{106}{Yo no saber que hacer. Yo volver después.}{}{-4}{}{122}{ }
+{107}{Como matasanos de la ciudad, he heredado un buen arsenal de armas exóticas. De aventureros errantes muriéndose en la mesa de operaciones y cosas así, yo cojo todo lo que puedan aportar como pago, ya me entendéis. Creo que tengo... [Mira a su alrededor]... ¡Ah, sí! Aquí está. Un hacha de batalla de una calidad excepcional. Os la daré después, si me respaldáis cuando empiece el conflicto.}{Como matasanos de la ciudad, he heredado un buen arsenal de armas exóticas. De aventureros errantes muriéndose en la mesa de operaciones y cosas así, yo cojo todo lo que puedan aportar como pago, ya me entendéis. Creo que tengo... [Mira a su alrededor]... ¡Ah, sí! Aquí está. Un hacha de batalla de una calidad excepcional. Os la daré después, si me respaldáis cuando empiece el conflicto.}{}{}{}{lf5 1 }
+{108}{Vuestra oferta me intriga. ¿Qué es lo que tengo que hacer?}{}{5}{}{-32}{ }
+{109}{Todo este asunto no lo tengo muy claro. Necesito pensarlo mejor.}{}{5}{}{122}{ }
+{110}{De acuerdo. ¿Qué hacer yo?}{}{-4}{}{-32}{ }
+{111}{Yo no saber que hacer. Yo volver después.}{}{-4}{}{122}{ }
+{112}{Reuníos conmigo frente al banco. Estaré pendiente de que empiece el conflicto. Cuando eso ocurra, espero que estéis a mi lado.}{Reuníos conmigo frente al banco. Estaré pendiente de que empiece el conflicto. Cuando eso ocurra, espero que estéis a mi lado.}{}{}{}{lf6 1, gf2107 1 }
+{113}{Os veré allí, entonces.}{}{5}{re40}{-30}{ }
+{114}{Os veré allí, entonces.}{}{5}{re-39}{117}{ }
+{115}{De acuerdo, yo ir ahora.}{}{-4}{re40}{-30}{ }
+{116}{De acuerdo, yo ir ahora.}{}{-4}{re-39}{117}{ }
+{117}{[Te mira directamente a los ojos.] Déjame advertirte, chico, no se te ocurra ni traicionarme ni portarte como un gallina. Te liquidaré sin pensármelo dos veces.}{[Te mira directamente a los ojos.] Déjame advertirte, niña, no se te ocurra ni traicionarme ni portarte como una cobarde. Te liquidaré sin pensármelo dos veces.}{}{}{}{ }
+{118}{Entendido. Os veré allí, entonces.}{}{5}{}{-30}{ }
+{119}{Seré yo quien te liquide ahora mismo, viejo.}{}{5}{}{0}{fl 137 ,co}
+{120}{De acuerdo. Adiós.}{}{-4}{}{-30}{ }
+{121}{¡Yo matar tú, viejo tonto y antipático!}{}{-4}{}{0}{fl 137 ,co}
+{122}{Bueno, por si cambiáis de idea, estaré fuera del banco, pendiente del tema.}{Bueno, por si cambiáis de idea, estaré fuera del banco, pendiente del tema.}{}{}{}{gf2107 1, lf6 1 }
+{123}{Tal vez nos veamos allí, entonces.}{}{5}{}{-34}{ }
+{124}{Yo tener que marchar.}{}{-4}{}{-34}{ }
+{127}{¡No, idiota! ¡Necesito a alguien para que me ayude a impedir el robo!}{¡No, idiota! ¡Necesito a alguien para que me ayude a impedir el robo!}{}{}{}{ }
+{128}{Oh. ¿Qué darme tú?}{}{-4}{}{90}{ }
+{129}{Tú no llamarme idiota. Tú sí ser idiota.}{}{-4}{}{132}{ }
+{132}{Mira, tontaina, no tengo tiempo para tus estupideces. ¿Me vas a ayudar o no?}{Mira, tontaina, no tengo tiempo para tus estupideces. ¿Me vas a ayudar o no?}{}{}{}{ }
+{133}{De acuerdo. ¿Qué darme tú?}{}{-4}{}{90}{ }
+{134}{¡Yo matar tú!}{}{-4}{}{0}{fl 137 ,co}
+{137}{¡Ya te enseñaré yo a hablarme así, chico!}{¡Ya te enseñaré yo a hablarme así, niña!}{}{}{}{ }
+{138}{Oh, eso hizo, ¿en serio? ¡Maldito Bens! ¡Tendré que ocuparme de ese muchacho! Bueno, no importa, él no está implicado con esos tipos que vendrán mañana. ¿Me ayudaréis contra ellos, sí o no?}{Oh, eso hizo, ¿en serio? ¡Maldito Bens! ¡Tendré que ocuparme de ese muchacho! Bueno, no importa, él no está implicado con esos tipos que vendrán mañana. ¿Me ayudaréis contra ellos, sí o no?}{}{}{}{gf2105 1 }
+{139}{¿Qué necesitáis de mí?}{}{5}{}{82}{ }
+{140}{¿Por qué tú necesitar yo?}{}{-4}{}{82}{ }
+{141}{Depende. ¿Cuánto pagáis?}{}{5}{}{90}{ }
+{142}{¿Cuánto dinero tú dar yo?}{}{-4}{}{90}{ }
+{144}{Esos idiotas saben muy bien que no deben meterse conmigo. Me los cargaría en un maldito segundo en cuanto lo intentaran. Además son buenos para el negocio, rompiéndole los huesos a la gente y esas cosas. Pero ahora olvidaos de esos idiotas, ¿estáis conmigo o no?}{Esos idiotas saben muy bien que no deben meterse conmigo. Me los cargaría en un maldito segundo en cuanto lo intentaran. Además son buenos para el negocio, rompiéndole los huesos a la gente y esas cosas. Pero ahora olvidaos de esos idiotas, ¿estáis conmigo o no?}{}{}{}{ }
+{145}{¿Qué necesitáis de mí?}{}{5}{}{82}{ }
+{146}{¿Por qué tú necesitar yo?}{}{-4}{}{82}{ }
+{147}{Depende. ¿Cuánto pagáis?}{}{5}{}{90}{ }
+{148}{¿Cuánto dinero tú dar yo?}{}{-4}{}{90}{ }
+{152}{Aquí estáis. ¿Estáis preparado para lanzaros al peligro conmigo? Aún no he visto que los chicos hayan llegado a la ciudad, pero eso no significa que no estén ya aquí.}{Aquí estáis. ¿Estáis preparada para lanzaros al peligro conmigo? Aún no he visto que los chicos hayan llegado a la ciudad, pero eso no significa que no estén ya aquí.}{}{}{}{ }
+{153}{Cuando queráis.}{}{5}{}{-16}{gf2127 1 }
+{154}{Yo lanzar.}{}{-4}{}{-16}{gf2127 1 }
+{155}{No.}{}{5}{}{157}{ }
+{156}{N:}{}{-4}{}{157}{ }
+{157}{Entonces largaos. No quiero que estéis aquí estropeándolo todo cuando empiece el barullo si no vais a estar luchando a mi lado.}{Entonces largaos. No quiero que estéis aquí estropeándolo todo cuando empiece el barullo si no vais a estar luchando a mi lado.}{}{}{}{ }
+{158}{¡Yo quedar aquí si yo querer!}{}{-4}{}{162}{ }
+{159}{Me quedaré donde me plazca, anciano.}{}{5}{}{162}{re -10 }
+{160}{E:}{}{-4}{}{0}{ }
+{162}{[Apunta con su pistola a tu cara y la amartilla.] Parece que no me has escuchado bien, muchacho.}{[Apunta con su pistola a tu cara y la amartilla.] Parece que no me has escuchado bien, niña.}{}{}{}{ }
+{163}{Aparta tu arma, o te la haré tragar.}{}{5}{}{0}{fl 137 ,co}
+{164}{Yo escuchar bien. Tú ser estúpido.}{}{-4}{}{0}{fl 137 ,co}
+{165}{Disculpad mi rudeza. Me marcharé.}{}{5}{}{0}{lf7 1 }
+{166}{Yo sentir. Yo marchar ahora.}{}{-4}{}{0}{lf7 1 }
+{172}{¿Vas a poner a prueba mi paciencia otra vez, estúpido?}{¿Vas a poner a prueba mi paciencia, estúpida?}{}{}{}{ }
+{173}{He cambiado de idea. Os ayudaré.}{}{5}{}{-16}{ }
+{174}{Yo sentir. Yo ayudar.}{}{-4}{}{-16}{ }
+{175}{Estoy aquí para poner a prueba la resistencia de tu carne a los golpes.}{}{5}{}{0}{fl 137 ,co}
+{176}{Yo estar aquí para patear tu cabeza.}{}{-4}{}{0}{fl 137 ,co}
+{177}{E:}{}{1}{}{0}{ }
+{182}{¡Maldición! ¡Se han introducido dentro de alguna forma! ¡Vamos a meter a esos tipos bajo seis palmos de tierra, chico!}{¡Maldición! ¡Se han introducido dentro de alguna forma! ¡Vamos a meter a esos tipos bajo seis palmos de tierra, niña!}{}{}{}{ }
+{183}{¡Maldito cobarde! ¡Esto es lo que te mereces por no ayudarme!}{¡Maldita cobarde! ¡Esto es lo que te mereces por no ayudarme!}{}{}{}{ }
+{184}{¡Serás traidor hijo de perra! ¡Te mataré por esto!}{¡Serás fulana traidora! ¡Te mataré por esto!}{}{}{}{ }
+{185}{¡Nadie atraca el banco mientras yo esté presente, perro!}{¡Nadie atraca el banco mientras yo esté presente, zorra!}{}{}{}{ }
+{186}{Oh, sí. [Se rasca la cabeza.] Te debo algo, ¿no? Bueno, ahí va. Y, uh, yo no tengo demasiada práctica en agradecer nada a nadie, pero uh, gracias.}{Oh, sí. [Se rasca la cabeza.] Te debo algo, ¿no? Bueno, ahí va. Y, uh, yo no tengo demasiada práctica en agradecer nada a nadie, pero uh, gracias.}{}{}{}{qu1060 4, rp1049 }
+{187}{Ha sido un placer.}{}{5}{lf3 1}{191}{in -2009 }
+{188}{Ha sido un placer.}{}{5}{lf4 1}{191}{in -2010 }
+{189}{Ha sido un placer.}{}{5}{lf5 1}{191}{in -2011 }
+{190}{Yo agradecer.}{}{-4}{lf5 1}{191}{in -2011 }
+{191}{Bueno, tal vez nos veamos por aquí. Buena suerte.}{Bueno, tal vez nos veamos por aquí. Buena suerte.}{}{}{}{gf2108 1, re +10 }
+{192}{E:}{}{1}{}{-22}{ }
+{193}{Os dije que nos encontráramos fuera del banco.}{Os dije que nos encontráramos fuera del banco.}{}{}{}{ }
+{194}{Hola, amigo, ¿qué puedo hacer por vos?}{Hola, amiga, ¿qué puedo hacer por vos?}{}{}{}{ }
+{195}{H:}{}{1}{}{46}{ }
+{196}{T:10,13}{}{1}{}{46}{ }
+{197}{¿Podéis entrenarme para ser Hábil en Armas de Fuego, señor?}{}{5}{tr13 -1}{46}{et13 310 }
+{198}{E:}{}{1}{}{0}{ }
+{199}{Tu nombre, imbécil, ¿cuál es tu NOMBRE?}{Tu nombre, imbécil, ¿cuál es tu NOMBRE?}{}{}{}{ }
+{200}{Yo ser @pcname@.}{}{-4}{}{57}{ }
+{201}{Mí no gustar ser llamado nombre. ¡Yo matar tú!}{}{-4}{}{0}{fl 137 ,co}
+{205}{G:}{G:}{}{}{}{ }
+{206}{W:}{}{1}{re41, lf1 0}{52}{lf1 1 }
+{207}{H:}{}{1}{re41}{254}{ }
+{208}{Por favor, disculpad mi intrusión, señor. No era mi intención ofenderos.}{}{5}{re-40, ch-9, lf6 0}{218}{re +5 }
+{209}{Creo que vuestra actitud es injustificada, señor.}{}{5}{re-40, ch10, lf6 0}{233}{re50 }
+{210}{He decidido ayudaros a impedir el robo del banco.}{}{5}{gf2106 0, lf6 1}{0}{fl 390}
+{211}{¿Podéis entrenarme para ser Hábil en Armas de Fuego, señor?}{}{5}{tr13 -1}{46}{et13 310 }
+{212}{Yo sentir. ¿Yo poder preguntar algo?}{}{-4}{re-40}{218}{re +5 }
+{213}{Tú ser antipático. Mí no gustar tú.}{}{-4}{re-40}{240}{ }
+{214}{T:10,13}{}{1}{re40}{254}{ }
+{215}{¿Hay trabajo en esta zona?}{}{5}{lf1 1, gf2106 0, lf6 0}{63}{ }
+{216}{Yo necesitar trabajo.}{}{-4}{lf1 1, gf2106 0}{67}{ }
+{217}{E:}{}{1}{}{0}{ }
+{218}{No suelo hablar con los de tu especie, hijo.}{No suelo hablar con los de tu especie, mujer.}{}{}{}{ }
+{219}{Sería el más agradecido si se dignara a hacer una excepción conmigo.}{}{5}{}{224}{re +5 }
+{220}{No hablarás con nadie más una vez te corte la lengua.}{}{5}{}{0}{fl 137 ,co}
+{221}{¿Por favoooor?}{}{-4}{}{224}{re +5 }
+{222}{Mí no gustar tu estúpida actitud. ¡Yo matarte!}{}{-4}{}{0}{fl 137 ,co}
+{223}{E:}{}{1}{}{0}{ }
+{224}{Muy bien. Veo que sabes cuál es tu sitio. ¿Qué puedo hacer por ti?}{Muy bien. Veo que sabes cuál es tu sitio. ¿Qué puedo hacer por ti?}{}{}{}{ }
+{225}{W:}{}{1}{lf1 0}{52}{lf1 1 }
+{226}{H:}{}{1}{}{254}{ }
+{227}{¡Mi sitio está bailando sobre tu tumba, perro!}{}{5}{}{0}{fl 137 ,co}
+{228}{Yo no conocer mi sitio. Yo vencer tú, tipo bobo antipático.}{}{-4}{}{0}{fl 137 ,co}
+{229}{T:10,13}{}{1}{}{254}{ }
+{230}{¿Hay trabajo en esta zona?}{}{5}{lf1 1}{63}{ }
+{231}{Yo necesitar trabajo.}{}{-4}{lf1 1}{67}{ }
+{232}{E:}{}{1}{}{0}{ }
+{233}{¡Oh, disculpadme, señor! Yo... uhm... ¡Pido disculpas si os he ofendido! Por favor, ¿puedo hacer algo por vos?}{¡Oh, disculpadme, damisela! Yo... uhm... ¡Pido disculpas si os he ofendido! Por favor, ¿puedo hacer algo por vos?}{}{}{}{ }
+{234}{W:}{}{1}{lf1 0}{52}{lf1 1 }
+{235}{H:}{}{1}{}{254}{ }
+{236}{Deberíais cuidar vuestras maneras en el futuro, señor.}{}{5}{ch13}{245}{ }
+{237}{¿Hay trabajo en esta zona?}{}{5}{lf1 1, gf2106 0}{63}{ }
+{238}{Yo necesitar trabajo.}{}{-4}{lf1 1, gf2106 0}{67}{ }
+{239}{E:}{}{1}{}{0}{ }
+{240}{¡No me importa lo que hagas o dejes de hacer, chico! ¡Te sugiero que te largues de aquí antes de que te saque de la oreja!}{¡No me importa lo que hagas o dejes de hacer, niña! ¡Te sugiero que te largues de aquí antes de que te saque de la oreja!}{}{}{}{ }
+{241}{Por favor, disculpad mi imprudencia. No merezco vuestro respeto.}{}{5}{}{224}{re +5 }
+{242}{¡Te sugiero que lo intentes, perro baboso!}{}{5}{}{0}{fl 137 ,co}
+{245}{Por supuesto. No volverá a ocurrir. ¿Qué puedo hacer por vos, buen hombre?}{Por supuesto. No volverá a ocurrir. ¿Qué puedo hacer por vos, buena mujer?}{}{}{}{ }
+{246}{W:}{}{1}{lf1 0}{52}{lf1 1 }
+{247}{H:}{}{1}{}{254}{ }
+{251}{¿Hay trabajo en esta zona?}{}{5}{lf1 1, gf2106 0}{63}{ }
+{252}{Yo necesitar trabajo.}{}{-4}{lf1 1, gf2106 0}{67}{ }
+{253}{E:}{}{1}{}{0}{ }
+{254}{¿Algo más?}{¿Algo más?}{}{}{}{ }
+{255}{¿Puedo preguntaros vuestro nombre?}{}{5}{lf1 0}{52}{lf1 1 }
+{256}{¿Quién ser tú?}{}{-4}{lf1 0}{52}{lf1 1 }
+{258}{H:}{}{1}{}{254}{ }
+{259}{T:10,13}{}{1}{}{254}{ }
+{260}{¿Hay trabajo en esta zona?}{}{5}{lf1 1, gf2106 0}{63}{ }
+{261}{Yo necesitar trabajo.}{}{-4}{lf1 1, gf2106 0}{67}{ }
+{262}{¿Podéis entrenarme para ser Hábil en Armas de Fuego, señor?}{}{5}{tr13 -1}{46}{et13 310 }
+{263}{¡Yo querer ser Jábil en Piztolas!}{}{-4}{tr13 -1}{46}{et13 310 }
+{264}{N:}{}{1}{}{0}{ }
+{265}{¡Maldición! ¡Se han introducido dentro de alguna forma! ¡Vamos a meter a esos tipos bajo seis palmos de tierra, chico!}{¡Maldición! ¡Se han introducido dentro de alguna forma! ¡Vamos a meter a esos tipos bajo seis palmos de tierra, niña!}{}{}{}{ }
+{266}{Estoy con vos.}{}{5}{}{0}{ }
+{267}{De repente, todo esto parece un poquitín real para mi gusto. Me marcho.}{}{5}{}{0}{lv, fl 183 ,co}
+{268}{De acuerdo.}{}{-4}{}{0}{ }
+{269}{Yo asustado. Yo marchar ahora.}{}{-4}{}{0}{lv, fl 183 ,co}
+{275}{Será mejor que metas tu trasero en aquel banco antes de que lo llene de plomo, chico.}{Será mejor que metas tu trasero en aquel banco antes de que lo llene de plomo, niña.}{}{}{}{ }
+{280}{¿Necesitas algo más antes de que me ponga en camino?}{¿Necesitas algo más antes de que me ponga en camino?}{}{}{}{ }
+{281}{H:}{}{1}{}{191}{ }
+{282}{N:}{}{1}{}{191}{ }
+{285}{Reuníos conmigo enfrente del banco. Estaré pendiente de que empiece el conflicto. Cuando eso ocurra, espero que estéis a mi lado.}{Reuníos conmigo enfrente del banco. Estaré pendiente de que empiece el conflicto. Cuando eso ocurra, espero que estéis a mi lado.}{}{}{}{lf6 1, gf2107 1 }
+{286}{Os veré allí, entonces.}{}{5}{re40}{-34}{ }
+{287}{Os veré allí, entonces.}{}{5}{re-39}{117}{ }
+{288}{De acuerdo. Yo marchar ahora.}{}{-4}{re40}{-34}{ }
+{289}{De acuerdo. Yo marchar ahora.}{}{-4}{re-39}{117}{ }
+{290}{¡Hey! Esto es todo lo lejos que puedo llegar. ¿Quieres tu pago por ayudarme o no?}{¡Hey! Esto es todo lo lejos que puedo llegar. ¿Quieres tu pago por ayudarme o no?}{}{}{}{ }
+{300}{No creo que ellos ataquen esta noche. Estaré aquí vigilando. Deberíais ir a descansar y volver por la mañana.}{No creo que ellos ataquen esta noche. Estaré aquí vigilando. Deberíais ir a descansar y volver por la mañana.}{}{}{}{ }
+{310}{Podría ayudaros, pero os costará 500 monedas.}{Podría ayudaros, pero os costará 500 monedas.}{}{}{}{ }
+{311}{Estoy conforme. [Le das el dinero.]}{}{5}{$$500}{320}{tr13 2, $$-500, rq2182 }
+{312}{Ya veo. Tendré que pensarlo más detenidamente.}{}{5}{$$500, lf1 1}{57}{ }
+{313}{Me parece que no tengo tanto dinero, ahora mismo.}{}{5}{$$-499, lf1 1}{57}{ }
+{314}{Me parece un poco caro, Tendré que pensarlo más detenidamente.}{}{5}{$$500, lf1 0}{340}{ }
+{315}{Me parece que no tengo tanto dinero, ahora mismo.}{}{5}{$$-499, lf1 0}{340}{ }
+{316}{¡Vale!}{}{-4}{$$500}{320}{tr13 2, $$-500, rq2182 }
+{317}{No. Ser muy caro.}{}{-4}{}{57}{ }
+{320}{[Cuenta el dinero.] Bueno, ¡allá vamos! Ahora sois Hábil en Armas de Fuego, hijo.}{[Cuenta el dinero.] Bueno, ¡allá vamos! Ahora sois Hábil en Armas de Fuego, niña.}{}{}{}{ }
+{321}{¿Dónde pudo encontrar al entrenador de la Maestría en Armas de Fuego?}{}{5}{}{330}{ }
+{322}{¿Dónde estar intrinador de Mastría en Piztolas?}{}{-4}{}{330}{ }
+{330}{¡Ese debe ser el viejo Willy Thorndup! Creo que ahora vive en el camino hacia Ashbury.}{¡Ese debe ser el viejo Willy Thorndup! Creo que ahora vive en el camino hacia Ashbury.}{}{}{}{ru2172 }
+{331}{Gracias por vuestro tiempo.}{}{5}{lf1 1}{57}{ }
+{332}{Gracias por vuestro tiempo.}{}{5}{lf1 0}{350}{ }
+{333}{¡Yo agradecer!}{}{-4}{lf1 1}{57}{ }
+{334}{¡Yo agradecer!}{}{-4}{lf1 0}{350}{ }
+{340}{Bueno, ¿para qué me haces perder el tiempo, entonces? ¿Hay alguna cosa más que os preocupe sobre la que queráis hablar?}{Bueno, ¿para qué me haces perder el tiempo, entonces? ¿Hay alguna cosa más que os preocupe sobre la que queráis hablar?}{}{}{}{ }
+{341}{W:}{}{5}{}{52}{lf1 1 }
+{349}{No, gracias. Me marcho.}{}{5}{}{0}{ }
+{350}{¿Hay alguna cosa más que os preocupe sobre la que queráis hablar?}{¿Hay alguna cosa más que os preocupe sobre la que queráis hablar?}{}{}{}{ }
+{351}{W:}{}{1}{}{52}{lf1 1 }
+{358}{E:}{}{-4}{}{0}{ }
+{359}{No, gracias. Me marcho.}{}{5}{}{0}{ }
+{360}{Oh, eso hizo, ¿en serio? ¡Maldito Bens! ¡Tendré que ocuparme de ese estúpido! [Te mira de arriba a abajo, como si estuviera evaluando cualquier potencial que pudieras tener por casualidad.] Parecéis honesto, al menos. ¿Estáis buscando trabajo?}{¿Oh lo hizo, en serio? Maldito Bens! ¡Tendré que ocuparme de ese estúpido! [Te mira de arriba a abajo, como evaluando el potencial que tienes por accidente.] Parecéis honesta, al menos. ¿Estáis buscando trabajo?}{}{}{}{ }
+{361}{Yo no le hago ascos a un poco de peligro, sobretodo si está bien pagado.}{}{5}{}{72}{ }
+{369}{Prefiero alejarme de situaciones violentas. Que tengáis un buen día.}{}{5}{}{0}{lf2 1 }
+{370}{Oh, eso hizo, ¿en serio? ¡Maldito Bens! ¡Tendré que ocuparme de ese estúpido! [Este hombre viejo y curtido te mira de arriba a abajo, como si estuviera evaluando cualquier potencial que pudieras tener por casualidad.] ¿Eres un poco corto, no, chico? Bueno, de todas formas, podrías ser de ayuda, si no te importa correr un pequeño riesgo.}{Oh, eso hizo, ¿en serio? ¡Maldito Bens! ¡Tendré que ocuparme de ese estúpido! [Este hombre viejo y curtido te mira de arriba a abajo, como si estuviera evaluando cualquier potencial que pudieras tener por casualidad.] Eres un poco corta, ¿no, niña? Bueno, de todas formas, podrías ser de ayuda, si no te importa correr un pequeño riesgo.}{}{}{}{ }
+{371}{Yo no asustar si tú pagar mucho dinero.}{}{-4}{}{72}{ }
+{372}{Yo no gustar cosas que asustan. Adiós.}{}{-4}{}{0}{lf2 1 }
+{380}{Bien, @pcname@, si no se os ofrece nada más, Agradecería que os marcharais.}{Bien, @pcname@, si no se os ofrece nada más, agradecería que os marcharais.}{}{}{}{ }
+{381}{¿Hay trabajo en ésta zona?}{}{5}{gf2106 0}{63}{ }
+{382}{Yo necesitar trabajo.}{}{-4}{gf2106 0}{67}{ }
+{383}{¿Podéis entrenarme para ser Hábil en Armas de Fuego, señor?}{}{5}{tr13 -1, re41}{46}{et13 310 }
+{384}{T:10,13}{}{1}{}{57}{ }
+{385}{Un borracho en la taberna me preguntó si quería robar un banco para él.}{}{5}{qa1059 1, qb1059 3}{360}{qu1059 6, re+10, al+15 }
+{386}{Tipo apestoso preguntar yo para robar dinero en banco.}{}{-4}{qa1059 1, qb1059 3}{370}{qu1059 6, re+10, al+15 }
+{387}{¡Yo querer ser Jábil en Pistolas!}{}{-4}{tr13 -1}{46}{et13 310 }
+{389}{E:}{}{1}{}{0}{ }
+{390}{De acuerdo, entonces. Os veré frente al banco mañana.}{De acuerdo, entonces. Os veré frente al banco mañana.}{}{}{}{ }
+{400}{Hola amigo, ¿qué puedo hacer por vos?}{Hola, amiga, ¿qué puedo hacer por vos?}{}{}{}{ }
+{401}{H:}{}{1}{}{46}{ }
+{402}{T:10,13}{}{1}{}{46}{ }
+{403}{¿Podéis entrenarme para ser Hábil en Armas de Fuego, señor?}{}{5}{tr13 -1, re41}{46}{et13 310 }
+{404}{Un borracho en la taberna me preguntó si quería robar un banco para él.}{}{5}{qa1059 1, qb1059 3, gf2105 0}{410}{qu1059 6, al+15 }
+{405}{Tipo apestoso preguntar yo para robar dinero en banco.}{}{-4}{qa1059 1, qb1059 3, gf2105 0}{410}{qu1059 6, al+15 }
+{406}{¡Yo querer ser Jábil en Piztolas!}{}{-4}{tr13 -1}{46}{et13 310 }
+{409}{E:}{}{1}{}{0}{ }
+{410}{Oh, eso hizo, ¿en serio? ¡Maldito Bens! ¡Tendré que ocuparme de ese muchacho! ¿Algo más?}{Oh, eso hizo, ¿en serio? ¡Maldito Bens! ¡Tendré que ocuparme de ese muchacho! ¿Algo más?}{}{}{}{gf2105 1 }
+{411}{H:}{}{1}{}{46}{ }
+{412}{T:10,13}{}{1}{}{46}{ }
+{413}{¿Podéis entrenarme para ser Hábil en Armas de Fuego, señor?}{}{5}{tr13 -1}{46}{et13 310 }
+{414}{¡Yo querer ser Jábil en Pistolas!}{}{-4}{tr13 -1}{46}{et13 310 }
+{419}{N:}{}{1}{}{0}{ }
+{420}{Venid después de las 7:00. El banco estará abierto para entonces.}{Venid después de las 7:00. El banco estará abierto para entonces.}{}{}{}{ }
+{430}{¡Je, Je! ¡Me gustan los tipos con nervio como tú! ¿Qué puedo hacer por ti, hijo?}{¡Je, je! ¡Me gustan las mujeres con nervio como tú! ¿Qué puedo hacer por ti, mujer?}{}{}{}{ }
+{431}{W:}{}{1}{lf1 0}{52}{lf1 1 }
+{432}{H:}{}{1}{}{46}{ }
+{433}{T:10,13}{}{1}{}{46}{ }
+{434}{¿Podéis entrenarme para ser Hábil en Armas de Fuego, señor?}{}{5}{tr13 -1}{46}{et13 310 }
+{435}{¡Yo querer ser Jábil en Pistolas!}{}{-4}{tr13 -1}{46}{et13 310 }
+{439}{E:}{}{1}{}{0}{ }
+

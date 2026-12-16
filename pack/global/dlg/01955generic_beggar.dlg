@@ -1,0 +1,24 @@
+{1}{[Te coge del brazo cuando pasas a su lado]  ¿Tenéis algunas monedas para un pobre y viejo mendigo, señor?}{[Te coge del brazo cuando pasas a su lado]  ¿Tenéis algunas monedas para un pobre y viejo mendigo, señora?}{}{}{}{}
+{2}{Por supuesto. Toma, coge estas 10 monedas.}{}{5}{$$10}{16}{$$-10, al +2}
+{3}{Lo siento... No tengo dinero.}{}{5}{$$10, ni3608}{0}{al -4, re -2}
+{4}{Lo siento... No tengo dinero.}{}{5}{in3608}{23}{}
+{5}{Lo siento... No tengo dinero.}{}{5}{$$-9, ni3608}{0}{}
+{6}{¡No te acerques a mí! ¡Consíguete un trabajo, escoria inservible!}{}{5}{}{0}{al -8, re -5}
+{7}{Uh... bueno. Toma 10 monedas.}{}{-4}{$$10}{16}{$$-10, al +2}
+{8}{Yo sentir. No tener monedas.}{}{-4}{$$10, ni3608}{0}{al -4, re -2}
+{9}{Yo sentir. No tener monedas.}{}{-4}{in3608}{23}{}
+{10}{Yo sentir. No tener monedas.}{}{-4}{$$-9, ni3608}{0}{}
+{11}{¡Déjame! ¡Consigue un trabajo, vago!}{}{-4}{}{0}{al -8, re -5}
+{16}{Sois realmente un hombre amable. Gracias.}{Sois realmente una mujer amable. Gracias.}{}{}{}{}
+{17}{E:}{}{1}{}{0}{}
+{18}{C:}{}{1}{}{20}{}
+{20}{¿Qué quieres?}{¿Qué quieres?}{}{}{}{}
+{21}{E:}{}{1}{}{0}{}
+{23}{¡Och! Ésa que lleváis es una buena botella de licor, señor... Me subiría el ánimo, si me permitís que lo diga...}{¡Och! Ésa que lleváis es una buena botella de licor, señora... Me subiría el ánimo, si me permitís que lo diga...}{}{}{}{}
+{24}{¡Oh! Desde luego. Aquí tienes [Le das la botella]}{}{5}{}{16}{in3608, al -4, re -2}
+{25}{No. Me niego a apoyar tu situación. Ahora, déjame, por favor.}{}{5}{}{0}{}
+{26}{¡Sucio borracho! ¡Cómo te atreves! ¡Aléjate de mí!}{}{5}{}{0}{al -4, re -2}
+{27}{Uh... bueno. [Le das la botella.]}{}{-4}{}{16}{in3608, al -4, re -2}
+{28}{No. ¡Yo no ayudarte! Tú ser vagabundo. Uh... Por favor déjame.}{}{-4}{}{0}{}
+{29}{¡Tú estúpido borracho! ¡Yo no darte a ti nada! ¡Ahora tú dejarme!}{}{-4}{}{0}{al -4, re -2}
+

@@ -1,0 +1,81 @@
+{1}{Hola señor. ¿Puedo ayudaros, señor?}{Hola señora. ¿Puedo ayudaros?}{}{}{}{}
+{2}{¿Puedo entrar a tomar algo?}{1}{5}{}{9}{}
+{3}{¿Puedo entrar a tomar algo?}{0}{5}{}{12}{}
+{4}{Tengo algunas preguntas sobre el robo de Garringsburg...}{}{5}{qa1063 1, qb1063 3, gf2268 0}{27}{}
+{5}{Un nombre en la lista que me disteis... Rorry Limes. ¿Quién es?}{}{5}{gf2268 1, lf2 0}{90}{}
+{6}{Uh... ¿Yo entrar?}{1}{-4}{}{9}{}
+{7}{Uh... ¿Yo entrar?}{0}{-4}{}{12}{}
+{8}{Uh... ¿Preguntas sobre robo Gar-r-ing-b-urg...?}{}{-4}{qa1063 1, qb1063 3}{27}{}
+{9}{Por supuesto, señor. Tan solo os pedimos que os comportéis como un caballero. Permitid que os abra la puerta. [Lo hace.] Por favor... Pasadlo bien.}{Por supuesto, señora. Tan solo os pedimos que os comportéis como una dama. Permitid que os abra la puerta. [Lo hace.] Por favor... Pasadlo bien.}{}{}{}{}
+{10}{Gracias, lo haré.}{}{5}{}{-2}{}
+{11}{¡Gracias!}{}{-4}{}{-2}{}
+{12}{Lo siento, señora. Este es un Club de Caballeros. No os ofendáis, pero las mujeres no están permitidas.}{Lo siento, señora. Este es un Club de Caballeros. No os ofendáis, pero las mujeres no están permitidas.}{}{}{}{}
+{13}{¿Hay algún modo de que se me permita entrar...?}{}{5}{ni 5231}{94}{}
+{14}{Uh... ¿Tú seguro yo no modo entrar?}{}{-4}{ni 5231}{94}{}
+{17}{Me han dado esta invitación especial, señor...}{}{5}{in 5231}{86}{}
+{18}{¡Yo tener in-nv-v-it-tación!  ¡Mira!}{}{-4}{in 5231}{86}{}
+{19}{Ya veo. Bien, tened un buen día.}{}{5}{}{0}{}
+{20}{Uh... A-yos.}{}{-4}{}{0}{}
+{27}{¿El robo de Garringsburg? Sí... un asunto terrible, ése. De todas formas no puedo decir que me sorprenda... El viejo James estuvo aquí hace precisamente una semana, estuvo hablando sobre su cuadro y sobre cuanto valía. Para cuando lo sacaron a rastras de aquí, no había hombre en Tarant que no supiera donde estaba el cuadro...}{¿El robo de Garringsburg? Sí... un asunto terrible, ése. De todas formas no puedo decir que me sorprenda... El viejo James estuvo aquí hace precisamente una semana, estuvo hablando sobre su cuadro y sobre cuanto valía. Para cuando lo sacaron a rastras de aquí, no había hombre en Tarant que no supiera donde estaba el cuadro...}{}{}{}{}
+{28}{¿Puedo haceros un par de preguntas sobre esa noche?}{}{5}{}{37}{}
+{29}{Creo que me gustaría entrar y echar un vistazo...}{1}{5}{}{9}{}
+{30}{Creo que me gustaría entrar y echar un vistazo...}{0}{5}{}{12}{}
+{32}{¿Yo hacer preguntas?}{}{-4}{}{37}{}
+{33}{¿Yo dentro de bar?}{1}{-4}{}{9}{}
+{34}{¿Yo dentro de bar?}{0}{-4}{}{12}{}
+{35}{E:}{}{1}{}{0}{}
+{36}{}{}{}{}{}{}
+{37}{¿Qué os gustaría saber?}{¿Qué os gustaría saber?}{}{}{}{}
+{38}{¿Con quién estaba con el Señor Garringsburg esa noche?}{}{5}{}{50}{}
+{39}{¿Quién podría estar molesto con el Sr.Garringsburg?}{}{5}{}{54}{}
+{40}{¿Había alguien extraño allí esa noche?}{}{5}{lf1 0}{58}{}
+{41}{¿Había alguien extraño allí esa noche?}{}{5}{lf1 1}{83}{}
+{42}{¿Podría echar un vistazo dentro?}{1}{5}{}{9}{}
+{43}{¿Podría echar un vistazo dentro?}{0}{5}{}{12}{}
+{45}{Uh... Yo no muy inteligente... necesitar ayuda...}{}{-4}{}{78}{}
+{46}{¿Yo entrar en bar?}{1}{-4}{}{9}{}
+{47}{¿Yo entrar en bar?}{0}{-4}{}{12}{}
+{48}{E:}{}{1}{}{0}{}
+{50}{Oh... Ya sabéis, los círculos habituales... El Sr.Willoughsby, el Sr.Pettibone, y la mayoría de los caballeros gnomos, así como alguno de los... Más decadentes elfos de la ciudad. La gente con la que viaja normalmente...}{Oh... Ya sabéis, los círculos habituales... El Sr.Willoughsby, el Sr.Pettibone, y la mayoría de los caballeros gnomos, así como alguno de los... Más decadentes elfos de la ciudad. La gente con la que viaja normalmente...}{}{}{}{}
+{51}{Ya veo. Sólo unas preguntas más sobre esa noche...}{}{5}{}{37}{}
+{52}{E:}{}{5}{}{0}{}
+{54}{Nadie que yo conozca... Es un pequeñín muy alegre, el Sr.Garringsburg. Siempre dispuesto a invitar a una ronda... oh, las historias que podría contar...}{Nadie que yo conozca... Es un pequeñín muy alegre, el Sr.Garringsburg. Siempre dispuesto a invitar a una ronda... oh, las historias que podría contar...}{}{}{}{}
+{55}{Si, seguramente. Sólo unas preguntas más sobre esa noche...}{}{5}{}{37}{}
+{56}{E:}{}{5}{}{0}{}
+{58}{Bien... No estoy del todo seguro. Y ése es el tipo de información que le podrían costar a alguien unas cuantas monedas... Digamos unas, ¿50 piezas de oro?}{Bien... No estoy del todo seguro. Y ése es el tipo de información que le podrían costar a alguien unas cuantas monedas... Digamos unas, ¿50 piezas de oro?}{}{}{}{}
+{59}{Hecho.}{}{5}{$$50}{74}{$$-50}
+{60}{Lo siento... Me parece que no tengo el dinero.}{}{5}{$$-49}{64}{}
+{61}{¿Quizá pueda convenceros de pedir un poco menos?}{}{5}{ha 6, $$45}{68}{}
+{62}{No, no lo creo. ¿Unas cuantas preguntas más?}{}{5}{}{37}{}
+{64}{No hay problema... Siempre estoy aquí. Si reunís el dinero, podéis venir por aquí de nuevo...}{No hay problema... Siempre estoy aquí. Si reunís el dinero, podéis venir por aquí de nuevo...}{}{}{}{}
+{65}{Eso haré... ¿Unas cuantas preguntas más?}{}{5}{}{37}{}
+{66}{E:}{}{5}{}{0}{}
+{68}{¿En qué estáis pensando?}{¿En qué estáis pensando?}{}{}{}{}
+{69}{Quizá 45 piezas de oro sean más apropiadas...}{}{5}{ha -7}{74}{$$-45}
+{70}{Digamos 40 piezas de oro y trato hecho...}{}{5}{ha 8, ha -8}{74}{$$-40}
+{71}{35 piezas de oro parecen más apropiadas...}{}{5}{ha 9}{74}{$$-35}
+{72}{He cambiado de idea. Unas preguntas más...}{}{5}{}{37}{}
+{74}{Suena bien. [Saca un pedazo de papel de su chaqueta.] Esta hoja es del libro de invitados... Es de esa noche. Quizá podáis encontrar algo en ella.}{Suena bien. [Saca un pedazo de papel de su chaqueta.] Esta hoja es del libro de invitados... Es de esa noche. Quizá podáis encontrar algo en ella.}{}{}{}{lf1 1, in -5221}
+{75}{Agradezco la ayuda. ¿Unas cuantas preguntas más?}{}{5}{}{37}{}
+{76}{E:}{}{5}{}{0}{}
+{78}{[El hombre te mira con una sonrisa maliciosa.] Si, ya lo veo. Escucha amigo... Eres un poco lento, pero tu corazón parece estar en el sitio correcto. Si son respuestas lo que buscas, deberías consultar a Madame Toussaude... Es una gitana que tiene una tienda abajo, en la Rue de Avellone. Es una vieja rara, pero a veces sabe las cosas más extrañas...}{[El hombre te mira con una sonrisa maliciosa.] Si, ya lo veo. Escucha amigo... Eres un poco lento, pero tu corazón parece estar en el sitio correcto. Si son respuestas lo que buscas, deberías consultar a Madame Toussaude... Es una gitana que tiene una tienda abajo, en la Rue de Avellone. Es una vieja rara, pero a veces sabe las cosas más extrañas...}{}{}{}{gf2114 1}
+{79}{Uh... ¡Bien! Yo ir a verla... ¡Gracias!}{}{-4}{}{0}{}
+{80}{¡Gracias! ¿Yo entrar, ahora?}{1}{-4}{}{9}{}
+{81}{¡Gracias! ¿Yo entrar, ahora?}{0}{-4}{}{12}{}
+{83}{¿Ya hemos hablado sobre eso, recuerdas? [Te guiña un ojo.] Estoy seguro de que la hoja del libro de invitados será de muchísima ayuda...}{¿Ya hemos hablado sobre eso, recuerdas? [El te guiña.] Estoy seguro de que la hoja del libro de invitados será de muchísima ayuda...}{}{}{}{}
+{84}{Ah, sí.  Sólo unas preguntas más...}{}{5}{}{37}{}
+{85}{E:}{}{5}{}{0}{}
+{86}{[Puedes ver que no le agrada.] Ya veo. Bien, señora, no puedo impedir que entréis. Pero esto es del todo irregular. Me temo que a los miembros habituales no les va a gustar mucho, precisamente. Os ruego que... terminéis vuestros asuntos aquí y os marchéis tan pronto como os sea posible. [Te abre la puerta.]}{[Puedes ver que no le agrada.] Ya veo. Bien, señora, no puedo impedir que entréis. Pero esto es del todo irregular. Me temo que a los miembros habituales no les va a gustar mucho, precisamente. Os ruego que... terminéis vuestros asuntos aquí y os marchéis tan pronto como os sea posible. [Te abre la puerta.]}{}{}{}{}
+{87}{E:}{}{1}{}{-2}{}
+{90}{[Te hace a un lado, cuchicheando rudamente.] ¡Por dios, hombre! ¿Podéis callaros ya? Si alguien se entera de lo que os di... [Se calma un poco.] Escuchad, no sé quién es Limes, pero siempre podéis echar un vistazo en la Sala de Archivos. Quizá haya algo de información...}{[Te hace a un lado, cuchicheando rudamente.] ¡Por dios, hombre! ¿Podéis callaros ya? Si alguien se entera de lo que os di... [Se calma un poco.] Escuchad, no sé quién es Limes, pero siempre podéis echar un vistazo en la Sala de Archivos. Quizá haya algo de información...}{}{}{}{lf2 1}
+{91}{Ya veo. Gracias. ¿Puedo entrar?}{1}{5}{}{9}{}
+{92}{Ya veo. Gracias. ¿Puedo entrar?}{0}{5}{}{12}{}
+{93}{E:}{}{5}{}{0}{}
+{94}{[Te echa una mirada altiva.] Lo siento, MADAM. Este es un Club de Caballeros, y tiene unas reglas muy antiguas respecto a... uh... el sexo débil. El Sr.Wendell Wellington fundó este club hace 30 años, y si él dice que no entran mujeres, entonces ninguna mujer entrará mientras yo vigile. Lo siento, pero así están las cosas.}{[Te echa una mirada altiva.] Lo siento, MADAM. Este es un Club de Caballeros, y tiene unas reglas muy antiguas respecto a... uh... el sexo débil. El Sr.Wendell Wellington fundó este club hace 30 años, y si él dice que no entran mujeres, entonces ninguna mujer entrará mientras yo vigile. Lo siento, pero así están las cosas.}{}{}{}{gf2649 1}
+{95}{Entiendo. ¿Y dónde puedo encontrar exactamente a ese tal Sr.Wellington?}{}{5}{}{100}{}
+{96}{Uh... ¿Dónde Güen-del Güellin-ton?}{}{-4}{}{100}{}
+{97}{Tened un buen día, entonces...}{}{5}{}{0}{}
+{98}{E:}{}{-4}{}{0}{}
+{100}{[El portero te mira con incredulidad.] ¡Madam! ¡Como si yo fuera a deciros donde vive el honorable Señor Wellington! Respetad los deseos del caballero y su privacidad, por favor. He de pediros que os vayáis...}{[El portero te mira con incredulidad.] ¡Madam! ¡Como si yo fuera a deciros donde vive el honorable Señor Wellington! Respetad los deseos del caballero y su privacidad, por favor. He de pediros que os vayáis...}{}{}{}{ru 2213}
+{101}{E:}{}{1}{}{0}{}
+

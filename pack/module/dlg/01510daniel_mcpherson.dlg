@@ -1,0 +1,150 @@
+{1}{G:}{G:}{}{}{}{lf 15 0 , lf 14 0}
+{2}{Saludos, señor. ¿Podría saber vuestro nombre y posición?}{}{5}{lf1 0, re 41}{48}{}
+{3}{¿Podríais atenderme un momento, Daniel?}{}{5}{lf1 1, re 41}{97}{}
+{4}{¡Señor! Creo que no he hecho nada para merecer ese insulto.}{}{5}{lf1 0, re -40}{17}{}
+{5}{Os pido perdón si os he ofendido en algo, Daniel.}{}{5}{lf1 1, re -40}{17}{}
+{6}{Intentaré atravesar vuestro laberinto de trampas.}{}{5}{qu1099 1}{89}{}
+{7}{Todavía no he completado el laberinto del sótano, como requerís.}{}{5}{qu1099 2}{110}{}
+{8}{¡He sobrevivido a vuestro laberinto de trampas, y deseo mi grado de Maestría!}{}{5}{qu1099 3}{133}{}
+{9}{¿Quién ser tú?}{}{-4}{lf1 0, re 41}{17}{}
+{10}{Uh, oh, ¿@pcname@ hacer mal?}{}{-4}{lf1 0, re -40}{17}{}
+{11}{¿Yo preguntar tú algo, Dandiel?}{}{-4}{lf1 1, re 41}{97}{}
+{12}{Yo sentir, Dandiel. Yo no querer hacer enfadar.}{}{-4}{lf1 1, re -40}{17}{}
+{13}{Yo querer ir por laborinto.}{}{-4}{qu1099 1}{89}{}
+{14}{Yo no pasar laborinto todavía, Dandiel.}{}{-4}{qu1099 2}{110}{}
+{15}{¡Yo pasar laborinto, Dandiel!}{}{-4}{qu1099 3}{133}{}
+{16}{E:}{}{1}{}{0}{}
+{17}{Soy un hombre muy ocupado. ¡No tengo tiempo para interrupciones tontas!}{Soy un hombre muy ocupado. ¡No tengo tiempo para interrupciones tontas!}{}{}{}{}
+{18}{Pero yo sólo tengo una o dos preguntas. Será rápido.}{}{5}{lf1 0}{42}{re +5}
+{19}{Por favor, señor mío, sólo necesito un momento de vuestro tiempo.}{}{5}{lf1 0}{42}{re+15}
+{20}{Me imagino cuán ocupado debéis estar, os prometo que será rápido, Daniel.}{}{5}{lf1 1}{42}{re +5}
+{21}{Entiendo que el tiempo importe cuando se tiene una vida tan insignificante.}{}{5}{ra -1, ra -7, ra -8, ra -11}{28}{re -5}
+{22}{¡Si sólo estáis ahí de pie sin hacer nada!}{}{5}{ra 1, ra 7, ra 8, ra 11}{28}{re-10}
+{23}{Uh... ¿Cuálo?}{}{-4}{}{38}{re +2}
+{24}{¡Sí! ¡Tiempo! ¡Tú contestar yo!}{}{-4}{}{28}{re -2}
+{25}{¿Yo hacer mal? Yo sentir.  Uh... ¿Yo poder preguntar?}{}{-4}{lf1 0}{42}{}
+{26}{Yo no hacer tú ocupar, Dandiel. ¿Yo preguntar rápido?}{}{-4}{lf1 1}{42}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{¡Haríais bien en vigilar vuestra lengua cuando os dirijáis a mí! Vuestra buena salud puede que dependa de ello.}{¡Haríais bien en vigilar vuestra lengua cuando os dirijáis a mí! Vuestra buena salud puede que dependa de ello.}{}{}{}{}
+{29}{No pretendía ofenderos. Mis disculpas por el malentendido.}{}{5}{lf1 0}{42}{re +5}
+{30}{Pido perdón por mis malos modales, Daniel. ¿Os importaría responderme?}{}{5}{lf1 1}{42}{re +10}
+{31}{¡¿Me estáis amenazando?! ¡Ya me he hartado de vuestra actitud, escoria humana!}{}{5}{ra -1}{}{co, fl 41}
+{32}{Tus malos modales acaban de costarte la vida, "estúpido".}{}{5}{ra 1}{}{co, fl 41}
+{33}{Yo sentir, Dandiel. Yo no querer hacer enfadar. Uh... ¿Yo preguntar cosa?}{}{-4}{lf1 0}{42}{re +5}
+{34}{Yo sentir Dandiel. Yo no querer hacer enfadar.}{}{-4}{lf1 1}{42}{re +10}
+{35}{Tú no tocar mi lengua... ¡Yo pegar tú!}{}{-4}{}{}{co, fl 41}
+{36}{Uh... ¿Cuálo?}{}{-4}{}{38}{re -5}
+{37}{E:}{}{1}{}{0}{}
+{38}{Y yo estoy absolutamente seguro de que no tengo tiempo de tratar con un memo. ¡Fuera de mi presencia!}{Y yo estoy absolutamente seguro de que no tengo tiempo de tratar con una mema. ¡Fuera de mi presencia!}{}{}{}{}
+{39}{Hombre muy malo. Ahora tú enterar...}{}{-4}{}{}{co, fl 41}
+{40}{E:}{}{1}{}{0}{}
+{41}{[Suspira...] Algunas personas necesitan aprender por las malas...}{[Suspira...] Algunas personas necesitan aprender por las malas...}{}{}{}{}
+{42}{Bueno, desde luego sois persistente, lo reconozco. ¿Por qué insistís en interrumpirme?}{Bueno, desde luego sois persistente, lo reconozco. ¿Por qué insistís en interrumpirme?}{}{}{}{}
+{43}{Tengo un par de preguntas. Lo primero, ¿podría saber vuestro nombre?}{}{5}{lf1 0}{48}{re +2}
+{44}{Gracias, Daniel. Tengo un par de preguntas, si me lo permitís.}{}{5}{lf1 1}{97}{}
+{45}{Uh... ¿Cómo llamar tú?}{}{-4}{lf1 0}{48}{re +2}
+{46}{Gra-cias, Dandiel. Yo sólo querer preguntar cosas.}{}{-4}{lf1 1}{97}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{Eso es fácil.  Me llamo Daniel McPherson, y tengo la Maestría en Desarmar Trampas. ¿Tal vez hayáis oído hablar de mi legendaria reputación?}{Eso es fácil.  Me llamo Daniel McPherson, y tengo la Maestría en Desarmar Trampas. ¿Tal vez hayáis oído hablar de mi legendaria reputación?}{}{}{}{lf1 1}
+{49}{Esto... Claro, claro... ¿A qué os dedicáis aquí?}{}{5}{}{56}{re -2}
+{50}{Ah, sí. Vuestra habilidad es legendaria. ¿Qué hacéis aquí, en Caladon?}{}{5}{}{56}{re +5}
+{51}{Es un placer conoceros, Maestro Daniel. ¿Puedo haceros otra pregunta?}{}{5}{}{97}{}
+{52}{¡Veamos si sois tan hábil con un arma!}{}{5}{}{}{re -10, co, fl 41}
+{53}{Ah...  huh.  Ah... ¿Qué hacer tú aquí, Dandiel?}{}{-4}{}{56}{}
+{54}{Oh. Eso ser bueno. ¿Poder preguntar más?}{}{-4}{}{97}{}
+{55}{E:}{}{1}{}{0}{}
+{56}{Soy el propietario y director del mayor dispositivo de seguridad del reino. Estoy contratado incluso por el palacio real. ¿Quizás hayáis oído hablar del célebre J.T. Morgan, cuya Maestría reside en Abrir Cerraduras? Bueno, una de mis trampas fue la responsable de su captura, cuando trató de obtener acceso ilegalmente al palacio, hace varios meses. Soy el mejor en mi oficio.}{Soy el propietario y director del mayor dispositivo de seguridad del reino. Estoy contratado incluso por el palacio real. ¿Quizás hayáis oído hablar del célebre J.T. Morgan, cuya Maestría reside en Abrir Cerraduras? Bueno, una de mis trampas fue la responsable de su captura, cuando trató de obtener acceso ilegalmente al palacio, hace varios meses. Soy el mejor en mi oficio.}{}{}{}{lf2 1}
+{57}{Impresionante. Debe ser todo un honor estar tan solicitado.}{}{5}{}{64}{re +2}
+{58}{¿Cómo llegasteis a tener tanta habilidad con las trampas?}{}{5}{}{68}{}
+{59}{Vuestro talento es impresionante, sin duda. Tengo otra pregunta...}{}{5}{}{97}{}
+{60}{Defiéndete... ¡Pomposo opresor de ladrones!}{}{5}{}{}{co, fl 41}
+{61}{Guau. ¿Cómo hacer tú tan bueno?}{}{-4}{}{68}{}
+{62}{Eso ser bueno. ¿Yo preguntar más?}{}{-4}{}{97}{}
+{63}{E:}{}{1}{}{0}{}
+{64}{Sí, y es mi responsabilidad asegurarme que sigamos siendo los mejores. Siendo un maestro en desarmar trampas, estoy capacitado para entrenar a nuestro personal en técnicas que mis competidores no dominan.}{Sí, y es mi responsabilidad asegurarme que sigamos siendo los mejores. Siendo un maestro en desarmar trampas, estoy capacitado para entrenar a nuestro personal en técnicas que mis competidores no dominan.}{}{}{}{}
+{65}{Me lo puedo imaginar. ¿Cómo habéis llegado a especializaros tanto?}{}{5}{}{68}{}
+{66}{K:}{}{5}{}{97}{}
+{67}{E:}{}{1}{}{0}{}
+{68}{En mi juventud, yo era un bribón. Siempre andaba a hurtadillas por ahí, metiéndome en lugares en los que no debía. Nunca llegué a robar nada, sólo disfrutaba con la emoción de acceder a lugares prohibidos. Así es como adquirí el conocimiento para desarmar todo tipo de trampas. Tengo conocimientos sobre cosas que muchos expertos nunca en su vida han imaginado.}{En mi juventud, era un bribón. Siempre andaba a hurtadillas por ahí, metiéndome en lugares en los que no debía. Nunca llegué a robar nada, sólo disfrutaba con la emoción de acceder a lugares prohibidos. Así es como adquirí el conocimiento para desarmar todo tipo de trampas. Tengo conocimientos sobre cosas que muchos expertos nunca en su vida han imaginado.}{}{}{}{}
+{69}{¿Cómo seguís estando al día, ahora que habéis madurado?}{}{5}{}{73}{}
+{70}{¿Cómo os mantenéis a la última en las nuevas invenciones?}{}{5}{}{73}{}
+{71}{¿Cómo tú seguir bueno mejor, Dandiel?}{}{-4}{}{73}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Para mantenerme en plena forma, y asegurarme que mis servicios sigan siendo demandados, he construido un laberinto-trampa aquí en el sótano de mi casa. La verdad es que es bastante ingenioso. Para hacer de él un reto excepcional, lo he llenado con todas las trampas tecnológicas disponibles en el mercado, junto con un par de retorcidas invenciones mías.}{Para mantenerme en plena forma, y asegurarme que mis servicios sigan siendo demandados, he construido un laberinto-trampa aquí en el sótano de mi casa. La verdad es que es bastante ingenioso. Para hacer que sea un reto excepcional, lo he llenado con todas las trampas tecnológicas disponibles en el mercado, junto con un par de retorcidas invenciones mías.}{}{}{}{lf3 1}
+{74}{Seguro de que vuestro laberinto ayuda sobremanera a entrenar a vuestro personal.}{}{5}{}{79}{}
+{75}{Suena bastante peligroso. ¿Lo utilizáis para entrenar?}{}{5}{}{79}{}
+{76}{Oh. Eso sonar pelidroso. ¿Tú entrenar gente ahí?}{}{-4}{}{79}{}
+{77}{K:}{}{1}{}{97}{}
+{78}{E:}{}{1}{}{0}{}
+{79}{Normalmente no lo uso para el entrenamiento, porque no tengo ningún mecanismo de seguridad instalado. Es un ejercicio mortífero. Aunque debo reconocer que desde luego me ha mantenido siempre en forma.}{Normalmente no lo uso para el entrenamiento, porque no tengo ningún mecanismo de seguridad instalado. Es un ejercicio mortífero. Aunque debo reconocer que desde luego me ha mantenido siempre en forma.}{}{}{}{}
+{80}{Entiendo. ¿Qué necesitaríais para entrenarme hasta la Maestría?}{}{5}{tr15 2, tr15 -2}{84}{re +2}
+{81}{¿Tú enseñar yo para Maesetría?}{}{-4}{tr15 2, tr15 -2}{84}{re +2}
+{82}{K:}{}{1}{}{97}{}
+{83}{E:}{}{1}{}{0}{}
+{84}{Bueno, veo que ya os habéis vuelto Hábil. Si queréis llegar a la Maestría en Desarmar Trampas, os entrenaré. Sin embargo, como he dicho, estoy increíblemente ocupado ahora mismo trabajando en los nuevos requisitos de seguridad de palacio. Normalmente os entrenaría yo mismo, pero debido a mis problemas de agenda me veo obligado a ofreceros una alternativa.}{Bueno, veo que ya os habéis vuelto Hábil. Si queréis llegar a la Maestría en Desarmar Trampas, os entrenaré. Sin embargo, como he dicho, estoy increíblemente ocupado ahora mismo trabajando en los nuevos requisitos de seguridad de palacio. Normalmente os entrenaría yo mismo, pero debido a mis problemas de agenda me veo obligado a ofreceros una alternativa.}{}{}{}{}
+{85}{Comprendo que no estéis disponible. ¿Cuál es la alternativa?}{}{5}{}{89}{re +2}
+{86}{¡Como Maestro que sois, opino que vuestra prioridad debería ser atender a los alumnos!}{}{5}{}{89}{re -5}
+{87}{¿Qué yo hacer?}{}{-4}{}{89}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Si podéis atravesar con éxito todo el laberinto de trampas que he creado en mi sótano, os concederé el grado de Maestría. Pero sed consciente de los peligros de esta tarea y del riesgo para vuestra vida, si decidís aceptarlo.}{Si podéis atravesar con éxito todo el laberinto de trampas que he creado en mi sótano, os concederé el grado de Maestría. Pero sed consciente de los peligros de esta tarea y del riesgo para vuestra vida, si decidís aceptarlo.}{}{}{}{qu1099 1}
+{90}{Dejadme pensarlo un poco más...}{}{5}{}{0}{}
+{91}{Acepto el reto.}{}{5}{sk15 -17, tr15 2, tr15 -2}{145}{}
+{92}{Me siento con ánimos para superar ese reto ahora mismo.}{}{5}{sk15 18, tr15 2, tr15 -2}{140}{qu1099 2}
+{93}{Yo pensar eso primero, Dandiel.}{}{-4}{}{0}{}
+{94}{Vale. Yo hacer.}{}{-4}{sk15 -17, tr15 2, tr15 -2}{145}{}
+{95}{Vale. Yo hacer.}{}{-4}{sk15 18, tr15 2, tr15 -2}{140}{qu1099 2}
+{96}{E:}{}{1}{}{0}{}
+{97}{[Suspira.] ¿Qué necesitáis? Y por favor, sed breve.}{[Suspira.] ¿Qué necesitáis? Y por favor, sed breve.}{}{}{}{}
+{98}{C:}{}{1}{}{97}{}
+{99}{¿A qué os dedicáis aquí?}{}{5}{qb 1099 2, lf 14 0}{56}{lf 14 1}
+{100}{Me gustaría alcanzar la Maestría en Desarmar Trampas.}{}{5}{sk15 -17, tr15 2, tr15 -2, lf 15 0, qb 1099 1,lf1 1}{113}{re +5, lf 15 1}
+{101}{Me gustaría alcanzar la Maestría en Desarmar Trampas.}{}{5}{ tr15 1, tr 15 -1, lf 15 0, qb 1099 1, lf 1 1}{128}{lf 15 1}
+{102}{Me gustaría alcanzar la Maestría en Desarmar Trampas.}{}{5}{sk15 18, tr15 2, tr15 -2, lf 15 0, qb 1099 1, lf 1 1}{84}{lf 15 1}
+{103}{Sólo quería agradeceros de nuevo el haberme entrenado.}{}{5}{tr15 3, re -80, lf 1 1}{0}{re +2}
+{104}{¿Qué hacer tu aquí?}{}{-4}{qb 1099 2, lf 14 0}{56}{lf 14 1}
+{105}{Yo querer Maesetría en Des-armir Trompas.}{}{-4}{sk15 -17, tr15 2, tr15 -2, lf 15 0, qb 1099 1,lf1 1}{113}{re +5, lf 15 1}
+{106}{Yo querer Maesetría en Des-armir Trompas.}{}{-4}{ tr15 1, tr 15 -1, lf 15 0, qb 1099 1, lf 1 1}{128}{lf 15 1}
+{107}{Yo querer Maesetría en Des-armir Trompas.}{}{-4}{sk15 18, tr15 2, tr15 -2, lf 15 0, qb 1099 1, lf 1 1}{84}{lf 15 1}
+{108}{Yo querer decir gracias a tú otra vez por enseñar, Dandiel.}{}{-4}{tr15 3, re -80, lf 1 1}{0}{re +2}
+{109}{E:}{}{1}{}{0}{}
+{110}{Por favor, no me molestéis hasta que hayáis completado el laberinto. ¡Cómo os he dicho antes, el palacio requiere mi entera atención!}{Por favor, no me molestéis hasta que hayáis completado el laberinto. ¡Cómo os he dicho antes, el palacio requiere mi entera atención!}{}{}{}{}
+{111}{K:}{}{1}{}{97}{}
+{112}{E:}{}{1}{}{0}{}
+{113}{Por supuesto, yo soy absolutamente capaz de entrenaros. No obstante, estoy bastante ocupado completando el trabajo para el palacio.}{Por supuesto, yo soy absolutamente capaz de entrenaros. No obstante, estoy bastante ocupado completando el trabajo para el palacio.}{}{}{}{}
+{114}{Vos sois el único con la habilidad necesaria. ¿Podríais entrenarme, por favor?}{}{5}{}{145}{re +2}
+{115}{¡¿Que no tenéis tiempo de entrenarme?! ¡Me parece que vuestras prioridades no son las acertadas!}{}{5}{}{121}{re -5}
+{116}{¿Porfa? ¡¡¡Tú ser único que poder enseñar yo, Dandiel!!!}{}{-4}{}{145}{re +2}
+{117}{¿No tener tiempo? ¡Eso no bien! ¡Tú entrenar yo ahora, Dandiel!}{}{-4}{}{121}{re -5}
+{118}{K:}{}{1}{}{97}{}
+{119}{E:}{}{1}{}{0}{}
+{120}{Si deseáis la muerte, la tendréis... Estúpido.}{Si deseáis la muerte, la tendréis... Estúpida.}{}{}{}{}
+{121}{Vuestra actitud deja mucho que desear. ¡Más vale que os desdigáis, o sufriréis las consecuencias!}{Vuestra actitud deja mucho que desear. ¡Más vale que os desdigáis, o sufriréis las consecuencias!}{}{}{}{}
+{122}{Lo siento. Me he propasado. Por favor, disculpadme.}{}{5}{}{89}{re +5}
+{123}{K:}{}{1}{}{97}{}
+{124}{¡Las consecuencias las vas a sufrir tú!}{}{5}{}{}{co, fl 120}
+{125}{Yo sentir...  yo sólo enfadar. Yo amable ahora.}{}{-4}{}{89}{re +5}
+{126}{¡Ser tú quién sufrir, malo!}{}{-4}{}{}{co, fl 120}
+{127}{E:}{}{1}{}{0}{re -2}
+{128}{Admiro vuestros deseos de aprender. Sin embargo, antes de que pueda empezar a enseñaros, debéis ser Hábil en nuestro campo, @pcname@.}{Admiro vuestros deseos de aprender. Sin embargo, antes de que pueda empezar a enseñaros, debéis ser Hábil en nuestro campo, @pcname@.}{}{}{}{}
+{129}{K:}{}{1}{}{97}{}
+{130}{Buscaré a alguien que me entrene y luego volveré. Adiós, Daniel.}{}{5}{}{0}{}
+{131}{Yo entrenar y luego yo volver. A-diós, Dandiel.}{}{-4}{}{0}{}
+{132}{E:}{}{1}{}{0}{}
+{133}{¡Un ejercicio admirable! Me complace ver que estabais a la altura del reto. Además de concederos el grado de Maestría en el campo de Desarmar Trampas, permitidme que os otorgue estos anteojos creatrampas especiales. Un pequeño extra por vuestro duro trabajo. Ha sido un placer, pero ahora debo regresar a mis obligaciones, @pcname@.}{¡Un ejercicio admirable! Me complace ver que estabais a la altura del reto. Además de concederos el grado de Maestría en el campo de Desarmar Trampas, permitidme que os otorgue estos anteojos creatrampas especiales. Un pequeño extra por vuestro duro trabajo. Ha sido un placer, pero ahora debo regresar a mis obligaciones, @pcname@.}{}{}{}{qu1099 4, tr15 3, in -2815, rq2174}
+{134}{Gracias, Daniel.}{}{5}{}{0}{}
+{135}{Vuestro laberinto fue un auténtico desafío. Gracias.}{}{5}{}{0}{re +5}
+{136}{Creo que sólo debería haber una persona con el grado de Maestría... ¡YO!}{}{5}{}{}{co, fl 120}
+{137}{Gra-cias, Dandiel.}{}{-4}{}{0}{}
+{138}{Yo pensar Maesetría ser para sola persona... ¡YO!}{}{-4}{}{}{co, fl 120}
+{139}{E:}{}{1}{}{0}{}
+{140}{Entraréis al laberinto a través de la trampilla situada cerca de mi biblioteca, aquí tenéis la llave. Cuando hayáis completado el laberinto, la puerta de la salida os traerá a este mismo cuarto, momento en el cual os premiaré con el grado de Maestría. Os deseo lo mejor, @pcname@.}{Entraréis al laberinto a través de la trampilla situada cerca de mi biblioteca, aquí tenéis la llave. Cuando hayáis completado el laberinto, la puerta de la salida os traerá a este mismo cuarto, momento en el cual os premiaré con el grado de Maestría. Os deseo lo mejor, @pcname@.}{}{}{}{lf 5 1, in -4426}
+{141}{Regresaré pronto.}{}{5}{}{0}{}
+{142}{Yo volver.}{}{-4}{}{0}{}
+{143}{K:}{}{1}{}{97}{}
+{144}{E:}{}{1}{}{0}{}
+{145}{Admiro vuestros deseos de aprender. Ya sois Hábil, lo cuál es muy admirable. Sin embargo, no podréis comenzar vuestro entrenamiento para la Maestría en las trampas hasta que no mejoréis vuestras habilidades. Volved a verme entonces.}{Admiro vuestros deseos de aprender. Ya sois Hábil, lo cuál es muy admirable. Sin embargo, no podréis comenzar vuestro entrenamiento para la Maestría en las trampas hasta que no mejoréis vuestras habilidades. Volved a verme entonces.}{}{}{}{}
+{146}{K:}{}{1}{}{97}{}
+{147}{Mejoraré y volveré pronto, Daniel.}{}{5}{}{0}{}
+{148}{Yo hacer mejor y luego volver. Gra-cias, Dandiel.}{}{-4}{}{0}{}
+{149}{E:}{}{1}{}{0}{}
+

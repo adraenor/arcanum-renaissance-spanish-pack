@@ -1,0 +1,73 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{B:}{}{1}{}{39}{}
+{3}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{4}{¿Qué tipo de mercancías tenéis aquí?}{}{5}{lf1 0}{47}{}
+{5}{Uh... ¿Qué cosas tener tú ahí?}{}{-4}{lf1 0}{47}{}
+{6}{¿Podéis arreglarme una cosa?}{}{5}{}{0}{ri}
+{7}{Uh... ¿Tú arreglar cosas?}{}{-4}{}{0}{ri}
+{8}{¿Podéis entrenarme para ser Hábil en Reparar?}{}{5}{tr12 -1}{39}{et12 63}
+{9}{Yo querer ser Jábil en Reparar.}{}{-4}{tr12 -1}{39}{et12 63}
+{10}{E:}{}{1}{}{0}{}
+{11}{¡Ehh! ¿No sois vos uno de esos poderosos magos?  ¡Pues claro que lo sois! ¡Es un honor conoceros, señor! ¿Hay algo en lo que pueda ayudaros hoy?}{¡Ehh! ¿No sois vos una de esas poderosas magas?  ¡Pues claro que lo sois! ¡Es un honor conoceros, señora! ¿Hay algo en lo que pueda ayudaros hoy?}{}{}{}{}
+{12}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{13}{¿Qué tipo de mercancías tenéis aquí?}{}{5}{lf1 0}{47}{}
+{14}{Uh... ¿Qué cosas tener tú ahí?}{}{-4}{lf1 0}{47}{}
+{15}{¿Podéis arreglarme una cosa?}{}{5}{}{0}{ri}
+{16}{Uh... ¿Tú arreglar cosas?}{}{-4}{}{0}{ri}
+{17}{B:}{}{1}{}{39}{}
+{18}{¿Podéis entrenarme para ser Hábil en Reparar?}{}{5}{tr12 -1}{39}{et12 63}
+{19}{Yo querer ser Jábil en Reparar.}{}{-4}{tr12 -1}{39}{et12 63}
+{20}{E:}{}{1}{}{0}{}
+{21}{¿Otra vez aquí? ¡Bien! Debo tener mejores cosas de lo que creía. Tal vez suba los precios de los objetos habituales, si seguís apareciendo por aquí.}{¿Otra vez aquí? ¡Bien! Debo tener mejores cosas de lo que creía. Tal vez suba los precios de los objetos habituales, si seguís apareciendo por aquí.}{}{}{}{}
+{22}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{23}{B:}{}{1}{}{39}{}
+{24}{¿Podéis arreglarme una cosa?}{}{5}{}{0}{ri}
+{25}{Uh... ¿Tú arreglar cosas?}{}{-4}{}{0}{ri}
+{26}{¿Podéis entrenarme para ser Hábil en Reparar?}{}{5}{tr12 -1}{39}{et12 63}
+{27}{Yo querer ser Jábil en Reparar.}{}{-4}{tr12 -1}{39}{et12 63}
+{28}{E:}{}{1}{}{0}{}
+{29}{¡Ehh! ¡Eres uno de esos tecnólogos de los que tanto he oído hablar! ¡Increíble! Nunca pensé que vería a alguien como tú precisamente "aquí"... ¿Qué puedo hacer "yo" por ti?}{¡Ehh! ¡Eres una de esas tecnólogas de las que tanto he oído hablar! ¡Increíble! Nunca pensé que vería a una como tú precisamente "aquí"... ¿Qué puedo hacer "yo" por ti?}{}{}{}{}
+{30}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{31}{¿Qué tipo de mercancías tenéis aquí?}{}{5}{lf1 0}{47}{}
+{32}{Uh... ¿Qué cosas tener tú ahí?}{}{-4}{lf1 0}{47}{}
+{33}{¿Podéis arreglarme una cosa?}{}{5}{}{0}{ri}
+{34}{Uh... ¿Tú arreglar cosas?}{}{-4}{}{0}{ri}
+{35}{B:}{}{1}{}{39}{}
+{36}{¿Podéis entrenarme para ser Hábil en Reparar?}{}{5}{tr12 -1}{39}{et12 63}
+{37}{Yo querer ser Jábil en Reparar.}{}{-4}{tr12 -1}{39}{et12 63}
+{38}{E:}{}{1}{}{0}{}
+{39}{¿Algo más?}{¿Algo más?}{}{}{}{}
+{40}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{41}{¿Podéis arreglarme una cosa?}{}{5}{}{0}{ri}
+{42}{Uh... ¿Tú arreglar cosas?}{}{-4}{}{0}{ri}
+{43}{B:}{}{1}{}{39}{}
+{44}{¿Podéis entrenarme para ser Hábil en Reparar?}{}{5}{tr12 -1}{39}{et12 63}
+{45}{Yo querer ser Jábil en Reparar.}{}{-4}{tr12 -1}{39}{et12 63}
+{46}{E:}{}{1}{}{0}{}
+{47}{Oh... un poco de esto y de aquello. Nada lujoso. Muchos chismes y cosas sueltas. Claro que muchas cosas están oxidadas... ¡Pero puliéndolas con un poco de saliva estarán limpias y como nuevas, supongo!}{Oh... un poco de esto y de aquello. Nada lujoso. Muchos chismes y cosas sueltas. Claro que muchas cosas están oxidadas... ¡Pero puliéndolas con un poco de saliva estarán limpias y como nuevas, supongo!}{}{}{}{lf1 1}
+{48}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{49}{¿Podéis arreglarme una cosa?}{}{5}{}{0}{ri}
+{50}{Uh... ¿Tú arreglar cosas?}{}{-4}{}{0}{ri}
+{51}{B:}{}{1}{}{39}{}
+{52}{¿Podéis entrenarme para ser Hábil en Reparar?}{}{5}{tr12 -1}{39}{et12 63}
+{53}{Yo querer ser Jábil en Reparar.}{}{-4}{tr12 -1}{39}{et12 63}
+{54}{E:}{}{1}{}{0}{}
+{55}{¿Qué queréis?}{¿Qué queréis?}{}{}{}{}
+{56}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{57}{B:}{}{1}{}{39}{}
+{58}{¿Podéis arreglarme una cosa?}{}{5}{}{0}{ri}
+{59}{Uh... ¿Tú arreglar cosas?}{}{-4}{}{0}{ri}
+{60}{¿Podéis entrenarme para ser Hábil en Reparar?}{}{5}{tr12 -1}{39}{et12 63}
+{61}{Yo querer ser Jábil en Reparar.}{}{-4}{tr12 -1}{39}{et12 63}
+{62}{E:}{}{1}{}{0}{}
+{63}{Claro... Puedo hacerlo. Os costará... 500 monedas. ¿Las tenéis?}{Claro... Puedo hacerlo. Os costará... 500 monedas. ¿Las tenéis?}{}{}{}{}
+{64}{Sí. Aquí tenéis.}{}{5}{$$500}{69}{}
+{65}{Es un poco caro. Tendré que conseguir más dinero.}{}{5}{$$-499}{39}{}
+{66}{Uh, sí. Tú tomar.}{}{-4}{$$500}{69}{}
+{67}{Uh...Yo conseguir más monedas.}{}{-4}{$$-499}{39}{}
+{68}{F:}{}{1}{}{0}{}
+{69}{Bueno, eso está muy bien por vuestra parte, @pcname@. De acuerdo. Ahora sois Hábil en Reparar. ¡Que os divirtáis con ello!... ¡Ah sí! Casi lo olvido... Si queréis alcanzar la Maestría, buscad a Maxim. Tiene una fábrica cerca de Caladon. Bien, eso es todo. Adiós.}{Bueno, eso está muy bien por vuestra parte, @pcname@. De acuerdo. Ahora sois Hábil en Reparar. ¡Que os divirtáis con ello!... ¡Ah sí! Casi lo olvido... Si queréis alcanzar la Maestría, buscad a Maxim. Tiene una fábrica cerca de Caladon. Bien, eso es todo. Adiós.}{}{}{}{$$-500, tr12 2, ru2171}
+{70}{Gracias.}{}{5}{}{39}{}
+{71}{Graszcias.}{}{-4}{}{39}{}
+{72}{E:}{}{1}{}{0}{}
+

@@ -1,0 +1,119 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Saludos, Maestro.  ¿Puedo preguntar en qué escuela de magia tenéis Maestría?}{}{5}{lf1 0, re 41}{28}{}
+{3}{¿En qué escuela tenéis Maestría, gran mago?}{}{5}{lf1 0, re 41}{28}{}
+{4}{¿Así que sois Maestro de qué, mago?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonadme por cualquier ofensa, gran mago.  ¿Puedo preguntar como os llamáis?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Uh...  ¿Puedo preguntar vuestro nombre, señor?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Bastante descortés para un "Maestro".  De todos modos, ¿quién sois?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Tengo una pregunta.}{}{5}{lf1 1, re 41}{36}{}
+{9}{¿Maestro Jerryl? ¿Puedo preguntaros algo?}{}{5}{lf1 1, re 41}{36}{}
+{10}{¿Puedo robaros un poco de vuestro tiempo, Sr. Jerryl?}{}{5}{lf1 1, re 41}{36}{}
+{11}{¡Humph! ... Tengo una pregunta, "Maestro".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Por favor, perdonadme por la intrusión, Sr. Jerryl, ¿puedo preguntaros algo?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{¿Puedo robaros un poco de vuestro tiempo, Señor Jerryl, por favor?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Uh...  ¿Cuálo ser tu nombre?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Uh...  ¿Cuálo ser tu nombre, antipático?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh...  ¿Yo poder preguntar?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Uh...  ¿Yo poder preguntar, antipático?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{He mejorado mis habilidades en magia Mental, Maestro Jerryl.}{}{5}{lf4 1, sc7 5, lf5 0}{78}{}
+{19}{He aumentado mi aura mágica, Maestro Jerryl.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Me interesaría alcanzar la Maestría en magia Mental.}{}{5}{gf2411 0, ma30, sc7 5}{101}{}
+{21}{Aún no he completado la prueba para alcanzar la Maestría, Sr. Jerryl.}{}{5}{LF7 1, gf2419 0}{115}{}
+{22}{¡He completado la prueba y he alcanzado la Maestría en magia Mental!}{}{5}{gf2419 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Soy el Sr. Edgar Jerryl, Maestro de la escuela de hechizos de magia Mental.}{Soy el Sr. Edgar Jerryl, Maestro de la escuela de hechizos de magia Mental.}{}{}{}{lf1 1}
+{29}{Es un honor conoceros, señor.}{}{5}{sc7 1, sc7 -4, lf4 0}{73}{}
+{30}{Es un honor conoceros, señor.}{}{5}{sc7 5, lf5 0}{78}{}
+{31}{¿Qué opinión tenéis sobre la tecnología, señor?}{}{5}{sc7 0, lf3 0}{65}{}
+{32}{Por favor, explicadme qué es la escuela de magia Mental.}{}{5}{sc7 0, lf2 0}{57}{}
+{33}{¿Tú contar sobre mentol?}{}{-4}{sc7 0, lf2 0}{57}{}
+{34}{¿Cuálo pensar tú de ticnolejía?}{}{-4}{sc7 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc7 0}{0}{}
+{36}{¿Qué se os ofrece?}{¿Qué se os ofrece?}{}{}{}{}
+{37}{He mejorado mis habilidades en magia Mental, Maestro Jerryl.}{}{5}{lf4 1, sc7 5, lf5 0}{78}{}
+{38}{He aumentado mi aura mágica, Maestro Jerryl.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Me interesaría alcanzar la Maestría en magia Mental.}{}{5}{gf2411 0, ma30, sc7 5}{101}{}
+{40}{¿Qué opinión tenéis sobre la tecnología, señor?}{}{5}{lf3 0}{65}{}
+{41}{Por favor, explicadme qué es la escuela de magia Mental.}{}{5}{lf2 0}{57}{}
+{42}{¿Tú contar sobre mentol?}{}{-4}{lf2 0}{57}{}
+{43}{¿Cuálo pensar tú de ticnolejía?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Hmm...  ¿Alguna cosa más, @pcname@?}{Hmm...  ¿Alguna cosa más, @pcname@?}{}{}{}{}
+{47}{He mejorado mis habilidades en magia Mental, Maestro Jerryl.}{}{5}{lf4 1, sc7 5, lf5 0}{78}{}
+{48}{He aumentado mi aura mágica, Maestro Jerryl.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Me interesaría alcanzar la Maestría en magia Mental.}{}{5}{gf2411 0, ma30, sc7 5}{101}{}
+{50}{¿Qué opinión tenéis sobre la tecnología, señor?}{}{5}{lf3 0}{65}{}
+{51}{Por favor, explicadme qué es la escuela de magia Mental.}{}{5}{lf2 0}{57}{}
+{52}{No. Gracias por vuestro tiempo.}{}{5}{}{0}{}
+{53}{¿Tú contar sobre mentol?}{}{-4}{lf2 0}{57}{}
+{54}{¿Cuálo pensar tú de ticnolejía?}{}{-4}{lf3 0}{65}{}
+{55}{No.  Graszcias.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Desde luego.  La escuela de magia Mental se ocupa de cómo manipular la mente de otra persona o incluso bestia.  ...Es increíblemente útil contra un adversario.  El poder de la magia Mental puede ser bastante embriagador...  Es fácil abusar de él.}{Desde luego.  La escuela de magia Mental se ocupa de cómo manipular la mente de otra persona o incluso bestia.  ...Es increíblemente útil contra un adversario.  El poder de la magia Mental puede ser bastante embriagador...  Es fácil abusar de él.}{}{}{}{lf2 1}
+{58}{Sí...  Ya entiendo cuan fácil podría ser abusar de un poder semejante.}{}{5}{}{46}{}
+{59}{Hmm...  Un tipo de magia muy interesante, señor.}{}{5}{}{46}{}
+{60}{¡Un poder como ése!  ¡Manipular la mente de otros!  Fascinante...}{}{5}{}{46}{re+2}
+{61}{¿Qué opinión tenéis sobre la tecnología, señor?}{}{5}{lf3 0}{65}{}
+{62}{¿Cuálo pensar tú de ticnolejía?}{}{-4}{lf3 0}{65}{}
+{63}{Uh...  vale.  Asias.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{¡Que es una absoluta pérdida de tiempo, en mi opinión!  No puedo llegar a entender la fascinación que esa tecnología pueda tener para tanta gente...  La magia es el instrumento más poderoso. Sin duda.  Ah, bueno, ya se dice que nace un idiota a cada momento...}{¡Que es una absoluta pérdida de tiempo, en mi opinión!  No puedo llegar a entender la fascinación que esa tecnología pueda tener para tanta gente...  La magia es el instrumento más poderoso. Sin duda.  Ah, bueno, ya se dice que nace un idiota a cada momento...}{}{}{}{lf3 1}
+{66}{Estoy completamente de acuerdo con vos, Maestro Jerryl.}{}{5}{}{46}{re+3}
+{67}{Me ofende que se me llame "idiota", mago...}{}{5}{ma-29}{}{re-3, fl 123}
+{68}{Hmm...  Una opinión interesante.  Gracias por compartirla conmigo.}{}{5}{}{46}{}
+{69}{Por favor, explicadme qué es la escuela de magia Mental.}{}{5}{lf2 0}{57}{}
+{70}{¿Tú contar sobre mentol?}{}{-4}{lf2 0}{57}{}
+{71}{Uh...  vale.  Asias.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Ah...  Noto que sois un estudiante de la escuela de magia Mental.  Una elección de estudios excelente, señor.  Yo también me siento muy honrado al conoceros, @pcname@.}{Ah...  Noto que sois una estudiante de la escuela de magia Mental.  Una elección de estudios excelente, señora.  Yo también me siento muy honrado al conoceros, @pcname@.}{}{}{}{lf4 1}
+{74}{Gracias.  ¿Qué opinión tenéis sobre la tecnología, señor?}{}{5}{lf3 0}{65}{}
+{75}{Gracias.  ¿Podéis explicarme más ampliamente la escuela de magia Mental?}{}{5}{lf2 0}{57}{}
+{76}{Gracias, Maestro.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Veo que habéis llegado a dominar por completo todos los hechizos de magia Mental.  Os doy mis más efusivas felicitaciones.  ¿Os pareció difícil llegar a adquirir la experiencia para dominar las mentes de otros?}{Veo que habéis llegado a dominar por completo todos los hechizos de magia Mental.  Os doy mis más efusivas felicitaciones.  ¿Os pareció difícil llegar a adquirir la experiencia para dominar las mentes de otros?}{}{}{}{lf5 1}
+{79}{Fue algo innato, señor.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Me tomó su tiempo, pero el esfuerzo mereció la pena.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Muchísimo, señor.  De todos modos, mis fuerzas no las perdí.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Fue algo innato, señor.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Me tomó su tiempo, pero el esfuerzo mereció la pena.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Muchísimo, señor.  De todos modos, mis fuerzas no las perdí.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Fue algo innato, señor.}{}{5}{gf2411 1}{46}{}
+{86}{Me tomó su tiempo, pero el esfuerzo mereció la pena.}{}{5}{gf2411 1}{46}{}
+{87}{Muchísimo, señor.  De todos modos, mis fuerzas no las perdí.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Habéis aprendido todo lo que os puede ofrecer la escuela de magia Mental, pero aun así, vuestra aura mágica es débil.  Da la sensación de que habéis pasado demasiado tiempo en compañía de tecnología.  Una pena.  Si alguna vez elegís incrementar vuestras habilidades mágicas, hay más cosas que podríais aprender...}{Habéis tenido éxito en todas las disciplinas de magia Mental, pero aun así vuestra aura mágica es débil.  Me temo que habéis sido contaminada por ese capricho llamado tecnología.  Una pena.  ...Si alguna vez mejoráis vuestras habilidades mágicas, volved conmigo. Puede que tenga una oferta que presentaros.}{}{}{}{lf8 1}
+{90}{¿Os sentís amenazado por el avance de la tecnología, señor?}{}{5}{lf3 0}{65}{}
+{91}{Es mi deseo mantener un aura equilibrada, señor.}{}{5}{}{46}{re-2}
+{92}{La tecnología está dejando atrás a la magia en mi opinión, señor.}{}{5}{}{46}{re-3}
+{93}{Estoy trabajando en mejorar mis habilidades mágicas, señor.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Hmm...  Tenéis una intensa aura mágica sobre vos...  ¿Me preguntaba si podríais estar interesado en alcanzar la Maestría en la escuela de magia Mental?}{Hmm...  Tenéis una intensa aura mágica sobre vos...  ¿Me preguntaba si podríais estar interesado en alcanzar la Maestría en la escuela de magia Mental?}{}{}{}{lf6 1}
+{96}{¿Una Maestría?  ¿Y qué comporta lograr ese título?}{}{5}{}{101}{}
+{97}{¿Qué tengo que hacer?}{}{5}{}{101}{}
+{98}{En este momento no, gracias.}{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Para llegar a convertiros en Maestro, primero debéis pasar una prueba difícil y peligrosa. Aquellos que la superan son recompensados con un gran regalo...  ¡La capacidad para lanzar cualquier hechizo Mental, cuesta únicamente la mitad del esfuerzo normal!  ¿...Os interesa, señor?}{Para llegar a convertiros en Maestra, primero debéis pasar una prueba difícil y peligrosa. Aquellos que la superan son recompensados con un gran regalo...  ¡La capacidad para lanzar cualquier hechizo Mental, cuesta únicamente la mitad del esfuerzo normal!  ¿...Os interesa, señora?}{}{}{}{}
+{102}{Sí, señor.}{}{5}{}{106}{}
+{103}{Sí.}{}{5}{}{106}{}
+{104}{En este momento no, gracias.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Sin embargo, debo advertiros...  Sólo podéis ganar la Maestría en una única escuela de magia.  ¿Queréis intentar pasar la prueba y alcanzar la Maestría en la escuela de magia Mental sobre todas las demás?}{Sin embargo, debo advertiros...  Sólo podéis ganar la Maestría en una única escuela de magia.  ¿Queréis intentar pasar la prueba y alcanzar la Maestría en la escuela de magia Mental sobre todas las demás?}{}{}{}{}
+{107}{Sí, me gustaría.}{}{5}{}{111}{}
+{108}{Lo pensaré.}{}{5}{}{46}{}
+{109}{En este momento no, gracias.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Una excelente elección.  Tened.  [Se quita el medallón que tiene colgado del cuello]  Tomad este medallón.  Cuando estéis preparado para afrontar vuestra prueba, ponéoslo y atravesad el portal que está situado en el centro de esta habitación.  Esto supondrá el comienzo de vuestra prueba, os deseo mucha suerte, @pcname@.}{Una excelente elección.  Tened.  [Se quita el medallón que tiene colgado del cuello]  Tomad este medallón.  Cuando estéis preparada para afrontar vuestra prueba, ponéoslo y atravesad el portal que está situado en el centro de esta habitación.  Esto supondrá el comienzo de vuestra prueba, os deseo mucha suerte, @pcname@.}{}{}{}{in-2839, gf2411 1, lf7 1}
+{112}{Gracias.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Sí...  A veces es difícil prepararse uno mismo para una prueba así.  Cuando os sintáis preparado, pasad a través de los arcos que hay en el centro de Tulla.  Recordad, para que la prueba dé comienzo, debéis llevar puesto el medallón que creé para vos. }{Sí...  A veces es difícil prepararse uno mismo para una prueba así.  Cuando os sintáis preparada, pasad a través de los arcos que hay en el centro de Tulla.  Recordad, para que la prueba dé comienzo, debéis llevar puesto el medallón que creé para vos. }{}{}{}{}
+{116}{Completaré mi preparación y realizaré la prueba.  Adiós.}{}{5}{}{0}{}
+{117}{¡Voy a ganar la Maestría!  Adiós.}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{¡Bien hecho! ¡Muy bien hecho, @pcname@!  Es muy raro que pueda felicitar a alguien por un logro semejante.  ¡Descubriréis que vuestro poder en nuestra escuela se ha duplicado!  De ese modo solamente os costará la mitad del esfuerzo lanzar un hechizo.  De nuevo, felicidades.}{¡Bien hecho! ¡Muy bien hecho, @pcname@!  Es muy raro que pueda felicitar a alguien por un logro semejante.  ¡Descubriréis que vuestro poder en nuestra escuela se ha duplicado!  De ese modo solamente os costará la mitad del esfuerzo lanzar un hechizo.  De nuevo, felicidades.}{}{}{}{lf9 1}
+{120}{Gracias Maestro.}{}{5}{}{0}{}
+{121}{Gracias Sr. Jerryl.  ¿Puedo preguntaros algo más?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+{123}{Vos me habéis pedido mi opinión...  ¡No os ofendáis porque yo os la haya dado!  ¡Adiós señor!}{Vos me habéis pedido mi opinión...  ¡No os ofendáis porque yo os la haya dado!  ¡Adiós señora!}{}{}{}{}
+

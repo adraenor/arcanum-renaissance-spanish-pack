@@ -1,0 +1,115 @@
+
+
+// Yes messages go between 1 and 99
+{1}{Ajá.}
+{2}{Sí.}
+
+// No messages go between 100 and 199
+{100}{No.}
+{101}{Noo.}
+
+// Sorry messages go between 200 and 299
+{200}{Yo pedir perdón.}
+
+// Barter messages go between 300 and 399
+{300}{Nosotros intercambiar cosas.}
+
+// Exit messages go between 400 and 499
+{400}{Adiósadiós.}
+{401}{Yo marchar ahora.}
+{402}{Urgh.}
+
+// Ask for training messages go between 500 and 599
+{500}{Yo querer entrenamiento.}
+
+// Continue messages goes between 600 and 699
+{600}{[Continuar]}
+{601}{[Seguir más]}
+{602}{[Más]}
+{603}{[...y...]}
+{604}{[Hay más aún...]}
+
+// Ask for healing messages go between 700 and 799
+{700}{Yo encontrar mal.}
+
+// Forget it messages go between 800 and 899
+{800}{Olvidar eso.}
+{801}{Mí ya no importar.}
+
+// Use skill messages go between 900 and 999
+{900}{¡Tú tener habilidad %s!}
+
+// Use spell messages go between 1000 and 1099
+{1000}{¡Tú hacer hechizo %s!}
+
+// Asking to heal wounds messages go between 1100 and 1199
+{1100}{¡Tú hacer cosa con manos y eliminar dolor!}
+
+// Asking to heal poison messages go between 1200 and 1299
+{1200}{Yo coger veneno. ¡Tú curar!}
+
+// Asking for directions messages go between 1300 and 1399
+{1300}{Yo haber perdido mi camino.}
+
+// Asking for map-marking messages go between 1400 and 1499
+{1400}{Yo haber perdido mi camino. ¿Tú enseñar en mapa?}
+
+// Asking for more questions go between 1500 and 1599
+
+{1500}{¿Yo preguntar más?}
+
+// Bartering with follower messages go between 1600 and 1699
+
+{1600}{Yo ver cosas tuyas.}
+
+// Story state messages go between 1700 and 1799
+
+{1700}{¿Tú saber de anillo? [Describes el anillo.]}
+{1701}{¿Cuálo P Chiler?}
+{1702}{¿Quién Gilbort Bates?}
+{1703}{¿Cuálo saber tú de Gilbort Bates?}
+{1704}{¿Cuálo saber de Clan Castaña Negra?}
+{1705}{¿Ande estar Islo de Desporación?}
+{1706}{¿Cuálo saber tú de Islo Desporación?}
+{1707}{¿Cuálo saber tú de Clan Roda?}
+{1708}{¿Ande estar ciudad elfa?}
+{1709}{¿Cuálo saber tú de ciudad elfa?}
+{1710}{¿Quién ser Rinfor A Turbiliger?}
+{1711}{¿Ande conseguir 'Hurror entre Elfo Moreno'?}
+{1712}{¿Cuálo saber tú de Calzadon?}
+{1713}{¿Cuálo saber tú de Vitor Miscs?}
+{1714}{¿Cuálo saber tú de Elfo Moreno?}
+{1715}{¿Cuálo saber tú de Arroznax?}
+{1716}{¿Cuálo saber tú de Nasruedín?}
+{1717}{¿Cuálo saber tú de izla Tan astos?}
+{1718}{¿Cuálo saber tú de ruinas de Vende groz?}
+{1719}{¿Cuálo saber tú de Anillo de Broncagar?}
+{1720}{¿Ande estar Arroznax?}
+{1721}{¿Cuálo saber tú del Vascío?}
+{1722}{¿Cuálo saber tú de libro de estierro Kirgan?}
+{1723}{¿Cuálo saber tú de Kergane?}
+{1724}{¡Ehh! ¡Yo necesitar una misión!}
+
+// Who are you? messages go between 1800 and 1899
+
+{1800}{¿Quién tú?}
+{1801}{¿Quién ser tú?}
+
+// asking for a newspaper messages go between 1900 and 1999
+{1900}{Yo querer piriódico.}
+{1901}{¿Tú tener piriódico?}
+
+// asking for the headline of today's newspaper go between 2000 and 2099
+{2000}{¿Cuálo decir piriódico hoy?}
+{2001}{¿Tú contar qué decir hoy piriódico?}
+
+// asking for older newspapers go between 2100 and 2199
+{2100}{Yo querer piriódico antiguo.}
+{2101}{¿Cuálos piriódicos antiguos tú tener?}
+
+// asking to buy todays newspaper go between 2200 and 2299
+{2200}{Yo querer comprar piriódico de hoy.}
+{2201}{Yo querer piriódico de hoy.}
+
+// wants to start the WorldMap
+{2300}{[Iniciar mapa del Mundo]}

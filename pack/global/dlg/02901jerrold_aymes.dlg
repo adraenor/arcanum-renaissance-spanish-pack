@@ -1,0 +1,45 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Por favor, señor. ¿Puedo haceros una pregunta?}{}{5}{re-40, gf2677 0}{11}{}
+{3}{¿Puedo haceros una pregunta, señor?}{}{5}{re41, gf2677 0}{29}{}
+{4}{Uh... ¿Yo poder preguntar algo...  porfa?}{}{-4}{re-40, gf2677 0}{11}{}
+{5}{Uh... ¿Yo poder preguntar algo?}{}{-4}{re41, gf2677 0}{29}{}
+{6}{¿Y lo del entrenamiento?}{}{5}{gf2677 1, sk4 9, tr4 1, tr4 -1}{62}{}
+{7}{Uh... ¿Yo poder entrenar?}{}{-4}{gf2677 1, sk4 9, tr4 1, tr4 -1}{62}{}
+{8}{¡Sois libre!}{}{5}{gf2677 1, sk4 -8, tr4 -1}{-2}{}
+{9}{Uh... ¡Tú ser libre!}{}{-4}{gf2677 1, sk4 -8, tr4 -1}{-2}{}
+{10}{E:}{}{1}{}{0}{}
+{11}{Normalmente no te concedería todo el día, chaval...  pero viendo que no tengo nada mejor con qué entretenerme, te daré un momento.}{Normalmente no te concedería todo el día, chavala...  pero viendo que no tengo nada mejor con qué entretenerme, te daré un momento.}{}{}{}{}
+{12}{¿Por qué estáis aquí?}{}{5}{}{40}{}
+{13}{Uh... ¿Por qué tú aquí?}{}{-4}{}{40}{}
+{14}{}{}{}{}{}{}
+{16}{F:}{}{1}{}{0}{}
+{29}{...Cómo no tengo nada mejor que hacer.  ¿Qué quieres?}{...Cómo no tengo nada mejor que hacer.  ¿Qué quieres?}{}{}{}{}
+{30}{Me estaba preguntando por qué estáis aquí.}{}{5}{}{40}{}
+{31}{Uh... ¿Por qué tú aquí?}{}{-4}{}{40}{}
+{32}{}{}{}{}{}{}
+{34}{F:}{}{1}{}{0}{}
+{40}{¡Bah! ¡Un imbécil me insultó allí abajo, en la cantina!  Le estaba enseñando unos cuantos modales cuando los malditos guardias irrumpieron y se me llevaron.  Si me hubiesen dejado sólo unos minutos más, le hubiera enseñado a aquel payaso una lección que seguramente nunca habría olvidado.  [Hace señas con sus manos, como si estuviese apuñalando a alguien por la espalda.]}{¡Bah! ¡Un imbécil me insultó allí abajo, en la cantina!  Le estaba enseñando unos cuantos modales cuando los malditos guardias irrumpieron y se me llevaron.  Si me hubiesen dejado sólo unos minutos más, le hubiera enseñado a aquel payaso una lección que seguramente nunca habría olvidado.  [Hace señas con sus manos, como si estuviese apuñalando a alguien por la espalda.]}{}{}{}{}
+{41}{Oh, vaya.}{}{1}{sk4 -8, tr4 -1}{}{fl 46}
+{42}{Tenéis mucha destreza para apuñalar por la espalda, ¿no?}{}{5}{sk4 9, tr4 1, tr4 -1}{47}{}
+{43}{Uh... ¡Tú ser bueno en apuñalar por espalda!}{}{-4}{sk4 9, tr4 1, tr4 -1}{47}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{¡Bah! ¡Ya estoy harto de ti! ¡Déjame en paz!}{¡Bah! ¡Ya estoy harto de ti! ¡Déjame en paz!}{}{}{}{}
+{47}{¡Destreza!  Sí, la tengo...  Dime, ¿no estarás buscando un entrenamiento Hábil en mi "campo" particular por casualidad, ¿verdad?}{¡Destreza!  Sí, la tengo...  Dime, ¿no estarás buscando un entrenamiento Hábil en mi "campo" particular por casualidad, ¿verdad?}{}{}{}{}
+{48}{Estoy intentando ser Hábil en Puñalada...}{}{5}{}{51}{}
+{49}{Uh, sí.  Yo querer ser Jál-bil en Puñolar.}{}{-4}{}{51}{}
+{50}{F:}{}{1}{}{0}{}
+{51}{Te cuento. Tú pagas mi fianza.  Sabes... Me sacas de aquí, y yo te entrenaré. ¿Qué me dices?}{Te cuento. Tú pagas mi fianza.  Sabes... Me sacas de aquí, y yo te entrenaré. ¿Qué me dices?}{}{}{}{gf2680 1}
+{52}{Lo pensaré.}{}{5}{}{0}{}
+{53}{¿Con quién he de hablar?}{}{5}{}{57}{}
+{54}{Uh... Yo pensar esto.}{}{-4}{}{0}{}
+{55}{Uh... ¿Con quién yo hablar?}{}{-4}{}{57}{}
+{56}{F:}{}{1}{}{0}{}
+{57}{El alcaide. Ven a hablar conmigo una vez que hayas pagado mi fianza. Entonces yo te entrenaré.}{El alcaide. Ven a hablar conmigo una vez que hayas pagado mi fianza. Entonces yo te entrenaré.}{}{}{}{}
+{58}{Volveré enseguida.}{}{5}{}{0}{}
+{59}{Uh... Yo volver.}{}{-4}{}{0}{}
+{60}{E:}{}{1}{}{0}{}
+{61}{¡Bien! ¡Gracias chaval!}{¡Bien! ¡Gracias chavala!}{}{}{}{}
+{62}{¡Muchas gracias, @pcname@!  [Luego se toma unos momentos para mostrarte algunas técnicas que no habías visto jamás antes]  Muy bien. Ahora eres Hábil en Puñalada. Debo seguir mi camino.  Gracias de nuevo.}{¡Muchas gracias, @pcname@!  [Luego se toma unos momentos para mostrarte algunas técnicas que no habías visto jamás antes]  Muy bien. Ahora eres Hábil en Puñalada. Debo seguir mi camino.  Gracias de nuevo.}{}{}{}{tr4 2}
+{63}{Adiós, Jerrold.}{}{5}{}{-3}{}
+{64}{Uh... A-diós.}{}{-4}{}{-3}{}
+

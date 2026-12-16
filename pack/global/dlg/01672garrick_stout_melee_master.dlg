@@ -1,0 +1,237 @@
+{1}{¡Firmes, señor!  ¡Tenéis el honor de dirigiros a Sir Garrick Pechofuerte... Capitán de la Guardia de Dernholm, y Maestro del Cuerpo a Cuerpo!  ¿Qué decís, ciudadano?}{¡Firmes, madam!  ¡Tenéis el honor de dirigiros a Sir Garrick Pechofuerte... Capitán de la Guardia de Dernholm, y Maestro del Cuerpo a Cuerpo!  ¿Qué decís, ciudadana?}{}{}{}{lf 1 1}
+{2}{Sir Garrick, tengo una pregunta...}{}{5}{}{37}{}
+{3}{Vuestra destreza en Cuerpo a Cuerpo es reconocida por todos, Sir Garrick.}{}{5}{tr2 1, tr2 -2, qu1114 0}{80}{}
+{4}{¿Yo preguntar tú algo, Sir Guarrik?}{}{-4}{}{37}{}
+{5}{¿Tú Mestro Corpo?}{}{-4}{tr2 1, tr2 -2, qu1114 0}{80}{}
+{6}{E:}{}{1}{}{0}{}
+{7}{}{}{}{}{}{}
+{8}{}{}{}{}{}{}
+{10}{¡Firmes, ciudadano!  Volvéis a tener el honor de disfrutar de mi compañía... ¡¿Vos ya me recordáis, desde luego, Sir Garrick Pechofuerte, Maestro del Cuerpo a Cuerpo?!  ¿Qué decís?}{¡Firmes, ciudadana!  Volvéis a tener el honor de disfrutar de mi compañía... ¡¿Vos ya me recordáis, desde luego, Sir Garrick Pechofuerte, Maestro del Cuerpo a Cuerpo?!  ¿Qué decís?}{}{}{}{}
+{11}{Sir Garrick, tengo una pregunta...}{}{5}{}{37}{}
+{12}{Tengo un mensaje que entregar de parte de Adkin Chambers.}{}{5}{qu 1105 2}{252}{}
+{13}{Tengo un mensaje que entregar de parte de Adkin Chambers.}{}{5}{qu 1116 2}{252}{}
+{14}{Vuestra destreza en Cuerpo a Cuerpo es reconocida por todos, Sir Garrick.}{}{5}{tr2 1, tr2 -2, qu1114 0}{80}{}
+{15}{Yo rescataré a Lady Druella. ¿Qué tengo que hacer?}{}{5}{qu1114 1}{152}{}
+{16}{Todavía estoy tratando de conseguir que vuelva Lady Druella...}{}{5}{qu1114 2}{180}{}
+{17}{Lady Druella está muerta. ¡Tú eres el siguiente, Sir Garrick!}{}{5}{qu1114 6, gf2290 1}{}{co, fl 188}
+{18}{He rescatado a Lady Druella. Os la confío a vuestro cuidado.}{}{5}{lf 13 1, qu1114 2}{-7}{}
+{19}{He regresado con Lady Druella. Está dispuesta a casarse con vos.}{}{5}{lf 13 1, qu1114 3}{-7}{}
+{20}{He fracasado en traer a Lady Druella. Os ruego que me perdonéis.}{}{5}{lf 13 0, qu1114 3}{183}{qu1115 6}
+{21}{He fracasado en traer a Lady Druella. Os ruego que me perdonéis.}{}{5}{qu1114 5, gf2290 0}{183}{}
+{22}{Lady Druella está muerta. ¡Tú eres el siguiente, Sir Garrick!}{}{5}{qu1114 5, gf2290 1}{}{co, fl 188}
+{23}{¿Yo preguntar tú algo, Sir Guarrik?}{}{-4}{}{37}{}
+{24}{Yo tener mensaje de Adkin para ti.}{}{-4}{qu 1105 2}{252}{}
+{25}{Yo tener mensaje de Adkin para ti.}{}{-4}{qu 1116 2}{252}{}
+{26}{¿Tú Mestro Corpo?}{}{-4}{tr2 1, tr2 -2, qu1114 0}{80}{}
+{27}{Yo traer Lady de vuelta. ¿Qué hacer yo ahora?}{}{-4}{qu1114 1}{152}{}
+{28}{Yo no tener Lady aún...}{}{-4}{qu1114 2}{180}{}
+{29}{Lady bonita muerta. Yo sentir...  ¡Tú arrepentir ahora! }{}{-4}{qu1114 6, gf2290 1}{}{co, fl 188}
+{30}{¡Yo tener Lady!  Ella no querer tú.  Yo querer trenanmiento.}{}{-4}{lf 13 1, qu1114 2}{-7}{}
+{31}{¡Yo tener Lady!  Ella querer casar con tú.}{}{-4}{lf 13 1, qu1114 3}{-7}{}
+{32}{Yo encontrar bonita señora... Yo perder señora... ¿Qué hacer yo ahora?}{}{-4}{lf 13 0, qu1114 3}{183}{qu1115 6}
+{33}{Yo no conseguir  Lady.  Yo sentir...}{}{-4}{qu1114 5, gf2290 0}{183}{}
+{34}{Lady bonita muerta. Yo sentir... ¡Tú arrepentir ahora! }{}{-4}{qu1114 5, gf2290 1}{}{co, fl 188}
+{35}{F:}{}{1}{}{0}{}
+{36}{}{}{}{}{}{}
+{37}{Mis obligaciones me reclaman... ¡Daos prisa y no me hagáis perder el tiempo con tonterías!}{Mis obligaciones me reclaman... ¡Daos prisa y no me hagáis perder el tiempo con tonterías!}{}{}{}{}
+{38}{Yo rescataré a Lady Druella. ¿Qué tengo que hacer?}{}{5}{qu1114 1}{152}{}
+{39}{Todavía estoy tratando de conseguir que vuelva Lady Druella...}{}{5}{qu1114 2}{180}{}
+{40}{Tengo un mensaje que entregar de parte de Adkin Chambers.}{}{5}{qu 1105 2}{252}{}
+{41}{Tengo un mensaje que entregar de parte de Adkin Chambers.}{}{5}{qu 1116 2}{252}{}
+{42}{He rescatado a Lady Druella. Os la confío a vuestro cuidado.}{}{5}{lf 13 1, qu1114 2}{-7}{}
+{43}{He regresado con Lady Druella. Está dispuesta a casarse con vos.}{}{5}{lf 13 1, qu1114 3}{-7}{}
+{44}{He fracasado en traer a Lady Druella. Os ruego que me perdonéis.}{}{5}{lf 13 0, qu1114 3}{183}{qu1115 6}
+{45}{He fracasado en traer a Lady Druella. Os ruego que me perdonéis.}{}{5}{qu1114 5, gf2290 0}{183}{}
+{46}{Lady Druella está muerta. ¡Tú eres el siguiente, Sir Garrick!}{}{5}{qu1114 5, gf2290 1}{}{co, fl 188}
+{47}{Lady Druella está muerta. ¡Tú eres el siguiente, Sir Garrick!}{}{5}{qu1114 6, gf2290 1}{}{co, fl 188}
+{48}{Yo traer Lady de vuelta. ¿Qué hacer yo ahora?}{}{-4}{qu1114 1}{152}{}
+{49}{Yo no tener Lady aún...}{}{-4}{qu1114 2}{180}{}
+{50}{Yo tener mensaje de Adkin para ti.}{}{-4}{qu 1105 2}{252}{}
+{51}{Yo tener mensaje de Adkin para ti.}{}{-4}{qu 1116 2}{252}{}
+{52}{¡Yo tener Lady!  Ella no querer tú  Yo querer trenanmiento.}{}{-4}{lf 13 1, qu1114 2}{-7}{}
+{53}{¡Yo tener Lady!  Ella querer casar con tú.}{}{-4}{lf 13 1, qu1114 3}{-7}{}
+{54}{Yo encontrar bonita señora... Yo perder señora... ¿Qué hacer yo ahora?}{}{-4}{lf 13 0, qu1114 3}{183}{qu1115 6}
+{55}{Yo no tener Lady.  Yo sentir...}{}{-4}{qu1114 5, gf2290 0}{183}{}
+{56}{Lady bonita muerta.  Yo sentir...  ¡Tú arrepentir ahora! }{}{-4}{qu1114 5, gf2290 1}{}{co, fl 188}
+{57}{Lady bonita muerta. Yo sentir... ¡Tú arrepentir ahora! }{}{-4}{qu1114 6, gf2290 1}{}{co, fl 188}
+{58}{Soy Hábil en Cuerpo a Cuerpo, y busco un Maestro.}{}{5}{tr2 1, tr2 -2, qb1114 1}{80}{}
+{59}{¿Tú Mestro Corpo?  ¡Yo querer tú entrenar yo!}{}{-4}{tr2 1, tr2 -2, qb1114 1}{80}{}
+{60}{K:}{}{1}{}{0}{fl  72}
+{61}{E:}{}{1}{}{0}{}
+{62}{}{}{}{}{}{}
+{63}{}{}{}{}{}{}
+{64}{¿Qué queréis?  No me hagáis perder el tiempo...}{¿Qué queréis?  No me hagáis perder el tiempo...}{}{}{}{}
+{65}{C:}{}{5}{}{64}{}
+{66}{¿No sois vos el Maestro de Cuerpo a Cuerpo?}{}{5}{tr2 1, tr2 -2, qu1114 0}{80}{}
+{67}{¿Hay algo interesante por ahí?}{}{5}{}{0}{fl  72}
+{68}{H:}{}{1}{}{64}{}
+{69}{¿Tú Mestro Corpo?}{}{-4}{tr2 1, tr2 -2, qu1114 0}{80}{}
+{70}{¿Pasar algo teresante por aquí?}{}{-4}{}{0}{fl  72}
+{71}{E:}{}{1}{}{0}{}
+{72}{¡Pero bueno, señor! ¡Yo no puedo perder el tiempo con estas vulgares pamplinas!  ¡No me importunéis más!}{¡Pero bueno, madam! ¡Yo no puedo perder el tiempo con estas vulgares pamplinas!  ¡No me importunéis más!}{}{}{}{re -10}
+{73}{¡No quiero nada de ti, rata llorica!}{¡No quiero nada de ti, rata llorica!}{}{}{}{}
+{74}{¡Rata llorica!  ¡Os exijo una satisfacción! [Le abofeteas.]}{}{5}{}{}{co, fl 87}
+{75}{K:}{}{5}{}{64}{}
+{76}{E:}{}{5}{}{0}{}
+{77}{¡Yo no rata! ¡Yo matar tú!}{}{-4}{}{}{co, fl 87}
+{78}{K:}{}{-4}{}{64}{}
+{79}{E:}{}{-4}{}{0}{}
+{80}{Sí, yo soy el Maestro del Cuerpo a Cuerpo.  ¡Y no tengo igual, porque nunca he sido derrotado en combate!  ¿Por qué me buscáis?}{Sí, yo soy el Maestro del Cuerpo a Cuerpo.  ¡Y no tengo igual, porque nunca he sido derrotado en combate!  ¿Por qué me buscáis?}{}{}{}{}
+{81}{¿Me entrenaréis para alcanzar la Maestría como vos?}{}{5}{tr2 2, tr2 -2, sk2 18}{93}{}
+{82}{¿Podéis enseñarme?  Necesito mejorar mis habilidades en el combate.}{}{5}{tr2 -2, sk2 -17}{88}{}
+{84}{¿Tú enseñar yo para alcanzar Mestro?}{}{-4}{tr2 2, tr2 -2, sk2 18}{93}{}
+{85}{¡Oh!  Yo querer saber como luchar bien.  ¿Tú enseñar?}{}{-4}{tr2 -2, sk2 -17}{88}{}
+{86}{E:}{}{1}{}{0}{}
+{87}{¡La muerte va a caer sobre ti, despreciable escoria!}{¡La muerte va a caer sobre ti, despreciable escoria!}{}{}{}{}
+{88}{Vuestras patéticas habilidades no serán problema para mí, os ensartaré con la misma facilidad con la que se pincha a una oliva.  Dejadme en paz y no volváis a molestarme de nuevo, a menos que consigáis un nivel digno de ser conocido por mí.}{Vuestras patéticas habilidades no serán problema para mí, os ensartaré con la misma facilidad con la que se pincha a una oliva.  Dejadme en paz y no volváis a molestarme de nuevo, a menos que consigáis un nivel digno de ser conocido por mí.}{}{}{}{}
+{89}{¡Cómo os atrevéis!  ¡Os demostraré la destreza que tengo!}{}{5}{}{}{co, fl 87}
+{90}{E:}{}{5}{}{0}{}
+{91}{¡Yo matar tú!}{}{-4}{}{}{co, fl 87}
+{92}{E:}{}{-4}{}{0}{}
+{93}{Parece que tenéis cierto entrenamiento, Aunque dudo que nunca lleguéis a igualar mi nivel.  Si de verdad deseáis recibir entrenamiento, tengo una tarea que vos podéis completar como prueba de vuestra habilidad.}{Parece que tenéis cierto entrenamiento, Aunque dudo que nunca lleguéis a igualar mi nivel.  Si de verdad deseáis recibir entrenamiento, tengo una tarea que vos podéis completar como prueba de vuestra habilidad.}{}{}{}{}
+{94}{Estoy a punto.  ¿Cuál es vuestra tarea?}{}{5}{}{101}{}
+{96}{E:}{}{5}{}{0}{}
+{97}{Yo ya tengo la Maestría. ¡Permitidme demostrarlo!}{}{5}{}{}{co, fl 87}
+{98}{Dacuerdo.  ¿Qués lo que tú querer yo hacer?}{}{-4}{}{101}{}
+{99}{¡Yo ya mejor que tú!  ¡Yo demostrar!}{}{-4}{}{}{co, fl 87}
+{100}{E:}{}{-4}{}{0}{}
+{101}{Es algo relacionado con Lady Druella.  Ella es una belleza menuda y frágil como las mujeres de buena cuna... Yo me vi forzado a entablar un duelo, que ella tuvo la desgracia de presenciar.  Yo destruí al infractor y temo que la visión de tanta violencia haya sido demasiado para su delicada sensibilidad.}{Es algo relacionado con Lady Druella.  Es algo relacionado con Lady Druella.  Ella es una belleza menuda y frágil como las mujeres de buena cuna... Yo me vi forzado a entablar un duelo, que ella tuvo la desgracia de presenciar.  Yo destruí al infractor y temo que la visión de tanta violencia haya sido demasiado para su delicada sensibilidad.}{}{}{}{}
+{102}{¿Qué ocurrió?}{}{5}{}{106}{}
+{103}{Disculpadme, pero debo seguir mi camino.}{}{5}{}{0}{}
+{104}{¿Qué pasar?}{}{-4}{}{106}{}
+{105}{E:}{}{-4}{}{0}{}
+{106}{Huyó de la escena visiblemente angustiada. Seguí sus pasos para tratar de calmarla, pero cuando descubrí donde se encontraba, ya era tarde.  Había sido rodeada por un grupo de Gyr-Dolour.  Yo no me atreví a dejarme ver, por miedo a aumentar su angustia y provocar a las bestias.}{Huyó de la escena visiblemente angustiada. Seguí sus pasos para tratar de calmarla, pero cuando descubrí donde se encontraba, ya era tarde.  Había sido rodeada por un grupo de Gyr-Dolour.  Yo no me atreví a dejarme ver, por miedo a aumentar su angustia y provocar a las bestias.}{}{}{}{}
+{107}{¿Gyr-Dolour?  ¿Qué son?}{}{5}{}{113}{}
+{108}{Disculpadme, pero debo seguir mi camino.}{}{5}{}{0}{}
+{109}{¿Por qué no la rescatasteis de las criaturas vos?}{}{5}{}{118}{}
+{110}{¿Gir Doler?  ¿Quésezo?}{}{-4}{}{113}{}
+{111}{¿Por qué tú no ir por ella?}{}{-4}{}{118}{}
+{112}{E:}{}{-4}{}{0}{}
+{113}{¡Bestias horribles y mortíferas!  Buscan a los débiles y traumatizados y se alimentan de sus intensas emociones. Sus víctimas quedan en un estado de trance, en una agonía emocional... que a veces puede durar meses antes de morir.  Los Gyr-Dolour, que normalmente van en grupos, proveen de las necesidades básicas a su presa para que puedan prolongar su sustento.}{¡Bestias horribles y mortíferas!  Buscan a los débiles y traumatizados y se alimentan de sus intensas emociones. Sus víctimas quedan en un estado de trance, en una agonía emocional... que a veces puede durar meses antes de morir.  Los Gyr-Dolour, que normalmente van en grupos, proveen de las necesidades básicas a su presa para que puedan prolongar su sustento.}{}{}{}{}
+{114}{¿Por qué no la rescatasteis de las criaturas vos?}{}{5}{}{118}{}
+{116}{¿Por qué tú no ir por ella?}{}{-4}{}{118}{}
+{118}{Me inquieta que mi simple presencia desespere a Lady Druella, empujándola tal vez hacia los traumatizados reinos de su desconsolada mente.  Si eso ocurriera, los Gyr-Dolour entrarían irremisiblemente en frenesí. En ese estado temo que pudieran causarle algún daño.}{Me inquieta que mi simple presencia desespere a Lady Druella, empujándola tal vez hacia los traumatizados reinos de su desconsolada mente.  Si eso ocurriera, los Gyr-Dolour entrarían irremisiblemente en frenesí. En ese estado temo que pudieran causarle algún daño.}{}{}{}{}
+{119}{Comprendo. ¿Qué es lo que queréis que haga?}{}{5}{}{130}{}
+{120}{Comprendo. ¿Y ella no volvería en sí con el tiempo y regresaría?}{}{5}{}{125}{}
+{122}{Yo antender. ¿Qués lo que tú querer yo hacer?}{}{-4}{}{130}{}
+{123}{¿No ser mejor ella mejorar y luego volver cuando estar contenta?}{}{-4}{}{125}{}
+{125}{Si la víctima recuperara las fuerzas con el tiempo y tratara de escapar, los Gyr-Dolour la matarían e irían en busca de una nueva presa.}{Si la víctima recuperara las fuerzas con el tiempo y tratara de escapar, los Gyr-Dolour la matarían e irían en busca de una nueva presa.}{}{}{}{}
+{126}{Comprendo. ¿Qué es lo que queréis que haga?}{}{5}{}{130}{}
+{127}{Disculpadme, pero debo seguir mi camino.}{}{5}{}{0}{}
+{128}{Yo antender. ¿Qués lo que tú querer yo hacer?}{}{-4}{}{130}{}
+{129}{E:}{}{-4}{}{0}{}
+{130}{En primer lugar, tenéis que destruir a las bestias.}{En primer lugar, tenéis que destruir a las bestias.}{}{}{}{}
+{131}{¿Y luego qué?}{}{5}{}{135}{}
+{132}{¿Dacuerdo?}{}{-4}{}{135}{}
+{135}{Luego necesito que habléis con Lady Druella.  Expresadle mi deseo de casarme con ella.  Hacedle saber que lamento toda la angustia que le causó presenciar la carnicería, decidle que tengo una propuesta para ella...}{Luego necesito que habléis con Lady Druella.  Expresadle mi deseo de casarme con ella.  Hacedle saber que lamento toda la angustia que le causó presenciar la carnicería, decidle que tengo una propuesta para ella...}{}{}{}{}
+{136}{¿Una propuesta?}{}{5}{}{140}{}
+{138}{¿Una proposta? ¿Cuál ser?}{}{-4}{}{140}{}
+{140}{Durante el combate, mi adversario, Adkin Chambers, quedó ciego y terriblemente desfigurado.  En la actualidad vive en las afueras de Aguastranquilas como un ermitaño loco.  Lady Druella le conocía, y quedó muy preocupada por su circunstancia. Decidle a ella que he encontrado un remedio para curar su ceguera.}{Durante el combate, mi adversario, Adkin Chambers, quedó ciego y terriblemente desfigurado.  En la actualidad vive en las afueras de Aguastranquilas como un ermitaño loco.  Lady Druella le conocía, y quedó muy preocupada por su circunstancia. Decidle a ella que he encontrado un remedio para curar su ceguera.}{}{}{}{}
+{141}{¿Que vos habéis encontrado un remedio para curar su ceguera?}{}{5}{}{147}{}
+{142}{¿Curarle la ceguera?  ¿Cómo vais a hacer eso?}{}{5}{}{147}{}
+{143}{E:}{}{5}{}{0}{}
+{144}{¿Tú arreglar sus ojos?}{}{-4}{}{147}{}
+{145}{¿Curar él?  ¿Cómo tú hacer eso?}{}{-4}{}{147}{}
+{146}{E:}{}{-4}{}{0}{}
+{147}{Sí. He adquirido una poción mágica, que una vez ingerida devolverá la vista al que está ciego.  Como podéis suponer, no fue fácil de conseguir.  Para apaciguar sus susceptibilidades, estoy dispuesto a ofrecérsela a Adkin como regalo.  Si ella está de acuerdo, claro está.}{Sí. He adquirido una poción mágica, que una vez ingerida devolverá la vista al que está ciego.  Como podéis suponer, no fue fácil de conseguir.  Para apaciguar sus susceptibilidades, estoy dispuesto a ofrecérsela a Adkin como regalo.  Si ella está de acuerdo, claro está.}{}{}{}{}
+{148}{¿Qué queréis decir con si ella está de acuerdo?}{}{5}{}{152}{}
+{150}{¿Qué querer decir tú si ella estar de acuerdo?}{}{-4}{}{152}{}
+{152}{Todo lo que yo pido es su mano en matrimonio.  Ella sólo ha de volver conmigo en buen estado, y yo me encargaré de que Adkin sea curado hasta recuperar su condición física anterior.  ¿Qué me decís?  ¿Aceptáis mi tarea?}{Todo lo que yo pido es su mano en matrimonio.  Ella sólo ha de volver conmigo en buen estado, y yo me encargaré de que Adkin sea curado hasta recuperar su condición física anterior.  ¿Qué me decís?  ¿Aceptáis mi tarea?}{}{}{}{qu1114 1}
+{153}{Sólo hay un problema. Adkin Chambers está muerto.}{}{5}{gf 2286 1}{208}{}
+{154}{Uh, ese tipo estar muerto.  ¿Tú tener cura para eso?}{}{-4}{gf 2286 1}{208}{}
+{155}{Acepto.  ¿Dónde está ella?}{}{5}{gf 2286 0}{175}{qu1114 2}
+{156}{Necesitaré pensármelo bien.  Ya volveré.}{}{5}{}{0}{}
+{157}{¿Queréis chantajearla para que se case con vos? ¡No, gracias!}{}{5}{}{163}{}
+{158}{¿Queréis una novia a la fuerza? Espléndido, iré a por ella.}{}{5}{gf 2286 0}{175}{qu1114 2}
+{159}{¡Yo ir por ella! Tú decir yo ande estar.}{}{-4}{gf 2286 0}{175}{qu1114 2}
+{160}{Yo no tener claro.  Tener que pensar.  Volver luego.}{}{-4}{}{0}{}
+{161}{Tú querer chica que no querer a ti.  ¡Yo coger ella por ti!}{}{-4}{gf 2286 0}{175}{qu1114 2}
+{162}{¡¿¡Tú querer yo obligar chica contigo!?!  Yo no querer.}{}{-4}{}{163}{}
+{163}{Tal y como sospechaba no dais la talla para alcanzar la Maestría.}{Tal y como sospechaba no dais la talla para alcanzar la Maestría.}{}{}{}{}
+{164}{¿¡Qué tiene que ver vuestra vida amorosa con mis habilidades Cuerpo a Cuerpo!?}{}{5}{}{170}{}
+{165}{¡Iré a por ella y después ya veremos quién es capaz de qué!}{}{5}{}{175}{qu1114 2}
+{166}{¡Tú ni siquiera eres capaz de seguir con vida! ¡Muere puerco!}{}{5}{}{}{co, fl 87}
+{167}{¿Qué tener que ver tu chica con tú entrenar yo?}{}{-4}{}{170}{}
+{168}{¡Yo ser muy eficiente!  ¡Yo coger ella!  ¡Tú ver!  ¿Dónde estar ella?}{}{-4}{}{175}{qu1114 2}
+{169}{¡Yo matar tú! ¡Después tú ver si yo valer la pena!}{}{-4}{}{}{co, fl 87}
+{170}{¿Creéis que los Gyr-Dolour no serán suficiente desafío para vos?  Druella es mi pequeña bonificación. Sólo tenéis que conseguirla para mí, entonces yo os entrenaré...}{¿Creéis que los Gyr-Dolour no serán suficiente desafío para vos?  Druella es mi pequeña bonificación. Sólo tenéis que conseguirla para mí, entonces yo os entrenaré...}{}{}{}{}
+{171}{No, gracias.  Vos no me gustáis a mí y no me cabe duda de que a ella tampoco le gustaréis nunca.}{}{5}{}{0}{re -10}
+{172}{Aceptaré vuestro encargo.  ¿Dónde está la chica?}{}{5}{}{175}{qu1114 2}
+{173}{¡No! Tú no gustar yo. Yo apostar ella REALMENTE no gustar tú. }{}{-4}{}{0}{re -10}
+{174}{Yo hacer.  ¿Ande estar ella?}{}{-4}{}{175}{qu1114 2}
+{175}{Excelente.  Mirad, dejad que os lo muestre en vuestro mapa.  Ahora id y traédmela.  No puedo esperar a que sea mía...}{Excelente.  Mirad, dejad que os lo muestre en vuestro mapa.  Ahora id y traédmela.  No puedo esperar a que sea mía...}{}{}{}{MM 41}
+{176}{Volveré en breve con Lady Druella.}{}{5}{}{0}{}
+{177}{Yo traer ella de vuelta.  ¡Tú estar a punto para entrenar!}{}{-4}{}{0}{}
+{180}{¡Debo poseer a esa mujer!  ¡Date prisa, despreciable estúpida!}{¡Debo poseer a esa mujer!  ¡Date prisa, despreciable estúpido!}{}{}{}{}
+{181}{Estoy teniendo algunas dificultades. Pero no os preocupéis. La conseguiré.}{}{5}{}{0}{}
+{182}{Dacuerdo.  Yo conseguir ella para vos.}{}{-4}{}{0}{}
+{183}{¡Sabía que no eras más que un fraude desde el principio, cenutrio de mala madre!  ¡No podrías ni seguirle la pista a una mujer coja!  ¡Largo de aquí!  ¡No recibirás ningún entrenamiento de mí!}{¡Sabía que no eras más que un fraude desde el principio, babosa de mala madre!  ¡No podrías ni seguirle la pista a una mujer coja!  ¡Largo de aquí!  ¡No recibirás ningún entrenamiento de mí!}{}{}{}{}
+{185}{¡Ya me he hartado de tus insultos!  ¡Defiéndete, "maestro"!}{}{5}{}{}{co, fl 87}
+{186}{Tú no gustar yo. Yo matar tú.}{}{-4}{}{}{co, fl 87}
+{187}{E:}{}{1}{}{0}{}
+{188}{¡La has matado!  ¡Serás hijoputa!  ¡Muerte al asesino!}{La has matado!  ¡Serás puta!  ¡Muerte a la asesina!}{}{}{}{}
+{189}{¡Te atreves a poner en entredicho su honor!  ¡La has matado!  ¡Muerte para ti!}{¡Te atreves a poner en entredicho su honor!  ¡La has matado!  ¡Muerte para ti!}{}{}{}{}
+{190}{¡Bien hecho!  ¡No creía que fuerais a acabar la misión! Entonces, ¿viene de buena gana?  ¿Para desposarse conmigo a cambio de la vista de Adkin?}{¡Bien hecho!  ¡No creía que fuerais a acabar la misión! Entonces, ¿viene de buena gana?  ¿Para desposarse conmigo a cambio de la vista de Adkin?}{}{}{}{}
+{191}{Sí.  Así es.  [Lady Druella asiente con la cabeza]}{}{5}{qu1114 3}{195}{}
+{192}{No exactamente... no ha venido por propia voluntad.}{}{5}{qu1114 2}{239}{}
+{193}{Ella decir dacuerdo.  [Lady Druella asiente afirmativamente]}{}{-4}{qu1114 3}{195}{}
+{194}{No, ella no querer venir.  Yo hacer ella decir que sí.}{}{-4}{qu1114 2}{239}{}
+{195}{Ah, Lady, sois un espectáculo a conservar... [Se estremece al recordar tu presencia.] Sí, procedamos. Aquí está la poción que mencionaba... [Te entrega un frasco] Procurad que le sea entregada a Adkin Chambers, en Aguastranquilas.}{Ah, Lady, sois un espectáculo a conservar... [Se estremece al recordar tu presencia.] Sí, procedamos. Aquí está la poción que mencionaba... [Te entrega un frasco] Procurad que le sea entregada a Adkin Chambers, en Aguastranquilas.}{}{}{}{qu1114 4, qu1115 1, in -3603}
+{196}{¿Qué pasa, es que estoy a vuestro servicio?  ¡¿¡Qué hay de mi entrenamiento!?!}{}{5}{}{200}{}
+{197}{¿Qué pasa, es que estoy a vuestro servicio...?}{}{5}{}{200}{}
+{198}{¿Qué ocurrir con mi entrenamiento?}{}{-4}{}{200}{}
+{200}{¿Entrenamiento?  Oh, sí... [Te mira con desprecio.]  Habéis estado a la altura de nuestro acuerdo.  Muy bien, os concedo vuestro entrenamiento.  Ahora sois un Maestro.  Vuestro título es idéntico al mío, pero dudo que vuestra destreza llegue a serlo nunca.  ¡Y ahora fuera de aquí, tengo a una novia que llevarme a la cama!}{¿Entrenamiento?  Oh, sí... [Te mira con desprecio.]  Habéis estado a la altura de nuestro acuerdo.  Muy bien, os concedo vuestro entrenamiento.  Ahora sois una Maestra.  Vuestro título es idéntico al mío, pero dudo que vuestra destreza llegue a serlo nunca.  ¡Y ahora fuera de aquí, tengo a una novia que llevarme a la cama!}{}{}{}{tr2 3, rq2164, rp1014}
+{201}{¿Ya está? Estupendo. Seguiré mi camino. ¡Adiós!}{}{5}{}{-15}{}
+{202}{¿Ya está? ¡Serás cabrón!  ¡Druella tiene razón!  ¡Debes morir!}{}{5}{}{}{co, fl 87}
+{203}{Bien, ¡y ahora supongo que ya es hora de que pagues por tus crímenes!}{}{5}{}{}{co, fl 87}
+{205}{¿Ser todo?  Dacuerdo. Yo marchar ahora.}{}{-4}{}{-15}{}
+{206}{¡Tú tipo malo y estúpidor!  ¡Lady tener razón!  ¡Tú morir ahora!}{}{-4}{}{}{co, fl 87}
+{208}{¡Qué! ¡Chambers muerto! ¡Maldita sea! ¡Maldita sea, digo! ¡Ahora nunca tendré a la hermosa Lady Druella!  ¡Parece que los dioses se hayan puesto de acuerdo para negarme su conquista!  ¡Ya nunca la poseeré!}{¡Qué! ¡Chambers muerto! ¡Maldita sea! ¡Maldita sea, digo! ¡Ahora nunca tendré a la hermosa Lady Druella!  ¡Parece que los dioses se hayan puesto de acuerdo para negarme su conquista!  ¡Ya nunca la poseeré!}{}{}{}{}
+{209}{Disfruté de verdad matándole.}{}{5}{}{}{co, fl 87}
+{210}{Podría mentirle a la dama, decirle que  Chambers vivía.}{}{5}{ps 12}{222}{}
+{211}{Tu plan necesita algunos arreglos.}{}{5}{ps -11}{215}{}
+{212}{Yo matar tipo nervioso en Aguasdeanguilas.  Ja Ja. Él muerto ahora.}{}{-4}{}{}{co, fl 87}
+{213}{¡Yo poder mentir! ¡Tú saber, yo decir Chambers bien!}{}{-4}{ps 12}{222}{}
+{214}{Tú plan no bueno.}{}{-4}{ps -11}{215}{}
+{215}{[Parece meditarlo.] Eso me resulta absolutamente lamentable... Pero la dama todavía no sabe que Chambers está muerto. Mi plan todavía podría funcionar si se pudiera engañar a Lady Druella y volviera a Dernholm.}{[Parece meditarlo.] Eso me resulta absolutamente lamentable... Pero la dama todavía no sabe que Chambers está muerto. Mi plan todavía podría funcionar si se pudiera engañar a Lady Druella y volviera a Dernholm.}{}{}{}{}
+{216}{Al menos ella estaría de vuelta en Dernholm, sana y salva.}{}{5}{}{222}{}
+{217}{Entonces dama bonita estar aquí... ¡ eso bueno para tú !}{}{-4}{}{222}{}
+{218}{El fin justifica los medios, ¿no?}{}{5}{}{227}{}
+{219}{No me rebajaré a algo tan deshonesto.}{}{5}{}{235}{}
+{220}{Yo decir no.  Yo no estar de acuerdo mentir señora guapa.}{}{-4}{}{235}{}
+{221}{E:}{}{1}{}{0}{}
+{222}{¿Mentir a Lady Druella?  Contarle que Chambers vive y que yo tengo un remedio y convencerla para que vuelva a Dernholm donde al menos ella estaría a salvo... Hummm... Creo que vuestro plan puede tener algunas ventajas.}{¿Mentir a Lady Druella?  Contarle que Chambers vive y que yo tengo un remedio y convencerla para que vuelva a Dernholm donde al menos ella estaría a salvo... Hummm... Creo que vuestro plan puede tener algunas ventajas.}{}{}{}{}
+{223}{Al menos ella estaría de vuelta en Dernholm, sana y salva.}{}{5}{}{227}{}
+{224}{Entonces dama bonita estar aquí... ¡ eso bueno para tú !}{}{-4}{}{227}{}
+{225}{El fin justifica los medios, ¿no?}{}{5}{}{227}{}
+{226}{}{}{}{}{}{}
+{227}{[Una sonrisa quiebra su rostro] Y una vez que ella estuviera aquí... yo tendría la ventaja natural de mi masculinidad y mi ingenio para conquistar nuevamente su corazón. Tal vez una mentira esté justificada. ¡Las mujeres son unas criaturas tan difíciles!}{[Una sonrisa quiebra su rostro] Y una vez que ella estuviera aquí... yo tendría la ventaja natural de mi masculinidad y mi ingenio para conquistar nuevamente su corazón. Tal vez una mentira esté justificada. ¡Las mujeres son unas criaturas tan difíciles!}{}{}{}{}
+{228}{La encontraré y volveré.}{}{5}{}{175}{qu1114 2, lf 7 1}
+{229}{Señor, no puedo mentir a esa mujer.  Está mal.}{}{5}{}{235}{}
+{230}{¡Tu vileza natural no tiene límites! ¡Sugiero que te defiendas.}{}{5}{}{0}{co, fl 87}
+{231}{¡Dacuerdo! Yo ir coger hermosa dama...}{}{-4}{}{175}{qu1114 2, lf 7 1}
+{232}{Yo no decir mentiras.  Decir mentiras estar mal para gente.}{}{-4}{}{235}{}
+{233}{Tú hombre malo.  ¡Yo partir tu cabeza!}{}{-4}{}{0}{co, fl 87}
+{234}{¡Apartaos, ciudadano!  ¡Dejad paso al Maestro del Cuerpo a Cuerpo!}{¡Apartaos, ciudadana!  ¡Dejad paso al Maestro del Cuerpo a Cuerpo!}{}{}{}{}
+{235}{Veo que os preciáis de esa cosa pasada de moda a la que llaman "virtud", ¡la honestidad!  El concepto de honestidad no tiene ningún significado para una mente táctica. Aquí solamente existen ventajas y desventajas.  No perderé más tiempo contigo sobre esto.  Tu incompetencia también me ha convencido de que entrenarte a ti para alcanzar la Maestría en Cuerpo a Cuerpo también sería una pérdida de tiempo. Debo dedicarme a mis obligaciones.}{Veo que os preciáis de esa cosa pasada de moda a la que llaman "virtud", ¡la honestidad!  El concepto de honestidad no tiene ningún significado para una mente táctica. Aquí solamente existen ventajas y desventajas.  No perderé más tiempo contigo sobre esto.  Tu incompetencia también me ha convencido de que entrenarte a ti para alcanzar la Maestría en Cuerpo a Cuerpo también sería una pérdida de tiempo. Debo dedicarme a mis obligaciones.}{}{}{}{qu 1114 6 }
+{236}{¡Tu arrogancia te ha costado la vida!}{}{5}{}{0}{co, fl  87}
+{237}{¡Yo machacar la cabeza!  ¡Tú morir!}{}{-4}{}{0}{co, fl 87}
+{238}{E:}{}{1}{}{0}{lf 8 1, fl 234}
+{239}{Ah, Lady, sois todo un espectáculo a conservar... Os visitaré en breve con todo mi cariño. [Tiembla de excitación.] A lo mejor, después de que os hayáis repuesto y de haber reconsiderado vuestra situación, seréis más razonable.}{Ah, Lady, sois todo un espectáculo a conservar... Os visitaré en breve con todo mi cariño. [Tiembla de excitación.] A lo mejor, después de que os hayáis repuesto y de haber reconsiderado vuestra situación, seréis más razonable.}{}{}{}{qu1114 4}
+{240}{¿Qué pasa, es que estoy a vuestro servicio?  ¡¿¡Qué hay de mi entrenamiento!?!}{}{5}{}{244}{}
+{241}{Quiero mi entrenamiento ahora...}{}{5}{}{244}{}
+{243}{¡Yo querer trenanmiento!}{}{-4}{}{244}{}
+{244}{¿Entrenamiento?  Oh, sí... [Te mira con desprecio.]  Habéis estado a la altura de nuestro acuerdo.  Muy bien, os concedo vuestro entrenamiento.  Ahora sois un Maestro.  Vuestro título es idéntico al mío, pero dudo que vuestra destreza llegue a serlo nunca.  Y ahora fuera.  ¡Tengo que prepararme para la hermosa dama y nuestro... mutuo... placer!}{¿Entrenamiento?  Oh, sí... [Te mira con desprecio.]  Habéis estado a la altura de nuestro acuerdo.  Muy bien, os concedo vuestro entrenamiento.  Ahora sois un Maestro.  Vuestro título es idéntico al mío, pero dudo que vuestra destreza llegue a serlo nunca.  Y ahora fuera.  ¡Tengo que prepararme para la hermosa dama y nuestro... mutuo... placer!}{}{}{}{tr2 3, rq2164, rp1014}
+{245}{¿Ya está? Estupendo. Seguiré mi camino. ¡Adiós!}{}{5}{}{0}{}
+{246}{¡Creo que ya es hora de que pagues por tus crímenes, perro!}{}{5}{}{}{al +100, co, fl 87}
+{248}{¿Ser todo?  Tábien. Yo marchar ahora.}{}{-4}{}{0}{}
+{249}{¡Yo a por ti ahora!  ¡Tú, hombre malvado, morir!}{}{-4}{}{}{al +100, co, fl 87}
+{251}{}{}{}{}{}{}
+{252}{[Burlándose] Hmm... ¿Chambers? ...ese nombre me suena.  Oh... AHORA lo recuerdo.  ¿Te refieres a aquel cobarde que se esconde en Aguastranquilas?  ¿Qué cosa podría tener que decirme a mí ese gallina debilucho?}{[Burlándose] Hmm... ¿Chambers? ...ese nombre me suena.  Oh... AHORA lo recuerdo.  ¿Te refieres a aquel cobarde que se esconde en Aguastranquilas?  ¿Qué cosa podría tener que decirme a mí ese gallina debilucho?}{}{}{}{}
+{253}{Él quiere verte muerto.  Y digamos que... ¡Estoy de acuerdo con él!}{}{5}{}{}{co, fl 87}
+{254}{Hombre ciego decir tú morir.  Yo decir mismo también...}{}{-4}{}{}{co, fl 87}
+{255}{Uh... Parece que he olvidado el mensaje.}{}{5}{}{0}{fl 72}
+{256}{Yo no recordar que querer él yo decir.}{}{-4}{}{0}{fl 72}
+{257}{F:}{}{1}{}{0}{fl 72}
+{258}{}{}{}{}{}{}
+

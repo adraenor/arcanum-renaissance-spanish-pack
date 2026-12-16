@@ -1,0 +1,48 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:10, 6}{}{1}{}{25}{}
+{4}{¿Qué tipo de mercancías lleváis aquí?}{}{5}{}{30}{}
+{5}{Eh...  ¿Qué tú tener aquí?}{}{-4}{}{30}{}
+{6}{C:}{}{1}{}{25}{}
+{7}{E:}{}{1}{}{0}{}
+{8}{Ah...  ¡Un mago realmente poderoso!  Será un placer ayudaros, señor.}{Ah...  ¡Una maga realmente poderosa!  Será un placer ayudaros, señora.}{}{}{}{}
+{9}{T:10, 6}{}{1}{}{25}{}
+{10}{¿Qué tipo de mercancías lleváis aquí?}{}{5}{}{30}{}
+{11}{Eh...  ¿Qué tú tener aquí?}{}{-4}{}{30}{}
+{12}{B:}{}{1}{}{25}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{Me alegra veros de nuevo, @pcname@.  ¿Qué puedo ofreceros?}{Me alegra veros de nuevo, @pcname@.  ¿Qué puedo ofreceros?}{}{}{}{}
+{15}{T:10, 6}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{C:}{}{1}{}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Creo que ahora lo entiendo... ¡Sois un hombre de recursos tecnológicos!  Me temo que seré incapaz de ayudaros, ya que no deseo comprometer mis mercancías mágicas.}{Creo que ahora lo entiendo... ¡Sois una persona de recursos tecnológicos, señora!  Me temo que seré incapaz de ayudaros, ya que no deseo comprometer mis mercancías mágicas.}{}{}{}{}
+{20}{I:}{}{1}{}{0}{re -3}
+{21}{F:}{}{1}{}{0}{re -1}
+{22}{E:}{}{1}{}{0}{}
+{23}{}{}{}{}{}{}
+{24}{}{}{}{}{}{}
+{25}{¿Hay algo más que pueda hacer por vos?}{¿Hay algo más que pueda hacer por vos?}{}{}{}{}
+{26}{T:10, 6}{}{1}{}{25}{}
+{27}{C:}{}{1}{}{25}{}
+{28}{B:}{}{1}{}{25}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Tengo todo tipo de mercancías para comerciar...  Armaduras mágicas, armamento encantado, excelentes arcos élficos, joyería encantada y todo tipo de pergaminos mágicos.  Estoy seguro de que estaréis satisfecho con sus poderes y calidad.}{Tengo todo tipo de mercancías para comerciar...  Armaduras mágicas, armamento encantado, excelentes arcos élficos, joyería encantada y todo tipo de pergaminos mágicos.  Estoy seguro de que estaréis satisfecha con sus poderes y calidad.}{}{}{}{}
+{31}{T:10, 6}{}{1}{}{25}{}
+{32}{C:}{}{1}{}{25}{}
+{33}{B:}{}{1}{}{25}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{¿Qué queréis @pcname@?}{¿Qué queréis @pcname@?}{}{}{}{}
+{36}{T:10, 6}{}{1}{}{25}{}
+{37}{B:}{}{1}{}{25}{}
+{38}{C:}{}{1}{}{25}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{Espera...  ¡reconozco a un tecnólogo en cuanto lo veo! ¡Tu aura tecnológica es demasiado poderosa para mis mercancías!  ¡Por favor sal de las inmediaciones!}{Espera...  ¡reconozco a una tecnóloga en cuanto la veo! ¡Tu aura tecnológica es demasiado poderosa para mis mercancías!  ¡Por favor sal de las inmediaciones!}{}{}{}{}
+{41}{I:}{}{1}{}{0}{re -3}
+{42}{F:}{}{1}{}{0}{re -1}
+{43}{E:}{}{1}{}{0}{}
+{44}{¿Qué? ¡Eres un tecnólogo! ¿Es que tratas de destruir mis mercancías?  ¡Márchate de aquí!}{¿Qué? ¡Eres una tecnóloga! ¿Es que tratas de destruir mis mercancías?  ¡Márchate de aquí!}{}{}{}{}
+{45}{I:}{}{1}{}{0}{re -3}
+{46}{F:}{}{1}{}{0}{re -1}
+{47}{E:}{}{1}{}{0}{}
+

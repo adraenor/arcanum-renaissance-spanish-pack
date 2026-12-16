@@ -1,0 +1,140 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Hola. No creo que nos conozcamos, señora...}{}{5}{lf1 0, re 35}{18}{}
+{3}{Hola, Señora Garringsburg. ¿Tenéis un momento?}{}{5}{lf1 1, re 35}{83}{}
+{4}{¿Perdonad, señora? ¿Tenemos que llegar a tales descortesías?}{}{5}{lf1 0, re -34}{13}{re +10}
+{5}{¡Señora Garringsburg! ¿No podemos hablar civilizadamente?}{}{5}{lf1 1, re -34}{13}{re +10}
+{6}{Uh... ¡Hola dama! ¿Quién tú?}{}{-4}{lf1 0, ni 5627}{23}{}
+{7}{¡Ehh Ebolin! ¿Nosotros hablar?}{}{-4}{lf1 1}{83}{}
+{8}{Hola, Señora Garringsburg. Os he traído vuestro cuadro...}{}{5}{lf1 0, in 5627}{117}{}
+{9}{¡Hola! ¡Yo traer cuadro!}{}{-4}{lf1 0, in 5627}{117}{}
+{10}{E:}{}{1}{}{0}{}
+{13}{[Ella parece sorprendida. Y entonces...] Perdonadme, señor... Estaba abrumada por mi evidente e incorrecta impresión sobre vos... Por favor, perdonad mi arrebato...}{[Ella parece sorprendida. Y entonces...] Perdonadme, señora... Estaba abrumada por mi evidente e incorrecta impresión sobre vos... Por favor, perdonad mi arrebato...}{}{}{}{}
+{14}{Por supuesto, señora. ¿Y quién sois vos?}{}{5}{lf1 0}{18}{}
+{15}{Cómo no, Señora Garringsburg. ¿Tenéis un momento?}{lf1 1}{5}{}{83}{}
+{18}{[Ella parece un poco distraída, y preocupada.] Sí... ¿Dónde están mis modales? Soy la Señora Evelyn Garringsburg. Por favor, poneos cómodo. Lo siento... ¿Cuál dijisteis que era vuestro nombre?}{[Ella parece un poco distraída, y preocupada.] Sí... ¿Dónde están mis modales? Soy la Señora Evelyn Garringsburg. Por favor, poneos cómoda. Lo siento... ¿Cuál dijisteis que era vuestro nombre?}{}{}{}{lf1 1}
+{19}{No lo dije, señora.}{}{5}{}{27}{re -5}
+{20}{Mi nombre es @PCNAME@. Es un placer conoceros, señora.}{}{5}{}{33}{re +5}
+{23}{[Ella parece un poco distraída, y preocupada.] ¡Dioses! ¡Parecéis un poco corto de entendederas! Pero la educación dicta que seamos corteses con todos por igual. ¿Tenéis nombre?}{[Ella parece un poco distraída, y preocupada.] ¡Dioses! ¡Parecéis un poco corta de entendederas! Pero la educación dicta que seamos corteses con todos por igual. ¿Tenéis nombre?}{}{}{}{lf1 1}
+{24}{Uh... Yo no decir a todos mi nombre...}{}{-4}{}{27}{re -5}
+{25}{Uh... ¡Sí! ¡Yo @PCNAME@! ¡Bueno conoceros!}{}{-4}{}{33}{re +5}
+{27}{¿En serio? Oh, eso no es bueno, me temo. Un hombre que no dice su nombre normalmente oculta algo. Quizá sea mejor que os marchéis...}{¿En serio? Oh, eso no es bueno, me temo. Una mujer que no dice su nombre normalmente oculta algo. Quizá sea mejor que os marchéis...}{}{}{}{}
+{28}{No tengo nada que ocultar... Mi nombre es @PCNAME@.}{}{5}{}{33}{re +5}
+{29}{Lo siento, pero me temo que no estoy de acuerdo con vuestra filosofía...}{}{5}{}{111}{re -5}
+{30}{Uh... ¡Vale! ¡Yo llamarme @PCNAME@!}{}{-4}{}{33}{re +5}
+{31}{¡Lo que tú decir ser tonto! ¡No gustar yo!}{}{-4}{}{111}{re -5}
+{33}{¡Muy bien! ¡Es tan agradable conocer a personas tan bien educadas! Ahora, detesto ser grosera, pero debéis perdonarme. Tengo demasiadas preocupaciones en las que pensar, con el robo y todo eso...}{¡Muy bien! ¡Es tan agradable conocer a personas tan bien educadas! Ahora, detesto ser grosera, pero debéis perdonarme. Tengo demasiadas preocupaciones en las que pensar, con el robo y todo eso...}{}{}{}{}
+{34}{¡Robo! ¡Señora! ¿Hay algo que yo pueda hacer?}{}{5}{}{39}{}
+{35}{Por supuesto. Si me disculpáis...}{}{5}{}{0}{}
+{36}{Uh... ¿Rob-b-b-o-o? ¡Quizá yo ayudar!}{}{-4}{}{39}{}
+{37}{E:}{}{-4}{}{0}{}
+{39}{Me temo que poco puede hacerse ahora. Hace dos noches alguien irrumpió aquí en la mansión... Por la mañana, nos despertamos para encontrarnos con que algunas de nuestras más preciadas posesiones habían sido robadas, incluyendo nuestro preciado "Kerghan y Persephone"... un Pizarro auténtico...}{Me temo que poco puede hacerse ahora. Hace dos noches alguien irrumpió aquí en la mansión... Por la mañana, nos despertamos para encontrarnos con que algunas de nuestras más preciadas posesiones habían sido robadas, incluyendo nuestro preciado "Kerghan y Persephone"... un Pizarro auténtico...}{}{}{}{}
+{40}{Lo siento muchísimo. ¿Tiene la policía alguna pista?}{}{5}{}{45}{}
+{41}{Eso suena a tragedia. He de irme...}{}{5}{}{0}{}
+{42}{Uh... Muy mal. ¿Quién robar cosas?}{}{-4}{}{45}{}
+{43}{E:}{}{-4}{}{0}{}
+{45}{La policía no tuvo mucha suerte en atrapar a los criminales. Parece que ocultaron su rastro muy bien. Hay un periódico aquí, por algún sitio, describiendo el incidente. Os lo podéis quedar. [Lo señala vagamente.] Adoraba tanto ese cuadro.}{La policía no tuvo mucha suerte en atrapar a los criminales. Parece que ocultaron su rastro muy bien. Hay un periódico aquí, por algún sitio, describiendo el incidente. Os lo podéis quedar. [Lo señala vagamente.] Adoraba tanto ese cuadro.}{}{}{}{}
+{46}{¿Quizá pueda ofrecer mis servicios para buscar el cuadro?}{}{5}{}{52}{}
+{47}{¿Puedo haceros unas cuantas preguntas acerca del crimen?}{}{5}{}{63}{}
+{49}{E:}{}{5}{}{0}{}
+{50}{¡Quizá yo poder encontrar cuadro, dama!}{}{-4}{}{52}{}
+{51}{E:}{}{-4}{}{0}{}
+{52}{¡Oh, sí! ¡Estaría más que agradecida!  ¿Realmente haríais eso? ¡Podría ofreceros, eh, 300 piezas de oro si podéis devolvérmelo!}{¡Oh, sí! ¡Estaría más que agradecida! ¿Realmente haríais eso? ¡Podría ofreceros, eh, 300 piezas de oro si podéis devolvérmelo!}{}{}{}{qu1063 1}
+{53}{Por supuesto, señora. ¡Será un honor aceptar el trabajo!}{}{5}{}{58}{qu1063 2}
+{54}{Pensaré en ello y volveré...}{}{5}{}{0}{}
+{55}{¡Caro, Ebolin! ¡Yo contrar cuadro!}{}{-4}{}{58}{qu1063 2}
+{56}{Uh... quizá. Yo volver más tarde...}{}{-4}{}{0}{}
+{58}{¡Espléndido! ¡Muchísimas gracias! Esperaré vuestro regreso...}{¡Espléndido! ¡Muchísimas gracias! Esperaré vuestro regreso...}{}{}{}{}
+{59}{¿Puedo haceros unas cuantas preguntas acerca del crimen?}{}{5}{}{63}{}
+{60}{E:}{}{5}{}{0}{}
+{61}{E:}{}{-4}{}{0}{}
+{63}{Por supuesto. ¿Qué os gustaría saber?}{Por supuesto. ¿Qué os gustaría saber?}{}{}{}{}
+{64}{¿Cómo entraron en la casa?}{}{5}{}{71}{}
+{65}{¿Tiene alguien más la llave de vuestra casa?}{}{5}{}{75}{}
+{66}{¿Quién sabía que el cuadro estaba aquí, en vuestra casa?}{}{5}{}{79}{}
+{67}{Unas cuantas preguntas más...}{}{5}{qa1063 2}{83}{}
+{68}{¿Quizá pueda ofrecer mis servicios para buscar el cuadro?}{}{5}{qb1063 1}{52}{}
+{69}{E:}{}{5}{}{0}{}
+{71}{Por la puerta delantera... Fue un trabajo profesional, ya que no oímos nada desde nuestra cama. Nuestro mayordomo, Polgram... [Señala al sirviente medio-ogro.]... Estaba fuera, en su ronda nocturna. El ladrón entró y salió en unos minutos...}{Por la puerta delantera... Fue un trabajo profesional, ya que no oímos nada desde nuestra cama. Nuestro mayordomo, Polgram... [Señala al sirviente medio-ogro.]... Estaba fuera, en su ronda nocturna. El ladrón entró y salió en unos minutos...}{}{}{}{}
+{72}{Ya veo. Unas cuantas preguntas más acerca del crimen...}{}{5}{}{63}{}
+{73}{Pensaré en ello y volveré...}{}{5}{}{0}{}
+{75}{No... Mi marido y yo somos los únicos que tenemos las llaves. Incluso Polgram está sin llave...}{No... Mi marido y yo somos los únicos que tenemos las llaves. Incluso Polgram está sin llave...}{}{}{}{}
+{76}{Ya veo. Unas cuantas preguntas más acerca del crimen...}{}{5}{}{63}{}
+{77}{Pensaré en ello y volveré...}{}{5}{}{0}{}
+{79}{Nadie, excepto nuestros amigos más íntimos. Por supuesto, mi marido tiene tendencia a salir a beber con los amigos de vez en cuando... ¿Existe algún hombre que no disfrute del inusual aroma del brandy?... Supongo que lo habrá revelado en público en alguno de sus... momentos de debilidad...}{Nadie, excepto nuestros amigos más íntimos. Por supuesto, mi marido tiene tendencia a salir a beber con los amigos de vez en cuando... ¿Existe algún hombre que no disfrute del inusual aroma del brandy?... Supongo que lo habrá revelado en público en alguno de sus... momentos de debilidad...}{}{}{}{}
+{80}{Ya veo. Unas cuantas preguntas más acerca del crimen...}{}{5}{}{63}{}
+{81}{Pensaré en ello y volveré...}{}{5}{}{0}{}
+{83}{¿En qué puedo ayudaros?}{¿En qué puedo ayudaros?}{}{}{}{}
+{84}{He vuelto para hablar sobre el robo...}{}{5}{qu1063 0}{39}{}
+{85}{¿Puedo haceros unas cuantas preguntas más acerca del crimen?}{}{5}{qa1063 1}{63}{}
+{86}{He estado pensando en ayudaros con vuestro problema...}{}{5}{qu1063 1, ni 5627}{52}{}
+{87}{Aún estoy buscando vuestro cuadro...}{}{5}{qu1063 2, ni 5627}{96}{}
+{88}{He traído vuestro cuadro de vuelta... Aquí está...}{}{5}{in 5627, qu1063 2}{102}{in 5627}
+{90}{¿Hablar de rob-b-b-o-o-o otra vez...?}{}{-4}{qu1063 0}{39}{}
+{91}{¿Quizá yo buscar cuadro para ti...?}{}{-4}{qu1063 1, ni 5627}{52}{}
+{92}{¡Yo aún buscando cuadro...!}{}{-4}{qu1063 2, ni 5627}{96}{}
+{93}{¡Yo contrar cuadro! ¡Aquí estar!}{}{-4}{in 5627, qu1063 2}{102}{in 5627}
+{94}{E:}{}{1}{}{0}{}
+{96}{Espero que lo encontréis pronto, amigo mío... ¿Algo más?}{Espero que lo encontréis pronto, amiga mía... ¿Algo más?}{}{}{}{}
+{97}{Unas cuantas preguntas más...}{}{5}{}{83}{}
+{98}{E:}{}{5}{}{0}{}
+{99}{Uh... ¡Más peguntas!}{}{-4}{}{83}{}
+{100}{E:}{}{-4}{}{0}{}
+{102}{¡Esto es maravilloso, @PCNAME@! ¡Estoy tan encantada! ¡Sabía que erais un hombre de buena fe! Aquí esta vuestra recompensa...}{¡Esto es maravilloso, @PCNAME@! ¡Estoy tan encantada! ¡Sabía que erais una gran mujer! Aquí esta vuestra recompensa...}{}{}{}{$$300, qu1063 4}
+{103}{Gracias, señora. Ha sido un placer poder ayudar...}{}{5}{}{106}{}
+{104}{¡Seguro, Ebolin! Un placer ayudar...}{}{-4}{}{106}{}
+{106}{¡Llamaré al periódico ahora mismo! ¡Toda la ciudad sabrá por la mañana que vos sois un hombre que puede resolver problemas!}{¡Llamaré al periódico ahora mismo! ¡Toda la ciudad sabrá por la mañana que vos sois una mujer que puede resolver problemas!}{}{}{}{}
+{107}{Aprecio el voto de confianza. Tened un Buenos días...}{1}{5}{}{0}{lf2 1, np 1120 0}
+{108}{Aprecio el voto de confianza. Tened un Buenos días...}{0}{5}{}{0}{lf2 1, np 1130 0}
+{109}{¡Gracias! ¡A-yos!}{1}{-4}{}{0}{lf2 1, np 1120 0}
+{110}{¡Gracias! ¡A-yos!}{0}{-4}{}{0}{lf2 1, np 1130 0}
+{111}{¿Qué? Sois muy maleducado. ¡Polgram! [Hace una indicación con la mano al sirviente medio-ogro.] Polgram, puede que tengamos que echar a este joven de la casa si continúa mostrando tan malos modales...}{¿Qué? Sois muy maleducada. ¡Polgram! [Hace una indicación con la mano al sirviente medio-ogro.] Polgram, puede que tengamos que echar a esta joven de la casa si continúa mostrando tan malos modales...}{}{}{}{}
+{112}{Aceptad mis más humildes disculpas. Mi nombre es @PCNAME@.}{}{5}{}{33}{re +10}
+{113}{Querida mujer, odiaría tener que hacerte daño a ti y a tu mascota...}{}{5}{}{-8}{}
+{114}{Uh... ¡Ser amigos! ¡Yo llamado @PCNAME@!}{}{-4}{}{33}{}
+{115}{Yo aplastar tú Y tonto ogro...}{}{-4}{}{-8}{}
+{117}{¿Qué? ¡Mi cuadro! ¿Quién sois? ¿Cómo conseguisteis...? [Ella parece sorprendida. Luego pasmada...] Supongo que estaréis esperando la recompensa...}{¿Qué? ¡Mi cuadro! ¿Quién sois? Cómo conseguisteis...? [Ella parece sorprendida.  Luego pasmada...] Supongo que estaréis esperando la recompensa...}{}{}{}{}
+{118}{Sí, claro. El periódico decía que habíais puesto una...}{}{5}{gf2110 1}{125}{re -5}
+{119}{¿Recompensa? ¿Ofrecéis una? Lo agradecería...}{}{5}{gf2110 0}{125}{re -5}
+{120}{Pues claro que no, señora. Tan sólo os devuelvo lo que es vuestro...}{}{5}{}{153}{}
+{121}{¡Síí! ¡Dineo! ¡Dineo!}{}{-4}{}{125}{}
+{122}{E:}{}{-4}{}{0}{}
+{125}{¡Ja! ¡Qué coincidencia, eh! ¡Nos roban nuestro cuadro, y entonces un extraño al que nunca he visto se presenta ante mi puerta, ofreciéndome devolverlo a cambio de la recompensa! ¡Yo diría que VOS SOIS quién lo robó!}{¡Ja! ¡Qué coincidencia, eh! ¡Nos roban nuestro cuadro, y entonces una extraña a la que nunca he visto se presenta ante mi puerta, ofreciéndome devolverlo a cambio de la recompensa! ¡Yo diría que VOS SOIS quién lo robó!}{}{}{}{}
+{126}{He pasado por mucho. Tan sólo cogeré la recompensa y me iré...}{}{5}{}{137}{re -5}
+{127}{Tenéis que creerme... [Le cuentas la historia.]}{}{5}{ch 12}{160}{}
+{128}{Tenéis que creerme... [Le cuentas la historia.]}{}{5}{ch -11}{145}{re -5}
+{129}{Escuchad. Esto no vale tantos problemas. Quedáoslo...}{}{5}{}{156}{in 5627, re +10}
+{130}{Quizá encuentre a alguien más agradecido. Buenos días.}{}{5}{}{-15}{re -5, lf3 1, fl 135}
+{131}{Uh... ¡Yo no robar!  Yo tenerlo por accidente...}{}{-4}{}{145}{re -5}
+{132}{Yo cansado de esto. Yo darte tonto cuadro y marchar...}{}{-4}{}{156}{in 5627, re +10}
+{133}{Vale... Yo llevar cuadro otro sitio... ¡A-os!}{}{-4}{}{-15}{re -5, lf3 1, fl 135}
+{135}{¡Sí! ¡Tú lo hiciste! ¡Llamaré a las autoridades ahora mismo! ¡Ladrón! ¡Ladrón! Oh... Creo que me mareo... [Se desmaya.]}{¡Sí! ¡Tú lo hiciste! ¡Llamaré a las autoridades ahora mismo! ¡Ladrona! ¡Ladrona! Oh... Creo que me mareo... [Se desmaya.]}{}{}{}{}
+{137}{¡No vas a sacar nada de mí, ladrón! ¡Puedo ver toda tu farsa, cretino! ¡Llamaré a las autoridades ahora mismo!}{¡No vas a sacar nada de mí, ladrona! ¡Puedo ver toda tu farsa, cretina! ¡Llamaré a las autoridades ahora mismo!}{}{}{}{}
+{138}{Creo que no me gusta tu tono, mujer.}{}{5}{}{163}{re -5}
+{139}{Ninguna recompensa vale esta angustia. Quedaos la maldita cosa.}{}{5}{}{156}{in 5627, re +10}
+{140}{Quizá encuentre a otro comprador... Buenos días.}{}{5}{}{-15}{re -5, lf3 1, fl 135}
+{141}{Yo no gustar cosas que decir tú. Quizá yo hacer callar tú...}{}{-4}{}{163}{}
+{142}{Uh... ¡Tú dejar de llorar! ¡Tomar cuadro y callar!}{}{-4}{}{156}{in 5627, re +10}
+{143}{Yo marchar ahora... Encontrar otro que querer esto...}{}{-4}{}{-15}{re -5, lf3 1, fl 135}
+{145}{¡Ja! ¡Una bonita historia! ¡Como si fuera a creerme todo ese puñado de mentiras! Yo creo que vos sois el ladrón... ¡Tratando de extorsionarme por dinero!}{¡Ja! ¡Una bonita historia! ¡Como si fuera a creerme todo ese puñado de mentiras! Yo creo que vos sois la ladrona... ¡Tratando de extorsionarme por dinero!}{}{}{}{}
+{146}{Creo que no me gusta tu tono, mujer.}{}{5}{}{163}{re -5}
+{147}{Ninguna recompensa vale esta angustia. Quedaos la maldita cosa.}{}{5}{}{156}{in 5627, re +10}
+{148}{Quizá encuentre a otro comprador... Buenos días.}{}{5}{}{-15}{re -5, lf3 1, fl 135}
+{149}{Yo no gustar cosas que decir tú. Quizá yo hacer callar tú...}{}{-4}{}{163}{}
+{150}{Uh... ¡Tú dejar de llorar! ¡Tomar cuadro y callar!}{}{-4}{}{156}{in 5627, re +10}
+{151}{Yo marchar ahora... Encontrar otro que querer esto...}{}{-4}{}{-15}{re -5, lf3 1, fl 135}
+{153}{[Ella se tranquiliza.] ¡Gracias! He de admitirlo... Creí que quizás vos erais el ladrón y estabais aquí para sacarme el dinero de la recompensa. Me avergonzáis con vuestra generosidad, extraño. Por favor, aceptad esto... [Te da algo de dinero.] Es el doble de lo que se publicó como recompensa...}{[Ella se tranquiliza.] ¡Gracias! He de admitirlo... Creí que quizás vos erais la ladrona y estabais aquí para sacarme el dinero de la recompensa. Me avergonzáis con vuestra generosidad, extraña. Por favor, aceptad esto... [Te da algo de dinero.] Es el doble de lo que se publicó como recompensa...}{}{}{}{$$600, lf2 1, qu1063 4, in 5627}
+{154}{Gracias, señora. Buenos días.}{}{5}{}{106}{}
+{156}{[Ella coge el cuadro, incrédula. Baja la mirada.] Lo lamento mucho, buen señor. Mi comportamiento ha sido inexcusable. Me siento avergonzada por vuestra valentía, paciencia y generosidad. Gracias. [Abre una pequeña cartera.] Tened, doblaré la recompensa que salió en el periódico... Perdonadme por favor.}{[Ella coge el cuadro, incrédula. Baja la mirada.] Lo lamento mucho, señora. Mi comportamiento ha sido inexcusable. Me siento avergonzada por vuestra valentía, paciencia y generosidad. Gracias. [Abre una pequeña cartera.] Tened, doblaré la recompensa que salió en el periódico... Perdonadme por favor.}{}{}{}{$$600, lf2 1, qu1063 4, in 5627}
+{157}{Por supuesto, señora. Gracias a vos, y Buenos días.}{}{5}{}{106}{}
+{158}{¡Claro, dama! ¡Adiós!}{}{-4}{}{106}{}
+{160}{[Ella escucha, absorta.] Increíble. ¡Vaya maravillosa aventura! ¡Y vaya valentía, buen señor! Por favor, disculpad mi salida de tono anterior... Tiendo a ser muy impulsiva. Por favor, aceptad mis más humildes disculpas, y esto como muestra de mi gratitud. [Te da algo de dinero.]}{[Ella escucha, absorta.] Increíble. ¡Vaya maravillosa aventura! ¡Y vaya valentía, buen señor! Por favor, disculpad mi salida de tono anterior... Tiendo a ser muy impulsiva. Por favor, aceptad mis más humildes disculpas, y esto como muestra de mi gratitud. [Te da algo de dinero.] }{}{}{}{$$600, lf2 1, qu1063 4, in 5627}
+{161}{Lo agradezco, señora.}{}{5}{}{106}{}
+{163}{¿Qué? ¡Me estás amenazando en mi propia casa! ¡Polgram! ¡Socorro! ¡Este ladrón me está amenazando!}{¿Qué? ¡Me estás amenazando en mi propia casa! ¡Polgram! ¡Socorro! ¡Este ladrón me está amenazando!}{}{}{}{}
+{164}{Muy bien... ahora ambos moriréis.}{}{5}{}{-8}{}
+{165}{Me cansan tus quejas, mujer. Me largo.}{}{5}{}{}{re -5, lf3 1, fl 135}
+{166}{¡Yo matar a los dos!}{}{-4}{}{-8}{}
+{167}{Tus tonterías hacerme cansar. Yo marchar ahora...}{}{-4}{}{}{re -5, lf3 1, fl 135}
+{169}{Gracias de nuevo por vuestra ayuda en este asunto. Sois un verdadero caballero...}{Gracias de nuevo por vuestra ayuda en este asunto. Sois toda una dama de gran talante...}{}{}{}{}
+{171}{¡Ladrón! ¡Ladrón! Polgram... ¡Ayúdame...! Me desmayo... [Se desmaya otra vez.]}{¡Ladrona! ¡Ladrona! Polgram... ¡Ayudadme!. Me mareo... [Se desmaya otra vez.]}{}{}{}{}
+{172}{Qué lástima. Polgram... deshazte de este degenerado...}{Qué lástima. Polgram... deshazte de esta degenerada...}{}{}{}{}
+

@@ -1,0 +1,1496 @@
+// Unless you are adding a prototype, DO NOT PLACE NEW MESSAGES IN THIS FILE
+// New descriptions and such go in a module-based file called gamedesc.mes
+
+{1000}{Muro}Red Brick Wall
+{1001}{Muro}Grey Brick Wall
+{1002}{Muro}Solid Rock Wall
+{1003}{Muro}Light Wood Wall
+{1004}{Muro}Heavy Wood Wall
+{1005}{Muro}Wood Fence
+{1006}{Muro}Metal Fence
+{1007}{Muro}Facade Wall
+
+{2008}{Puerta de madera}
+{2009}{Puerta gruesa de madera}
+{2010}{Portón metálico}
+{2011}{Puerta metálica}
+{2012}{Puerta de cristal}
+{2013}{Puerta de piedra}
+{2014}{Desprendimiento}
+{2015}{Ventana}
+{2016}{Ventana cerrada}
+{2017}{Cortinas}
+{2018}{Ventana atrancada}
+{2019}{Contraventana de Madera}
+{2020}{Contraventana de Metal}
+{2021}{Vidrio tintado}
+{2022}{Ventana tapiada}
+
+{3023}{Montón de chatarra}
+{3024}{Arcón de madera}
+{3025}{Barril}
+{3026}{Cofre negro}
+{3027}{Cofre}
+{3028}{Cofre}
+{3029}{Cofre lujoso}
+{3030}{Cofre lujoso}
+{3031}{Arcón de madera}
+{3032}{Cofre negro}
+{3033}{Caja fuerte}
+{3034}{Caja fuerte}
+{3035}{Cofre Mágico}
+{3036}{Cofre Místico}
+{3037}{Cofre Arcano}
+{3038}{Cofre Mágico}
+{3039}{Cofre Místico}
+{3040}{Cofre Arcano}
+{3041}{Desechos industriales}
+{3042}{Caja de piezas sueltas}
+{3043}{Contenedor}
+{3044}{Caja de almacén}
+{3045}{Componentes embalados}
+{3046}{Desechos reciclables}
+{3047}{Desechos industriales}
+{3048}{Caja de piezas sueltas}
+{3049}{Contenedor}
+{3050}{Caja de almacenar}
+{3051}{Componentes embalados}
+{3052}{Desechos reciclables}
+{3053}{Cofre enano}
+{3054}{Cofre enano}
+{3055}{Cubo de Basura}
+{3056}{Cuerpo}
+{3057}{Altar del Bien}
+{3058}{Altar Neutral}
+{3059}{Altar del Mal}
+{3060}{Planta}
+
+{4006}{Árbol grande}
+{4007}{Árbol}
+{4008}{Árbol pequeño}
+{4009}{Árbol muerto}
+{4010}{Planta}
+{4011}{Objeto Metálico pequeño}
+{4012}{Objeto Metálico}
+{4013}{Objeto Metálico grande}
+{4014}{Piedra pequeña}
+{4015}{Piedra}
+{4016}{Piedra grande}
+{4017}{Objeto de madera pequeño}
+{4018}{Objeto de madera}
+{4019}{Objeto de madera grande}
+{4020}{Algo pequeño}
+{4021}{Algo mediano}
+{4022}{Algo grande}
+{4023}{Máquina grande}
+{4024}{Máquina}
+{4025}{Cama}
+{4026}{Luz}
+{4027}{Acceso}
+{4028}{Charco de sangre}
+{4029}{Nube Apestosa}
+{4030}{Muro de Energía}
+{4031}{Muro de Fuego}
+{4032}{Muro de Piedra}
+{4033}{Nube de Niebla}
+{4034}{Tormenta de Hielo}
+{4035}{Luz}
+{4036}{Luz}
+{4037}{Luz}
+{4038}{Luz}
+{4039}{Luz}
+{4040}{Luz}
+{4041}{Luz}
+{4042}{Luz}
+{4043}{Luz}
+{4044}{Luz}
+{4045}{Luz}
+{4046}{Luz}
+{4047}{Dinamita a punto de explotar}
+{4048}{Humo}
+{4049}{Bomba de Relojería}
+{4050}{}
+
+// Weapons
+
+{5028}{Proyectil}
+{6029}{Daga}
+{6030}{Espada}
+{6031}{Hacha}
+{6032}{Maza}
+{6033}{Revólver}
+{6034}{Sable}
+{6035}{Arco}
+{6036}{Escopeta}
+{6037}{Bastón}
+{6038}{Espada Envenenada}
+{6039}{Escopeta de Elefantes}
+{6040}{Bastón Tesla}
+{6041}{Lanzallamas}
+{6042}{Espada Hechizada}
+{6043}{UNUSED}
+{6044}{Revólver Magnífico}
+{6045}{Rifle de Repetición}
+{6046}{Carabina de Caza}
+{6047}{Remache de Ferrocarril}
+{6048}{Espada Equilibrada}
+{6049}{Pistola de Bronwyck}
+{6050}{Daga Oxidada}
+{6051}{Daga de Acero Magnífica}
+{6052}{Daga Arrojadiza}
+{6053}{Daga Mecánica}
+{6054}{Daga de Mago}
+{6055}{Daga de Velocidad}
+{6056}{Espada Oxidada }
+{6057}{Espada de Calidad}
+{6058}{Espada de Élite de Caladon}
+{6059}{Estoque}
+{6060}{Espada Pequeña}
+{6061}{Cimitarra}
+{6062}{Katana}
+{6063}{Alfanje}
+{6064}{Espada de Defensa}
+{6065}{Espada de Aguastranquilas}
+{6066}{Hacha Oxidada}
+{6067}{Hacha de Calidad}
+{6068}{Hacha de Poder}
+{6069}{Hacha Ultraligera}
+{6070}{Hacha de La Parca}
+{6071}{Hacha de Fuerza}
+{6072}{Maza Oxidada}
+{6073}{Maza de Calidad}
+{6074}{Martillo}
+{6075}{Martillo Oxidado}
+{6076}{Martillo de Calidad}
+{6077}{Martillo Mecánico}
+{6078}{Martillo Aplastador}
+{6079}{Martillo Infernal}
+{6080}{Revólver Antiguo}
+{6081}{Pistola de Chispa}
+{6082}{Pistola de Chispa Antigua}
+{6083}{Revólver de Calidad}
+{6084}{Pistola Silenciosa}
+{6085}{Pistola de Alta Velocidad}
+{6086}{Pistola de Lujo}
+{6087}{Pistola Multicañón de Schreck}
+{6088}{Pistola de Largo Alcance}
+{6089}{Sable de Calidad}
+{6090}{Sable Oxidado}
+{6091}{Claymore}
+{6092}{Flamberge}
+{6093}{Espada Bárbara Pesada}
+{6094}{Espada de Aire}
+{6095}{Espada de Pestilencia}
+{6096}{Arco Compuesto}
+{6097}{Arco Pequeño}
+{6098}{Arco Grande}
+{6099}{Arco Élfico de Caza}
+{6100}{Arco del Terror}
+{6101}{Rifle Desmontable}
+{6102}{Rifle de Repetición variante 1}
+{6103}{Rifle de Repetición variante 2}
+{6104}{Ametralladora}
+{6105}{Rifle con Espejo}
+{6106}{Rifle de Precisión}
+{6107}{Ametralladora de Palanca}
+{6108}{Rifle}
+{6109}{Rifle Oxidado}
+{6110}{Bastón Eléctrico}
+{6111}{Bastón de Calidad}
+{6112}{Bastón de Curación}
+{6113}{Bastón de Chamán}
+{6114}{Bastón de Mago}
+{6115}{Revólver Silencioso}
+{6116}{Pistola de Chispa Artesanal}
+{6117}{Tubo Grande}
+{6118}{Cañón Portátil}
+{6119}{Rifle Clarington}
+{6120}{Espada de Filamento}
+{6121}{Daga Exquisitamente Trabajada}
+{6122}{Daga Encantada}
+{6123}{Daga Mágica}
+{6124}{Daga Mística}
+{6125}{Daga Arcana}
+{6126}{Espada Electroactiva}
+{6127}{Espada Encantada}
+{6128}{Espada Mágica}
+{6129}{Espada Mística}
+{6130}{Espada Arcana}
+{6131}{Hacha Envenenada}
+{6132}{Hacha Electroactiva}
+{6133}{Hacha Pirotécnica}
+{6134}{Hacha Encantada}
+{6135}{Hacha Mágica}
+{6136}{Hacha Mística}
+{6137}{Hacha Arcana}
+{6138}{Maza Encantada}
+{6139}{Maza Mágica}
+{6140}{Maza Mística}
+{6141}{Maza Arcana}
+{6142}{Mandoble Encantado}
+{6143}{Mandoble Mágico}
+{6144}{Mandoble Místico}
+{6145}{Mandoble Arcano}
+{6146}{Arco Pirotécnico}
+{6147}{Arco Envenenado}
+{6148}{Arco Encantado}
+{6149}{Arco Mágico}
+{6150}{Arco Místico}
+{6151}{Arco Arcano}
+{6152}{Rifle de Postas}
+{6153}{Fusil de Ácido}
+{6154}{Fusil Tesla}
+{6155}{Lanzagranadas}
+{6156}{Fusil Acelerador Electroactivo}
+{6157}{Lanzacuchillas}
+{6158}{Pistola Pirotécnica}
+{6159}{Pistola Tranquilizante}
+{6160}{Bastón Encantado}
+{6161}{Bastón Mágico}
+{6162}{Bastón Místico}
+{6163}{Bastón Arcano}
+{6164}{Bumerang}
+{6165}{Bumerang-Cuchilla}
+{6166}{Bumerang Equilibrado}
+{6167}{Chakram}
+{6168}{Chakram Dentado}
+{6169}{Chakram Místico}
+{6170}{Estrella de Azram}
+{6171}{Decapitadora Aérea}
+{6172}{Espada del Vacío}
+{6173}{Guerreador de Droch}
+{6174}{Rifle Perforador de Vendigroth}
+{6175}{Mango de Hacha de Roble}
+{6176}{Estilete}
+{6177}{Daga de Hueso}
+{6178}{Espada Kite}
+
+{7038}{Flecha}
+{7039}{Bala}
+{7040}{Batería}
+{7041}{Combustible}
+{8042}{Ropa Gruesa de Lana}
+{8043}{Uniforme de Protección de Cuero}
+{8044}{Cota de Mallas}
+{8045}{Coraza Mecanizada}
+{8046}{Túnica de Sacerdote}
+{8047}{Coraza de Mithril}
+{8048}{Coraza Pavorosa}
+{8049}{Traje Elegante}
+{8050}{Escudo Desgastado de Madera}
+{8051}{Casco}
+{8052}{Guanteletes}
+{8053}{Botas}
+{8054}{Anillo precioso}
+{8055}{Medallón}
+{8056}{Guantes de Cuero}
+{8057}{Anillo Electroactivo}
+{8058}{Ropa Gruesa de Lana pequeña}
+{8059}{Uniforme de Protección de Cuero pequeño}
+{8060}{Cota de Mallas pequeña}
+{8061}{Coraza Mecanizada pequeña}
+{8062}{Túnica de Sacerdote pequeña}
+{8063}{Coraza de Mithril pequeña}
+{8064}{Coraza Pavorosa pequeña}
+{8065}{Traje Elegante pequeño}
+{8066}{Ropa Gruesa de Lana grande}
+{8067}{Uniforme de Protección de Cuero grande}
+{8068}{Coraza de Mithril grande}
+{8069}{Traje Elegante grande}
+{8070}{Chaqueta de Piel}
+{8071}{Armadura de Cuero Aceitado de Ladrón}
+{8072}{Cota de Mallas de Mithril}
+{8073}{Coraza Mecanizada}
+{8074}{Toga de las Sombras}
+{8075}{Coraza Ordinaria}
+{8076}{Vestimenta de Bárbaro roja}
+{8077}{Chaqueta de smoking de hombre}
+{8078}{Chaqueta de Piel pequeña}
+{8079}{A. de Cuero Aceitado de Ladrón pequeña}
+{8080}{Cota de Mallas de Mithril pequeña}
+{8081}{Coraza Mecanizada pequeña}
+{8082}{Toga del Camaleón pequeña}
+{8083}{Coraza Ordinaria pequeña}
+{8084}{Vestimenta de Bárbaro roja pequeña}
+{8085}{Chaqueta de smoking de hombre pequeña}
+{8086}{Harapos Gruesos}
+{8087}{A. de Cuero Aceitado de Ladrón grande}
+{8088}{Coraza Ordinaria grande}
+{8089}{Chaqueta de smoking de hombre grande}
+{8090}{Chaqueta de Lana}
+{8091}{Armadura de Cuero}
+{8092}{Cota de Mallas Aceitada}
+{8093}{Coraza Mecanizada Ordinaria}
+{8094}{Toga}
+{8095}{Coraza de Bronce}
+{8096}{Vestimenta de Bárbaro de bronce}
+{8097}{Ropa de Sirviente}
+{8098}{Chaqueta de Lana pequeña}
+{8099}{Armadura de Cuero pequeña}
+{8100}{Cota de Mallas Aceitada pequeña}
+{8101}{Coraza Ordinaria pequeña}
+{8102}{Toga pequeña}
+{8103}{Coraza de Bronce pequeña}
+{8104}{Vestimenta de Bárbaro de bronce peq.}
+{8105}{Ropa de Sirviente pequeña}
+{8106}{Chaqueta de Lana grande}
+{8107}{Armadura de Cuero grande}
+{8108}{Coraza de Bronce grande}
+{8109}{Ropa de Sirviente grande}
+{8110}{Chaqueta}
+{8111}{Armadura de Cuero Tachonado}
+{8112}{Cota de Mallas de Protección}
+{8113}{Coraza de Protección}
+{8114}{Toga Mágica}
+{8115}{Coraza de Élite}
+{8116}{Vestimenta de Bárbaro}
+{8117}{Atuendos rústicos}
+{8118}{Chaqueta pequeña}
+{8119}{Armadura de Cuero Tachonado pequeña}
+{8120}{Cota de Mallas de Protección pequeña}
+{8121}{Coraza de Protección pequeña}
+{8122}{Toga Mágica pequeña}
+{8123}{Coraza de Élite pequeña}
+{8124}{Vestimenta de Bárbaro pequeña}
+{8125}{Atuendos Rústicos pequeños}
+{8126}{Harapos}
+{8127}{Armadura de Cuero Tachonado grande}
+{8128}{Coraza de Élite grande}
+{8129}{Atuendos Rústicos grandes}
+{8130}{Cota de Mallas Ultraligera}
+{8131}{Cota de Mallas Ultraligera pequeña}
+{8132}{Anillo de Cobre}
+{8133}{Vestido Sencillo}
+{8134}{INADECUADO}Small Ladies City Dweller Clothes
+{8135}{INADECUADO}Large Ladies City Dweller Clothes
+{8136}{Vestido Elegante}Ladies Smoking Jacket
+{8137}{INADECUADO}Small Ladies Smoking Jacket
+{8138}{INADECUADO}Large Ladies Smoking Jacket
+{8139}{Vestido de Sirvienta}FEMALE
+{8140}{INADECUADO}Small Ladyservants Clothes
+{8141}{INADECUADO}Large Ladyservants Clothes
+{8142}{Vestido Rústico}FEMALE
+{8143}{INADECUADO}Small Ladies Rustic Finery
+{8144}{INADECUADO}Large Ladies Rustic Finery
+{8145}{Ropa Antiveneno}
+{8146}{Ropa Antiveneno pequeña}
+{8147}{Ropa Antiveneno grande}
+{8148}{Chaqueta Regeneradora}
+{8149}{Chaqueta Regeneradora pequeña}
+{8150}{Chaqueta Regeneradora grande}
+{8151}{A. de Cuero de Piel de Dragón}
+{8152}{A. de Cuero de Piel de Dragón pequeña}
+{8153}{A. de Cuero de Piel de Dragón grande}
+{8154}{Armadura de Sigilo}
+{8155}{C. de Mallas Guardia de Élite de Caladon}
+{8156}{Cota de Mallas Enana}
+{8157}{Cota de Mallas Élfica}
+{8158}{Cota de Mallas de Gnomo}
+{8159}{Amuleto de la Mano de los Moloqueos}
+{8160}{Medallón de Belleza}
+{8161}{Amuleto de Dorian}
+{8162}{Anillo de Oro de Calidad}
+{8163}{Anillo de Gilberto Bates}
+{8164}{Anillo de Protección}
+{8165}{Anillo del Destino}
+{8166}{Botas Metálicas}
+{8167}{Botas Resistentes}
+{8168}{Zapatos}
+{8169}{Zapatos Usados}
+{8170}{Botas Usadas}
+{8171}{Botas Elegantes de Señora}
+{8172}{Botas usadas de Señora}
+{8173}{Botas Élficas}
+{8174}{Botas de Combate Encantadas}
+{8175}{Guanteletes Enanos}
+{8176}{Guanteletes Mecanizados}
+{8177}{Guanteletes de Combate}
+{8178}{Guantes de Malla}
+{8179}{Guanteletes de Carterista}
+{8180}{Guantes de Destreza}
+{8181}{Yelmo de Calidad}
+{8182}{Yelmo Hocico de Cerdo}
+{8183}{Anteojos Mecánicos}
+{8184}{Gafas}
+{8185}{Sombrero de Copa}
+{8186}{Yelmo de Visión}
+{8187}{Chistera de Inversión Magnética}
+{8188}{Yelmo de Luz}
+{8189}{Yelmo de Geleam}
+{8190}{Escudo de Madera}
+{8191}{Escudo de Hierro Dentado}
+{8192}{Escudo de Hierro de Calidad}
+{8193}{Pavés}
+{8194}{Espectrómetro de Flujo}
+{8195}{Escudo de Fuerza}
+{8196}{Escudo de Sombras}
+{8197}{Coraza Enana}
+{8198}{Coraza de Regeneración Instantánea}
+{8199}{Yelmo Colosal}
+{8200}{Vestido de Domingo}
+{8201}{Uniforme de Oficial}
+{8202}{Uniforme de Oficial pequeño}
+{8203}{Amuleto de Liderazgo}
+{8204}{Yelmo Sombrío}
+{8205}{Guantes Gruesos}
+{8206}{Collar Sinuoso}
+{8207}{Anteojos del Clan Rueda}
+{8208}{Armadura Encantada de Piel}
+{8209}{Armadura Encantada de Piel pequeña}
+{8210}{Armadura Encantada de Piel grande}
+{8211}{Armadura Mágica de Piel}
+{8212}{Armadura Mágica de Piel pequeña}
+{8213}{Armadura Mágica de Piel grande}
+{8214}{Armadura Mística de Piel}
+{8215}{Armadura Mística de Piel pequeña}
+{8216}{Armadura Mística de Piel grande}
+{8217}{Armadura Arcana de Piel}
+{8218}{Armadura Arcana de Piel pequeña}
+{8219}{Armadura Arcana de Piel grande}
+{8220}{Cota de Mallas de Qintarra}
+{8221}{Cota de Mallas Encantada}
+{8222}{Cota de Mallas Encantada pequeña}
+{8223}{Cota de Mallas Mágica}
+{8224}{Cota de Mallas Mágica pequeña}
+{8225}{Cota de Mallas Mística}
+{8226}{Cota de Mallas Mística pequeña}
+{8227}{Cota de Mallas Arcana}
+{8228}{Cota de Mallas Arcana pequeña}
+{8229}{Electro-Armadura}
+{8230}{Electro-Armadura pequeña}
+{8231}{Electro-Armadura grande}
+{8232}{Toga Encantada}
+{8233}{Toga Encantada pequeña}
+{8234}{Toga Mágica}
+{8235}{Toga Mágica pequeña}
+{8236}{Toga Mística}
+{8237}{Toga Mística pequeña}
+{8238}{Toga Arcana}
+{8239}{Toga Arcana pequeña}
+{8240}{Capa de Viaje Encantada}
+{8241}{Capa de Viaje Encantada pequeña}
+{8242}{Capa de Viaje Mágica}
+{8243}{Capa de Viaje Mágica pequeña}
+{8244}{Capa de Viaje Mística}
+{8245}{Capa de Viaje Mística pequeña}
+{8246}{Capa de Viaje Arcana}
+{8247}{Capa de Viaje Arcana pequeña}
+{8248}{Toga de Calidad}
+{8249}{Toga de Calidad pequeña}
+{8250}{Coraza Encantada}
+{8251}{Coraza Encantada pequeña}
+{8252}{Coraza Mágica}
+{8253}{Coraza Mágica pequeña}
+{8254}{Coraza Mística}
+{8255}{Coraza Mística pequeña}
+{8256}{Coraza Arcana}
+{8257}{Coraza Arcana pequeña}
+{8258}{Escudo Disruptor de Flujo}
+{8259}{Escudo Encantado}
+{8260}{Escudo Mágico}
+{8261}{Escudo Místico}
+{8262}{Escudo Arcano}
+{8263}{Casco de Minero}
+{8264}{Yelmo Encantado}
+{8265}{Yelmo Mágico}
+{8266}{Yelmo Místico}
+{8267}{Yelmo Arcano}
+{8268}{Guanteletes Encantados}
+{8269}{Guanteletes Mágicos}
+{8270}{Guanteletes Místicos}
+{8271}{Guanteletes Arcanos}
+{8272}{Anillo Encantado}
+{8273}{Anillo Mágico}
+{8274}{Anillo Místico}
+{8275}{Anillo Arcano}
+{8276}{Guantes de Cuero Repujado de Vendigroth}
+{8277}{Guanteletes de Batalla Vendigrothianos}
+{8278}{Anillo del Vacío}
+{8279}{Anillo de Esmeraldas}
+{8280}{Anillo de Rubíes}
+{8281}{Anillo de Zafiros}
+{8282}{Anillo de Diamantes}
+{8283}{Anillo de Madera}
+{8284}{Anillo de Plata}
+{8285}{Anillo de Mithril}
+{8286}{Collar de Esmeraldas}
+{8287}{Collar de Rubíes}
+{8288}{Collar de Zafiros}
+{8289}{Collar de Diamantes}
+{8290}{Yelmo de Percepción}
+{8291}{Coraza Mecanizada grande}
+{8292}{Cota de Mallas Ultraligera grande}
+
+{9056}{Oro}
+
+// Food
+
+{10057}{Pan}
+{10058}{Agua}
+{10059}{Ungüento Curativo}
+{10060}{Recuperador}
+{10061}{Raíz de Ginka}
+{10062}{Tallo de Kadura}
+{10063}{Hojas de Coca}
+{10064}{Hojas de Tabaco}
+{10065}{Veneno}
+{10066}{Solución Electrolítica}
+{10067}{Agua Vida Varham}
+{10068}{Limpiador Monroe}
+{10069}{Elixir de Persuasión}
+{10070}{Elixir de Proeza Física}
+{10071}{Alcanfor}
+{10072}{Píldoras para la Circulación}
+{10073}{Amoníaco}
+{10074}{Curar Heridas Leves}
+{10075}{Veneno Potente}
+{10076}{Panacea}
+{10077}{Antídoto}
+{10078}{Reductor de Cansancio}
+{10079}{Acelerador Curativo}
+{10080}{Hierbas Matabrujas}
+{10081}{Flores Adormidera}
+{10082}{Grasa de Serpiente}
+{10083}{Tóxico}
+{10084}{Medicina Maravillosa}
+{10085}{Ácido Corrosivo}
+{10086}{Señuelo Para Animales}
+{10087}{Olor Animal}
+{10088}{Levadura de Cerveza}
+{10089}{Fenol de Pete}
+{10090}{Alucinita}
+{10091}{Hongos}
+{10092}{Píldoras de Azufre}
+{10093}{Vino}
+{10094}{Perfume Estrella del Alba}
+{10095}{Colonia de Dragón}
+{10096}{Belladona de Lingham}
+{10097}{Estimulante}
+{10098}{Concentrado de Neuronas}
+{10099}{Tónico Estimulador de Reflejos}
+{10100}{Vigorizante}
+{10101}{Glicerina Doolittle}
+{10102}{Calmantes}
+{10103}{Líquido de Percepción}
+{10104}{Tintura Fosfórica de Nimm}
+{10105}{Quinina}
+{10106}{Remedio Curativo}
+{10107}{Antirreumático}
+{10108}{Antimigrañoso}
+{10109}{Tintura de Árnica}
+{10110}{Azúcar}
+{10111}{Elixir de Sugestión Hipnótica}
+{10112}{Estimulante Cerebral}
+{10113}{Estimulante Muscular}
+{10114}{Tonificante}
+{10115}{Reanimador}
+{10116}{Cura Milagrosa}
+{10117}{Inhibidor Mental}
+{10118}{Necromizador}
+{10119}{Reconstituyente}
+{10120}{Anestésico}
+{10121}{Paralizante}
+{10122}{Limón}
+{10123}{Patata}
+{10124}{Frasco de Sangre de Dragón}
+{10125}{Raíz de Pasión}
+{10126}{Coñac Castillo de Be'ron}
+{10127}{Rapé Enano}
+{10128}{Agua Élfica de Manantial}
+{10129}{Té Earl Grey}
+{10130}{Ajenjo}
+{10131}{Golosinas}
+{10132}{Elixir de Vendigroth}
+{10133}{Vivificador}
+{10134}{Gran curación}
+{10135}{Recuperador Débil}
+{10136}{Recuperador Potente}
+{10137}{Antiveneno}
+{10138}{Lágrimas de Morgana}
+{10139}{Vitamina}
+{10140}{Esencia del Intelecto}
+{10141}{Poción de Prisa}
+{10142}{Bálsamo de Engrosamiento Cutáneo}
+{10143}{Veneno de Kalispi}
+{10144}{Restaurar Vida}
+
+//Scrolls
+
+{11059}{Pergamino de Desarme}
+{11060}{Pergamino de Abrir Cerraduras}
+{11061}{Pergamino de Energía Invisible}
+{11062}{Pergamino de Distorsión Espacial}
+{11063}{Pergamino de Teletransporte}
+{11064}{Pergamino de Percibir Alineamiento}
+{11065}{Pergamino de Ver Contenidos}
+{11066}{Pergamino de Percibir Aura}
+{11067}{Pergamino de Ver lo Invisible/Trampas}
+{11068}{Pergamino de Identificación}
+{11069}{Pergamino de Vitalidad del Aire}
+{11070}{Pergamino de Vapores Tóxicos}
+{11071}{Pergamino de Invocar Vendaval}
+{11072}{Pergamino de Encarnación de Aire}
+{11073}{Pergamino de Invocar Elemental - Aire}
+{11074}{Pergamino de Energía de la Tierra}
+{11075}{Pergamino de Proyectil de Piedra}
+{11076}{Pergamino de Muro de Piedra}
+{11077}{Pergamino de Encarnación de Piedra}
+{11078}{Pergamino de Invocar Elemental - Tierra}
+{11079}{Pergamino de Agilidad de Fuego}
+{11080}{Pergamino de Muro de Fuego}
+{11081}{Pergamino de Llamarada}
+{11082}{Pergamino de Encarnación de Fuego}
+{11083}{Pergamino de Invocar Elemental - Fuego}
+{11084}{Pergamino de Pureza de Agua}
+{11085}{Pergamino de Invocar Niebla}
+{11086}{Pergamino de Tormenta de Hielo}
+{11087}{Pergamino de Encarnación de Agua}
+{11088}{Pergamino de Invocar Elemental - Agua}
+{11089}{Pergamino de Escudo Protector}
+{11090}{Pergamino de Descarga Eléctrica}
+{11091}{Pergamino de Muro de Energía}
+{11092}{Pergamino de Rayo}
+{11093}{Pergamino de Desintegrar}
+{11094}{Pergamino de Hechizar}
+{11095}{Pergamino de Aturdir}
+{11096}{Pergamino de Drenaje de Voluntad}
+{11097}{Pergamino de Pesadilla}
+{11098}{Pergamino de Dominar Voluntad}
+{11099}{Pergamino de Resistir Magia}
+{11100}{Pergamino de Dispersar Magia}
+{11101}{Pergamino de Escudo Ancestral}
+{11102}{Pergamino de Cadenas de Magia}
+{11103}{Pergamino de Escudo Reflector}
+{11104}{Pergamino de Mano Férrea}
+{11105}{Pergamino de Debilitar}
+{11106}{Pergamino de Reducción}
+{11107}{Pergamino de Petrificación}
+{11108}{Pergamino de Polimorfosis}
+{11109}{Pergamino de Hechizar Animal}
+{11110}{Pergamino de Enredar}
+{11111}{Pergamino de Controlar Animal}
+{11112}{Pergamino de Ayuda Animal}
+{11113}{Pergamino de Regeneración}
+{11114}{Pergamino de Daños}
+{11115}{Pergamino de Conjurar Espíritu}
+{11116}{Pergamino de Invocar No-Muerto}
+{11117}{Pergamino de Crear No-Muerto}
+{11118}{Pergamino de Extinguir Vida}
+{11119}{Pergamino de Curación Débil}
+{11120}{Pergamino de Antídoto}
+{11121}{Pergamino de Curación Potente}
+{11122}{Pergamino de Santuario}
+{11123}{Pergamino de Resurrección}
+{11124}{Pergamino de Iluminar}
+{11125}{Pergamino de Destello}
+{11126}{Pergamino de Enturbiar Visión}
+{11127}{Pergamino de Monstruo Fantasmal}
+{11128}{Pergamino de Invisibilidad}
+{11129}{Pergamino de Plaga de Insectos}
+{11130}{Pergamino de Campeón Orco}
+{11131}{Pergamino de Ogro Guardián}
+{11132}{Pergamino de Puerta Infernal}
+{11133}{Pergamino de Invocación de Familiar}
+{11134}{Pergamino de Candado Mágico}
+{11135}{Pergamino de Alteración Temporal}
+{11136}{Pergamino de Prisa}
+{11137}{Pergamino de Estancamiento}
+{11138}{Pergamino de Tempus Fugit}
+{11139}{Pergamino Mortal de Kerghan}
+{11140}{Pergamino de Ataque de Kerghan}
+{11141}{Pergamino de Vuelta al Punto de Partida}
+{11142}{Araña Sanadora}
+
+// Keys
+{12060}{Llave}
+{12061}{Llave del Clan Hierro}
+{12062}{Llave de Vorman Manor}
+
+// Key Rings
+{13061}{Llavero}
+
+// Written
+{14062}{Libro}
+{14063}{Nota}
+{14064}{Periódico de Tarant}
+{14065}{Telegrama}
+{14066}{Nota de Gorad}
+{14067}{Esquema}
+{14068}{Imagen}
+{14069}{Folleto}
+{14070}{La Leyenda de T'erre-d'-V'nt}
+{14071}{Telegrama del Profesor Eakin}
+{14072}{Periódico de Vendigroth}
+
+{14073}{Tonificante}
+{14074}{Reanimador}
+{14075}{Médico Mecánico}
+{14076}{Cura Milagrosa}
+{14077}{Inhibidor Mental}
+{14078}{Necromizador}
+{14079}{Reconstituyente}
+{14080}{Combustible}
+{14081}{Poción de Parálisis}
+{14082}{Batería de Citro-Patata}
+{14083}{Espada Electroactiva}
+{14084}{Disruptor de Flujo}
+{14085}{Fusil Tesla}
+{14086}{Timbre}
+{14087}{Electro-Armadura}
+{14088}{Arco Pirotécnico}
+{14089}{Granada de Gas Somnífero}
+{14090}{Granada Alucinógena}
+{14091}{Granada Eléctrica}
+{14092}{Lanzagranadas}
+{14093}{Bomba de Relojería}
+{14094}{Granada de Fragmentación}
+{14095}{Granada Paralizante}
+{14096}{Granada de Gas Mostaza}
+{14097}{Explosivo Plástico}
+{14098}{Detonador}
+{14099}{Lanzallamas}
+{14100}{Ametralladora}
+{14101}{Fusil de Ácido}
+{14102}{Fusil Acelerador Electroactivo}
+{14103}{Pistola Pirotécnica}
+{14104}{Lanzacuchillas}
+{14105}{Pistola de Alta Velocidad}
+{14106}{Pistola Multicañón de Schreck}
+{14107}{Pistola de Largo Alcance}
+{14108}{Pistola Tranquilizante}
+{14109}{Arácnido Venenoso}
+{14110}{Autómata}
+{14111}{Arco Compuesto}
+{14112}{Arco Envenenado}
+{14113}{Arácnido Medicinal}
+{14114}{Señuelo Luminoso}
+{14115}{Señuelo Explosivo}
+{14116}{Artillero Autómata}
+{14117}{Yelmo de Percepción}
+{14118}{Coraza Mecanizada}
+{14119}{Anteojos del Clan Rueda}
+{14120}{Espada Envenenada}
+{14121}{Hacha Envenenada}
+{14122}{Casco de Minero}
+{14123}{Hacha Pirotécnica}
+{14124}{Rifle de Postas}
+{14125}{Daga Mecánica}
+{14126}{Elixir de Sugestión Hipnótica}
+{14127}{Estimulante cerebral}
+{14128}{Estimulante muscular}
+{14129}{Balas}
+
+// Items
+
+{15065}{Objeto Genérico 1a}
+{15066}{Arácnido Mecánico}
+{15067}{Trampa de Aguastranquilas (vacía)}
+{15068}{Trampa de Aguastranquilas (llena)}
+{15069}{Placas Metálicas}
+{15070}{Lámpara Eléctrica}
+{15071}{Filamento}
+{15072}{Farol}
+{15073}{Condensador}
+{15074}{Nitrato Potásico}
+{15075}{Carbón}
+{15076}{Magnesio}
+{15077}{Virutas Metálicas}
+{15078}{Montura de Arma}
+{15079}{Recámara de Revólver}
+{15080}{Trampa de Púas}
+{15081}{Llave Maestra}
+{15082}{Muelle Grande}
+{15083}{Muelle Pequeño}
+{15084}{Ganzúas}
+{15085}{Mineral Puro}
+{15086}{Mineral de Hierro}
+{15087}{Acero}
+{15088}{Empuñad. y Guardamano}
+{15089}{Termómetro}
+{15090}{Máquina de Vapor Peq.}
+{15091}{Piñón Grande}
+{15092}{Arácnido Venenoso}
+{15093}{Montura de Arma Antigua}
+{15094}{Mineral de Mithril}
+{15095}{Vaso de vino}
+{15096}{Frasco Vacío}
+{15097}{Cámara Fotográfica hallada en el lugar del accidente}
+{15098}{Estatuilla Pequeña}
+{15099}{Cofre de Oro}
+{15100}{Trampa Para Osos}
+{15101}{Cepo Metálico}
+{15102}{Disparador de Trampa}
+{15103}{Piezas de Reloj de Bolsillo}
+{15104}{Jarrón}
+{15105}{Caja de Música}
+{15106}{Candelabro}
+{15107}{Engranajes Viejos}
+{15108}{Arnés Eléctrico}
+{15109}{Condensador Grande}
+{15110}{Bobina Tesla}
+{15111}{Pólvora Negra}
+{15112}{Obstáculo de Fuego}
+{15113}{Recámara Manual}
+{15114}{Recámara Automática}
+{15115}{Piezas de Reloj}
+{15116}{Señuelo Mecánico}
+{15117}{Reloj de Bolsillo}
+{15118}{Tubo Metal Peq}
+{15119}{Correas de Cuero}
+{15120}{Componente eléctrico}
+{15121}{Espejo}
+{15122}{Mineral Enano}
+{15123}{Bob.Alambre Grueso}
+{15124}{Mango de Hacha de Madera}//REPLACE ME PLEASE!!!!
+{15125}{Hoja Metálica}
+{15126}{Pala}
+{15127}{Bola de Cristal}
+{15128}{Fragmento de Zafiro}
+{15129}{Fragmento de Esmeralda}
+{15130}{Fragmento de Diamante}
+{15131}{Fragmento de Rubí}
+{15132}{Granada Explosiva}
+{15133}{Autómata}
+{15134}{Dinamita}
+{15135}{Bromuro}
+{15136}{Cloruro Potásico}
+{15137}{Piezas Eléctricas Pequeñas}
+{15138}{Salitre}
+{15139}{Nitroglicerina}
+{15140}{Bobina Eléctrica}
+{15141}{Bote Metálico}
+{15142}{Artefacto Silenciador}
+{15143}{Caja Metálica}
+{15144}{Carbón Vegetal}
+{15145}{Abono}
+{15146}{Ácido Esteárico}
+{15147}{Jabón Líquido}
+{15148}{Pistola de Chispa Rota}
+{15149}{Brújula}
+{15150}{Granada Cegadora}
+{15151}{Granada de Humo}
+{15152}{Granada Aturdidora}
+{15153}{Obstáculo de Fuego}
+{15154}{Piezas de Revólver}
+{15155}{Acero Enano}
+{15156}{Cámara Fotográfica}
+{15157}{Componente 1}
+{15158}{Componente 2}
+{15159}{Estatuilla de Mago de Jade}
+{15160}{Cristal de Kathorn}
+{15161}{Granada de Gas Somnífero}
+{15162}{Granada Alucinógena}
+{15163}{Granada Eléctrica}
+{15164}{Granada de Fragmentación}
+{15165}{Granada Paralizante}
+{15166}{Granada de Gas Mostaza}
+{15167}{Poleas}
+{15168}{Señuelo Sónico}
+{15169}{Médico Mecánico}
+{15170}{Señuelo Luminoso}
+{15171}{Señuelo Explosivo}
+{15172}{Autómata Artillero}Automaton Gunner
+{15173}{Bomba de Relojería}
+{15174}{Explosivo Plástico}
+{15175}{Detonador}
+{15176}{Arácnido Medicinal}Medical Arachnid
+{15177}{Generador de Vapor Pequeño}
+{15178}{Ganzúas rudimentarias}
+{15179}{Vendajes}
+{15180}{Escrituras de la Mina Bessie Toone}
+{15181}{Li'tani}
+{15182}{Corazón de Piedra}
+{15183}{Moneda de Mnura}
+{15184}{Roca Volcánica}
+{15185}{Rama de Olivo}
+{15186}{Geoda}
+{15187}{Diamante Negro}
+{15188}{Manual de Química}
+{15189}{Manual de Explosivos}
+{15190}{Manual de Botánica}
+{15191}{Manual de Electricidad}
+{15192}{Manual de Terapéutica}
+{15193}{Manual de Mecánica}
+{15194}{Manual de Herrería}
+{15195}{Manual de Armero}
+{15196}{Lámina de Metal de Vendigroth}
+{15197}{Componente Químico Desconocido}
+{15198}{Cuerpo de animal muerto del Vacío}
+{15199}{Pellejo del Gigante de Aguastranquilas}
+{15200}{Esmeralda}
+{15201}{Rubí}
+{15202}{Zafiro}
+{15203}{Diamante}
+{15204}{Rubí Estrellado}
+{15205}{Zafiro Estrellado}
+{15206}{Botiquín}
+{15207}{Queroseno}
+{15208}{Trapo}
+{15209}{Cóctel Molotov}
+{15210}{Esencia de Fuego Fatuo}
+{15211}{Esencia de Fuego Fatuo Brizna Vol'ar}
+{15212}{Arácnido Medicinal}
+{15213}{Guía del educador}
+
+// Critter Names
+
+{16066}{Don Throg}
+{16067}{Mago Throg}
+{16068}{Guerrero Throg}
+
+{17067}{Noble Humana} //Female
+{17068}{Noble Humano} //Male
+{17069}{Sacerdotisa} //Female
+{17070}{Sacerdote} //Male
+{17071}{Maga} //Female
+{17072}{Mago} //Male
+{17073}{Tecnóloga} //Female
+{17074}{Tecnólogo} //Male
+{17075}{Comerciante Humana} //Female
+{17076}{Comerciante Humano} //Male
+{17077}{Guardia Humana} //Female
+{17078}{Guardia Humano} //Male
+{17079}{Ciudadana} //Female
+{17080}{Ciudadano} //Male
+{17081}{Aldeana} //Female
+{17082}{Aldeano} //Male
+{17083}{Mendiga} //Female
+{17084}{Mendigo} //Male
+{17085}{Ladrona} //Female
+{17086}{Ladrón} //Male
+{17087}{Bandida} //Female
+{17088}{Bandido} //Male
+{17089}{Noble Enana} //Female
+{17090}{Noble Enano} //Male
+{17091}{Sacerdotisa Enana} //Female
+{17092}{Sacerdote Enano} //Male
+{17093}{Maga Enana} //Female
+{17094}{Mago Enano} //Male
+{17095}{Tecnóloga Enana} //Female
+{17096}{Tecnólogo Enano} //Male
+{17097}{Comerciante Enana} //Female
+{17098}{Comerciante Enano} //Male
+{17099}{Guardia Enana} //Female
+{17100}{Guardia Enano} //Male
+{17101}{Ciudadana Enana} //Female
+{17102}{Ciudadano Enano} //Male
+{17103}{Aldeana Enana} //Female
+{17104}{Aldeano Enano} //Male
+{17105}{Mendiga Enana} //Female
+{17106}{Mendigo Enano} //Male
+{17107}{Ladrona Enana} //Female
+{17108}{Ladrón Enano} //Male
+{17109}{Bandida Enana} //Female
+{17110}{Bandido Enano} //Male
+{17111}{Noble Elfa} //Female
+{17112}{Noble Elfo} //Male
+{17113}{Sacerdotisa Elfa} //Female
+{17114}{Sacerdote Elfo} //Male
+{17115}{Maga Elfa} //Female
+{17116}{Mago Elfo} //Male
+{17117}{Tecnóloga Elfa} //Female
+{17118}{Tecnólogo Elfo} //Male
+{17119}{Comerciante Elfa} //Female
+{17120}{Comerciante Elfo} //Male
+{17121}{Guardia Elfa} //Female
+{17122}{Guardia Elfo} //Male
+{17123}{Ciudadana Elfa} //Female
+{17124}{Ciudadano Elfo} //Male
+{17125}{Aldeana Elfa} //Female
+{17126}{Aldeano Elfo} //Male
+{17127}{Mendiga Elfa} //Female
+{17128}{Mendigo Elfo} //Male
+{17129}{Ladrona Elfa} //Female
+{17130}{Ladrón Elfo} //Male
+{17131}{Bandida Elfa} //Female
+{17132}{Bandido Elfo} //Male
+{17133}{Noble Semielfa} //Female
+{17134}{Noble Semielfo} //Male
+{17135}{Sacerdotisa Semielfa} //Female
+{17136}{Sacerdote Semielfo} //Male
+{17137}{Maga Semielfa} //Female
+{17138}{Mago Semielfo} //Male
+{17139}{Tecnóloga Semielfa} //Female
+{17140}{Tecnólogo Semielfo} //Male
+{17141}{Comerciante Semielfa} //Female
+{17142}{Comerciante Semielfo} //Male
+{17143}{Guardia Semielfa} //Female
+{17144}{Guardia Semielfo} //Male
+{17145}{Ciudadana Semielfa} //Female
+{17146}{Ciudadano Semielfo} //Male
+{17147}{Aldeana Semielfa} //Female
+{17148}{Aldeano Semielfo} //Male
+{17149}{Mendiga Semielfa} //Female
+{17150}{Mendigo Semielfo} //Male
+{17151}{Ladrona Semielfa} //Female
+{17152}{Ladrón Semielfo} //Male
+{17153}{Bandida Semielfa} //Female
+{17154}{Bandido Semielfo} //Male
+{17155}{Noble Gnoma} //Female
+{17156}{Noble Gnomo} //Male
+{17157}{Sacerdotisa Gnoma} //Female
+{17158}{Sacerdote Gnomo} //Male
+{17159}{Maga Gnoma} //Female
+{17160}{Mago Gnomo} //Male
+{17161}{Tecnóloga Gnoma} //Female
+{17162}{Tecnólogo Gnomo} //Male
+{17163}{Comerciante Gnoma} //Female
+{17164}{Comerciante Gnomo} //Male
+{17165}{Guardia Gnoma} //Female
+{17166}{Guardia Gnomo} //Male
+{17167}{Ciudadana Gnoma} //Female
+{17168}{Ciudadano Gnomo} //Male
+{17169}{Aldeana Gnoma} //Female
+{17170}{Aldeano Gnomo} //Male
+{17171}{Mendiga Gnoma} //Female
+{17172}{Mendigo Gnomo} //Male
+{17173}{Ladrona Gnoma} //Female
+{17174}{Ladrón Gnomo} //Male
+{17175}{Bandida Gnoma} //Female
+{17176}{Bandido Gnomo} //Male
+{17177}{Noble Mediana} //Female
+{17178}{Noble Mediano} //Male
+{17179}{Sacerdotisa Mediana} //Female
+{17180}{Sacerdote Mediano} //Male
+{17181}{Maga Mediana} //Female
+{17182}{Mago Mediano} //Male
+{17183}{Tecnóloga Mediana} //Female
+{17184}{Tecnólogo Mediano} //Male
+{17185}{Comerciante Mediana} //Female
+{17186}{Comerciante Mediano} //Male
+{17187}{Guardia Mediana} //Female
+{17188}{Guardia Mediano} //Male
+{17189}{Ciudadana Mediana} //Female
+{17190}{Ciudadano Mediano} //Male
+{17191}{Aldeana Mediana} //Female
+{17192}{Aldeano Mediano} //Male
+{17193}{Mendiga Mediana} //Female
+{17194}{Mendigo Mediano} //Male
+{17195}{Ladrona Mediana} //Female
+{17196}{Ladrón Mediano} //Male
+{17197}{Bandida Mediana} //Female
+{17198}{Bandido Mediano} //Male
+{17199}{Noble Semiorca} //Female
+{17200}{Noble Semiorco} //Male
+{17201}{Sacerdotisa Semiorca} //Female
+{17202}{Sacerdote Semiorco} //Male
+{17203}{Maga Semiorca} //Female
+{17204}{Mago Semiorco} //Male
+{17205}{Tecnóloga Semiorca} //Female
+{17206}{Tecnólogo Semiorco} //Male
+{17207}{Comerciante Semiorca} //Female
+{17208}{Comerciante Semiorco} //Male
+{17209}{Guardia Semiorca} //Female
+{17210}{Guardia Semiorco} //Male
+{17211}{Ciudadana Semiorca} //Female
+{17212}{Ciudadano Semiorco} //Male
+{17213}{Aldeana Semiorca} //Female
+{17214}{Aldeano Semiorco} //Male
+{17215}{Mendiga Semiorca} //Female
+{17216}{Mendigo Semiorco} //Male
+{17217}{Ladrona Semiorca} //Female
+{17218}{Ladrón Semiorco} //Male
+{17219}{Bandida Semiorca} //Female
+{17220}{Bandido Semiorco} //Male
+{17221}{Noble Medio-ogra} //Female
+{17222}{Noble Medio-ogro} //Male
+{17223}{Sacerdotisa Medio-ogra} //Female
+{17224}{Sacerdote Medio-ogro} //Male
+{17225}{Maga Medio-ogra} //Female
+{17226}{Mago Medio-ogro} //Male
+{17227}{Tecnóloga Medio-ogra} //Female
+{17228}{Tecnólogo Medio-ogro} //Male
+{17229}{Comerciante Medio-ogra} //Female
+{17230}{Comerciante Medio-ogro} //Male
+{17231}{Guardia Medio-ogra} //Female
+{17232}{Guardia Medio-ogro} //Male
+{17233}{Ciudadana Medio-ogra} //Female
+{17234}{Ciudadano Medio-ogro} //Male
+{17235}{Aldeana Medio-ogra} //Female
+{17236}{Aldeano Medio-ogro} //Male
+{17237}{Mendiga Medio-ogra} //Female
+{17238}{Mendigo Medio-ogro} //Male
+{17239}{Ladrona Medio-ogra} //Female
+{17240}{Ladrón Medio-ogro} //Male
+{17241}{Bandida Medio-ogra} //Female
+{17242}{Bandido Medio-ogro} //Male
+{17243}{Noble Elfa Oscura} //Female
+{17244}{Noble Elfo Oscuro} //Male
+{17245}{Elfa Oscura Sacerdotisa} //Female
+{17246}{Elfo Oscuro Sacerdote} //Male
+{17247}{Maga Elfa Oscura} //Female
+{17248}{Mago Elfo Oscuro} //Male
+{17249}{Tecnóloga Elfa Oscura} //Female
+{17250}{Tecnólogo Elfo Oscuro} //Male
+{17251}{Comerciante Elfa Oscura} //Female
+{17252}{Comerciante Elfo Oscuro} //Male
+{17253}{Guardia Elfa Oscura} //Female
+{17254}{Guardia Elfo Oscuro} //Male
+{17255}{Ciudadana Elfa Oscura} //Female
+{17256}{Ciudadano Elfo Oscuro} //Male
+{17257}{Aldeana Elfa Oscura} //Female
+{17258}{Aldeano Elfo Oscuro} //Male
+{17259}{Mendiga Elfa Oscura} //Female
+{17260}{Mendigo Elfo Oscuro} //Male
+{17261}{Ladrona Elfa Oscura} //Female
+{17262}{Ladrón Elfo Oscuro} //Male
+{17263}{Bandida Elfa Oscura} //Female
+{17264}{Bandido Elfo Oscuro} //Male
+{17265}{Noble Ogra} //Female
+{17266}{Noble Ogro} //Male
+{17267}{Sacerdotisa Ogra} //Female
+{17268}{Sacerdote Ogro} //Male
+{17269}{Maga Ogra} //Female
+{17270}{Mago Ogro} //Male
+{17271}{Tecnóloga Ogra} //Female
+{17272}{Tecnólogo Ogro} //Male
+{17273}{Comerciante Ogra} //Female
+{17274}{Comerciante Ogro} //Male
+{17275}{Guardia Ogra} //Female
+{17276}{Guardia Ogro} //Male
+{17277}{Ciudadana Ogra} //Female
+{17278}{Ciudadano Ogro} //Male
+{17279}{Aldeana Ogra} //Female
+{17280}{Aldeano Ogro} //Male
+{17281}{Mendiga Ogra} //Female
+{17282}{Mendigo Ogro} //Male
+{17283}{Ladrona Ogra} //Female
+{17284}{Ladrón Ogro} //Male
+{17285}{Bandido Ogro} 
+{17286}{Ogro Destructor} 
+{17287}{Noble Orca} //Female
+{17288}{Noble Orco} //Male
+{17289}{Sacerdotisa Orca} //Female
+{17290}{Sacerdote Orco} //Male
+{17291}{Maga Orca} //Female
+{17292}{Mago Orco} //Male
+{17293}{Tecnóloga Orca} //Female
+{17294}{Tecnólogo Orco} //Male
+{17295}{Comerciante Orca} //Female
+{17296}{Comerciante Orco} //Male
+{17297}{Guardia Orca} //Female
+{17298}{Guardia Orco} //Male
+{17299}{Ciudadana Orca} //Female
+{17300}{Ciudadano Orco} //Male
+{17301}{Aldeana Orca} //Female
+{17302}{Aldeano Orco} //Male
+{17303}{Mendiga Orca} //Female
+{17304}{Mendigo Orco} //Male
+{17305}{Ladrona Orca} //Female
+{17306}{Ladrón Orco} //Male
+{17307}{Jefe Orco}
+{17308}{Bandido Orco}
+{17309}{Mercader Elfo}
+{17310}{Cazarrecompensas} //Human  
+{17311}{Cazarrecompensas} //Half Elf
+{17312}{Cazarrecompensas} //Dwarf
+{17313}{Hombre de aspecto inquietante} //Human Malochean Hand Leader
+{17314}{Individuo sombrío } //Half Elf Malochean Hand Leader
+{17315}{Rufián} //Malochean Hand Grunt
+{17316}{Figura embozada} //Malochean Hand Henchman
+
+// Traps
+
+{26000}{Trampa Mágica}
+{26001}{Trampa Mecánica}
+{26002}{Trampa de Flechas}
+{26003}{Trampa de Balas}
+{26004}{Trampa de Fuego}
+{26005}{Trampa Eléctrica}
+{26006}{Trampa de Veneno}
+{26007}{Disparador de la Trampa de Flechas}
+
+// Basic Unique NPC's
+
+{27309}{PNJ común única} //Female
+{27310}{PNJ común único} //Male
+{27311}{Vendedor de periódicos}
+{27312}{Araya Eléctrico}
+{27313}{Araya Infernal}
+{27314}{Araya Colosal}
+{27315}{Araya Pequeño}
+{27316}{Araya Esclavista}
+{27317}{Araya Esclavo}
+{27318}{Araya de la Brecha}
+{27319}{Alma Esclava}
+{27320}{Paladín Esclavo}
+{27321}{Wyvern Menor}
+{27322}{Wyvern Colosal}
+{27323}{Dragarón}
+{27324}{Dragarófago}
+{27325}{Frigidón}
+{27326}{Burnowar}
+{27327}{Voltax}
+{27328}{Gowrath Menor}
+{27329}{Gowrath Colosal}
+{27330}{Feraloch}
+{27331}{Wargunn}
+{27332}{Bestia del Escalofrío}
+{27333}{Bestia de la Fiebre}
+{27334}{Bestia del Infierno}
+{27335}{Sabueso Siniestro}
+{27336}{Explorador Kite}
+{27337}{Guerrero Kite}
+{27338}{Arquero Kite}
+{27339}{Chamán Kite}
+{27340}{Berserker Kite}
+{27341}{Krag Inferior}
+{27342}{Krag Guerrero}
+{27343}{Caudillo Krag}
+{27344}{Chamán Krag}
+{27345}{Berserker Krag}
+{27346}{Liche Menor}
+{27347}{Chillamiserias}
+{27348}{Alma Pestilente}
+{27349}{Rondador de las tumbas}
+{27350}{Espíritu Inmundo}
+{27351}{Hombre sin sombra}
+{27352}{Liche Mayor}
+{27353}{Heraldo del Mal}
+{27354}{Profanador Bendito}
+{27355}{Profanador Tenebroso}
+{27356}{Señor de los Condenados}
+{27357}{Profanador}
+{27358}{Dómina de Piedra}
+{27359}{Reina Serpiente}
+{27360}{Lluvia de Masacre}
+{27361}{Epidemia}
+{27362}{Asesino Fulgurante}
+{27363}{Espíritu Serpiente}
+{27364}{Emperatriz Víbora Negra}
+{27365}{Wyvern del Olvido}
+{27366}{Aparición Misteriosa}
+{27367}{Kerghan}
+{27368}{Kerghan}
+{27369}{Kerghan}
+{27370}{Reptador del Pantano}
+{27371}{Familiar Inferior}
+{27372}{Familiar}
+{27373}{Familiar Degollador}
+{27374}{Familiar  Garra-Sangrienta}
+{27375}{Gigante de Aguastranquilas}
+{27376}{Kuljin}
+{27377}{Demonio del Pantano}
+{27378}{Ghoul Salvaje}
+{27379}{Alma Sangrienta}
+{27380}{Ghoul Estigio}
+{27381}{Reptador}
+{27382}{Montículo Carnoso}
+{27383}{Reptador de Alcantarilla}
+{27384}{Soldado de Tormenta}
+{27385}{Berserker}
+{27386}{Campeón de las Tinieblas}
+{27387}{Espíritu de Sangre}
+{27388}{Guerrero de las Sombras}
+{27389}{Paladín Maldito}
+{27390}{Aporreador}
+{27391}{Señuelo Mecánico}
+{27392}{Mediano desnudo}
+{27393}{Oren}
+{27394}{Médico Mecánico}
+{27395}{Señuelo Luminoso}
+{27396}{Señuelo Explosivo}
+
+// Monsters
+
+{28310}{Elemental de Aire}
+{28311}{Elemental de Tierra}
+{28312}{Elemental de Fuego}
+{28313}{Elemental de Agua}
+{28314}{Insectos}
+{28315}{Esclavo del Profanador Bendito}
+{28316}{Esclavo del Profanador Tenebroso}
+{28317}{Sombra}
+{28318}{Demonio}
+{28319}{Lobo}
+{28320}{Araña}
+{28321}{Esqueleto Inferior}
+{28322}{Zombi}
+{28323}{Arácnido Mecanizado}
+{28324}{Conejito}
+{28325}{Caballero de la Muerte}
+{28326}{Hombre-Lagarto}
+{28327}{Hombre-Rata}
+{28328}{Hombre-Serpiente}
+{28329}{Simio del Bosque}
+{28330}{Oso Pardo}
+{28331}{Gallina}
+{28332}{Puma}
+{28333}{Oveja}
+{28334}{Tigre}
+{28335}{Cerdo}
+{28336}{Vaca}
+{28337}{Arácnido Mecanizado (veneno)}
+{28338}{L'anamelach}
+{28339}{Lobo Enfermo}
+{28340}{Lobo de los bosques}
+{28341}{Colmillo Escalofriante}
+{28342}{Sabueso de Veneno}
+{28343}{Lobo Patriarca}
+{28344}{Colmillo Brutal}
+{28345}{Araña Pequeña}
+{28346}{Araña Colosal}
+{28347}{Araña de Fuego}
+{28348}{Palpitador}
+{28349}{Arácnido de Fusión}
+{28350}{Araña Horrorosa}
+{28351}{Sombra Deslizante}
+{28352}{Viuda Negra}
+{28353}{Rata de Alcantarilla}
+{28354}{Parásito Prodigioso}
+{28355}{Roedor Pútrido}
+{28356}{Rata de Roca}
+{28357}{Rata de Granito}
+{28358}{Saltador Ígneo}
+{28359}{Autómata}
+{28360}{Conejo Vorpal}
+{28361}{Ghoul}
+{28362}{Guardia Destripador}
+{28363}{Caminante Pútrido}
+{28364}{Momia}
+{28365}{Semi-Liche}
+{28366}{Momia Real}
+{28367}{Caminante Inmundo}
+{28368}{Mujer-Lagarto}
+{28369}{Guardia Lagarto}
+{28370}{Mago Reptiliano}
+{28371}{Matador Escamoso}
+{28372}{Deslizador de Alcantarilla}
+{28373}{Guardia Deslizante}
+{28374}{Serpiente Amenazante}
+{28375}{Serpiente Elemental}
+{28376}{Espectro}
+{28377}{Sombra Llameante}
+{28378}{Demonio Místico}
+{28379}{Demonio Viscoso}
+{28380}{Horror Dorado}
+{28381}{Hombre-Mercurio}
+{28382}{Tempestad Furiosa}
+{28383}{Tempestad Maléfica}
+{28384}{Ghoul Venenoso}
+{28385}{Golem de Mineral}
+{28386}{Resplandor Demoníaco}
+{28387}{Masa Palpitante}
+{28388}{Mono}
+{28389}{Mono Leproso}
+{28390}{Mono Pululante}
+{28391}{Mono de Piedra}
+{28392}{Chamán Simiesco}
+{28393}{Gran Gorila}
+{28394}{Simio del Pantano}
+{28395}{Quebrantahuesos}
+{28396}{Yeti}
+{28397}{Oso Dorado}
+{28398}{Oso Polar}
+{28399}{Oso Negro}
+{28400}{Osezno de Oso Dorado}
+{28401}{Osezno de Oso Pardo}
+{28402}{Osezno de Oso Polar}
+{28403}{Osezno de Oso Negro}
+{28404}{Oso Venerable}
+{28405}{Soldado de tormenta}
+{28406}{Berserker}
+{28407}{Campeón de las Tinieblas}
+{28408}{Espíritu de Sangre}
+{28409}{Guerrero de las Sombras}
+{28410}{Paladín Maldito}
+{28411}{Aporreador}
+{28412}{Señor de los Esclavos}
+{28413}{Sirena Reina}
+{28414}{Sirena Araña}
+{28415}{Arácnido Madre}
+{28416}{Cría de Arácnido}
+{28417}{Arácnido}
+{28418}{Insectriz}
+{28419}{Insectriz Cazadora}
+{28420}{Doncella Pestilente}
+{28421}{Licántropo}
+{28422}{Aullador}
+{28423}{Sombra Cazadora}
+{28424}{Lycanix}
+{28425}{Híbrido}
+{28426}{Rey Gris}
+{28427}{Jabalí Pequeño}
+{28428}{Jabalí Grande}
+{28429}{Jabalí Furioso}
+{28430}{Jabalí Rabioso}
+{28431}{Demonio Inferior}
+{28432}{Demonio Superior}
+{28433}{Garra Terrorífica}
+{28434}{Rompenemigos}
+{28435}{Sombra Horrenda}
+{28436}{Lagarto Pequeño del Vacío}
+{28437}{Lagarto Grande del Vacío}
+{28438}{Lagarto Terrible}
+{28439}{Machacador Mortífero}
+{28440}{Esqueleto Superior}
+{28441}{Arquero Andrajoso}
+{28442}{Carnicero de Hueso}
+{28443}{Orco Bestial}
+{28444}{Orco Berserker}
+{28445}{Chamán Orco}
+{28446}{Jefe Orco}
+{28447}{Caballero Oscuro}
+{28448}{Berserker Oscuro}
+{28449}{Sacerdote Guerrero Oscuro}
+{28450}{Señor de la Guerra Oscuro}
+{28451}{Luces-amorosas}
+{28452}{Fuego Fatuo}
+{28453}{Fuego Fatuo Brizna Vol'ar}
+{28454}{Fuego Fatuo Linterna de Muerte}
+{28455}{Atormentador}
+{28456}{León de Montaña}
+{28457}{Masa Pútrida}
+{28458}{Tigre de Bengala}
+{28459}{Triturador Invisible}
+{28460}{Arácnido Mecanizado}
+{28461}{Arácnido Mecanizado (venenoso)}
+{28462}{Autómata}
+{28463}{¿Conejo Azul?}
+{28464}{Demonio Superior}
+{28465}{Espíritu del Pantano}
+{28466}{Duendecillo de Roca}
+{28467}{Arácnido Médico}
+{28468}{Soldado Descompuesto}
+{28469}{Luchador Andrajoso}
+{28470}{Esqueleto Guerrero}
+{28471}{Campeón No-Muerto}
+
+//Unknown Names start at 29000
+{29688}{Daga Sin Identificar}
+{29689}{Espada Sin Identificar}
+{29690}{Mazo Sin Identificar}
+{29691}{Martillo Sin Identificar}
+{29692}{Bastón Sin Identificar}
+{29693}{Arco Sin Identificar}
+{29694}{Boomerang Sin Identificar}
+{29695}{Arma Sin Identificar}
+{29696}{Armadura Sin Identificar}
+{29697}{Traje Sin Identificar}
+{29698}{Vestido Sin Identificar}
+{29699}{Trapos Sin Identificar}
+{29701}{Ropa Sin Identificar}
+{29702}{Yelmo Sin Identificar}
+{29703}{Sombrero Sin Identificar}
+{29704}{Guanteletes Sin Identificar}
+{29705}{Guantes Sin Identificar}
+{29706}{Anillo Sin Identificar}
+{29707}{Amuleto Sin Identificar}
+{29708}{Medallón Sin Identificar}
+{29709}{Collar Sin Identificar}
+{29700}{Zapatos Sin Identificar}
+{29711}{Botas Sin Identificar}
+{29712}{Escudo Sin Identificar}
+{29713}{Rodela Sin Identificar}
+{29714}{Objeto Sin Identificar}
+{29715}{Traje Sin Identificar}
+{29716}{Armadura pequeña Sin Identificar}
+{29717}{Traje pequeño Sin Identificar}
+{29718}{Ropa pequeña Sin Identificar}
+{29719}{Armadura grande Sin Identificar}
+{29720}{Traje grande Sin Identificar}
+{29721}{Ropa grande Sin Identificar}
+{29722}{Traje grande Sin Identificar}
+{29723}{Hacha Sin Identificar}
+
+

@@ -1,0 +1,371 @@
+{1}{G:}{G:}{}{1}{}{}
+{2}{Saludos, señor.  ¿Puedo preguntaros quién sois?}{}{5}{me 0, re 41}{39}{}
+{3}{Hola, Perriman.  ¿Podrías concederme un momento?}{}{5}{me 1, re 41}{45}{}
+{5}{¡Señor!  ¡Nos acabamos de conocer!  ¿Dónde están vuestros modales?}{}{5}{me 0, re -40}{13}{}
+{6}{¡Señor Smythe!  ¿He hecho algo que os haya ofendido?}{}{5}{me 1, re -40}{13}{}
+{8}{¡Hola!  ¿Yo preguntar quién ser tú?}{}{-4}{me 0}{39}{}
+{9}{¡Hola Perry!  ¿Yo hacer preguntas?}{}{-4}{me 1}{45}{}
+{10}{E:}{}{1}{}{0}{}
+{13}{Lo siento, pero me estáis empezando a irritar, señor.  Quizás sería mejor si cada uno se fuese por su lado...}{Lo siento, pero me estáis empezando a irritar, señora.  Quizás sería mejor si cada uno se fuese por su lado...}{}{2}{}{}
+{14}{¿Cómo decís?  Quizás deberíais reconsiderar vuestras palabras, señor...}{}{5}{ch 15}{32}{}
+{15}{¡Señor!  Estoy seguro de que podemos encontrar la forma de superar esto...}{}{5}{me 0}{27}{re +15}
+{16}{¡Perriman!  Anteriormente siempre nos habíamos llevado a las mil maravillas...}{}{5}{me 1}{27}{re +15}
+{17}{Te estás jugando la vida, mago...}{}{5}{}{20}{re -5}
+{18}{E:}{}{5}{}{0}{}
+{20}{Lo siento... ¿Os he oído bien, señor?  Ningún hombre sería tan tonto como para amenazar a un mago de Tulla, ¿verdad?}{Lo siento... ¿Os he oído bien, señora?  Ninguna mujer sería tan tonta como para amenazar a un mago de Tulla, ¿verdad?}{}{3}{}{}
+{21}{Quizás me haya pasado de la raya.  Aceptad mis disculpas...}{}{5}{}{27}{re +15}
+{22}{Mago de Tulla o no, seréis enterrado aquí en Tarant...}{}{5}{}{}{co, fl 25}
+{23}{E:}{}{5}{}{0}{}
+{25}{Me temo que no vais a disfrutar con esta lección, señor...}{Me temo que no vais a disfrutar con esta lección, señora...}{}{4}{}{}
+{27}{[El joven mago se ruboriza, claramente avergonzado.]  Parece que, de nuevo, me he dejado llevar por mi temperamento.  Mantengamos una conversación como hombres civilizados, por favor.}{[El joven mago se ruboriza, claramente avergonzado.]  Parece que, de nuevo, me he dejado llevar por mi temperamento.  Por favor, señora, mantengamos una conversación como personas civilizadas.}{}{5}{}{}
+{28}{Estoy totalmente de acuerdo, señor.  ¿Puedo preguntaros quién sois?}{}{5}{me 0}{39}{re +5}
+{29}{Sí, hagámoslo.  ¿Tenéis un momento, Perriman...?}{}{5}{me 1}{45}{}
+{30}{E:}{}{5}{}{0}{}
+{32}{[El joven mago parece hacer una reevaluación de tu carácter.]  Sí, quizás estéis en lo cierto, señor.  Estaba de mal humor, y obviamente me equivoqué acerca de vuestro carácter.  Por favor, perdonad mi impulsividad...}{[El joven mago parece hacer una nueva evaluación de tu carácter.]  Sí, quizás estéis en lo cierto, señora.  Estaba de mal humor y obviamente me equivoqué acerca de vuestro carácter.  Por favor, perdonad mi impulsividad...}{}{6}{}{}
+{33}{Olvidado.  ¿Puedo preguntaros vuestro nombre?}{}{5}{me 0}{39}{}
+{34}{Olvidado.  ¿Puedo haceros unas preguntas?}{}{5}{me 1}{45}{}
+{35}{E:}{}{5}{}{0}{}
+{36}{¡Ah, sí!  ¡Hola, buen señor mío!  ¡Qué agradable veros de nuevo!  ¡Y aquí en Caladon!  En verdad, la vida da muchas vueltas, ¿no es cierto?}{¡Ah, sí!  ¡Hola, señora mía!  ¡Qué agradable veros de nuevo!  ¡Y aquí en Caladon!  En verdad, la vida da muchas vueltas, ¿no es cierto?}{}{7}{}{}
+{37}{¿Tenéis un momento, Perriman?}{}{5}{}{45}{}
+{38}{E:}{}{5}{}{0}{}
+{39}{¡Por supuesto!  Soy Perriman Smythe... graduado recientemente en la Escuela de Ilusión, y representante de Tulla, Ciudad de Magos.  Todo un placer conoceros, señor...}{¡Por supuesto!  Soy Perriman Smythe... graduado recientemente en la Escuela de Ilusión, y representante de Tulla, Ciudad de Magos.  Todo un placer conoceros, señora...}{}{8}{}{}
+{40}{Igualmente, señor.  ¿Tenéis un momento?}{}{5}{}{45}{}
+{41}{¡Hola!  ¡Yo @PCNAME@!}{}{-4}{}{42}{}
+{42}{Eh, sí... hola.  No eres el más listo de tu clase, ¿verdad?  ¡Pero no seré yo quien menosprecie a un chico sólo porque los dioses decidieran escatimarle algo de materia gris!  ¡Sé bienvenido, mi simple amigo!  ¿En qué puedo ayudarte?}{Eh, sí... hola.  No eres la más lista de tu clase, ¿verdad?  ¡Pero no seré yo quien menosprecie a alguien solo porque los dioses decidieran escatimarle algo de materia gris!  ¡Sé bienvenida, mi simple amiga!  ¿En qué puedo ayudarte?}{}{9}{}{}
+{43}{¿Yo hacer preguntas, Perry?}{}{-4}{}{45}{}
+{44}{E:}{}{-4}{}{0}{}
+{45}{Desde luego...}{Desde luego...}{}{10}{}{}
+{46}{¿Qué os trae por Tarant, Perriman?}{}{5}{lf1 0}{60}{lf1 1}
+{47}{Habladme de Tulla... ¿Cómo es?}{}{5}{lf1 1}{67}{lf2 1}
+{48}{¿Por qué os fuisteis de Tulla, para empezar?}{}{5}{lf1 1}{89}{lf3 1}
+{49}{¿Quizás podríamos viajar juntos?}{}{5}{lf4 0, lf2 1, lf3 1}{112}{}
+{50}{¿Quizás podríamos viajar juntos?}{}{5}{lf4 1, lf2 1, lf3 1}{153}{}
+{51}{¿Me podríais entrenar para ser Hábil en Curar, Perriman?}{}{5}{tr 10 -1}{58}{et 10 160}
+{52}{¿Por qué tú en Tarant, Perry?}{}{-4}{lf1 0}{60}{lf1 1}
+{53}{Uh... ¡Contar de Tuya!}{}{-4}{lf1 1}{67}{lf2 1}
+{54}{¿Por qué tú dejar Tuya, Perry?}{}{-4}{lf1 1}{89}{lf3 1}
+{55}{¿Tú querer venir con yo, Perry?}{}{-4}{lf4 0, lf2 1, lf3 1}{112}{}
+{56}{¿Tú querer venir con yo, Perry?}{}{-4}{lf4 1, lf2 1, lf3 1}{153}{}
+{57}{E:}{}{1}{}{0}{}
+{58}{¿Deseabais algo más?}{¿Deseabais algo más?}{}{}{}{}
+{59}{K:}{}{1}{}{45}{}
+{60}{Oh, en realidad por nada en particular.  Sólo estoy viajando, y eso.  La verdad es que no había visto nada más allá de los muros de Tulla hasta hace unas pocas semanas.  [El joven mago sonríe, un poco avergonzado.]  Se podría decir que he vivido una vida bastante resguardada...}{Oh, en realidad por nada en particular.  Sólo estoy viajando, y eso.  La verdad es que no había visto nada más allá de los muros de Tulla hasta hace unas pocas semanas.  [El joven mago sonríe, un poco avergonzado.]  Se podría decir que he vivido una vida bastante resguardada...}{}{11}{}{}
+{61}{Interesante.  Habladme de Tulla, ¿cómo es?}{}{5}{}{67}{lf2 1}
+{62}{¿Por qué os fuisteis Tulla, para empezar?}{}{5}{}{89}{lf3 1}
+{63}{Uh... ¡Hablar de Tuya!}{}{-4}{}{67}{lf2 1}
+{64}{¿Por qué tú dejar Tuya, Perry?}{}{-4}{}{89}{lf3 1}
+{65}{E:}{}{1}{}{0}{}
+{67}{¿Tulla?  ¡Oh, es absolutamente impresionante!  Está situada en lo más profundo del Oasis de la Niebla, oculta durante siglos del mundo exterior.  La torre negra sin ventanas de Simeon Tor, rodeada por las mansiones de piedra de los magos maestros, donde se practican los más antiguos y poderosos encantamientos...}{¿Tulla?  ¡Oh, es absolutamente impresionante!  Está situada en lo más profundo del Oasis de la Niebla, oculta durante siglos del mundo exterior.  La torre negra sin ventanas de Simeon Tor, rodeada por las mansiones de piedra de los magos maestros, donde se practican los más antiguos y poderosos encantamientos...}{}{12}{}{}
+{68}{¿Qué más...?}{}{5}{}{71}{}
+{69}{¿Cuálo más?}{}{-4}{}{71}{}
+{71}{En mitad del Gran Patio está el estanque de Pelojian, donde se dice que el espíritu del gran Conjurador aún regresa a cuidar de los aprendices.  Y al finalizar la tarde, cuando el sol se pone sobre los Yermos de Vendigroth, puedes escuchar la armonía encantada de los trovadores de almas, trenzando melodías con sus compañeros del más allá...}{En mitad del Gran Patio está el estanque de Pelojian, donde se dice que el espíritu del gran Conjurador aún regresa a cuidar de los aprendices.  Y al finalizar la tarde, cuando el sol se pone sobre los Yermos de Vendigroth, puedes escuchar la armonía encantada de los trovadores de almas, trenzando melodías con sus compañeros del más allá...}{}{13}{}{}
+{72}{¿Dónde está Tulla, Perriman?}{}{5}{}{82}{}
+{73}{Gracias, Perriman.  ¿Por qué os fuisteis de allí?}{}{5}{}{89}{lf3 1}
+{74}{¿Habéis mencionado la torre de Simeon Tor?  ¿Quién es ése?}{}{5}{}{105}{}
+{75}{Unas preguntas más generales...}{}{5}{}{45}{}
+{76}{¿Dónde estar Tuya, Perry?}{}{-4}{}{82}{}
+{77}{¡Gracias, Perry!  ¿Por qué tú dejar Tuya?}{}{-4}{}{89}{lf3 1}
+{78}{Uh... ¿Quién ser Simio Toro?}{}{-4}{}{105}{}
+{79}{¡Yo tener otras preguntas!}{}{-4}{}{45}{}
+{80}{E:}{}{1}{}{0}{}
+{82}{¿Tulla?  Lo siento, amigo mío, he jurado no revelar nunca ese secreto...}{¿Tulla?  Lo siento, amiga mía, he jurado no revelar nunca ese secreto...}{}{14}{}{}
+{83}{Entiendo.  ¿Por qué os fuisteis de allí?}{}{5}{}{89}{lf3 1}
+{84}{Unas preguntas más generales...}{}{5}{}{45}{}
+{85}{Yo entender.  ¿Por qué tú dejar Tuya?}{}{-4}{}{89}{lf3 1}
+{86}{¡Yo tener otras preguntas!}{}{-4}{}{45}{}
+{87}{E:}{}{1}{}{0}{}
+{89}{Oh... Me enviaron a Tarant en... ¿cómo lo expresaría...? una 'misión', supongo que lo podríamos llamar así.  El Maestro Simeon consideró que yo era el más cualificado para el trabajo, así que a Tarant me fui.  Y acabo de pasar dos semanas con el Sr. Willoughsby, recuperándome de mi 'misión'. Toda una aventura, a decir verdad.}{Oh... Me enviaron a Tarant en... ¿cómo lo expresaría...? una 'misión', supongo que lo podríamos llamar así.  El Maestro Simeon consideró que yo era el más cualificado para el trabajo, así que a Tarant me fui.  Y acabo de pasar dos semanas con el Sr. Willoughsby, recuperándome de mi 'misión'. Toda una aventura, a decir verdad.}{}{15}{}{}
+{90}{¿Qué ocurrió?}{}{5}{}{98}{}
+{91}{Me lo puedo imaginar.  ¿Quién es este 'Maestro Simeon'?}{}{5}{}{105}{}
+{92}{Unas preguntas más generales...}{}{5}{}{45}{}
+{93}{¿Qué ocurrir?}{}{-4}{}{98}{}
+{94}{Uh... ¿Quién ser Maestro Simio?}{}{-4}{}{105}{}
+{95}{¡Yo tener otras preguntas!}{}{-4}{}{45}{}
+{96}{E:}{}{1}{}{0}{}
+{98}{Bien, aquí esta el periódico que describe lo que ocurrió como resultado del asunto en cuestión.  [Te lo da.]  Yo preferiría no entrar en el tema.  ¡Pero!  Ha contactado conmigo un caballero que parecía muy interesado en escribir un librito acerca de lo que ocurrió.  Sir Chadwick Moore, o algo parecido.  Un tipo bastante fastidioso, pero parecía bastante insistente...}{Bien, aquí esta el periódico que describe lo que ocurrió como resultado del asunto en cuestión.  [Te lo da.]  Yo preferiría no entrar en el tema.  ¡Pero!  Ha contactado conmigo un caballero que parecía muy interesado en escribir un librito acerca de lo que ocurrió.  Sir Chadwick Moore, o algo parecido.  Un tipo bastante fastidioso, pero parecía bastante insistente...}{}{16}{}{in -5227}
+{99}{Lo buscaré.  Mencionasteis un tal 'Maestro Simeon'.  ¿Quién es ese?}{}{5}{}{105}{}
+{100}{Unas preguntas más generales...}{}{5}{}{45}{}
+{101}{Uh... ¿Quién ser Maestro Simio?}{}{-4}{}{105}{}
+{102}{¡Yo tener otras preguntas!}{}{-4}{}{45}{}
+{103}{E:}{}{1}{}{0}{}
+{105}{¿El Maestro Simeon Tor?  ¡Es el mago más grande de todo Arcanum!  Como líder de la Asamblea de Tulla, es su responsabilidad supervisar todo lo que ocurre dentro de los muros de Tulla, y mucho de lo que ocurre fuera.  Es un hombre duro, pero justo, y extremadamente poderoso.  Es maestro en la Escuela de Invocación, e instruido en muchas otras también...}{¿El Maestro Simeon Tor?  ¡Es el mago más grande de todo Arcanum!  Como líder de la Asamblea de Tulla, es su responsabilidad supervisar todo lo que ocurre dentro de los muros de Tulla, y mucho de lo que ocurre fuera.  Es un hombre duro, pero justo, y extremadamente poderoso.  Es maestro en la Escuela de Invocación, e instruido en muchas otras también...}{}{17}{}{}
+{106}{Interesante.  Habladme de Tulla... ¿Cómo es?}{}{5}{}{67}{lf2 1}
+{107}{Unas preguntas más generales...}{}{5}{}{45}{}
+{108}{Uh... ¿Cómo ser Tuya, Perry?}{}{-4}{}{67}{lf2 1}
+{109}{¡Yo tener otras preguntas!}{}{-4}{}{45}{}
+{110}{E:}{}{1}{}{0}{}
+{112}{Hmmm.  Una proposición interesante.  Parecéis un viajero experimentado, amigo mío... pero, ¿qué estáis haciendo VOS por ahí fuera?  ¿Qué os ha traído hasta Tarant?}{Hmmm.  Una proposición interesante.  Parecéis una viajera experimentada, amiga mía... pero, ¿qué estáis haciendo VOS por ahí fuera?  ¿Qué os ha traído hasta Tarant?}{}{18}{}{}
+{113}{Es una larga historia, Perriman... [Se lo cuentas todo.]}{}{5}{}{119}{}
+{114}{Sólo estoy viajando, como vos, compañero...}{}{5}{}{143}{}
+{115}{Ser LARGA historia, Perry... [Se lo cuentas todo.]}{}{-4}{}{119}{}
+{116}{Uh... Sólo dar vueltas y eso...}{}{-4}{}{143}{}
+{117}{E:}{}{1}{}{0}{}
+{119}{Ya veo.  [Se queda en silencio un rato, reflexionando sobre lo que le has dicho.]  ¿Entonces, me estáis diciendo que toda vuestra aventura se desencadenó a partir de un desafortunado incidente que sufristeis mientras viajabais en el dirigible IFS Céfiro...?}{Ya veo.  [Se queda en silencio un rato, reflexionando sobre lo que le has dicho.]  ¿Entonces, me estáis diciendo que toda vuestra aventura se desencadenó a partir de un desafortunado incidente que sufristeis mientras viajabais en el dirigible IFS Céfiro...?}{}{19}{}{}
+{120}{Sí.}{}{5}{}{126}{}
+{121}{No... Estaba hablando metafóricamente, por supuesto...}{}{5}{}{143}{lf4 1}
+{122}{¡Sí!}{}{-4}{}{126}{}
+{123}{No... ¡Yo sólo bromear...!}{}{-4}{}{143}{lf4 1}
+{124}{E:}{}{1}{}{0}{}
+{126}{¡Bien, debo decir que no he escuchado una historia tan interesante en toda mí vida!  Y yo que pensaba que había pasado por una experiencia angustiosa...}{¡Bien, debo decir que no he escuchado una historia tan interesante en toda mí vida!  Y yo que pensaba que había pasado por una experiencia angustiosa...}{}{20}{}{}
+{127}{¿Os uniréis a mí, entonces?}{}{5}{pa -6577}{133}{jo 0 139}
+{128}{¿Os uniréis a mí, Perriman?}{}{5}{pa 6577}{318}{}
+{129}{¿Tú querer unir a yo, Perry?}{}{-4}{pa -6577}{133}{jo 0 139}
+{130}{¿Tú querer unir a yo, Perry?}{}{-4}{pa 6577}{318}{}
+{131}{K:}{}{1}{}{45}{}
+{132}{E:}{}{1}{}{0}{}
+{133}{¿Alguna cosa más?}{¿Alguna cosa más?}{}{21}{}{}
+{134}{Una preguntas más generales...}{}{5}{}{45}{}
+{135}{¡Yo tener otras preguntas!}{}{-4}{}{45}{}
+{136}{E:}{}{1}{}{0}{}
+{139}{¡Sí, por supuesto!  Me sentiría honrado de viajar con vos y ver lo que nos depara el destino.  Pienso que al Maestro Simeon le gustaría tener un representante de Tulla entre aquellos destinados a salvar el mundo... [Sonríe ampliamente.]}{¡Sí, por supuesto!  Me sentiría honrado de viajar con vos y ver lo que nos depara el destino.  Pienso que al Maestro Simeon le gustaría tener un representante de Tulla entre aquellos destinados a salvar el mundo... [Sonríe ampliamente.]}{}{22}{}{}
+{140}{Pongámonos en marcha, entonces...}{}{5}{}{0}{}
+{141}{¡Vamos!}{}{-4}{}{0}{}
+{143}{Ahhh, ya veo.  [Perriman no parece estar muy convencido contigo.]  Bien, sea como sea...}{Ahhh, ya veo.  [Perriman no parece estar muy convencido contigo.]  Bien, sea como sea...}{}{23}{}{}
+{144}{¿Os uniréis a mí, entonces?}{}{5}{pa 6577}{150}{}
+{146}{¿Tú querer unir a yo, Perry?}{}{-4}{pa -6577}{150}{}
+{148}{K:}{}{1}{}{45}{}
+{149}{E:}{}{1}{}{0}{}
+{150}{Creo que no.  No soy experto en la materia, pero pienso que los compañeros de viaje deben compartir una confianza en común.  Quizás deberíamos tomar caminos distintos...}{Creo que no.  No soy experto en la materia, pero pienso que los compañeros de viaje deben compartir una confianza en común.  Quizás deberíamos tomar caminos distintos...}{}{24}{}{}
+{151}{E:}{}{1}{}{0}{}
+{153}{Bien, eh... No estoy muy convencido.   ¿Estáis seguro de que habéis sido totalmente sincero con respecto a vuestros objetivos?  ¿Qué os trae por Tarant?}{Bien, eh... No estoy muy convencido.   ¿Estáis segura de que habéis sido totalmente sincera con respecto a vuestros objetivos?  ¿Qué os trae por Tarant?}{}{25}{}{}
+{154}{Es una historia muy larga, Perriman... [Se lo cuentas todo.]}{}{5}{}{126}{}
+{155}{Como os he dicho, sólo estoy viajando, igual que vos, compañero...}{}{5}{}{143}{}
+{156}{Vale... ¡Ser LARGA historia, Perriman!  [Se lo cuentas todo.]}{}{-4}{}{126}{}
+{157}{Uh... ¡Yo ya decir que yo sólo viajar!}{}{-4}{}{143}{}
+{158}{E:}{}{1}{}{0}{}
+{160}{¡Pues claro!  Me sentiría honrado de hacerlo.  No pretendo ser grosero, pero la tradición dicta que te cobre 500 piezas de oro... ¿Tienes el dinero?}{¡Pues claro!  Me sentiría honrado de hacerlo.  No pretendo ser grosero, pero la tradición dicta que te cobre 500 piezas de oro... ¿Tienes el dinero?}{}{26}{}{}
+{161}{Sí.  Pagaré por el entrenamiento ahora mismo...}{}{5}{$$500}{166}{}
+{162}{Sí, pero quizás en otro momento.  Unas preguntas más...}{}{5}{$$500}{45}{}
+{163}{No... hablemos de esto más tarde.  Unas preguntas más...}{}{5}{$$-499}{45}{}
+{164}{E:}{}{5}{}{0}{}
+{166}{¡De acuerdo, entonces!  Sólo dejad que os enseñe unas pocas cosas... [Así lo hace.]... ¡Y ahí lo tenéis!  ¡Ya sois Hábil en Curar!  ¡Bien hecho!  Si alguna vez deseáis alcanzar la Maestría en Curación, deberíais buscar a Ardillah en Qintarra.}{¡De acuerdo, entonces!  Sólo dejad que os enseñe unas pocas cosas... [Así lo hace.]... ¡Y ahí lo tenéis!  ¡Ya sois Hábil en Curar!  ¡Bien hecho!  Si alguna vez deseáis alcanzar la Maestría en Curación, deberíais buscar a Ardillah en Qintarra.}{}{27}{}{$$-500, tr 10 2, ru2170}
+{167}{Gracias.  Unas preguntas más...}{}{5}{}{45}{}
+{168}{E:}{}{5}{}{0}{}
+{170}{Eh... disculpad, pero yo conozco a este caballero.  El Sr. Tarrelond-Ashe era estudiante en Tulla mientras yo estaba allí.  Abandonó antes de finalizar sus estudios... Supongo que eso ya os dice lo suficiente sobre el tipo de individuo que es.  No confío en él ni lo más mínimo, y tampoco deberíais hacerlo vos.}{Eh... disculpad, pero yo conozco a este caballero.  El Sr. Tarrelond-Ashe era estudiante en Tulla mientras yo estaba allí.  Abandonó antes de finalizar sus estudios... Supongo que eso ya os dice lo suficiente sobre el tipo de individuo que es.  No confío en él ni lo más mínimo, y tampoco deberíais hacerlo vos.}{}{28}{}{}
+{171}{Lo tendré en consideración.  Pero, Geoffrey, ¿qué estas haciendo aquí fuera?}{}{5}{}{-22}{}
+{172}{Uh... vale.  ¡Jeffy!  ¿Por qué tú estar aquí fuera?}{}{-4}{}{-22}{}
+{174}{¿En qué puedo ayudarte?}{¿En qué puedo ayudarte?}{}{29}{}{}
+{175}{B:}{}{1}{wa 0}{}{}
+{176}{K:}{}{1}{wa 0}{195}{}
+{177}{Me gustaría que hicieses algo por mí, Perriman...}{}{5}{wa 0}{289}{}
+{178}{¡Yo necesitar tú hacer algo para mí, Perry!}{}{-4}{wa 0}{289}{}
+{179}{¿Puedes entrenarme para ser Hábil en Curar, Perriman?}{}{5}{tr 10 -1, wa 0}{332}{et 10  610}
+{180}{Puedes dejar de esperar, Perriman...}{}{5}{wa 1, pa -6577}{332}{uw 0 303}
+{181}{¡Parar de esperar, Perry!...}{}{-4}{wa 1, pa -6577}{332}{uw 0 303}
+{182}{Puedes dejar de esperar, Perriman...}{}{5}{wa 1, pa 6577}{318}{}
+{183}{¡Parar de esperar, Perry!...}{}{-4}{wa 1, pa 6577}{318}{}
+{184}{E:}{}{1}{}{0}{}
+{195}{¿Qué clase de preguntas tenías?}{¿Qué clase de preguntas tenías?}{}{30}{}{}
+{196}{Me gustaría saber algunas cosas de ti, Perriman...}{}{5}{}{}{ce}
+{197}{¿Qué puedes decirme de P. Schuyler e Hijos?}{}{5}{ss 1, ss -1}{534}{}
+{198}{Perriman, ¿sabes algo de Gilbert Bates?}{}{5}{ss 2, ss -2}{538}{}
+{199}{Perriman, ¿sabes algo de Gilbert Bates?}{}{5}{ss 3, ss -3}{538}{}
+{200}{Perriman, ¿sabes dónde está la Isla de la Desesperación?}{}{5}{ss 5, ss -5}{542}{}
+{201}{¿Qué puedes contarme sobre la Isla de la Desesperación, Perriman?}{}{5}{ss 6, ss -6}{546}{}
+{202}{¿Sabes algo del Clan Rueda?}{}{5}{ss 7, ss -7}{550}{}
+{204}{¿Qué puedes decirme de Qintarra, Perriman?}{}{5}{ss 9, ss -9}{558}{}
+{205}{¿Sabes algo de Caladon, Perriman?}{}{5}{ss 12, ss -12}{562}{}
+{206}{¿Qué me puedes contar sobre los Elfos Oscuros, Perriman?}{}{5}{ss 14, ss -14}{566}{}
+{207}{¿Sabes algo sobre este tal Arronax?}{}{5}{ss 15, ss -15}{570}{}
+{208}{¿Y Nasrudin, Perriman?  ¿Sabes algo de utilidad sobre él?}{}{5}{ss 16, ss -16}{574}{}
+{209}{¿Sabes algo de la Isla de Thanatos, Perriman?}{}{5}{ss 17, ss -17}{578}{}
+{210}{¿Qué me puedes decir sobre las ruinas de Vendigroth, Perriman?}{}{5}{ss 18, ss -18}{582}{}
+{211}{¿Qué sabes del anillo de Brodgar, Perriman?}{}{5}{ss 19, ss -19}{590}{}
+{213}{Perriman, ¿sabes ALGO de este Vacío?}{}{5}{ss 20, ss -21}{594}{}
+{214}{Perriman, ¿qué sabes de Kerghan?}{}{5}{ss 22, ss -22}{598}{}
+{215}{¡Perriman!  ¿Qué vamos a hacer ahora?}{}{5}{ss 24, ss -24}{602}{}
+{216}{¿Qué sabes de este lugar?}{}{5}{ia 1}{352}{}
+{217}{¿Qué sabes de este lugar?}{}{5}{ia 21}{356}{}
+{218}{¿Qué sabes de este lugar?}{}{5}{ia 3}{360}{}
+{219}{¿Qué sabes de este lugar?}{}{5}{ia 5}{364}{}
+{220}{¿Qué sabes de este lugar?}{}{5}{ia 8}{368}{}
+{221}{¿Qué sabes de este lugar?}{}{5}{ia 10}{372}{}
+{222}{¿Qué sabes de este lugar?}{}{5}{ia 11}{376}{}
+{223}{¿Qué sabes de este lugar?}{}{5}{ia 16}{380}{}
+{224}{¡Yo querer saber cosas de tú, Perry!}{}{-4}{}{}{ce}
+{225}{Uh... ¿Tú saber de Chuler y de hijos , Perry...?}{}{-4}{ss 1, ss -1}{534}{}
+{226}{Uh... ¿Qué saber tú de Gilburt Bate?}{}{-4}{ss 2, ss -2}{538}{}
+{227}{Uh... ¿Qué saber tú de Gilburt Bate?}{}{-4}{ss 3, ss -3}{538}{}
+{228}{¡Perry!  ¿Donde estar Isla De Suaparición?}{}{-4}{ss 5, ss -5}{542}{}
+{229}{¿Qué saber tú de Isla De Suaparición?}{}{-4}{ss 6, ss -6}{546}{}
+{230}{¿Tú saber algo de Clan Rueddda?}{}{-4}{ss 7, ss -7}{550}{}
+{231}{¿Cómo llegar nosotros a Ke Tabarra?}{}{-4}{ss 8, ss -8}{554}{}
+{232}{¿Qué saber tú de Ke Tabarra, Perry?}{}{-4}{ss 9, ss -9}{558}{}
+{233}{¿Tú saber algo de Cala Don?}{}{-4}{ss 10, ss -10}{562}{}
+{234}{¡Contar de Elfos Oscuros, Perry!}{}{-4}{ss 13, ss -13}{566}{}
+{235}{¿Qué saber tú de Arroznax, Perry?}{}{-4}{ss 15, ss -15}{570}{}
+{236}{¡Perry!  ¿Qué saber tú de Nasruedin?}{}{-4}{ss 16, ss -16}{574}{}
+{237}{Uh... ¡Yo necesitar saber de Thanatorios...!}{}{-4}{ss 17, ss -17}{578}{}
+{238}{Uh... ¿Tú contar de ruinas de Ven y Digos?}{}{-4}{ss 18, ss -18}{582}{}
+{239}{¿Tú saber algo de arillo de Brozgar, Perry?}{}{-4}{ss 19, ss -19}{590}{}
+{240}{¡Ahh!  ¡Perry!  ¿Qué saber tú de Vacío?}{}{-4}{ss 20, ss -21}{594}{}
+{241}{¿Tú saber algo de Kergas?}{}{-4}{ss 22, ss -22}{598}{}
+{242}{¡Perry!  ¿Qué hacer nosotros ahora?}{}{-4}{ss 24, ss -24}{602}{}
+{243}{¿Qué saber tú de este sitio?}{}{-4}{ia 1}{352}{}
+{244}{¿Qué saber tú de este sitio?}{}{-4}{ia 21}{356}{}
+{245}{¿Qué saber tú de este sitio?}{}{-4}{ia 3}{360}{}
+{247}{¿Qué saber tú de este sitio?}{}{-4}{ia 5}{364}{}
+{248}{¿Qué saber tú de este sitio?}{}{-4}{ia 8}{368}{}
+{250}{¿Qué saber tú de este sitio?}{}{-4}{ia 10}{372}{}
+{251}{¿Qué saber tú de este sitio?}{}{-4}{ia 11}{376}{}
+{252}{¿Qué saber tú de este sitio?}{}{-4}{ia 16}{380}{}
+{253}{Pareces enfadado conmigo, Perriman.  ¿Hay algo que pueda hacer?}{}{5}{re -20}{268}{}
+{254}{Uh... ¿Tú fadado con yo?}{}{-4}{re -20}{268}{}
+{255}{E:}{}{1}{}{0}{}
+{268}{Bien, debo decir que no estoy nada contento con la forma en que se está desarrollando esta aventura.  Pero, uh... Si me encontrases algo de Té earl Grey... bueno, mi humor mejoraría considerablemente...}{Bien, debo decir que no estoy nada contento con la forma en que se está desarrollando esta aventura.  Pero, uh... Si me encontrases algo de Té earl Grey... bueno, mi humor mejoraría considerablemente...}{}{69}{}{}
+{269}{Venga, Perriman... ¿Es eso realmente necesario?}{}{5}{ch 20}{276}{re +20}
+{270}{Una buena elección, amigo mío.  ¡Y tengo un poco justo aquí mismo...!}{}{5}{in 3616, ch -19}{-30}{re +20}
+{271}{Intentaré conseguirte algo, Perriman...}{}{5}{ni 3616, ch -19}{285}{}
+{272}{¡Oh, las tonterías con las que soñamos!  Sigamos adelante, ¿eh?}{}{5}{}{}{re -5, fl 287}
+{273}{¡Yo tener algo aquí, Perry!}{}{-4}{in 3616, ch -19}{-30}{re +20}
+{274}{Uh... ¡Igual yo encontrar algo, Perry!}{}{-4}{ni 3616, ch -19}{285}{}
+{275}{Pena tú no tener nada.  Ahora seguir...}{}{-4}{}{}{re -5, fl 287}
+{276}{[Perriman arruga el ceño, y a continuación sonríe tímidamente, incapaz de resistirse a tu poderoso carisma.]  Sí, supongo que estoy comportándome como un tonto, ¿verdad?  Olvidemos lo que acabo de decir.}{[Perriman arruga el ceño, y a continuación sonríe tímidamente, incapaz de resistirse a tu poderoso carisma.]  Sí, supongo que estoy comportándome como un tonto, ¿verdad?  Olvidemos lo que acabo de decir.}{}{70}{}{}
+{277}{E:}{}{1}{}{0}{}
+{278}{[Lo coge ansioso, preparándose una taza y bebiéndosela]  ¡Ah!  Los pequeños placeres son siempre los mejores, ¿verdad?  En realidad, tampoco estaba tan enfadado contigo.  ¿Nos vamos?}{[Lo coge ansioso, preparándose una taza y bebiéndosela]  ¡Ah!  Los pequeños placeres son siempre los mejores, ¿verdad?  En realidad, tampoco estaba tan enfadado contigo.  ¿Nos vamos?}{}{71}{}{}
+{279}{¿Entonces te unirás de nuevo a mí, Perriman?}{}{5}{pa 6577, pa -6591}{332}{jo 0 335}
+{280}{¿Entonces te unirás de nuevo a mí, Perriman?}{}{5}{pa -6577, pa -6591}{318}{}
+{281}{¿Entoces tú unir a yo, Perry?}{}{-4}{pa 6577, pa -6591}{332}{jo 0 335}
+{282}{¿Entonces tú unir a yo, Perry?}{}{-4}{pa -6577, pa -6591}{318}{}
+{283}{E:}{}{1}{}{0}{}
+{285}{Bueno, bueno.  Todo hombre tiene sus necesidades, ya sabes...}{Bueno, bueno.  Todo hombre tiene sus necesidades, ya sabes...}{}{72}{}{}
+{286}{E:}{}{1}{}{0}{}
+{287}{[Ásperamente.]  Oh.  ¿Así es como van a ser las cosas por aquí?  Me temo que estoy empezando a arrepentirme de mi decisión de viajar contigo...}{[Ásperamente.]  Oh.  ¿Así es como van a ser las cosas por aquí?  Me temo que estoy empezando a arrepentirme de mi decisión de viajar contigo...}{}{73}{}{}
+{288}{}{}{}{}{}{}
+{289}{¿Qué tenías en mente?}{¿Qué tenías en mente?}{}{31}{}{}
+{290}{Aléjate, Perriman...}{}{5}{}{0}{so}
+{291}{¡Tú poner más lejos, Perry!}{}{-4}{}{0}{so}
+{292}{Acércate un poco más, Perriman...}{}{5}{}{0}{sc}
+{293}{¡Tú poner más cerca, Perry!}{}{-4}{}{0}{sc}
+{294}{Espera aquí un rato...}{}{5}{wa 0}{306}{wa}
+{295}{¡Esperar aquí, Perry!}{}{-4}{wa 0}{306}{wa}
+{296}{Ya puedes dejar de esperar, Perriman...}{}{5}{wa 1, pa -6577}{332}{uw 0 303}
+{297}{¡Tú parar de esperar, Perry!...}{}{-4}{wa 1, pa -6577}{332}{uw 0 303}
+{298}{Ya puedes dejar de esperar, Perriman...}{}{5}{wa 1, pa 6577}{318}{}
+{299}{¡Tú parar de esperar, Perry!...}{}{-4}{wa 1, pa 6577}{318}{}
+{300}{Creo que sería mejor que dejes el grupo.}{}{5}{}{309}{lv}
+{301}{¡Yo querer tú marchar ahora!}{}{-4}{}{309}{lv}
+{302}{[Volver]}{}{5}{}{174}{}
+{303}{Sí, por supuesto.  Estoy listo para seguir en cuanto tú quieras...}{Sí, por supuesto.  Estoy listo para seguir en cuanto tú quieras...}{}{32}{}{}
+{304}{E:}{}{1}{}{0}{}
+{306}{Sí, por supuesto.  Esperaré aquí mismo.  Pero intenta no tenerme demasiado tiempo esperando.  Nunca sabes lo que puede ocurrir...}{Sí, por supuesto.  Esperaré aquí mismo.  Pero intenta no tenerme demasiado tiempo esperando.  Nunca sabes lo que puede ocurrir...}{}{33}{}{}
+{307}{E:}{}{1}{}{0}{}
+{309}{¡Vaya, hombre!  Esto sí que es una sorpresa.  ¡No puedo decir que me alegre de verte marchar, amigo!  Estaba disfrutando bastante de tu compañía.  Quién sabe... quizás nuestros caminos se crucen de nuevo.  Que tengas un buen día...}{¡Vaya, hombre!  Esto sí que es una sorpresa.  ¡No puedo decir que me alegre de verte marchar, amiga!  Estaba disfrutando bastante de tu compañía.  Quién sabe... quizás nuestros caminos se crucen de nuevo.  Que tengas un buen día...}{}{34}{}{lf31 1}
+{310}{E:}{}{1}{}{0}{}
+{312}{¡Hola!  ¡Qué alegría verte de nuevo, amigo mío!  ¿Qué te trae de nuevo por aquí?}{¡Hola!  ¡Qué alegría verte de nuevo, amiga mía!  ¿Qué te trae de nuevo por aquí?}{}{35}{}{}
+{313}{¿Te unirás a mí?}{}{1}{pa -6577}{332}{jo 0 335}
+{314}{¿Te unirás a mí?}{}{1}{pa 6577}{318}{}
+{315}{Pareces enfadado conmigo, Perriman.  ¿Hay algo que pueda hacer?}{}{5}{re -20}{268}{}
+{316}{Uh... ¿Tú enfadar con yo?  ¿Igual yo hacer algo para tú, Perry?}{}{-4}{re -20}{268}{}
+{317}{E:}{}{1}{}{0}{}
+{318}{[Perriman mira a Geoffrey, frunciendo el ceño.]  Lo siento, pero yo no viajo con gente como Geoffrey Tarrelond-Ashe.  Ese hombre no trae más que problemas...}{[Perriman mira a Geoffrey, frunciendo el ceño.]  Lo siento, pero yo no viajo con gente como Geoffrey Tarrelond-Ashe.  Ese hombre no trae más que problemas...}{}{36}{}{}
+{319}{¡Perriman!  Geoffrey ha sido un leal... bueno, eh... amigo...}{}{1}{lf5 0}{328}{lf5 1}
+{320}{Perriman, estoy seguro de que puedes hacer una excepción por mí...}{}{1}{lf5 1, ch 20}{326}{}
+{321}{Comprendo tu punto de vista.  Espera un momento y me libraré de Geoffrey...}{}{1}{lf5 1}{0}{lv}
+{322}{Entonces parece que vas a tener que irte, Perriman...}{}{1}{lf5 1}{309}{lv}
+{323}{Pareces enfadado conmigo, Perriman.  ¿Hay algo que pueda hacer?}{}{5}{re -20}{268}{}
+{324}{Uh... ¿Tú enfadar con yo?  ¿Igual yo hacer algo para tú, Perry?}{}{-4}{re -20}{268}{}
+{325}{E:}{}{1}{lf5 1}{0}{}
+{326}{[Perriman parece atormentado, pero asiente.]  Sí, supongo que estás en lo cierto.  ¡Pero que quede claro que dije que era una mala idea!  ¡Tarrelond-Ashe no es amigo de nadie!}{[Perriman parece atormentado, pero asiente.]  Sí, supongo que estás en lo cierto.  ¡Pero que quede claro que dije que era una mala idea!  ¡Tarrelond-Ashe no es amigo de nadie!}{}{37}{}{}
+{327}{¿Te unirás a mí?}{}{1}{}{318}{jo 0 335}
+{328}{Sí, estoy seguro de que te ha convencido de que es un chico excelente.  Pero el hecho es que él no es más que un malvado... un nigromante negro de la cabeza a los pies.  Eso, y que no tuvo la fuerza de voluntad para acabar sus estudios en Tulla.  Imperdonable, bajo mi punto de vista.  No, me temo que vas a tener que elegir entre nosotros dos...}{Sí, estoy seguro de que te ha convencido de que es un chico excelente.  Pero el hecho es que él no es más que un malvado... un nigromante negro de la cabeza a los pies.  Eso, y que no tuvo la fuerza de voluntad para terminar sus estudios en Tulla.  Imperdonable, bajo mi punto de vista.  No, me temo que vas a tener que elegir entre nosotros dos...}{}{38}{}{}
+{329}{Pero, Perriman...}{}{5}{}{-15}{}
+{330}{Uh... Perry...}{}{-4}{}{-15}{}
+{332}{¿Alguna cosa más?}{¿Alguna cosa más?}{}{39}{}{}
+{333}{K:}{}{1}{}{174}{}
+{334}{E:}{}{1}{}{0}{}
+{335}{¡Vaya, sí!  La vida no es muy excitante cuando tú no estás cerca.  ¡Salgamos ya!}{¡Vaya, sí!  La vida no es muy excitante cuando tú no estás cerca.  ¡Salgamos ya!}{}{40}{}{lf31 0}
+{336}{E:}{}{1}{}{0}{}
+{338}{¡Vaya, ahí estás!  ¡Pensé que me habías dejado aquí para siempre!  No puedo expresar lo contento que estoy de que hayas vuelto, sano y salvo.  ¿Necesitabas algo?}{¡Vaya, ahí estás!  ¡Pensé que me habías dejado aquí para siempre!  No puedo expresar lo contento que estoy de que hayas vuelto, sana y salva.  ¿Necesitabas algo?}{}{41}{}{}
+{339}{Esperaba que te unieses a mí de nuevo, Perriman.}{}{1}{pa -6577}{332}{jo 0 344}
+{340}{Esperaba que te unieses a mí de nuevo, Perriman.}{}{1}{pa 6577}{318}{}
+{341}{E:}{}{1}{}{0}{}
+{344}{¡Sí!  ¡Estoy más que dispuesto para unirme a ti si me aceptas de nuevo en el grupo!  ¡Vamos!}{¡Sí!  ¡Estoy más que dispuesto para unirme a ti si me aceptas de nuevo en el grupo!  ¡Vamos!}{}{42}{}{}
+{345}{E:}{}{1}{}{0}{}
+{352}{Nunca he estado aquí, pero tengo unos libros de texto que describen el lugar.  Colinas Cubiertas, creo que se llama.  Unido a esa profecía Panarii, creo... Y se supone que hay un bonito templo Panarii aquí, también.  Creo recordar haber leído que cayó en desuso...}{Nunca he estado aquí, pero tengo unos libros de texto que describen el lugar.  Colinas Cubiertas, creo que se llama.  Unido a esa profecía Panarii, creo... Y se supone que hay un bonito templo Panarii aquí, también.  Creo recordar haber leído que cayó en desuso...}{}{43}{}{}
+{353}{K:}{}{1}{}{195}{}
+{354}{E:}{}{1}{}{0}{}
+{356}{¡Esto es Tarant, amigo mío!  Una de las más grandes ciudades en la historia de Arcanum!  Una gran población humana, influenciada en gran medida por las nuevas tecnologías, aparentemente reacia a los caminos de la magia.  Bueno, ningún lugar es perfecto.   Siempre he querido ver la Universidad de Tarant...}{¡Esto es Tarant, amiga mía!  Una de las más grandes ciudades en la historia de Arcanum!  Una gran población humana, influenciada en gran medida por las nuevas tecnologías, aparentemente reacia a los caminos de la magia.  Bueno, ningún lugar es perfecto.   Siempre he querido ver la Universidad de Tarant...}{}{44}{}{}
+{357}{K:}{}{1}{}{195}{}
+{358}{E:}{}{1}{}{0}{}
+{360}{Creo que esto es Raíz Negra.  Un pequeño pueblo y puerto pesquero.  Hubo una guerra aquí hace muchos años... El Rey Praetor de Cumbria atacó la ciudad y la incendió.  Se han necesitado muchos años, pero parece que el lugar se ha recuperado bastante bien...}{Creo que esto es Raíz Negra.  Un pequeño pueblo y puerto pesquero.  Hubo una guerra aquí hace muchos años... El Rey Praetor de Cumbria atacó la ciudad y la incendió.  Se han necesitado muchos años, pero parece que el lugar se ha recuperado bastante bien...}{}{45}{}{}
+{361}{K:}{}{1}{}{195}{}
+{362}{E:}{}{1}{}{0}{}
+{364}{Esto es Dernholm, capital del reino de Cumbria.  El Rey Praetor ha reinado aquí durante más de 50 años, pero parece que el poder de Cumbria se ha desmoronado con los años.  El reino sufrió una aplastante derrota en una guerra con Tarant y el padre de Praetor fue muerto durante el conflicto.  El reino nunca ha vuelto a ser el mismo...}{Esto es Dernholm, capital del reino de Cumbria.  El Rey Praetor ha reinado aquí durante más de 50 años, pero parece que el poder de Cumbria se ha desmoronado con los años.  El reino sufrió una aplastante derrota en una guerra con Tarant y el padre de Praetor fue muerto durante el conflicto.  El reino nunca ha vuelto a ser el mismo...}{}{46}{}{}
+{365}{K:}{}{1}{}{195}{}
+{366}{E:}{}{1}{}{0}{}
+{368}{¿Ashbury?  Oh, me temo que no mucho.  Sé que es un puerto importante, y que hay un antiguo castillo por aquí cerca... una reliquia de la vieja monarquía.  Verás, Ashbury es una parte del Reino Unificado, junto con Tarant.  [Suelta una risita.]  Bueno, a lo mejor sabía un poco más de lo que pensaba...}{¿Ashbury?  Oh, me temo que no mucho.  Sé que es un puerto importante, y que hay un antiguo castillo por aquí cerca... una reliquia de la vieja monarquía.  Verás, Ashbury es una parte del Reino Unificado, junto con Tarant.  [Suelta una risita.]  Bueno, a lo mejor sabía un poco más de lo que pensaba...}{}{47}{}{}
+{369}{K:}{}{1}{}{195}{}
+{370}{E:}{}{1}{}{0}{}
+{372}{Creo que esto es Aguastranquilas... una pequeña ciudad minera.  Su verdadera fama se debe a una bestia legendaria llamada el Gigante de Aguastranquilas. Es la típica mitología rural... bebés raptados y devorados y todo ese tipo de cosas... Probablemente un montón de patrañas.  [Mira a su alrededor.]  Aunque por otro lado, nunca se sabe lo que puede andar vagando por estas viejas montañas...}{Creo que esto es Aguastranquilas... una pequeña ciudad minera.  Su verdadera fama se debe a una bestia legendaria llamada el Gigante de Aguastranquilas. Es la típica mitología rural... bebés raptados y devorados y todo ese tipo de cosas... Probablemente un montón de patrañas.  [Mira a su alrededor.]  Aunque por otro lado, nunca se sabe lo que puede andar vagando por estas viejas montañas...}{}{48}{}{}
+{373}{K:}{}{1}{}{195}{}
+{374}{E:}{}{1}{}{0}{}
+{376}{¡Pero si esto es Tulla!  ¡Mi hogar durante los últimos 20 años!  ¡No hay un lugar más interesante en todo Arcanum!  El Mago Maestro aquí es un hombre llamado Simeon Tor... un hombre duro, pero justo... ¡Probablemente el mago más poderoso de todo el mundo!  Y por supuesto está el estanque de Pelojian, y las mansiones de los grandes magos, y... ¡Oh, lo siento!  Es que a veces me dejo llevar...}{¡Pero si esto es Tulla!  ¡Mi hogar durante los últimos 20 años!  ¡No hay un lugar más interesante en todo Arcanum!  El Mago Maestro aquí es un hombre llamado Simeon Tor... un hombre duro, pero justo... ¡Probablemente el mago más poderoso de todo el mundo!  Y por supuesto está el estanque de Pelojian, y las mansiones de los grandes magos, y... ¡Oh, lo siento!  Es que a veces me dejo llevar...}{}{49}{}{}
+{377}{K:}{}{1}{}{195}{}
+{378}{E:}{}{1}{}{0}{}
+{380}{¡Esta parece ser la legendaria T'sen-Ang!  ¡Hogar de los Elfos Oscuros!  ¡Nunca creí que ni siquiera existiera, y mucho menos que me fuese a encontrar yo en medio de ella!  [Mira a su alrededor con cautela.]  Tampoco estoy seguro de sentirme muy feliz por estar aquí, la verdad.  Deberíamos tener mucho cuidado sobre con quien hablamos...}{¡Esta parece ser la legendaria T'sen-Ang!  ¡Hogar de los Elfos Oscuros!  ¡Nunca creí que ni siquiera existiera, y mucho menos que me fuese a encontrar yo en medio de ella!  [Mira a su alrededor con cautela.]  Tampoco estoy seguro de sentirme muy feliz por estar aquí, la verdad.  Deberíamos tener mucho cuidado sobre con quien hablamos...}{}{50}{}{}
+{381}{K:}{}{1}{}{195}{}
+{382}{E:}{}{1}{}{0}{}
+{534}{No puedo decir que sepa mucho de la empresa, amigo mío.  No he estado lo que se dice mucho tiempo fuera de Tulla.  Pero sí que pasé por delante de su tienda el otro día... hay un símbolo en su firma que no acabo de ubicar... algo antiguo, y no muy agradable...}{No puedo decir que sepa mucho de la empresa, amiga mía.  No he estado lo que se dice mucho tiempo fuera de Tulla.  Pero sí que pasé por delante de su tienda el otro día... hay un símbolo en su firma que no acabo de ubicar... algo antiguo, y no muy agradable...}{}{51}{}{}
+{535}{K:}{}{1}{}{195}{}
+{536}{E:}{}{1}{}{0}{}
+{538}{¿Gilbert Bates?  Está relacionado con esa dichosa tecnología, ¿verdad?  Preferiría no tener nada que ver con esa clase de gente si pudiera...}{¿Gilbert Bates?  Está relacionado con esa dichosa tecnología, ¿verdad?  Preferiría no tener nada que ver con esa clase de gente si pudiera...}{}{52}{}{}
+{539}{K:}{}{1}{}{195}{}
+{540}{E:}{}{1}{}{0}{}
+{542}{Sé que está por la costa este, pero no sabría decirte cómo llegar allí exactamente...}{Sé que está por la costa este, pero no sabría decirte cómo llegar allí exactamente...}{}{53}{}{}
+{543}{K:}{}{1}{}{195}{}
+{544}{E:}{}{1}{}{0}{}
+{546}{¿La Isla de la Desesperación?  Es una colonia penal, ¿no?  Un lugar terrible, por lo que he leído.  Creo recordar que los libros de historia mencionaban algo sobre un exiliado allí... algo sobre un escándalo, creo...}{¿La Isla de la Desesperación?  Es una colonia penal, ¿no?  Un lugar terrible, por lo que he leído.  Creo recordar que los libros de historia mencionaban algo sobre un exiliado allí... algo sobre un escándalo, creo...}{}{54}{}{}
+{547}{K:}{}{1}{}{195}{}
+{548}{E:}{}{1}{}{0}{}
+{550}{¡Sí, por supuesto!  Es el hogar del rey de los enanos, Loghaire Piedra Tronante.  Sólo unos pocos patriarcas de Tulla le han conocido, pero creo que nadie le ha visto desde hace mucho, mucho tiempo...}{¡Sí, por supuesto!  Es el hogar del rey de los enanos, Loghaire Piedra Tronante.  Sólo unos pocos patriarcas de Tulla le han conocido, pero creo que nadie le ha visto desde hace mucho, mucho tiempo...}{}{55}{}{}
+{551}{K:}{}{1}{}{195}{}
+{552}{E:}{}{1}{}{0}{}
+{554}{¡Pues desde luego, yo no lo sé, muchacho!  Hay muy poca gente sin sangre élfica que conozca la situación de la antigua ciudad de árboles.  He oído que es absolutamente fantástica... un lugar maravilloso repleto de los más antiguos encantamientos...}{¡Pues desde luego, yo no lo sé, muchacha!  Hay muy poca gente sin sangre élfica que conozca la situación de la antigua ciudad de árboles.  He oído que es absolutamente fantástica... un lugar maravilloso repleto de los más antiguos encantamientos...}{}{56}{}{}
+{555}{K:}{}{1}{}{195}{}
+{556}{E:}{}{1}{}{0}{}
+{558}{Bueno, sé que la reina elfa vive allí... Su nombre es en antigua lengua élfica, pero creo que se traduce como la Dama de Plata.  Creo que también tiene una hija, pero tengo que decir que no soy un experto en temas élficos...}{Bueno, sé que la reina elfa vive allí... Su nombre es en antigua lengua élfica, pero creo que se traduce como la Dama de Plata.  Creo que también tiene una hija, pero tengo que decir que no soy un experto en temas élficos...}{}{57}{}{}
+{559}{K:}{}{1}{}{195}{}
+{560}{E:}{}{1}{}{0}{}
+{562}{¡Oh, desde luego!  ¡Nunca he estado allí, pero he leído mucho sobre ella!  Una de las últimas grandes monarquías en todo Arcanum, aunque parece ser que están empezando a abrazar los caminos de la tecnología.  Supongo que sobre gustos no hay nada escrito.  ¡Oh!  Y creo que la religión Panarii tiene su templo principal allí también...}{¡Oh, desde luego!  ¡Nunca he estado allí, pero he leído mucho sobre ella!  Una de las últimas grandes monarquías en todo Arcanum, aunque parece ser que están empezando a abrazar los caminos de la tecnología.  Supongo que sobre gustos no hay nada escrito.  ¡Oh!  Y creo que la religión Panarii tiene su templo principal allí también...}{}{58}{}{}
+{563}{K:}{}{1}{}{195}{}
+{564}{E:}{}{1}{}{0}{}
+{566}{Bueno, son como una leyenda, ¿no?  Quiero decir, no es que los veas corriendo por ahí y haciéndose ver.  Me parece recordar que uno de los patriarcas me habló de un libro sobre los Elfos Oscuros en los archivos de Tulla... un día desapareció, y nadie sabe dónde está.  Extraño, ¿no crees?}{Bueno, son como una leyenda, ¿no?  Quiero decir, no es que los veas corriendo por ahí y haciéndose ver.  Me parece recordar que uno de los patriarcas me habló de un libro sobre los Elfos Oscuros en los archivos de Tulla... un día desapareció, y nadie sabe dónde está.  Extraño, ¿no crees?}{}{59}{}{}
+{567}{K:}{}{1}{}{195}{}
+{568}{E:}{}{1}{}{0}{}
+{570}{¿Arronax?  Oh, fue un elfo que vivió durante la Edad de las Leyendas.  Veamos... un miembro del Concilio Élfico, un radical si no me confundo.  Creo que este individuo provocó una guerra contra Nasrudin, y fue desterrado no mucho tiempo después.  Oh, y parece que te quiere muerto también, ¿verdad?}{¿Arronax?  Oh, fue un elfo que vivió durante la Edad de las Leyendas.  Veamos... un miembro del Concilio Élfico, un radical si no me confundo.  Creo que este individuo provocó una guerra contra Nasrudin, y fue desterrado no mucho tiempo después.  Oh, y parece que te quiere muerta también, ¿verdad?}{}{60}{}{}
+{571}{K:}{}{1}{}{195}{}
+{572}{E:}{}{1}{}{0}{}
+{574}{El Líder del Concilio Élfico durante la Edad de las Leyendas. Mago poderoso, filósofo... la religión Panarii le ha convertido virtualmente en una deidad, por lo que he averiguado de sus creencias.  Creo recordar algo acerca de que sus restos fueron depositados en algún lugar de Caladon...}{El Líder del Concilio Élfico durante la Edad de las Leyendas. Mago poderoso, filósofo... la religión Panarii le ha convertido virtualmente en una deidad, por lo que he averiguado de sus creencias.  Creo recordar algo acerca de que sus restos fueron depositados en algún lugar de Caladon...}{}{61}{}{}
+{575}{K:}{}{1}{}{195}{}
+{576}{E:}{}{1}{}{0}{}
+{578}{¿Thanatos?  Me temo que no hay mucha literatura sobre ese lugar.  Me aventuro a decir que es porque nadie vuelve de allí con vida... Está literalmente a rebosar de todo tipo de bestias malignas y demás, por lo poco que he leído de ese sitio.  No soy de los que dejan pasar la oportunidad de conocer lugares nuevos, pero he de decir que no ansío visitar ese espantoso lugar...}{¿Thanatos?  Me temo que no hay mucha literatura sobre ese lugar.  Me aventuro a decir que es porque nadie vuelve de allí con vida... Está literalmente a rebosar de todo tipo de bestias malignas y demás, por lo poco que he leído de ese sitio.  No soy de los que dejan pasar la oportunidad de conocer lugares nuevos, pero he de decir que no ansío visitar ese espantoso lugar...}{}{62}{}{}
+{579}{K:}{}{1}{}{195}{}
+{580}{E:}{}{1}{}{0}{}
+{582}{Me parece que no he oído nunca hablar de ellas, pero estoy seguro de que alguien en Tulla podría saber dónde están...}{Me parece que no he oído nunca hablar de ellas, pero estoy seguro de que alguien en Tulla podría saber dónde están...}{}{63}{}{}
+{583}{¿De verdad?  ¿Me podrías decir dónde está Tulla...?}{}{5}{}{586}{}
+{584}{Uh... ¿Tú contar dónde estar Tuya...?}{}{-4}{}{586}{}
+{586}{Bueno, preferiría no hacerlo, pero dadas las circunstancias supongo que no hay elección.  Está justo aquí. [Señala un lugar en tu mapa.]  ¿Confío en que te comportarás adecuadamente cuando lleguemos allí?  Ciertamente así lo espero...}{Bueno, preferiría no hacerlo, pero dadas las circunstancias supongo que no hay elección.  Está justo aquí. [Señala un lugar en tu mapa.]  ¿Confío en que te comportarás adecuadamente cuando lleguemos allí?  Ciertamente así lo espero...}{}{64}{}{mm 11}
+{587}{K:}{}{1}{}{195}{}
+{588}{E:}{}{1}{}{0}{}
+{590}{¡Oh!  ¡Es una historia antigua magnífica!  ¡Supuestamente, es el emplazamiento real de la batalla final entre Nasrudin y Arronax!  Desde luego, ¿quién sabe si eso es cierto...? Pero resulta una historia fascinante, ¿no crees?}{¡Oh!  ¡Es una historia antigua magnífica!  ¡Supuestamente, es el emplazamiento real de la batalla final entre Nasrudin y Arronax!  Desde luego, ¿quién sabe si eso es cierto...? Pero resulta una historia fascinante, ¿no crees?}{}{65}{}{}
+{591}{K:}{}{1}{}{195}{}
+{592}{E:}{}{1}{}{0}{}
+{594}{¿El Vacío?  No, pero te puedo decir que seguramente es el lugar más desagradable que he visto nunca.  ¡Nunca he echado tanto de menos las murallas de Tulla en toda mi vida!}{¿El Vacío?  No, pero te puedo decir que seguramente es el lugar más desagradable que he visto nunca.  ¡Nunca he echado tanto de menos las murallas de Tulla en toda mi vida!}{}{66}{}{}
+{595}{K:}{}{1}{}{195}{}
+{596}{E:}{}{1}{}{0}{}
+{598}{¿Kerghan?  No se ha escrito mucho sobre ese viejo nigromante.  Sé que era un miembro del Concilio Élfico... fue el único humano que alcanzó esa posición... Y que fue condenado al destierro después de que se descubriese que estaba interesado en las artes oscuras.  No es la clase de individuo que me gustaría tener en contra, si sabes a lo que me refiero...}{¿Kerghan?  No se ha escrito mucho sobre ese viejo nigromante.  Sé que era un miembro del Concilio Élfico... fue el único humano que alcanzó esa posición... Y que fue condenado al destierro después de que se descubriese que estaba interesado en las artes oscuras.  No es la clase de individuo que me gustaría tener en contra, si sabes a lo que me refiero...}{}{67}{}{}
+{599}{K:}{}{1}{}{195}{}
+{600}{E:}{}{1}{}{0}{}
+{602}{¿Ahora?  ¡Bueno, yo diría que vamos a dejar este juego e irnos a dormir!  ¡Se acabó!  ¡Hemos ganado!  No quiero ofender, pero a veces no eres el tío más listo...}{¿Ahora?  ¡Bueno, yo diría que vamos a dejar este juego e irnos a dormir!  ¡Se acabó!  ¡Hemos ganado!  No quiero ofender, pero a veces no eres la chica más lista...}{}{68}{}{}
+{603}{K:}{}{1}{}{195}{}
+{604}{E:}{}{1}{}{0}{}
+{610}{¡Pues claro!  Me sentiría honrado de hacerlo.  No pretendo ser grosero, pero la tradición dicta que debo cobrarte 500 piezas de oro para hacerlo... ¿Tienes el dinero?}{¡Pues claro!  Me sentiría honrado de hacerlo.  No pretendo ser grosero, pero la tradición dicta que debo cobrarte 500 piezas de oro para hacerlo... ¿Tienes el dinero?}{}{74}{}{}
+{611}{Sí.  Pagaré por el entrenamiento ahora...}{}{5}{$$500}{615}{}
+{612}{Sí, pero quizás en otro momento.  Sólo una cosa más...}{}{5}{$$500}{174}{}
+{613}{No... hablemos de esto en otro momento.  Sólo una cosa más...}{}{5}{$$-499}{174}{}
+{614}{E:}{}{5}{}{0}{}
+{615}{¡Muy bien entonces!  Sólo déjame enseñarte unas cuantas cosas... [Así lo hace.]... ¡Y ahí lo tienes!  ¡Ya eres Hábil en Curar!  ¡Bien hecho!}{¡Muy bien entonces!  Sólo déjame enseñarte unas cuantas cosas... [Así lo hace.]... ¡Y ahí lo tienes!  ¡Ya eres Hábil en Curar!  ¡Bien hecho!}{}{75}{}{$$-500, tr 10 2}
+{616}{Gracias.  Sólo una cosa más...}{}{5}{}{174}{}
+{617}{E:}{}{5}{}{0}{}
+

@@ -1,0 +1,15 @@
+{1}{Gracias por traerme de vuelta, amigo mío.  Espero que algún día pueda devolverte el favor...}{Gracias por traerme de vuelta, amigo mío.  Espero que algún día pueda devolverte el favor...}{}{1}{}{}
+{2}{De nada, Alondra.  ¿Quieres volver a unirte a mí?}{}{5}{}{11}{lf 1, jo 0 5}
+{3}{¿Tú querer unir yo?}{}{-4}{}{11}{lf1 1, jo 0 5}
+{4}{E:}{}{1}{}{0}{}
+{5}{Eso suena maravilloso.  ¿Vamos...?}{Eso suena maravilloso.  ¿Vamos...?}{}{2}{}{}
+{6}{E:}{}{1}{}{-10}{}
+{7}{Saludos...}{Saludos...}{}{3}{}{}
+{8}{Me preguntaba si volverías a reunirte conmigo, Alondra...}{}{5}{}{11}{lf1 1, jo 0 5}
+{9}{¿Tú querer unir yo?}{}{-4}{}{11}{lf1 1, jo 0 5}
+{10}{E:}{}{1}{}{0}{}
+{11}{¿Necesitabas algo más?}{¿Necesitabas algo más?}{}{4}{}{}
+{12}{N:}{}{1}{}{0}{}
+{16}{Oh... Parece que he cruzado al otro lado.  Por favor, tráeme de vuelta si puedes... nuestra tarea no ha se ha realizado aún...}{Oh... Parece que he cruzado al otro lado.  Por favor, tráeme de vuelta si puedes... nuestra tarea no ha se ha realizado aún...}{}{5}{}{}
+{17}{Gracias por resucitarme, amigo mío.  Espero que pueda devolverte el favor...}{Gracias por resucitarme, amiga mía.  Espero que pueda devolverte el favor...}{}{6}{}{}
+

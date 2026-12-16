@@ -1,0 +1,21 @@
+{1}{Saludos, señor.  ¿Tenéis tiempo para una pequeña conferencia?}{Saludos, señora.  ¿Tenéis tiempo para una pequeña conferencia?}{}{}{}{}
+{2}{Desde luego...}{}{5}{}{5}{}
+{3}{No... Tengo que ir inmediatamente a los aposentos del consejero...}{}{5}{}{9}{}
+{5}{[Sonríe, ofreciendo su mano.  Está algo húmeda.]  Tarant ha elegido bien a su representante, según parece.  Un buen negociador debe conocerlo TODO sobre el asunto.  Yo represento al Consorcio Mágico de Caladon...}{[Sonríe, ofreciendo su mano.  Está algo húmeda.]  Tarant ha elegido bien a su representante, según parece.  Un buen negociador debe conocerlo TODO sobre el asunto.  Yo represento al Consorcio Mágico de Caladon...}{}{}{}{}
+{6}{¿En qué puedo serviros?}{}{5}{}{-12}{}
+{9}{Es una pena, señor.  No me cabe la menor duda de que estaríais muy interesado en lo que tengo que decir...}{Es una pena, señora.  No me cabe la menor duda de que estaríais muy interesada en lo que tengo que decir...}{}{}{}{}
+{10}{Bien, tal vez sólo unos minutos...}{}{5}{}{5}{}
+{11}{Ya os lo he dicho... No tengo tiempo que perder en cosas como éstas...}{}{5}{}{13}{}
+{13}{Por supuesto, por supuesto. Regresad aquí antes de entrar en los aposentos del consejero si cambiáis de idea...}{Por supuesto, por supuesto. Regresad aquí antes de entrar en los aposentos del consejero si cambiáis de idea...}{}{}{}{}
+{16}{[Te examina por un instante, haciendo una aseveración.  Notas un ligero cosquilleo en la piel.] Lo siento... al parecer ni utilizáis la magia ni os complace su existencia. No creo que tengamos más de que hablar, señor.}{[Te examina por un instante, haciendo una aseveración.  Notas un ligero cosquilleo en la piel.] Lo siento... al parecer ni utilizáis la magia ni os complace su existencia. No creo que tengamos más de que hablar, señora.}{}{}{}{}
+{17}{E:}{}{5}{}{0}{lf2 1}
+{19}{[Te examina por un instante, haciendo una aseveración.  Notas un ligero cosquilleo en la piel.] Sí... Percibo que sois un verdadero entusiasta de la magia.  Con Tarant como una ciudad de gran influencia en el Reino Unificado, podréis comprender por qué los practicantes de las artes mágicas pueden estar muy preocupados por los resultados de las negociaciones...}{[Te examina por un instante, haciendo una aseveración.  Notas un ligero cosquilleo en piel.] Sí... Percibo que sois una verdadera entusiasta de la magia.  Con Tarant como una ciudad de gran influencia en el Reino Unificado, podréis comprender por qué los practicantes de las artes mágicas pueden estar muy preocupados por los resultados de las negociaciones...}{}{}{}{}
+{20}{Desde luego.  ¿En qué puedo ayudaros?}{}{5}{}{22}{}
+{22}{Bien, solamente tenéis que garantizar que los practicantes de las artes mágicas dispondrán de concesiones y consideraciones especiales dentro de las murallas de la ciudad. Si esto queda esbozado en el acuerdo, estaríamos muy satisfechos en pagaros unos... honorarios como asesor de... oh, pongamos 500 piezas de oro...}{Bien, solamente tenéis que garantizar que los practicantes de las artes mágicas dispondrán de concesiones y consideraciones especiales dentro de las murallas de la ciudad. Si esto queda esbozado en el acuerdo, estaríamos muy satisfechos en pagaros unos... honorarios como asesora de... oh, pongamos 500 piezas de oro...}{}{}{}{gf2231 1}
+{23}{Una oferta muy interesante.  La tendré en cuenta...}{}{5}{}{}{lf1 1, fl 25}
+{25}{Si tenéis éxito, estaré aquí cuando las reuniones hayan concluido...}{Si tenéis éxito, estaré aquí cuando las reuniones hayan concluido...}{}{}{}{}
+{27}{¡Bien hecho, señor!  El Consorcio Mágico os da las gracias.  [Te entrega una gruesa bolsa de oro.] 500, como acordamos. Buenos días caballero...}{¡Bien hecho, señora!  El Consorcio Mágico os da las gracias.  [Te entrega una gruesa bolsa de oro.] 500, como acordamos. Buenos días señora...}{}{}{}{$$500}
+{28}{Gracias y que tengas un buen día...}{}{5}{}{0}{lf3 1}
+{30}{Sois realmente un amigo de la magia, señor...}{Sois realmente un amigo de la magia, señora...}{}{}{}{}
+{32}{[El hombre parece estar ignorándote.]}{[El hombre parece estar ignorándote.]}{}{}{}{}
+

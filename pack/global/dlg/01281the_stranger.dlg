@@ -1,0 +1,59 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{¡Saludos! ¿Puedo preguntaros quién sois?}{}{5}{me 0}{10}{}
+{3}{Hola. ¿Tenéis un momento?}{}{5}{me 1}{81}{}
+{5}{Uh... Yo no inteligente. ¿Quién tú?}{}{-4}{me 0}{10}{}
+{6}{¡Hola! ¡Tener preguntas!}{}{-4}{me 1}{20}{}
+{7}{E:}{}{1}{}{0}{}
+{10}{[El hombre que se encuentra frente a ti viste una túnica oscura. Mira furtivamente hacia atrás y adelante, y luego lanza una dura mirada y sin pestañear.] Mejor no hacer esa clase de preguntas, amigo. Lo más probable es que te haga meter en un mundo de problemas. No pretendo ofender, es sólo que las cosas aquí son así.}{[El hombre que se encuentra frente a ti viste una túnica oscura. Mira furtivamente hacia atrás y adelante, y luego lanza una dura mirada y sin pestañear.] Mejor no hacer esa clase de preguntas, amiga. Lo más probable es que te haga meter en un mundo de problemas.}{}{}{}{}
+{11}{Aprecio el consejo, amigo.}{}{5}{}{20}{re +5 }
+{12}{¿Es eso así? Tal vez quisieras explicar ese punto...}{}{5}{}{55}{re -5}
+{14}{Uh... ¡Vale!}{}{-4}{}{20}{re +5 }
+{15}{Tú decir cosas groseras... Tal vez yo romper tu cráneo...}{}{-4}{}{55}{re -5}
+{16}{E:}{}{1}{}{0}{}
+{20}{[El hombre te mira de arriba a abajo, evaluándote. Parece tomar una decisión.] ¿Buscas trabajo, amigo? ¿Eres la clase de hombre que puede mantener la boca cerrada para hacerse con algo de oro?}{[El hombre te mira de arriba a abajo, evaluándote. Parece tomar una decisión.] ¿Buscas trabajo, amiga? ¿Eres la clase de mujer que puede mantener la boca cerrada para hacerse con algo de oro?}{}{}{}{}
+{21}{Aprecio el trabajo... acabo de llegar aquí...}{}{5}{}{30}{re +5}
+{22}{La verdad no, pero gracias por la oferta. Buenos días...}{}{5}{}{0}{}
+{23}{Como si yo fuera a trabajar para un maldito degenerado como tú...}{}{5}{lf4 0}{55}{re -5, lf4 1}
+{24}{Uh... ¡Claro! ¡Yo necesitar dinero!}{}{-4}{}{27}{}
+{25}{E:}{}{-4}{}{0}{}
+{27}{[Se acerca, sus facciones van haciéndose más duras.] Esto no es un paseíto para robar carteras, amigo mío. Pareces algo lento, pero no pienses que no te cortaría el pescuezo si causas problemas. No tengo paciencia con los perdedores...}{[Se acerca, sus facciones van haciéndose más duras.] Esto no es un paseíto para robar carteras, amiga mía. Pareces algo lenta, pero no pienses que no te cortaría el pescuezo si causas problemas. No tengo paciencia con los perdedores......}{}{}{}{}
+{28}{¡Yo entender! ¿Qué necesitar hacer?}{}{-4}{}{40}{}
+{29}{Uh... no gustarme. Yo mejor marchar...}{}{-4}{}{35}{lf1 1}
+{30}{[Se acerca, sus facciones van haciéndose más duras.] Esto no es un paseíto para robar carteras, amigo mío. El trabajo no es difícil, pero el premio por fallar es la muerte. ¿Nos comprendemos?}{[Se acerca, sus facciones van haciéndose más duras.] Esto no es un paseíto para robar carteras, amiga mía. El trabajo no es difícil, pero el premio por fallar es la muerte. ¿Nos comprendemos?}{}{}{}{}
+{31}{Perfectamente... ¿Qué necesito hacer?}{}{5}{}{40}{}
+{32}{Tal vez yo no sea la persona indicada para este trabajo...}{}{5}{}{35}{lf1 1}
+{35}{[El hombre sonríe brevemente.] Tal vez sea lo mejor, extraño. Éste no es un trabajo para ser tomado a la ligera. Pero si cambias de opinión, aquí estaré...}{[El hombre sonríe brevemente.] Tal vez sea lo mejor, extraña. Éste no es un trabajo para ser tomado a la ligera. Pero si cambias de opinión, aquí estaré...}{}{}{}{}
+{36}{E:}{}{1}{}{0}{}
+{40}{Ésta es la historia, amigo. En mi mano, tengo una nota sellada. Debes llevarla directamente a la dirección que te diré. No puedes mirar la nota. Si lo haces, te mataré, y eso sería una verdadera pena. Se te pagarán 100 monedas de oro por las molestias. Y no hagas preguntas.}{Ésta es la historia, amiga. En mi mano, tengo una nota sellada. Debes llevarla directamente a la dirección que te diré. No puedes mirar la nota. Si lo haces, te mataré, y eso sería una verdadera pena. Se te pagarán 100 monedas de oro por las molestias. Y no hagas preguntas.}{}{}{}{qu1061 1}
+{41}{Soy la persona indicada.}{1}{5}{}{48}{qu1061 2}
+{42}{Soy la persona indicada para el trabajo.}{0}{5}{}{48}{qu1061 2}
+{43}{Prefiero no meterme en esto. Buenos días...}{}{5}{}{35}{lf1 1}
+{44}{Bi-en.}{}{-4}{}{48}{qu1061 2}
+{45}{Uh... Yo no hacerlo...}{}{-4}{}{35}{lf1 1}
+{48}{Muy bien. [Te da la nota.] Como ya he dicho, no abras la nota. Entrégala en el Camino Bajo del Derviche 36, y recoge tu dinero. Buenos días.}{Muy bien. [Te da la nota.] Como ya he dicho, no abras la nota. Entrégala en el Camino Bajo del Derviche 36, y recoge tu dinero. Buenos días.}{}{}{}{in -5219}
+{49}{Buenos días.}{}{5}{}{0}{lf2 1}
+{50}{Aiós.}{}{-4}{}{0}{lf2 1}
+{55}{[El hombre te habla de forma muy directa.] No sabes lo que haces, chico. Te recomiendo que te vayas.}{[El hombre te habla de forma muy directa.] No sabes lo que haces, chica. Te recomiendo que te vayas.}{}{}{}{}
+{56}{¡Y yo te recomiendo a TI que te pongas en guardia, cobarde!}{}{5}{}{}{co, fl 61}
+{57}{Obviamente no estás a punto para el reto. Buenos días.}{}{5}{}{0}{lf3 1}
+{58}{Uh... Lo que dices no tiene sentido. Te dejo.}{}{-4}{}{}{co, fl 61}
+{59}{¡Yo saber que yo matar tú ahora!}{}{-4}{}{0}{lf3 1}
+{61}{Te has metido con el hombre equivocado, chico.}{Te has metido con el hombre equivocado, mujer.}{}{}{}{}
+{63}{Ah... El tonto con boca grande. ¿Ya has aprendido a controlarte, chico?}{Ah... La tonta con boca grande. ¿Ya habéis aprendido a controlarte, mujer?}{}{}{}{}
+{64}{Escucha... tal vez comenzamos con mal pie...}{}{5}{}{69}{re +5}
+{65}{No... He regresado para acabar contigo.}{}{5}{}{}{co, fl 61}
+{66}{Siento mucho lo de antes... ¿Tal vez hacer amigos?}{}{-4}{}{69}{re +5}
+{67}{Uh, no... Yo sólo venir matar tú.}{}{-4}{}{}{co, fl 61}
+{69}{Ya veo. Sí, tal vez deberíamos continuar con nuestra conversación...}{Ya veo. Sí, tal vez deberíamos continuar con nuestra conversación...}{}{}{}{}
+{70}{Eso estaría bien...}{}{5}{}{20}{lf3 0}
+{71}{¡Sí!}{}{-4}{}{20}{lf3 0}
+{73}{¿Has regresado? ¿Has cambiado de parecer acerca del trabajo?}{¿Has regresado? ¿Has cambiado de parecer acerca del trabajo?}{}{}{}{}
+{74}{Eso creo. Vayamos a los detalles.}{}{5}{}{40}{}
+{76}{Uh... ¿Repetir qué era trabajo?}{}{-4}{}{40}{}
+{77}{E:}{}{1}{}{0}{}
+{79}{No tenemos nada más que decirnos el uno al otro, amigo. En lo que a mí respecta, nunca me has visto.}{No tenemos nada más que decirnos el uno al otro, amiga. En lo que a mí respecta, nunca me has visto.}{}{}{}{}
+{81}{¿Sí?}{¿Sí?}{}{}{}{}
+{82}{Pensaba que tal vez podríamos continuar con nuestra conversación...}{}{5}{}{20}{}
+{84}{Uh... ¿Quizás nosotros conversar otra vez?}{}{-4}{}{20}{}
+{85}{E:}{}{-4}{}{0}{}
+

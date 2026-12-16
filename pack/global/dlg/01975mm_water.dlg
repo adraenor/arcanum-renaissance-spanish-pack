@@ -1,0 +1,157 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, sc5 -4}{15}{lf1 1 }
+{3}{W:}{}{5}{lf1 0, gf2411 0, sc5 5}{260}{lf1 1 }
+{4}{W:}{}{5}{gf2411 1, lf1 0}{15}{lf1 1 }
+{5}{He decidido hablar con vuestro estudiante por vos.}{}{5}{qu1142 1, ni5680}{100}{qu1142 2 }
+{6}{¿Cuál es el problema del que me estabais hablando?}{}{5}{lf2 1}{60}{ }
+{7}{Maestro Eckes, desearía hablar con vos sobre la magia del Agua.}{}{5}{lf1 1, gf2411 0, sc5 5}{415}{ }
+{8}{He completado la prueba, y alcanzado la Maestría del Agua.}{}{5}{gf2417 1}{380}{ }
+{9}{W:}{}{-4}{qu1142 0}{15}{ }
+{10}{Yo hablar con estubiante. [Le das la gema.]}{}{-4}{qb1142 3, in5680}{250}{qu1142 4, in5680 }
+{11}{Yo... uh... hablé con vuestro estudiante abiertamente. [Le das la gema.]}{}{5}{qb1142 3, in5680}{180}{qu1142 4, in5680 }
+{12}{Yo decidir ir hablar con estodiante.}{}{-4}{qu1142 1}{0}{qu1142 2, fl 245}
+{13}{Todavía no he completado mi misión para conseguir la Maestría del Agua.}{}{5}{gf2417 0, lf7 1}{410}{ }
+{14}{E:}{}{1}{}{0}{ }
+{15}{Soy V'ed Eckes, el Maestro de hidromancia aquí, en Tulla.}{Soy V'ed Eckes, el Maestro de hidromancia aquí, en Tulla.}{}{}{}{ }
+{16}{¿Hidromancia?}{}{5}{}{40}{ }
+{17}{¿Fedex? ¿Hidremencia? Yo no entender.}{}{-4}{}{200}{ }
+{19}{E:}{}{1}{}{0}{lf1 0 }
+{20}{Cómo adquirí el conocimiento no tiene ninguna trascendencia. [Se detiene un momento, en apariencia profundamente concentrado.] En vuestros largos viajes habéis prevalecido ante muchas adversidades, ¿no es cierto?}{Cómo adquirí el conocimiento no tiene ninguna trascendencia. [Se detiene un momento, en apariencia profundamente concentrado.] En vuestros largos viajes habéis prevalecido ante muchas adversidades, ¿no es cierto?}{}{}{}{ }
+{21}{Sí, así es.}{}{5}{}{25}{ }
+{25}{[Empieza a pasearse de un lado a otro, con las manos a la espalda.] Bueno, tenemos una situación problemática desde que estáis aquí. No estamos preparados... Existe una buena razón por la que sólo aceptamos estudiantes de edades muy tempranas, o aquellos que han llevado una vida acomodada. Viajeros como vos son poco frecuentes, y vuestro efecto sobre nuestros estudiantes es fácilmente controlable...}{[Empieza a pasearse de un lado a otro, con las manos a la espalda.] Bueno, tenemos una situación problemática desde que estáis aquí. No estamos preparados... Existe una buena razón por la que sólo aceptamos estudiantes de edades muy tempranas, o aquellos que han llevado una vida acomodada. Viajeros como vos son poco frecuentes, y vuestro efecto sobre nuestros estudiantes es fácilmente controlable...}{}{}{}{ }
+{26}{¿Adónde queréis llegar?}{}{5}{}{30}{ }
+{30}{No podemos tener aquí viviendo a mentes inmaduras que han sido influenciadas por el mundo exterior. Tulla necesita mantener su... su pureza filosófica, digamos, para mantener nuestra efectividad como refugio para la magia pura. Desde que habéis llegado a Tulla, ha surgido un problema con uno de nuestros antiguos alumnos...}{No podemos tener aquí viviendo a mentes inmaduras que han sido influenciadas por el mundo exterior. Tulla necesita mantener su... su pureza filosófica, digamos, para mantener nuestra efectividad como refugio para la magia pura. Desde que habéis llegado a Tulla, ha surgido un problema con uno de nuestros antiguos alumnos...}{}{}{}{ }
+{31}{¿Qué tiene que ver esto conmigo?}{}{5}{}{50}{ }
+{32}{¿Pureza filosófica? Eso me suena un tanto arrogante.}{}{5}{}{160}{ }
+{37}{E:}{}{1}{}{0}{lf2 1 }
+{40}{La magia perteneciente al más puro de los elementos, el agua. Vos debéis ser el trotamundos.}{La magia perteneciente al más puro de los elementos, el agua. Vos debéis ser la trotamundos.}{}{}{}{ }
+{41}{¿Cómo sabéis eso?}{}{5}{}{25}{ }
+{50}{Yo soy... aquí en Tulla no somos dados a crear conflictos. Ésta podría ser una situación difícil de negociar. ¿Me preguntaba si os importaría ayudarnos con este asunto?}{Yo soy... aquí en Tulla no somos dados a crear conflictos. Ésta podría ser una situación difícil de negociar. ¿Me preguntaba si os importaría ayudarnos con este asunto?}{}{}{}{ }
+{51}{Posiblemente. ¿Qué tendría que hacer?}{}{5}{}{60}{ }
+{59}{Me parece que no. Buenos días.}{}{5}{}{0}{lf2 1 }
+{60}{Tomé la discutible decisión de enviar fuera a uno de nuestros estudiantes para recuperar una gema que me sería útil en mi magia del Agua. Eso fue hace unos ciento veinte días.}{Tomé la discutible decisión de enviar fuera a uno de nuestros estudiantes para recuperar una gema que me sería útil en mi magia del Agua. Eso fue hace unos ciento veinte días.}{}{}{}{lf2 0 }
+{61}{¿Queréis que intente encontrarlo?}{}{5}{}{70}{ }
+{70}{[Suspira.] No es necesario. Ha vuelto, y está esperando en la entrada principal. Pero ha estado fuera demasiado tiempo, no podemos permitirle retomar sus estudios aquí... ¡Se ha contaminado con el mundo exterior! Por los dioses, ¡incluso lleva una armadura mejorada tecnológicamente!}{[Suspira.] No es necesario. Ha vuelto, y está esperando en la entrada principal. Pero ha estado fuera demasiado tiempo, no podemos permitirle retomar sus estudios aquí... ¡Se ha contaminado con el mundo exterior! Por los dioses, ¡incluso lleva una armadura mejorada tecnológicamente!}{}{}{}{ }
+{71}{Por favor, continuad.}{}{5}{}{80}{ }
+{80}{Como decía, no somos dados a crear conflictos. Lo que necesitamos de vos es que os encontréis con él y le convenzáis de que nos dé la gema, y de que se vaya pacíficamente. Éste ya no es lugar para él. Os daré una Túnica de Resistencia al Fuego en consideración por vuestra ayuda en este asunto.}{Como decía, no somos dados a crear conflictos. Lo que necesitamos de vos es que os encontréis con él y le convenzáis de que nos dé la gema, y de que se vaya pacíficamente. Éste ya no es lugar para él. Os daré una Túnica de Resistencia al Fuego en consideración por vuestra ayuda en este asunto.}{}{}{}{qu1142 1, gf2394 1 }
+{81}{Vale, lo haré.}{}{5}{}{100}{qu1142 2 }
+{82}{¿Y si no atiende a razones?}{}{5}{}{110}{ }
+{90}{¿Después de todo lo que ha tenido que pasar para traerte tu gema? ¡Serás cabrón!}{}{5}{}{140}{ }
+{91}{No creo que sea justo por vuestra parte hacerle esto después de lo que él hizo por vos.}{}{5}{}{140}{ }
+{99}{No me interesa hacer trabajos de este tipo para vos.}{}{5}{}{0}{ }
+{100}{¡Espléndido! Está esperando en la entrada principal. Volved con la gema y recibiréis la túnica.}{¡Espléndido! Está esperando en la entrada principal. Volved con la gema y recibiréis la túnica.}{}{}{}{ }
+{101}{¿Y si no atiende a razones?}{}{5}{}{110}{ }
+{102}{Va-le.}{}{5}{}{0}{ }
+{110}{Mi única preocupación es recuperar la gema.}{Mi única preocupación es recuperar la gema.}{}{}{}{ }
+{111}{De acuerdo, volveré con la gema.}{}{5}{}{0}{qu1142 2 }
+{112}{¿Y si se pone violento?}{}{5}{}{120}{ }
+{113}{Me parece increíble la frialdad con que tratáis este asunto.}{}{5}{}{130}{ }
+{119}{No me interesa hacer trabajos de este tipo para vos.}{}{5}{}{0}{ }
+{120}{Mi única preocupación es recuperar la gema. No me importa si él acepta su destino o no, es su destino, en cualquier caso. Albert ya conocía los riesgos cuando se ofreció voluntario.}{Mi única preocupación es recuperar la gema. No me importa si él acepta su destino o no, es su destino, en cualquier caso. Albert ya conocía los riesgos cuando se ofreció voluntario.}{}{}{}{gf2396 1 }
+{121}{De acuerdo, volveré con la gema.}{}{5}{}{0}{qu1142 2 }
+{129}{No me interesa hacer trabajos de este tipo para vos.}{}{5}{}{0}{ }
+{130}{La luz de la realidad es cruel. Es necesario mantener la pureza de la escuela aquí en Tulla. Albert ya conocía los riesgos cuando se ofreció voluntario.}{La luz de la realidad es cruel. Es necesario mantener la pureza de la escuela aquí en Tulla. Albert ya conocía los riesgos cuando se ofreció voluntario.}{}{}{}{gf2396 1 }
+{131}{De acuerdo, volveré con la gema.}{}{5}{}{0}{qu1142 2 }
+{139}{No me interesa hacer trabajos de este tipo para vos.}{}{5}{}{0}{ }
+{140}{La luz de la realidad es cruel. Es necesario mantener la pureza de la escuela aquí en Tulla. Albert ya conocía los riesgos cuando se ofreció voluntario.}{La luz de la realidad es cruel. Es necesario mantener la pureza de la escuela aquí en Tulla. Albert ya conocía los riesgos cuando se ofreció voluntario.}{}{}{}{gf2396 1 }
+{141}{De acuerdo, volveré con la gema.}{}{5}{}{0}{qu1142 2 }
+{142}{¿Y si se pone violento?}{}{5}{}{150}{ }
+{149}{No me interesa hacer trabajos de este tipo para vos.}{}{5}{}{0}{ }
+{150}{Mi única preocupación es recuperar la gema.}{Mi única preocupación es recuperar la gema.}{}{}{}{ }
+{151}{De acuerdo, volveré con la gema.}{}{5}{}{0}{qu1142 2 }
+{159}{No me interesa hacer trabajos de este tipo para vos.}{}{5}{}{0}{ }
+{160}{La verdad puede sonar arrogante para aquellos que no acostumbran a hablar claro.}{La verdad puede sonar arrogante para aquellos que no acostumbran a hablar claro.}{}{}{}{ }
+{161}{¿Entonces, por qué me estáis diciendo todo esto?}{}{5}{}{50}{ }
+{162}{No, creo que eres simplemente un cabrón sin escrúpulos.}{}{5}{}{170}{ }
+{170}{¿Tenemos que seguir con esta conversación infantil, o podemos pasar a asuntos más urgentes?}{¿Tenemos que seguir con esta conversación infantil, o podemos pasar a asuntos más urgentes?}{}{}{}{ }
+{171}{Vamos a dejarlo. ¿Decíais?}{}{5}{}{50}{ }
+{172}{Personalmente, prefiero una confrontación violenta a una conversación infantil.}{}{5}{}{0}{lf2 1, fl 179}
+{179}{Por favor, volved si decidís que queréis tener una conversación madura, niño.}{Por favor, volved si decidís que queréis tener una conversación madura, niña.}{}{}{}{ }
+{180}{¡Fabuloso! [Inspecciona la gema un momento.] Gracias por traérmela. Aquí tenéis la túnica que os prometí.}{¡Fabuloso! [Inspecciona la gema un momento.] Gracias por traérmela. Aquí tenéis la túnica que os prometí.}{}{}{}{in-2831 }
+{181}{Gracias.}{}{5}{}{0}{ }
+{182}{¿No os importa lo que ha pasado con vuestro estudiante?}{}{5}{}{190}{ }
+{190}{No especialmente. Él ya conocía los peligros de mezclarse con el mundo exterior.}{No especialmente. Él ya conocía los peligros de mezclarse con el mundo exterior.}{}{}{}{ }
+{191}{Ya veo. Buenos días, entonces.}{}{5}{}{0}{ }
+{200}{[La expresión en la cara de este hombre pasa de una seriedad contemplativa a una sonrisa medio disimulada.] Bien. SOY UN MAGO DEL AGUA. ¿QUIERES HACER ALGO POR MÍ?}{[La expresión en la cara de este hombre pasa de una seriedad contemplativa a una sonrisa medio disimulada.] Bien. SOY UN MAGO DEL AGUA. ¿QUIERES HACER ALGO POR MÍ?}{}{}{}{ }
+{201}{¿Vale?}{}{-4}{}{210}{ }
+{202}{No.}{}{-4}{}{0}{ }
+{210}{Hay un estudiante que recuperó... Uh, que nos trajo una gema nueva brillante. Quítasela, ¿vale? Y dile que se vaya, también...}{Hay un estudiante que recuperó... Uh, nos trajo una gema nueva brillante. Quítasela, ¿vale? Y dile que se vaya, también...}{}{}{}{qu1142 1, gf2394 1 }
+{211}{Vale.}{}{-4}{}{220}{qu1142 2 }
+{212}{¿Por qué?}{}{-4}{}{230}{ }
+{219}{No.}{}{-4}{}{0}{ }
+{220}{¡Tráela aquí y te daré una bonita túnica mágica! ¡Hace que el fuego no te haga daño!}{¡Tráela aquí y te daré una bonita túnica mágica! ¡Hace que el fuego no te haga daño!}{}{}{}{ }
+{221}{Vale.}{}{-4}{}{0}{ }
+{230}{Los asuntos que tratamos son complejos y vari... Uh, ¡tú tráela aquí y te daré una bonita túnica mágica! ¡Hace que el fuego no te haga daño!}{Los asuntos que tratamos son complejos y vari... Uh, ¡tú tráela aquí y te daré una bonita túnica mágica! ¡Hace que el fuego no te haga daño!}{}{}{}{ }
+{231}{¡Vale!}{}{-4}{}{0}{qu1142 2 }
+{232}{Eh... ¿No?}{}{-4}{}{0}{fl 240}
+{240}{Vale, vuelve si cambias de opinión. Buenos días.}{Vale, vuelve si cambias de opinión. Buenos días.}{}{}{}{ }
+{245}{Espectacular. ¡Trae aquí la gema y te daré una bonita túnica mágica! ¡Hace que el fuego no te haga daño!}{Espectacular. ¡Trae aquí la gema y te daré una bonita túnica mágica! ¡Hace que el fuego no te haga daño!}{}{}{}{ }
+{250}{¡Fabuloso! [Inspecciona la gema un momento.] Gracias por traérmela. Aquí está la túnica que te prometí.}{¡Fabuloso! [Inspecciona la gema un momento.] Gracias por traérmela. Aquí está la túnica que te prometí.}{}{}{}{in-2831 }
+{251}{Argh.}{}{-4}{}{0}{ }
+{260}{Soy V'ed Eckes, el Maestro de hidromancia aquí en Tulla.}{Soy V'ed Eckes, el Maestro de hidromancia aquí en Tulla.}{}{}{}{ }
+{261}{¿Hidromancia? Yo también estudio los procedimientos del Agua.}{}{5}{ma-29}{270}{ }
+{262}{¿Hidromancia? Yo también estudio los procedimientos del Agua.}{}{5}{ma30}{330}{ }
+{270}{Habéis sobresalido en todos los aspectos relacionados con el agua, sin embargo siento que vuestra aura mágica es débil.  Temo que hayáis sido contaminado por las nociones frívolas de la tecnología.  Una pena.  ...si alguna vez llegáis a mejorar vuestras habilidades mágicas, volved conmigo.  Hay estudios adicionales que os puedo ofrecer.}{Habéis sobresalido en todos los aspectos relacionados con el agua, sin embargo siento que vuestra aura mágica es débil.  Temo que hayáis sido contaminada por las nociones frívolas de la tecnología.  Una pena.  ...si alguna vez llegáis a mejorar vuestras habilidades mágicas, volved conmigo.  Hay estudios adicionales que os puedo ofrecer.}{}{}{}{ }
+{271}{Prefiero recorrer un camino equilibrado entre las dos.}{}{5}{}{280}{re-2 }
+{272}{Creo que la tecnología se convertirá en el pilar principal, con el tiempo.}{}{5}{}{320}{re-5 }
+{273}{Sigo trabajando para mejorar mis habilidades mágicas, señor.}{}{5}{}{310}{re+5 }
+{274}{E:}{}{1}{}{0}{ }
+{280}{Estáis en vuestro derecho, por supuesto. El camino de un hombre es suyo. Pero, a menos que os dediquéis completamente a las artes mágicas, no podéis esperar en alcanzar la Maestría.}{Estáis en vuestro derecho, por supuesto. El camino de un hombre, digo, de una mujer, es suyo. Pero, a menos que os dediquéis completamente a las artes mágicas, no podréis alcanzar en la Maestría.}{}{}{}{ }
+{281}{¿Qué conseguiré con la Maestría?}{}{5}{}{290}{ }
+{290}{Para llegar a ser Maestro, primero debéis pasar una difícil y peligrosa prueba.  Aquellos que triunfan son recompensados con un gran obsequio...  ¡El esfuerzo requerido para lanzar cada hechizo en la escuela de Maestría se reduce enormemente!}{Para llegar a ser Maestra, primero debéis pasar una difícil y peligrosa prueba.  Aquellos que triunfan son recompensados con un gran obsequio...  ¡El esfuerzo requerido para lanzar cada hechizo en la escuela de Maestría se reduce enormemente!}{}{}{}{lf3 1 }
+{291}{Ya veo.}{}{5}{}{300}{ }
+{300}{[Te contempla por un momento.] Sois el trotamundos, ¿no?}{[Te contempla por un momento.] Sois la trotamundos, ¿no?}{}{}{}{ }
+{301}{¿Cómo sabéis eso?}{}{5}{}{25}{ }
+{310}{Eso es acertado, desde luego. Si sois capaz de deshaceros de la contaminación de la tecnología, puede que todavía podáis alcanzar la Maestría en el arte de la hidromancia.}{Eso es acertado, desde luego. Si sois capaz de deshaceros de la contaminación de la tecnología, puede que todavía podáis alcanzar la Maestría en el arte de la hidromancia.}{}{}{}{ }
+{311}{¿Qué conseguiré con la Maestría?}{}{5}{}{290}{ }
+{320}{Ah, la ignorancia de la juventud. Bueno, el camino de un hombre, y sus opiniones, son suyas. Pero, a menos que os dediquéis completamente a las artes mágicas, no podéis esperar alcanzar la Maestría.}{Ah, la ignorancia de la juventud. Bueno, el camino de un hombre, digo, de una mujer, y sus opiniones, son suyas. Pero, a menos que os dediquéis completamente a las artes mágicas, no podéis esperar alcanzar la Maestría.}{}{}{}{ }
+{321}{¿Qué conseguiré con la Maestría?}{}{5}{}{290}{ }
+{330}{Sí, ya lo veo... vuestra aura es fuerte. ¿Quizás os gustaría intentar dominar la escuela de la magia del Agua?}{Sí, ya veo... vuestra aura es fuerte. ¿Quizás os gustaría intentar dominar la escuela de la magia del Agua?}{}{}{}{ }
+{331}{¿Qué conseguiré con la Maestría?}{}{5}{}{340}{ }
+{340}{Para llegar a ser Maestro, primero debéis pasar una difícil y peligrosa prueba.  Aquellos que triunfan son recompensados con un gran obsequio...  ¡El esfuerzo requerido para lanzar cada hechizo en la escuela de Maestría se reduce enormemente! ¿...Os interesa hacer la prueba?}{Para llegar a ser Maestra, primero debéis pasar una difícil y peligrosa prueba.  Aquellos que triunfan son recompensados con un gran obsequio...  ¡El esfuerzo requerido para lanzar cada hechizo en la escuela de Maestría se reduce enormemente! ¿...Os interesa hacer la prueba?}{}{}{}{ }
+{341}{Sí, me interesa.}{}{5}{}{360}{ }
+{349}{No creo, por lo menos de momento.}{}{5}{}{350}{ }
+{350}{Muy bien... [Te contempla un momento.] Sois el trotamundos, ¿no?}{Muy bien... [Te contempla un momento.] Sois la trotamundos, ¿no?}{}{}{}{ }
+{351}{¿Cómo sabéis eso?}{}{5}{}{25}{ }
+{360}{Debo advertiros, sin embargo...  Sólo podéis alcanzar la Maestría en una Escuela de Magia.  ¿Deseáis conseguir la Maestría en la escuela del Agua, sobre todas las otras?}{Debo advertiros, sin embargo...  Sólo podéis alcanzar la Maestría en una Escuela de Magia.  ¿Deseáis conseguir la Maestría en la escuela del Agua, sobre todas las otras?}{}{}{}{ }
+{361}{Sí.}{}{5}{}{370}{ }
+{369}{No creo, por lo menos de momento.}{}{5}{}{350}{ }
+{370}{Una decisión excelente. Tomad. [Un medallón aparece de repente en su mano] Coged este medallón. Cuando estéis preparado para enfrentaros a la prueba, ponéoslo y atravesad el portal en el centro de esta sala. Con esto empezaréis la prueba. Os deseo lo mejor.}{Una decisión excelente. Tomad. [Un medallón aparece de repente en su mano] Coged este medallón. Cuando estéis preparada para enfrentaros a la prueba, ponéoslo y atravesad el portal en el centro de esta sala. Con esto empezaréis la prueba. Os deseo lo mejor.}{}{}{}{in-2837, lf7 1, gf2411 1 }
+{371}{Gracias.}{}{5}{}{0}{ }
+{380}{¡Bien hecho! ¡Muy, pero que muy bien hecho! A muy pocos he tenido la alegría de felicitar en tal logro. Veréis que vuestra fuerza en nuestra escuela se ha incrementado al doble. Por ello, os costará la mitad de esfuerzo cuando lancéis un hechizo. De nuevo, os felicito.}{¡Bien hecho! ¡Muy, pero que muy bien hecho! A muy pocos he tenido la alegría de felicitar en tal logro. Veréis que vuestra fuerza en nuestra escuela se ha incrementado al doble. Por ello, os costará la mitad de esfuerzo cuando lancéis un hechizo. De nuevo, os felicito.}{}{}{}{ }
+{381}{Gracias.}{}{5}{qu1142 0}{390}{ }
+{382}{Gracias.}{}{5}{qa1142 1, qb1142 4}{400}{ }
+{390}{Hay... algo más...}{Hay... algo más...}{}{}{}{ }
+{391}{¿De qué se trata?}{}{5}{}{25}{ }
+{400}{¿Y como sigue... El otro asunto?}{¿Y como sigue... El otro asunto?}{}{}{}{ }
+{401}{He decidido hablar con vuestro estudiante por vos.}{}{5}{qu1142 1, ni5680}{100}{qu1142 2 }
+{402}{Yo... Eh... hablé con vuestro estudiante abiertamente. [Le das la gema.]}{}{5}{in5680}{180}{qu1142 4 }
+{403}{Sigo trabajando en ese asunto, señor.}{}{5}{}{0}{fl 405}
+{405}{Muy bien. Continuad, entonces...}{Muy bien. Continuad, entonces...}{}{}{}{ }
+{410}{Sí... A veces resulta difícil prepararse para tal prueba. Cuando os sintáis adecuadamente preparado, atravesad los arcos situados en el corazón de Tulla.  Recordad, debéis llevar puesto el medallón que creé para vos.}{Sí... A veces resulta difícil prepararse para tal prueba. Cuando os sintáis adecuadamente preparada, atravesad los arcos situados en el corazón de Tulla.  Recordad, debéis llevar puesto el medallón que creé para vos.}{}{}{}{ }
+{411}{Completaré mis preparativos y llevaré a cabo la prueba.}{}{5}{}{0}{ }
+{415}{Sí  ¿Qué hay?}{Sí  ¿Qué hay?}{}{}{}{ }
+{416}{Deseo alcanzar la Maestría en la magia del Agua.}{}{5}{lf3 1, ma30}{425}{ }
+{417}{Deseo alcanzar la Maestría en la magia del Agua.}{}{5}{lf3 1,ma-29}{435}{ }
+{418}{¿Qué significa alcanzar la Maestría en la magia del Agua?}{}{5}{lf3 0, ma30, gf2411 0}{445}{ }
+{419}{¿Qué significa alcanzar la Maestría en la magia del Agua?}{}{5}{lf3 0, ma-29}{460}{ }
+{424}{Nada. Debo irme.}{}{5}{}{0}{ }
+{425}{Para llegar a ser Maestro, primero debéis pasar una difícil y peligrosa prueba.  Aquellos que triunfan son recompensados con un gran obsequio...  ¡El esfuerzo requerido para lanzar cada hechizo en la escuela de Maestría se reduce enormemente! ¿...Os interesa hacer la prueba?}{Para llegar a ser Maestra, primero debéis pasar una difícil y peligrosa prueba.  Aquellos que triunfan son recompensados con un gran obsequio...  ¡El esfuerzo requerido para lanzar cada hechizo en la escuela de Maestría se reduce enormemente!  ¿...Os interesa hacer la prueba?}{}{}{}{ }
+{426}{Sí, me interesa.}{}{5}{}{360}{ }
+{428}{No en este momento.}{}{5}{qu1142 0}{390}{ }
+{429}{No en este momento.}{}{5}{qa1142 1, qb1142 4}{400}{ }
+{435}{Habéis sobresalido en todos los aspectos relacionados con el agua, sin embargo siento que vuestra aura mágica es débil.  Temo que hayáis sido contaminado por las nociones frívolas de la tecnología.  Una pena.  ...si llegáis a incrementar vuestras habilidades mágicas, volved a mí.}{Habéis sobresalido en todos los aspectos relacionados con el agua, sin embargo siento que vuestra aura mágica es débil.  Temo que hayáis sido contaminada por las nociones frívolas de la tecnología.  Una pena.  ...si llegáis a incrementar vuestras habilidades mágicas, volved a mí.}{}{}{}{ }
+{436}{Muy bien.}{}{5}{qu1142 0}{390}{ }
+{437}{Muy bien.}{}{5}{qa1142 1, qb1142 4}{400}{ }
+{445}{Para llegar a ser Maestro, primero debéis pasar una difícil y peligrosa prueba.  Aquellos que triunfan son recompensados con un gran obsequio...  ¡El esfuerzo requerido para lanzar cada hechizo en la escuela de Maestría se reduce enormemente! ¿...Os interesa hacer la prueba?}{Para llegar a ser Maestra, primero debéis pasar una difícil y peligrosa prueba.  Aquellos que triunfan son recompensados con un gran obsequio...  ¡El esfuerzo requerido para lanzar cada hechizo en la escuela de Maestría se reduce enormemente! ¿...Os interesa hacer la prueba?}{}{}{}{ }
+{446}{Sí.}{}{5}{}{450}{ }
+{448}{No creo.}{}{5}{qu1142 0}{390}{ }
+{449}{No creo.}{}{5}{qa1142 1, qb1142 4}{400}{ }
+{450}{Debo advertiros, sin embargo...  Sólo podéis obtener la Maestría en una Escuela de Magia.  ¿Deseáis alcanzar la Maestría en la escuela del Agua, sobre todas las otras?}{Debo advertiros, sin embargo...  Sólo podéis obtener la Maestría en una Escuela de Magia.  ¿Deseáis alcanzar la Maestría en la escuela del Agua, sobre todas las otras?}{}{}{}{ }
+{451}{Sí, lo deseo.}{}{5}{}{370}{ }
+{453}{Debo considerarlo más antes de tomar mi decisión.}{}{5}{qu1142 0}{390}{ }
+{454}{Debo considerarlo más antes de tomar mi decisión.}{}{5}{qa1142 1, qb1142 4}{400}{ }
+{460}{Aquellos que pasan una difícil prueba son recompensados con un gran obsequio. ¡El esfuerzo requerido para lanzar cada hechizo en la escuela de Maestría se reduce enormemente! Pero vuestra aura mágica es débil, temo que hayáis sido contaminado por las nociones frívolas de la tecnología. Si estáis interesado, volved a mí cuando os hayáis deshecho de esos procedimientos.}{Aquellos que pasan una difícil prueba son recompensados con un gran obsequio. ¡El esfuerzo requerido para lanzar cada hechizo en la escuela de Maestría se reduce enormemente! Pero vuestra aura mágica es débil, temo que hayáis sido contaminada por las nociones frívolas de la tecnología. Si estáis interesada, volved a mí cuando os hayáis deshecho de esos procedimientos.}{}{}{}{lf3 1 }
+{461}{Muy bien.}{}{5}{qu1142 0}{390}{ }
+{462}{Muy bien.}{}{5}{qa1142 1, qb1142 4}{400}{ }
+

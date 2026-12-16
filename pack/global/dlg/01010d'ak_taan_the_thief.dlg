@@ -1,0 +1,166 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Me dijeron que podría encontrar a D'ak Taan aquí.}{}{5}{ qu1005 1}{6}{}
+{3}{Me dijeron que podría encontrar a D'ak Taan aquí.}{}{5}{qu1005 2}{6}{}
+{4}{Sólo buscaba algo de compañía.}{}{5}{}{10}{}
+{5}{E:}{}{5}{}{0}{}
+{6}{¿Y qué asunto tendrías tú con D'ak Taan, si estuviera aquí?}{¿Y qué asunto tendrías tú con D'ak Taan, si estuviera aquí?}{}{}{}{}
+{7}{Esperaba tener una charla entre ladrones.}{}{5}{}{15}{}
+{8}{Al parecer, tiene algo que necesito.}{}{5}{}{20}{}
+{9}{He sido enviado por el alcalde de Raíz Negra.}{}{5}{}{23}{}
+{10}{Aquí no encontrarás conversaciones educadas, amigo mío  Somos ladrones, y pocos hablan nuestra lengua.}{Aquí no encontrarás conversaciones educadas, amiga mía  Somos ladrones, y pocos hablan nuestra lengua.}{}{}{}{}
+{11}{Lo siento, os había tomado por un hatajo de idiotas.}{}{5}{}{117}{re -10}
+{12}{Sí, ya sé quienes sois. Busco a D'ak Taan.}{}{5}{qu1005 2}{6}{}
+{13}{Sí, ya sé quienes sois. Busco a D'ak Taan.}{}{5}{qu1005 1}{6}{}
+{14}{E:}{}{5}{}{0}{}
+{15}{Ya veo...  ¿Así que te crees un ladrón, eh?}{Ya veo...  ¿Así que te crees una ladrona, eh?}{}{}{}{}
+{16}{Tienes suerte de no tener nada en los bolsillos.}{}{5}{ch 15}{26}{}
+{17}{Tienes suerte de no tener nada en los bolsillos.}{}{5}{ch-14}{30}{re -5}
+{18}{Sí, pero podría aprender mucho de D'ak Taan.}{}{5}{}{34}{}
+{19}{Lo bastante para poder ver la cuadrilla de borrachines que estáis hechos.}{}{5}{}{117}{re -10}
+{20}{De veras. Bueno, yo soy D'ak Taan, y tengo muchas cosas. ¿Qué estás buscando?}{De veras. Bueno, yo soy D'ak Taan, y tengo muchas cosas. ¿Qué estás buscando?}{}{}{}{}
+{21}{Una daga muy especial.}{}{5}{}{38}{}
+{22}{¿Qué tienes disponible?}{}{5}{}{41}{}
+{23}{¿El alcalde?  ¡Ja!  Un gran amigo mío.  Yo soy D'ak Taan, y por tu bien, espero que no estés aquí para defender su honor.}{¿El alcalde?  ¡Ja!  Un gran amigo mío.  Yo soy D'ak Taan, y por tu bien, espero que no estés aquí para defender su honor.}{}{}{}{}
+{24}{Difícilmente. Solamente estoy aquí para disponer de ti.}{}{5}{}{}{co, fl 126}
+{25}{Solamente estoy aquí para recuperar algo de su propiedad.}{}{5}{}{45}{}
+{26}{¡Bravatas!  Una característica noble para alguien como nosotros.  ¡Bienvenido!  Soy D'ak Taan.  ¿Cómo puedo ayudarte?}{¡Bravatas!  Una característica noble para alguien como nosotros.  ¡Bienvenida!  Soy D'ak Taan.  ¿Cómo puedo ayudarte?}{}{}{}{}
+{27}{Estoy buscando una daga muy especial..}{}{5}{}{38}{}
+{28}{Siempre busco trabajo.}{}{5}{}{49}{}
+{29}{¿Qué tal está el robo por aquí?}{}{5}{}{52}{}
+{30}{Mmm...  Dudo que tengas el talento necesario para respaldar lo que dice tu lengua.}{Mmm...  Dudo que tengas el talento necesario para respaldar lo que dice tu lengua.}{}{}{}{}
+{31}{¿Una prueba, entonces?}{}{5}{}{56}{}
+{32}{Me aseguraré de examinar la tuya cuando te la corte.}{}{5}{}{}{co, fl 126}
+{33}{E:}{}{5}{}{0}{}
+{34}{Yo soy D'ak Taan, y tengo poco tiempo para los aduladores.  Los verdaderos ladrones no rinden homenaje a nadie.}{Yo soy D'ak Taan, y tengo poco tiempo para los aduladores.  Los verdaderos ladrones no rinden homenaje a nadie.}{}{}{}{}
+{35}{¿Quizás querrías probar mis habilidades?}{}{5}{}{56}{}
+{36}{Divertido. Como si tuvieses alguna idea.}{}{5}{}{117}{re -10}
+{37}{E:}{}{5}{}{0}{}
+{38}{¿Una daga?  D'ak Taan tiene muchas dagas, pero quizás no todas a la venta.  Háblame de ella.}{¿Una daga?  D'ak Taan tiene muchas dagas, pero quizás no todas a la venta.  Háblame de ella.}{}{}{}{}
+{39}{Pertenecía al alcalde de Raíz Negra.  La necesito.}{}{5}{}{45}{}
+{40}{E:}{}{5}{}{0}{}
+{41}{Hace poco que hemos, uh, "visitado" Raíz Negra.  El alcalde fue el más "hospitalario".   Conseguimos una gran recompensa por nuestros esfuerzos.}{Hace poco que hemos, uh, "visitado" Raíz Negra.  El alcalde fue el más "hospitalario".   Conseguimos una gran recompensa por nuestros esfuerzos.}{}{}{}{}
+{42}{Me interesa obtener la daga del alcalde..}{}{5}{}{45}{}
+{43}{¿Ha quedado algo por aquí que robar?}{}{5}{}{49}{}
+{44}{E:}{}{5}{}{0}{}
+{45}{Y si la tuviera, ¿cómo pretendes obtenerla?}{Y si la tuviera, ¿cómo pretendes obtenerla?}{}{}{}{}
+{46}{La compraré. Dime tu precio.}{}{5}{}{71}{}
+{47}{Saquearé tu cadáver para ello..}{}{5}{}{}{co, fl 126}
+{48}{¿Tal vez pueda hacer algo por ti?}{}{5}{}{78}{}
+{49}{De hecho, hay una oportunidad a tu disposición, si estás a la altura del reto.}{De hecho, hay una oportunidad a tu disposición, si estás a la altura del reto.}{}{}{}{}
+{50}{Háblame de ella.}{}{5}{}{78}{}
+{51}{E:}{}{5}{}{0}{}
+{52}{¡Excelente!  Hace poco tuvimos una suerte increíble en Raíz Negra.}{¡Excelente!  Hace poco tuvimos una suerte increíble en Raíz Negra.}{}{}{}{}
+{53}{Interesante, estoy buscando una daga que procede de allí.}{}{5}{qa1005 1, qb1005 4}{38}{}
+{54}{¿Ha quedado algo que robar?}{}{5}{}{49}{}
+{55}{E:}{}{5}{}{0}{}
+{56}{Siempre estoy interesado en los pequeños juegos.   Hay ciertas tareas que necesito que se hagan...}{Siempre estoy interesado en los pequeños juegos.   Hay ciertas tareas que necesito que se hagan...}{}{}{}{}
+{57}{No tengo ninguna duda de que seré capaz de hacerlo.}{}{5}{}{78}{}
+{58}{He cambiado de opinión. Adiós.}{}{5}{}{0}{}
+{61}{Al oeste de la ciudad, hay una pequeña granja donde vive un viejo mago menor. En su casa hay un cofre.  Tráeme su contenido. Podríamos hacerlo nosotros, por supuesto, pero los Guardias de Tarant de Raíz Negra nos vigilan de cerca estos días.}{Al oeste de la ciudad, hay una pequeña granja donde vive un viejo mago menor. En su casa hay un cofre.  Tráeme su contenido. Podríamos hacerlo nosotros, por supuesto, pero los Guardias de Tarant de Raíz Negra nos vigilan de cerca estos días..}{}{}{}{qu1006 1}
+{62}{¿Y qué saco yo de todo esto?}{}{5}{}{65}{}
+{63}{Olvídalo, me marcho.}{}{5}{}{0}{}
+{65}{Si tienes éxito te daré todo lo que "conseguimos" hace poco en Raíz Negra, incluyendo algunos de los objetos personales del alcalde.}{Si tienes éxito te daré todo lo que "conseguimos" hace poco en Raíz Negra, incluyendo algunos de los objetos personales del alcalde.}{}{}{}{}
+{66}{Considéralo hecho. Volveré cuando acabe el trabajo.}{}{5}{}{0}{qu1006 2, lf5 1}
+{67}{De hecho, lo tengo aquí mismo...}{}{5}{in 5604}{170}{lf9 1}
+{68}{No me interesa. Adiós.}{}{5}{}{0}{}
+{71}{Se me podría convencer para que lo vendiera, pero tendrías que comprarme todo el lote de Raíz Negra, no sólo la daga...}{Se me podría convencer para que lo vendiera, pero tendrías que comprarme todo el lote de Raíz Negra, no sólo la daga...}{}{}{}{}
+{72}{Continúa.}{}{5}{}{74}{}
+{73}{E:}{}{5}{}{0}{}
+{74}{También tengo que tener tu solemne promesa de que no venderás los objetos en Raíz Negra.  Si siguen su rastro hasta mí, tendría forzosamente que matarte.}{También tengo que tener tu solemne promesa de que no venderás los objetos en Raíz Negra.  Si siguen su rastro hasta mí, tendría forzosamente que matarte.}{}{}{}{}
+{75}{Entendido. ¿Cuánto quieres por el lote?}{}{5}{}{94}{}
+{76}{Tus amenazas son ridículas.}{}{5}{}{}{co, fl 126}
+{77}{Demasiado complicado para mi gusto. Adiós.}{}{5}{}{0}{}
+{78}{Hay dos trabajos, pero sólo puedes elegir uno, así que hazlo con cuidado. Uno es para un buen ladrón, y otro para un maestro del comercio.  ¿Y es que hay realmente alguna diferencia entre ambos?}{Hay dos trabajos, pero sólo puedes elegir uno, así que hazlo con cuidado. Uno es para un buen ladrón, y otro para un maestro del comercio.  ¿Y es que hay realmente alguna diferencia entre ambos?}{}{}{}{}
+{79}{No hay ningún ladrón que me supere.}{}{5}{}{61}{}
+{80}{Ningún precio de un mercader está a salvo de mí.}{}{5}{}{82}{}
+{81}{E:}{}{5}{}{0}{}
+{82}{Como ladrones, necesitamos mucho los venenos.  Desgraciadamente, Grunwalde es el único hombre en Raíz Negra que fabrica venenos, y no quiere vendernos ninguno. Consigue que te venda alfo de veneno, y tráemelo.}{Como ladrones, necesitamos mucho los venenos.  Desgraciadamente, Grunwalde es el único hombre en Raíz Negra que fabrica venenos, y no quiere vendernos ninguno. Consigue que te venda alfo de veneno, y tráemelo.}{}{}{}{qu1007 1}
+{83}{¿Y qué saco yo de todo esto?}{}{5}{}{88}{}
+{84}{No me interesa. Adiós.}{}{5}{}{0}{}
+{88}{Si tienes éxito te daré todo lo que "conseguimos" hace poco en Raíz Negra, incluyendo algunos de los objetos personales del alcalde.}{Si tienes éxito te daré todo lo que "conseguimos" hace poco en Raíz Negra, incluyendo algunos de los objetos personales del alcalde.}{}{}{}{}
+{89}{Eso está hecho.}{}{5}{}{0}{qu1007 2, lf6 1}
+{90}{De hecho, ya tengo el veneno...}{}{5}{in 3611}{170}{lf10 1}
+{91}{No me interesa. Adiós.}{}{5}{}{0}{}
+{94}{El precio es de 300 monedas.}{El precio es de 300 monedas.}{}{}{}{}
+{95}{Me parece bien.}{}{5}{$$300}{101}{lf3 1}
+{96}{Me parece bien.}{}{5}{$$-299}{113}{}
+{97}{Yo pensaba en 200.}{}{5}{ ha -9}{101}{}
+{98}{Yo pensaba en 200.}{}{5}{ha 10}{105}{lf1 1}
+{99}{Yo no podría pagar más de 150.}{}{5}{ha -14}{101}{}
+{100}{Yo no podría pagar más de 150.}{}{5}{ha 15}{105}{lf2 1}
+{101}{El precio está establecido en 300, y ni una moneda menos. ¿De acuerdo?}{El precio está establecido en 300, y ni una moneda menos. ¿De acuerdo?}{}{}{}{}
+{102}{Trato hecho. 300 monedas.}{}{5}{$$300}{111}{$$-300, lf3 1}
+{103}{Trato hecho. 300 monedas.}{}{5}{$$-299}{113}{lf3 1}
+{104}{No me gusta ese precio. Es hora de irse.}{}{5}{}{0}{}
+{105}{¡Claro! El precio está fijado. ¿Podríamos cerrar el trato?}{¡Claro! El precio está fijado. ¿Podríamos cerrar el trato?}{}{}{}{}
+{106}{Trato hecho. 200 monedas.}{}{5}{lf1 1, $$200}{111}{$$-200}
+{107}{Trato hecho. 200 monedas.}{}{5}{lf1 1, $$-199}{113}{}
+{108}{Trato hecho. 150 monedas.}{}{5}{lf2 1, $$150}{111}{$$-150}
+{109}{Trato hecho. 150 monedas.}{}{5}{lf2 1, $$-149}{113}{}
+{110}{E:}{}{5}{}{0}{}
+{111}{Muy bien. Todos tuyos.}{Muy bien. Todos tuyos.}{}{}{}{in -5602, in -5602, in -5602, in -2002, qu1005 3}
+{112}{Ha sido un placer hacer negocios contigo. Adiós.}{}{5}{}{0}{lf11 1}
+{113}{Lo siento.  Parece que no tienes bastante dinero.  Vuelve cuando puedas acabar la transacción.}{Lo siento.  Parece que no tienes bastante dinero.  Vuelve cuando puedas acabar la transacción.}{}{}{}{}
+{114}{Hablemos de las otras opciones. Necesito esa daga, de verdad.}{}{5}{lf7 0, lf8 0}{45}{}
+{115}{E:}{}{5}{}{0}{}
+{116}{}{}{}{}{}{}
+{117}{Tener mucha labia hará que te rajen la garganta... forastero.  La próxima vez, estás muerto.}{Tener mucha labia hará que te rajen la garganta... forastera.  La próxima vez, estás muerta.}{}{}{}{}
+{118}{Perdona mi insolencia, por favor. }{}{5}{}{121}{}
+{119}{Seguramente necesitarías conseguir más amigos que te ayuden.}{}{5}{}{}{co, fl 126}
+{120}{E:}{}{5}{}{0}{}
+{121}{Sólo una vez.  Dí a qué vienes, y ten tus manos a la vista.}{Sólo una vez.  Dí a qué vienes, y ten tus manos a la vista.}{}{}{}{}
+{122}{Necesito una daga.}{}{5}{qa1005 1, qb1005 3}{38}{}
+{123}{Sólo busco trabajo.}{}{5}{}{49}{}
+{124}{Parece ser que no puedo tomarte en serio, fanfarrón.}{}{5}{}{}{co, fl 126}
+{125}{E:}{}{5}{}{0}{}
+{126}{Tonto.  Para probar, D'ak Taan es el hombre equivocado.  Has asegurado tu propia muerte.}{Tonta.  Para probar, D'ak Taan es el hombre equivocado.  Has asegurado tu propia muerte.}{}{}{}{}
+{127}{}{}{}{}{}{}
+{128}{Ah... has vuelto.  ¿Qué tienes para mí?}{Ah... has vuelto.  ¿Qué tienes para mí?}{}{}{}{}
+{129}{Aquí está el veneno.  Me gustaría que me pagaras.}{}{5}{in 3611, lf6 1}{147}{in 3611, qu1007 4}
+{130}{Aquí está la estatua del mago menor.  Págame..}{}{5}{in 5604, lf5 1}{147}{in 5604, qu1006 4}
+{131}{He fallado en mi misión, ya no se puede conseguir el veneno.}{}{5}{qu1007 6}{}{fl 180}
+{132}{He fallado en mi misión, ya no se puede conseguir la estatua.}{}{5}{qu1006 6}{}{fl 180}
+{133}{Aún nada, me temo.}{}{5}{}{149}{}
+{134}{He venido a mataros a todos. Adiós.}{}{5}{in 4001}{}{fl 126, re -20, co}
+{135}{He cambiado de opinión. ¿Puedo comprar la daga?}{}{5}{lf1 0, lf2 0, lf3 0, lf5 1, qa1005 1}{94}{lf7 1}
+{136}{He cambiado de opinión. ¿Puedo comprar la daga?}{}{5}{lf1 0, lf2 0, lf3 0, lf6 1, qa1005 1}{94}{lf8 1}
+{137}{He regresado para adquirir los objetos de los que habíamos hablado.}{}{5}{lf1 1, lf7 1}{105}{}
+{138}{He regresado para adquirir los objetos de los que habíamos hablado.}{}{5}{lf2 1, lf7 1}{105}{}
+{139}{He regresado para adquirir los objetos de los que habíamos hablado.}{}{5}{lf3 1, lf7 1}{101}{}
+{140}{He regresado para adquirir los objetos de los que habíamos hablado.}{}{5}{lf1 1, lf8 1}{105}{}
+{141}{He regresado para adquirir los objetos de los que habíamos hablado.}{}{5}{lf2 1, lf8 1}{105}{}
+{142}{He regresado para adquirir los objetos de los que habíamos hablado.}{}{5}{lf3 1, lf8 1}{101}{}
+{143}{E:}{}{5}{}{0}{}
+{147}{Muy bien hecho. Te has ganado estos objetos...}{Muy bien hecho. Te has ganado estos objetos...}{}{}{}{in -5602, in -5602, in-5602, in -2002, qu1005 3}
+{148}{Gracias. Me voy.}{}{5}{}{0}{}
+{149}{Entonces, ¿por qué me haces perder el tiempo?  Vuelve cuando hayas acabado el trabajo.}{Entonces, ¿por qué me haces perder el tiempo?  Vuelve cuando hayas acabado el trabajo.}{}{}{}{}
+{150}{E:}{}{5}{}{0}{}
+{151}{Vuelves a visitarnos... te sugiero que nos digas por qué. Rápido.}{Vuelves a visitarnos... te sugiero que nos digas por qué. Rápido.}{}{}{}{}
+{152}{Estoy buscando una daga en particular.}{}{5}{lf1 0, lf2 0, lf3 0, qu 1005 2}{38}{}
+{153}{Me estaba preguntando si tendríais algún trabajo para mí.}{}{5}{qu 1005 2}{49}{}
+{154}{He vuelto para liquidaros a ti y a tu patética pandilla.}{}{5}{}{}{co, fl 126}
+{155}{He regresado para adquirir los objetos de los que habíamos hablado.}{}{5}{lf1 1}{105}{}
+{156}{He regresado para adquirir los objetos de los que habíamos hablado.}{}{5}{lf2 1}{105}{}
+{157}{He regresado para adquirir los objetos de los que habíamos hablado.}{}{5}{lf3 1}{101}{}
+{158}{E:}{}{5}{}{0}{}
+{161}{Los ladrones inteligentes nunca hacen negocios dos veces con la misma persona. Que tengas un buen día.}{Los ladrones inteligentes nunca hacen negocios dos veces con la misma persona. Que tengas un buen día.}{}{}{}{}
+{162}{Saludos, desconocido.  Soy D'ak Taan.  Ha llegado a mis oídos que podrías tener algunos objetos que necesito... una botella de veneno... o una estatua... Puede que yo también tenga algo que tú necesites.}{Saludos, desconocida.  Soy D'ak Taan.  Ha llegado a mis oídos que podrías tener algunos objetos que necesito... una botella de veneno... o una estatua... Puede que yo también tenga algo que tú necesites.}{}{}{}{}
+{163}{Sí, tengo el veneno.}{}{5}{in 3611, ni 5604}{170}{}
+{164}{Sí, tengo la estatua.}{}{5}{in 5604, ni 3611}{170}{}
+{165}{Sí, tengo ambos objetos.}{}{5}{in 3611, in 5604}{170}{}
+{166}{E:}{}{5}{}{0}{}
+{170}{Espléndido.  Estoy muy interesado en esto. Te lo cambiaré por algunos de los objetos que "conseguimos" en Raíz Negra, incluyendo algunos de los objetos personales del alcalde. ¿De acuerdo?}{Espléndido.  Estoy muy interesado en esto. Te lo cambiaré por algunos de los objetos que "conseguimos" en Raíz Negra, incluyendo algunos de los objetos personales del alcalde. ¿De acuerdo?}{}{}{}{}
+{171}{Te cambiaré los objetos por el veneno...}{}{5}{in 3611, lf10 1}{147}{in 3611}
+{172}{Te cambiaré los objetos por la estatua...}{}{5}{in 5604, l9 1}{147}{in 5604}
+{173}{Quizás en otra ocasión.}{}{5}{}{0}{}
+{178}{¡Te avisé de que no vendieras los objetos en Raíz Negra!  ¡Ahora morirás!}{¡Te avisé de que no vendieras los objetos en Raíz Negra!  ¡Ahora morirás!}{}{}{}{}
+{180}{Ya no tienes nada que hacer aquí, ahora lárgate.}{Ya no tienes nada que hacer aquí, ahora lárgate.}{}{}{}{}
+{185}{Hola de nuevo.  Ha llegado a mis oídos que podrías tener algunos objetos que necesito... una botella de veneno... o una estatua...}{Hola de nuevo.  Ha llegado a mis oídos que podrías tener algunos objetos que necesito... una botella de veneno... o una estatua...}{}{}{}{}
+{186}{Sí, tengo el veneno.}{}{5}{in 3611, ni 5604}{170}{}
+{187}{Sí, tengo el veneno.}{}{5}{in 5604, ni 3611}{170}{}
+{188}{Sí, tengo ambos objetos.}{}{5}{in 3611, in 5604}{170}{}
+{191}{E:}{}{5}{}{0}{}
+{200}{[El ladrón parece molesto por tu estado mental.]  Uggh.  Un idiota.  A D'ak Taan no le gusta derramar la sangre de idiotas como tú, pero lo hará. Te sugiero que te marches...}{[El ladrón parece molesto por tu estado mental.]  Uggh.  Un idiota.  A D'ak Taan no le gusta derramar la sangre de idiotas como tú, pero lo hará. Te sugiero que te marches...}{}{}{}{}
+{201}{¡No antes que yo aplastar tu cráneo!}{}{-4}{}{}{co, fl 126}
+{202}{E:}{}{-4}{}{0}{}
+

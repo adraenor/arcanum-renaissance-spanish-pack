@@ -1,0 +1,18 @@
+name: Validate Spanish pack
+on: [workflow_dispatch, pull_request]
+permissions:
+  contents: read
+jobs:
+  offline:
+    strategy:
+      matrix:
+        os: [ubuntu-24.04, windows-2022, macos-15]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 build.py
+      - name: Verify packaged texts
+        shell: bash
+        run: python3 -m zipfile -t dist/*.zip

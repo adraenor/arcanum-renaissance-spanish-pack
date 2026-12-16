@@ -1,0 +1,46 @@
+{1}{Hola. Bienvenido a P. Schuyler e Hijos, comerciantes de lo raro y lo hermoso. Me llamo James Kingsford. ¿En qué puedo ayudarle?}{Hola. Bienvenida a P. Schuyler e Hijos, comerciantes de lo raro y lo hermoso. Me llamo James Kingsford. ¿En qué puedo ayudarla?}{}{}{}{}
+{2}{Hola.  Me gustaría hablar con alguien acerca de este anillo.}{}{5}{in 2804, lf1 0}{10}{}
+{3}{Hola. Me gustaría hablar con alguien sobre un anillo que yo tenía.}{}{5}{ni 2804, lf1 0}{10}{}
+{4}{Mirad, LA VERDAD es que necesito hablar con alguien sobre este anillo...}{}{5}{in 2804, lf1 1}{20}{}
+{5}{Mirad, LA VERDAD es que necesito hablar con alguien sobre un anillo yo tenía...}{}{5}{ni 2804, lf1 1}{20}{}
+{6}{Uh... Oídme bien, Sr. Kingsford. Os RECOMIENDO que me dejéis entrar ahí...}{}{5}{lf1 1, lf2 0}{27}{}
+{8}{Uh... Yo tener preguntas zobre anillo...}{}{-4}{}{64}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{¿En qué puedo ayudarle, exactamente?  ¿Vos comprasteis el anillo a P. Schuyler e Hijos?}{¿En qué puedo ayudarla, exactamente?  ¿Vos comprasteis el anillo a P. Schuyler e Hijos?}{}{}{}{}
+{11}{No exactamente. El anillo me fue entregado por... err... alguien...}{}{5}{}{15}{}
+{15}{Lo siento mucho, pero nosotros no garantizamos la calidad de nuestros productos a menos que nos hayan sido comprados directamente a nosotros. Si no necesita nada más, debo volver a mi trabajo...}{Lo siento mucho, pero nosotros no garantizamos la calidad de nuestros productos a menos que nos hayan sido comprados directamente a nosotros. Si no necesita nada más, debo volver a mi trabajo...}{}{}{}{}
+{16}{No, vos no lo entendéis. ¿Quizás si hablara directamente con el Sr. Schuyler?}{}{5}{}{20}{}
+{20}{Me temo que eso es prácticamente imposible. Los Schuyler son hombres extremadamente ocupados, y YO SÉ que no pueden ser molestados por una tontería como sus preocupaciones por un objeto que ni siquiera comprasteis vos...}{Me temo que eso es prácticamente imposible. Los Schuyler son hombres extremadamente ocupados, y YO SÉ que no pueden ser molestados por una tontería como sus preocupaciones por un objeto que ni siquiera comprasteis vos...}{}{}{}{}
+{21}{¡Pero esperad! Solamente necesito saber quién...}{}{5}{}{}{lf1 1, fl 25}
+{25}{Me alegra mucho que pasáseis por aquí de todas formas. Puede curiosear por la tienda todo lo que quiera. Que tenga un buen día...}{Me alegra mucho que pasáseis por aquí de todas formas. Puede curiosear por la tienda todo lo que quiera. Que tenga un buen día...}{}{}{}{gf1018 1}
+{27}{[Tú entonación parece interesarle] ¿Oh, en serio? ¿Y en qué os basáis para RECOMENDARME que os deje entrar?}{[Tú entonación parece interesarle] ¿Oh, en serio? ¿Y en qué os basáis para RECOMENDARME que os deje entrar?}{}{}{}{}
+{28}{Soy de las autoridades Tarantianas. Estamos realizando una investigación...}{}{5}{}{34}{}
+{29}{Me baso en que de lo contrario vais a sangrar...}{}{5}{}{}{co, fl 32}
+{30}{Por ninguna razón en particular. Que tenga un buen día, señor...}{}{5}{}{0}{}
+{32}{¡No voy a permitir que me amenacéis así señor! ¡Defendeos!}{¡¡No voy a permitir que me amenacéis así señora! ¡Defendeos!}{}{}{}{}
+{34}{[Parece algo alterado.] ¿L-l-las autoridades...? ¿Por qué...?  [Se serena un poco.]  Entiendo. Bueno, si ése es el caso, pido ver vuestras credenciales, señor...}{[Parece algo alterado.] ¿L-l-las autoridades...? ¿Por qué...?  [Se serena un poco.]  Entiendo. Bueno, si ése es el caso, pido ver vuestras credenciales, señora...}{}{}{}{}
+{35}{Vos no estáis en disposición de pedir nada. Abrid esas puertas...}{}{5}{ps 4}{44}{}
+{36}{Vos no estáis en disposición de pedir nada. Abrid esas puertas...}{}{5}{ps -3}{40}{lf2 1}
+{37}{[Revisas en tu chaqueta.] Me parece que las he extraviado...}{}{5}{}{40}{}
+{38}{Esta investigación ha terminado. Que pase un buen día...}{}{5}{}{0}{}
+{40}{[Sonríe con satisfacción, sin estar convencido de tu intento.] Comprendo... err, alguacil. Mirad amigo mío... Si os vais ahora mismo, no llamaré a las autoridades DE VERDAD para que os veáis de patitas en la calle. ¿Hemos acabado ya?}{[Sonríe con satisfacción, sin estar convencido de tu intento.] Comprendo... Err, alguacil. Mirad amiga mía... Si os vais ahora mismo, no llamaré a las autoridades DE VERDAD para que os veáis de patitas en la calle. ¿Hemos acabado ya?}{}{}{}{}
+{41}{Sí, me parece que no tengo otra opción que matarte...}{}{5}{}{}{co, fl 32}
+{42}{Sí, seguiré mi camino...}{}{5}{}{0}{}
+{44}{[El ardid parece surtir efecto.]  Uh... Mirad, ¡yo no tengo NADA que ver con lo que pasa ahí abajo! Yo solamente trabajo aquí arriba, vigilo la puerta...}{[El ardid parece surtir efecto.]  Uh... Mirad, ¡yo no tengo NADA que ver con lo que pasa ahí abajo! Yo solamente trabajo aquí arriba, vigilo la puerta...}{}{}{}{}
+{45}{¿Qué es lo que está pasando ahí abajo exactamente, Sr. Kingsford?}{}{5}{}{47}{}
+{47}{¡No! ¡No puedo decir nada! E-Ellos... Me hicieron algo... Si os lo cuento, entonces... ¡Por favor, no me hagáis deciros nada más! [Te entrega una llave.]  ¡Por favor, tomad esto nada más y dejad que me vaya...!}{¡No! ¡No puedo decir nada! E-ellos... Me hicieron algo... Si os lo cuento, entonces... ¡Por favor, no me hagáis deciros nada más! [Te entrega una llave.]  ¡Por favor, tomad esto nada más y dejad que me vaya...!}{}{}{}{in -4403}
+{48}{Muy bien, James. Podéis iros. Ya me encargaré yo de esto...}{}{5}{}{-9}{}
+{49}{Lo siento, ¡pero vais a tener que contármelo TODO!}{}{5}{}{53}{}
+{51}{¡Gracias! ¡Me voy, y prometo que nunca volveré...!}{¡Gracias! ¡Me voy, y prometo que nunca volveré...!!}{}{}{}{}
+{53}{Oh no, por Dios... [Se acerca más. Susurrando.]  De acuerdo, tal vez si no lo oyen. ¡Son unos monstruos! ¡No tenéis idea de lo que ocurre ahí abajo! Yo solamente trabajo para ellos porque tuve mala suerte y mi familia necesitaba el dinero. Pero si lo hubiera sabido... ¡Hubiera preferido morirme de hambre que saber lo que sé!}{Oh no, por Dios... [Se acerca más. Susurrando.]  De acuerdo, tal vez si no lo oyen. ¡Son unos monstruos! ¡No tenéis idea de lo que ocurre ahí abajo! Yo solamente trabajo para ellos porque tuve mala suerte y mi familia necesitaba el dinero. Pero si lo hubiera sabido... ¡Hubiera preferido morirme de hambre que saber lo que sé!}{}{}{}{}
+{54}{¿El qué? ¡Qué pasa! ¿Qué hay de extraño en P. Schuyler e Hijos?}{}{5}{}{56}{}
+{56}{[Está sudando, silbando a través de sus dientes.] Ellos no son lo que aparentan, ellos HACEN cosas... ¡Oh, Dios mío!  ¡NO! ¡OS DIJE QUE SI HABLABA, ELLOS LO SABRÍAN! ¡DUELE! ¡OH DIOS SANTO, CÓMO DUELE!}{[Está sudando, silbando a través de sus dientes.] Ellos no son lo que aparentan, ellos HACEN cosas... ¡Oh, Dios mío!  ¡NO! ¡OS DIJE QUE SI HABLABA, ELLOS LO SABRÍAN! ¡DUELE! ¡OH DIOS SANTO, CÓMO DUELE!}{}{}{}{}
+{57}{¿Qué...? ¿Qué pasa?}{}{5}{}{-4}{}
+{59}{¡Es veneno!  ¡Oh, el dolor...!  ¡DIOS MÍO, AYÚDAMe...!}{¡Es veneno!  ¡Oh, el dolor...!  ¡DIOS MÍO, AYÚDAMe...!}{}{}{}{}
+{60}{¿Qué puedo hacer? James, ¿qué puedo hacer...?}{}{5}{}{}{nk, fl 62}
+{61}{Ah. Parece que finalmente vas a recibir tu merecida recompensa, muchacho...}{}{5}{}{}{al -20, nk, fl 62}
+{62}{[James Kingsford cae al suelo. Está muerto.]}{[James Kingsford cae al suelo. Está muerto.]}{}{}{}{}
+{64}{[El hombre está claramente molesto por tu inferioridad mental.] Por favor, señor. Esto es un negocio, no un asilo. Abandonad el establecimiento inmediatamente, por favor...}{[El hombre está claramente molesto por tu inferioridad mental.] Por favor, señora. Esto es un negocio, no un asilo. Abandonad el establecimiento inmediatamente, por favor...}{}{}{}{}
+{65}{¿Huh? ¡Tú no gustarme! ¡Ahora verte sangrar y morir!}{}{-4}{}{}{co, fl 32}
+{66}{E:}{}{-4}{}{0}{}
+

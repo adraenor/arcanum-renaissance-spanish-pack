@@ -1,0 +1,147 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Se me dijo que hablara con Ogdin.}{}{5}{me 0,gf1058 1,gf1061 0}{23}{}
+{3}{¿Me preguntaba si podrías ayudarme?}{}{5}{me 0,gf1058 0,lf2 0,gf1061 0}{20}{}
+{4}{¿Sabes dónde puedo encontrar al Clan Montaña Negra?}{}{5}{lf2 0,me 0,gf1061 0}{26}{lf 2 1}
+{5}{Te he traído el libro que querías leer.}{}{5}{qu1044 2,in 5251,gf1061 0}{113}{}
+{6}{Encontré este libro en el barco, ¿te gustaría leerlo?}{}{5}{qu1044 1,in 5251,gf1061 0}{113}{}
+{7}{Ho-la. Yo estar buscando a hombrecitos barbudos.}{}{-4}{gf1060 0,gf1061 0}{122}{}
+{8}{Ho-la, Og.}{}{-4}{gf1060 1,gf1061 0}{139}{}
+{9}{Salí triunfante del Foso. ¿Puedo entrar ahora?}{}{5}{gf1038 1,gf1036 0,gf1061 0}{145}{re 39}
+{10}{Salí triunfante del Foso. ¿Puedo entrar ahora?}{}{5}{gf1059 1,gf1036 0,gf1061 0}{18}{}
+{11}{Hola Ogdin, ¿puedo hacerte algunas preguntas?}{}{5}{me 1,gf1061 0}{105}{}
+{12}{¿Puedo hacerte unas preguntas?}{}{5}{gf1061 1}{13}{}
+{13}{Eres tú, ¿verdad? Supongo que piensas que me has tomado el pelo con tus payasadas sigilosas, ¿eh?}{Eres tú, ¿verdad? Supongo que piensas que me has tomado el pelo con tus payasadas sigilosas, ¿eh?}{}{}{}{re 30}
+{14}{No tenía otro remedio. Era imprescindible que hablara con Thorvald.}{}{5}{}{15}{}
+{15}{Será mejor que te andes con cuidado en mi presencia, sinvergüenza.}{Será mejor que te andes con cuidado en mi presencia, sinvergüenza.}{}{}{}{}
+{16}{Ya me andaré con cuidado con mi bota en tu cara, ¡idiota!}{}{5}{}{0}{co}
+{17}{E:}{}{5}{}{0}{}
+{18}{Tu destreza es impresionante. Nadie había vencido a Borag.}{Tu destreza es impresionante. Nadie había vencido a Borag.}{}{}{}{re +5}
+{19}{Gracias. ¿Puedo ver a Thorvald ahora?}{}{5}{}{145}{}
+{20}{Claro, ¿qué puedo hacer por ti?}{Claro, ¿qué puedo hacer por ti?}{}{}{}{}
+{21}{¿Sabes dónde puedo encontrar al Clan Montaña Negra?}{}{5}{}{26}{}
+{22}{Estoy buscando a unos enanos, ¿puedes ayudarme?}{}{5}{}{33}{}
+{23}{Yo soy Ogdin. ¿De qué deseas hablar conmigo?}{Yo soy Ogdin. ¿De qué deseas hablar conmigo?}{}{}{}{}
+{24}{Es fundamental que encuentre al enano Thorvald para hablar con él.}{}{5}{}{40}{}
+{25}{¿Sabes dónde podría encontrar al Clan Montaña Negra?}{}{5}{lf2 0}{26}{}
+{26}{Ése es un Clan Enano, ¿no es así?}{Ése es un Clan Enano, ¿no es así?}{}{}{}{}
+{27}{Sí.}{}{5}{}{28}{}
+{28}{Aquí no los encontrarás, buen señor. Aprovecharías mejor tu tiempo buscando por las montañas del continente.}{Aquí no los encontrarás, buena señora. Aprovecharías mejor tu tiempo buscando por las montañas del continente.}{}{}{}{}
+{29}{¿No has visto a ningún enano?}{}{5}{}{33}{}
+{30}{Allí no están. Se me dijo que podría encontrarlos aquí.}{}{5}{}{31}{}
+{31}{No sé de ningún otro enano en esta isla aparte de Thorvald.}{No sé de ningún otro enano en esta isla aparte de Thorvald.}{}{}{}{gf1058 1}
+{32}{¿Qué puedes contarme sobre Thorvald?}{}{5}{}{35}{}
+{33}{Sólo hay un enano que habita en este espeluznante lugar. Thorvald. Algunos dirían que él es el jefe de los pobres desgraciados de esta isla.}{Sólo hay un enano que habita en este espeluznante lugar. Thorvald. Algunos dirían que él es el jefe de los pobres desgraciados de esta isla.}{}{}{}{ru2025, lf5 1}
+{34}{Háblame más sobre este tipo.}{}{5}{}{35}{}
+{35}{¿Thorvald? Ha estado aquí desde hace mucho tiempo, más que ninguno de nosotros. Puede que él sea capaz de proporcionarte las respuestas que buscas.}{¿Thorvald? Ha estado aquí desde hace mucho tiempo, más que ninguno de nosotros. Puede que él sea capaz de proporcionarte las respuestas que buscas.}{}{}{}{}
+{36}{¿Dónde puedo encontrarlo?}{}{5}{}{40}{}
+{37}{¿Qué quieres decir con lo de que "algunos" lo consideran un jefe?}{}{5}{lf5 1}{38}{}
+{38}{Nosotros no tenemos una verdadera forma de gobierno, ni tampoco tratamientos. Thorvald es alguien a quien mucha gente de aquí busca para pedir consejo. Otros no, por otra parte.}{Nosotros no tenemos una verdadera forma de gobierno, ni tampoco tratamientos. Thorvald es alguien a quien mucha gente de aquí busca para pedir consejo. Otros no, por otra parte.}{}{}{}{}
+{39}{¿Dónde puedo encontrarlo?}{}{5}{}{40}{}
+{40}{Thorvald reside tras esas puertas. Sólo a unos pocos elegidos se les concede una audiencia. Yo soy el encargado de filtrar a aquellos que no son dignos de tal honor.}{Thorvald reside tras esas puertas. Sólo a unos pocos elegidos se les concede una audiencia. Yo soy el encargado de filtrar a aquellos que no son dignos de tal honor.}{}{}{}{}
+{41}{Puede que sea capaz de ayudarme. Debo hablar con él.}{}{5}{}{66}{}
+{42}{No te ofendas, pero pareces expresarte muy bien para ser un ogro.}{}{5}{lf3 0}{43}{}
+{43}{No lo considero ofensivo, señor. En realidad, no soy más que un medio-ogro. Nunca tuve contacto con ninguno de mis padres, y tampoco tengo ninguna información sobre la naturaleza de mi linaje.}{No lo considero ofensivo, señora. En realidad, no soy más que un medio-ogro. Nunca tuve contacto con ninguno de mis padres, y tampoco tengo ninguna información sobre la naturaleza de mi linaje.}{}{}{}{}
+{44}{¿Nunca conociste a tus padres?}{}{5}{}{45}{}
+{45}{No. Aunque tengo un vago recuerdo del orfanato, sin embargo hay algo en mis recuerdos que parece un tanto peculiar.}{No. Aunque tengo un vago recuerdo del orfanato, sin embargo hay algo en mis recuerdos que parece un tanto peculiar.}{}{}{}{}
+{46}{¿Y qué es eso que parece peculiar?}{}{5}{}{47}{}
+{47}{Algo muy extraño. Tal y como yo lo recuerdo, todos los otros niños eran medio-ogros como yo.}{Algo muy extraño. Tal y como yo lo recuerdo, todos los otros niños eran medio-ogros como yo.}{}{}{}{}
+{48}{¿Y qué hay de malo en eso?}{}{5}{}{49}{}
+{49}{Es muy raro que un humano y un ogro formen pareja, y la mayoría de las veces esas cópulas son producto de la fuerza. Si hubiera un significativo número de violaciones producidas por ogros, yo creo que hubieran habido cientos de proclamas en los periódicos para exterminar a los ogros.}{Es muy raro que un humano y un ogro formen pareja, y la mayoría de las veces esas cópulas son producto de la fuerza. Si hubiera un significativo número de violaciones producidas por ogros, yo creo que hubieran habido cientos de proclamas en los periódicos para exterminar a los ogros.}{}{}{}{}
+{50}{¿Te colocaron alguna vez como sirviente?}{}{5}{}{54}{}
+{51}{Me he dado cuenta de que muchos gnomos de la ciudad utilizan a medio-ogros como sirvientes.}{}{5}{}{52}{}
+{52}{Ahora que lo mencionas, parece un poco extraño. Hasta llegué a pasar un tiempo como servidor de un gnomo de clase bastante elevada.}{Ahora que lo mencionas, parece un poco extraño. Llegué a pasar varios años como servidor de un gnomo de clase bastante elevada.}{}{}{}{}
+{53}{¿Toda tu vida trabajaste para los gnomos antes de venir aquí?}{}{5}{}{54}{}
+{54}{No. Recuerdo que a muy temprana edad trabajaba en una imprenta, desde las primeras horas de la mañana hasta bien entrada la noche.  Luego me retiraba al almacén donde se me permitía descansar unas horas. Al día siguiente ya estaba levantado antes del amanecer para volver a empezar.}{No. Recuerdo que a muy temprana edad trabajaba en una imprenta, desde las primeras horas de la mañana hasta bien entrada la noche.  Luego me retiraba al almacén donde se me permitía descansar unas horas. Al día siguiente ya estaba levantado antes del amanecer para volver a empezar.}{}{}{}{}
+{55}{Eso suena realmente angustioso. ¿Por cuánto tiempo trabajaste allí?}{}{5}{}{56}{}
+{56}{No hay manera de medir cuanto tiempo pasé en aquella miserable tienda. Al final fui "rescatado" por un gnomo acomodado quien montó todo un espectáculo por pagarle al dueño de la imprenta una suma de dinero por las "molestias". Ahora reconozco que ésta es la manera establecida de comprar y vender personas. Trabajé para el Sr. Chaplaine hasta que fui enviado aquí.}{No hay manera de medir cuanto tiempo pasé en aquella miserable tienda. Al final fui "rescatado" por un gnomo acomodado quien montó todo un espectáculo por pagarle al dueño de la imprenta una suma de dinero por las "molestias". Ahora reconozco que ésta es la manera establecida de comprar y vender personas. Trabajé para el Sr. Chaplaine hasta que fui enviado aquí.}{}{}{}{}
+{57}{¿Y por qué fuiste enviado aquí?}{}{5}{}{58}{}
+{58}{El Sr. Chaplaine no quería tener a un "salvaje" que sirviera a sus invitados, así que contrató para mí a una tutora. Se llamaba Miriam. Nunca supe cuan amables podían ser los humanos, ni lo que era la amabilidad, hasta que la conocí. Ella me estuvo enseñando durante 3 años, hasta que empecé a hacer demasiadas preguntas.}{El Sr. Chaplaine no quería tener a un "salvaje" que sirviera a sus invitados, así que contrató para mí a una tutora. Se llamaba Miriam. Nunca supe cuan amables podían ser los humanos, ni lo que era la amabilidad, hasta que la conocí. Ella me estuvo enseñando durante 3 años, hasta que empecé a hacer demasiadas preguntas.}{}{}{}{}
+{59}{¿Qué pasó entonces?}{}{5}{}{60}{}
+{60}{Cuantas más preguntas hacía, más inquieto se ponía el Sr. Chaplaine. Una mañana muy temprano llegó el alguacil a la casa y me acompañó fuera. Ni siquiera vi al Sr. Chaplaine. Mi destino no llegó a ser evidente hasta que estuve en el barco viniendo hacia aquí.}{Cuantas más preguntas hacía, más inquieto se ponía el Sr. Chaplaine. Una mañana muy temprano llegó el alguacil a la casa y me acompañó fuera. Ni siquiera vi al Sr. Chaplaine. Mi destino no llegó a ser evidente hasta que estuve en el barco viniendo hacia aquí.}{}{}{}{lf3 1}
+{61}{¿Por qué te enviaron aquí?}{}{5}{}{62}{}
+{62}{A la gente no les gusta que sus propiedades hagan demasiadas preguntas complicadas. Siendo un gnomo de gran influencia, que me haya enviado aquí era para él algo muy simple. Creo que se me consideraba como un "agitador de los trabajadores".}{A la gente no les gusta que sus propiedades hagan demasiadas preguntas complicadas. Siendo un gnomo de gran influencia, que me haya enviado aquí era para él algo muy simple. Creo que se me consideraba como un "agitador de los trabajadores".}{}{}{}{}
+{63}{Lo siento por ti. ¿Podrías dejarme ver a Thorvald?}{}{5}{lf1 0,gf1036 0}{66}{}
+{64}{¿Entonces, la única forma de ver a Torvald es el Foso?}{}{9}{lf1 1,gf1036 0}{92}{lf4 1}
+{65}{¿Puedo hacerte otra pregunta?}{}{5}{gf1036 1}{105}{}
+{66}{Tengo unas normas muy específicas que estoy obligado a seguir. Nadie entra sin mostrar antes su valía sobre el campo de batalla, por así decirlo.}{Tengo unas normas muy específicas que estoy obligado a seguir. Nadie entra sin mostrar antes su valía sobre el campo de batalla, por así decirlo.}{}{}{}{}
+{67}{¿El "campo de batalla"?}{}{5}{}{68}{}
+{68}{El campo de batalla en este caso sería "El Foso". Bárbaro, pero efectivo en desviar a elementos indeseables.}{El campo de batalla en este caso sería "El Foso". Bárbaro, pero efectivo en desviar a elementos indeseables.}{}{}{}{gf1060 1, lf4 1}
+{69}{¿El Foso?}{}{5}{}{70}{}
+{70}{La isla carece totalmente de algún tipo de entretenimiento, así que los hombres inventaron su propia versión bárbara, el Foso de combate.}{La isla carece totalmente de algún tipo de entretenimiento, así que los hombres inventaron su propia versión bárbara, el Foso de combate.}{}{}{}{lf1 1}
+{71}{¿Tengo que probar mi valía en el Foso? ¿Ganar un combate?}{}{5}{}{89}{}
+{72}{Da la sensación de que no eres de los que aprueban los combates del Foso.}{}{5}{}{73}{}
+{73}{A mí no me importan, hacen más fácil mi trabajo. Sólo que no son precisamente mi manera de entretenerme. Prefiero pasar el tiempo con un buen libro.}{A mí no me importan, hacen más fácil mi trabajo. Sólo que no son precisamente mi manera de entretenerme. Prefiero pasar el tiempo con un buen libro.}{}{}{}{}
+{74}{¿A quién debo ver para luchar?}{}{5}{}{86}{}
+{75}{No te ofendas, pero pareces expresarte muy bien para ser un ogro.}{}{5}{lf3 0}{43}{}
+{76}{¿Aprecias los buenos libros, entonces?}{}{5}{qu1044 0}{77}{}
+{77}{Desgraciadamente, sí.}{Desgraciadamente, sí.}{}{}{}{}
+{78}{¿Por qué desgraciadamente?}{}{5}{}{79}{}
+{79}{No hay muchos libros en la isla. ¿De qué sirve amar los libros si no tienes ninguno al alcance?}{No hay muchos libros en la isla. ¿De qué sirve amar los libros si no tienes ninguno al alcance?}{}{}{}{qu1044 1}
+{80}{Hace poco vi un libro, por ahí.  ¿Te podría interesar?}{}{5}{gf1062 1}{83}{}
+{81}{Encontré este libro, "La Mano", ¿te gustaría?}{}{5}{in 5251}{113}{}
+{82}{Es una pena. ¿Es que la única manera que hay de ver a Thorvald es luchando?}{}{5}{}{92}{}
+{83}{¡Oh sí! Eso sería magnífico. Te estaría muy agradecido si pudieras conseguírmelo.}{¡Oh sí! Eso sería magnífico. Te estaría muy agradecido si pudieras conseguírmelo.}{}{}{}{}
+{84}{Será un placer.}{}{5}{}{0}{qu1044 2}
+{85}{No tengo tiempo. Tengo que hablar con Thorvald.}{}{5}{}{86}{}
+{86}{Ve a hablar con Gorrin, el jefe del Foso. Él te organizará un combate si quieres.}{Ve a hablar con Gorrin, el jefe del Foso. Él te organizará un combate si quieres.}{}{}{}{gf1060 1, ru2024}
+{87}{Lo haré. Buenos días.}{}{5}{}{0}{}
+{88}{¿Puedo hacerte otra pregunta?}{}{5}{}{105}{}
+{89}{Ve a hablar con Gorrin, el jefe del Foso. Él te organizará un combate si quieres.}{Ve a hablar con Gorrin, el jefe del Foso. Él te organizará un combate si quieres.}{}{}{}{ru2024}
+{90}{¿La única manera de entrar a ver a Throvald es venciendo en el Foso?}{}{5}{}{92}{}
+{91}{Ya encontraré otra manera. Buenos días.}{}{5}{}{0}{}
+{92}{Eso me temo.}{Eso me temo.}{}{}{}{}
+{93}{Tú eres una persona educada, sin duda te das cuenta que no soy como esta gente de por aquí.}{}{8}{lf4 1,ps 8}{97}{lf 4 0}
+{94}{¿A quién debo ver para luchar?}{}{5}{}{86}{lf 4 0}
+{95}{¿Puedo hacerte otra pregunta?}{}{5}{lf4 0}{105}{}
+{96}{E:}{}{5}{}{0}{lf4 0}
+{97}{Sí, hablar contigo ha sido muy agradable. Es un buen cambio.}{Sí, hablar contigo ha sido muy agradable. Es un buen cambio.}{}{}{}{}
+{98}{¿Tengo que fastidiarme con ese bárbaro combate en el foso? Eso es violencia sin sentido.}{}{5}{}{100}{}
+{99}{Muy bien, lucharé. ¿A quién tengo que ver?}{}{5}{}{86}{}
+{100}{Pareces una persona decente, y no detecto ninguna argucia por tu parte. Thorvald se enfadará conmigo, pero entra. [Te entrega una llave.]}{Pareces una persona decente, y no detecto ninguna argucia por tu parte. Thorvald se enfadará conmigo, pero entra. [Te entrega una llave.]}{}{}{}{gf1036 1,gf1037 1, in -4419}
+{101}{A:}{}{5}{}{102}{}
+{102}{De nada.}{De nada, hermosa señora.}{}{}{}{}
+{103}{¿Puedo hacerte otra pregunta?}{}{5}{}{105}{}
+{104}{E:}{}{5}{}{0}{}
+{105}{Por supuesto. ¿Qué quieres saber?}{Por supuesto. ¿Qué quieres saber?}{}{}{}{}
+{106}{Es imprescindible que encuentre al enano Thorvald para hablar con él.}{}{5}{lf1 0,gf1036 0}{40}{}
+{107}{No te ofendas, pero pareces expresarte muy bien para ser un ogro.}{}{5}{lf3 0}{43}{}
+{108}{¿Has visto a algún otro enano por aquí, aparte de Thorvald?}{}{5}{lf1 1,lf2 0}{111}{}
+{109}{¿A quién tengo que ver para que me arregle un combate en el Foso?}{}{5}{lf1 1,gf1036 0}{86}{}
+{110}{E:}{}{5}{}{0}{}
+{111}{No, no he visto a nadie.}{No, no he visto a nadie.}{}{}{}{}
+{112}{¿Puedo hacerte otra pregunta?}{}{5}{}{105}{}
+{113}{Muchas gracias.}{Muchas gracias.}{}{}{}{re 80,qu1044 4,in 5251}
+{114}{¿Podrías hacerme un favor a cambio?}{}{5}{lf1 1,gf1036 0}{116}{}
+{115}{De nada. ¿Puedo hacerte algunas preguntas?}{}{5}{}{105}{}
+{116}{Dilo y será tuyo.}{Dilo y será tuyo.}{}{}{}{}
+{117}{¿Podrías dejarme entrar para hablar con Thorvald?}{}{5}{ps 4}{100}{}
+{118}{¿Podrías dejarme entrar para hablar con Thorvald?}{}{5}{ps -4}{119}{}
+{119}{Cualquier cosa menos ésa, desde luego.}{Cualquier cosa menos ésa, desde luego.}{}{}{}{}
+{120}{K:}{}{5}{}{105}{}
+{121}{Gracias por nada. Buenos días.}{}{5}{}{0}{re -5}
+{122}{¿Qué? ¿De qué estás hablando?}{¿Qué? ¿De qué estás hablando?}{}{}{}{}
+{123}{Hombrecitos excavando.}{}{-4}{}{124}{}
+{124}{Ah. ¿Buscas enanos?}{Ah. ¿Buscas enanos?}{}{}{}{}
+{125}{¡Sí! ¡Sí!}{}{-4}{}{126}{}
+{126}{El único enano que conozco es Thorvald, mi amo.}{El único enano que conozco es Thorvald, mi amo.}{}{}{}{ru2025}
+{128}{Quiero ver a Thorvaldmiamo.}{}{-4}{}{129}{}
+{129}{Nadie puede ver al amo, primero tienes que pasar una prueba.}{Nadie puede ver al amo, primero tienes que pasar una prueba.}{}{}{}{}
+{130}{Pruebas no buenas.}{}{-4}{}{131}{}
+{131}{Ésta podría gustarte.}{Ésta podría gustarte.}{}{}{}{}
+{132}{¿Hurgh?}{}{-4}{}{133}{}
+{133}{Ve a ver a Gorrin en el Foso, él te organizará un combate, si vences, podrás ver a Thorvald.}{Ve a ver a Gorrin en el Foso, él te organizará un combate, si vences, podrás ver a Thorvald.}{}{}{}{gf1060 1, ru2024}
+{134}{Vale.}{}{-4}{}{0}{}
+{135}{¡¡¡Thorvald AHORA!!!}{}{-4}{}{136}{}
+{136}{Gritando no llegarás a ninguna parte. Ahora muévete.}{Gritando no llegarás a ninguna parte. Ahora muévete.}{}{}{}{}
+{137}{Vale.}{}{-4}{}{0}{}
+{138}{¡¡¡NO!!! ¡¡¡NO!!! ¡¡¡THORVALD AHORA!!!}{}{-4}{}{0}{co}
+{139}{Hola mi atontado amigo.}{Hola mi atontada amiga.}{}{}{}{}
+{140}{¿Yo poder ver Thor ahora?}{}{-4}{gf1038 1,gf1036 0}{145}{}
+{141}{¿Yo poder ver Thor ahora?}{}{-4}{gf1059 1,gf1036 0,gf1038 1}{145}{}
+{142}{¿Yo poder ver Thor ahora?}{}{-4}{gf1038 0,gf1036 0}{147}{}
+{143}{¿Yo poder ver Thor ahora?}{}{-4}{gf1059 0,gf1036 0, gf1038 0}{147}{}
+{144}{Ho-la. Uh, no, esperar, yo querer decir a-diós.}{}{-4}{,gf1036 1}{0}{re -5}
+{145}{Entra. [Te da una llave.]}{Entra. [Te da una llave.]}{}{}{}{gf1036 1, in -4419}
+{146}{De acuerdo.}{}{-4}{}{0}{}
+{147}{Primero debes ganar un combate en el Foso.}{Primero debes ganar un combate en el Foso.}{}{}{}{}
+{148}{Vale.}{}{-4}{}{0}{}

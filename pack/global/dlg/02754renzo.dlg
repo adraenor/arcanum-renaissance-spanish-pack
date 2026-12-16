@@ -1,0 +1,67 @@
+{1}{Saludos, hermano.}{Saludos, hermana.}{}{}{}{ }
+{2}{¿Hermano?}{1}{5}{rp1001, lf1 0}{20}{lf1 1 }
+{3}{¿Hermana?}{0}{5}{rp1001, lf1 0}{20}{lf1 1 }
+{4}{¡Yo no ser tu hermano!}{1}{-4}{rp1001, lf1 0}{0}{lf1 1, fl 158}
+{5}{¡Yo no ser tu hermana!}{0}{-4}{rp1001, lf1 0}{0}{lf1 1, fl 158}
+{6}{Saludos. ¿Puedo preguntarte cómo te llamas?}{}{5}{rp-1001, lf1 0}{160}{lf1 1 }
+{7}{¿Quién tú?}{}{-4}{rp-1001, lf1 0}{0}{lf1 1, fl 158}
+{8}{Hecho. Ya he entregado a Frederik de tu parte.}{}{5}{gf2638 1}{100}{qu1157 4 }
+{9}{Todavía no he terminado tu encargo.}{}{5}{gf2638 0, qu1157 2}{0}{lf1 1, fl 159}
+{10}{¿Qué tendría que hacer para poder incriminar a tu "amigo"}{}{5}{qu1157 1, gf2638 0}{90}{qu1157 2 }
+{11}{Ha habido algunas "complicaciones" con lo que querías que hiciese.}{}{5}{qu1157 6}{140}{ }
+{12}{La última vez que hablamos, parecías afligido. ¿Te ocurre algo?}{}{5}{lf2 1, qu1157 0}{40}{ }
+{13}{¿Puedo ayudarte a ajustar cuentas con el tipo que os traicionó?}{}{5}{lf3 1, qu1157 0}{70}{ }
+{19}{E:}{}{1}{}{0}{ }
+{20}{¡Por supuesto! Todos formamos parte de los Ladrones Clandestinos! ¿Cómo te van tus viajes, amigo?}{¡Por supuesto! Todos formamos parte de los Ladrones Clandestinos! ¿Cómo te van tus viajes, amiga?}{}{}{}{ }
+{21}{Llenos de incidentes, por decir algo. ¿Y a ti?}{}{5}{}{30}{ }
+{30}{Desgraciadamente, nada bien. Nuestra suerte ha dado un vuelco a peor. [Extiende los brazos.] Es este mundo. Me temo que ya no lo entiendo. Solía haber honor entre ladrones, y uno podía utilizar sus talentos naturales para siempre... pero al parecer, esto ya no es así. De algún modo, a los ojos del mundo los ladrones se han convertido en poco más que simples bandidos.}{Desgraciadamente, nada bien. Nuestra suerte ha dado un vuelco a peor. [Extiende los brazos.] Es este mundo. Me temo que ya no lo entiendo. Solía haber honor entre ladrones, y uno podía utilizar sus talentos naturales para siempre... pero al parecer, esto ya no es así. De algún modo, a los ojos del mundo los ladrones se han convertido en poco más que simples bandidos.}{}{}{}{ }
+{31}{Pareces angustiado, ¿qué ocurre?}{}{5}{}{40}{ }
+{39}{Es una pena. Debo seguir con mi camino, de todas formas. Adiós.}{}{5}{}{0}{lf2 1 }
+{40}{Como decía, recuerdo cuando había honor entre ladrones... Hemos sido traicionados, hermano mío. Estábamos haciendo un trabajo para alguien en quién confiábamos... no sólo nos mintieron sobre lo que estábamos haciendo, sino que cuando los guardias se enteraron, ¡fuimos ofrecidos como una manera de salvar el miserable pellejo de nuestro "amigo"!}{Como decía, recuerdo cuando había honor entre ladrones... Hemos sido traicionados, hermana mía. Estábamos haciendo un trabajo para alguien en quién confiábamos... no sólo nos mintieron sobre lo que estábamos haciendo, sino que cuando los guardias se enteraron, ¡fuimos ofrecidos como una manera de salvar el miserable pellejo de nuestro "amigo"!}{}{}{}{ }
+{41}{Prosigue, por favor.}{}{5}{}{50}{ }
+{50}{Se nos dijo que recuperáramos ciertos tesoros para un museo, que habían sido sustraídos por alguien de los bajos fondos de Tarant. Robamos los objetos de su habitación de la posada de Roseborough, fue coser y cantar. El único problema fue que en vez de estar implicados en una intriga internacional, les robamos unas bagatelas a unos ricos turistas.}{Se nos dijo que recuperáramos ciertos tesoros para un museo, que habían sido sustraídos por alguien de los bajos fondos de Tarant. Robamos los objetos de su habitación de la posada de Roseborough, fue coser y cantar. El único problema fue que en vez de estar implicados en una intriga internacional, les robamos unas bagatelas a unos ricos turistas.}{}{}{}{ }
+{51}{¿Y vuestro "amigo"?}{}{5}{}{60}{ }
+{60}{Paradójicamente, fue él quien nos contrató en primer lugar. Él vive en Roseborough, sin embargo, y supongo que el Capitán de la Guardia lo considera un tipo "indeseable", tal y como la ley ha comenzado a calificar a los de nuestra clase. Él fue el primero en ser interrogado cuando se informó del robo. Ese tipo nos entregó sin pensarlo dos veces. Así que él anda libre, y nosotros tenemos que subsistir en esta cueva.}{Paradójicamente, fue él quien nos contrató en primer lugar. Él vive en Roseborough, sin embargo, y supongo que el Capitán de la Guardia lo considera un tipo "indeseable", tal y como la ley ha comenzado a calificar a los de nuestra clase. Él fue el primero en ser interrogado cuando se informó del robo. Ese tipo nos entregó sin pensarlo dos veces. Así que él anda libre, y nosotros tenemos que subsistir en esta cueva.}{}{}{}{ }
+{61}{¿Existe alguna forma de que pueda ayudarte a ajustarle las cuentas, tal vez?}{}{5}{}{70}{ }
+{69}{Es fascinante, pero debo irme. Adiós.}{}{5}{}{0}{lf3 1 }
+{70}{Te lo agradecería de verdad, amigo. [Se queda pensativo un momento.] Hay una manera... Si pudieras incriminarle con algo, y después informar acerca de él al Capitán de la Guardia de Roseborough, eso podría probar nuestra inocencia. Sin mencionar que hay que darle el castigo que se merece. Yo te pagaría 500 monedas por las molestias.}{Te lo agradecería de verdad, amiga. [Se queda pensativo un momento.] Hay una manera... Si pudieras incriminarle con algo, y después informar acerca de él al Capitán de la Guardia de Roseborough, eso podría probar nuestra inocencia. Sin mencionar que hay que darle el castigo que se merece. Yo te pagaría 500 monedas por las molestias.}{}{}{}{qu1157 1 }
+{71}{De acuerdo, lo haré. ¿Con qué tendría que incriminarle?}{}{5}{}{90}{qu1157 2 }
+{72}{Eso de robar no es lo mío, ¿qué tal si lo mato y ya está?}{}{5}{}{80}{ }
+{79}{De momento no me interesa. Ya me lo pensaré. Adiós.}{}{5}{}{0}{ }
+{80}{No, no, yo no haría eso de ninguna manera. Eso sería mucho más deshonroso todavía, incluso aunque él mismo no sepa que es el honor.}{No, no, yo no haría eso de ninguna manera. Eso sería mucho más deshonroso todavía, incluso aunque él mismo no sepa que es el honor.}{}{}{}{ }
+{81}{De acuerdo, lo haré. ¿Con qué tendría que incriminarle?}{}{5}{}{90}{qu1157 2 }
+{89}{Bueno, entonces aquí mis talentos están de más. Adiós.}{}{5}{}{0}{ }
+{90}{Mira. [Te muestra una estatua antigua.] Esto no sólo funcionará sino que será justicia poética. Frederik no sólo nos entregó, sino que fue capaz de largarse enseguida con la mayoría de los objetos más valiosos del robo. Esta estatua es una antigua herencia familiar de los turistas a los que robamos. Prácticamente no tiene valor, pero será suficiente para convencer a las autoridades locales de que Frederik estaba involucrado. [Te la entrega.]}{Mira. [Te muestra una estatua antigua.] Esto no sólo funcionará sino que será justicia poética. Frederik no sólo nos entregó, sino que fue capaz de largarse enseguida con la mayoría de los objetos más valiosos del robo. Esta estatua es una antigua herencia familiar de los turistas a los que robamos. Prácticamente no tiene valor, pero será suficiente para convencer a las autoridades locales de que Frederik estaba involucrado. [Te la entrega.]}{}{}{}{in-5696 }
+{91}{¿Dónde puedo encontrar a ese tal Frederik?}{}{5}{gf2636 0}{0}{fl 95}
+{92}{¿Frederik? ¿De Roseborough? Yo, err, yo le maté...}{}{5}{gf2636 1}{110}{ }
+{93}{¿Dónde puedo encontrar a ese tal Frederik?}{}{5}{gf2636 1}{0}{qu1157 6, fl 95}
+{95}{Vive en Roseborough. Si vas a la Posada, podrás encontrarle muchas veces bebiendo, en el bar.}{Vive en Roseborough. Si vas a la Posada, podrás encontrarle muchas veces bebiendo, en el bar.}{}{}{}{ }
+{100}{¡Maravilloso! ¡Eso le enseñará a deshonrar en los negocios a sus socios! Aquí está la recompensa que te prometí.}{¡Maravilloso! ¡Eso le enseñará a deshonrar en los negocios a sus socios! Aquí está la recompensa que te prometí.}{}{}{}{$$500 }
+{101}{A:}{}{5}{}{0}{ }
+{110}{Oh, eso es una pena. ¿Cómo sucedió?}{Oh, eso es una pena. ¿Cómo sucedió?}{}{}{}{ }
+{111}{Fue un desafortunado accidente. No me dejó otra elección.}{}{5}{}{120}{ }
+{112}{No me gustó, así que le maté por el mero placer de hacerlo.}{}{5}{}{0}{lf5 1, re-20, qu1157 6, fl 130}
+{120}{Bueno, supongo que recibió lo que se merecía. Aquí tienes algo de dinero por tu oferta de ayudarnos, de todas formas.}{Bueno, supongo que recibió lo que se merecía. Aquí tienes algo de dinero por tu oferta de ayudarnos, de todas formas.}{}{}{}{$$300, qu1157 6, lf6 1 }
+{121}{A:}{}{5}{}{0}{ }
+{130}{¡Cerdo! ¡Tú no eres mejor de lo que era él! ¡No tengo nada más que decirte!}{¡Cerda! ¡Tú no eres mejor de lo que era él! ¡No tengo nada más que decirte!}{}{}{}{ }
+{140}{¿Complicaciones? ¿A qué te refieres?}{¿Complicaciones? ¿A qué te refieres?}{}{}{}{ }
+{141}{Yo, err, he matado a Frederik...}{}{5}{gf2636 1}{110}{ }
+{142}{Ha habido, err, una muerte de por medio... Preferiría no hablar de ello.}{}{5}{}{150}{ }
+{150}{Entendido. Bueno, agradezco tu intento de ayudarnos, al menos. Aquí tienes algunas monedas por las molestias.}{Entendido. Bueno, agradezco tu intento de ayudarnos, al menos. Aquí tienes algunas monedas por las molestias.}{}{}{}{$$150, lf6 1 }
+{151}{A:}{}{5}{}{0}{ }
+{158}{Oh, qué pena. Un simplón. Sigue tu camino, aquí no hay nada para ti.}{Oh, qué pena. Una simplona. Sigue tu camino, aquí no hay nada para ti.}{}{}{}{ }
+{159}{Bueno, avísame cuando lo hagas.}{Bueno, avísame cuando lo hagas.}{}{}{}{ }
+{160}{Me llaman Renzo. ¿Y tú eres?}{Me llaman Renzo. ¿Y tú eres?}{}{}{}{ }
+{161}{Me llaman @pcname@.}{}{5}{}{170}{ }
+{170}{¿Cómo te van tus viajes, amigo?}{¿Cómo te van tus viajes, amiga?}{}{}{}{ }
+{171}{Llenos de incidentes, por decir algo. ¿Y a ti?}{}{5}{}{30}{ }
+{178}{Espero que estés bien, amigo.}{Espero que estés bien, amiga.}{}{}{}{ }
+{180}{Este mediano viene hacia ti partiéndose de risa cuando te saluda] Hola, hermano encogido.}{Este mediano viene hacia ti riéndose mientras te saluda] Saludos, hermana encogida.}{}{}{}{ }
+{181}{¿Hermano?}{1}{5}{rp1001, lf1 0}{20}{lf1 1 }
+{182}{¿Hermana?}{0}{5}{rp1001, lf1 0}{20}{lf1 1 }
+{183}{¡Yo no ser tu hermano!}{1}{-4}{rp1001, lf1 0}{0}{lf1 1, fl 337}
+{184}{¡Yo no ser tu hermana!}{0}{-4}{rp1001, lf1 0}{0}{lf1 1, fl 337}
+{185}{Saludos. ¿Puedo preguntarte tu nombre?}{}{5}{rp-1001, lf1 0}{160}{lf1 1 }
+{186}{¿Quién ser tú?}{}{-4}{rp-1001, lf1 0}{0}{lf1 1, fl 337}
+{189}{E:}{}{1}{}{0}{ }
+

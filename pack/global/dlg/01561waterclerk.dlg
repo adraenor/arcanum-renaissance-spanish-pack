@@ -1,0 +1,34 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{¿Dónde estoy?}{}{5}{re-40}{10}{lf1 1 }
+{3}{¿Dónde estoy?}{}{5}{re41}{40}{lf1 1 }
+{4}{¿Dónde estar yo?}{}{-4}{}{10}{ }
+{5}{Necesito conseguir los planos de las cloacas que hay bajo Tarant.}{}{5}{qa1067 1, re-40, lf1 1}{20}{ }
+{6}{Yo necesitar mapa clacas.}{}{-4}{qa1067 1, lf1 1}{20}{ }
+{7}{Necesito conseguir los planos de las cloacas que hay bajo Tarant.}{}{5}{qa1067 1, re41, lf1 1}{50}{ }
+{9}{E:}{}{1}{}{0}{ }
+{10}{Esto es el Ayuntamiento, y yo soy el Secretario del Departamento de Agua y Electricidad, palurdo. ¿Por qué estás molestándome?}{Esto es el Ayuntamiento, y yo soy el Secretario del Departamento de Agua y Electricidad, palurda. ¿Por qué estás molestándome?}{}{}{}{ }
+{11}{Necesito conseguir los planos de las cloacas que hay bajo Tarant.}{}{5}{qa1067 1}{20}{ }
+{12}{Yo necesitar mapa clacas.}{}{-4}{qa1067 1}{20}{ }
+{13}{¿Qué es lo que hacéis aquí?}{}{5}{}{60}{ }
+{18}{Yo marchar. Lejos. Ahora.}{}{-4}{}{0}{ }
+{19}{Por nada. Ya me voy.}{}{5}{}{0}{ }
+{20}{Tú y todos los demás ladrones de esta ciudad. Lárgate de aquí antes de que llame a un alguacil.}{Tú y todos los demás ladrones de esta ciudad. Lárgate de aquí antes de que llame a un alguacil.}{}{}{}{ }
+{21}{E:}{}{1}{}{0}{lf2 1 }
+{22}{Todo lo que los alguaciles encontrarán de ti será tu cadáver.}{}{5}{}{0}{lf3 1, re-10, fl 30}
+{30}{¡Ja, ja! Que gracioso. Mira, no tengo ganas de hablar con un rufián como tú. Buenos días.}{¡Ja, ja! Que graciosa. Mira, no tengo ganas de hablar con una fulana como tú. Buenos días.}{}{}{}{ }
+{40}{Esto es el Ayuntamiento, y yo soy el Secretario del Departamento de Agua y Electricidad, buen hombre.}{Esto es el Ayuntamiento, y yo soy el Secretario del Departamento de Agua y Electricidad,, señorita.}{}{}{}{ }
+{41}{Necesito conseguir los planos de las cloacas que hay bajo Tarant.}{}{5}{qa1067 1}{50}{ }
+{42}{¿Qué hacéis aquí?}{}{5}{qu1067 0}{70}{ }
+{44}{E:}{}{1}{}{0}{ }
+{50}{Lo siento, señor. Ésa es información confidencial. Estoy seguro de que tenéis una legítima razón para pedirlos, pero hay otros de una naturaleza, digamos, un tanto sin escrúpulos.}{Lo siento, señorita. Ésa es información confidencial. Ésa es información confidencial. Estoy seguro de que tenéis una legítima razón para pedirlos, pero hay otros de una naturaleza, digamos, un tanto sin escrúpulos.}{}{}{}{ }
+{51}{Entiendo. Buenos días.}{}{5}{}{0}{lf2 1 }
+{52}{Dámelos o los arrebataré de tu cadáver.}{}{5}{}{0}{lf3 1, re30, fl 30}
+{60}{Regulamos el agua y la electricidad, ¿qué es lo que crees que hace el Departamento de Agua y Electricidad, palurdo? ¿Es que tienes algún problema mental?}{Regulamos el agua y la electricidad, ¿qué es lo que crees que hace el Departamento de Agua y Electricidad, palurda? ¿Es que tienes algún problema mental?}{}{}{}{ }
+{61}{No, yo soy quien ejecuta tu sentencia de muerte.}{}{5}{}{0}{lf3 1, re-10, fl 30}
+{62}{No, señor.}{}{5}{}{0}{fl 80}
+{69}{}{}{}{}{}{ }
+{70}{Regulamos el flujo de agua de la ciudad, controlamos el consumo de electricidad de Tarant y hacemos el mantenimiento de las cloacas y máquinas de vapor por toda la ciudad.}{Regulamos el flujo de agua de la ciudad, controlamos el consumo de electricidad de Tarant y hacemos el mantenimiento de las cloacas y máquinas de vapor por toda la ciudad.}{}{}{}{ }
+{71}{Necesito conseguir los planos de las cloacas que hay bajo Tarant.}{}{5}{qa1067 1, re41, lf1 1}{50}{ }
+{79}{Gracias por vuestro tiempo. Adiós.}{}{5}{}{0}{ }
+{80}{Bien, entonces os agradecería que me dejarais en paz.}{Bien, entonces os agradecería que me dejarais en paz.}{}{}{}{ }
+

@@ -1,0 +1,134 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Saludos señor.  ¿Puedo preguntar vuestro nombre?}{}{5}{lf1 0, re 41}{24}{}
+{3}{¿No tenéis modales?  Sólo quería preguntaros por vuestro nombre...}{}{5}{lf1 0, re-40}{24}{}
+{4}{Hola Jason.  ¿Os puedo preguntar algo?}{}{5}{lf1 1, re41}{28}{}
+{5}{Descortés como siempre, ¿eh Jason?  Tenía algunas preguntas...}{}{5}{lf1 1, re-40}{28}{}
+{15}{Eh...  Ho-la.  ¿Cómo yamar tu?}{}{-4}{lf1 0, re 41}{24}{}
+{16}{¡Vruto!  Yo solo querer saber tu nombre...}{}{-4}{lf1 0, re-40}{24}{}
+{17}{Eh...  Ho-la Jasun.  ¿Yo preguntar argo?}{}{-4}{lf1 1, re41}{28}{}
+{18}{¡Tú no tener educasión Jasun!  ¿Yo preguntar argo?}{}{-4}{lf1 1, re-40}{28}{}
+{19}{¿Me entrenaréis para llegar a ser Hábil en Desarmar Trampas?}{}{5}{tr15 -1}{0}{et15 123}
+{20}{Yo querer ser Jábil con Trampas y sin Trampas...}{}{-4}{tr15 -1}{0}{et15 123}
+{21}{¡He descubierto indicios de una antigua tecnología!}{}{5}{lf8 1, ss19, rq-2159}{134}{}
+{22}{Uh...  ¡Yo ver teknolojía bieja!}{}{-4}{lf8 1, ss19, rq-2159}{134}{}
+{23}{E:}{}{1}{}{0}{}
+{24}{¡Oh!  Por supuesto...  por supuesto...  Mi nombre es Jason.  ...Jason C. Guy, para ser exactos.}{¡Oh!  Por supuesto...  por supuesto...  Mi nombre es Jason.  ...Jason C. Guy, para ser exactos.}{}{}{}{lf1 1}
+{25}{¿Qué estáis haciendo por aquí, Jason?}{}{5}{}{48}{}
+{26}{¿Qué jacer tu, Jasun?}{}{-4}{}{48}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{¿Tenéis algunas preguntas?  Desde luego.  Tengo respuestas para muchas preguntas...  ¿En qué te puedo ayudar?}{¿Tienes algunas preguntas?  Desde luego.  Tengo respuestas para muchas preguntas...  ¿En qué te puedo ayudar?}{}{}{}{}
+{29}{¿Qué estáis haciendo por aquí, Jason?}{}{5}{lf2 0}{48}{}
+{30}{¿En qué área de estudio os habéis especializado?}{}{5}{lf3 0}{113}{}
+{31}{¿Qué sabéis acerca del Anillo de Brodgar?}{}{5}{lf4 0}{78}{}
+{32}{¿Qué creéis que prevalecerá finalmente, la magia o la tecnología?}{}{5}{lf5 0}{90}{}
+{33}{¿Qué jacer tu aquí, Jasun?}{}{-4}{lf2 0}{48}{}
+{34}{¿Qué estudiar tú más?}{}{-4}{lf3 0}{113}{}
+{35}{¿Qué saber tú de Anillo de Braggarz?}{}{-4}{lf4 0}{78}{}
+{36}{¿Qué creer tú que durar más... majia o teknolojía?}{}{-4}{lf5 0}{90}{}
+{37}{E:}{}{1}{}{0}{}
+{38}{¿Hay algo que pueda hacer por vos @pcname@?}{¿Hay algo que pueda hacer por vos @pcname@?}{}{}{}{}
+{39}{¿Qué estáis haciendo por aquí, Jason?}{}{5}{lf2 0}{48}{}
+{40}{¿En qué área de estudio os habéis especializado?}{}{5}{lf3 0}{113}{}
+{41}{¿Qué sabéis sobre el Anillo de Brodgar?}{}{5}{lf4 0}{78}{}
+{42}{¿Qué creéis que prevalecerá finalmente, la magia o la tecnología?}{}{5}{lf5 0}{90}{}
+{43}{¿Qué jacer tu aquí, Jasun?}{}{-4}{lf2 0}{48}{}
+{44}{¿Qué estudiar tú más?}{}{-4}{lf3 0}{113}{}
+{45}{¿Qué saber tú de Anillo de Braggarz?}{}{-4}{lf4 0}{78}{}
+{46}{¿Qué creer tú que durar más... majia o teknolojía?}{}{-4}{lf5 0}{90}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{Bueno, buen hombre, estoy estudiando...  Estudiando el Anillo de Brodgar.}{Bueno, señora, estoy estudiando...  Estudiando el Anillo de Brodgar.}{}{}{}{}
+{49}{¿Estudiándolo?  ¿Por qué?}{}{5}{}{52}{}
+{50}{Eh...  ¿Por qué?}{}{-4}{}{52}{}
+{51}{E:}{}{1}{}{0}{}
+{52}{Siempre me ha fascinado el Anillo de Brodgar.  Es extraño... las historias siempre mencionan la Espira Negra junto con el Anillo de Brodgar, pero su significado se perdió en la antigüedad...  quizás simboliza el poder de las defensas...  No lo sé.  Vine aquí para estudiar las defensas y para ver cómo resisten.}{Siempre me ha fascinado el Anillo de Brodgar.  Es extraño... las historias siempre mencionan la Espira Negra junto con el Anillo de Brodgar, pero su significado se perdió en la antigüedad...  quizás simboliza el poder de las defensas...  No lo sé.  Vine aquí para estudiar las defensas y para ver cómo resisten.}{}{}{}{}
+{53}{¿Defensas?}{}{5}{}{58}{}
+{54}{¿Y por qué no iban a resistir?}{}{5}{}{62}{}
+{55}{Uh...  ¿Defensasz?}{}{-4}{}{58}{}
+{56}{¿Por qué ellas no aguantar?}{}{-4}{}{62}{}
+{57}{E:}{}{1}{}{0}{}
+{58}{Sí.  La brecha que Nasrudin creó al desterrar a Arronax requirió que todos los grandes magos de la Era de las Leyendas establecieran poderosas defensas alrededor del anillo para mantener sellada la brecha.}{Sí.  La brecha que Nasrudin creó al desterrar a Arronax requirió que todos los grandes magos de la Era de las Leyendas establecieran poderosas defensas alrededor del anillo para mantener sellada la brecha.}{}{}{}{}
+{59}{¿Y por qué no iban a resistir?}{}{5}{}{62}{}
+{60}{¿Por qué ellas no aguantar?}{}{-4}{}{62}{}
+{61}{E:}{}{1}{}{0}{}
+{62}{La tecnología se ha extendido por la tierra a un ritmo increíble.  Yo temía que esa tendencia pudiera haber debilitado las defensas.   Por eso estoy aquí...  para determinar la firmeza de las defensas.}{La tecnología se ha extendido por la tierra a un ritmo increíble.  Yo temía que esa tendencia pudiera haber debilitado las defensas.   Por eso estoy aquí...  para determinar la firmeza de las defensas.}{}{}{}{}
+{63}{¿Y qué habéis encontrado?}{}{5}{}{66}{}
+{64}{¿Qué encontrar tú?}{}{-4}{}{66}{}
+{65}{E:}{}{1}{}{0}{}
+{66}{Los resultados de mis estudios son bastante inquietantes.  Como sospechaba, las defensas se están debilitando...  Pero a un ritmo mucho más acelerado de lo que había calculado en un principio.}{Los resultados de mis estudios son bastante inquietantes.  Como sospechaba, las defensas se están debilitando...  Pero a un ritmo mucho más acelerado de lo que había calculado en un principio.}{}{}{}{}
+{67}{¿Y qué pasa si las defensas fallan?}{}{5}{}{70}{}
+{68}{¿Qué pasar si ya no funcionar más?}{}{-4}{}{70}{}
+{69}{E:}{}{1}{}{0}{}
+{70}{Estoy convencido de que los grandes magos dispusieron unas defensas tan poderosas como ésas y en este lugar con un objetivo...  Pero han pasado muchos años.  Ese conocimiento se ha perdido para nosotros.  Temo que si fallaran, algo terrible ocurriría.}{Estoy convencido de que los grandes magos dispusieron unas defensas tan poderosas como ésas y en este lugar con un objetivo...  Pero han pasado muchos años.  Ese conocimiento se ha perdido para nosotros.  Temo que si fallaran, algo terrible ocurriría.}{}{}{}{lf2 1}
+{71}{Eso es muy preocupante.}{}{5}{}{38}{}
+{72}{¡Bah!  ¡No me creo ninguna de las habladurías de esa "antigua leyenda"!}{}{5}{}{38}{re-3}
+{73}{¿Qué sabéis sobre el Anillo de Brodgar?}{}{5}{}{78}{}
+{74}{Oh...  Eso no vueno.}{}{-4}{}{38}{}
+{75}{¡Hmph! ¡Yo no creer eso ser de verdad!}{}{-4}{}{38}{re-3}
+{76}{¿Qué saber tú de Anillo de Braggarz?}{}{-4}{}{78}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{¡El Anillo de Brodgar es el punto exacto donde Nasrudin desterró al malvado Arronax tras su épica batalla!  Al parecer, el hechizo de destierro creó una tremenda escisión o "brecha" entre nuestro mundo y el del vacío.}{¡El Anillo de Brodgar es el punto exacto donde Nasrudin desterró al malvado Arronax tras su épica batalla!  Al parecer, el hechizo de destierro creó una tremenda escisión o "brecha" entre nuestro mundo y el del vacío.}{}{}{}{}
+{79}{¿Y qué hicieron para cerrarla?}{}{5}{}{82}{}
+{80}{¿Cómo arreglar eyos?}{}{-4}{}{82}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{Los escasos grandes magos que sobrevivieron a la batalla tuvieron que erigir el Anillo para sellar la brecha.  He leído que colocaron unas defensas mágicas de un extraordinario poder por todo el Anillo para mantener sellado el lugar.}{Los escasos grandes magos que sobrevivieron a la batalla tuvieron que erigir el Anillo para sellar la brecha.  He leído que colocaron unas defensas mágicas de un extraordinario poder por todo el Anillo para mantener sellado el lugar.}{}{}{}{lf4 1}
+{83}{Eso es increíble.  Aquellos magos debían ser muy poderosos.}{}{5}{}{38}{}
+{84}{¡No puedo creer que os hayáis creído realmente esas historias!}{}{5}{}{38}{re-3}
+{85}{¿Qué creéis que prevalecerá finalmente, la magia o la tecnología?}{}{5}{}{90}{}
+{86}{Huy...  Esos magos ser fuertes.}{}{-4}{}{38}{}
+{87}{¡Tú chiflado...!  ¡Creer esas cosas!}{}{-4}{}{38}{re-3}
+{88}{¿Qué creer tú que durar más... Majia o teknolojía?}{}{-4}{}{90}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{He estudiado muchas cosas.  Recibí instrucción tecnológica en la gran universidad en Tarant.  También estudié magia en la maravillosa ciudad de Tulla.  Mediante todos mis conocimientos, he desarrollado una teoría...}{He estudiado muchas cosas.  Recibí entrenamiento tecnológico de la gran universidad en Tarant.  También estudié magia en la maravillosa ciudad de Tulla.  Mediante todos mis conocimientos, he desarrollado una teoría...}{}{}{}{}
+{91}{¿De qué se trata?}{}{5}{}{95}{}
+{92}{¿Qué teoría se os ha ocurrido?}{}{5}{}{95}{}
+{93}{Uh... ¿lo cualo?}{}{-4}{}{95}{}
+{94}{E:}{}{1}{}{0}{}
+{95}{Yo creo que todo funciona en ciclos.  Todo lo natural se mueve mediante ciclos de flujo y reflujo.  Creo que la magia y la tecnología no son diferentes.  En mi teoría sólo hay un gran fallo...}{Yo creo que todo funciona en ciclos.  Todo lo natural se mueve mediante ciclos de flujo y reflujo.  Creo que la magia y la tecnología no son diferentes.  En mi teoría sólo hay un gran fallo...}{}{}{}{}
+{96}{¿De qué se trata?}{}{5}{}{99}{}
+{97}{Uh...  ¿Lo qué?}{}{-4}{}{99}{}
+{98}{E:}{}{1}{}{0}{}
+{99}{Ésta parece ser la primera aparición de la tecnología.  No hay constancia histórica de que haya existido tecnología avanzada anteriormente.  Por consiguiente, soy incapaz de probar mi teoría.}{Ésta parece ser la primera aparición de la tecnología.  No hay constancia histórica de que haya existido tecnología avanzada anteriormente.  Por consiguiente, soy incapaz de probar mi teoría.}{}{}{}{}
+{100}{Una teoría muy interesante.  ¿Habéis buscado indicios en ese sentido?}{}{5}{}{105}{}
+{101}{¡Ja!  ¡Menudo chalado!  ¿Habéis buscado "indicios" en ese sentido?}{}{5}{}{105}{re-3}
+{102}{Huy...  ¡Tú listo!  ¿Tú buscar esta teknolojía bieja?}{}{-4}{}{105}{}
+{103}{¡Tú loco!  Ja Ja...  ¿Tú buscar esta teknolojía bieja?}{}{-4}{}{105}{re-3}
+{104}{E:}{}{1}{}{0}{}
+{105}{[Suspirando] Exhaustivamente y en vano.  ¡Eh! Vos sois un viajero.  Si en alguno de vuestros viajes os toparais con algún indicio de tecnología antigua, agradecería muchísimo que me lo hicierais saber.  Sería una verdadera ayuda para mis hipótesis.}{[Suspirando] Exhaustivamente y en vano.  ¡Eh! Vos sois una viajera.  Si en alguno de vuestros viajes os toparais con algún indicio de tecnología antigua, agradecería muchísimo que me lo hicierais saber.  Sería una verdadera ayuda para mis hipótesis.}{}{}{}{ru2159, lf8 1, lf5 1}
+{106}{Si veo alguno, os lo haré saber.}{}{5}{}{38}{}
+{107}{Hmph...  tenéis una gran imaginación, Jason...}{}{5}{}{38}{re-3}
+{108}{¿En qué área de estudio os habéis especializado?}{}{5}{}{113}{}
+{109}{Yo decir si yo ver.}{}{-4}{}{38}{}
+{110}{¡Ja!  Yo creer tú chalado Jasun...}{}{-4}{}{38}{re-3}
+{111}{¿Qué estudiar tú más?}{}{-4}{}{113}{}
+{112}{E:}{}{1}{}{0}{}
+{113}{He aprendido muchas cosas de las privilegiadas mentes reunidas en la gran universidad de Tarant.  Mis estudios más exhaustivos fueron en las facultades de química y electricidad.  Me gradué en ambos campos.}{He aprendido muchas cosas de las privilegiadas mentes reunidas en la gran universidad de Tarant.  Mis estudios más exhaustivos fueron en las facultades de química y electricidad.  Me gradué en ambos campos.}{}{}{}{}
+{114}{¿Y qué hay de vuestros estudios en el campo de la magia?}{}{5}{}{117}{}
+{115}{¿Y la magia lo cualo?}{}{-4}{}{117}{}
+{116}{E:}{}{1}{}{0}{}
+{117}{Tulla es realmente una ciudad asombrosa.  El hombre vulgar y corriente no tiene ni la menor idea del poder que allí existe.  Tras mucho estudio y una práctica exhaustiva, fui capaz de dominar lo temporal en la facultad.}{Tulla es realmente una ciudad asombrosa.  El hombre vulgar y corriente no tiene ni la menor idea del poder que allí existe.  Tras mucho estudio y una práctica exhaustiva, fui capaz de dominar lo temporal en la facultad.}{}{}{}{lf3 1}
+{118}{El alcance de vuestro conocimiento es asombroso, Jason.}{}{5}{}{38}{}
+{119}{¿Qué estáis haciendo por aquí, Jason?}{}{5}{}{48}{}
+{120}{Tú ser listo de verdad, Jasun.}{}{-4}{}{38}{}
+{121}{¿Qué jacer tu aquí, Jasun?}{}{-4}{}{48}{}
+{122}{E:}{}{1}{}{0}{}
+{123}{¡Oh!  Por supuesto.  Por unos honorarios de 500 monedas, estaré más que contento de daros el rango Hábil.}{¡Oh!  Por supuesto.  Por unos honorarios de 500 monedas, estaré más que contento de daros el rango Hábil.}{}{}{}{}
+{124}{Sí, por favor.  [Le entregas las monedas.]}{}{5}{$$500}{129}{$$-500}
+{125}{Necesitaré reunir unas cuantas monedas primero.  Ya volveré.}{}{5}{$$-499}{0}{}
+{126}{Eh... Sí.  [Le entregas las monedas.]}{}{-4}{$$500}{129}{$$-500}
+{127}{Yo conseguir más monedas.  Tonces volber.}{}{-4}{$$-499}{0}{}
+{128}{F:}{}{1}{}{0}{}
+{129}{Gracias.  [Te explica los matices del desarme avanzado de trampas, con cierto énfasis en las técnicas de activación]  Ahora sois Hábil en Desarmar Trampas, @pcname@.  Si buscáis la Maestría, tendréis que viajar a Caladon para entrenaros con el maestro, Daniel McPherson.}{Gracias.  [Te explica los matices del desarme avanzado de trampas, con cierto énfasis en las técnicas de activación]  Ahora sois Hábil en Desarmar Trampas, @pcname@.  Si buscáis la Maestría, tendréis que viajar a Caladon para entrenaros con el Maestro, Daniel McPherson.}{}{}{}{tr15 2, rq2184, ru2174}
+{130}{Gracias.  ¿Puedo haceros unas preguntas?}{}{5}{}{28}{}
+{131}{K:}{}{1}{}{28}{}
+{132}{Graziass.  ¿Poder preguntar algo?}{}{-4}{}{28}{}
+{133}{E:}{}{1}{}{0}{}
+{134}{¡Antigua tecnología!  ¡Lo conseguisteis!  [Rebosante de alegría]  ¡Lo sabía!  ¿Pudísteis determinar lo avanzada que era?}{¡Antigua tecnología!  ¡Lo conseguisteis!  [Rebosante de alegría]  ¡Lo sabía!  ¿Pudísteis determinar lo avanzada que era?}{}{}{}{}
+{135}{Definitivamente muchísimo más de la que conocemos ahora.}{}{5}{}{138}{}
+{136}{Ser más grande teknolojía que nosotros tener aora.}{}{-4}{}{138}{}
+{137}{E:}{}{1}{}{0}{}
+{138}{¡Lo sabía!  ¡Esto prueba mi teoría!  [Mascullando para sí mismo] ¡...Y me dijeron todos que estaba mal de la cabeza!  [Retomando su ávida atención hacia ti]  ¿Dónde?  ¿Dónde está esta antigua civilización?}{¡Lo sabía!  ¡Esto prueba mi teoría!  [Mascullando para sí mismo] ¡...Y me dijeron todos que estaba mal de la cabeza!  [Retomando su ávida atención hacia ti]  ¿Dónde?  ¿Dónde está esta antigua civilización?}{}{}{}{}
+{139}{Hay ruinas situadas en los Yermos de Vendigroth.}{}{5}{}{}{fl 142}
+{140}{Eh...  En los Llermos de Vendogrozh...}{}{-4}{}{}{fl 142}
+{141}{E:}{}{1}{}{0}{}
+{142}{¡Gracias @pcname@!  ¡Me habéis concedido la oportunidad para llegar a ser un gran hombre!  ¡Seré recordado por este descubrimiento! ¡Debo marcharme enseguida! Tengo mucho que investigar. Adiós @pcname@...}{¡Gracias @pcname@!  ¡Me habéis concedido la oportunidad para llegar a ser un gran hombre!  ¡Seré recordado por este descubrimiento! ¡Debo marcharme enseguida! Tengo mucho que investigar. Adiós @pcname@...}{}{}{}{rq2159, XP5}
+

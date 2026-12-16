@@ -1,0 +1,198 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Saludos buen señor.  ¿Podría preguntaros vuestro nombre?}{}{5}{lf1 0, re 41}{33}{}
+{3}{Eso fue de muy mala educación.}{}{5}{lf1 0, re -40}{46}{}
+{4}{¿Os he ofendido de algún modo, Ryan?}{}{5}{lf1 1, lf2 0}{57}{}
+{5}{Hola de nuevo, Ryan.  ¿Podría robaros un poco más de vuestro tiempo?}{}{5}{lf1 1, lf2 1, lf3 0, re 41}{62}{}
+{6}{¿Os he ofendido de algún modo, Ryan?}{}{5}{lf1 1, lf2 1, lf3 0, re -40}{53}{}
+{8}{Hola de nuevo, Ryan.  ¿Podría robaros un poco más de vuestro tiempo?}{}{5}{lf3 1, al 301}{171}{}
+{9}{Hola Ryan.  He cambiado de opinión.  Sobre aquel trabajo...}{}{5}{lf3 1, al-300}{107}{}
+{10}{Creo que podría organizar algo un poco especial para vuestro padre...}{}{5}{QU1136 1}{113}{}
+{11}{Todavía no me he ocupado de la tarea...}{}{5}{QU1136 2}{172}{}
+{12}{He cumplido con nuestro acuerdo.  Querría mis honorarios.}{}{5}{QU1136 3}{177}{al -100}
+{13}{Hola Ryan.  ¿Tenéis más trabajo para mí?}{}{5}{QU1136 4}{156}{}
+{14}{Hola Ryan...}{}{5}{QU1136 6}{200}{}
+{18}{Ey, señor.  ¿Cuál ser tu nombre?}{}{-4}{lf1 0, re 41}{33}{}
+{19}{Eso no estar bien...}{}{-4}{lf1 0, re -40}{46}{}
+{20}{Eh... Ho-la Ryan. ¿Yo preguntar algo?}{}{-4}{lf1 1, lf2 0}{57}{}
+{21}{Eh... Ho-la Ryan. ¿Yo preguntar algo?}{}{-4}{lf1 1, lf2 1, lf3 0}{62}{}
+{22}{Eh... Ho-la Ryan. ¿Yo preguntar algo?}{}{-4}{lf3 1, al 301}{171}{}
+{23}{Eh... Ho-la Ryan.  Yo pensar sobre más cosas...  ¿Tú aún tener trabajo?}{}{-4}{lf3 1, al-300}{107}{}
+{24}{¿Quizá yo hacer algo para tu padre de tu parte?}{}{-4}{QU1136 1}{113}{}
+{25}{Yo no hacer trabajo aún...}{}{-4}{QU1136 2}{172}{}
+{26}{Hecho.  Yo querer dinero.}{}{-4}{QU1136 3}{177}{al -100}
+{27}{Eh...  Ho-la Ryan.  ¿Tener más trabajo?}{}{-4}{QU1136 4}{156}{}
+{28}{Eh...  Ho-la Ryan...}{}{-4}{QU1136 6}{200}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{Soy Ryan Sanders.  ¿Y quién podéis ser vos, señor?}{Soy Ryan Sanders.  ¿Y quién podéis ser vos, señora?}{}{}{}{lf1 1}
+{34}{Soy @pcname@.}{}{5}{}{62}{lf2 1}
+{35}{Eso no es de vuestra incumbencia.}{}{5}{}{40}{}
+{36}{Me llamo @pcname@, y acabo de llegar a esta excelente tierra.}{}{5}{}{62}{lf2 1}
+{37}{Yo llamar @pcname@.}{}{-4}{}{62}{lf2 1}
+{38}{Yo no necesitar para nad-...}{}{-4}{}{40}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{¿Es que no tenéis educación, lacayo?}{¿Es que no tenéis educación, sirvienta?}{}{}{}{}
+{41}{Eso fue descortés.  Mis disculpas.  Mi nombre es @pcname@.}{}{5}{}{62}{lf2 1}
+{42}{¡No con basura como tú!}{}{5}{}{}{co, fl 52}
+{43}{Lo siento.  Yo no estar bien.  Mi nombre ser @pcname@.}{}{-4}{}{62}{lf2 1}
+{44}{No necesitar...  Tú estarás muerto...}{}{-4}{}{}{co, fl 52}
+{45}{E:}{}{1}{}{0}{}
+{46}{Eso no fue nada...  Si no podéis manejar las sutilezas de una sociedad refinada, entonces no tenéis nada que hacer aquí.  ¡Y ahora o explicáis el motivo de vuestra presencia o os apartáis de mi vista!}{Eso no fue nada...  Si no podéis manejar las sutilezas de una sociedad refinada, entonces no tenéis nada que hacer aquí.  ¡Y ahora o explicáis el motivo de vuestra presencia o os apartáis de mi vista!}{}{}{}{}
+{47}{Bien.  ¿Os podría preguntar vuestro nombre?}{}{5}{}{33}{}
+{48}{¡Ya está bien!  ¡Ya me habéis insultado bastante!  ¡Defendeos!}{}{5}{}{}{co, fl 52}
+{49}{Euh, vale.  ¿Cuál ser tu nombre?}{}{-4}{}{33}{}
+{50}{¡Tu ser antipático!  ¡Tener que morir!}{}{-4}{}{}{co, fl 52}
+{51}{E:}{}{1}{}{0}{}
+{52}{Pordiosero inmundo...  ¡Morirás por tus insultos!}{Pordiosera inmunda...  ¡Morirás por tus insultos!}{}{}{}{}
+{53}{Sois tan fácil de manipular @pcname@...  ¿Qué es lo que queréis?}{Sois tan fácil de manipular @pcname@...  ¿Qué es lo que queréis?}{}{}{}{}
+{54}{Err...  Tengo una pregunta.}{}{5}{}{62}{}
+{55}{He venido a enseñaros unos cuantos modales...  ¡esnob!}{}{5}{}{}{co, fl 52}
+{56}{E:}{}{1}{}{0}{}
+{57}{O estáis falto de modales o de intelecto.  De cualquier modo, no tenéis ningún valor para mí...  ¡Marchaos!}{O estáis falto de modales o de intelecto.  De cualquier modo, no tenéis ningún valor para mí...  ¡Marchaos!}{}{}{}{}
+{58}{Oh, tenéis razón.  Por favor, perdonadme.  Mi nombre es @pcname@.}{}{5}{}{62}{lf2 1}
+{59}{Quizás un poco de dolor os muestre mi verdadero valor...}{}{5}{}{40}{}
+{60}{Yo sentir.  Mi nombre ser @pcname@.}{}{-4}{}{62}{lf2 1}
+{61}{E:}{}{1}{}{0}{}
+{62}{Bien, ¿qué queréis @pcname@?}{Bien, ¿qué queréis @pcname@?}{}{}{}{}
+{63}{Estoy buscando trabajo...  ¿Tenéis algún problema pendiente de solución?}{}{5}{QU1136 0}{74}{}
+{64}{Estoy buscando más trabajo...}{}{5}{QA1136 3}{156}{}
+{65}{Yo querer trabajo...  ¿Tú tener problemas?  Yo arreglar.}{}{-4}{QU1136 0}{74}{}
+{66}{Yo querer más trabajo...}{}{-4}{QA1136 3}{156}{}
+{67}{E:}{}{1}{}{0}{}
+{68}{¿Hay algo más?}{¿Hay algo más?}{}{}{}{}
+{69}{Estoy buscando trabajo...  ¿Tenéis algún problema pendiente de solución?}{}{5}{QU1136 0}{74}{}
+{70}{Estoy buscando más trabajo...}{}{5}{QA1136 3}{156}{}
+{71}{Yo querer trabajo...  ¿Tú tener problemas?  Yo arreglar.}{}{-4}{QU1136 0}{74}{}
+{72}{Yo querer más trabajo...}{}{-4}{QA1136 3}{156}{}
+{73}{E:}{}{1}{}{0}{}
+{74}{¿Problema?  ¡Ja!  ¡El único "problema" que tengo es mi padre!  ¡Dudo de que que podáis hacer muchas cosas al respecto!}{¿Problema?  ¡Ja!  ¡El único "problema" que tengo es mi padre!  ¡Dudo de que que podáis hacer muchas cosas al respecto!}{}{}{}{}
+{75}{¿Vuestro padre?  ¿Por qué es él un problema?}{}{5}{}{78}{}
+{76}{¿Por qué él problema?}{}{-4}{}{78}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Mi padre es Jonathan Sanders...  Estoy seguro de que habéis oído hablar de él.  [Espera a que parezcas estar impresionado]  Es el mayor propietario de tierras en todo Caladon.  El apellido Sanders ha sido sinónimo de poder e influencia durante generaciones.}{Mi padre es Jonathan Sanders...  Estoy seguro de que habéis oído hablar de él.  [Espera a que parezcas estar impresionada]  Es el mayor propietario de tierras en todo Caladon.  El apellido Sanders ha sido sinónimo de poder e influencia durante generaciones.}{}{}{}{}
+{79}{¿Y eso es un problema?}{}{5}{}{82}{}
+{80}{¿Eso malo?}{}{-4}{}{82}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{No solía serlo.  Siempre fue un hombre fuerte y despiadado en los negocios.  La gente lo temía.  Su poder e influencia eran una fuerza a tener en cuenta...}{No solía serlo.  Siempre fue un hombre fuerte y despiadado en los negocios.  La gente lo temía.  Su poder e influencia eran una fuerza a tener en cuenta...}{}{}{}{}
+{83}{¿Qué ocurrió?}{}{5}{}{87}{}
+{84}{¿"Fue"?  ¿Qué es diferente ahora?}{}{5}{}{87}{}
+{85}{¿Qué pasar?}{}{-4}{}{87}{}
+{86}{E:}{}{1}{}{0}{}
+{87}{Hace un año tuvo un accidente.  Estuvo a punto de perder la vida. [En voz baja] Que pena que no lo hiciera...  [Vuelve a prestarte atención]   Desde entonces se ha convertido en "otro" hombre.}{Hace un año tuvo un accidente.  Estuvo a punto de perder la vida. [En voz baja] Que pena que no lo hiciera...  [Vuelve a prestarte atención]   Desde entonces se ha convertido en "otro" hombre.}{}{}{}{}
+{88}{¿Otro?}{}{5}{}{91}{}
+{89}{¿Euh?}{}{-4}{}{91}{}
+{90}{E:}{}{1}{}{0}{}
+{91}{¡Quiere ser amable!  ¡Es patético!  Hace todo lo que está en sus manos para ayudar al débil, perdona deudas...  ¡Incluso reparte nuestras riquezas!  ¡Me contó que, en realidad, la historia de nuestra familia era vergonzosa!  Hoy en día ya no soporto ni verlo...}{¡Quiere ser amable!  ¡Es patético!  Hace todo lo que está en sus manos para ayudar al débil, perdona deudas...  ¡Incluso reparte nuestras riquezas!  ¡Me contó que, en realidad, la historia de nuestra familia era vergonzosa!  Hoy en día ya no soporto ni verlo...}{}{}{}{}
+{92}{Pues vaya cambio.  Debió quedar muy traumatizado.}{}{5}{}{97}{}
+{93}{¡Eso es maravilloso!  ¡Me alegro mucho de que se haya vuelto progresista!}{}{5}{}{}{re-10, lf3 1, fl 155}
+{94}{¡Huy!  Ése gran cambio...}{}{-4}{}{97}{}
+{95}{Eso ser bueno.  Él ser bueno ahora.  Mí gustar.}{}{-4}{}{}{re-10, lf3 1, fl 155}
+{96}{E:}{}{1}{}{0}{}
+{97}{¡Está malgastando una fortuna que es legítimamente mía!  ¡No tiene derecho a regalar lo que debería ser mío!  ¡Ninguno!}{¡Está malgastando una fortuna que es legítimamente mía!  ¡No tiene derecho a regalar lo que debería ser mío!  ¡Ninguno!}{}{}{}{}
+{98}{Si fuera yo, pondría fin a sus actos...}{}{5}{na 300}{107}{}
+{99}{Puedo entender que sus actos pudieran ser molestos...}{}{5}{al-300}{107}{}
+{100}{Puedo entender que sus actos pudieran ser molestos...}{}{5}{al 300, al-499}{138}{}
+{101}{Es bueno saber de un hombre que ha dado un giro a su vida.}{}{5}{al 500}{}{re-10, lf3 1, fl 155}
+{102}{Yo no dejar mi pare hacer eso...  ¡Yo parar!}{}{-4}{na 300}{107}{}
+{103}{Euh...  sí.  Yo no saber por que tú estar loco...}{}{-4}{al-300}{107}{}
+{104}{Euh...  sí.  Yo no saber por que tú estar loco...}{}{-4}{al 300, al-499}{138}{}
+{105}{Eso bueno.  Yo feliz él ser bueno ahora.}{}{-4}{al 500}{}{re-10, lf3 1, fl 155}
+{106}{E:}{}{1}{}{0}{}
+{107}{Mmmm...  [Te mira pensativo, como si evaluase tus habilidades]  Puede que sí tenga un trabajo para vos...}{Mmmm...  [Te mira pensativo, como si evaluase tus habilidades]  Puede que sí tenga un trabajo para vos...}{}{}{}{QU1136 1}
+{108}{Creo que podría organizar algo un poco especial para vuestro padre...}{}{5}{na 300}{113}{}
+{109}{¿Estáis insinuando lo que yo creo?}{}{5}{}{134}{}
+{110}{¿Quizá yo hacer algo por tu padre?}{}{-4}{na 300}{113}{}
+{111}{Euh...  ¿Tener trabajo para mí?}{}{-4}{}{134}{}
+{112}{E:}{}{1}{}{0}{}
+{113}{Sí...  Creo que eso me gustaría...}{Sí...  Creo que eso me gustaría...}{}{}{}{}
+{114}{Mmmm...  Sacaríais un gran provecho...}{}{5}{}{117}{}
+{115}{Mmmm...  Eso ser bueno pa'ti...}{}{-4}{}{117}{}
+{116}{E:}{}{1}{}{0}{}
+{117}{Sí.  Sí me gustaría...  [Una amplia y maliciosa sonrisa atraviesa su cara]}{Sí.  Sí me gustaría...  [Una amplia y maliciosa sonrisa atraviesa su cara]}{}{}{}{}
+{118}{Yo esperaría una compensación apropiada.}{}{5}{}{121}{}
+{119}{Yo querer pagar.}{}{-4}{}{121}{}
+{120}{E:}{}{1}{}{}{}
+{121}{¿Y qué se consideraría como "apropiado" para tales preparativos?}{¿Y qué se consideraría como "apropiado" para tales preparativos?}{}{}{}{}
+{122}{Creo que 1.000 lo cubrirían.}{}{5}{}{125}{}
+{123}{Yo querer 1.000.}{}{-4}{}{125}{}
+{124}{E:}{}{1}{}{}{}
+{125}{[Te mira escandalizado]  ¡1.000!  Eso es un poco caro, ¿no creéis?}{[Te mira escandalizado]  ¡1.000!  Eso es un poco caro, ¿no creéis?}{}{}{}{}
+{126}{Estáis pidiendo algo muy importante... Y tenéis mucho que ganar...}{}{5}{}{129}{}
+{127}{Yo hacer cosa importante...  Tu conseguir mucho...}{}{-4}{}{129}{}
+{128}{E:}{}{1}{}{}{}
+{129}{[Parece pensativo por un momento]  Sí.  Comprendo lo que queréis decir...  Muy bien.  1.000.  ¡Pero quiero tener los preparativos enseguida!  Volved conmigo cuando hayáis terminado, y seréis recompensado por vuestros servicios.  ¿Estamos de acuerdo?}{[Parece pensativo por un momento]  Sí.  Comprendo lo que queréis decir...  Muy bien.  1.000.  ¡Pero quiero tener los preparativos enseguida!  Volved conmigo cuando hayáis terminado, y seréis recompensada por vuestros servicios.  ¿Estamos de acuerdo?}{}{}{}{}
+{130}{Lo estamos.  Volveré dentro de poco.  Adiós Sr. Sanders.}{}{5}{}{0}{QU1136 2}
+{131}{Sabéis...  Esto es algo demasiado sucio para mi gusto.  Lo rechazo.}{}{5}{}{}{co, fl 170}
+{132}{Euh... Sí.  Él estar muerto.  Yo volver.}{}{-4}{}{0}{QU1136 2}
+{133}{Euh...  No.  Eso ser muy malo pa mí.  Yo no hacer.}{}{-4}{}{}{co, fl 170}
+{134}{Si habéis supuesto que me gustaría que organizárais alguna cosilla para mi padre...  Estáis en lo cierto.}{Si habéis supuesto que me gustaría que organizárais alguna cosilla para mi padre...  Estáis en lo cierto.}{}{}{}{}
+{135}{Mmmm...  Esto os beneficiaría enormemente...}{}{5}{}{117}{}
+{136}{¡Señor!  ¡Estoy escandalizado!  ¿Qué clase de hombre sois?}{}{5}{}{}{co, fl 170}
+{137}{Euh...  ¿Cuálo?}{}{-4}{}{146}{}
+{138}{¡Molestos!  ¡No había oído nunca antes que se calificara algo así de una forma tan poco rigurosa!  ¡Sus acciones son horrendas!  ¡Está malgastando lo que nosotros hemos estado forjando durante generaciones!  ¡Sus actos son inexcusables!}{¡Molestos!  ¡No había oído nunca antes que se calificara algo así de una forma tan poco rigurosa!  ¡Sus acciones son horrendas!  ¡Está malgastando lo que nosotros hemos estado forjando durante generaciones!  ¡Sus actos son inexcusables!}{}{}{}{}
+{139}{Sí...  a vuestros ojos.  Pero yo veo de donde proviene.}{}{5}{}{}{re-10, lf3 1, fl 155}
+{140}{¿Quizás deberíais hablar con él sobre cómo os sentís?}{}{5}{}{149}{}
+{141}{Quizás deberíais hacer algo al respecto.}{}{5}{}{107}{}
+{142}{Euh...  qué tal sentir tú.  Yo creer que él hacer algo bueno...}{}{-4}{}{}{re-10, lf3 1, fl 155}
+{143}{Quizá tú hacer algo...}{}{-4}{}{107}{}
+{144}{Quizá tú necesitar hablar con él.  Contar tú loco.}{}{-4}{}{149}{}
+{145}{E:}{}{1}{}{0}{}
+{146}{¡Matarlo idiota!  Quiero que lo mates.}{¡Matarlo idiota!  Quiero que lo mates.}{}{}{}{}
+{147}{Mmmm...  Eso ser bueno pa ti...}{}{-4}{}{117}{}
+{148}{¡Cuálo!  ¡Eso malo!  ¡Yo no hacer cosas malas!}{}{-4}{}{}{co, fl 170}
+{149}{¿Hablar con él?  ¡No escucha nada de lo que le digo!}{¿Hablar con él?  ¡No escucha nada de lo que le digo!}{}{}{}{}
+{150}{Quizás deberíais intentarlo de nuevo.  Estoy seguro de que vuestro padre os quiere.}{}{5}{}{}{re-10, lf3 1, fl 155}
+{151}{Estoy seguro de que hay otras opciones, si eso falla.}{}{5}{}{107}{}
+{152}{Tal vez tú hablar más.  Él tu padre.  El querer tú.}{}{-4}{}{}{re-10, lf3 1, fl 155}
+{153}{Tal vez tú tener hacer algo tonces...}{}{-4}{}{107}{}
+{154}{E:}{}{1}{}{0}{}
+{155}{Tú también eres un idiota compasivo.  No vuelvas a hablarme.}{Tú también eres un idiota compasivo.  No vuelvas a hablarme.}{}{}{}{}
+{156}{Ya no os necesito más @pcname@.  Creo que es el momento de que os marchéis...}{Ya no os necesito más @pcname@.  Creo que es el momento de que os marchéis...}{}{}{}{}
+{157}{¡No me empleáis!  [Incrédulo]  ¿Después de lo que os he dado?}{}{5}{}{162}{}
+{158}{Bien.  ¡Adiós!}{}{5}{}{0}{}
+{159}{¿Cuálo?  [Incrédulo] ¿Después de lo que yo dar tú?}{}{-4}{}{162}{}
+{160}{Euh...  ¿Así querer tú?  ¡Bien!  ¡Adiósz!}{}{-4}{}{0}{}
+{161}{E:}{}{1}{}{0}{}
+{162}{¿Qué me disteis vos?  Al contrario, hay un más que notable vacío en mis cofres por vuestra culpa.   ...Y ahora apartaos de mi vista, o os demostraré cuan poderoso he llegado a ser...}{¿Qué me disteis vos?  Al contrario, hay un más que notable vacío en mis cofres por vuestra culpa.   ...Y ahora apartaos de mi vista, o os demostraré cuan poderoso he llegado a ser...}{}{}{}{}
+{163}{¡Tú! ¡Pequeño ingrato...!   [Te contienes]  Bien.  ¡Adiós!}{}{5}{}{0}{}
+{164}{Sería muy acertado que vigilárais vuestras espaldas.  Adiós Ryan.}{}{5}{}{0}{}
+{165}{Creo que seré yo quien hará la actuación...  ¡Perro desagradecido!}{}{5}{}{}{co, fl 199}
+{166}{Ten cui-dado...  a veces tú no saber qué pasar...  A-diós Ryan.}{}{-4}{}{0}{}
+{167}{¡Qué, tú!  Euh... Tú...  [Te contienes]  ¡Bien!}{}{-4}{}{0}{}
+{168}{¡Yo enseñar tú! }{}{-4}{}{}{co, fl 199}
+{169}{E:}{}{1}{}{0}{}
+{170}{Parece que os juzgué mal, ¡idiota compasivo!  ¡Ahora sabéis demasiado!  Líbranos de esa basura, Zaugg...}{Parece que os juzgué mal, ¡idiota compasivo!  ¡Ahora sabéis demasiado!  Líbranos de esa basura, Zaugg...}{}{}{}{}
+{171}{¿No te dije que no me hablaras?  No tengo nada más que decirte, ¡lacayo!}{¿No te dije que no me hablaras?  No tengo nada más que decirte, ¡sirvienta!}{}{}{}{}
+{172}{Daos prisa, por favor.  Estoy empezando a perder la paciencia con vos...}{Daos prisa, por favor.  Estoy empezando a perder la paciencia con vos...}{}{}{}{}
+{173}{Me encargaré de ello enseguida.}{}{5}{}{0}{}
+{174}{He cambiado de opinión.  No quiero el trabajo.}{}{5}{}{}{co, fl 170}
+{175}{Yo hacer.  Adiós.}{}{-4}{}{0}{}
+{176}{Yo ya no querer hacerlo.}{}{-4}{}{}{co, fl 170}
+{177}{Ahh...  @pcname@...  Sí.  Os habéis ganado bien vuestros honorarios...  ¡Bien ganados!  Habéis hecho de mí un hombre poderoso.  Os lo agradezco.  Aquí tenéis vuestro dinero.}{Ahh...  @pcname@...  Sí.  Os habéis ganado bien vuestros honorarios...  ¡Bien ganados!  Habéis hecho de mí un hombre poderoso.  Os lo agradezco.  Aquí tenéis vuestro dinero.}{}{}{}{}
+{178}{Gracias.  Fue un placer hacer negocios con vos.  Adiós.}{}{5}{}{0}{$$1000, qu1136 4}
+{179}{Esperad un momento.  El trabajo fue difícil.  He doblado mi precio...}{}{5}{}{182}{}
+{180}{Graszias.  A-diós.}{}{-4}{}{0}{$$1000, qu1136 4}
+{181}{No.  Ser trabajo duro.  Yo querer 2.000...}{}{-4}{}{182}{}
+{182}{[Balbuceando de ira]  ¡Doblar tu precio!  ¡Eso es absurdo!  ¡Teníamos un acuerdo!}{[Balbuceando de ira]  ¡Doblar tu precio!  ¡Eso es absurdo!  ¡Teníamos un acuerdo!}{}{}{}{}
+{183}{Estoy seguro de que tú y todo el mundo sabe que los acuerdos cambian...}{}{5}{}{185}{}
+{184}{¡Ése ser mi precio!}{}{-4}{}{185}{}
+{185}{¡No lo pagaré!}{¡No lo pagaré!}{}{}{}{}
+{186}{No querréis que se filtren noticias sobre nuestro acuerdo, ¿verdad?}{}{5}{}{188}{}
+{187}{¿Tú querer yo hablar?}{}{-4}{}{188}{}
+{188}{¿Estás amenazándome?  ¿A MÍ?  [Amenazante]  Yo no lo haría, si fuera tú...}{¿Estás amenazándome?  ¿A MÍ?  [Amenazante]  Yo no lo haría, si fuera tú...}{}{}{}{}
+{189}{Digamos que tengo una pequeña póliza de seguros por mi buena salud...}{}{5}{}{191}{}
+{190}{Yo tener algo que hacer seguro mí estar bien...}{}{-4}{}{191}{}
+{191}{[Pareciendo preocupado]  Mira...  Yo soy un hombre importante por aquí.  No puedo consentir que historias como la tuya, se mencionen por ahí.  Eso me arruinaría...}{Pareciendo preocupado]  Mira...  Yo soy un hombre importante por aquí.  No puedo consentir que historias como la tuya, se mencionen por ahí.  Eso me arruinaría...}{}{}{}{}
+{192}{Entonces os sugiero que aceptéis mis términos...}{}{5}{}{194}{}
+{193}{¡Tonces tú dar mí dinero!}{}{-4}{}{194}{}
+{194}{¡Toma!  Cógelo.  Si alguna vez llegas siquiera a mirarme, @pcname@, lo lamentarás...}{¡Toma!  Cógelo.  Si alguna vez llegas siquiera a mirarme, @pcname@, lo lamentarás...}{}{}{}{$$2000, qu1136 4}
+{195}{Ya lo estoy haciendo...  Gracias por el dinero, ¡tonto!}{}{5}{}{}{co, fl 199}
+{196}{No me amenaces, ¡cachorro!}{}{5}{}{}{co, fl 199}
+{197}{Yo ser...  ¡Grazias por la moneda, Ryan!}{}{-4}{}{}{co, fl 199}
+{198}{E:}{}{1}{}{}{co, fl 199}
+{199}{¡Zaugg!  ¡Leach!  Aseguraos de que @pcname@ obtiene lo que se merece...}{¡Zaugg!  ¡Leach!  Aseguraos de que @pcname@ obtiene lo que se merece...}{}{}{}{}
+{200}{¡Traidor!  ¡Cómo te atreves a hablarme!}{¡Traidor!  ¡Cómo te atreves a hablarme!}{}{}{}{}
+{201}{E:}{}{1}{}{}{co, fl 199}
+{202}{}{}{}{}{}{}
+{203}{}{}{}{}{}{}
+{204}{}{}{}{}{}{}
+

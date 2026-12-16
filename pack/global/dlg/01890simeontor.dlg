@@ -1,0 +1,169 @@
+{1}{[Ante ti se encuentra Simeon Tor, mago maestro de todo Tulla. Su increíble poder es evidente incluso en el más pequeño gesto, al indicarte que te acerques a él.] ¿Venís buscando información? [Te estudia un momento. Es una experiencia algo inquietante.]}{[Ante ti se encuentra Simeon Tor, mago maestro de todo Tulla. Su increíble poder es evidente incluso en el más pequeño gesto, al indicarte que te acerques a él.] ¿Venís buscando información? [Te estudia un momento. Es una experiencia algo inquietante.]}{}{1}{}{}
+{2}{Nasrudin me ha enviado para averiguar la situación de las ruinas de Vendigroth.}{}{5}{ta-74}{10}{lf1 1}
+{3}{Nasurdin decir yo encontrar ruinas Ven Digos.}{}{-4}{}{240}{lf1 1}
+{4}{Nasrudin me ha enviado para averiguar la situación de las ruinas de Vendigroth.}{}{5}{ta75}{345}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{Pelojian. [Deja el nombre suspendido en el aire un momento, antes de continuar.] Pelojian es el único que puede contestaros a esa pregunta.}{Pelojian. [Deja el nombre suspendido en el aire un momento, antes de continuar.] Pelojian es el único que puede contestaros a esa pregunta.}{}{2}{}{}
+{11}{¿Dónde puedo hablar con ese tal Pelojian?}{}{5}{}{20}{}
+{12}{¿No estáis sorprendido de que haya hablado con Nasrudin?}{}{5}{}{210}{}
+{20}{Cómo. Cómo es la pregunta, no dónde. Pelojian está muerto. Lo ha estado durante mil años.}{Cómo. Cómo es la pregunta, no dónde. Pelojian está muerto. Lo ha estado durante mil años.}{}{3}{}{}
+{21}{Vale, entonces, ¿CÓMO hablo con él?}{}{5}{}{30}{}
+{30}{Nadie lo sabe. Desde su muerte, aparece sobre el estanque de Pelojian cada noche a las doce. Flota allí durante una hora, y luego desaparece. Nadie ha conseguido nunca hacerle hablar. Vos debéis encontrar el modo de atraer su voz.}{Nadie lo sabe. Desde su muerte, aparece sobre el estanque de Pelojian cada noche a las doce. Flota allí durante una hora, y luego desaparece. Nadie ha conseguido nunca hacerle hablar. Vos debéis encontrar el modo de atraer su voz.}{}{4}{}{qu1139 1}
+{31}{De acuerdo. ¿Tenéis alguna sugerencia sobre cómo debería proceder?}{}{5}{}{40}{qu1139 2}
+{32}{De acuerdo, pero, ¿quién era ese Pelojian?}{}{5}{}{50}{qu1139 2}
+{40}{Las respuestas debéis encontrarlas vos, viajero. Quizás la historia de Pelojian podría proporcionaros alguna pista.}{Las respuestas debéis encontrarlas vos, viajera. Quizás la historia de Pelojian podría proporcionaros alguna pista.}{}{5}{}{}
+{41}{Muy bien, ¿quién era ese tal Pelojian?}{}{5}{}{50}{}
+{43}{¿No hay otra forma? El tiempo apremia.}{}{5}{}{170}{}
+{49}{No tengo tiempo para esto. Encontraré mis propias respuestas.}{}{5}{}{370}{lf2 1}
+{50}{[Se vuelve hacia otro lado, quizás admirando uno de sus portales místicos.] Pelojian. Clarividente. Artista. Poeta. Fundador de Tulla.}{[Se vuelve hacia otro lado, quizás admirando uno de sus portales místicos.] Pelojian. Clarividente. Artista. Poeta. Fundador de Tulla.}{}{6}{}{lf3 1, ru2156}
+{51}{¿Qué podéis decirme sobre su arte?}{}{5}{ru-2200}{60}{}
+{52}{¿Qué podéis decirme sobre su poesía?}{}{5}{ru-2201}{90}{}
+{53}{¿Era clarividente?}{}{5}{ru-2202}{120}{}
+{54}{¿Él fue el fundador de Tulla?}{}{5}{lf20 0}{150}{}
+{55}{¿No hay otra forma? El tiempo apremia.}{}{5}{}{170}{}
+{59}{Todo esto es fascinante, pero debo seguir mi camino.}{}{1}{}{370}{}
+{60}{Era un artista de gran talento. Se dice que sus cuadros ayudan a aquellos que meditan sobre ellos a estar más cerca de alcanzar la identidad. Su mejor trabajo, en mi opinión, es el acertadamente llamado Mural de la Iluminación.}{Era un artista de gran talento. Se dice que sus cuadros ayudan a aquellos que meditan sobre ellos a estar más cerca de alcanzar la identidad. Su mejor trabajo, en mi opinión, es el acertadamente llamado Mural de la Iluminación.}{}{7}{}{ru2200}
+{61}{Jorian me envió a ver ese mural antes de permitirme entrar aquí.}{}{5}{}{70}{}
+{70}{¿De verdad? Eso es muy interesante.}{¿De verdad? Eso es muy interesante.}{}{8}{}{}
+{71}{¿Quién es este tal Jorian, de todas formas?}{}{5}{}{260}{lf4 1}
+{72}{¿Qué se supone que representa el mural?}{}{5}{}{80}{lf5 1}
+{80}{Nadie lo sabe, en realidad. Se cree que el símbolo más grande puede representar una escuela de magia perdida, pero nadie lo sabe con certeza.}{Nadie lo sabe, en realidad. Se cree que el símbolo más grande puede representar una escuela de magia perdida, pero nadie lo sabe con certeza.}{}{9}{}{ru2203}
+{81}{¿Qué podéis decirme sobre su poesía?}{}{5}{ru-2201}{90}{}
+{82}{¿Decíais que era clarividente?}{}{5}{ru-2202}{120}{}
+{83}{¿Habéis dicho que fue el fundador de Tulla?}{}{5}{lf20 0}{150}{}
+{84}{¿Quién es este tal Jorian, de todas formas?}{}{5}{lf4 0}{260}{lf4 1}
+{88}{E:}{}{1}{lf10 0}{370}{lf3 1, ru2156}
+{89}{E:}{}{1}{lf10 1}{0}{}
+{90}{Su poesía era un poco abrumadora para la mayoría. Los poemas, mucho menos líricos que sus cuadros, parecían revelar su ser interior de forma que pocos podían entender. No conocemos su poesía de primera mano, lamentablemente, su trabajo no ha llegado hasta nosotros. Todo lo que tenemos son los escritos de otros sobre él.}{Su poesía era un poco abrumadora para la mayoría. Los poemas, mucho menos líricos que sus cuadros, parecían revelar su ser interior de forma que pocos podían entender. No conocemos su poesía de primera mano, lamentablemente, su trabajo no ha llegado hasta nosotros. Todo lo que tenemos son los escritos de otros sobre él.}{}{10}{}{ru2201}
+{91}{¿Entonces, la clave para hacerle hablar podría estar en su poesía?}{}{5}{}{100}{}
+{100}{Quizás, quizás.}{Quizás, quizás.}{}{11}{}{}
+{101}{Necesito algún tipo de pista para continuar. ¿Dónde empiezo a buscar?}{}{5}{}{110}{}
+{110}{Esto no funciona así. El camino lo debéis trazar vos, nadie más.}{Esto no funciona así. El camino lo debéis trazar vos, nadie más.}{}{12}{}{}
+{111}{¿Qué podéis decirme sobre su arte?}{}{5}{ru-2200}{60}{}
+{112}{¿Decíais que era clarividente?}{}{5}{ru-2202}{120}{}
+{113}{¿Habéis dicho que fue el fundador de Tulla?}{}{5}{lf20 0}{150}{}
+{114}{Esto es fascinante, pero, ¿qué hago ahora?}{}{5}{}{300}{}
+{118}{E:}{}{1}{lf10 0}{370}{lf3 1, ru2156}
+{119}{E:}{}{1}{lf10 1}{0}{}
+{120}{Sí. Por eso creo que, incluso si él no había visto con sus propios ojos las ruinas que vos buscáis, será capaz de daros las respuestas que buscáis. Se cree que sus escritos y sus cuadros hablaban sobre eventos futuros. De hecho, mucho de lo que él predijo se ha hecho realidad.}{Sí. Por eso creo que, incluso si él no había visto con sus propios ojos las ruinas que vos buscáis, será capaz de daros las respuestas que buscáis. Se cree que sus escritos y sus cuadros hablaban sobre eventos futuros. De hecho, mucho de lo que él predijo se ha hecho realidad.}{}{13}{}{ru2202}
+{121}{¿Qué cosas predijo?}{}{5}{}{130}{}
+{130}{Él vio muchas cosas, cosas que la mayoría se niega a creer...}{Él vio muchas cosas, cosas que la mayoría se niega a creer...}{}{14}{}{}
+{131}{Vaya, eso es impresionante. No puedo entender su escepticismo...}{}{5}{}{140}{}
+{140}{[Se ríe.] Aprecio vuestro sentido del humor, pero solo puedo deciros que las cosas son como tienen que ser.}{[Se ríe.] Aprecio vuestro sentido del humor, pero solo puedo deciros que las cosas son como tienen que ser.}{}{15}{}{}
+{141}{¿Qué podéis decirme sobre su arte?}{}{5}{ru-2200}{60}{}
+{142}{¿Decíais que era un poeta?}{}{5}{ru-2201}{90}{}
+{143}{¿Habéis dicho que fue el fundador de Tulla?}{}{5}{lf20 0}{150}{}
+{144}{Esto es fascinante, pero, ¿qué hago ahora?}{}{5}{}{300}{}
+{148}{E:}{}{1}{lf10 0}{370}{lf3 1, ru2156}
+{149}{E:}{}{1}{lf10 1}{0}{}
+{150}{Pelojian nació teniendo una gran fortuna, pero su espíritu era el de un místico errante. Eso no le permitía llevar una vida ociosa. El encontrar durante sus viajes únicamente arrogancia, avaricia y sed de poder entre los hechiceros de su tiempo, ensombreció en gran medida su alma. Deambuló por los yermos, y aquí fue donde encontró lo que andaba buscando.}{Pelojian nació teniendo una gran fortuna, pero su espíritu era el de un místico errante. Eso no le permitía llevar una vida ociosa. El encontrar durante sus viajes únicamente arrogancia, avaricia y sed de poder entre los hechiceros de su tiempo, ensombreció en gran medida su alma. Deambuló por los yermos, y aquí fue donde encontró lo que andaba buscando.}{}{16}{}{lf20 1}
+{151}{¿Qué andaba buscando?}{}{5}{}{160}{}
+{160}{Claridad. Una consciencia singular. Un lugar donde poder comenzar una nueva filosofía de la magia. Reunió a jóvenes y prometedores discípulos a su alrededor y creó este maravilloso lugar, un faro para todos aquellos que persiguen los caminos de la magia con un corazón puro.}{Claridad. Una consciencia singular. Un lugar donde poder comenzar una nueva filosofía de la magia. Reunió a jóvenes y prometedores discípulos a su alrededor y creó este maravilloso lugar, un faro para todos aquellos que persiguen los caminos de la magia con un corazón puro.}{}{17}{}{}
+{161}{¿Qué podéis decirme sobre su arte?}{}{5}{ru-2200}{60}{}
+{162}{¿Decíais que era un poeta?}{}{5}{ru-2201}{90}{}
+{163}{¿Habéis dicho que fue el fundador de Tulla?}{}{5}{lf20 0}{150}{}
+{164}{Esto es fascinante, pero, ¿qué hago ahora?}{}{5}{}{300}{}
+{168}{E:}{}{1}{lf10 0}{370}{lf3 1, ru2156}
+{169}{E:}{}{1}{lf10 1}{0}{}
+{170}{Puede que en nuestros vastos archivos haya alguna mención sobre lo que buscáis, pero os podría llevar años encontrarlo. Ni siquiera hay garantías de que esté ahí. No, los archivos no son lo que buscáis.}{Puede que en nuestros vastos archivos haya alguna mención sobre lo que buscáis, pero os podría llevar años encontrarlo. Ni siquiera hay garantías de que esté ahí. No, los archivos no son lo que buscáis.}{}{18}{}{}
+{171}{De acuerdo. Habladme de Pelojian, entonces.}{}{5}{}{50}{}
+{172}{No estaría de más mirar los archivos antes de descartarlos.}{}{5}{}{180}{}
+{178}{No tengo tiempo para esto. Buenos días.}{}{5}{lf10 0}{370}{lf2 1}
+{179}{No tengo tiempo para esto. Buenos días.}{}{5}{lf10 1}{0}{}
+{180}{Ése no es el camino.}{Ése no es el camino.}{}{19}{}{}
+{181}{De acuerdo. Habladme de Pelojian, entonces.}{}{5}{}{50}{}
+{182}{¿Qué? ¿Cómo podéis estar tan seguro?}{}{5}{}{190}{}
+{188}{No tengo tiempo para esto. Buenos días.}{}{5}{lf10 0}{370}{lf2 1}
+{189}{No tengo tiempo para esto. Buenos días.}{}{5}{lf10 1}{0}{}
+{190}{[Te mira serenamente, sopesando sus próximas palabras.] Pelojian es el camino. Estoy seguro de ello. Siempre ha sido el camino.}{[Te mira serenamente, sopesando sus próximas palabras.] Pelojian es el camino. Estoy seguro de ello. Siempre ha sido el camino.}{}{20}{}{}
+{191}{De acuerdo. Habladme de Pelojian, entonces.}{}{5}{}{50}{}
+{192}{¡Vale ya de tonterías místicas! ¡Quiero respuestas!}{}{5}{}{200}{re-10}
+{198}{No tengo tiempo para esto. Buenos días.}{}{5}{lf10 0}{370}{lf2 1}
+{199}{No tengo tiempo para esto. Buenos días.}{}{5}{lf10 1}{0}{}
+{200}{Quizás no seáis el elegido, después de todo. No obstante, tenéis dos opciones. Seguir el sendero que se os ha señalado, o abandonar.}{Quizás no seáis la elegida, después de todo. No obstante, tenéis dos opciones. Seguir el sendero que se os ha señalado, o abandonar.}{}{21}{}{}
+{201}{Hay un tercer camino... te mato y me río de todo.}{}{5}{}{0}{fl 209 ,co}
+{202}{De acuerdo. Habladme de Pelojian, entonces.}{}{5}{}{60}{}
+{207}{No tengo tiempo para esto. Buenos días.}{}{5}{lf10 0}{370}{lf2 1}
+{208}{No tengo tiempo para esto. Buenos días.}{}{5}{lf10 1}{0}{}
+{209}{Tú no eres el elegido. ¡Y ahora, morirás!}{Tú no eres la elegida. ¡Y ahora, morirás!}{}{22}{}{}
+{210}{Nasrudin nos habla a todos nosotros, en un momento u otro.}{Nasrudin nos habla a todos nosotros, en un momento u otro.}{}{23}{}{}
+{211}{No lo entendéis. ¡Está vivo, en la isla de Thanatos!}{}{5}{}{220}{}
+{220}{Eso es muy interesante.}{Eso es muy interesante.}{}{24}{}{}
+{221}{¿Interesante? ¿Decir eso no es quedarse un poco corto?}{}{5}{}{230}{}
+{222}{Vale, entonces, ¿podéis decirme dónde puedo hablar con Pelojian?}{}{5}{}{20}{}
+{230}{Eso es fascinante, os concedo ese punto. Pero debo suponer que ha tenido sus razones para haber permanecido escondido todos estos años. ¿Quién soy yo para cuestionar los motivos del gran Nasrudin? Si se ha mantenido vivo durante dos mil años, yo sólo soy un insecto comparado con él. Aun así, si estáis dispuesto... me agradaría mucho que compartierais esa historia conmigo.}{Eso es fascinante, os concedo ese punto. Pero debo suponer que ha tenido sus razones para haber permanecido escondido todos estos años. ¿Quién soy yo para cuestionar los motivos del gran Nasrudin? Si se ha mantenido vivo durante dos mil años, yo sólo soy un insecto comparado con él. Aun así, si estáis dispuesta... me agradaría mucho que compartierais esa historia conmigo.}{}{25}{}{}
+{231}{[Le cuentas tu historia.]}{}{5}{}{362}{}
+{240}{Pelojia... Espera, tú eres un idiota. ¿Como puede ser? ¿Como es posible que tú seas un idiota?}{Pelojia... Espera, tú eres una idiota. ¿Como puede ser? ¿Como es posible que tú seas una idiota?}{}{26}{}{}
+{241}{Yo no idiota.}{}{-4}{}{250}{}
+{250}{Por supuesto que no... Pero no tengo ni la menor idea de como solucionarás el misterio del estanque de Pelojian.}{Por supuesto que no... Pero no tengo ni la menor idea de como solucionarás el misterio del estanque de Pelojian.}{}{27}{}{}
+{251}{¿Pelujians quién en dónde ahora?}{}{-4}{}{290}{}
+{260}{Jorian es el maestro de Adivinación aquí en Tulla. Hay algo de clarividente en él. Jorian nunca manda hacer algo porque sí, de eso podéis estar seguro. Sabe más de lo que deja entrever, lo percibo.}{Jorian es el maestro de Adivinación aquí en Tulla. Hay algo de clarividente en él. Jorian nunca manda hacer algo porque sí, de eso podéis estar segura. Sabe más de lo que deja entrever, lo percibo.}{}{28}{}{}
+{261}{Bueno, iré a hablar con él de nuevo, entonces.}{}{5}{}{270}{}
+{270}{No os servirá de nada. Ha revelado todo lo que pensaba decir. Y, si le conozco bien, no era mucho.}{No os servirá de nada. Ha revelado todo lo que pensaba decir. Y, si le conozco bien, no era mucho.}{}{29}{}{}
+{271}{¿Qué se supone que representa el mural?}{}{5}{lf5 0}{80}{}
+{280}{¿Qué podéis decirme sobre la poesía de Pelojian?}{}{5}{lf5 1, ru-2201}{90}{}
+{281}{¿Decíais que Pelojian era clarividente?}{}{5}{lf5 1, ru-2202}{120}{}
+{282}{¿Habéis dicho que Pelojian fue el fundador de Tulla?}{}{5}{lf5 1, lf20 0}{150}{}
+{283}{Esto es fascinante, pero, ¿qué hago ahora?}{}{5}{lf5 1}{300}{}
+{288}{E:}{}{1}{lf5 1, lf10 0}{370}{lf3 1, ru2156}
+{289}{E:}{}{1}{lf5 1, lf10 1}{0}{}
+{290}{Bueno, no tengo ni idea de como lo resolverás, pero tienes que percibir como hacer que su espíritu hable contigo. Aparece sobre el estanque de Pelojian cada noche a las doce, pero nunca ha hablado. Buena suerte, la vas a necesitar.}{Bueno, no tengo ni idea de como lo resolverás, pero tienes que percibir como hacer que su espíritu hable contigo. Aparece sobre el estanque de Pelojian cada noche a las doce, pero nunca ha hablado. Buena suerte, la vas a necesitar.}{}{30}{}{qu1139 1}
+{291}{Vole.}{}{-4}{}{0}{qu1139 2, lf6 1}
+{300}{Sólo vos podéis determinar eso.}{Sólo vos podéis determinar eso.}{}{31}{}{}
+{301}{¡Esto es insoportable, no lo aguanto más! ¡Buenos días!}{}{5}{lf10 1}{0}{}
+{302}{K:}{}{5}{}{310}{}
+{303}{¡Esto es insoportable, no lo aguanto más! ¡Buenos días!}{}{5}{lf10 0}{370}{}
+{308}{E:}{}{1}{lf10 0}{370}{}
+{309}{E:}{}{1}{lf10 1}{0}{}
+{310}{¿Qué preguntas tenéis para mí?}{¿Qué preguntas tenéis para mí?}{}{32}{}{}
+{311}{¿Qué podéis decirme sobre la poesía de Pelojian?}{}{5}{ru-2201}{90}{}
+{312}{¿Decíais que Pelojian era clarividente?}{}{5}{ru-2202}{120}{}
+{313}{¿Habéis dicho que Pelojian fue el fundador de Tulla?}{}{5}{lf20 0}{150}{}
+{314}{¿Qué podéis decirme sobre el arte de Pelojian?}{}{5}{ru-2200}{60}{}
+{315}{¿Qué son estas ventanas? ¿Son cuadros?}{}{5}{}{420}{}
+{318}{E:}{}{5}{lf10 0}{370}{lf3 1, ru2156}
+{319}{E:}{}{5}{lf10 1}{0}{}
+{320}{Ah. ¿Habéis vuelto para preguntar sobre Pelojian?}{Ah. ¿Habéis vuelto para preguntar sobre Pelojian?}{}{33}{}{}
+{321}{Sí. ¿Qué podéis decirme de él?}{}{5}{}{50}{}
+{322}{No, he venido para desahogar mi frustración matándote.}{}{5}{}{0}{fl 209 ,co}
+{329}{No, debo irme.}{}{5}{}{0}{}
+{330}{Sí, ¿en qué puedo ayudaros ahora?}{Sí, ¿en qué puedo ayudaros ahora?}{}{34}{}{}
+{331}{K:}{}{5}{}{310}{}
+{332}{Necesito saber qué hacer a continuación.}{}{5}{}{300}{}
+{339}{Nada, debo irme. Buenos días.}{}{5}{}{0}{}
+{340}{Por favor, no me molestes. Hablar con alguien de habilidades mentales tan limitadas es agotador, como poco. No puedo ayudarte.}{Por favor, no me molestes. Hablar con alguien de habilidades mentales tan limitadas es agotador, como poco. No puedo ayudarte.}{}{35}{}{}
+{341}{Que los dioses bendigan vuestros viajes.}{Que los dioses bendigan vuestros viajes.}{}{36}{}{}
+{345}{[Te clava su intensa mirada, y el aire en la habitación parece condensarse con la tensión.] Sois un practicante de la tecnología.}{[Te clava su intensa mirada, y el aire en la habitación parece condensarse con la tensión.] Sois una practicante de la tecnología.}{}{37}{}{}
+{346}{¿Y qué importa eso?}{}{5}{}{350}{}
+{350}{¿Y vos afirmáis haber visto a Nasrudin? ¿Se supone que debo creer no sólo que todavía está vivo, sino que además utiliza a un tecnólogo como emisario?}{¿Y vos afirmáis haber visto a Nasrudin? ¿Se supone que debo creer no sólo que todavía está vivo, sino que además utiliza a una tecnóloga como emisaria?}{}{38}{}{}
+{351}{[Le cuentas tu historia.]}{}{5}{}{360}{}
+{360}{¿Y os dijo que encontrarais Vendigroth? Vuestra historia parece auténtica, a pesar de su inverosimilitud. No tengo la información que buscáis, de todas formas.}{¿Y os dijo que encontrarais Vendigroth? Vuestra historia parece auténtica, a pesar de su inverosimilitud. No tengo la información que buscáis, de todas formas.}{}{39}{}{}
+{361}{¿Quién puede ayudarme, entonces?}{}{5}{}{10}{}
+{362}{Vuestra historia parece auténtica, a pesar de su inverosimilitud. Pero, como ya he dicho, Pelojian es el único capaz de ayudaros.}{Vuestra historia parece auténtica, a pesar de su inverosimilitud. Pero, como ya he dicho, Pelojian es el único capaz de ayudaros.}{}{40}{}{}
+{363}{¿Dónde puedo hablar con él?}{}{5}{}{20}{}
+{370}{Como debe ser. Debéis encontrar vuestro propio camino.}{Como debe ser. Debéis encontrar vuestro propio camino.}{}{41}{}{lf10 1}
+{371}{Ya basta de tópicos vacíos. Buenos días, señor.}{}{5}{pa6577, pa6591}{390}{}
+{372}{Ya basta de tópicos vacíos. Buenos días, señor.}{}{5}{pa-6577, pa6591}{0}{fl 400}
+{373}{Ya basta de tópicos vacíos. Buenos días, señor.}{}{5}{pa6577, pa-6591}{410}{}
+{374}{Ya basta de tópicos vacíos. Buenos días, señor.}{}{5}{pa-6577, pa-6591}{0}{}
+{375}{Buenos días, entonces.}{}{5}{pa6577, pa6591}{390}{}
+{376}{Buenos días, entonces.}{}{5}{pa-6577, pa6591}{0}{fl 400}
+{377}{Buenos días, entonces.}{}{5}{pa6577, pa-6591}{410}{}
+{378}{Buenos días, entonces.}{}{5}{pa-6577, pa-6591}{0}{}
+{390}{Una última cosa, si me lo permitís... Yo de vos elegiría a mis compañeros de viaje con un poco más de cuidado. [Señala con la cabeza hacia Geoffrey.] No puedo decir que me alegre de veros, Sr. Tarrelond-Ashe. Y, Sr. Smythe... debo admitir que me ha sorprendido veros viajando en semejante compañía.}{Una última cosa, si me lo permitís... Yo de vos elegiría a mis compañeros de viaje con un poco más de cuidado. [Señala con la cabeza hacia Geoffrey.] No puedo decir que me alegre de veros, Sr. Tarrelond-Ashe. Y, Sr. Smythe... debo admitir que me ha sorprendido veros viajando en semejante compañía.}{}{42}{}{}
+{391}{Geoffrey, ¿de qué está hablando?}{}{5}{}{-15}{}
+{400}{[Se vuelve hacia Perriman.] Sr. Smythe, quería felicitaros por vuestro reciente trabajo en Tarant. Bien hecho.}{[Se vuelve hacia Perriman.] Sr. Smythe, quería felicitaros por vuestro reciente trabajo en Tarant. Bien hecho.}{}{43}{}{}
+{410}{Una última cosa, si me lo permitís... Yo de vos elegiría a mis compañeros de viaje con un poco más de cuidado. [Señala con la cabeza hacia Geoffrey.] No puedo decir que me alegre de veros, Sr. Tarrelond-Ashe.}{Una última cosa, si me lo permitís... Yo de vos elegiría a mis compañeros de viaje con un poco más de cuidado. [Señala con la cabeza hacia Geoffrey.] No puedo decir que me alegre de veros, Sr. Tarrelond-Ashe.}{}{44}{}{}
+{411}{Geoffrey, ¿de qué está hablando?}{}{5}{}{-15}{}
+{420}{¿Estos? No, son portales hacia otros lugares... una satisfacción, pero me resulta tranquilizador mirar a través de ellos.}{¿Estos? No, son portales hacia otros lugares... una satisfacción, pero me resulta tranquilizador mirar a través de ellos.}{}{45}{}{}
+{421}{¿Portales? ¿Pueden usarse para llegar a esos lugares?}{}{5}{}{430}{}
+{430}{Por supuesto.}{Por supuesto.}{}{46}{}{}
+{431}{¿Puedo usarlos yo?}{}{5}{ta-59}{440}{}
+{432}{¿Puedo usarlos yo?}{}{5}{ta60}{450}{}
+{440}{Por supuesto. Cuando hayáis completado la tarea que Nasrudin os encomendó, podréis usarlos a vuestro antojo.}{Por supuesto. Cuando hayáis completado la tarea que Nasrudin os encomendó, podréis usarlos a vuestro antojo.}{}{47}{}{}
+{441}{¿Puedo haceros más preguntas?}{}{5}{}{310}{}
+{449}{Gracias. Supongo que ahora debo irme.}{}{5}{}{0}{}
+{450}{Me temo que no. Alguien con vuestra aptitud tecnológica interrumpiría el flujo de magia que suponen. Sería... mortífero... en el mejor de los casos.}{Me temo que no. Alguien con vuestra aptitud tecnológica interrumpiría el flujo de magia que suponen. Sería... mortífero... en el mejor de los casos.}{}{48}{}{}
+{451}{¿Puedo haceros más preguntas?}{}{5}{}{310}{}
+{459}{Gracias. Supongo que ahora debo irme.}{}{5}{}{0}{}
+

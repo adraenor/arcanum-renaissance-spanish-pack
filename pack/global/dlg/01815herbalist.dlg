@@ -1,0 +1,68 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{36}{}
+{3}{T:10}{}{1}{}{36}{}
+{4}{¿Qué clase de mercancías lleváis aquí?}{}{5}{}{43}{}
+{5}{Uh...  ¿Qué tener tú aquí?}{}{-4}{}{43}{}
+{6}{H:}{}{1}{}{36}{}
+{7}{¿Podéis entrenarme para ser Hábil en Curar?}{}{5}{tr10 -1}{36}{et10 58}
+{8}{Yo querer ser Jál-bil Curar...}{}{-4}{tr10 -1}{36}{et10 58}
+{9}{E:}{}{1}{}{0}{}
+{10}{Percibo que sois un gran mago.  Me honra estar en vuestra presencia, señor.  ¿Cómo puedo ayudaros?}{Percibo que sois una gran maga.  Me honra estar en vuestra presencia, señora.  ¿Cómo puedo ayudaros?}{}{}{}{re +10}
+{11}{B:}{}{1}{}{36}{}
+{12}{¿Qué clase de mercancías lleváis aquí?}{}{5}{}{43}{}
+{13}{Uh...  ¿Qué tener tú aquí?}{}{-4}{}{43}{}
+{14}{T:10}{}{1}{}{36}{}
+{15}{H:}{}{1}{}{36}{}
+{16}{¿Podéis entrenarme para ser Hábil en Curar?}{}{5}{tr10 -1}{36}{et10 58}
+{17}{Yo querer ser Jál-bil Curar...}{}{-4}{tr10 -1}{36}{et10 58}
+{18}{E:}{}{1}{}{0}{}
+{19}{Volvemos a encontrarnos una vez más, grande entre los grandes.  ¿En qué puedo ayudaros?}{Volvemos a encontrarnos una vez más, grande entre los grandes.  ¿En qué puedo ayudaros?}{}{}{}{}
+{20}{B:}{}{1}{}{36}{}
+{21}{T:10}{}{1}{}{36}{}
+{22}{C:}{}{1}{}{36}{}
+{23}{H:}{}{1}{}{36}{}
+{24}{¿Podéis entrenarme para ser Hábil en Curar?}{}{5}{tr10 -1}{36}{et10 58}
+{25}{Yo querer ser Jál-bil Curar...}{}{-4}{tr10 -1}{36}{et10 58}
+{26}{E:}{}{1}{}{0}{}
+{27}{Percibo una gran aura tecnológica a vuestro alrededor, señor. Me honra conoceros por primera vez.  ¿En qué puedo ayudaros?}{Percibo una gran aura tecnológica a vuestro alrededor, señora. Me honra conoceros por primera vez.  ¿En qué puedo ayudaros?}{}{}{}{re +10}
+{28}{B:}{}{1}{}{36}{}
+{29}{¿Qué clase de mercancías lleváis aquí?}{}{5}{}{43}{}
+{30}{Uh...  ¿Qué tener tú aquí?}{}{-4}{}{43}{}
+{31}{H:}{}{1}{}{36}{}
+{32}{T:10}{}{1}{}{36}{}
+{33}{¿Podéis entrenarme para ser Hábil en Curar?}{}{5}{tr10 -1}{36}{et10 58}
+{34}{Yo querer ser Jál-bil Curar...}{}{-4}{tr10 -1}{36}{et10 58}
+{35}{E:}{}{1}{}{0}{}
+{36}{¿Queréis alguna cosa más?}{¿Queréis alguna cosa más?}{}{}{}{}
+{37}{B:}{}{1}{}{36}{}
+{38}{H:}{}{1}{}{36}{}
+{39}{T:10}{}{1}{}{36}{}
+{40}{¿Podéis entrenarme para ser Hábil en Curar?}{}{5}{tr10 -1}{36}{et10 58}
+{41}{Yo querer ser Jál-bil Curar...}{}{-4}{tr10 -1}{36}{et10 58}
+{42}{E:}{}{1}{}{0}{}
+{43}{Almaceno solamente las más finas hierbas y brebajes de infusión.  Cultivo cada una de mis plantas en el punto culminante de la estación, para garantizar una potencia sin igual, luego las dejo secar a la perfección a la sombra.  Mis infusiones son creadas a partir de antiguas recetas de familia, heredadas durante generaciones.  ¿Hay alguna cosa en particular en la que os pueda ayudar, señor?}{Almaceno solamente las más finas hierbas y brebajes de infusión.  Cultivo cada una de mis plantas en el punto culminante de la estación, para garantizar una potencia sin igual, luego las dejo secar a la perfección a la sombra.  Mis infusiones son creadas a partir de antiguas recetas de familia, heredadas durante generaciones.  ¿Hay alguna cosa en particular en la que os pueda ayudar, señora?}{}{}{}{}
+{44}{B:}{}{1}{}{36}{}
+{45}{H:}{}{1}{}{36}{}
+{46}{T:10}{}{1}{}{36}{}
+{47}{¿Podéis entrenarme para ser Hábil en Curar?}{}{5}{tr10 -1}{36}{et10 58}
+{48}{Yo querer ser Jál-bil Curar...}{}{-4}{tr10 -1}{36}{et10 58}
+{49}{E:}{}{1}{}{0}{}
+{50}{¿Qué queréis, "señor"?}{¿Qué queréis, "señora"?}{}{}{}{}
+{51}{B:}{}{1}{}{36}{}
+{52}{T:10}{}{1}{}{36}{}
+{53}{H:}{}{1}{}{36}{}
+{54}{C:}{}{1}{}{36}{}
+{55}{¿Podéis entrenarme para ser Hábil en Curar?}{}{5}{tr10 -1}{36}{et10 58}
+{56}{Yo querer ser Jál-bil Curar...}{}{-4}{tr10 -1}{36}{et10 58}
+{57}{E:}{}{1}{}{0}{}
+{58}{Sí, señor.  Yo ofrezco el adiestramiento Hábil en Curar.  Aunque cobro unos honorarios de 500 monedas.  ¿Queréis recibir adiestramiento ahora mismo?}{Sí, señora.  Yo ofrezco el adiestramiento Hábil en Curar.  Aunque cobro unos honorarios de 500 monedas.  ¿Queréis recibir adiestramiento ahora mismo?}{}{}{}{}
+{59}{Sí, por favor.}{}{5}{$$500}{64}{}
+{60}{Necesitaría reunir algo de dinero antes.}{}{5}{$$-499}{36}{}
+{61}{Uh...  claro.}{}{-4}{$$500}{64}{}
+{62}{Yo conseguir dinero primero'.}{}{-4}{$$-499}{36}{}
+{63}{F:}{}{1}{}{0}{}
+{64}{Gracias. [Coge el dinero que le ofreces y pasa algún tiempo instruyéndote en las últimas técnicas curativas]  Habéis completado vuestro adiestramiento.  Felicidades, sois Hábil en Curar. ...Si alguna vez quisierais llegar a alcanzar la Maestría en Curar, tendréis que buscar a Ardillah.  Ella vive en Qintarra.}{Gracias. [Coge el dinero que le ofreces y pasa algún tiempo instruyéndote en las últimas técnicas curativas]  Habéis completado vuestro adiestramiento.  Felicidades, sois Hábil en Curar. ...Si alguna vez quisierais llegar a alcanzar la Maestría en Curar, tendréis que buscar a Ardillah.  Ella vive en Qintarra.}{}{}{}{$$-500, tr10 2, ru2170}
+{65}{Gracias.}{}{5}{}{36}{}
+{66}{Ah...  Graszcias.}{}{-4}{}{36}{}
+{67}{E:}{}{-4}{}{0}{}
+

@@ -1,0 +1,174 @@
+{1}{¿Qué asuntos os traen por aquí? Jormund está arrestado por asesinato.}{¿Qué asuntos os traen por aquí? Jormund está arrestado por asesinato.}{}{}{}{ }
+{2}{¿Asesinato? ¿A quién se supone que ha matado?}{}{-11}{}{20}{lf1 1 }
+{3}{¿Creéis que él ha matado a Berrinche?}{}{12}{}{30}{lf1 1 }
+{10}{Otra vez, ¿eh?}{Otra vez, ¿eh?}{}{}{}{ }
+{11}{Aquí tenéis la prueba que necesitáis para inculpar a Sharpe.}{}{5}{in5641, lf1 1, qb1081 2}{231}{ }
+{12}{Sharpe tenía una botella vacía del mismo veneno que mató a Berrinche.}{}{5}{gf2164 1, ni5641, lf1 1, qb1081 2, gf2166 0}{280}{ }
+{13}{Creo que sé quien mató a Berrinche.}{}{5}{gf2698 1, lf25 0, gf2166 0}{450}{lf25 1 }
+{15}{¿Podéis decirme cómo murió Berrinche?}{}{5}{gf2163 1, lf2 0}{50}{lf2 1 }
+{16}{¿Puedo entrar y hablar con Jormund?}{}{5}{lf3 1, gf2163 0}{150}{ }
+{17}{He hablado con Marfyl. Hay algo que deberíais saber.}{}{5}{gf2166 1, qu1081 4}{310}{ }
+{18}{Berrinche se suicidó. Intentaba hacer que Sharpe pareciera culpable.}{}{5}{gf2166 1, qb1081 2}{320}{ }
+{19}{E:}{}{5}{}{0}{ }
+{20}{Mató a Berrinche, su mentor. El poco aprecio que Jormund sentía por Berrinche era bien conocido en Qintarra, así como su deseo de liberarse de ese contrato.}{Mató a Berrinche, su mentor. El poco aprecio que Jormund sentía por Berrinche era bien conocido en Qintarra, así como su deseo de liberarse de ese contrato.}{}{}{}{ }
+{21}{Eso no prueba que lo matara.}{}{5}{}{30}{ }
+{29}{Todo esto es muy interesante. ¿Puedo entrar y hablar con él?}{}{5}{}{150}{ }
+{30}{¿Quién más pudo hacerlo? Los elfos como nosotros no nos matamos unos a otros. Aparte de vos, él era el único extranjero en Qintarra cuando sucedió el asesinato.}{¿Quién más pudo hacerlo? Los elfos como nosotros no nos matamos unos a otros. Aparte de vos, él era el único extranjero en Qintarra cuando sucedió el asesinato.}{}{}{}{lf15 1 }
+{31}{¿"Los elfos como nosotros"? ¿Es que hay otros tipos de elfos?}{}{5}{ra-3}{40}{ }
+{32}{¿Eso no hace sospechar de mí también?}{}{5}{}{140}{ }
+{33}{¿"Los elfos como nosotros"? ¿Es que hay otros tipos de elfos?}{}{5}{ra3}{80}{ }
+{39}{Todo esto es muy interesante. ¿Puedo entrar y hablar con él?}{}{5}{}{150}{ }
+{40}{Uhh. No, no los hay. Debéis haber malinterpretado mis palabras.}{Uhh. No, no los hay. Debéis haber malinterpretado mis palabras.}{}{}{}{ }
+{41}{¿Cómo murió, si puede saberse?}{}{5}{lf2 0}{50}{lf2 1 }
+{42}{¿Estáis diciendo que no hay asesinatos entre los elfos "como vosotros"?}{}{5}{}{160}{ }
+{49}{¿Puedo entrar y hablar con él?}{}{5}{}{150}{ }
+{50}{No lo hemos determinado todavía. En este momento, todo lo que sabemos es que no hay evidencia de heridas causadas por ninguna arma.}{No lo hemos determinado todavía. En este momento, todo lo que sabemos es que no hay evidencia de heridas causadas por ninguna arma.}{}{}{}{gf2149 1, lf2 1 }
+{51}{¿Y la magia? El hechizo "Apagar Vida" pudo haber sido la causa.}{}{5}{}{60}{ }
+{60}{No. Los naturales de Qintarra estamos estrechamente vinculados a los flujos de la magia. Si hubiera habido algún tipo de nigromancia negra, lo habríamos notado.}{No. Los naturales de Qintarra estamos estrechamente vinculados a los flujos de la magia. Si hubiera habido algún tipo de nigromancia negra, lo habríamos notado.}{}{}{}{gf2148 1 }
+{61}{¿Ni armas ni magia? Eso nos deja el veneno, ¿no?}{}{14}{}{70}{ }
+{62}{Interesante. Gracias por la información.}{}{5}{gf2163 1}{0}{ }
+{69}{Todo esto es muy interesante. ¿Puedo entrar y hablar con él?}{}{5}{gf2163 0}{150}{ }
+{70}{No tengo autorización para seguir hablando con vos sobre este caso. Ya he revelado demasiado, me temo.}{No tengo autorización para seguir hablando con vos sobre este caso. Ya he revelado demasiado, me temo.}{}{}{}{ }
+{71}{¿Podría al menos entrar y hablar con él?}{}{5}{}{150}{ }
+{79}{Gracias por vuestro tiempo, de todas formas.}{}{5}{}{0}{lf3 1 }
+{80}{No juguéis conmigo. Vos sois un elfo, ya sabéis de qué estoy hablando.}{No juguéis conmigo. Vos sois una elfa, ya sabéis de qué estoy hablando.}{}{}{}{ }
+{81}{Pues la verdad, no lo sé.}{}{5}{}{90}{ }
+{82}{Uhm, por supuesto. ¿Cómo murió, si puedo preguntarlo?}{}{5}{}{50}{ }
+{90}{Bueno, o sois un mentiroso o un ignorante. No me interesáis en ningún caso.}{Bueno, o sois una mentirosa o una ignorante. No me interesáis en ningún caso.}{}{}{}{ }
+{91}{Disculpad mi ignorancia. ¿Cómo murió, si puede saberse?}{}{5}{}{50}{ }
+{92}{Por favor, aclarádmelo. Acabo de llegar.}{}{5}{ps8}{100}{ }
+{93}{Por favor, aclarádmelo. Acabo de llegar.}{}{5}{ps-7}{120}{ }
+{94}{¿Te interesa una buena raja en el estomago, estúpido?}{}{5}{}{130}{re-10 }
+{100}{[Mira a su alrededor para asegurarse de que nadie está escuchando, y entonces susurra:] ¡Los oscuros! ¿Nunca habéis oído hablar de los Elfos Oscuros?}{[Mira a su alrededor para asegurarse de que nadie está escuchando, y entonces susurra:] ¡Los oscuros! ¿Nunca habéis oído hablar de los Elfos Oscuros?}{}{}{}{ }
+{101}{No, la verdad. ¿Qué más podéis contarme sobre ellos?}{}{5}{}{110}{ }
+{102}{¡Oh, sí, por supuesto! Ahora decidme, ¿cómo murió Berrinche?}{}{5}{}{50}{ }
+{110}{No debería haberlo mencionado siquiera. No sé cómo me lo habéis sonsacado, pero no voy a contaros nada más.}{No debería haberlo mencionado siquiera. No sé cómo me lo habéis sonsacado, pero no voy a contaros nada más.}{}{}{}{ }
+{111}{¿Podéis decirme cómo murió Berrinche?}{}{5}{}{50}{ }
+{120}{No es mi trabajo informaros de las peculiaridades de vuestra propia raza. Si vais a continuar haciéndome preguntas estúpidas, os agradecería que os marchaseis.}{No es mi trabajo informaros de las peculiaridades de vuestra propia raza. Si vais a continuar haciéndome preguntas estúpidas, os agradecería que os marchaseis.}{}{}{}{ }
+{121}{¿Podéis decirme cómo murió Berrinche?}{}{5}{lf2 0}{50}{ }
+{129}{Buenos días, entonces.}{}{5}{}{0}{ }
+{130}{Muy gracioso. Lárgate, idiota.}{Muy gracioso. Lárgate, idiota.}{}{}{}{ }
+{131}{Mis disculpas. ¿Podéis decirme cómo murió Berrinche?}{}{5}{lf2 0}{50}{ }
+{139}{Supongo que me iré, entonces.}{}{5}{}{0}{ }
+{140}{He hablado ya con varias personas que aseguran haberos visto por allí más o menos a la hora en que tuvo lugar el asesinato.}{He hablado ya con varias personas que aseguran haberos visto por allí más o menos a la hora en que tuvo lugar el asesinato.}{}{}{}{ }
+{141}{¿Cómo fue asesinado, si puedo preguntarlo?}{}{5}{lf2 0}{50}{ }
+{149}{¿Puedo entrar y hablar con él?}{}{5}{}{150}{ }
+{150}{Claro, entrad. Pero no intentéis nada, estaré escuchando desde aquí fuera.}{Claro, entrad. Pero no intentéis nada, estaré escuchando desde aquí fuera.}{}{}{}{gf2163 1 }
+{151}{E:}{}{5}{}{0}{ }
+{160}{Nunca, en toda mi vida, ha ocurrido. Simplemente, esas cosas no ocurren. Los elfos no son como las demás razas.}{Nunca, en toda mi vida, ha ocurrido. Simplemente, esas cosas no ocurren. Los elfos no son como las demás razas.}{}{}{}{ }
+{161}{Y además seguro que os lo creéis.}{}{5}{ra-3}{170}{re-5 }
+{162}{Por supuesto, eso no hay ni que decirlo.}{}{5}{ra3}{380}{ }
+{163}{Volvamos al asunto que nos ocupa. ¿Cómo asesinaron a Berrinche?}{}{5}{lf2 0}{50}{ }
+{169}{Ya veo. Bien, ¿puedo entrar y hablar con Jormund?}{}{5}{}{150}{ }
+{170}{La evidencia esta junto delante de vuestros ojos. Observad este pacífico pueblo.}{La evidencia esta junto delante de vuestros ojos. Observad este pacífico pueblo.}{}{}{}{ }
+{172}{Volvamos al asunto que nos ocupa. ¿Cómo asesinaron a Berrinche?}{}{5}{lf2 0}{50}{ }
+{173}{Excepto por el asesinato.}{}{5}{}{180}{ }
+{178}{}{}{}{}{}{ }
+{179}{Ya veo. Bien, ¿puedo entrar y hablar con Jormund?}{}{5}{}{150}{ }
+{180}{Exacto. Nunca debimos dejar a un enano vivir entre nosotros.}{Exacto. Nunca debimos dejar a un enano vivir entre nosotros.}{}{}{}{ }
+{181}{Creo que estáis predispuestos a creer que él es el asesino.}{}{5}{ra-2}{190}{ }
+{182}{Mira, elfo, los enanos son una raza superior a los elfos. Y vos lo sabéis.}{}{5}{ra2}{220}{re-10 }
+{183}{Volvamos al asunto que nos ocupa. ¿Cómo asesinaron a Berrinche?}{}{5}{lf2 0}{50}{ }
+{184}{Creo que estáis predispuestos a creer que él es el asesino.}{}{5}{ra2}{210}{ }
+{189}{Ya veo. Bien, ¿puedo entrar y hablar con Jormund?}{}{5}{}{150}{ }
+{190}{Por supuesto que lo estamos. ¿Por qué no íbamos a estarlo? Los enanos son una raza violenta y primitiva. Que alguien pueda vivir bajo tierra es algo que se me escapa.}{Por supuesto que lo estamos. ¿Por qué no íbamos a estarlo? Los enanos son una raza violenta y primitiva. Que alguien pueda vivir bajo tierra es algo que se me escapa.}{}{}{}{ }
+{191}{Creo que deberían considerarse los hechos, y no los sentimientos personales.}{}{5}{}{200}{ }
+{192}{Volvamos al asunto que nos ocupa. ¿Cómo asesinaron a Berrinche?}{}{5}{lf2 0}{50}{ }
+{199}{Bien, ¿puedo entrar y hablar con Jormund?}{}{5}{}{150}{ }
+{200}{Oh, ya veo. Un idealista. Bueno, los hechos son estos: hay un elfo muerto, y un enano que lo odiaba. No necesito más hechos que esos.}{Oh, ya veo. Una idealista. Bueno, los hechos son estos: hay un elfo muerto, y un enano que lo odiaba. No necesito más hechos que esos.}{}{}{}{ }
+{201}{Espero poder probar que estáis equivocado. Decidme, ¿cómo fue asesinado Berrinche?}{}{5}{lf2 0}{50}{ }
+{209}{Ya veo. Bien, ¿puedo entrar y hablar con el enano asesino?}{}{5}{}{150}{ }
+{210}{Mirad, enano, estos son los hechos: sois una raza primitiva y violenta. Por el amor de todos los dioses, ¿cómo podéis vivir bajo tierra, nada menos?}{Mirad, enana, estos son los hechos: sois una raza primitiva y violenta. Por el amor de todos los dioses, ¿cómo podéis vivir bajo tierra, nada menos?}{}{}{}{ }
+{211}{Bueno, esto no nos lleva a ninguna parte. Decidme, ¿cómo asesinaron a Berrinche?}{}{5}{}{50}{ }
+{218}{Mira, elfo, los enanos son una raza superior a los elfos. Y vosotros lo sabéis.}{}{5}{}{220}{re-10 }
+{219}{Ya veo. Bien, ¿puedo entrar y hablar con mi hermano asesino?}{}{5}{}{150}{ }
+{220}{No aguantaré más insolencias vuestras, enano. Si vais a continuar con estas estupideces, os agradecería que os marchaseis.}{No aguantaré más insolencias vuestras, enana. Si vais a continuar con estas estupideces, os agradecería que os marchaseis.}{}{}{}{ }
+{221}{Os pido disculpas. ¿Podéis decirme como asesinaron a Berrinche?}{}{5}{lf2 0}{50}{lf2 1 }
+{228}{Se acabó, orejas puntiagudas. ¡Es hora de que mueras, y con dolor!}{}{5}{}{0}{fl 230 ,co}
+{229}{Mis disculpas. ¿Puedo entrar y hablar con Jormund?}{}{5}{}{150}{ }
+{230}{¿Te das cuenta de que luchas como un mediano, enano?}{¿Te das cuenta de que luchas como una mediana, enana?}{}{}{}{ }
+{231}{[Observa el frasquito de veneno vacío.] Esto no es posible. Los elfos no se matan unos a otros. ¡Esas cosas no pasan! [Sacude la cabeza.] Debí haberlo supuesto, viviendo en la misma casa, actuando como si estuvieran "casados".}{[Observa el frasquito de veneno vacío.] Esto no es posible. Los elfos no se matan unos a otros. ¡Esas cosas no pasan! [Sacude la cabeza.] Debí haberlo supuesto, viviendo en la misma casa, actuando como si estuvieran "casados".}{}{}{}{ }
+{232}{¿Qué queréis decir?}{}{5}{ra-3}{241}{ }
+{233}{¿Qué queréis decir?}{}{-10}{ra3}{251}{ }
+{234}{Es difícil creer que ignoraran las costumbres élficas de esa manera.}{}{11}{ra3}{300}{ }
+{241}{Nuestro pueblo es nuestra familia. El amor romántico es algo que algunos vivimos cuando somos jóvenes, pero ningún adulto que se respete se aparta de la comunidad de esa manera. Eso perturbaría el flujo de la comunidad.}{Nuestro pueblo es nuestra familia. El amor romántico es algo que algunos vivimos cuando somos jóvenes, pero ningún adulto que se respete se aparta de la comunidad de esa manera. Eso perturbaría el flujo de la comunidad.}{}{}{}{ }
+{242}{¡Obviamente, Sharpe estaba tratando de destruir el orden social!}{}{5}{}{260}{ }
+{251}{[Te mira, confuso.] ¿De dónde sois? ¡No me diréis que los elfos extranjeros se casan!}{[Te mira, confuso.] ¿De dónde sois? ¡No me diréis que las elfas extranjeras se casan!}{}{}{}{ }
+{252}{Algunas de nuestras costumbres son diferentes. ¿Cuáles son vuestras creencias?}{}{5}{}{241}{ }
+{253}{¡No, por supuesto que no! ¡No puedo creer que permitierais eso aquí!}{}{5}{}{260}{ }
+{254}{¡Te agradecería que te mordieras la lengua si no quieres que te la arranque de la boca!}{}{5}{}{390}{re-10 }
+{260}{Sabía que sucedería algo así algún día.  Esos pervertidos, intentando arruinar Qintarra con su "matrimonio". Ahora todo encaja.}{Sabía que sucedería algo así algún día.  Esos pervertidos, intentando arruinar Qintarra con su "matrimonio". Ahora todo encaja.}{}{}{}{ }
+{261}{Entiendo que liberaréis a Jormund ahora, ¿no?}{}{5}{}{270}{ }
+{270}{Por supuesto, es libre de irse. ¡Enviaré algunos hombres para arrestar a ese anarquista, también!}{Por supuesto, es libre de irse. ¡Enviaré algunos hombres para arrestar a ese anarquista, también!}{}{}{}{qu1081 4 }
+{271}{E:}{}{5}{}{0}{ }
+{280}{¿Estáis insinuando algo?}{¿Estáis insinuando algo?}{}{}{}{ }
+{281}{No lo insinúo, lo afirmo. ¡Sharpe envenenó a Berrinche!}{}{5}{}{290}{ }
+{290}{Pero... ¡los elfos no hacemos esas cosas! Es inimaginable. [Sacude la cabeza.] Debí haberlo sabido, ambos viviendo en la misma casa, actuando como si estuvieran "casados".}{Pero... ¡los elfos no hacemos esas cosas! Es inimaginable. [Sacude la cabeza.] Debí haberlo sabido, ambos viviendo en la misma casa, actuando como si estuvieran "casados".}{}{}{}{ }
+{291}{¿Qué queréis decir?}{}{5}{ra-3}{241}{ }
+{292}{¿Qué queréis decir?}{}{-10}{ra3}{251}{ }
+{293}{Es difícil de creer que fueran capaces de ignorar las costumbres élficas de esta manera.}{}{11}{ra3}{300}{ }
+{300}{Lo es, ¿verdad? ¡Alardeando de su indiferencia hacia la comunidad de familias del pueblo! Todos hemos tenido algún escarceo amoroso siendo jóvenes, pero ningún adulto que se respete se apartaría de la comunidad de esa forma. Sólo lamento que un visitante como vos se haya visto implicado en este lamentable asunto.}{Lo es, ¿verdad? ¡Alardeando de su indiferencia hacia la comunidad de familias del pueblo! Todos hemos tenido algún escarceo amoroso siendo jóvenes, pero ningún adulto que se respete se apartaría de la comunidad de esa forma. Sólo lamento que una visitante como vos se haya visto implicada en este lamentable asunto.}{}{}{}{ }
+{301}{Resulta obvio que Sharpe está empeñado en destruir el orden social.}{}{5}{}{260}{ }
+{310}{¿De qué se trata?}{¿De qué se trata?}{}{}{}{ }
+{311}{Berrinche se suicidó e inculpó a Sharpe.}{}{5}{}{320}{ }
+{320}{¿Un elfo suicidándose? ¡Eso es algo inaudito! ¡Matar el cuerpo físico dañaría el flujo, significaría la muerte final! Era de esperar que una alborotadora como Marfyl pensara algo tan ridículo.}{¿Un elfo suicidándose? ¡Eso es algo inaudito! ¡Matar el cuerpo físico dañaría el flujo, significaría la muerte final! Era de esperar que una alborotadora como Marfyl pensara algo tan ridículo.}{}{}{}{ }
+{321}{Fue Berrinche quién tramó lo de vivir juntos.}{}{5}{}{330}{ }
+{322}{¿Qué pasa cuando muere un elfo, en circunstancias normales?}{}{5}{ra-3}{350}{ }
+{323}{¿Entonces, no habría transmutación al siguiente nivel de existencia?}{}{5}{ra3}{370}{ }
+{330}{¡El muy degenerado! Sabía que Sharpe había sido corrompido por alguien. Él siempre fue un buen elfo, sí señor.}{¡El muy degenerado! Sabía que Sharpe había sido corrompido por alguien. Él siempre fue un buen elfo, sí señor.}{}{}{}{ }
+{331}{¿Dejaréis libre a Sharpe, entonces?}{}{5}{qu1081 4}{340}{gf2474 1 }
+{332}{¿Dejaréis libre a Jormund, entonces?}{}{5}{qb1081 2}{340}{qu1081 4, gf2474 1 }
+{340}{Desde luego. Gracias por toda vuestra ayuda.}{Desde luego. Gracias por toda vuestra ayuda.}{}{}{}{al+100, fp }
+{341}{No hay de qué, señor mío.}{}{5}{}{0}{lf10 1 }
+{350}{Si un elfo no es capaz de transmutar su cuerpo físico antes de que su espíritu atraviese la última frontera, no será capaz de continuar su existencia en el siguiente plano. Ésa es la razón por la que el asesinato es algo impensable entre elfos, además.}{Si un elfo no es capaz de transmutar su cuerpo físico antes de que su espíritu atraviese la última frontera, no será capaz de continuar su existencia en el siguiente plano. Ésa es la razón por la que el asesinato es algo impensable entre elfos, además.}{}{}{}{ }
+{351}{Sospecho que Berrinche estaba, simplemente, trastornado.}{}{5}{}{360}{ }
+{360}{Os doy la razón en que Berrinche era un bicho raro, pero, ¿por qué decís que estaba trastornado? Al menos él vivía como cualquier otro elfo, solo.}{Os doy la razón en que Berrinche era un bicho raro, pero, ¿por qué decís que estaba trastornado? Al menos él vivía como cualquier otro elfo, solo.}{}{}{}{ }
+{361}{Fue Berrinche quién tramó lo de vivir juntos.}{}{5}{}{330}{ }
+{370}{Exacto. Como bien sabéis, si un elfo no es capaz de transmutar su cuerpo físico antes de que su espíritu atraviese la última frontera, no será capaz de continuar su existencia en el siguiente plano. Ésa es la razón por la que el asesinato es algo impensable entre nosotros.}{Exacto. Como bien sabéis, si un elfo no es capaz de transmutar su cuerpo físico antes de que su espíritu atraviese la última frontera, no será capaz de continuar su existencia en el siguiente plano. Ésa es la razón por la que el asesinato es algo impensable entre nosotros.}{}{}{}{ }
+{371}{Sospecho que Berrinche estaba, simplemente, trastornado.}{}{5}{}{360}{ }
+{380}{Sabía que un hermano elfo estaría de acuerdo. Quiero decir, tenéis la evidencia justo delante de vuestros ojos. Observad este pueblo pacífico.}{Sabía que una hermana elfa estaría de acuerdo. Quiero decir, tenéis la evidencia justo delante de vuestros ojos. Observad este pueblo pacífico.}{}{}{}{ }
+{381}{Excepto por el asesinato.}{}{5}{}{180}{ }
+{382}{Volvamos al asunto que nos ocupa. ¿Cómo fue asesinado Berrinche?}{}{5}{}{50}{ }
+{389}{Ya veo. Bien, ¿puedo entrar y hablar con Jormund?}{}{5}{}{150}{ }
+{390}{Tenéis suerte de ser un elfo, chico. A cualquier otro que me hablase de esa manera, lo mataría.}{Tenéis suerte de ser una elfa, chica. A cualquier otra que me hablase de esa manera, la mataría.}{}{}{}{ }
+{391}{Tenéis razón, perdí la cabeza por un momento.}{}{5}{}{400}{ }
+{392}{¿Te asustan las peleas de verdad, eh?}{}{5}{}{0}{fl 410 ,co}
+{399}{E:}{}{5}{}{0}{ }
+{400}{Aseguraos que no vuelva a ocurrir.}{Aseguraos que no vuelva a ocurrir.}{}{}{}{ }
+{401}{¿Qué hay del asesino, Sharpe?}{}{5}{}{260}{ }
+{410}{¡Vas a tener una pelea de verdad, chico!}{¡Vas a tener una pelea de verdad, chica!}{}{}{}{ }
+{411}{¡Ay! Es agradable veros, @pcname@.}{¡Ay! Es agradable veros, @pcname@.}{}{}{}{ }
+{420}{¿Qué asuntos os traen por aquí? Jormund está arrestado por asesinato... Y merodear por aquí siendo invisible no te va a llevar a ninguna parte conmigo.}{¿Qué asuntos os traen por aquí? Jormund está arrestado por asesinato... Y merodear por aquí siendo invisible no te va a llevar a ninguna parte conmigo.}{}{}{}{ }
+{421}{¿Podéis verme?}{}{5}{}{430}{ }
+{422}{¿Asesinato? ¿A quién se supone que ha matado?}{}{-11}{}{20}{lf1 1 }
+{423}{¿Creéis que él mató a Berrinche?}{}{12}{}{30}{lf1 1 }
+{429}{E:}{}{1}{}{0}{ }
+{430}{Por supuesto que puedo veros. ¿O pensabais que el Capitán de la Guardia de Qintarra no sería capaz de detectar a los que se hacen invisibles? Sería un tanto inútil en este mundo mágico, ¿no creéis?}{Por supuesto que puedo veros. ¿O pensabais que el Capitán de la Guardia de Qintarra no sería capaz de detectar a los que se hacen invisibles? Sería un tanto inútil en este mundo mágico, ¿no creéis?}{}{}{}{ }
+{431}{Sí, por supuesto. Había olvidado que llevaba el hechizo, la verdad...}{}{5}{}{440}{ }
+{440}{Sea como sea, ¿qué deseáis de Jormund? Como he dicho, está arrestado por asesinato.}{Sea como sea, ¿qué deseáis de Jormund? Como he dicho, está arrestado por asesinato.}{}{}{}{ }
+{441}{¿Asesinato? ¿A quién se supone que ha matado?}{}{-11}{}{20}{lf1 1 }
+{442}{¿Creéis que ha matado a Berrinche?}{}{12}{}{30}{lf1 1 }
+{450}{¿Oh? ¿Y quién se supone que es?}{¿Oh? ¿Y quién se supone que es?}{}{}{}{ }
+{451}{Sharpe. Berrinche y Sharpe estaban enamorados de la misma mujer.}{}{5}{lf15 1}{460}{ }
+{452}{Sharpe. Berrinche y Sharpe estaban enamorados de la misma mujer.}{}{5}{lf15 0}{470}{ }
+{460}{Sí, sí, lo sé todo sobre ese asunto raro. Pero, como ya os he explicado, los elfos no se matan los unos a los otros. Tendréis que traerme alguna prueba que justifique vuestras absurdas acusaciones.}{Sí, sí, lo sé todo sobre ese asunto raro. Pero, como ya os he explicado, los elfos no se matan los unos a los otros. Tendréis que traerme alguna prueba que justifique vuestras absurdas acusaciones.}{}{}{}{ }
+{461}{¿Como ésta? [Le enseñas el frasquito de veneno vacío.]}{}{5}{in5641, lf1 1, qb1081 2}{231}{ }
+{462}{¡Sharpe tenía una botella vacía del mismo veneno que mató a Berrinche!}{}{5}{gf2164 1, ni5641, lf1 1, qb1081 2}{290}{ }
+{469}{Entiendo. Adiós.}{}{5}{}{0}{ }
+{470}{Sí, sí, lo sé todo sobre ese asunto raro. Pero los elfos como nosotros no se matan los unos a los otros. Tendréis que traerme alguna prueba que justifique vuestras absurdas acusaciones.}{Sí, sí, lo sé todo sobre ese asunto raro. Pero los elfos como nosotros no se matan los unos a los otros. Tendréis que traerme alguna prueba que justifique vuestras absurdas acusaciones.}{}{}{}{ }
+{471}{¿"Los elfos como vosotros"? ¿Es que hay otros tipos de elfos?}{}{5}{ra-3, gf2164 0, ni5641}{480}{ }
+{472}{¿"Los elfos como nosotros"? ¿Es que hay otros tipos de elfos?}{}{5}{ra-3, gf2164 0, ni5641}{490}{ }
+{473}{¿Como ésta? [Le enseñas el frasquito de veneno vacío.]}{}{5}{in5641, lf1 1, qb1081 2}{231}{ }
+{474}{¡Sharpe tenía una botella vacía del mismo veneno que mató a Berrinche!}{}{5}{gf2164 1, ni5641, lf1 1, qb1081 2}{290}{ }
+{480}{Uhh. No, no lo hay. Debéis haber malinterpretado mis palabras.}{Uhh. No, no lo hay. Debéis haber malinterpretado mis palabras.}{}{}{}{ }
+{489}{Entiendo. Adiós.}{}{5}{}{0}{ }
+{490}{No juguéis conmigo. Sois un elfo, ya sabéis de qué estoy hablando.}{No juguéis conmigo. Sois una elfa, ya sabéis de qué estoy hablando.}{}{}{}{ }
+{491}{Por favor, aclarádmelo. Acabo de llegar.}{}{5}{ps8}{500}{ }
+{492}{Por favor, aclarádmelo. Acabo de llegar.}{}{5}{ps-7}{120}{ }
+{499}{Oh, sí, por supuesto. Me marcho, entonces.}{}{5}{}{0}{ }
+{500}{[Mira a su alrededor para asegurarse de que nadie está escuchando, y entonces susurra:] ¡Los oscuros! ¿Nunca habéis oído hablar de los Elfos Oscuros?}{[Mira a su alrededor para asegurarse de que nadie está escuchando, y entonces susurra:] ¡Los oscuros! ¿Nunca habéis oído hablar de los Elfos Oscuros?}{}{}{}{ }
+{501}{No, la verdad. ¿Qué podéis contarme sobre ellos?}{}{5}{}{510}{ }
+{502}{Oh, sí, por supuesto. Me marcho, entonces.}{}{5}{}{0}{ }
+{510}{No debería haberlo mencionado siquiera. No sé cómo me lo habéis sonsacado, pero no voy a deciros nada más.}{No debería haberlo mencionado siquiera. No sé cómo me lo habéis sonsacado, pero no voy a deciros nada más.}{}{}{}{ }
+{519}{Oh, sí, por supuesto. Me marcho, entonces.}{}{5}{}{0}{ }
+

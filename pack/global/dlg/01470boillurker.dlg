@@ -1,0 +1,67 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{¿Qué podéis decirme sobre el Hervidero?}{}{5}{re 41, lf1 0}{14}{lf1 1}
+{3}{¿Qué sobre hervidero?}{}{-4}{re41, lf1 0}{14}{lf1 1}
+{4}{Yo sentir.}{}{-4}{re-40}{43}{re+10}
+{5}{¿Estábais hablándome de oportunidades?}{}{5}{lf1 1, lf5 0}{24}{}
+{6}{Por favor, perdonad, señor.}{}{5}{re-40, ch-13}{53}{re+10}
+{7}{¿Perdón?}{}{5}{re-40, ch14}{100}{re+15}
+{8}{He decidido unirme al Clan Maug.}{}{5}{lf5 1}{33}{}
+{9}{Yo unir con bozotroz.}{}{-4}{lf1 1}{33}{}
+{10}{He matado a hombres por hablarme en ese tono.}{}{5}{re-40, sk2 15}{60}{}
+{11}{He matado a hombres por hablarme en ese tono.}{}{5}{re-40, sk13 15, sk2 -14}{60}{}
+{12}{He matado a hombres por hablarme en ese tono.}{}{5}{re-40, sk13 -14, sk2 -14}{70}{re-10}
+{13}{E:}{}{1}{}{0}{}
+{14}{El Hervidero es un lugar de grandes oportunidades para aquellos que están en la onda, ya lo creo. Vos, señor, sois un hombre afortunado al haber elegido hablar conmigo en vez de con alguno de los otros merodeadores que hay por aquí. [Lanza una mirada llena de odio y desconfianza por el bar.]}{El Hervidero es un lugar de grandes oportunidades para aquellos que están en la onda, ya lo creo. Vos, señora, sois una mujer afortunada al haber elegido hablar conmigo en vez de con alguno de los otros merodeadores que hay por aquí. [Lanza una mirada llena de odio y desconfianza por el bar.]}{}{}{}{}
+{15}{¿Cuáles son vuestras intenciones, señor?}{}{5}{}{24}{}
+{16}{¿Huh?}{}{-4}{}{24}{}
+{17}{En realidad, vuestro hedor está poniendo en duda mi suerte.}{}{5}{ch15}{110}{}
+{18}{En realidad, vuestro hedor está poniendo en duda mi suerte.}{}{5}{ch-14}{70}{}
+{22}{E:}{}{-4}{}{0}{}
+{23}{No tengo ninguna duda, pero debo marcharme. Buenos días.}{}{5}{}{0}{}
+{24}{Nosotros, los del Clan Maug, dirigimos el Hervidero. Haríais bien en uniros a nosotros. ¿Os interesa?}{Nosotros, los del Clan Maug, dirigimos el Hervidero. Haríais bien en uniros a nosotros. ¿Os interesa?}{}{}{}{}
+{25}{Puede ser.}{}{5}{}{33}{}
+{26}{¿Urgh?}{}{-4}{}{33}{}
+{27}{No querría tomar una decisión precipitada. Ya volveré.}{}{5}{}{0}{lf5 1}
+{28}{No.}{}{-4}{}{0}{lf5 1}
+{33}{Tenéis que hablar ahí con Muggs, entonces. [Señala hacia un enano bien vestido que está de pie no muy lejos.] Él siempre tiene un trabajo para aquellos que esperarían demostrar sus habilidades al Clan Maug.}{Tenéis que hablar ahí con Muggs, entonces. [Señala hacia un enano bien vestido que está de pie no muy lejos.] Él siempre tiene un trabajo para aquellos que esperarían demostrar sus habilidades al Clan Maug.}{}{}{}{gf2169 1, ru2136}
+{34}{Así lo haré. Adiós.}{}{5}{}{0}{}
+{35}{Hurgh.}{}{-4}{}{0}{}
+{43}{Ya supongo que no puedes ser de gran ayuda siendo un idiota de campeonato.}{Ya supongo que no puedes ser de gran ayuda siendo una idiota de campeonato.}{}{}{}{}
+{44}{Valen. ¿Tú tener trabajo?}{}{-4}{}{14}{}
+{45}{Ergh.}{}{-4}{}{0}{}
+{53}{¿Por qué debería perdonaros?}{¿Por qué debería perdonaros?}{}{}{}{}
+{54}{Porque he matado a muchos hombres por menos.}{}{5}{sk2 15, sk13 15}{60}{}
+{55}{Porque he matado a muchos hombres por menos.}{}{5}{sk13 15, sk2 -14}{60}{}
+{56}{Sólo puedo esperar que vuestra amabilidad me lo permita.}{}{5}{}{80}{re+5}
+{57}{Porque he matado a muchos hombres por menos.}{}{5}{sk13 -14, sk2 -14}{70}{re-10}
+{58}{Porque he matado a muchos hombres por menos.}{}{5}{sk13 -14, sk2 15}{60}{}
+{59}{Siento que lo veáis así. Buenos días.}{}{5}{}{0}{}
+{60}{De acuerdo, de acuerdo, no quiero contrariar a alguien como vos. Solamente era una pequeña broma, es todo.}{De acuerdo, de acuerdo, no quiero contrariar a alguien como vos. Solamente era una pequeña broma, es todo.}{}{}{}{}
+{61}{¿Qué podéis decirme sobre el Hervidero?}{}{5}{lf1 0}{14}{lf1 1}
+{62}{Ya es demasiado tarde para eso. Prepárate para un inmenso dolor, seguido por la muerte.}{}{5}{}{0}{fl 109 ,co}
+{63}{He decidido unirme al Clan Maug.}{}{5}{lf1 1}{33}{}
+{70}{Sal de aquí antes de que te arranque las orejas y te las haga comer, imbécil.}{Sal de aquí antes de que te arranque las orejas y te las haga comer, imbécil.}{}{}{}{}
+{71}{Sólo estaba poniendo a prueba vuestra determinación. Os pido disculpas.}{}{5}{ch13}{90}{re+10}
+{72}{Perdonadme, por favor. Sé que no soy nada en comparación con vos.}{}{5}{}{80}{re+5}
+{73}{Lamento haberos manchado de sangre los zapatos, pero la muerte es sucia.}{}{5}{}{0}{fl 109 ,co}
+{79}{No tengo necesidad de insultos como estos. Buenos días.}{}{5}{}{0}{}
+{80}{Supongo que alguien de mi clase podría perdonar a aquellos que habitan en los barrios bajos, como vos mismo.}{Supongo que alguien de mi clase podría perdonar a aquellos que habitan en los barrios bajos, como vos misma.}{}{}{}{}
+{81}{Gracias. ¿Qué podéis decirme sobre el Hervidero?}{}{5}{lf1 0}{14}{lf1 1}
+{82}{Ya es demasiado tarde para eso. Prepárate para un inmenso dolor, seguido por la muerte.}{}{5}{}{0}{fl 109 ,co}
+{83}{He decidido unirme al Clan Maug.}{}{5}{lf5 1}{33}{}
+{84}{¿Estábais hablándome de oportunidades?}{}{5}{lf1 1, lf5 0}{24}{}
+{89}{No tengo necesidad de insultos como estos. Buenos días.}{}{5}{}{0}{}
+{90}{Por supuesto, eso ya lo sabía. Je, je. Sólo estaba bromeando con ese comentario de la "oreja", ya me entendéis.}{Por supuesto, eso ya lo sabía. Je, je. Sólo estaba bromeando con ese comentario de la "oreja", ya me entendéis.}{}{}{}{}
+{91}{¿Qué podéis decirme sobre el Hervidero?}{}{5}{lf1 0}{14}{lf1 1}
+{92}{Ya es demasiado tarde para eso. Prepárate para un inmenso dolor, seguido por la muerte.}{}{5}{}{0}{fl 109 ,co}
+{93}{He decidido unirme al Clan Maug.}{}{5}{lf1 1}{33}{}
+{100}{Mil perdones, mil perdones señor. No tenía la más mínima idea de que érais alguien de clase alta. ¿En que os puedo ayudar?}{Mil perdones, mil perdones señora. No tenía la más mínima idea de que érais alguien de clase alta. ¿En que os puedo ayudar?}{}{}{}{}
+{101}{¿Qué podéis decirme sobre el Hervidero?}{}{5}{lf1 0}{14}{lf1 1}
+{102}{Ya es demasiado tarde para eso. Prepárate para un inmenso dolor, seguido por la muerte.}{}{5}{}{0}{fl 109 ,co}
+{103}{He decidido unirme al Clan Maug.}{}{5}{lf1 1}{33}{}
+{109}{¡Has elegido una dolorosa muerte, puerco!}{¡Has elegido una dolorosa muerte, puerca!}{}{}{}{}
+{110}{¡Ja! Vuestro ingenio me mata, caballero. Pero debéis haber oído hablar del Clan Maug, desde luego.}{¡Ja! Vuestro ingenio me mata, señora. Pero debéis haber oído hablar del Clan Maug, desde luego.}{}{}{}{}
+{111}{Claro. ¿Podéis repetirme quienes son?}{}{5}{}{24}{}
+{112}{Parece ser que el aporreamiento tendrá que reanudarse donde mi ingenio lo había dejado.}{}{5}{}{0}{fl 109 ,co}
+{120}{¿Cómo va eso, hermano?}{¿Cómo va eso, hermana?}{}{}{}{}
+

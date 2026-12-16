@@ -1,0 +1,58 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:13}{}{1}{}{25}{}
+{4}{¿Qué clase de mercancías lleváis aquí?}{}{5}{}{36}{}
+{5}{Uh...  ¿Qué tener tú aquí?}{}{-4}{}{36}{}
+{6}{C:}{}{1}{}{25}{}
+{7}{E:}{}{1}{}{0}{}
+{8}{[De pronto, este comerciante parece apercibirse de algo.] ¡No!  ¡Debo insistir en que dejes mi tienda enseguida, mago!  ¡No quiero que ninguno de mis delicados mecanismos se desajuste por culpa de tu presencia!}{[De pronto, este comerciante parece apercibirse de algo.] ¡No!  ¡Debo insistir en que dejes mi tienda enseguida, maga!  ¡No quiero que ninguno de mis delicados mecanismos se desajuste por culpa de tu presencia!}{}{}{}{lf1 1}
+{9}{I:}{}{1}{}{0}{re -3}
+{10}{F:}{}{1}{}{0}{re -1}
+{11}{}{}{}{}{}{}
+{12}{}{}{}{}{}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{Me alegra volver a veros.  ¿En qué puedo ayudaros?}{Me alegra volver a veros.  ¿En qué puedo ayudaros?}{}{}{}{}
+{15}{T:13}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{C:}{}{1}{}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Parecéis ser muy diestro en las exquisitas artes de la tecnología, señor. Es impresionante.  ¿Cómo puedo ayudaros?}{Parecéis ser muy diestra en las exquisitas artes de la tecnología, señora. Es impresionante.  ¿Cómo puedo ayudaros?}{}{}{}{}
+{20}{T:13}{}{1}{}{25}{}
+{21}{¿Qué clase de mercancías lleváis aquí?}{}{5}{}{36}{}
+{22}{Uh...  ¿Qué tener tú aquí?}{}{-4}{}{36}{}
+{23}{B:}{}{1}{}{25}{}
+{24}{E:}{}{1}{}{0}{}
+{25}{¿Hay algo más?}{¿Hay algo más?}{}{}{}{}
+{26}{T:13}{}{1}{}{25}{}
+{27}{C:}{}{1}{}{25}{}
+{28}{B:}{}{1}{}{25}{}
+{29}{¿Dónde puedo encontrar a un entrenador Hábil en Armas de Fuego que pueda adiestrarme?}{}{5}{tr13 1, tr13 -1}{54}{}
+{30}{¿Dónde estar intirnador Jálbil Armas?}{}{-4}{tr13 1, tr13 -1}{54}{}
+{31}{}{}{}{}{}{}
+{32}{}{}{}{}{}{}
+{33}{}{}{}{}{}{}
+{34}{}{}{}{}{}{}
+{35}{E:}{}{1}{}{0}{}
+{36}{Vendemos armas de precisión y munición, y en ocasiones, tenemos algunos artículos especiales.  Mirad todo lo que querías a vuestro gusto, pero tened cuidado. Si tenéis alguna pregunta, decídmelo.}{Vendemos armas de precisión y munición, y en ocasiones, tenemos algunos artículos especiales.  Mirad todo lo que querías a vuestro gusto, pero tened cuidado. Si tenéis alguna pregunta, decídmelo.}{}{}{}{}
+{37}{T:13}{}{1}{}{25}{}
+{38}{C:}{}{1}{}{25}{}
+{39}{B:}{}{1}{}{25}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{¿Qué queréis, @pcname@?}{¿Qué queréis, @pcname@?}{}{}{}{}
+{42}{T:13}{}{1}{}{25}{}
+{43}{B:}{}{1}{}{25}{}
+{44}{C:}{}{1}{}{25}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{¡Ya te dije antes que te marcharas, mago! ¡Tú no eres de los nuestros!}{¡Ya te dije antes que te marcharas, maga! ¡Tú no eres de los nuestros!}{}{}{}{}
+{47}{I:}{}{1}{}{0}{re -3}
+{48}{F:}{}{1}{}{0}{re -1}
+{49}{E:}{}{1}{}{0}{}
+{50}{Ya te lo dije antes, ¡aquí NO eres bien recibido, mago! ¿Tienes algún problema de oído?   ¡Largo!}{Ya te lo dije antes, ¡aquí NO eres bien recibida, maga! ¿Tienes algún problema de oído?   ¡Largo!}{}{}{}{}
+{51}{I:}{}{1}{}{0}{re -3}
+{52}{F:}{}{1}{}{0}{re -1}
+{53}{E:}{}{1}{}{0}{}
+{54}{Es probable que puedas encontrar a alguien Hábil que te entrene en Armas de Fuego en Raíz Negra.  Colinas Cubiertas podría ser otro buen sitio donde mirar.}{Es probable que puedas encontrar a alguien Hábil que te entrene en Armas de Fuego en Raíz Negra.  Colinas Cubiertas podría ser otro buen sitio donde mirar.}{}{}{}{ru 2182}
+{55}{Gracias.}{}{5}{}{25}{}
+{56}{Graszcias.}{}{-4}{}{25}{}
+{57}{E:}{}{1}{}{0}{}
+

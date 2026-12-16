@@ -1,0 +1,108 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{3}{Debo haberos entendido mal...}{}{5}{re-40, ch10, lf1 0}{240}{re50, lf1 1 }
+{4}{Por favor, disculpad mi presencia, señor. No pretendía ofender.}{}{5}{re-40, ch-9, lf1 0}{240}{re45, lf1 1 }
+{5}{Volved a hablarme de ese modo y lo lamentaréis seriamente.}{}{5}{re-40, sk2 12}{240}{re45, lf1 1 }
+{6}{W:}{}{-4}{lf1 0}{20}{lf1 1 }
+{7}{He decidido ayudaros a recuperar vuestro artefacto sagrado.}{}{5}{qu1159 1, gf2647 0}{100}{qu1159 2, re+5 }
+{8}{¡Yo ir a buscar cosa para tú!}{}{-4}{qu1159 1, gf2647 0}{100}{qu1159 2, re+5 }
+{9}{He recuperado vuestro artefacto. [Se lo das.]}{}{5}{in5697, qa1159 1}{260}{in5697, qu1159 4 }
+{10}{¡Yo tener tu cosa! [Se lo das.]}{}{-4}{in5697, qa1159 1}{260}{in5697, qu1159 4 }
+{11}{Me dispongo a recuperar vuestro artefacto sagrado de las manos de Fahrkus.}{}{5}{ni5697, qa1159 1, gf2647 1}{0}{fl 250}
+{12}{¡Yo ir hablar con Fahrkus y traer tu cosa!}{}{-4}{ni5697, qa1159 1, gf2647 1}{0}{fl 250}
+{19}{E:}{}{1}{}{0}{ }
+{20}{[Este clérigo anciano y arrugado parece no encontrarse bien.] Soy Arbalah, [Hace una mueca de dolor] ¿Y vos sois...?}{[Este clérigo anciano y arrugado parece no encontrarse bien.] Soy Arbalah, [Hace una mueca de dolor] ¿Y vos sois...?}{}{}{}{ }
+{21}{Soy @pcname@.}{}{5}{}{30}{ }
+{22}{¡Yo ser @pcname@!}{}{-4}{}{150}{ }
+{23}{Soy tu verdugo.}{}{5}{}{170}{ }
+{24}{¡Yo aquí para matar tú!}{}{-4}{}{170}{ }
+{30}{Bueno, @pcname@, ¿qué os trae por mi humilde granja?}{Bueno, @pcname@, ¿qué os trae por mi humilde granja?}{}{}{}{ }
+{31}{El fantasma de Brego me ha enviado aquí.}{}{5}{}{40}{ }
+{32}{¡Fantasma de Brago decir yo tener que matar tú!}{}{-4}{}{40}{ }
+{33}{Sólo estoy de viaje... ¿Qué os ha ocurrido?}{}{5}{}{200}{ }
+{40}{[Sonríe.] ¿Ha muerto ya? Qué... pena. ¿Os ha enviado a finalizar lo que él no pudo hacer?}{[Sonríe.] ¿Ha muerto ya? Qué... pena. ¿Os ha enviado a finalizar lo que él no pudo hacer?}{}{}{}{ }
+{41}{¿Ya? ¿Finalizar lo que él empezó? ¿De qué estáis hablando?}{}{5}{}{50}{ }
+{42}{¿De cuálo tú hablar?}{}{-4}{}{50}{ }
+{50}{Me sorprende que su andadura haya acabado tan pronto, tras... tras haber destruido la mía. Después de haberles ofrecido comida y bebida a él y a ese amigo suyo, Fahrkus, creo que era su nombre, saquearon mi casa buscando algo que llevarse. Cuando al fin encontraron el único objeto que tenía algún valor, un artefacto bendito, sagrado, ellos... mataron a mi familia. A mí me dejaron por muerto, también...}{Me sorprende que su andadura haya acabado tan pronto, tras... tras haber destruido la mía. Después de haberles ofrecido comida y bebida a él y a ese amigo suyo, Fahrkus, creo que era su nombre, saquearon mi casa buscando algo que llevarse. Cuando al fin encontraron el único objeto que tenía algún valor, un artefacto bendito, sagrado, ellos... mataron a mi familia. A mí me dejaron por muerto, también...}{}{}{}{gf2644 1 }
+{51}{¿Así que les echasteis una maldición?}{}{5}{}{60}{ }
+{52}{¡Tú echar a ellos malediciones feas!}{}{-4}{}{60}{ }
+{60}{[Hace otra mueca de dolor.] Me retiré del sacerdocio hace ya unos cuantos años, pero fue lo único que se me ocurrió hacer, loco de dolor y de sufrimiento... ¡Sus almas nunca abandonarán este plano de existencia!}{[Hace otra mueca de dolor.] Me retiré del sacerdocio hace ya unos cuantos años, pero fue lo único que se me ocurrió hacer, loco de dolor y de sufrimiento... ¡Sus almas nunca abandonarán este plano de existencia!}{}{}{}{ }
+{61}{¿Y la maldición de locura que hizo que Fahrkus matase a Brehgo?}{}{5}{}{70}{ }
+{62}{Y... ¿Tú hacer que Frascus matar a Bragos?}{}{-4}{}{70}{ }
+{70}{No, me parece que ésa fue la maldición de la avaricia. Lo que yo creo es que Fahrkus decidió que no quería compartir el botín con nadie. Gentuza...}{No, me parece que ésa fue la maldición de la avaricia. Lo que yo creo es que Fahrkus decidió que no quería compartir el botín con nadie. Gentuza...}{}{}{}{ }
+{71}{Lamento vuestra pérdida.}{}{5}{}{80}{ }
+{72}{Yo sentir que familia de tú estar muerta.}{}{-4}{}{80}{ }
+{73}{Una historia estupenda, pero ahora tengo que matarte.}{}{5}{}{0}{fl 275 ,co}
+{74}{Vale. ¡Ser tiempo de tú estar muerto!}{}{-4}{}{0}{fl 275 ,co}
+{79}{E:}{}{1}{}{230}{ }
+{80}{Gracias por vuestras amables palabras... Pero hay algo más. Necesito recuperar el sagrado artefacto que me robaron... Es muy importante para mí. Lo necesito para poder rezar a mis dioses de forma efectiva. ¿Dijo algo Brehgo? ¿Os dio alguna pista de dónde podría estar?}{Gracias por vuestras amables palabras... Pero hay algo más. Necesito recuperar el sagrado artefacto que me robaron... Es muy importante para mí. Lo necesito para poder rezar a mis dioses de forma efectiva. ¿Dijo algo Brehgo? ¿Os dio alguna pista de dónde podría estar?}{}{}{}{qu1159 1 }
+{81}{No, no dijo nada.}{}{5}{}{90}{ }
+{82}{No-o.}{}{-4}{}{90}{ }
+{90}{[Se acerca un poco hacia ti, cojeando.] Ya sé que no es de vuestra incumbencia, pero, ¿podríais ayudarme a intentar localizar lo que es legítimamente mío?}{[Se acerca un poco hacia ti, cojeando.] Ya sé que no es de vuestra incumbencia, pero, ¿podríais ayudarme a intentar localizar lo que es legítimamente mío?}{}{}{}{ }
+{91}{Es lo menos que puedo hacer. ¿Alguna idea de por dónde podría empezar?}{}{5}{}{100}{qu1159 2, re+10 }
+{92}{Vale. ¿Qué hacer yo?}{}{-4}{}{110}{qu1159 2, re+10 }
+{93}{Depende de lo que eso valdría para vos...}{}{5}{}{130}{ }
+{94}{Yo no saber. ¿Qué dar tú?}{}{-4}{}{130}{ }
+{95}{Tenéis razón, no es de mi incumbencia. Buenos días.}{}{5}{}{0}{re-5 }
+{96}{Yo no querer. Yo marchar ahora.}{}{-4}{}{0}{ }
+{99}{Lamento vuestra pérdida, pero tengo asuntos más importantes que atender.}{}{5}{}{0}{ }
+{100}{Excelente... Tal vez nuestro amigo, el difunto Sr. Brehgo pudiera tener alguna información que transmitiros sobre la localización de mi sagrada posesión... [Te sonríe, cálidamente.] Agradezco vuestra amabilidad, aunque lamento no tener nada que daros a cambio de vuestra ayuda.}{Excelente... Tal vez nuestro amigo, el difunto Sr. Brehgo pudiera tener alguna información que transmitiros sobre la localización de mi sagrada posesión... [Te sonríe, cálidamente.] Agradezco vuestra amabilidad, aunque lamento no tener nada que daros a cambio de vuestra ayuda.}{}{}{}{ }
+{101}{Volveré cuando haya recuperado lo que es vuestro, señor.}{}{5}{}{0}{ }
+{110}{Bueno, mi simplón amigo, quizás podrías intentar conseguir que nuestro amigo, el difunto Sr. Brehgo, divulgue adónde se ha largado su compañero y asesino, ¿eh?}{Bueno, mi simplona amiga, quizás podrías intentar conseguir que nuestro amigo, el difunto Sr. Brehgo, divulgue adónde se ha largado su compañero y asesino, ¿eh?}{}{}{}{ }
+{111}{¿Huh?}{}{5}{}{120}{ }
+{120}{¡VETE A HABLAR CON EL TIPO MUERTO Y PREGÚNTALE DÓNDE SE FUE EL TIPO QUE LE MATÓ!}{¡VETE A HABLAR CON EL TIPO MUERTO Y PREGÚNTALE DÓNDE SE FUE EL TIPO QUE LE MATÓ!}{}{}{}{ }
+{121}{¡VALE!}{}{-4}{}{0}{ }
+{130}{Me temo que no soy de los que acaparan posesiones materiales para sí. No tengo nada que ofreceros a cambio de vuestra ayuda, salvo mi agradecimiento.}{Me temo que no soy de los que acaparan posesiones materiales para sí. No tengo nada que ofreceros a cambio de vuestra ayuda, salvo mi agradecimiento.}{}{}{}{ }
+{131}{Hmmm... Supongo que ayudaros sería lo correcto...}{}{5}{}{280}{qu1159 2, re+10 }
+{132}{Yo no trabajo gratis, señor. ¡Qué tengáis un buen día!}{}{5}{}{0}{re-5 }
+{133}{¿Huh?}{}{-4}{}{140}{ }
+{139}{Lo siento, pero tengo asuntos más importantes que atender.}{}{5}{}{0}{ }
+{140}{¡NO TENGO NADA MÁS QUE DARTE QUE LAS GRACIAS!}{¡NO TENGO NADA MÁS QUE DARTE QUE LAS GRACIAS!}{}{}{}{ }
+{141}{¡Oh... vale! ¿Qué tener que hacer?}{}{-4}{}{110}{qu1159 2, re+10 }
+{149}{Yo no querer. Yo marchar ahora.}{}{-4}{}{0}{ }
+{150}{[Te mira de forma extraña.] ¿Ocurre algo, hermano?}{[Te mira de forma extraña.] ¿Ocurre algo, hermana?}{}{}{}{ }
+{151}{¿Hurgh? ¿Uhhh... no?  ¡¡¡Yo estar bien!!!}{}{-4}{}{160}{ }
+{160}{Ya veo... Qué triste. Bueno, mi... mi amigo de cortas luces, ¿qué te trae por mi granja?}{Ya veo... Qué triste. Bueno, mi... amiga de cortas luces, ¿qué te trae por mi granja?}{}{}{}{ }
+{161}{¡Fantasma de Brago decir yo tener que matar tú!}{}{-4}{}{40}{ }
+{170}{[No parece alarmarse por tu afirmación.] ¿Oh? ¿Y por qué?}{[No parece alarmarse por tu afirmación.] ¿Oh? ¿Y por qué?}{}{}{}{ }
+{171}{¡He venido a vengar la maldición sobre el pobre difunto Brego!}{}{5}{}{180}{ }
+{172}{¡Yo matar tú porque tú maldecir mi amigo muerto Burgo!}{}{-4}{}{180}{ }
+{180}{¿Muerto? ¿Ya? No debería sorprenderme. [Hace una mueca de dolor.] Dejad que os cuente lo que ocurrió aquí, y luego podréis decidir a quién creer.}{¿Muerto? ¿Ya? No debería sorprenderme. [Hace una mueca de dolor.] Dejad que os cuente lo que ocurrió aquí, y luego podréis decidir a quién creer.}{}{}{}{ }
+{181}{Os escucho.}{}{5}{}{190}{ }
+{182}{¡Vale! ¡Luego yo matar tú!}{}{-4}{}{190}{ }
+{183}{¡No me interesa escuchar tus mentiras, cerdo! ¡Prepárate para morir!}{}{5}{}{0}{fl 275 ,co}
+{184}{¡Yo no querer escuchar! ¡Yo querer matar!}{}{-4}{}{0}{fl 275 ,co}
+{190}{Él y su amigo, Fahrkus, creo que era su nombre, vinieron a mi casa buscando sustento, o eso decían. Después de darles de comer, nos aterrorizaron a mí y a mi familia y saquearon mi casa buscando algo que llevarse. Cuando al fin encontraron el único objeto que tenía algún valor, un artefacto bendito y sagrado, ellos... mataron a mi familia. A mí me dejaron por muerto, también...}{Él y su amigo, Fahrkus, creo que era su nombre, vinieron a mi casa buscando sustento, o eso decían. Después de darles de comer, nos aterrorizaron a mí y a mi familia y saquearon mi casa buscando algo que llevarse. Cuando al fin encontraron el único objeto que tenía algún valor, un artefacto bendito y sagrado, ellos... mataron a mi familia. A mí me dejaron por muerto, también...}{}{}{}{gf2644 1 }
+{191}{¿Así que les echasteis una maldición?}{}{5}{}{60}{ }
+{192}{¡Tú dar a ellos malediciones feas!}{}{-4}{}{60}{ }
+{200}{Mi familia fue brutalmente masacrada por dos dementes, Brehgo y Fahrkus, creo que eran sus nombres. A mí me dejaron por muerto. Les acogí en mi casa, les ofrecí sustento, y ellos me lo pagaron matando a mi esposa e hijos y robándome la única cosa que tenía de valor, un artefacto religioso sagrado.}{Mi familia fue brutalmente masacrada por dos dementes, Brehgo y Fahrkus, creo que eran sus nombres. A mí me dejaron por muerto. Les acogí en mi casa, les ofrecí sustento, y ellos me lo pagaron matando a mi esposa e hijos y robándome la única cosa que tenía de valor, un artefacto religioso sagrado.}{}{}{}{gf2644 1 }
+{201}{He hablado con el espíritu de uno de esos asesinos...}{}{5}{}{210}{ }
+{202}{¡Yo hablar con fantasma que decir tú maledecir!}{}{-4}{}{210}{ }
+{203}{¡No me interesa escuchar tus mentiras, cerdo! ¡Prepárate para morir!}{}{5}{}{0}{fl 275 ,co}
+{204}{Vale. ¡Yo matar tú ahora!}{}{-4}{}{0}{fl 275 ,co}
+{210}{¿Uno de ellos ha muerto ya? No debería sorprenderme. Probablemente asesinado por el otro, supongo. Qué gente tan tremendamente malvada era...}{¿Uno de ellos ha muerto ya? No debería sorprenderme. Probablemente asesinado por el otro, supongo. Qué gente tan tremendamente malvada era...}{}{}{}{ }
+{211}{Brehgo me dijo que vuestra maldición hizo que su amigo se volviese contra él.}{}{5}{}{220}{ }
+{212}{¡Tipo fantasma decir tu maldición hacer otro tipo matar él!}{}{-4}{}{220}{ }
+{220}{No, me parece que ésa fue la maldición de la avaricia. Sus almas nunca abandonarán este plano de existencia, pero ésa fue la única maldición que les eché... Lo que yo creo es que  Fahrkus decidió que no quería compartir el botín con nadie. Tal y como he dicho, eran individuos realmente malvados...}{No, me parece que ésa fue la maldición de la avaricia. Sus almas nunca abandonarán este plano de existencia, pero ésa fue la única maldición que les eché... Lo que yo creo es que  Fahrkus decidió que no quería compartir el botín con nadie. Tal y como he dicho, eran individuos realmente malvados...}{}{}{}{ }
+{221}{Lamento vuestra pérdida.}{}{5}{}{80}{ }
+{222}{Yo sentir que familia de tú estar muerta.}{}{-4}{}{80}{ }
+{223}{Una historia estupenda, pero ahora tengo que matarte.}{}{5}{}{0}{fl 275 ,co}
+{224}{Vale. ¡Ser hora que tú morir!}{}{-4}{}{0}{fl 275 ,co}
+{229}{E:}{}{1}{}{230}{ }
+{230}{Por favor, antes de que os vayáis, si me lo permitís... Hay algo más. Necesito recuperar el artefacto sagrado que me robaron... Es muy importante para mí. Lo necesito para rezar a mis dioses de forma efectiva. ¿Dijo algo Brehgo? ¿Os dio alguna pista de dónde podría estar?}{Por favor, antes de que os vayáis, si me lo permitís... Hay algo más. Necesito recuperar el artefacto sagrado que me robaron. Es muy importante para mí. Lo necesito para rezar a mis dioses de forma efectiva. ¿Dijo algo Brehgo? ¿Os dio alguna pista de dónde podría estar?}{}{}{}{qu1159 1 }
+{231}{No, no dijo nada.}{}{5}{}{90}{ }
+{232}{No-o.}{}{-4}{}{90}{ }
+{240}{Claro, claro... [Este clérigo anciano y arrugado parece no encontrarse bien.] Dónde están mis modales... He permitido que mis circunstancias infecten mis sentimientos. Espero que podáis perdonarme. Se me conoce como Arbalah, [Hace una mueca de dolor.] ¿Y vos sois?}{Claro, claro... [Este clérigo anciano y arrugado parece no encontrarse bien.] Dónde están mis modales... He permitido que mis circunstancias infecten mis sentimientos. Espero que podáis perdonarme. Se me conoce como Arbalah, [Hace una mueca de dolor.] ¿Y vos sois?}{}{}{}{ }
+{241}{Soy @pcname@.}{}{5}{}{30}{ }
+{242}{¡Yo ser @pcname@!}{}{-4}{}{150}{ }
+{243}{Soy tu verdugo.}{}{5}{}{170}{ }
+{244}{¡Yo aquí para matar tú!}{}{-4}{}{170}{ }
+{245}{Soy @pcname@. ¿Qué os ha ocurrido?}{}{5}{}{200}{ }
+{250}{Qué los dioses os ayuden en vuestro viaje, hijo.}{Qué los dioses os ayuden en vuestro viaje, hija.}{}{}{}{ }
+{260}{Os doy las gracias, al igual que los espíritus de mis ancestros. Debo admitir además que antes os había mentido... [Sonríe amablemente.] Sí que tengo algo que daros, algo de inmenso valor. Os otorgo mi bendición... todos los que os encontréis a partir de ahora reaccionarán de forma más favorable de lo que tal vez hicieran en el pasado.}{Os doy las gracias, al igual que los espíritus de mis ancestros. Debo admitir además que antes os había mentido... [Sonríe amablemente.] Sí que tengo algo que daros, algo de inmenso valor. Os otorgo mi bendición... todos los que os encontréis a partir de ahora reaccionarán de forma más favorable de lo que tal vez hicieran en el pasado.}{}{}{}{ }
+{261}{A:}{}{1}{}{-4}{ }
+{270}{Gracias por devolverme mi más sagrada posesión.}{Gracias por devolverme mi más sagrada posesión.}{}{}{}{ }
+{275}{Lamento tener que mataros de esta manera.}{Lamento tener que mataros de esta manera.}{}{}{}{ }
+{280}{Excelente... tal vez nuestro amigo, el difunto Sr. Brehgo, podría tener alguna información que transmitiros relativa a la localización de mi sagrada posesión...}{Excelente... tal vez nuestro amigo, el difunto Sr. Brehgo, podría tener alguna información que transmitiros relativa a la localización de mi sagrada posesión...}{}{}{}{ }
+{281}{Volveré cuando haya recuperado lo que es vuestro, señor.}{}{5}{}{0}{ }
+

@@ -1,0 +1,118 @@
+{1}{G:}{}{}{}{}{}
+{2}{Saludos, Maestra.  ¿Puedo preguntar en qué escuela de magia tenéis Maestría?}{}{5}{lf1 0, re 41}{28}{}
+{3}{¿De qué escuela sois maestra, gran maga?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Entonces, ¿de qué sois maestra, maga?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonad cualquier ofensa que os haya podido causar, gran maga.  ¿Os podría preguntar vuestro nombre?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Esto...  ¿Os importaría decirme vuestro nombre, señora?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Bastante grosero para una "Maestra".  ¿Quién sois de todos modos?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Me gustaría haceros una pregunta.}{}{5}{lf1 1, re 41}{36}{}
+{9}{¿Maestra Ve'Tura?  ¿Os podría hacer una pregunta?}{}{5}{lf1 1, re 41}{36}{}
+{10}{¿Me podríais conceder un momento, Ve'Tura?}{}{5}{lf1 1, re 41}{36}{}
+{11}{¡Pfff!  ...Tengo una pregunta... "Maestra".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Perdonad mi intromisión Ve'Tura.  ¿Os podría hacer una pregunta?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{¿Me podríais conceder un momento, Ve'Tura?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Eh...  ¿Cómo llamar tú?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Eh...  ¿Cómo llamar tú, antipática?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh...  ¿Yo poder preguntar tú?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Uh...  ¿Yo poder preguntar tú, antipática?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{He perfeccionado mis habilidades de Transporte, Maestra Ve'Tura.}{}{5}{lf4 1, sc0 5, lf5 0}{78}{}
+{19}{He aumentado mi aura mágica, Maestra Ve'Tura.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Me interesaría adquirir Maestría en Transporte.}{}{5}{gf2411 0, ma30, lf1 1, sc0 5}{101}{}
+{21}{Aún no he terminado la prueba de Maestría, Ve'Tura.}{}{5}{LF7 1, GF2412 0}{115}{}
+{22}{¡He finalizado la prueba y he adquirido la Maestría en Transporte!}{}{5}{gf2412 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Soy Ve'Tura, Maestra en Transporte.  ¿De qué forma podría iluminaros?}{Soy Ve'Tura, Maestra en Transporte.  ¿De qué forma podría iluminaros?}{}{}{}{lf1 1}
+{29}{Señora, es un honor para mí conoceros.}{}{5}{sc0 1, sc0 -4, lf4 0}{73}{}
+{30}{Señora, es un honor para mí conoceros.}{}{5}{sc0 5, lf5 0}{78}{}
+{31}{¿No os veis amenazada por el avance de la tecnología?}{}{5}{sc0 0, lf3 0}{65}{}
+{32}{Por favor, explicadme en qué consiste el Transporte.}{}{5}{sc0 0, lf2 0}{57}{}
+{33}{¿Qué ser trasporte?}{}{-4}{sc0 0, lf2 0}{57}{}
+{34}{¿Tú no creer tecnoszlogía poder herir tú?}{}{-4}{sc0 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc0 0}{0}{}
+{36}{¡Cómo no! ¿De qué forma podría iluminaros?}{¡Cómo no! ¿De qué forma podría iluminaros?}{}{}{}{}
+{37}{He perfeccionado mis habilidades de Transporte, Maestra Ve'Tura.}{}{5}{lf4 1, sc0 5, lf5 0}{78}{}
+{38}{He aumentado mi aura mágica, Maestra Ve'Tura.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Me interesaría adquirir Maestría en Transporte.}{}{5}{gf2411 0, ma30, sc0 5}{101}{}
+{40}{¿No os veis amenazada por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
+{41}{Por favor, explicadme en qué consiste el Transporte.}{}{5}{lf2 0}{57}{}
+{42}{¿Qué ser trasporte?}{}{-4}{lf2 0}{57}{}
+{43}{¿Tú no creer tecnoszlogía poder herir tú?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{¿Necesitaréis algo más?}{¿Necesitaréis algo más?}{}{}{}{}
+{47}{He perfeccionado mis habilidades de Transporte, Maestra Ve'Tura.}{}{5}{lf4 1, sc0 5, lf5 0}{78}{}
+{48}{He aumentado mi aura mágica, Maestra Ve'Tura.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Me interesaría adquirir Maestría en Transporte.}{}{5}{gf2411 0, ma30, sc0 5}{101}{}
+{50}{¿No os veis amenazada por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
+{51}{Por favor, explicadme en qué consiste el Transporte.}{}{5}{lf2 0}{57}{}
+{52}{No.  Gracias por vuestro tiempo.}{}{5}{}{0}{}
+{53}{¿Qué ser trasporte?}{}{-4}{lf2 0}{57}{}
+{54}{¿Tú no creer tecnoszlogía poder herir tú?}{}{-4}{lf3 0}{65}{}
+{55}{No.  Gracias.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{El Transporte es el movimiento de los cuerpos u objetos sólo mediante la fuerza de voluntad.  Es una magia tremendamente avanzada, que requiere de una enorme concentración para realizarse correctamente.}{El Transporte es el movimiento de los cuerpos u objetos sólo mediante la fuerza de voluntad.  Es una magia tremendamente avanzada, que requiere de una enorme concentración para realizarse correctamente.}{}{}{}{lf2 1}
+{58}{Una de las más refinadas habilidades mágicas, si se me permite decirlo, señora.}{}{5}{}{46}{re+2}
+{59}{Muy interesante...}{}{5}{}{46}{}
+{60}{¡Ja!  Yo no necesito concentrarme para viajar en tren...  Deberíais probarlo.}{}{5}{ma-29}{46}{re-2}
+{61}{¿No os veis amenazada por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
+{62}{¿Tú no creer tecnoszlogía poder herir tú?}{}{-4}{lf3 0}{65}{}
+{63}{Eh...  vale.  Gracias.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{¿Amenazada?  Oh no, para nada...  Por favor, caballero, recordad que la incalculable fuerza que llamamos magia lleva con nosotros desde el albor de los tiempos.  Esta nueva "tecnología" no es más que una postura accidental.  Con el tiempo las historias lo recordarán como algo intranscendente.}{¿Amenazada?  Oh no, para nada...  Por favor, señora, recordad que la incalculable fuerza que llamamos magia lleva con nosotros desde el albor de los tiempos.  Esta nueva "tecnología" no es más que una postura accidental.  Con el tiempo las historias lo recordarán como algo intranscendente.}{}{}{}{lf3 1}
+{66}{Sí.  Sois realmente sabia, Maestra Ve'Tura, para ver semejante realidad.}{}{5}{}{46}{re+3}
+{67}{Sois increíblemente ingenua, si "eso" es lo que creéis, maga.}{}{5}{ma-29}{46}{re-3}
+{68}{Mmm...  Una opinión interesante.  Gracias por compartirla conmigo.}{}{5}{}{46}{}
+{69}{Por favor, explicadme en qué consiste el Transporte.}{}{5}{lf2 0}{57}{}
+{70}{¿Qué ser trasporte?}{}{-4}{lf2 0}{57}{}
+{71}{Eh...  vale.  Gracias.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Ah...  Percibo que ya habíais estudiado Transporte.  Una excelente elección, caballero.  Yo también me siento honrada al conoceros @pcname@.}{Ah...  Percibo que ya habíais estudiado Transporte.  Una excelente elección, señora.  Yo también me siento honrada al conoceros @pcname@.}{}{}{}{lf4 1}
+{74}{Gracias.  ¿No os veis amenazada por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
+{75}{Gracias, señora.  ¿Podríais explicarme algo más acerca del Transporte?}{}{5}{lf2 0}{57}{}
+{76}{Gracias, maestra.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Veo que habéis llegado a ser un experto en todas las áreas del Transporte.  Os doy mis más sinceras felicitaciones.  Estoy segura de que estáis absolutamente orgulloso del poder que domináis.  ¿Encontrasteis difícil llegar a dominar el teletransporte?}{Veo que habéis llegado a ser una experta en todas las áreas del Transporte.  Os doy mis más sinceras felicitaciones.  Estoy segura de que estáis absolutamente orgullosa del poder que domináis.  ¿Encontrasteis difícil llegar a dominar el teletransporte?}{}{}{}{lf5 1}
+{79}{Era innato en mí, señora.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Costó un poco, pero mereció la pena el esfuerzo.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Tremendamente difícil, señora.  Sin embargo, mi esfuerzo se ha visto recompensado.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Era innato en mí, señora.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Costó un poco, pero mereció la pena el esfuerzo.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Tremendamente difícil, señora.  Sin embargo, mi esfuerzo se ha visto recompensado.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Era innato en mí, señora.}{}{5}{gf2411 1}{46}{}
+{86}{Costó un poco, pero mereció la pena el esfuerzo.}{}{5}{gf2411 1}{46}{}
+{87}{Tremendamente difícil, señora.  Sin embargo, mi esfuerzo se ha visto recompensado.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Habéis tenido éxito con todos los aspectos del Transporte, aunque vuestra aura mágica parece débil.  Me temo que habéis sido corrompido por el antojo de la tecnología.  Una lástima.  ...si alguna vez decidís aumentar vuestras habilidades mágicas, volved a verme.  Podría tener alguna oferta para vos.}{Habéis tenido éxito con todos los aspectos del Transporte, aunque vuestra aura mágica parece débil.  Me temo que habéis sido corrompida por el antojo de la tecnología.  Una lástima.  ...si alguna vez decidís aumentar vuestras habilidades mágicas, volved a verme.  Podría tener alguna oferta para vos..}{}{}{}{lf8 1}
+{90}{¿No os veis amenazada por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
+{91}{Prefiero moverme por un equilibrado camino entre ambas.}{}{5}{}{46}{re-2}
+{92}{Tengo la sensación de que la tecnología se convertirá en el principal fundamento, con el tiempo.}{}{5}{}{46}{re-5}
+{93}{Estoy trabajando para aumentar mis habilidades mágicas, señora.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Mmm...  Tenéis una poderosa aura mágica a vuestro alrededor...  ¿Me pregunto si os interesaría adquirir la Maestría en Transporte?}{Mmm...  Tenéis una poderosa aura mágica a vuestro alrededor...  ¿Me pregunto si os interesaría adquirir la Maestría en Transporte?}{}{}{}{lf61}
+{96}{¿Maestría?  ¿Qué implica la adquisición de ese título?}{}{5}{}{101}{}
+{97}{¿Qué es lo que tengo que hacer?}{}{5}{}{101}{}
+{98}{Por ahora no, gracias.}{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Para adquirir la Maestría, primero debéis superar una prueba difícil y peligrosa.  Aquellos que tienen éxito son recompensados con un gran don...  ¡El esfuerzo preciso para lanzar cada hechizo en la escuela de la que sois maestro disminuye enormemente!  ¿...estáis interesado en intentar realizar la prueba?}{Para adquirir la Maestría, primero debéis superar una prueba difícil y peligrosa.  Aquellos que tienen éxito son recompensados con un gran don...  ¡El esfuerzo preciso para lanzar cada hechizo en la escuela de la que sois maestra disminuye enormemente!  ¿...estáis interesada en intentar realizar la prueba?}{}{}{}{}
+{102}{Por supuesto, señora.}{}{5}{}{106}{}
+{103}{Sí.}{}{5}{}{106}{}
+{104}{De momento no, gracias.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{No obstante, debo advertiros...  Sólo podéis adquirir la Maestría en una de las escuelas de magia.  ¿Os gustaría intentar realizar la prueba y convertiros en un maestro del Transporte, por encima de las demás escuelas?}{No obstante, debo advertiros...  Sólo podéis adquirir la Maestría en una de las escuelas de magia.  ¿Os gustaría intentar realizar la prueba y convertiros en una maestra del Transporte, por encima de las demás escuelas?}{}{}{}{}
+{107}{Sí, lo haré.}{}{5}{}{111}{}
+{108}{Pensaré en ello.}{}{5}{}{46}{}
+{109}{De momento no, gracias.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Una excelente elección.  Acercaos.  [Lentamente retira el medallón que lleva colgando de su cuello.]  Tomad este medallón.  Cuando estéis preparado para enfrentaros a la prueba, ponéoslo y pasad a través del portal situado en el centro de esta sala.  Eso dará comienzo a la prueba.  Os deseo lo mejor, @pcname@.}{Una excelente elección.  Acercaos.  [Lentamente retira el medallón que lleva colgando de su cuello.]  Tomad este medallón.  Cuando estéis preparada para enfrentaros a la prueba, ponéoslo y pasad a través del portal situado en el centro de esta sala.  Eso dará comienzo a la prueba.  Os deseo lo mejor, @pcname@.}{}{}{}{in-2832, gf2411 1, lf7 1}
+{112}{Muchas gracias.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Sí...  A veces es complicado prepararse para una prueba como ésa.  Cuando os sintáis realmente preparado, pasad a través de los arcos situados en el centro de Tulla.  Recordad, debéis llevar puesto el medallón que he creado para vos.}{Sí...  A veces es complicado prepararse para una prueba como ésa.  Cuando os sintáis realmente preparada, pasad a través de los arcos situados en el centro de Tulla.  Recordad, debéis llevar puesto el medallón que he creado para vos.}{}{}{}{}
+{116}{Voy a terminar los preparativos para llevar a cabo la prueba.  Adiós.}{}{5}{}{0}{}
+{117}{¡Voy a adquirir la Maestría!  Adiós.}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{¡Bien hecho!  ¡Maravilloso, @pcname@!  No he tenido el placer de felicitar a muchos tras semejante proeza.  Descubriréis que vuestro poder en nuestra escuela de magia se ha duplicado.  Así, notaréis la mitad del esfuerzo cuando lancéis un hechizo.  Os felicito nuevamente.}{¡Bien hecho!  ¡Maravilloso, @pcname@!  No he tenido el placer de felicitar a muchos tras semejante proeza.  Descubriréis que vuestro poder en nuestra escuela de magia se ha duplicado.  Así, notaréis la mitad del esfuerzo cuando lancéis un hechizo.  Os felicito nuevamente.}{}{}{}{lf9 1}
+{120}{Gracias maestra.}{}{5}{}{0}{}
+{121}{Muchas gracias Ve'Tura.  ¿Podría preguntaros otra cosa?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+

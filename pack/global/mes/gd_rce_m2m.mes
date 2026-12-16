@@ -1,0 +1,1281 @@
+// These are race-based NPC messages, said by male NPC's to male PC's
+// based on the PC's race
+
+// Insult messages start at 1000. Each PC race gets 50 messages
+// starting on multiples of 50 (and the first block is reserved
+// for when the NPC race is the same as the PC race)
+
+
+{1000}{¡Gusano insolente! ¿Cómo te atreves?}
+{1001}{¡Sal de mi vista, rufián asqueroso!}
+{1002}{¡No tengo por qué escuchar esto!}
+{1003}{¡Eres un bobo en bruto!}
+{1004}{¡Aléjate de mi, plaga fragante!}
+{1005}{¡Bribón! ¿Estás loco?}
+{1006}{¡Vete a tomar viento, bolsa de ratas!}
+{1007}{¡Piérdete, troglodita de caño!}
+{1008}{¡Déjame sola, pedazo de sebo!}
+{1009}{¡No aguantaré tus estupideces, chiflado roñoso!}
+{1010}{¡Piérdete, cerebro de sebo!}
+{1011}{¡No eres más que un saco mierda de baja estofa!}
+{1012}{¡Sucio bribón! ¡Perdedor! ¡Odio a los de tu clase!}
+{1013}{¿Qué estás mirando con la boca abierta, mentecato?}
+{1014}{¡Vaya bichejo miserable estás hecho!}
+{1015}{Estás loco. Muy loco.}
+{1016}{¡Ojalá tú y los tuyos pilléis alguna plaga!}
+{1017}{¡Mala suerte sobre ti y tu casa!}
+{1018}{¡Te maldigo a ti y a todo lo tuyo!}
+{1019}{¡Los de tu tipo sois asquerosos!}
+{1020}{¡Dios! Eres un pobre delincuente.}
+{1021}{¡Que le den! No tienes redención.}
+{1022}{¡A la basura con todo! Eres un bruto incorregible.}
+{1023}{Eres un depravado.}
+{1024}{¡Eres un fraude y un charlatán!}
+{1025}{¡Basura! Eres un cretino y una vago.}
+{1026}{Eres un esclavo, un obrero, un puto sirviente. ¡Déjame en paz!}
+{1027}{¡Eres un inmoral y un sinvergüenza!}
+
+{1050}{¿Qué estás mirando con la boca abierta, basura humana?}
+{1051}{¡Mira! ¡Un santurrón charlatán humano!}
+{1052}{¡Todos los humanos no sois más que un montón de estiércol con patas!}
+{1053}{¡Asqueroso ladrón humano! ¡No eres bienvenido aquí!}
+{1054}{¡No me creeré ninguna de tus tonterías humanas, bolsa de ratas!}
+{1055}{¡Humanos piojosos! ¡Piérdete, memo cobarde!}
+{1056}{Échale una ojeada a esto: ¡Un humano torpe y manazas!}
+{1057}{¡Humano imbécil puñetero y caradura! ¡Piérdete!}
+{1058}{Todos vosotros humanos sois un atajo de aburridos y cabezashuecas.}
+{1059}{Vosotros, humanos, sois débiles y cobardes, no aptos para vivir.} 
+{1060}{¡Escoria humana! Ojalá te pudras.}
+{1061}{¡Vosotros humanos sois despreciables!} 
+{1062}{¡Los de vuestra raza sois una plaga maligna sobre la faz del mundo!} 
+
+
+{1100}{¡Vete a la mierda, imbécil barba-mugre!}
+{1101}{¿Qué estás haciendo aquí, viejo barbas greñudas?}
+{1102}{¡Tú no perteneces aquí, asqueroso barbudo!}
+{1103}{¡Vete a tomar pol culo, enano torpe y asqueroso!}
+{1104}{¡No me gusta tu peste, podrido enano pisahuevos!}
+{1105}{¡Deja de molestarme! ¡Piérdete o te cortaré esa barba asquerosa!}
+{1106}{¡Enanos vagos y perezosos, sois una plaga en este mundo!}
+{1107}{¡Todos los enanos sois un montón de apestoso estiércol!}
+{1108}{¡Barba Gruñona llena de nudos!}
+{1109}{¡Aléjate de mí o te cortaré esa barba apestosa!}
+{1110}{¡Fuera de aquí, jodida bolsa de mierda! ¡Os odio, barbas caminantes!}
+
+{1150}{¡Asquerosa elfo arrogante!}
+{1151}{¡Maldito abraza-margaritas de orejas-puntiagudas !}
+{1152}{¡Elfos vagos y perezosos, sois una plaga en este mundo!}
+{1153}{¡Todos los elfos sois un montón de estiércol perfumado!}
+{1154}{¡Vete a la mierda, hadita de las flores presumida!}
+{1155}{¡A la mierda con todo! ¡No voy a soportar más tu arrogancia elfa!}
+{1156}{¡Maldito tonto orejas-puntiagudas!}
+{1157}{¡Vete a tomar pol culo, orejas-puntiagudas primo de un orco!}
+{1158}{¡Fuera de aquí, maldita bolsa de mierda! ¡Elfos de cara puntiaguda, os odio a todos!}
+{1159}{¡Elfos santurrones, no sois mejores que un orco!}
+
+{1200}{¿Qué tanto tienes tú para ser arrogante, Semimierda?}
+{1201}{¡Todos vosotros semielfos estáis como una cabra, ya lo creo!}
+{1202}{¡Todos vosotros malolientes semielfimierdas de orejas puntiagudas sois imbéciles!}
+{1203}{¡Semielfo mariquita! ¡Me voy a hacer unas ligas con tus tripas!}
+{1204}{¡Semielfos vagos y perezosos, sois una plaga en este mundo!}
+{1205}{¡Todos vosotros, semielfos, sois un montón de estiércol perfumado!}
+{1206}{¡Ignorante semielfo cabeza de chorlito!}
+{1207}{¡Vete a la mierda, asqueroso semielfo.}
+{1208}{¡Fuera de aquí, bolsa de basura! ¡Os odio a todos vosotros semielfos!} 
+{1209}{¡Todos vosotros bastardos semielfos sois lascivos y reprensibles.}
+{1210}{¡Bah! ¡Semielfos! Sois todos unos mestizos sin agallas.}
+ 
+{1250}{¡Al demonio contigo, rico cerdo capitalista!}
+{1251}{Dime una sola palabra, gnomo, ¡y ya verás lo que te cae!}
+{1252}{¡Pequeños avaros, todos vosotros deberíais morir!}
+{1253}{¡Gnomo chiflado! ¿A qué has venido?}
+{1254}{¡Guarda tus palabras, asqueroso gnomo!}
+{1255}{¡Vosotros los gnomos sois un montón de estiércol con ropa!}
+{1256}{¡Vete a la mierda, gnomo maloliente y pequeñajo!}
+{1257}{¡Vete a tomar pol culo, viejo e inmundo gnomo!}
+{1258}{¡Fuera de aquí, maldita bolsa de mierda! ¡Gnomos horribles, os odio a todos!}
+{1259}{¡Todos vosotros gnomos hostiles sois unos estúpidos y unos animales!}
+
+{1300}{¡Vete arrastrando el culo a tu agujero lleno de barro, mediano!}
+{1301}{¡Vete a la mierda, muerde-tobillos!}
+{1302}{¡Piérdete, asqueroso ardilla ladrón!}
+{1303}{¡Todos vosotros, mocosos del tamaño de una nuez, no tenéis ni zapatos ni sesera!}
+{1304}{¡Quejicas de pies peludos sois todos unos idiotas!}
+{1305}{¡Medianos vagos y perezosos, sois una maldita plaga en este mundo!}
+{1306}{¡Ignorante mediano cabezahueca!}
+{1307}{¡Fuera de aquí, bolsa de mierda! ¡Medianos gordinflas, os odio a todos!}
+{1308}{¡Medianos de pies-peludos sois todos unos sapos cobardes!}
+{1309}{¡Todos vosotros, medianos, sois una panda de imbéciles pies-peludos!}
+{1310}{¡Eres un tonto pie-grande!}
+{1311}{¡Vete a tomar viento, sabandija ladrón!}
+
+
+{1350}{¿Semiorco? ¡A mí me hueles ciento por ciento a orco!}
+{1351}{¡A la mierda todo! ¡Vosotros, semiorcos, sois unos asquerosos comemierdas!}
+{1352}{¡Piérdete, semiorco o me haré unas ligas con tus tripas!}
+{1353}{¡Vete a paseo, semimierda! ¡Cerdos ladrones, me dais asco!}
+{1354}{¡Fuera de aquí, troglodita asqueroso!}
+{1355}{¡Semiorcos horrorosos, gandules. No servís para nada!}
+{1356}{¡Fuera de aquí, maldito saco de mierda! ¡Semiorcos pringados, os odio a todos!}
+{1357}{¡Semiorcos vagos y perezosos, sois una maldita plaga en este mundo!}
+{1358}{¡Todos vosotros, semiorcos, sois un montón de apestoso estiércol!}
+{1359}{¡Ignorante semiorco cabezahueca!}
+{1360}{Estúpidos semiorcos, sois un hatajo de salvajes sin civilizar.}
+{1361}{Los semiorcos no son aptos para asociarse con gente de verdad.}
+{1362}{Semiorcos repulsivos, da asco veros a la luz del día.}
+
+ 
+{1400}{Vosotros medio-ogros sois una panda de estúpidos, ¿eh?}
+{1401}{¡Vete a paseo! ¡Mestizos grandullones, sois más tontos que las piedras!}
+{1402}{¡Medio-ogros sois todos una pelota de músculos sin cerebro!}
+{1403}{¡Piérdete imbécil cabezagorda sin cerebro!}
+{1404}{¡Fuera de aquí, colina andante!}
+{1405}{¡Vete a tomar viento, medio-ogro ignorante y vago!}
+{1406}{¡Vosotros, medio-ogros, sois montañas de estiércol que camina!}
+{1407}{¡Grandísimo idiota! ¡Ni con mil de vosotros, medio-ogros se consigue tener un cerebro completo!}
+{1408}{¡Ignorante y payaso medio-ogro!}
+{1409}{Estúpido y ceporro. ¡Malditos medio-ogros imbéciles!}
+{1410}{¡Fuera de aquí, saco de mierda! ¡Asquerosos y cabrones medio-ogros. Os odio a todos.!} 
+{1411}{¡Memos, mentecatos y estúpidos medio-ogros! ¡Sois todos un hatajo de bárbaros sin civilizar!}
+{1412}{¿Dónde está tu pequeño amo gnomo, imbécil?}
+{1413}{¡Necio! No eres más que un sirviente de los gnomos.}
+
+
+//Dark Elf
+{1450}{¡Asquerosa elfo arrogante!}
+{1451}{¡Maldito abraza-margaritas de orejas-puntiagudas !}
+{1452}{¡Elfos vagos y perezosos, sois una plaga en este mundo!}
+{1453}{¡Todos los elfos sois un montón de estiércol perfumado!}
+{1454}{¡Vete a la mierda, hadita de las flores presumida!}
+{1455}{¡A la mierda con todo! ¡No voy a soportar más tu arrogancia elfa!}
+{1456}{¡Maldito tonto orejas-puntiagudas!}
+{1457}{¡Vete a tomar pol culo, orejas-puntiagudas primo de un orco!}
+{1458}{¡Fuera de aquí, maldita bolsa de mierda! ¡Elfos de cara puntiaguda, os odio a todos!}
+{1459}{¡Elfos santurrones, no sois mejores que un orco!}
+
+
+//Ogre
+{1500}{Los ogros sois bastante cortos, ¿eh?}
+{1501}{¡Maldita sea! ¡Los ogros sois más tontos que una piedra!}
+{1502}{¡Los ogros sois unos zoquetes llenos de músculos!}
+{1503}{¡Piérdete imbécil cabezagorda sin cerebro!}
+{1504}{¡Fuera de aquí, colina andante!}
+{1505}{¡Lárgate, ogro vago e ignorante!}
+{1506}{¡Los ogros sois montañas de estiércol andante!}
+{1507}{¡Pedazo de idiota! ¡Entre todos los ogros no juntáis medio cerebro!}
+{1508}{¡Ogro ignorante y servil!}
+{1509}{¡Ogro estúpido y mentecato!}
+{1510}{¡Largo de aquí, sabandija! ¡Odio a los ogros con esas caras tan feas!} 
+{1511}{¡Los ogros sois una panda de bárbaros sin civilizar!}
+{1512}{¿Dónde está tu tribu, idiota?}
+{1513}{¡Bah! No eres más que un bárbaro.}
+
+
+//Orc
+{1550}{¿Un orco? ¡Qué raro hueles!}
+{1551}{¡Maldita sea! ¡Los orcos sois una panda de mugrientos!}
+{1552}{¡Piérdete, orco, o me haré unas ligas con tus tripas!}
+{1553}{¡Lárgate, orco! ¡Me dais asco, cerdos ladrones!}
+{1554}{¡Fuera de aquí, troglodita asqueroso!}
+{1555}{¡Orco feo, vago e inútil!}
+{1556}{¡Largo de aquí, sabandija! ¡Odio a los orcos con esas caras tan feas!}
+{1557}{¡Los orcos sois unos holgazanes y una plaga para el mundo!}
+{1558}{¡Los orcos sois unos cobardes que apestan a estiércol!}
+{1559}{¡Orco ignorante y descerebrado!}
+{1560}{Los orcos sois una panda de bárbaros sin civilizar.}
+{1561}{Los orcos no merecen tratar con gente de bien.}
+{1562}{Los orcos sois tan repulsivos que ni deberíais salir de día.}
+
+
+// Initial bad greeting messages start at 2000. Each PC race gets 50
+// messages starting on multiples of 50 (and the first block is reserved
+// for when the NPC race is the same as the PC race)
+
+{2000}{¿Qué es lo que quieres?}
+{2001}{¿Qué quieres de mí?}
+{2002}{Prefiero no hablar contigo.}
+{2003}{¿Por qué me estás molestando?}
+{2004}{¿Por qué me molestas?}
+{2005}{¿Qué? Estoy ocupado. Déjame en paz.}
+{2006}{¿Qué es lo que quieres de mí?}
+{2007}{¿Por qué asumirías que yo tuviera algún deseo de hablar con alguien como tú?}
+{2008}{Dilo ya. No tengo todo el día.}
+{2009}{¿Sí? Dilo ya.}
+{2010}{No puedo ayudarte.}
+{2011}{¿Por qué me acosas?}
+{2012}{No tengo tiempo para los de tu clase.}
+{2013}{¿Qué quiere decir esto?}
+{2014}{Debes haberte perdido. Tú no perteneces aquí.}
+
+
+{2050}{¿Qué es lo que quiere un humano de mí?}
+{2051}{¿Qué quieres, humano?}
+{2052}{No tengo tiempo para humanos.}
+{2053}{¿Qué es lo que quiere un humano conmigo?}
+{2054}{Dilo ya, humano. No tengo todo el día.}
+{2055}{No tengo tiempo para ti, humano.}
+{2056}{No puedo ayudarte, humano.}
+{2057}{No tengo tiempo para los de tu clase, humano.}
+{2058}{Yo no me asocio con humanos.}
+{2059}{Habla, humano. ¿O es que no sabes cómo?}
+{2060}{No te conozco, humano, ni quiero hacerlo.}
+{2061}{¿Qué podría querer un humano conmigo?}
+{2062}{Dilo ya, humano.}
+{2063}{¿Qué? ¿Eres un mendigo? ¿Qué pasa, humano?}
+{2064}{Habla, humano. No masculles.}
+
+
+{2100}{No tengo tiempo para los de tu raza, enano.}
+{2101}{¿Qué pasa, enano?}
+{2102}{No tengo tiempo para enanos.}
+{2103}{¿Qué es lo que quiere un enano conmigo?}
+{2104}{Dilo ya, enano. No tengo todo el día.}
+{2105}{No puedo ayudarte, enano.}
+{2106}{No tengo tiempo para los de tu clase, enano.}
+{2107}{Yo no me asocio con enanos.}
+{2108}{Habla, enano. ¿O es que no sabes cómo?}
+{2109}{No te conozco, enano, ni quiero hacerlo.}
+{2110}{¿Qué podría querer un enano conmigo?}
+{2111}{Dilo ya, enano.}
+{2112}{Debes haberte perdido, enano. No perteneces aquí.}
+{2113}{¿Qué? ¿Eres un mendigo? ¿Qué pasa, enano?}
+{2114}{Habla, enano. No masculles.}
+{2115}{Tú no perteneces aquí, enano.}
+
+
+{2150}{No tengo paciencia para los de tu raza, orejas puntiagudas.}
+{2151}{No tengo tiempo para ti, elfo.}
+{2152}{Te sugiero que te vayas, orejas puntiagudas.}
+{2153}{No tengo tiempo para elfos.}
+{2154}{¿Qué podría querer un elfo conmigo?}
+{2155}{Dilo ya, elfo. No tengo todo el día.}
+{2156}{No deseo hablar contigo, elfo.}
+{2157}{No puedo ayudarte, elfo.}
+{2158}{No tengo tiempo para los de tu clase, elfo.}
+{2159}{Yo no me asocio con elfos.}
+{2160}{Habla, elfo. ¿O es que no sabes cómo?}
+{2161}{No te conozco, elfo, ni quiero hacerlo.}
+{2162}{¿Qué podría querer un elfo conmigo?}
+{2163}{Dilo ya, elfo.}
+{2164}{¿Qué? ¿Eres un mendigo? ¿Qué pasa, elfo?}
+{2165}{Tú no perteneces aquí, elfo.}
+
+
+{2200}{No tengo paciencia para mestizos.}
+{2201}{No me importan los de tu raza, semielfo.}
+{2202}{¿Qué quieres, semielfo? Nada bueno, eso seguro.}
+{2203}{No tengo tiempo para mestizos.}
+{2204}{¿Qué es lo que quiere un semielfo conmigo?}
+{2205}{Dilo ya, semielfo. No tengo todo el día.}
+{2206}{No deseo hablar contigo, mestizo.}
+{2207}{No puedo ayudarte, semielfo.}
+{2208}{No tengo tiempo para los de tu clase, semielfo.}
+{2209}{Yo no me asocio con mestizos.}
+{2210}{Habla, semielfo. ¿O es que no sabes cómo?}
+{2211}{No te conozco, semielfo, ni quiero hacerlo.}
+{2212}{¿Qué podría querer un semielfo conmigo?}
+{2213}{Dilo ya, semielfo.}
+{2214}{Debes haberte perdido, mestizo. Tú no perteneces aquí.}
+{2215}{¿Qué? ¿Eres un mendigo? ¿Qué pasa, semielfo?}
+{2216}{Tú no perteneces aquí, mestizo.}
+{2217}{No nos juntamos con mestizos por aquí.}
+
+
+
+{2250}{¿Un gnomo se digna a hablarme?}
+{2251}{No me importan los de tu raza, gnomo.}
+{2252}{¿Qué quieres, gnomo? Nada bueno, eso seguro.}
+{2253}{No tengo tiempo para gnomos.}
+{2254}{¿Qué es lo que quiere un gnomo conmigo?}
+{2255}{Dilo ya, gnomo. No tengo todo el día.}
+{2256}{No tengo paciencia para gnomos, tonto.}
+{2257}{No puedo ayudarte, gnomo.}
+{2258}{No tengo tiempo para los de tu clase, gnomo.}
+{2259}{Yo no me asocio con gnomos.}
+{2260}{Habla, gnomo. ¿O es que no sabes cómo?}
+{2261}{No te conozco, gnomo, y tampoco quiero.}
+{2262}{¿Qué podría querer un gnomo conmigo?}
+{2263}{Dilo ya, gnomo.}
+{2264}{¿Por qué piensas que yo querría hablar con un gnomo?}
+{2265}{Debes haberte perdido, gnomo. No eres bienvenido aquí.}
+{2266}{¿Qué? ¿Eres un mendigo? ¿Qué pasa, gnomo?}
+{2267}{Habla, gnomo. No masculles.}
+{2268}{Aquí no nos asociamos con los tuyos, gnomo.}
+
+
+
+{2300}{¿Un mediano se digna a hablarme?}
+{2301}{No me importan los de tu raza, mediano.}
+{2302}{¿Qué quieres, mediano? Nada bueno, eso seguro.}
+{2303}{No tengo tiempo para medianos.}
+{2304}{¿Qué es lo que quiere un mediano conmigo?}
+{2305}{Dilo ya, mediano. No tengo todo el día.}
+{2306}{No tengo paciencia para medianos, tonto.}
+{2307}{No puedo ayudarte, mediano.}
+{2308}{No tengo tiempo para los de tu clase, mediano.}
+{2309}{Yo no me asocio con medianos.}
+{2310}{Habla, mediano. ¿O es que no sabes cómo?}
+{2311}{No te conozco, mediano, y tampoco quiero.}
+{2312}{¿Qué podría querer un mediano conmigo?}
+{2313}{Dilo ya, mediano.}
+{2314}{¿Por qué piensas que yo querría hablar con un mediano?}
+{2315}{Debes haberte perdido, mediano. No eres bienvenido aquí.}
+{2316}{¿Qué? ¿Eres un mendigo? ¿Qué pasa, mediano?}
+{2317}{Habla, mediano. No masculles.}
+{2318}{Aquí no nos asociamos con los tuyos, mediano.}
+
+
+{2350}{¿Un semiorco se digna a hablarme?}
+{2351}{No me importan los de tu raza, semiorco.}
+{2352}{¿Qué quieres, semiorco? Nada bueno, eso seguro.}
+{2353}{No tengo tiempo para semiorcos.}
+{2354}{¿Qué es lo que quiere un semiorco conmigo?}
+{2355}{Dilo ya, semiorco. No tengo todo el día.}
+{2356}{No tengo paciencia para semiorcos, tonto.}
+{2357}{No puedo ayudarte, semiorco.}
+{2358}{No tengo tiempo para los de tu clase, semiorco.}
+{2359}{Yo no me asocio con semiorcos.}
+{2360}{Habla, semiorco. ¿O es que no sabes cómo?}
+{2361}{No te conozco, semiorco, y tampoco quiero.}
+{2362}{¿Qué podría querer un semiorco conmigo?}
+{2363}{Dilo ya, semiorco.}
+{2364}{¿Por qué piensas que yo querría hablar con un semiorco?}
+{2365}{Debes haberte perdido, semiorco. No eres bienvenido aquí.}
+{2366}{¿Qué? ¿Eres un mendigo? ¿Qué pasa, semiorco?}
+{2367}{Habla, semiorco. No masculles.}
+{2368}{Aquí no nos asociamos con los tuyos, semiorco.}
+
+
+{2400}{¿Un medio-ogro se digna a hablarme?}
+{2401}{No me importan los de tu raza, medio-ogro.}
+{2402}{¿Qué quieres, medio-ogro? Nada bueno, eso seguro.}
+{2403}{No tengo tiempo para medio-ogros.}
+{2404}{¿Qué es lo que quiere un medio-ogro conmigo?}
+{2405}{Dilo ya, medio-ogro. No tengo todo el día.}
+{2406}{No tengo paciencia para medio-ogros, tonto.}
+{2407}{No puedo ayudarte, medio-ogro.}
+{2408}{No tengo tiempo para los de tu clase, medio-ogro.}
+{2409}{Yo no me asocio con medio-ogros.}
+{2410}{Habla, medio-ogro. ¿O es que no sabes cómo?}
+{2411}{No te conozco, medio-ogro, y tampoco quiero.}
+{2412}{¿Qué podría querer un medio-ogro conmigo?}
+{2413}{Dilo ya, medio-ogro.}
+{2414}{¿Por qué piensas que yo querría hablar con un medio-ogro?}
+{2415}{Debes haberte perdido, medio-ogro. No eres bienvenido aquí.}
+{2416}{¿Qué? ¿Eres un mendigo? ¿Qué pasa, medio-ogro?}
+{2417}{Habla, medio-ogro. No masculles.}
+{2418}{Aquí no nos asociamos con los tuyos, medio-ogro.}
+
+
+//Dark Elf
+{2450}{No tengo paciencia para los de tu raza, orejas puntiagudas.}
+{2451}{No tengo tiempo para ti, elfo.}
+{2452}{Te sugiero que te vayas, orejas puntiagudas.}
+{2453}{No tengo tiempo para elfos.}
+{2454}{¿Qué podría querer un elfo conmigo?}
+{2455}{Dilo ya, elfo. No tengo todo el día.}
+{2456}{No deseo hablar contigo, elfo.}
+{2457}{No puedo ayudarte, elfo.}
+{2458}{No tengo tiempo para los de tu clase, elfo.}
+{2459}{Yo no me asocio con elfos.}
+{2460}{Habla, elfo. ¿O es que no sabes cómo?}
+{2461}{No te conozco, elfo, ni quiero hacerlo.}
+{2462}{¿Qué podría querer un elfo conmigo?}
+{2463}{Dilo ya, elfo.}
+{2464}{¿Qué? ¿Eres un mendigo? ¿Qué pasa, elfo?}
+{2465}{Tú no perteneces aquí, elfo.}
+
+
+//Ogre
+{2500}{¿Un ogro se digna a hablar conmigo?}
+{2501}{No me gustan los de tu especie, ogro.}
+{2502}{¿Qué quieres, ogro? Nada bueno, seguro.}
+{2503}{No tengo tiempo para ogros.}
+{2504}{¿Qué quiere un ogro de mí?}
+{2505}{Date prisa, ogro. No tengo todo el día.}
+{2506}{No tengo paciencia para los ogros, necio.}
+{2507}{No puedo ayudarte, ogro.}
+{2508}{No tengo tiempo para los de tu calaña, ogro.}
+{2509}{No trato con ogros.}
+{2510}{Habla, ogro. ¿O es que no sabes?}
+{2511}{No te conozco, ogro, ni ganas tengo.}
+{2512}{¿Qué demonios querrá un ogro de mí?}
+{2513}{Ve al grano, ogro.}
+{2514}{¿Por qué crees que querría hablar con un ogro?}
+{2515}{Debes de haberte perdido, ogro. Aquí no eres bienvenido.}
+{2516}{¿Qué? ¿Eres un mendigo? ¿Qué quieres, ogro?}
+{2517}{Habla más alto, ogro. No masculles.}
+{2518}{Por aquí no tratamos con los de tu especie, ogro.}
+
+
+//Orc
+{2550}{¿Un orco se digna a hablar conmigo?}
+{2551}{No me gustan los de tu especie, orco.}
+{2552}{¿Qué quieres, orco? Nada bueno, seguro.}
+{2553}{No tengo tiempo para orcos.}
+{2554}{¿Qué quiere un orco de mí?}
+{2555}{Date prisa, orco. No tengo todo el día.}
+{2556}{No tengo paciencia para los orcos, necio.}
+{2557}{No puedo ayudarte, orco.}
+{2558}{No tengo tiempo para los de tu calaña, orco.}
+{2559}{No trato con orcos.}
+{2560}{Habla, orco. ¿O es que no sabes?}
+{2561}{No te conozco, orco, ni ganas tengo.}
+{2562}{¿Qué demonios querrá un orco de mí?}
+{2563}{Ve al grano, orco.}
+{2564}{¿Por qué crees que querría hablar con un orco?}
+{2565}{Debes de haberte perdido, orco. Aquí no eres bienvenido.}
+{2566}{¿Qué? ¿Eres un mendigo? ¿Qué quieres, orco?}
+{2567}{Habla más alto, orco. No masculles.}
+{2568}{Por aquí no tratamos con los de tu especie, orco.}
+
+// Initial worst greeting messages start at 3000. Each PC race gets 50
+// messages starting on multiples of 50 (and the first block is reserved
+// for when the NPC race is the same as the PC race)
+
+{3000}{Déjame en paz, tonto.}
+{3001}{¡Sangre y Arena! ¿Por qué me estás molestando, idiota?}
+{3002}{¡Vete a la mierda! ¿quieres? Tengo cosas que hacer.}
+{3003}{¿Por qué siente una idiota como tú la necesidad de molestarme?}
+{3004}{No te ves mejor de lo que hueles.}
+{3005}{No me gusta que me molesten los descerebrados como tú. ¿Me oyes?}
+{3006}{¿Qué pasa, tonto?}
+{3007}{Basura. Prefiero no hablar con los de tu clase.}
+{3008}{Déjame en paz antes de que te descuartice, tonto.}
+{3009}{¡Vete a tomar viento, idiota.}
+
+{3050}{Vosotros humanos sois los peores...}
+{3051}{¡Vete a la mierda, humano! Tengo cosas que hacer.}
+{3052}{Eres el humano más tonto que jamás haya visto...}
+{3053}{¡Humanos! Deberían encerraros a todos...}
+{3054}{¡Vosotros humanos me dais asco!}
+{3055}{¿Qué pasa, basura humana?}
+{3056}{¿Qué pasa, humano ignorante?}
+{3057}{Basura humana. No hablo con los tuyos.}
+{3058}{Tu presencia me da ganas de vomitar, humano.}
+{3059}{Sal de mi vista, humano.}
+
+{3100}{Vosotros enanos sois los peores...}
+{3101}{¡Vete a tomar viento, enano piojoso! Tengo cosas que hacer.}
+{3102}{Eres el enano más cabezapiedra que jamás haya visto...}
+{3103}{¡Enanos! Deberían enterraros a todos...}
+{3104}{Otra enano arrogante. ¿Qué quieres, idiota?}
+{3105}{Vosotros enanos me dais ganas de vomitar.}
+{3106}{Odio a los enanos.}
+{3107}{¿Qué pasa, enano ignorante?}
+{3108}{Basura enano. No hablo con los tuyos.}
+{3109}{Tu presencia me da ganas de vomitar, enano.}
+{3110}{Sal de mi vista, enano.}
+
+
+{3150}{Vosotros elfos sois los peores...}
+{3151}{¡Vete a la mierda, elfo piojoso! Tengo cosas que hacer.}
+{3152}{Eres el elfo más cabezatronco que jamás haya visto...}
+{3153}{¡Elfos! Deberían colgaros a todos...}
+{3154}{Otro elfo arrogante. ¿Qué es lo que quieres?}
+{3155}{Sabía que los elfos erais repulsivos, pero tú...}
+{3156}{Odio a los elfos. ¿Estoy hablando claro?}
+{3157}{¿Qué pasa, elfo ignorante?}
+{3158}{Basura élfica. No hablo con los tuyos.}
+{3159}{Tu presencia me da ganas de vomitar, elfo.}
+{3160}{Sal de mi vista, elfo.}
+{3161}{Tus aires élficos me ponen enferma. Muévete.}
+
+{3200}{Otro mestizo bastardo. ¿Qué es lo que quieres?}
+{3201}{Vosotros elfos sois los peores...}
+{3202}{¡Vete a tomar viento, mestizo infeliz! Tengo cosas que hacer.}
+{3203}{Eres el mestizo más tonto que he visto jamás...}
+{3204}{¡Mestizos! Deberían quemaros a todos...}
+{3205}{Otro mestizo arrogante. ¿Qué es lo que quieres?}
+{3206}{Sabía que erais repulsivos, pero tú...}
+{3207}{Odio a los elfos y a los suyos.}
+{3208}{¿Qué pasa, mestizo ignorante?}
+{3209}{Basura élfica. No hablo con los tuyos.}
+{3210}{Tu presencia me da ganas de vomitar, mestizo.}
+{3211}{Sal de mi vista, basura élfica.}
+
+
+{3250}{Otro gnomo ricachón. ¿Qué es lo que quieres?}
+{3251}{Vosotros gnomos sois los peores...}
+{3252}{¡Vete a la mierda, gnomo piojoso! Tengo cosas que hacer.}
+{3253}{Otro gnomo tacaño...}
+{3254}{¡Gnomos! Deberían quemaros a todos...}
+{3255}{Otro miserable gnomo. ¿Qué quieres, idiota?}
+{3256}{Odio a los gnomos y a los suyos.}
+{3257}{¿Qué pasa, gnomo ignorante?}
+{3258}{Basura de gnomo. No hablo con los tuyos.}
+{3259}{Tu presencia me da ganas de vomitar, gnomo.}
+{3260}{Sal de mi vista, basura de gnomo.}
+{3261}{La mayoría de los gnomos son repugnantes, pero tú te llevas la palma.}
+
+{3300}{Otro mediano pesada. ¿Qué es lo que quieres?}
+{3301}{Vosotros medianos sois los peores...}
+{3302}{¡Vete a tomar viento, mediano piojoso! Tengo cosas que hacer.}
+{3303}{Otro mediano gandul...}
+{3304}{¡Medianos! Deberían ensartaros a todos...}
+{3305}{Medianos pesados... ¿Qué quieres?}
+{3306}{Me das asco, mediano.}
+{3307}{Odio a los medianos y a los suyos.}
+{3308}{¿Qué pasa, mediano ignorante?}
+{3309}{Basura mediana. No hablo con los tuyos.}
+{3310}{Tu presencia me da ganas de vomitar, mediano.}
+{3311}{Sal de mi vista, basura mediana.}
+{3312}{Para ser tan pequeño eres monumentalmente repugnante, mediano...}
+
+{3350}{Otro mestizo bastardo. ¿Qué es lo que quieres?}
+{3351}{Vosotros mierda de orco, sois los peores...}
+{3352}{¡Vete a la mierda, mestizo infeliz! Tengo cosas que hacer.}
+{3353}{Eres el mestizo más tonto que he visto jamás...}
+{3354}{¡Mestizos! Deberían despellejaros a todos...}
+{3355}{Otro mestizo petulante. ¿Qué es lo que quieres?}
+{3356}{Pensé que los orcos normales eran repulsivos, pero tú...}
+{3357}{Odio a los orcos y a los suyos.}
+{3358}{¿Qué pasa, mestizo ignorante?}
+{3359}{Basura de orco. No hablo con los tuyos.}
+{3360}{Tu presencia me da ganas de vomitar, mestizo.}
+{3361}{Sal de mi vista, basura de orco.}
+{3362}{Ya veo que hasta los mestizos orcos son repugnantes. Fuera de aquí.}
+
+{3400}{Otro mestizo salvaje. ¿Qué es lo que quieres?}
+{3401}{Vosotros basura de ogro sois los peores...}
+{3402}{¡Vete a tomar viento, mestizo piojoso! Tengo cosas que hacer.}
+{3403}{Eres el mestizo más tonto que he visto jamás...}
+{3404}{¡Mestizos! Deberían lapidaros a todos...}
+{3405}{Otro mestizo analfabeto. ¿Qué es lo que quieres?}
+{3406}{Odio a los ogros y a los suyos.}
+{3407}{¿Qué pasa, mestizo ignorante?}
+{3408}{Chusma de ogros. No hablo con los tuyos.}
+{3409}{Tu presencia me da ganas de vomitar, mestizo.}
+{3410}{Sal de mi vista, caca de ogro.}
+{3411}{Ya veo que hasta los ogros mestizos son repugnantes. Fuera de aquí.}
+
+//Dark Elf
+{3450}{Vosotros elfos sois los peores...}
+{3451}{¡Vete a la mierda, elfo piojoso! Tengo cosas que hacer.}
+{3452}{Eres el elfo más cabezatronco que jamás haya visto...}
+{3453}{¡Elfos! Deberían colgaros a todos...}
+{3454}{Otro elfo arrogante. ¿Qué es lo que quieres?}
+{3455}{Sabía que los elfos erais repulsivos, pero tú...}
+{3456}{Odio a los elfos. ¿Estoy hablando claro?}
+{3457}{¿Qué pasa, elfo ignorante?}
+{3458}{Basura élfica. No hablo con los tuyos.}
+{3459}{Tu presencia me da ganas de vomitar, elfo.}
+{3460}{Sal de mi vista, elfo.}
+{3461}{Tus aires élficos me ponen enferma. Muévete.}
+
+//Ogre
+{3500}{Otro ogro bárbaro. ¿Qué quieres?}
+{3501}{Vosotros basura de ogro sois los peores...}
+{3502}{¡Lárgate, ogro sarnoso! Tengo cosas que hacer.}
+{3503}{En mi vida he visto un ogro con tan poco seso...}
+{3504}{¡Ogros! Deberían apedrearos a todos...}
+{3505}{Otro ogro analfabeto. ¿Qué quieres?}
+{3506}{Odio a los ogros.}
+{3507}{¿Qué pasa, ogro ignorante?}
+{3508}{Chusma de ogros. No hablo con los tuyos.}
+{3509}{Tu mera presencia me repugna, ogro.}
+{3510}{Sal de mi vista, caca de ogro.}
+{3511}{Los ogros son aborrecibles. ¡Fuera!}
+
+//Orc
+{3550}{Otro orco malnacido. ¿Qué quieres?}
+{3551}{Vosotros mierda de orco, sois los peores...}
+{3552}{¡Lárgate, orco sarnoso! Tengo cosas que hacer.}
+{3553}{En mi vida he visto un orco con tan poco seso...}
+{3554}{¡Orcos! Deberían despellejaros a todos...}
+{3555}{Otro orco insolente. ¿Qué quieres?}
+{3556}{Creía que los orcos eran repulsivos, pero tú...}
+{3557}{Odio a los orcos.}
+{3558}{¿Qué pasa, orco ignorante?}
+{3559}{Basura de orco. No hablo con los tuyos.}
+{3560}{Tu mera presencia me repugna, orco.}
+{3561}{Sal de mi vista, basura de orco.}
+{3562}{Los orcos son aborrecibles. ¡Fuera!}
+
+// Second bad greeting messages start at 4000. Each PC race gets 50
+// messages starting on multiples of 50 (and the first block is reserved
+// for when the NPC race is the same as the PC race)
+
+{4000}{¿Por qué has regresado?  No tengo deseos de hablar contigo otra vez...}
+{4001}{No recuerdo haber querido hablar contigo otra vez.}
+{4002}{Deja de regresar aquí.}
+{4003}{He tenido suficiente de tus disparates. Déjame en paz.}
+{4004}{Preferiría no hablar contigo.}
+{4005}{Dilo ya. No tengo todo el día.}
+{4006}{No tengo tiempo para ti.}
+{4007}{Déjame en paz. No me gustas.}
+{4008}{Creo que no quiero hablar contigo.}
+{4009}{Será mejor que tengas una buena razón para querer hablar conmigo otra vez.}
+{4010}{¿Qué quiere decir esto?}
+{4011}{Habla de una vez, y vete.}
+{4012}{¿Qué quieres de mí?}
+{4013}{Prefiero no hablar contigo.}
+{4014}{¿Por qué me estás molestando?}
+{4015}{Tengo muy poco tiempo para los de tu clase...}
+{4016}{Fuera. Ya no me gustaste la primera vez que hablamos...}
+{4017}{Déjame en paz. Ya he tenido suficiente de ti...}
+
+{4050}{No tengo deseos de hablar contigo, humano.}
+{4051}{¿Por qué me estás molestando otra vez, humano?}
+{4052}{No recuerdo haberte pedido que regresaras, humano.}
+{4053}{Déjame en paz.  No tengo tiempo para humanos, especialmente para ti...}
+{4054}{Como siempre entrometiéndose... ¿no puedes dejarme en paz, humano?}
+{4055}{Sólo aléjate de mi, humano...}
+{4056}{¿Por qué me molestas otra vez, humano?}
+{4057}{Vosotros humanos siempre habláis demasiado.  No tengo tiempo para esto...}
+{4058}{No tengo estómago para ti, ni para tus tonterías humanas...}
+{4059}{No tengo estómago para ti, humano.}
+{4060}{Largo de aquí, humano. No necesito que me hagas irritar...}
+{4061}{No me interesa nada de lo que puedas tener para decir, humano.}
+{4062}{¿Qué quieres de mí, humano?}
+{4063}{¿Por qué me está hablando alguien de tu clase, humano?}
+{4064}{Prefiero no hablar contigo, humano.}
+{4065}{Déjame en paz.  Tus tonterías me molestan, humano...}
+{4066}{Tengo muy poco tiempo para los de tu clase, humano...}
+{4067}{Tal vez tenga que decírtelo más claramente, humano.  Largo de aquí.}
+{4068}{Hoy no tengo paciencia para humanos. Por favor, vete...}
+
+{4100}{No tengo deseos de hablar contigo, enano.}
+{4101}{¿Por qué me estás molestando otra vez, enano?}
+{4102}{No recuerdo haberte pedido que regresaras, enano.}
+{4103}{Déjame en paz.  No tengo tiempo para enanos, especialmente para ti...}
+{4104}{Como siempre entrometiéndose... ¿no puedes dejarme en paz, enano?}
+{4105}{Sólo aléjate de mi, enano...}
+{4106}{¿Por qué me molestas otra vez, enano?}
+{4107}{Vosotros enanos siempre habláis demasiado.  No tengo tiempo para esto...}
+{4108}{No te aguanto ni a ti, ni a tus tonterías enanas...}
+{4109}{No te aguanto, enano.}
+{4110}{Largo de aquí, enano. No necesito que me hagas irritar...}
+{4111}{No me interesa nada de lo que puedas tener para decir, enano.}
+{4112}{Habla de una vez y vete, enano.}
+{4113}{Te estás dirigiendo a la persona equivocada, enano.}
+{4114}{¿Qué quieres de mi, enano?}
+{4115}{¿Por qué me está hablando alguien de tu clase, enano?}
+{4116}{Prefiero no hablar contigo, enano.}
+{4117}{Déjame en paz.  Tus tonterías me molestan, enano...}
+{4118}{Tengo muy poco tiempo para los de tu clase, enano...}
+{4119}{Tal vez tenga que decírtelo más claramente, enano.  Largo de aquí.}
+{4120}{Hoy no tengo paciencia para enanos. Por favor, vete...}
+
+{4150}{No tengo deseos de hablar contigo, elfo.}
+{4151}{¿Por qué me estás molestando otra vez, elfo?}
+{4152}{No recuerdo haberte pedido que regresaras, elfo.}
+{4153}{Déjame en paz.  No tengo tiempo para elfos, especialmente para ti...}
+{4154}{Como siempre entrometiéndose... ¿no puedes dejarme en paz, elfo?}
+{4155}{Sólo aléjate de mi, elfo...}
+{4156}{¿Por qué me molestas otra vez, elfo?}
+{4157}{Vosotros elfos siempre habláis demasiado.  No tengo tiempo para esto...}
+{4158}{No tengo estómago para ti, ni para tus tonterías élficas...}
+{4159}{No tengo estómago para ti, elfo.}
+{4160}{Largo de aquí, elfo. No necesito que me hagas irritar...}
+{4161}{No me interesa nada de lo que puedas tener para decir, elfo.}
+{4162}{Habla de una vez y vete, elfo.}
+{4163}{Te estás dirigiendo a la persona equivocada, elfo.}
+{4164}{¿Qué quieres de mi, elfo?}
+{4165}{¿Por qué me está hablando alguien de tu clase, elfo?}
+{4166}{Prefiero no hablar contigo, elfo.}
+{4167}{Déjame en paz.  Tus tonterías me molestan, elfo...}
+{4168}{Tengo muy poco tiempo para los de tu clase, elfo...}
+{4169}{Tal vez tenga que decírtelo más claramente, elfo.  Largo de aquí.}
+{4170}{Hoy no tengo paciencia para elfos. Por favor, vete...}
+
+{4200}{No tengo deseos de hablar contigo, mestizo.}
+{4201}{¿Por qué me estás molestando otra vez, mestizo?}
+{4202}{No recuerdo haberte pedido que regresaras, mestizo.}
+{4203}{Déjame en paz.  No tengo tiempo para elfos, especialmente para ti...}
+{4204}{Como siempre entrometiéndose... ¿no puedes dejarme en paz, mestizo?}
+{4205}{Sólo aléjate de mi, mestizo...}
+{4206}{¿Por qué me molestas otra vez, mestizo?}
+{4207}{Vosotros tipo elfos siempre habláis demasiado.  No tengo tiempo para esto...}
+{4208}{No te soporto, semielfo...}
+{4209}{No te soporto, mestizo...}
+{4210}{Largo de aquí, mestizo. No necesito que me hagas irritar...}
+{4211}{No me interesa nada de lo que puedas tener para decir, mestizo.}
+{4212}{Habla de una vez y vete, mestizo.}
+{4213}{Te estás dirigiendo a la persona equivocada, mestizo.}
+{4214}{¿Qué quieres de mi, mestizo?}
+{4215}{¿Por qué me está hablando alguien de tu clase, mestizo?}
+{4216}{Prefiero no hablar contigo, mestizo.}
+{4217}{Déjame en paz.  Tus tonterías me molestan, mestizo...}
+{4218}{Tengo muy poco tiempo para los de tu clase, mestizo...}
+{4219}{Tal vez tenga que decírtelo más claramente, mestizo.  Largo de aquí.}
+
+
+{4250}{No tengo deseos de hablar contigo, gnomo.}
+{4251}{¿Por qué me estás molestando otra vez, gnomo?}
+{4252}{No recuerdo haberte pedido que regresaras, gnomo.}
+{4253}{Déjame en paz.  No tengo tiempo para vosotros, gnomos avaros.}
+{4254}{Como siempre entrometiéndose... ¿No puedes dejarme en paz, gnomo?}
+{4255}{Sólo aléjate de mi, gnomo...}
+{4256}{¿Por qué me molestas otra vez, gnomo?}
+{4257}{Vosotros gnomos siempre estáis hablando demasiado.  No tengo tiempo para esto...}
+{4258}{No te aguanto ni a ti, ni a tu forma de ser miserable...}
+{4259}{No te soporto, gnomo.}
+{4260}{Largo de aquí, gnomo. No necesito que me hagas irritar...}
+{4261}{No me interesa nada de lo que puedas tener para decir, gnomo.}
+{4262}{Habla de una vez y vete, gnomo.}
+{4263}{Te estás dirigiendo a la persona equivocada, gnomo.}
+{4264}{¿Qué quieres de mi, gnomo?}
+{4265}{¿Por qué me está hablando alguien de tu clase, gnomo ladrón?}
+{4266}{Prefiero no hablar contigo, gnomo.}
+{4267}{Déjame en paz.  Tus disparates me molestan, gnomo usurero...}
+{4268}{Tengo muy poco tiempo para los de tu clase, gnomo...}
+{4269}{Tal vez tenga que decírtelo más claramente, gnomo.  Largo de aquí.}
+{4270}{Hoy no tengo paciencia para gnomos. Por favor, vete...}
+
+{4300}{No tengo deseos de hablar contigo, mediano.}
+{4301}{¿Por qué me estás molestando otra vez, mediano?}
+{4302}{No recuerdo haberte pedido que regresaras, mediano.}
+{4303}{Déjame en paz.  No tengo tiempo para medianos, especialmente para ti...}
+{4304}{Como siempre entrometiéndose... ¿no puedes dejarme en paz, mediano?}
+{4305}{Sólo aléjate de mi, mediano...}
+{4306}{¿Por qué me molestas otra vez, mediano?}
+{4307}{Vosotros medianos siempre decís estupideces.  No tengo tiempo para esto...}
+{4308}{No te aguanto ni a ti, ni a tus tonterías, mediano...}
+{4309}{No te soporto, mediano.}
+{4310}{Largo de aquí, mediano. No necesito que me hagas irritar...}
+{4311}{No me interesa nada de lo que puedas tener para decir, mediano.}
+{4312}{Habla de una vez, y vete, mediano.}
+{4313}{Te estás dirigiendo a la persona equivocada, mediano.}
+{4314}{¿Qué quieres de mi, mediano?}
+{4315}{¿Por qué me está hablando alguien de tu clase, mediano?}
+{4316}{Prefiero no hablar contigo, mediano.}
+{4317}{Déjame en paz.  Tus tonterías me molestan, mediano...}
+{4318}{Tengo muy poco tiempo para los de tu clase, mediano...}
+{4319}{Tal vez tenga que decírtelo más claramente, mediano.  Largo de aquí.}
+{4320}{Hoy no tengo paciencia para medianos. Por favor, vete...}
+{4321}{¡Medianos de los huevos, siempre acarreáis problemas dónde quiera que vayáis.}
+
+{4350}{No tengo deseos de hablar contigo, mestizo.}
+{4351}{¿Por qué me estás molestando otra vez, mestizo?}
+{4352}{No recuerdo haberte pedido que regresaras, mestizo.}
+{4353}{Déjame en paz.  No tengo tiempo para orcos, especialmente para ti...}
+{4354}{Como siempre entrometiéndose... ¿no puedes dejarme en paz, mestizo?}
+{4355}{Sólo aléjate de mi, mestizo...}
+{4356}{¿Por qué me molestas otra vez, mestizo?}
+{4357}{Vosotros orcos siempre estáis causando problemas.  No tengo tiempo para esto...}
+{4358}{No tengo estómago para ti, ni para tus idioteces de orco.}
+{4359}{No tengo estómago para ti, mestizo.}
+{4360}{Largo de aquí, mestizo. No necesito que me hagas irritar...}
+{4361}{No me interesa nada de lo que puedas tener para decir, mestizo.}
+{4362}{Habla de una vez, y vete, mestizo.}
+{4363}{Te estás dirigiendo a la persona equivocada, mestizo.}
+{4364}{¿Qué quieres de mi, mestizo?}
+{4365}{¿Por qué me está hablando alguien de tu clase, mestizo?}
+{4366}{Prefiero no hablar contigo, mestizo.}
+{4367}{Déjame en paz.  Tus tonterías me molestan, mestizo...}
+{4368}{Tengo muy poco tiempo para los de tu clase, mestizo...}
+{4369}{¿Qué te ha hecho salir de la seguridad de tu agujero, mestizo?}
+
+{4400}{No tengo deseos de hablar contigo, mestizo.}
+{4401}{¿Por qué me estás molestando otra vez, mestizo?}
+{4402}{No recuerdo haberte pedido que regresaras, mestizo.}
+{4403}{Déjame en paz.  No tengo tiempo para ogros, especialmente para ti...}
+{4404}{Como siempre entrometiéndose... ¿no puedes dejarme en paz, mestizo?}
+{4405}{Sólo aléjate de mi, mestizo...}
+{4406}{¿Por qué me molestas otra vez, ogro mestizo?}
+{4407}{Vosotros, ogros, siempre estáis entrometiéndoos.  No tengo tiempo para esto...}
+{4408}{No te soporto ni a ti, ni a tus idioteces de ogro.}
+{4409}{No te soporto, mestizo.}
+{4410}{Largo de aquí, mestizo. No necesito que me hagas irritar...}
+{4411}{No me interesa nada de lo que puedas tener para decir, mestizo.}
+{4412}{Habla de una vez, y vete, mestizo.}
+{4413}{Te estás dirigiendo a la persona equivocada, mestizo.}
+{4414}{¿Qué quieres de mi, mestizo?}
+{4415}{¿Por qué me está hablando alguien de tu clase, medio-ogro?}
+{4416}{Prefiero no hablar contigo, mestizo.}
+{4417}{Déjame en paz.  Tus tonterías me molestan, mestizo...}
+{4418}{Tengo muy poco tiempo para los de tu clase, medio-ogro...}
+{4419}{Tal vez tenga que decírtelo más claramente, medio-ogro.  Largo de aquí.}
+{4420}{Hoy no tengo paciencia para ogros. Por favor, vete...}
+
+//Dark Elf
+{4450}{No tengo deseos de hablar contigo, elfo.}
+{4451}{¿Por qué me estás molestando otra vez, elfo?}
+{4452}{No recuerdo haberte pedido que regresaras, elfo.}
+{4453}{Déjame en paz.  No tengo tiempo para elfos, especialmente para ti...}
+{4454}{Como siempre entrometiéndose... ¿no puedes dejarme en paz, elfo?}
+{4455}{Sólo aléjate de mi, elfo...}
+{4456}{¿Por qué me molestas otra vez, elfo?}
+{4457}{Vosotros elfos siempre habláis demasiado.  No tengo tiempo para esto...}
+{4458}{No tengo estómago para ti, ni para tus tonterías élficas...}
+{4459}{No tengo estómago para ti, elfo.}
+{4460}{Largo de aquí, elfo. No necesito que me hagas irritar...}
+{4461}{No me interesa nada de lo que puedas tener para decir, elfo.}
+{4462}{Habla de una vez y vete, elfo.}
+{4463}{Te estás dirigiendo a la persona equivocada, elfo.}
+{4464}{¿Qué quieres de mi, elfo?}
+{4465}{¿Por qué me está hablando alguien de tu clase, elfo?}
+{4466}{Prefiero no hablar contigo, elfo.}
+{4467}{Déjame en paz.  Tus tonterías me molestan, elfo...}
+{4468}{Tengo muy poco tiempo para los de tu clase, elfo...}
+{4469}{Tal vez tenga que decírtelo más claramente, elfo.  Largo de aquí.}
+{4470}{Hoy no tengo paciencia para elfos. Por favor, vete...}
+
+//Ogre
+{4500}{No tengo ganas de hablar contigo, ogro.}
+{4501}{¿Por qué vuelves a molestarme, ogro?}
+{4502}{No recuerdo haberte pedido que volvieras, ogro.}
+{4503}{Déjame en paz.  No tengo tiempo para ogros, especialmente para ti...}
+{4504}{Entrometiéndote como siempre... ¿No puedes dejarme en paz, ogro?}
+{4505}{Aléjate de mí, ogro...}
+{4506}{¿Por qué me importunas otra vez, ogro?}
+{4507}{Vosotros, ogros, siempre estáis entrometiéndoos.  No tengo tiempo para esto...}
+{4508}{No te soporto ni a ti, ni a tus idioteces de ogro.}
+{4509}{¿Por qué vuelves a incordiarme, ogro?}
+{4510}{Vete, ogro. No necesito más disgustos...}
+{4511}{Nada de lo que puedas decir me interesa, ogro.}
+{4512}{Di lo que tengas que decir y vete, ogro.}
+{4513}{Te has equivocado de persona, ogro.}
+{4514}{¿Qué quieres de mí, ogro?}
+{4515}{¿Por qué me está hablando alguien de tu clase, medio-ogro?}
+{4516}{Preferiría no hablar contigo, ogro.}
+{4517}{Déjame en paz. Tus sandeces me dan dolor de cabeza, ogro...}
+{4518}{Tengo poco tiempo para los de tu calaña, ogro...}
+{4519}{Quizá deba hablar más claro, ogro. Lárgate.}
+{4520}{Hoy no tengo paciencia para ogros. Por favor, vete...}
+
+//Orc
+{4550}{No tengo ganas de hablar contigo, orco.}
+{4551}{¿Por qué vuelves a molestarme, orco?}
+{4552}{No recuerdo haberte pedido que volvieras, orco.}
+{4553}{Déjame en paz.  No tengo tiempo para orcos, especialmente para ti...}
+{4554}{Entrometiéndote como siempre... ¿No puedes dejarme en paz, orco?}
+{4555}{Aléjate de mí, orco...}
+{4556}{¿Por qué me importunas otra vez, orco?}
+{4557}{Vosotros orcos siempre estáis causando problemas.  No tengo tiempo para esto...}
+{4558}{No tengo estómago para ti, ni para tus idioteces de orco.}
+{4559}{¿Por qué vuelves a incordiarme, orco?}
+{4560}{Vete, orco. No necesito más disgustos...}
+{4561}{Nada de lo que puedas decir me interesa, orco.}
+{4562}{Di lo que tengas que decir y vete, orco.}
+{4563}{Te has equivocado de persona, orco.}
+{4564}{¿Qué quieres de mí, orco?}
+{4565}{¿Por qué me dirige la palabra alguien de tu calaña, orco?}
+{4566}{Preferiría no hablar contigo, orco.}
+{4567}{Déjame en paz. Tus sandeces me dan dolor de cabeza, orco...}
+{4568}{Tengo poco tiempo para los de tu calaña, orco...}
+{4569}{¿Qué te ha hecho salir de tu madriguera, orco?}
+
+
+// Second worst greeting messages start at 5000. Each PC race gets 50
+// messages starting on multiples of 50 (and the first block is reserved
+// for when the NPC race is the same as the PC race)
+
+{5000}{¿Por qué has regresado a molestarme otra vez, tonto?}
+{5001}{No quiero hablar contigo otra vez, perro ignorante.}
+{5002}{Deja de regresar aquí, malhechor.}
+{5003}{Ya he tenido suficiente de tus estupideces. Déjame en paz.}
+{5004}{¡A la mierda con todo! Si esto no  molestar. ¿Qué quieres ahora?}
+{5005}{No quiero hablar contigo.}
+{5006}{No quiero hablar contigo, perro.}
+{5007}{¡Oh, maldita sea! ¿Qué quieres ahora, brujo insufrible?}
+{5008}{¡Fuera! ¿Por qué me acosas?}
+{5009}{No tengo tiempo para los de tu clase.}
+{5010}{No me gustas en absoluto. ¿Por qué sigues molestándome?}
+{5011}{No quiero hablar contigo.}
+{5012}{Tú no perteneces aquí. Largo de aquí antes de que me vea obligada a darte una paliza.}
+{5013}{Fuego y Perdición, ¡si es el trozo de basura decrépita! Habla de una vez, y vete.}
+{5014}{¿Me estás hablando a mí, asqueroso sinvergüenza?}
+{5015}{¿Por qué sigues molestándome así?}
+{5016}{¿Qué quieres de mí ahora?}
+{5017}{¡Déjame en paz, idiota repugnante!}
+{5018}{¡Vete!}
+{5019}{¡Fuera de aquí, perro!}
+
+
+
+{5050}{¡Al demonio contigo humano ignorante! Largo de aquí.}
+{5051}{No recuerdo haberte pedido que volvieras, humano apestoso.}
+{5052}{¿Qué pasa ahora, desgraciado? No tengo tiempo para humanos.}
+{5053}{¿Por qué me molestas otra vez, humano cobarde?}
+{5054}{<murmura> ¿Qué te hace venir aquí, babosa humana?}
+{5055}{¿A qué locura insignificante e infeliz te dedicarás hoy humano?}
+{5056}{Vaya, si es la figura de un sin-agallas humano.}
+{5057}{¿Por qué siempre me estás molestando, humano piojoso?}
+{5058}{Mantente lejos de mí, maldito humano. No tengo necesidad de tus viles agravios.}
+{5059}{¡Humano impertinente! ¡Largo de aquí.}
+{5060}{¡Basura humana, déjame en paz!}
+{5061}{¿Por qué me estás molestando otra vez, humano grosero?}
+{5062}{¿No fui lo suficientemente claro cuando dije que no me gustaban los humanos, idiota?}
+{5063}{Mira, humano, tú no me gustas, ¿COMPRENDES?}
+{5064}{¡Vete, mona humana de bocafloja!}
+{5065}{¿Tengo que recordarte que los humanos no sois bienvenidos por aquí?}
+{5066}{¡Bah! ¿El humano cobarde otra vez? ¡Déjame en paz, cuadrúpedo!}
+{5067}{Te desprecio a ti y a tu insípida clase, nauseabundo humano.}
+
+
+{5100}{¡Al demonio contigo enano ignorante! Largo de aquí.}
+{5101}{No recuerdo haberte pedido que volvieras, pestilente enano.}
+{5102}{¿Qué pasa ahora, desgraciado? No tengo tiempo para enanos.}
+{5103}{¿Por qué me molestas otra vez, enano cobarde?}
+{5104}{<murmura> ¿Qué te hace venir aquí, babosa enana?}
+{5105}{¿A qué locura insignificante e infeliz te dedicarás hoy, enano?}
+{5106}{Vaya, si es la figura de un sin-agallas enano.}
+{5107}{¿Por qué siempre me estás molestando, enano piojoso?}
+{5108}{Mantente alejado de mí, maldito enano. No tengo necesidad de tus viles agravios.}
+{5109}{¡Enano impertinente! Largo de aquí.}
+{5110}{¡Basura enana, déjame en paz!}
+{5111}{¿Por qué me estás molestando otra vez, bruto enano?}
+{5112}{¿No fui lo suficientemente claro cuando dije que no me gustaban los enanos, idiota?}
+{5113}{Mira, enano, tú no me gustas, ¿COMPRENDES?}
+{5114}{¡Vete, mona enana de bocafloja!}
+{5115}{¿Tengo que recordarte que los enanos no sois bienvenidos por aquí?}
+{5116}{¡Bah! ¿El cobarde enano otra vez? ¡Déjame en paz, mono barbudo!}
+{5117}{Te desprecio a ti y a tu insípida clase, nauseabundo enano.}
+
+
+{5150}{¡Al demonio contigo elfo ignorante! Largo de aquí.}
+{5151}{No recuerdo haberte pedido que volvieras, pestilente elfo.}
+{5152}{¿Qué pasa ahora, desgraciado? No tengo tiempo para elfos.}
+{5153}{¿Por qué me molestas otra vez, elfo cobarde?}
+{5154}{<murmura> ¿Qué te hace venir aquí, babosa elfa?}
+{5155}{¿A qué locura insignificante e infeliz te dedicarás hoy, elfo?}
+{5156}{Vaya, si es la figura de un sin-agallas elfo.}
+{5157}{¿Por qué siempre me estás molestando, elfo piojoso?}
+{5158}{Mantente alejado de mí, maldito elfo. No tengo necesidad de tus viles agravios.}
+{5159}{¡Elfo impertinente! Largo de aquí.}
+{5160}{¡Basura élfica, déjame en paz!}
+{5161}{¿Por qué me estás molestando otra vez, elfo asqueroso?}
+{5162}{¿No fui lo suficientemente claro cuando dije que no me gustaban los elfos, idiota?}
+{5163}{Mira, elfo, tú no me gustas, ¿COMPRENDES?}
+{5164}{¡Vete, simio elfo!}
+{5165}{¿Tengo que recordarte que los elfos no sois bienvenidos por aquí?}
+{5166}{¡Bah! ¿El elfo cobarde otra vez? ¡Déjame en paz, monigote!}
+{5167}{Te desprecio a ti y a tu insípida clase, elfo nauseabundo.}
+{5168}{¡Vete, mono elfo arborícola!}
+{5169}{Te desprecio a ti y a tu raza presuntuosa, elfo esnob.}
+
+
+
+{5200}{¡Al demonio contigo semielfo ignorante! Largo de aquí.}
+{5201}{No recuerdo haberte pedido que volvieras, pestilente semielfo.}
+{5202}{¿Qué pasa ahora, desgraciado? No tengo tiempo para mestizos.}
+{5203}{¿Por qué me molestas otra vez, cobarde semielfo?}
+{5204}{<murmura> ¿Qué te hace venir aquí, babosa media-élfica?}
+{5205}{¿A qué locura insignificante e infeliz te dedicarás hoy semielfo?}
+{5206}{Vaya, si es la figura de un sin-agallas semielfo.}
+{5207}{¿Por qué siempre me estás molestando, híbrido piojoso?}
+{5208}{Mantente alejado de mí, maldito mestizo. No tengo necesidad de tus viles agravios.}
+{5209}{¡Semielfo impertinente! Largo de aquí.}
+{5210}{¡Basura mestiza, déjame en paz!}
+{5211}{¿Por qué me estás molestando otra vez, semielfo grosero?}
+{5212}{¿No fui lo suficientemente claro cuando dije que no me gustaban los mestizos, idiota?}
+{5213}{Mira, semielfo, tú no me gustas, ¿COMPRENDES?}
+{5214}{¡Vete, mona semielfo de bocafloja!}
+{5215}{¿Tengo que recordarte que los mestizos no sois bienvenidos por aquí?}
+{5216}{¡Bah! ¿La semielfo cobarde otra vez? ¡Déjame en paz, monigote!}
+{5217}{Te desprecio a ti y a tu insípida clase, nauseabundo semielfo.}
+{5218}{¡Vete, mono mestizo arborícola!}
+{5219}{Te desprecio a ti y a tu raza presuntuosa, semielfo esnob.}
+
+
+{5250}{¡Al demonio contigo ignorante gnomo! Largo de aquí.}
+{5251}{No recuerdo haberte pedido que volvieras, pestilente gnomo.}
+{5252}{¿Qué pasa ahora, desgraciado? No tengo tiempo para gnomos.}
+{5253}{¿Por qué me molestas otra vez, cobarde gnomo?}
+{5254}{<murmura> ¿Qué te hace venir aquí, babosa gnomo?}
+{5255}{¿A qué locura insignificante e infeliz te dedicarás hoy gnomo?}
+{5256}{Vaya, si es la figura de un sin-agallas gnomo.}
+{5257}{¿Por qué siempre me estás molestando, piojoso gnomo?}
+{5258}{Mantente alejado de mí, maldito gnomo. No tengo necesidad de tus viles agravios.}
+{5259}{¡Impertinente gnomo! Largo de aquí.}
+{5260}{¡Basura de gnomo, déjame en paz!}
+{5261}{¿Por qué me estás molestando otra vez, grosero gnomo?}
+{5262}{¿No fui lo suficientemente claro cuando dije que no me gustaban los gnomos, idiota?}
+{5263}{Mira, gnomo, tú no me gustas, ¿COMPRENDES?}
+{5264}{¡Vete de aquí, paquidérmico gnomo de nariz peluda!}
+{5265}{¿Tengo que recordarte que los gnomos no sois bienvenidos por aquí?}
+{5266}{¡Bah! ¿El cobarde gnomo otra vez? ¡Déjame en paz, salvaje!}
+{5267}{Desprecio a los de tu clase, asqueroso gnomo capitalista.}
+{5268}{¡Vete, simio gnomo arborícola!}
+{5269}{Detesto a todos los de vuestra maldita clase, gnomos ladrones y tacaños.}
+
+{5300}{¡Al demonio contigo Mediano ignorante! Largo de aquí.}
+{5301}{No recuerdo haberte pedido que volvieras, pestilente mediano.}
+{5302}{¿Qué pasa ahora, desgraciado? No tengo tiempo para medianos.}
+{5303}{¿Por qué me molestas otra vez, mediano cobarde?}
+{5304}{<murmura> ¿Qué te hace venir aquí, babosa mediana?}
+{5305}{¿A qué locura insignificante e infeliz te dedicarás hoy mediano?}
+{5306}{Vaya, si es la figura de un sin-agallas mediano.}
+{5307}{¿Por qué siempre me estás molestando, mediano piojoso?}
+{5308}{Mantente alejado de mí, maldito mediano. No tengo necesidad de tus viles agravios.}
+{5309}{¡Mediano impertinente! Largo de aquí.}
+{5310}{¡Basura mediana, déjame en paz!}
+{5311}{¿Por qué me estás molestando otra vez, mediano grosero?}
+{5312}{¿No fui lo suficientemente claro cuando dije que no me gustaban los medianos, simplón?}
+{5313}{Mira, mediano, tú no me gustas, ¿COMPRENDES?}
+{5314}{¡Vete a la mierda, mono mediano grasiento!}
+{5315}{¿Tengo que recordarte que los medianos no sois bienvenidos por aquí?}
+{5316}{¡Bah! ¿El mediano cobarde otra vez? ¡Déjame en paz, monicaco!}
+{5317}{Te desprecio a ti y a tu clase de cabezahuecas, gordinflas mediano.}
+{5318}{Mira, mediano, tú no me gustas, ¿COMPRENDES?}
+{5319}{¡Vete a tomar viento, cabrón mediano imbécil!}
+{5320}{Los de tu camada no sois bienvenidos por aquí.}
+{5321}{¡Bah! ¿El mediano cobarde otra vez? ¡Déjame en paz, marmota miserable!}
+{5322}{Tengo tolerancia cero para vosotros medianos panzones de pies mugrientos.}
+{5323}{Te desprecio a ti y a los de tu clase de ladrones, gordo y asqueroso mediano.}
+{5324}{Mantente alejado de mi, vago mediano.} 
+
+{5350}{¡Al demonio contigo semiorco ignorante! Largo de aquí.}
+{5351}{No recuerdo haberte pedido que volvieras, pestilente semiorco.}
+{5352}{¿Qué pasa ahora, desgraciado? No tengo tiempo para semiorcos.}
+{5353}{¿Por qué me molestas otra vez, cobarde semiorco?}
+{5354}{<murmura> ¿Qué te hace venir aquí, babosa semiorca?}
+{5355}{¿A qué locura insignificante e infeliz te dedicarás hoy semiorco?}
+{5356}{Vaya, si es la figura de un sin-agallas semiorco.}
+{5357}{¿Por qué siempre me estás molestando, semiorco piojoso?}
+{5358}{Mantente alejado de mí, maldito semiorco. No tengo necesidad de tus viles agravios.}
+{5359}{¡Impertinente semiorco! Largo de aquí.}
+{5360}{¡Basura de semiorco, déjame en paz!}
+{5361}{¿Por qué me estás molestando otra vez, bruto semiorco?}
+{5362}{¿No fui lo suficientemente claro cuando dije que no me gustaban los semiorcos, idiota?}
+{5363}{Mira, semiorco, tú no me gustas, ¿COMPRENDES?}
+{5364}{¡Vete, mono semiorco!}
+{5365}{¿Tengo que recordarte que los semiorcos no sois bienvenidos por aquí?}
+{5366}{¡Bah! ¿El semiorco cobarde otra vez? ¡Déjame en paz, monicaco!}
+{5367}{Te desprecio a ti y a tu raza ignorante, bestial semiorco.}
+
+{5400}{¡Al demonio contigo, medio-ogro ignorante! Largo de aquí.}
+{5401}{No recuerdo haberte pedido que volvieras, pestilente medio-ogro.}
+{5402}{¿Qué pasa ahora, desgraciado? No tengo tiempo para medio-ogros.}
+{5403}{¿Por qué me molestas otra vez, cobarde medio-ogro?}
+{5404}{<murmura> ¿Qué te hace venir aquí, babosa medio-ogro?}
+{5405}{¿A qué locura insignificante e infeliz te dedicarás hoy medio-ogro?}
+{5406}{Vaya, si es la figura de un sin-agallas medio-ogro.}
+{5407}{¿Por qué siempre me estás molestando, medio-ogro piojoso?}
+{5408}{Mantente alejado de mí, maldito medio-ogro. No tengo necesidad de tus viles agravios.}
+{5409}{¡Impertinente medio-ogro! Largo de aquí.}
+{5410}{¡Repelente basura de medio-ogro, déjame en paz!}
+{5411}{¿Por qué me estás molestando otra vez, medio-ogro grosero?}
+{5412}{¿No fui lo suficientemente claro cuando dije que no me gustaban los medio-ogros, idiota?}
+{5413}{Mira, medio-ogro, tú no me gustas, ¿COMPRENDES?}
+{5414}{¡Vete, gorila medio-ogro!}
+{5415}{¿Tengo que recordarte que los medio-ogros no sois bienvenidos por aquí?}
+{5416}{¡Bah! ¿El cobarde medio-ogro otra vez? ¡Déjame en paz, gorila!}
+{5417}{Te desprecio a ti y a tu raza ignorante, bestial medio-ogro.}
+
+//Dark Elf
+{5450}{¡Al demonio contigo elfo ignorante! Largo de aquí.}
+{5451}{No recuerdo haberte pedido que volvieras, pestilente elfo.}
+{5452}{¿Qué pasa ahora, desgraciado? No tengo tiempo para elfos.}
+{5453}{¿Por qué me molestas otra vez, elfo cobarde?}
+{5454}{<murmura> ¿Qué te hace venir aquí, babosa elfa?}
+{5455}{¿A qué locura insignificante e infeliz te dedicarás hoy, elfo?}
+{5456}{Vaya, si es la figura de un sin-agallas elfo.}
+{5457}{¿Por qué siempre me estás molestando, elfo piojoso?}
+{5458}{Mantente alejado de mí, maldito elfo. No tengo necesidad de tus viles agravios.}
+{5459}{¡Elfo impertinente! Largo de aquí.}
+{5460}{¡Basura élfica, déjame en paz!}
+{5461}{¿Por qué me estás molestando otra vez, elfo asqueroso?}
+{5462}{¿No fui lo suficientemente claro cuando dije que no me gustaban los elfos, idiota?}
+{5463}{Mira, elfo, tú no me gustas, ¿COMPRENDES?}
+{5464}{¡Vete, simio elfo!}
+{5465}{¿Tengo que recordarte que los elfos no sois bienvenidos por aquí?}
+{5466}{¡Bah! ¿El elfo cobarde otra vez? ¡Déjame en paz, monigote!}
+{5467}{Te desprecio a ti y a tu insípida clase, elfo nauseabundo.}
+{5468}{¡Vete, mono elfo arborícola!}
+{5469}{Te desprecio a ti y a tu raza presuntuosa, elfo esnob.}
+
+//Ogre
+{5500}{¡Maldita sea! Ogro ignorante. Vete.}
+{5501}{No recuerdo haberte pedido que volvieras, ogro apestado.}
+{5502}{¿Y ahora qué, miserable? No tengo tiempo para ogros.}
+{5503}{¿Por qué vuelves a molestarme, ogro cobarde?}
+{5504}{[Entre dientes.] ¿Qué trae por aquí a una alimaña como tú, ogro?}
+{5505}{¿Qué desvarío de tu miserable sesera de ogro vienes a contarme hoy?}
+{5506}{Pero si es el ogro ese, el mequetrefe sin agallas.}
+{5507}{¿Por qué me molestas siempre, ogro piojoso?}
+{5508}{Aléjate, maldito ogro. No quiero que me des la lata.}
+{5509}{¡Ogro impertinente! ¡Largo!}
+{5510}{¡Escoria de ogro, déjame en paz!}
+{5511}{¿Por qué vuelves a importunarme, ogro grosero?}
+{5512}{¿No he dejado claro cuánto detesto a los ogros, imbécil?}
+{5513}{Mira, ogro, no me caes bien. ¿LO ENTIENDES?}
+{5514}{¡Lárgate, ogro con cara de mono embobado!}
+{5515}{¿Tengo que recordarte que aquí no se admiten ogros?}
+{5516}{¡Bah! ¿Otra vez el ogro cobarde? ¡Déjame en paz, mono bobalicón!}
+{5517}{Os desprecio a ti y a tu ignorante parentela, ogro bestial.}
+
+//Orc
+{5550}{¡Maldita sea! Ogro ignorante. Vete.}
+{5551}{No recuerdo haberte pedido que volvieras, orco apestado.}
+{5552}{¿Y ahora qué, miserable? No tengo tiempo para orcos.}
+{5553}{¿Por qué vuelves a molestarme, orco cobarde?}
+{5554}{[Entre dientes.] ¿Qué trae por aquí a una alimaña como tú, orco?}
+{5555}{¿Qué desvarío de tu miserable sesera de orco vienes a contarme hoy?}
+{5556}{Pero si es el orco ese, el mequetrefe sin agallas.}
+{5557}{¿Por qué me molestas siempre, orco piojoso?}
+{5558}{Aléjate, maldito orco. No quiero que me des la lata.}
+{5559}{¡Ogro impertinente! ¡Largo!}
+{5560}{¡Escoria de orco, déjame en paz!}
+{5561}{¿Por qué vuelves a importunarme, orco grosero?}
+{5562}{¿No he dejado claro cuánto detesto a los orcos, imbécil?}
+{5563}{Mira, orco, no me caes bien. ¿LO ENTIENDES?}
+{5564}{¡Lárgate, orco con cara de mono embobado!}
+{5565}{¿Tengo que recordarte que aquí no se admiten orcos?}
+{5566}{¡Bah! ¿Otra vez el orco cobarde? ¡Déjame en paz, mono bobalicón!}
+{5567}{Os desprecio a ti y a tu ignorante parentela, orco bestial.}
+
+// Shrink spell messages start at 6000. Each PC race gets 50
+// messages starting on multiples of 50 (and the first block is reserved
+// for when the NPC race is the same as the PC race)
+
+{6000}{¿Qué le pasó a tu, uhm, altura?}
+{6001}{¿Por qué eres tan pequeño?}
+{6002}{¡Dios! ¿Tienes algún leprechaun en tu familia también, eh?}
+{6003}{¡Vaya! ¿Te llega el aire por ahí abajo?}
+{6004}{¡Oh! Casi ni te vi. ¡Se te podría confundir con un duende!}
+{6005}{¡Vaya! Vigila que no te pisen ahí abajo.}
+{6006}{¡Madre mía! Eres una cosita bien chiquitita, ¿verdad?}
+
+
+{6050}{¡Mirad al pequeño humano!}
+{6051}{¡Madre mía! Qué duende más feo.}
+{6052}{Hmm. Horrorosamente flaco para un mediano. ¡Y tus pies son muy pequeños!}
+{6053}{¡Dios! ¡Qué nariz más pequeña para un gnomo!}
+{6054}{¡Vaya! ¡Nunca había visto un enano que pareciera tan enfermo!}
+{6055}{Largo de aquí, niño. Me molestas.}
+{6056}{Hmm. ¿Qué eres? ¿Un pequeño humano?}
+{6057}{Nunca pensé que vosotros los humanos vinieseis en tan variados tamaños... ¡especialmente tan pequeños!}
+{6058}{¡Dios! ¡Vaya, si eres un pequeño humano!}
+
+{6100}{¡Mirad al pequeño enano!}
+{6101}{¡Madre mía! ¿Eres un kobold?}
+{6102}{Hmm. ¡Horrorosamente inflado para ser un leprechaun! Y no sabía que tenían esas barbas tan horribles.}
+{6103}{¡Dios! ¡Qué barba tan larga para un duende!}
+{6104}{¡Vaya! ¡Nunca antes había visto un bebé enano! ¡Hasta los bebés enanos tienen barba!}
+{6105}{Largo de aquí, niño enano. Me molestas.}
+{6106}{Hmm. Algo está mal aquí. ¿Qué eres? ¿Un pequeño enano?}
+{6107}{Nunca pensé que vosotros, los enanos, salieseis en tan variados tamaños... ¡especialmente tan pequeños!}
+{6108}{Tú eres un enano, ¿verdad? ¿Cómo es que eres tan pequeño?}
+{6109}{¡Oh! Eres... no, no puede ser. ¿Qué eres?}
+{6110}{¡Cielos! ¡Eres un poco bajo para ser un enano!}
+{6111}{¡Dios! ¡Vaya, si eres un pequeño enano!}
+
+{6150}{¡Mirad al pequeño elfo!}
+{6151}{¡Madre mía! ¿Eres un leprechaun?}
+{6152}{Hmm. ¡Esas orejas son horrorosamente puntiagudas para ser un leprechaun!}
+{6153}{¡Dios! ¡Un sprite! ¿Dónde están tus alas?}
+{6154}{¡Vaya! ¡Nunca antes había visto un bebé elfo! ¡Qué orejas más afiladas!}
+{6155}{Largo de aquí, niño elfo. Me molestas.}
+{6156}{Hmm. Algo está mal aquí. ¿Qué eres? ¿Un pequeño elfo?}
+{6157}{Nunca pensé que vosotros los elfos vinieseis en tan variados tamaños... ¡especialmente tan pequeños!}
+{6158}{Eres un elfo, ¿verdad? ¿Cómo es que eres tan pequeño?}
+{6159}{¡Oh! Eres... no, no puede ser. ¿Qué eres?}
+{6160}{¡Cielos! ¡Eres un poco bajo para ser un elfo!}
+{6161}{¡Dios! ¡Vaya, si eres un pequeño elfo!}
+
+{6200}{¡Mirad al pequeño semielfo!}
+{6201}{¡Madre mía! ¿Eres un semileprechaun?}
+{6202}{¡Dios! ¡Un sprite minúsculo! ¿Cómo es que estás aquí?}
+{6203}{Largo de aquí, niño elfo. Me molestas.}
+{6204}{Hmm. Algo está mal aquí. ¿Qué eres? ¿Un pequeño semielfo?}
+{6205}{Nunca pensé que vosotros los semielfos vinieseis en tan variados tamaños... ¡especialmente tan pequeños!}
+{6206}{Eres un semielfo, ¿verdad? ¿Cómo es que eres tan pequeño?}
+{6207}{¡Oh! Eres... no, no puede ser. ¿Qué eres?}
+{6208}{¡Cielos! ¡Eres un poco bajo para ser un semielfo!}
+{6209}{¡Dios! ¡Vaya, si eres un pequeño semielfo!}
+{6210}{¡Pareces un cruce entre elfo y mediano!}
+
+{6250}{¡Mirad al pequeño gnomo!}
+{6251}{¡Madre mía! ¿Eres un bebé gnomo?}
+{6252}{Hmm. ¡Esa nariz es demasiado grande para ser de un sprite!}
+{6253}{¡Dios! ¡Un sprite! ¿Dónde están tus alas?}
+{6254}{¡Vaya! ¡Nunca antes había visto un bebé gnomo! ¡Una nariz tan grande en una cabeza tan pequeña!}
+{6255}{Largo de aquí, niño gnomo. Me molestas.}
+{6256}{Hmm. Algo está mal aquí. ¿Qué eres? ¿Un pequeño gnomo?}
+{6257}{Nunca pensé que vosotros los gnomos salieseis en tan variados tamaños...¡especialmente tan pequeños!}
+{6258}{Eres un gnomo, ¿verdad? ¿Cómo es que eres tan pequeño?}
+{6259}{¡Oh! Eres... no, no puede ser. ¿Qué eres?}
+{6260}{¡Cielos! ¡Eres un poco bajo para ser un gnomo!}
+{6261}{¡Dios! ¡Vaya, si eres un pequeño gnomo!}
+{6262}{¡Eres el gnomo más pequeño que he visto!}
+
+{6300}{¡Mirad al pequeño mediano!}
+{6301}{¡Madre mía! ¿Eres un leprechaun gordo?}
+{6302}{¡Dios! ¡Un sprite con pies enormes! ¿Cómo es que estás aquí?}
+{6303}{¡Vaya! ¡Nunca antes había visto a un leprechaun! ¿Donde está tu olla de oro?}
+{6304}{Largo de aquí, niño mediano. Me molestas.}
+{6305}{Hmm. Algo está mal aquí. ¿Qué eres? ¿Un pequeño mediano?}
+{6306}{Nunca pensé que vosotros los medianos salieseis en tan variados tamaños... ¡especialmente tan pequeños!}
+{6307}{¡Cielos! Eres un poco bajo, ¡incluso para ser un mediano!}
+{6308}{¡Dios! ¡Vaya, si eres un pequeño mediano!}
+{6309}{¡Pareces un cruce entre una hadita y un mediano!}
+{6310}{¡Eres tan pequeño! ¿Eres un décimo?}
+
+{6350}{¡Mirad al pequeño semiorco!}
+{6351}{¡Madre mía! ¿Eres un bebé semiorco?}
+{6352}{Hmm. ¡Horrorosamente feo para ser un sprite!}
+{6353}{¡Dios! ¡Qué sprite más espantoso! ¿Eres un marginado?}
+{6354}{¡Vaya! ¡Nunca antes había visto a un bebé semiorco! ¡Una cara que sólo una madre puede amar!}
+{6355}{Largo de aquí, niño con pinta de orco. Me molestas.}
+{6356}{Hmm. Algo está mal aquí. ¿Qué eres? ¿Un pequeño semiorco?}
+{6357}{Nunca pensé que vosotros los semiorcos salieseis en tan variados tamaños... ¡especialmente tan pequeños!}
+{6358}{Eres un semiorco, ¿verdad? ¿Cómo es que eres tan pequeño?}
+{6359}{¡Oh! Eres... no, no puede ser. ¿Qué eres?}
+{6360}{¡Cielos! ¡Eres un poco bajo para ser un semiorco!}
+{6361}{¡Dios! ¡Vaya, si eres un pequeño semiorco!}
+{6362}{¡Eres el semiorco más pequeño que he visto nunca!}
+{6363}{¡Pareces un cruce de orco y mediano!}
+
+{6400}{¡Mira! ¡Un troglodita!}
+{6401}{¡Madre mía! ¡Eres el humano más feo que jamás he visto!}
+{6402}{¡Eres la cosa más rara que jamás he visto! Demasiado pequeño para ser medio-ogro, pero igualmente asqueroso.}
+{6403}{¡Dios! ¡Un medio-ogro de diez centímetros! Parece que necesitas que tu hermano mayor te proteja.}
+{6404}{¡Vaya! ¡Nunca había visto un medio-ogro tan pequeño! ¿O eres un semiorco?}
+{6405}{Largo de aquí, niño medio-ogro. Me molestas.}
+{6406}{Hmm. Algo está mal aquí. ¿Qué eres? ¿Un pequeño medio-ogro?}
+{6407}{Nunca pensé que vosotros los medio-ogros salieseis en tan variados tamaños... ¡especialmente tan pequeños!}
+{6408}{Eres un medio-ogro, ¿verdad? ¿Cómo es que eres tan pequeño?}
+{6409}{¡Oh! Eres... no, no puede ser. ¿Qué eres?}
+{6410}{¡Cielos! Eres un poco bajo, ¡especialmente para un medio-ogro!}
+{6411}{¡Dios! ¡Vaya, si eres un pequeño medio-ogro!}
+{6412}{¡Te ves como un cruce entre enano, orco y ogro!}
+{6413}{¿Eres un semiorco o un medio-ogro?}
+
+//Dark Elf
+{6450}{¡Mirad al pequeño elfo!}
+{6451}{¡Madre mía! ¿Eres un leprechaun?}
+{6452}{Hmm. ¡Esas orejas son horrorosamente puntiagudas para ser un leprechaun!}
+{6453}{¡Dios! ¡Un sprite! ¿Dónde están tus alas?}
+{6454}{¡Vaya! ¡Nunca antes había visto un bebé elfo! ¡Qué orejas más afiladas!}
+{6455}{Largo de aquí, niño elfo. Me molestas.}
+{6456}{Hmm. Algo está mal aquí. ¿Qué eres? ¿Un pequeño elfo?}
+{6457}{Nunca pensé que vosotros los elfos vinieseis en tan variados tamaños... ¡especialmente tan pequeños!}
+{6458}{Eres un elfo, ¿verdad? ¿Cómo es que eres tan pequeño?}
+{6459}{¡Oh! Eres... no, no puede ser. ¿Qué eres?}
+{6460}{¡Cielos! ¡Eres un poco bajo para ser un elfo!}
+{6461}{¡Dios! ¡Vaya, si eres un pequeño elfo!}
+
+//Ogre
+{6500}{¡Mira! ¡Un troglodita!}
+{6501}{¡Madre mía! ¡Eres el humano más feo que jamás he visto!}
+{6502}{¡Eres lo más raro que he visto! Demasiado pequeño para ser un ogro, aunque igual de feo.}
+{6503}{¡Vaya! ¡Un ogro en miniatura! Parece que necesitas un hermano mayor que te proteja.}
+{6504}{¡Cielos! ¡Nunca había visto un ogro tan pequeño! ¿O eres un semiorco?}
+{6505}{Vete, cría de ogro. Me molestas.}
+{6506}{Mmm. Aquí hay algo raro. ¿Qué eres? ¿Un ogro enano?}
+{6507}{No sabía que había ogros de tantos tamaños... ¡y menos tan pequeños!}
+{6508}{Eres un ogro, ¿no? ¿Cómo es que eres tan pequeño?}
+{6509}{¡Oh! Eres... no, no puede ser. ¿Qué eres?}
+{6510}{¡Bah! Eres un poco bajo, ¡sobre todo para ser un ogro!}
+{6511}{¡Por mi vida! ¡Un ogro diminuto!}
+{6512}{¡Te ves como un cruce entre enano, orco y ogro!}
+{6513}{¿Eres un semiorco o un medio-ogro?}
+
+//Orc
+{6550}{¡Mirad qué orco tan pequeño!}
+{6551}{¡Santo cielo! ¿Eres una cría de orco?}
+{6552}{Hmm. ¡Horrorosamente feo para ser un sprite!}
+{6553}{¡Dios! ¡Qué sprite más espantoso! ¿Eres un marginado?}
+{6554}{¡Caramba! ¡Nunca había visto una cría de orco! ¡Con esa cara, solo una madre podría quererte!}
+{6555}{Largo de aquí, niño con pinta de orco. Me molestas.}
+{6556}{Mmm. Aquí hay algo raro. ¿Qué eres? ¿Un orco enano?}
+{6557}{No sabía que había orcos de tantos tamaños... ¡y menos tan pequeños!}
+{6558}{Eres un orco, ¿no? ¿Cómo es que eres tan pequeño?}
+{6559}{¡Oh! Eres... no, no puede ser. ¿Qué eres?}
+{6560}{¡Bah! Eres un poco bajo, ¡sobre todo para ser un orco!}
+{6561}{¡Por mi vida! ¡Un orco diminuto!}
+{6562}{¡Eres el orco más pequeño que he visto!}
+{6563}{¡Pareces un cruce de orco y mediano!}

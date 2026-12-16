@@ -1,0 +1,32 @@
+{1}{¿Estás preparado para enfrentarte a Arronax?}{¿Estás preparada para enfrentarte a Arronax?}{}{1}{}{ }
+{2}{Sí.}{}{5}{gf2463 1, gf2465 1}{40}{ }
+{3}{Sí. ¡Yo estar a punto!}{}{-4}{gf2463 1, gf2465 1}{40}{ }
+{4}{Sí.}{}{5}{gf2463 1, gf2465 0}{20}{ }
+{5}{Sí. ¡Yo estar a punto!}{}{-4}{gf2463 1, gf2465 0}{20}{ }
+{6}{Sí.}{}{5}{gf2463 0}{40}{ }
+{7}{Sí. ¡Yo estar a punto!}{}{-4}{gf2463 0}{40}{ }
+{8}{Todavía no lo suficiente.}{}{5}{}{30}{ }
+{9}{¡Todavía no a punto para ir!}{}{-4}{}{30}{ }
+{10}{Esperad, ¿qué está sucediendo aquí? [Señalas el cadáver de K'an Hua.]}{}{5}{lf1 0, gf2035 1}{50}{lf1 1 }
+{11}{¿Q-qué suceder aquí? [Señalas el cadáver de K'an Hua.]}{}{-4}{lf1 0, gf2035 1}{50}{lf1 1 }
+{19}{}{}{}{}{}{ }
+{20}{Parece que falta la princesa Alondra.  La necesitarás en el próximo combate.  Encuéntrala, y vuelve conmigo...}{Parece que falta la princesa Alondra.  La necesitarás en el próximo combate.  Encuéntrala, y vuelve conmigo...}{}{2}{}{ }
+{21}{E:}{}{1}{}{0}{ }
+{30}{¿Por qué te retrasas? ¡El tiempo es esencial!}{¿Por qué te retrasas? ¡El tiempo es esencial!}{}{3}{}{ }
+{31}{Tenéis razón. Estoy a punto para el destierro, entonces.}{}{5}{}{40}{ }
+{32}{Vale. ¡Yo ir ahora!}{}{-4}{}{40}{ }
+{33}{Tengo mis razones. Volveré.}{}{5}{}{0}{ }
+{34}{¡Yo no querer ir ahora! ¡Yo volver!}{}{-4}{}{0}{ }
+{40}{Entonces es la hora. Que tus dioses te acompañen al otro lado y te ayuden a detener a Arronax.}{Entonces es la hora. Que tus dioses te acompañen al otro lado y te ayuden a detener a Arronax.}{}{4}{}{qu1111 2, qu1051 4, ss20 }
+{41}{¿Ein?}{}{-4}{}{-2}{ }
+{42}{Será lo mejor, o todos tendremos problemas.}{}{5}{}{-2}{ }
+{50}{Oh, eso. Bastante extraño, en realidad... Llegó gritando "no puedes seguir con vida" y me atacó. Tuve que matarle, maldito botarate. Creo que estaba aquí para impedir que fueras desterrado, aunque no tengo ni idea de cómo sabía lo que iba a suceder aquí. Pero tenemos cosas más importantes que atender... ¿Estás preparado?}{Oh, eso. Bastante extraño, en realidad... Llegó gritando "no puedes seguir con vida" y me atacó. Tuve que matarle, maldito botarate. Creo que estaba aquí para impedir que fueras desterrada, aunque no tengo ni idea de cómo sabía lo que iba a suceder aquí. Pero tenemos cosas más importantes que atender... ¿Estás preparada?}{}{5}{}{ }
+{51}{Sí.}{}{5}{gf2463 1, gf2465 1}{40}{ }
+{52}{Sí. ¡Yo estar a punto!}{}{-4}{gf2463 1, gf2465 1}{40}{ }
+{53}{Sí.}{}{5}{gf2463 1, gf2465 0}{20}{ }
+{54}{Sí. ¡Yo estar a punto!}{}{-4}{gf2463 1, gf2465 0}{20}{ }
+{55}{Sí.}{}{5}{gf2463 0}{40}{ }
+{56}{Sí. ¡Yo estar a punto!}{}{-4}{gf2463 0}{40}{ }
+{59}{Todavía no lo suficiente.}{}{5}{}{30}{ }
+{60}{¡Todavía no a punto para ir!}{}{-4}{}{30}{ }
+

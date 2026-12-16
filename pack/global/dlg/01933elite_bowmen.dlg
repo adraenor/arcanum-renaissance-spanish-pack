@@ -1,0 +1,61 @@
+{1}{G:}{}{}{}{}{}
+{2}{Hola señor.  ¿Puedo haceros algunas preguntas?}{}{5}{re 41, lf1 0}{11}{}
+{3}{Hola.  ¿Puedo haceros algunas preguntas?}{}{5}{re 41, lf1 1}{22}{}
+{4}{Estooo...  ¿Puedo haceros algunas preguntas, "señor"?}{}{5}{re -40, lf1 0}{11}{}
+{5}{Eh... ¿Puedo preguntar algo más?}{}{5}{re -40, lf1 1}{22}{}
+{6}{¡Hula!  ¿Yo preguntar algo?}{}{-4}{re 41, lf1 0}{11}{}
+{7}{Eh...  ¿Yo preguntar algo más?}{}{-4}{re 41, lf1 1}{22}{}
+{8}{¡Ehh! Ah...  ¿Yo preguntar algo?}{}{-4}{re -40, lf1 0}{11}{}
+{9}{Eh...  ¿Yo preguntar algo más?  ¿Po favo?}{}{-4}{re -40, lf1 1}{22}{}
+{10}{E:}{}{1}{}{0}{}
+{11}{Por supuesto.  ¿Qué necesitáis?}{Por supuesto.  ¿Qué necesitáis?}{}{}{}{lf1 1}
+{12}{T:0, 6}{}{1}{}{17}{}
+{13}{¿Quién puede entrenarme como Hábil en el Arco?}{}{5}{tr0 1, tr0 -1, sk0 9, lf3 0}{28}{}
+{14}{Yo querer ser Jálbil con Arco.}{}{-4}{tr0 1, tr0 -1, sk0 9, lf3 0}{28}{}
+{15}{R:$0, 1110-1117}{}{1}{}{17}{}
+{16}{E:}{}{1}{}{0}{}
+{17}{¿Algo más?}{¿Algo más?}{}{}{}{}
+{18}{T:0, 6}{}{1}{}{17}{}
+{19}{¿Quién puede entrenarme como Hábil en Sigilo?}{}{5}{tr6 1, tr6 -1, sk6 9}{28}{}
+{20}{Yo querer ser Jálbil en Singilo.}{}{-4}{tr6 1, tr6 -1, sk6 9}{28}{}
+{21}{E:}{}{1}{}{0}{}
+{22}{Desde luego, @pcname@.}{Desde luego, @pcname@.}{}{}{}{}
+{23}{T:0, 6}{}{1}{}{17}{}
+{24}{¿Quién puede entrenarme como Hábil en el Arco?}{}{5}{tr0 1, tr0 -1, sk0 9, lf3 0}{28}{}
+{25}{Yo querer ser Jálbil con Arco.}{}{-4}{tr0 1, tr0 -1, sk0 9, lf3 0}{28}{}
+{26}{R:$0, 1110-1117}{}{1}{}{17}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Deberíais hablar con nuestro Capitán...  Probablemente pueda echaros una mano.}{Deberíais hablar con nuestro Capitán...  Probablemente pueda echaros una mano.}{}{}{}{lf3 1}
+{29}{K:}{}{1}{}{17}{}
+{30}{E:}{}{1}{}{0}{}
+{31}{Saludos señor.}{Saludos señora.}{}{}{}{}
+{32}{Hola señor.  ¿Puedo haceros algunas preguntas?}{}{5}{re 41, lf1 0}{41}{}
+{33}{Saludos señor.  ¿Puedo haceros algunas preguntas?}{}{5}{re 41, lf1 1}{52}{}
+{34}{Estooo...  ¿Puedo haceros algunas preguntas, "señor"?}{}{5}{re -40, lf1 0}{41}{}
+{35}{Eh... ¿Puedo preguntar algo más?}{}{5}{re -40, lf1 1}{52}{}
+{36}{¡Hula!  ¿Yo preguntar algo?}{}{-4}{re 41, lf1 0}{41}{}
+{37}{¡Hula!  ¿Yo preguntar algo más?}{}{-4}{re 41, lf1 1}{52}{}
+{38}{¡Ehh! Ah...  ¿Yo preguntar algo?}{}{-4}{re -40, lf1 0}{41}{}
+{39}{Eh...  ¿Yo preguntar algo más?  ¿Po favo?}{}{-4}{re -40, lf1 1}{52}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{¿Con qué os puedo ayudar?}{¿Con qué os puedo ayudar?}{}{}{}{lf1 1}
+{42}{T:0, 6}{}{1}{}{47}{}
+{43}{¿Quién puede entrenarme como Hábil en el Arco?}{}{5}{tr0 1, tr0 -1, sk0 9, lf2 0}{58}{}
+{44}{Yo querer ser Jálbil con Arco.}{}{-4}{tr0 1, tr0 -1, sk0 9, lf2 0}{58}{}
+{45}{R:$0, 1155-1165}{}{1}{}{47}{}
+{46}{E:}{}{1}{}{0}{}
+{47}{¿Algo más?}{¿Algo más?}{}{}{}{}
+{48}{T:0, 6}{}{1}{}{47}{}
+{49}{¿Quién puede entrenarme como Hábil en Sigilo?}{}{5}{tr6 1, tr6 -1, sk6 9}{58}{}
+{50}{Yo querer ser Jálbil con Singilo.}{}{-4}{tr6 1, tr6 -1, sk6 9}{58}{}
+{51}{E:}{}{1}{}{0}{}
+{52}{¿Con qué os puedo ayudar, @pcname@?}{¿Con qué os puedo ayudar, @pcname@?}{}{}{}{}
+{53}{T:0, 6}{}{1}{}{47}{}
+{54}{¿Quién puede entrenarme como Hábil en el Arco?}{}{5}{tr0 1, tr0 -1, sk0 9, lf2 0}{58}{}
+{55}{Yo querer ser Jálbil con Arco.}{}{-4}{tr0 1, tr0 -1, sk0 9, lf2 0}{58}{}
+{56}{R:$0, 1155-1165}{}{1}{}{47}{}
+{57}{E:}{}{1}{}{0}{}
+{58}{Deberíais hablar con nuestro Capitán...  Probablemente pueda echaros una mano.}{Deberíais hablar con nuestro Capitán...  Probablemente pueda echaros una mano.}{}{}{}{lf2 1}
+{59}{K:}{}{1}{}{47}{}
+{60}{E:}{}{1}{}{0}{}
+

@@ -1,0 +1,33 @@
+{1}{G:}{}{}{}{}{}
+{2}{Hola señor. ¿Puedo haceros unas preguntas?}{}{5}{re 41, lf1 0}{13}{}
+{3}{Hola. ¿Puedo haceros unas preguntas?}{}{5}{re 41, lf1 1}{24}{}
+{4}{Err...  ¿Puedo haceros unas preguntas, "señor"?}{}{5}{re -40, lf1 0}{13}{}
+{5}{Uh... ¿Puedo haceros unas preguntas?}{}{5}{re -40, lf1 1}{24}{}
+{6}{¡Hula! ¿Yo poder preguntar algo?}{}{-4}{re 41, lf1 0}{13}{}
+{7}{Uh... ¿Yo poder preguntar algo más?}{}{-4}{re 41, lf1 1}{24}{}
+{8}{¡Ehh! Eso no estar bien...  Uh... ¿Yo poder preguntar algo?}{}{-4}{re -40, lf1 0}{13}{}
+{9}{Uh...  ¿Yo poder preguntar algo más?}{}{-4}{re -40, lf1 1}{24}{}
+{10}{E:}{}{1}{}{0}{}
+{11}{}{}{}{}{}{}
+{12}{}{}{}{}{}{}
+{13}{Claro, ¿qué necesitáis?}{Claro, ¿qué necesitáis?}{}{}{}{lf1 1}
+{14}{T:0, 6}{}{1}{}{19}{}
+{15}{¿Quién puede entrenarme para ser Hábil con el Arco?}{}{5}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{16}{Uh...  ¿Yo poder preguntar algo más?}{}{-4}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{17}{R:$0, 1020-1033}{}{1}{}{19}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{¿Hay algo más?}{¿Hay algo más?}{}{}{}{}
+{20}{T:0, 6}{}{1}{}{19}{}
+{21}{¿Quién puede entrenarme para ser Hábil con el Arco?}{}{5}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{22}{Uh...  ¿Yo poder preguntar algo más?}{}{-4}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{23}{E:}{}{1}{}{0}{}
+{24}{Cierto, @pcname@.}{Cierto, @pcname@.}{}{}{}{}
+{25}{T:0, 6}{}{1}{}{19}{}
+{26}{¿Quién puede entrenarme para ser Hábil con el Arco?}{}{5}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{27}{Uh...  ¿Yo poder preguntar algo más?}{}{-4}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{28}{R:$0, 1020-1033}{}{1}{}{19}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{¡Nadie de por aquí, eso seguro! ¡Tendréis que viajar a Dernholm o Caladon para un entrenamiento como ése! Buena suerte señor.}{¡Nadie de por aquí, eso seguro! ¡Tendréis que viajar a Dernholm o Caladon para un entrenamiento como ése! Buena suerte señora.}{}{}{}{lf3 1}
+{31}{K:}{}{1}{}{19}{}
+{32}{E:}{}{1}{}{0}{}
+

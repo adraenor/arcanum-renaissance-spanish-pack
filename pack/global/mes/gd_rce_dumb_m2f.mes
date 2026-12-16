@@ -1,0 +1,36 @@
+// These are race-based NPC messages, said by dumb male NPC's to female PC's
+// based on the PC's race
+
+// Insult messages start at 1000.
+
+{1000}{¡Tú chica tonta y fea!}
+
+
+
+// Initial bad greeting messages start at 2000. 
+
+{2000}{¡¿Qué querer tú?!}
+
+
+
+// Initial worst greeting messages start at 3000.
+
+{3000}{Yo no querer hablar con tú.}
+
+
+// Second bad greeting messages start at 4000. 
+
+{4000}{¿Por qué volver aquí? ¡Tú no gustar yo!}
+
+
+
+// Second worst greeting messages start at 5000. 
+
+{5000}{¡Yo seguir sin querer hablar con tú!}
+
+
+
+// Shrink spell messages start at 6000. 
+
+{6000}{¿Por qué tú tan chiquita?}
+

@@ -1,0 +1,78 @@
+// This is the Curse Message File
+// Each Cursebl starts on a multiple of 10
+// The first line is the log entry. This line is mandatory.
+// The second line is the effect number that should be applied when the Curse activates. This line is mandatory.
+// The third line is the message that appears when the Curse activates. This line is optional.
+
+{500}{Por matar a Madame Toussaude, has recibido una antigua Maldición de Sangre gitana.}
+{501}{114}
+{502}{¡Maldición de Sangre gitana!}
+
+{510}{¡Por matar a Molly Williamson, has recibido la maldición de Pete el Pérfido! Te sientes más débil, como si tuvieras una enfermedad grave.}
+{511}{176}
+{512}{¡Maldición de Pestilencia de Pete el Pérfido!}
+
+{520}{¡UTILIZA ESTA MALDICIÓN!}
+{521}{XXX}
+{522}{¡UTILIZA ESTA MALDICIÓN!}
+
+{530}{¡UTILIZA ESTA MALDICIÓN!}
+{531}{XXX}
+{532}{¡UTILIZA ESTA MALDICIÓN!}
+
+{540}{¡UTILIZA ESTA MALDICIÓN!}
+{541}{XXX}
+{542}{¡UTILIZA ESTA MALDICIÓN!}
+
+{550}{Al haber hecho una ofrenda al dios Bolo sin la protección de Moorindal, recibes la maldición de Ter'el, dios de la Sabiduría.}
+{551}{203}
+{552}{¡La Maldición de Ter'el!}
+
+{560}{Al haber hecho una ofrenda al dios Torg sin la protección de Moorindal, recibes la Maldición de Makaal, dios de la Caza.}
+{561}{204}
+{562}{¡La Maldición de Makaal!}
+
+{570}{Al haber hecho una ofrenda al dios Shakar sin la protección de Moorindal, recibes la Maldición de Alberich, dios de Piedra.}
+{571}{205}
+{572}{¡La Maldición de Alberich!}
+
+{580}{Al haber hecho una ofrenda al dios Kerlin sin la protección de Moorindal, recibes la Maldición de Geshtianna, diosa del Amor.}
+{581}{206}
+{582}{¡La Maldición de Geshtianna!}
+
+{590}{¡Has recibido la Maldición de Halcyon!}
+{591}{206}
+{592}{¡La Maldición de Halcyon!}
+
+{600}{Al haber hecho una ofrenda al dios Makaal sin la protección de Halcyon, recibes la Maldición de Torg, dios del Corazón de Ogro.}
+{601}{207}
+{602}{¡La Maldición de Torg!}
+
+{610}{Al haber hecho una ofrenda al dios Ter'el sin la protección de Halcyon, recibes la Maldición de Bolo, dios de los Ladrones.}
+{611}{208}
+{612}{¡La Maldición de Bolo!}
+
+{620}{Al haber hecho una ofrenda a la diosa Geshtianna sin la protección de Halcyon, recibes la Maldición de Kerlin, dios Dorado.}
+{621}{209}
+{622}{¡La Maldición de Kerlin!}
+
+{630}{Al haber hecho una ofrenda al dios Alberich sin la protección de Halcyon, recibes la Maldición de Shakar, dios de la Guerra.}
+{631}{210}
+{632}{¡La Maldición de Shakar!}
+
+{640}{¡Has recibido la Maldición de Moorindal!}
+{641}{210}
+{642}{¡La Maldición de Moorindal!}
+
+{650}{¡Has recibido la Maldición de Kai'tan!}
+{651}{210}
+{652}{¡La Maldición de Kai'tan!}
+
+{660}{¡Has recibido la Maldición de Velorien!}
+{661}{210}
+{662}{¡La Maldición de Velorien!}
+
+// Messages used by the curse module
+
+{1000}{¡Has recibido una maldición!}
+

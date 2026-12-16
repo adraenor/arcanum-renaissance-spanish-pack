@@ -1,0 +1,253 @@
+{1}{¿Qué quieres?}{¿Qué quieres?}{}{}{}{}
+{2}{¿Quién sois, señor?}{}{5}{lf1 0}{21}{}
+{4}{Hola, Tollo. ¿Tienes un momento?}{}{5}{lf1 1}{48}{}
+{6}{Eh... ¿Quién ser tú?}{}{-4}{lf1 0}{21}{}
+{7}{¡Hola Tollo! ¿Yo preguntar cosas?}{}{-4}{lf1 1}{48}{}
+{8}{E:}{}{1}{}{0}{}
+{21}{¿Yo? ¿Que quién soy? ¡Yo podría preguntarte lo mismo muchacho! Así que dando un paseo por los Pozos de Dernholm, ¿verdad? ¡Maldita sea! ¿A quién le importa quién soy, o quién eres tú? O al menos aquí no importa...}{¿Yo? ¿Que quién soy? ¡Yo podría preguntarte lo mismo muchacha! Así que dando un paseo por los Pozos de Dernholm, ¿verdad? ¡Maldita sea! ¿A quién le importa quién soy, o quién eres tú? O al menos aquí no importa...}{}{}{}{}
+{22}{Quizá sí. Busco a alguien en particular...}{}{5}{}{58}{}
+{23}{Parece que llevarais aquí mucho tiempo, señor...}{}{5}{}{30}{}
+{24}{No me gusta demasiado tu actitud, mediano...}{}{5}{}{36}{}
+{26}{Eh... ¡Yo necesitar encontrar alguien!}{}{-4}{}{58}{}
+{27}{Tus palabras ponerme loco, pequeñajo. Tú no gustarme...}{}{-4}{}{36}{re -5}
+{28}{E:}{}{1}{}{0}{}
+{30}{¿Yo? Llevo aquí mucho tiempo. 10 segundos ya es mucho, ¿sabes lo que quiero decir, muchacho? Pero tengo que admitirlo... este lugar es un paraíso comparado con otros sitios que he visto. [Una mirada perdida aparece en sus ojos.] Sí, unas malditas vacaciones de verano...}{¿Yo? Llevo aquí mucho tiempo. 10 segundos ya es mucho, ¿sabes lo que quiero decir, muchacha? Pero tengo que admitirlo... este lugar es un paraíso comparado con otros sitios que he visto. [Una mirada perdida aparece en sus ojos.] Sí, unas malditas vacaciones de verano...}{}{}{}{}
+{31}{Interesante. Estoy BUSCANDO a un mediano que ha visto algo...}{}{5}{}{71}{}
+{33}{Eh... ¡Yo necesitar encontrar alguien! ¡Un mediano!}{}{-4}{}{71}{}
+{34}{E:}{}{1}{}{0}{}
+{36}{¿Ah no? Bueno, ¿y qué piensas HACER, muchacho? No me mantengo vivo en este pozo por no saber salir de una pelea. ¿Quieres empezar una conmigo?}{¿Ah no? Bueno, ¿y qué piensas HACER, muchacha? No me mantengo vivo en este pozo por no saber salir de una pelea. ¿Quieres empezar una conmigo?}{}{}{}{}
+{37}{Claro que no. Perdonadme por ofenderos...}{}{5}{}{44}{re +5}
+{38}{No. Quiero TERMINAR una, renacuajo...}{}{5}{}{}{co, fl 103}
+{40}{Eh... ¡No! No querer enfadarte...}{}{-4}{}{44}{re +5}
+{41}{Yo cansado de ti. Tú pequeño y yo machacarte ahora...}{}{-4}{}{}{co, fl 103}
+{42}{E:}{}{1}{}{0}{}
+{44}{Eso está mejor, muchacho. Sigue siendo así de inteligente y vivirás aquí abajo unos cuantos minutos más. ¿Qué haces aquí, en todo caso?}{Eso está mejor, muchacha. Sigue siendo así de inteligente y vivirás aquí abajo unos cuantos minutos más. ¿Qué haces aquí, en todo caso?}{}{}{}{}
+{45}{Busco a alguien en particular...}{}{5}{}{58}{}
+{46}{Eh... ¡Yo necesitar encontrar alguien!}{}{-4}{}{58}{}
+{48}{Ya... hazlo rápido...}{Ya... hazlo rápido...}{}{}{}{}
+{49}{Me envía K'an Hua... Estoy aquí para ayudarte a escapar...}{}{5}{lf1 1}{79}{}
+{50}{K'an Hua tiene una propuesta para vos... tiene que ver con Vendigroth...}{}{5}{lf3 1}{121}{}
+{51}{¿Qué os pasó mientras estuvisteis en Vendigroth?}{}{5}{lf4 1}{130}{}
+{53}{Eh... ¡Kan Ha mandarme para ayudar escapar!}{}{-4}{lf1 1}{79}{}
+{54}{Kan Ha querer yo hacer trato contigo... ayudar en Ve-ndi-gr-o-th...}{}{-4}{lf3 1}{121}{}
+{55}{¿Por qué tú no gustar Ve-ndi-gr-o-th...?}{}{-4}{lf4 1}{130}{}
+{56}{E:}{}{1}{}{0}{}
+{58}{Bien, yo, igual que tú  ¡No tengo el maldito tiempo para hacerlo, amigo! En este lugar... ¡Todo lo que tienes es tiempo! Pero yo ya pasé la mayor parte del mío matando cosas... no sé si criaturas asquerosas o reclusos fisgones. [Te lanza una dura mirada.] Para mí no hay diferencias, mientras me dejen solo...}{Bien, yo, igual que tú  ¡No tengo el maldito tiempo para hacerlo, amiga! En este lugar... ¡Todo lo que tienes es tiempo! Pero yo ya pasé la mayor parte del mío matando cosas... no sé si criaturas asquerosas o reclusos fisgones. [Te lanza una dura mirada.] Para mí no hay diferencias, mientras me dejen solo...}{}{}{}{}
+{59}{Mmm. El individuo al que busco es un mediano...}{}{5}{}{71}{}
+{60}{Parece que lleváis aquí mucho tiempo, señor...}{}{5}{}{30}{}
+{61}{Desde luego espero que no me estés amenazando, criminal...}{}{5}{}{66}{re -5}
+{63}{Eh... ¿Yo buscar a alguien llamado  To-l-l-o Ba-jola-lo-ma...?}{}{-4}{}{75}{}
+{64}{E:}{}{1}{}{0}{}
+{66}{¿Y qué pasa si lo soy, MUCHACHO? [El mediano sonríe maliciosamente, con un halo de locura en sus ojos.] ¿Crees tener lo que hace falta para derrotar a este mediano? Demonios, he matado a indeseables más duros que tú esta mañana justo antes de desayunar. ¿Y bien? ¿Qué va a ser, MUCHACHO?}{¿Y qué pasa si lo soy, muchacha? [El mediano sonríe maliciosamente, con un halo de locura en sus ojos.] ¿Crees tener lo que hace falta para derrotar a este mediano? Demonios, he matado a indeseables más duros que tú esta mañana justo antes de desayunar. ¿Y bien? ¿Qué va a ser, muchacha?}{}{}{}{}
+{67}{Acabas de decir tus últimas palabras, mediano inmundo...}{}{5}{}{}{co, fl 103}
+{68}{Por favor, perdóname. Estoy buscando a un mediano...}{}{5}{}{71}{re +5}
+{69}{E:}{}{5}{}{0}{}
+{71}{[Te mira con recelo.]  ¿Un mediano, dices? ¿Qué hace aquí un hombre como tú buscando a un mediano? [Da un paso atrás, palpando un maléfico puñal en su cinturón.] ¿Quizá intentando saldar una antigua deuda...?}{[Te mira con recelo.] ¿Un mediano, dices? ¿Qué hace aquí una chica como tú buscando a un mediano? [Da un paso atrás, palpando un maléfico puñal en su cinturón.] ¿Quizá intentando saldar una antigua deuda...?}{}{}{}{}
+{72}{No. Nada de eso. Busco a Tollo Bajolaloma...}{}{5}{}{75}{}
+{73}{Eh... Yo buscar a alguien llamado To-l-l-o Ba-jola-lo-ma...}{}{-4}{}{75}{}
+{75}{[Te contempla, sacando el puñal de su funda.] Yo soy Tollo Bajolaloma, muchacho. ¿Quién eres tú para querer encontrarme?}{[Te contempla, sacando el puñal de su funda.] Yo soy Tollo Bajolaloma, muchacha. ¿Quién eres tú para querer encontrarme?}{}{}{}{lf1 1}
+{76}{He sido enviado por K'an Hua para liberarte de esta prisión...}{}{5}{}{79}{re +5}
+{77}{Eh... ¡Kan Ha enviarme a sacarte!}{}{-4}{}{79}{}
+{79}{¡K'an Hua! Ese homicida, ¡traidor hijo de...!  Espera, ¿dices que te ha enviado para liberarme?}{¡K'an Hua! Ese homicida, ¡traidor hijo de...!  Espera, ¿dices que te ha enviado para liberarme?}{}{}{}{}
+{80}{Sí.}{}{5}{}{84}{re +5}
+{81}{Quizá. Pero te recomiendo que muestres un poco más de respeto...}{}{5}{}{88}{re -5}
+{82}{¡Sí!}{}{-4}{}{84}{}
+{84}{Bueno, ¡ésa es otra historia! De alguna manera siempre me gustó esa sabandija retorcida. Tan malvado como amarillo es el sol, pero, ¡espera un momento! El viejo K'an Hua no te ha enviado a buscarme por la bondad de su corazón. Lo sé muy bien. ¿Qué me va a costar?}{Bueno, ¡ésa es otra historia! De alguna manera siempre me gustó esa sabandija retorcida. Tan malvado como amarillo es el sol, pero, ¡espera un momento! El viejo K'an Hua no te ha enviado a buscarme por la bondad de su corazón. Lo sé muy bien. ¿Qué me va a costar?}{}{}{}{}
+{85}{Eres el único hombre que ha visto Vendigroth y ha vivido para contarlo...}{}{5}{}{121}{}
+{86}{¿Él decir tú poder ayudar en Ve-ndi-gr-o-th...?}{}{-4}{}{121}{}
+{88}{[Tollo escupe en el suelo delante de ti.] ¿Sí? ¿Eso crees tú, muchacho? ¿Y exactamente cómo crees que puedes decirme a mí, a Tollo Bajolaloma, el ladrón más homicida que jamás ha existido, lo que puedo y no puedo decir?}{[Tollo escupe en el suelo delante de ti.] ¿Sí? ¿Eso crees tú, muchacha? ¿Y exactamente cómo crees que puedes decirme a mí, a Tollo Bajolaloma, el ladrón más homicida que jamás ha existido, lo que puedo y no puedo decir?}{}{}{}{}
+{89}{Porque yo soy mejor de lo que tú serás jamás, Bajolaloma...}{}{5}{}{-14}{}
+{90}{Porque cuando me topo con ellos soy cada vez más letal, Bajolaloma. Simple y llanamente...}{}{5}{}{-24}{}
+{93}{Ah... discúlpame. Tienes derecho a tener tus propias opiniones...}{}{5}{}{105}{}
+{94}{E:}{}{5}{}{0}{}
+{97}{[El mediano sonríe falsamente, acercándose.] No creo que tengas lo que hace falta para respaldar lo que dices, muchacho. Una última oportunidad... Nadie le dice a Tollo Bajolaloma lo que tiene que hacer, y eso es todo. ¿Me estás escuchando, MUCHACHO?}{[El mediano sonríe falsamente, acercándose.] No creo que tengas lo que hace falta para respaldar lo que dices, muchacha. Una última oportunidad... Nadie le dice a Tollo Bajolaloma lo que tiene que hacer, y eso es todo. ¿Me estás escuchando, MUCHACHA?}{}{}{}{}
+{99}{Sí, claramente. En cuanto a las condiciones de tu liberación...}{}{5}{}{118}{re +5}
+{100}{No necesito a un fanfarrón como tú. Prepárate para morir...}{}{5}{}{}{co, fl 103}
+{101}{E:}{}{5}{}{0}{}
+{103}{Nadie le habla así a Tollo Bajolaloma, ¡bastardo! ¡Muere!}{Nadie le habla así a Tollo Bajolaloma, ¡perra! ¡Muere!}{}{}{}{}
+{105}{Sí, y no lo olvides, muchacho. Te atizaría antes de que pudieras abrir tu estúpida boca. ¿Queda claro, MUCHACHO?}{Sí, y no lo olvides, muchacha. Te pegaría antes que pudieras abrir tu estúpida boca. ¿Queda claro, MUCHACHA?}{}{}{}{}
+{106}{Sí. Y ahora en cuanto a las condiciones de tú liberación...}{}{5}{}{118}{re +5}
+{108}{[Cede, parece creerte.] Bien. No diré nada más sobre el viejo K'an Hua. ¿Qué quiere a cambio de sacarme de este infierno?}{[Cede, parece creerte.] Bien. No diré nada más sobre el viejo K'an Hua. ¿Qué quiere a cambio de sacarme de este infierno?}{}{}{}{lf3 1}
+{109}{Eres el único hombre que ha estado en Vendigroth y ha vivido para contarlo...}{}{5}{}{121}{}
+{118}{Ya... ¿Y qué quiere a cambio ese maldito bastardo? Nada es gratis cuando ese demonio desalmado tiene algo que ver en ello...}{Ya... ¿Y qué quiere a cambio ese maldito bastardo? Nada es gratis cuando ese demonio desalmado tiene algo que ver en ello...}{}{}{}{lf3 1}
+{119}{Eres el único hombre que ha estado en Vendigroth y ha vivido para contarlo...}{}{5}{}{121}{}
+{121}{¿Vendigroth? ¡Demonios! ¿Es que ese Elfo Oscuro se ha vuelto completamente loco? ¿Tienes la más mínima idea de lo que pasé a causa de ese lugar? En parte es el motivo por el que estoy aquí, ¡ahora mismo!}{¿Vendigroth? ¡Demonios! ¿Es que ese Elfo Oscuro se ha vuelto completamente loco? ¿Tienes la más mínima idea de lo que pasé a causa de ese lugar? En parte es el motivo por el que estoy aquí, ¡ahora mismo!}{}{}{}{lf4 1}
+{122}{¿Qué quieres decir? ¿Qué pasó?}{}{5}{}{130}{}
+{124}{Mira, Tollo... Eso es asunto tuyo. Esto es lo que necesito...}{}{5}{}{156}{}
+{125}{E:}{}{5}{}{0}{}
+{126}{Eh... ¿Por qué tú no gustar Ve-ndi-gr-o-th...?}{}{-4}{}{130}{}
+{127}{Eh... tú no necesitar ir, pero yo necesitar tu ayuda...}{}{-4}{}{156}{}
+{130}{Me aventuré en los Yermos de Vendigroth con mi vieja banda... un puñado de canallas de los más violentos con los que te hayas cruzado nunca. Mientras estábamos en los Yermos, encontramos las ruinas de una ciudad muy, muy antigua. Y enorme, más grande que cualquiera que hubiera visto antes... Se extendía por varios kilómetros. Y no aparecía en ningún mapa...}{Me aventuré en los Yermos de Vendigroth con mi vieja banda... un puñado de canallas de los más violentos con los que te hayas cruzado nunca. Mientras estábamos en los Yermos, encontramos las ruinas de una ciudad muy, muy antigua. Y enorme, más grande que cualquiera que hubiera visto antes... Se extendía por varios kilómetros. Y no aparecía en ningún mapa...}{}{}{}{}
+{131}{¿Y? ¿Qué pasó?}{}{5}{}{134}{}
+{132}{Aah...}{}{-4}{}{134}{}
+{134}{Bajo la ciudad había cavernas y túneles interminables... Toda una ciudad por sí mismos. Y descendimos, a más profundidad que en ninguna mazmorra en la que haya estado. Y entonces, cuando lo vimos, ellos salieron... [Se estremece.]}{Bajo la ciudad había cavernas y túneles interminables... Toda una ciudad por sí mismos. Y descendimos, a más profundidad que en ninguna mazmorra en la que haya estado. Y entonces, cuando lo vimos, ellos salieron... [Se estremece.]}{}{}{}{}
+{138}{¿Qué?  ¿Qué viste?  ¿Qué salió?}{}{5}{}{141}{}
+{139}{Aah... Vale... Uh...}{}{-4}{}{141}{}
+{141}{Al final de los túneles encontramos un objeto... Parecía algo tecnológico, pero no podía serlo, ¿verdad? Quiero decir que este lugar tenía MILES de años. Y una vez divisado, aparecieron criaturas por todas partes, saliendo de las malditas paredes, cosas malignas como nunca había visto, ni antes ni desde entonces...}{Al final de los túneles encontramos un objeto... Parecía algo tecnológico, pero no podía serlo, ¿verdad? Quiero decir que este lugar tenía MILES de años. Y una vez divisado, aparecieron criaturas por todas partes, saliendo de las malditas paredes, cosas malignas como nunca había visto, ni antes ni desde entonces...}{}{}{}{}
+{142}{¿Y entonces?}{}{5}{}{145}{}
+{143}{¡Buahhh!  Uuhh...}{}{-4}{}{145}{}
+{145}{¿Y entonces? ¡Pues corrimos, imbécil! Salimos corriendo de allí, con los mismísimos sabuesos del infierno aullando tras nosotros, ¡todo el camino! Los perdí a todos, muchacho... ¡A todos y cada uno de mis compañeros! Fui el único que consiguió sobrevivir en ese maldito y mortífero lugar...}{¿Y entonces? ¡Pues corrimos, imbécil! Salimos corriendo de allí, con los mismísimos sabuesos del infierno aullando tras nosotros, ¡todo el camino! Los perdí a todos, muchacha... ¡A todos y cada uno de mis compañeros! Fui el único que consiguió sobrevivir en ese maldito y mortífero lugar...}{}{}{}{}
+{146}{¿Cómo terminasteis aquí entonces?}{}{5}{}{149}{}
+{147}{¿Y cómo tú llegar aquí?}{}{-4}{}{149}{}
+{149}{Después de aquello ya no volví a ser el mismo, muchacho. Quiero decir, que estuve siempre un poco tocado de aquí, [señala su cabeza] pero después de eso, me comporté como un maldito loco. Una noche, en una taberna, acabé en una pelea con cuatro soldados de Dernholm, y tres de ellos acabaron muertos. El viejo Rey Praetor me arrojó a los Pozos pocos días después...}{Después de aquello ya no volví a ser el mismo, muchacha. Quiero decir, que estuve siempre un poco tocado de aquí, [señala su cabeza] pero después de eso, me comporté como un maldito loco. Una noche, en una taberna, acabé en una pelea con cuatro soldados de Dernholm, y tres de ellos acabaron muertos. El viejo Rey Praetor me arrojó a los Pozos pocos días después...}{}{}{}{}
+{150}{Entiendo. Bien, esto es lo que necesito de ti, Tollo...}{}{5}{}{156}{}
+{153}{Eh... tú no necesitar ir, pero yo necesitar tu ayuda...}{}{-4}{}{156}{}
+{154}{E:}{}{1}{}{0}{}
+{156}{[Parece receloso.] Adelante...}{[Parece receloso.] Adelante...}{}{}{}{}
+{157}{Todo lo que necesito es un mapa de donde encontrasteis ese mecanismo...}{}{5}{}{163}{}
+{161}{Yo necesitar mapa de Ve-ndi-gr-o-th...}{}{-4}{}{163}{}
+{163}{¿Eso es todo? ¿Entonces no tengo que ir allí contigo? [El mediano parece aliviado.] Bien. Si me sacas de este Pozo, te daré un mapa detallado de las ruinas de Vendigroth...}{¿Eso es todo? ¿Entonces no tengo que ir allí contigo? [El mediano parece aliviado.] Bien. Si me sacas de este Pozo, te daré un mapa detallado de las ruinas de Vendigroth...}{}{}{}{}
+{164}{Trato hecho. Salgamos de aquí...}{}{5}{}{167}{}
+{165}{¡Vale! ¡Vamos!...}{}{-4}{}{167}{}
+{167}{Y, ¿cómo demonios vamos a hacerlo? Quizá los guardias no te lo dijeron, ¡no hay puerta principal de salida! ¡Espero que tengas algún tipo de maldito plan!}{Y, ¿cómo demonios vamos a hacerlo? Quizá los guardias no te lo dijeron, ¡no hay puerta principal de salida! ¡Espero que tengas algún tipo de maldito plan!}{}{}{}{}
+{168}{Hum, esperaba que tú tuvieras una idea...}{}{5}{}{173}{}
+{169}{Ya he encontrado una salida. Vamos...}{}{5}{}{-34}{}
+{170}{Eh... ¿Yo pensar a lo mejor TÚ saber camino...?}{}{-4}{}{173}{}
+{171}{¡Creo yo encontrar salida! ¡Vamos!}{}{-4}{}{-34}{}
+{173}{¿Qué? [El mediano oculta su cabeza entre las manos.] Por todos los dioses, ¿con qué clase de idiota he ido a parar? ¡Aggghhh! Escucha muchacho, puede que haya una salida de aquí, pero todo el que lo ha intentado ha salido con los pies por delante... ¿Me entiendes?}{¿Qué? [El mediano oculta su cabeza entre las manos.] Por todos los dioses, ¿con qué clase de idiota he ido a parar? ¡Aggghhh! Escucha muchacha, puede que haya una salida de aquí, pero todo el que lo ha intentado ha salido con los pies por delante... ¿Me entiendes?}{}{}{}{}
+{174}{Oigamos de qué se trata...}{}{5}{}{177}{}
+{175}{Eh... ¿De qué hablar tú?}{}{-4}{}{177}{}
+{177}{Sí sigues las cavernas hacia abajo y hacia el oeste, hay un evidente cambio en el aire. Es mucho más frío y limpio. Eso quiere decir que allí abajo hay un pasaje hacia el exterior. Pero allí abajo también hay otro olor... El olor de la muerte, y algo más... algo que nunca he olido antes. Algo malo, realmente malo...}{Sí sigues las cavernas hacia abajo y hacia el oeste, hay un evidente cambio en el aire. Es mucho más frío y limpio. Eso quiere decir que allí abajo hay un pasaje hacia el exterior. Pero allí abajo también hay otro olor... El olor de la muerte, y algo más... algo que nunca he olido antes. Algo malo, realmente malo...}{}{}{}{}
+{178}{Entonces iremos hacia abajo y hacia el oeste...}{}{5}{}{181}{}
+{179}{¡Vale! ¡Vamos!...}{}{-4}{}{181}{}
+{181}{[El mediano sacude la cabeza lentamente, haciendo una especie de señal.] ¡Demonios! ¡Nunca he deseado menos ser rescatado! Pero supongo que no hay remedio. Vamos entonces, muchacho. Supongo que la muerte es mejor que pudrirse en este maldito lugar...}{[El mediano sacude la cabeza lentamente, haciendo una especie de señal.] ¡Demonios! ¡Nunca he deseado menos ser rescatado! Pero supongo que no hay remedio. Vamos entonces, muchacha. Supongo que la muerte es mejor que pudrirse en este maldito lugar...}{}{}{}{}
+{182}{Salgamos pues...}{}{5}{}{-34}{}
+{183}{E:}{}{-4}{}{-34}{}
+{185}{Mmmm. No está mal muchacho. Tengo que decirte que no sabía si serías capaz de sacarnos de aquí. Ten, toma tu mapa... te lo has ganado...}{Mmmm. No está mal muchacha. Tengo que decirte que no sabía si serías capaz de sacarnos de aquí. Ten, toma tu mapa... te lo has ganado...}{}{}{}{in -5237, qu1050 4, lf5 1}
+{186}{Me estaba preguntado, ¿querrías unirte a mí?}{}{5}{}{191}{}
+{187}{Gracias Tollo. Que tengas un buen día...}{}{5}{}{-37}{}
+{188}{Eh... ¿Tú querer venir conmigo, Tollo?}{}{-4}{}{191}{}
+{189}{E:}{}{-4}{}{-37}{}
+{191}{¿Qué? ¿Estás chiflado? ¿Tienes idea de lo chalado que tendría que estar un mediano para volver a esa maldita tumba? Perdona muchacho, pero Vendigroth no volverá a ver la sombra de Tollo Bajolaloma nunca más. Y tú tampoco, muchacho. Me voy a ir a buscar una buena taberna y emborracharme. Buena suerte, para lo que te sirva.}{¿Qué? ¿Estás chiflada? ¿Tienes idea de lo chalado que tendría que estar un mediano para volver a esa maldita tumba? Perdona muchacha, pero Vendigroth no volverá a ver la sombra de Tollo Bajolaloma nunca más. Y tú tampoco, chica. Me voy a ir a buscar una buena taberna y emborracharme. Buena suerte, para lo que te sirva.}{}{}{}{}
+{192}{Es una pena que tengas tanto miedo. Podrías serme útil...}{}{5}{}{197}{}
+{193}{Entiendo. Que tengas un buen día, Tollo...}{}{5}{}{-37}{}
+{194}{Yo entender. Tú miedo. Mucha pena, yo necesitar ayuda...}{}{-4}{}{197}{}
+{195}{E:}{}{-4}{}{-37}{}
+{197}{¿Miedo? ¿Quién ha dicho eso? ¡Yo no tengo miedo a nada! Yo sólo, err, no tengo una buena razón para volver allí, eso es todo. Asustado yo, ¡ja!}{¿Miedo? ¿Quién ha dicho eso? ¡Yo no tengo miedo a nada! Yo sólo, eh, no tengo una buena razón para volver allí, eso es todo. Asustado yo, ¡ja!}{}{}{}{}
+{198}{Ya veo. Es sólo que parece que estuvieras realmente asustado, eso es todo...}{}{5}{}{206}{}
+{202}{¡Vale! Tú sólo PARECER que miedo de verdad...}{}{-4}{}{206}{}
+{203}{E:}{}{1}{}{-37}{}
+{206}{¿Qué? ¡Asustado y un huevo! ¡Iré directo a ese maldito pozo de muerte y le enseñaré quién está asustado! ¡Lo hice antes y lo haré de nuevo! ¡Dejé un rastro de muerte tras de mí! ¡Sangre por todas partes y ni una gota era mía! ¡Tollo Bajolaloma! ¡El Azote de Vendigroth!}{¿Qué? ¡Asustado y un huevo! ¡Iré directo a ese maldito pozo de muerte y le enseñaré quién está asustado! ¡Lo hice antes y lo haré de nuevo! ¡Dejé un rastro de muerte tras de mí! ¡Sangre por todas partes y ni una gota era mía! ¡Tollo Bajolaloma! ¡El Azote de Vendigroth!}{}{}{}{}
+{207}{¿Así que vendrás conmigo?}{}{5}{}{213}{jo 0 219}
+{209}{¿Entonces tú venir conmigo?}{}{-4}{}{213}{jo 0 219}
+{211}{E:}{}{1}{}{-37}{}
+{213}{¿Querías algo más muchacho?}{¿Querías algo más muchacha?}{}{}{}{}
+{216}{E:}{}{1}{}{0}{lf6 1}
+{219}{¡Por supuesto que iré contigo! Tú allí no durarías ni 5 minutos sin mí abriendo un sangriento camino delante de ti! ¡Ya verás! ¡Hay que andarse con cuidado con Tollo Bajolaloma! Mataré cualquier cosa con vida en...}{¡Por supuesto que iré contigo! Tú allí no durarías ni 5 minutos sin mí abriendo un sangriento camino delante de ti! ¡Ya verás! ¡Hay que andarse con cuidado con Tollo Bajolaloma! Mataré cualquier cosa con vida en...}{}{}{}{}
+{221}{Bien, bien. Salgamos...}{}{5}{}{0}{lf5 0}
+{222}{¡Vale Tollo! Yo entender, ¡vamos!}{}{-4}{}{0}{lf5 0}
+{225}{¿Qué es lo que TÚ quieres de mí muchacho?}{¿Qué es lo que TÚ quieres de mí muchacha?}{}{}{}{}
+{226}{Me preguntaba si quizá querrías unirte a mí...}{}{5}{lf6 0}{191}{}
+{227}{Eh... igual tú querer ir conmigo.}{}{-4}{lf6 0}{191}{}
+{228}{Me preguntaba si habrías cambiado de opinión sobre acompañarme...}{}{5}{lf6 1}{213}{jo 0 237}
+{229}{Eh... igual tú cambiar opinión y venir.}{}{-4}{lf6 1}{213}{jo 0 237}
+{230}{E:}{}{1}{}{0}{}
+{237}{Bueno, eres un tipo jodidamente persistente, ¿verdad? Sí, supongo que vendré. Mejor que sentarse aquí sin hacer nada en cualquier caso.}{Bueno, eres una pava jodidamente persistente, ¿verdad? Sí, supongo que vendré. Mejor que sentarse aquí sin hacer nada en cualquier caso.}{}{}{}{}
+{238}{E:}{}{1}{}{0}{lf5 0}
+{239}{}{}{}{}{}{}
+{240}{¿Sí? ¿Qué demonios quieres?}{¿Sí? ¿Qué demonios quieres?}{}{}{}{}
+{241}{B:}{}{1}{wa 0}{}{}
+{242}{K:}{}{1}{wa 0}{248}{}
+{243}{Me gustaría que hicieras algo por mí Tollo.}{}{5}{wa 0}{361}{}
+{244}{Yo necesitar tú algo hacer para mí...}{}{-4}{wa 0}{361}{}
+{245}{Ahora ya puedes dejar de esperar, Tollo...}{}{5}{wa 1}{384}{uw 0 369}
+{246}{¡Tú dejar de esperar Tollo!}{}{-4}{wa 1}{384}{uw 0 369}
+{247}{E:}{}{1}{}{0}{}
+{248}{¿Bien? ¡Vamos a ello! ¿Qué quieres saber?}{¿Bien? ¡Vamos a ello! ¿Qué quieres saber?}{}{}{}{}
+{250}{Me gustaría saber algunas cosas sobre ti Tollo...}{}{5}{}{}{ce}
+{251}{¡Yo querer saber cosas de ti Tollo!}{}{-4}{}{}{ce}
+{252}{¿Qué sabes de este lugar?}{}{5}{ia 1}{404}{}
+{253}{¿Qué sabes de este lugar?}{}{5}{ia 21}{408}{}
+{254}{¿Qué sabes de este lugar?}{}{5}{ia 3}{496}{}
+{255}{¿Qué sabes de este lugar?}{}{5}{ia 4}{500}{}
+{256}{¿Qué sabes de este lugar?}{}{5}{ia 5}{504}{}
+{257}{¿Qué sabes de este lugar?}{}{5}{ia 8}{508}{}
+{258}{¿Qué sabes de este lugar?}{}{5}{ia 10}{512}{}
+{259}{¿Qué sabes de este lugar?}{}{5}{ia 11}{516}{}
+{260}{¿Qué sabes de este lugar?}{}{5}{ia 13}{520}{}
+{261}{¿Qué sabes de este lugar?}{}{5}{ia 16}{524}{}
+{262}{¿Qué sabes de este lugar?}{}{5}{ia 19}{528}{}
+{263}{¿Qué sabes de este lugar?}{}{5}{ia 22}{532}{}
+{264}{¿Qué sabes de este lugar?}{}{5}{ia 23}{536}{}
+{265}{¿Qué saber tú de este sitio?}{}{-4}{ia 1}{404}{}
+{266}{¿Qué saber tú de este sitio?}{}{-4}{ia 21}{408}{}
+{267}{¿Qué saber tú de este sitio?}{}{-4}{ia 3}{496}{}
+{268}{¿Qué saber tú de este sitio?}{}{-4}{ia 4}{500}{}
+{269}{¿Qué saber tú de este sitio?}{}{-4}{ia 5}{504}{}
+{270}{¿Qué saber tú de este sitio?}{}{-4}{ia 8}{508}{}
+{271}{¿Qué saber tú de este sitio?}{}{-4}{ia 10}{512}{}
+{272}{¿Qué saber tú de este sitio?}{}{-4}{ia 11}{516}{}
+{273}{¿Qué saber tú de este sitio?}{}{-4}{ia 13}{520}{}
+{274}{¿Qué saber tú de este sitio?}{}{-4}{ia 16}{524}{}
+{275}{¿Qué saber tú de este sitio?}{}{-4}{ia 19}{528}{}
+{276}{¿Qué saber tú de este sitio?}{}{-4}{ia 22}{532}{}
+{277}{¿Qué saber tú de este sitio?}{}{-4}{ia 23}{536}{}
+{278}{[Atrás.]}{}{1}{}{240}{}
+{279}{E:}{}{1}{}{0}{}
+{361}{¡Demonios! ¿Qué quieres que haga ahora?}{¡Demonios! ¿Qué quieres que haga ahora?}{}{}{}{}
+{362}{Aléjate...}{}{1}{}{0}{so}
+{363}{Acércate...}{}{1}{}{0}{sc}
+{364}{Espera aquí...}{}{1}{wa 0}{372}{wa}
+{365}{Deja de esperar...}{}{1}{wa 1}{384}{uw 0 369}
+{366}{Abandona el grupo...}{}{1}{}{375}{lv}
+{367}{[Volver]}{}{1}{}{240}{}
+{369}{¡Maldito seas, ya me has tenido esperando demasiado! Tienes suerte de que todavía esté aquí muchacho...}{¡Maldita seas, ya me has tenido esperando demasiado! Tienes suerte de que todavía esté aquí muchacha...}{}{}{}{}
+{370}{E:}{}{1}{}{0}{}
+{372}{¿Qué? ¿Esperar a que arrastres tu culo de vuelta aquí? Será mejor que lo hagas rápido muchacho... Tollo Bajolaloma no espera a nadie por mucho tiempo...}{¿Qué? ¿Esperar a que arrastres tu culo de vuelta aquí? Será mejor que lo hagas rápido muchacha... Tollo Bajolaloma no espera a nadie por mucho tiempo...}{}{}{}{}
+{373}{E:}{}{1}{}{0}{}
+{375}{¿Qué? ¿Estás tratando de deshacerte de MÍ? Bien. Será mejor que esperes que nunca encuentre una razón para venir a buscarte muchacho...}{¿Qué? ¿Estás tratando de deshacerte de MÍ? Bien. Será mejor que esperes que nunca encuentre una razón para venir a buscarte muchacha...}{}{}{}{lf31 1}
+{376}{E:}{}{1}{}{0}{}
+{378}{¿Eh?  ¿Tienes la cara de venir a hablar con Tollo después de dejarme tirado? ¿Qué quieres ahora?}{¿Eh?  ¿Tienes la cara de venir a hablar con Tollo después de dejarme tirado? ¿Qué quieres ahora?}{}{}{}{}
+{379}{¿Te gustaría unirte a mí otra vez Tollo?}{}{5}{}{384}{jo 0 387}
+{380}{Eh... ¿Tú querer unir conmigo otra vez Tollo?}{}{-4}{}{}{}
+{381}{E:}{}{1}{}{0}{}
+{384}{¿Querías algo más de mí muchacho?}{¿Querías algo más de mí muchacha?}{}{}{}{}
+{385}{E:}{}{1}{}{0}{}
+{387}{Mmmm. Sí, creo que te acompañaré. Debería decir que tienes suerte de estar vivo sin que yo haya estado cerca para salvarte el culo...}{Mmmm. Sí, creo que te acompañaré. Debería decir que tienes suerte de estar vivo sin que yo haya estado cerca para salvarte el culo...}{}{}{}{lf31 0}
+{388}{E:}{}{1}{}{0}{}
+{390}{Tienes mucho coraje muchacho, presentándote aquí después de hacerme esperar tanto tiempo. Tienes suerte de que no te de una paliza aquí y ahora.}{Tienes mucho coraje muchacha, presentándote aquí después de hacerme esperar tanto tiempo. Tienes suerte de que no te de una paliza aquí y ahora.}{}{}{}{}
+{391}{Esperaba que te unieras a mí otra vez Tollo...}{}{5}{}{384}{jo 0 396}
+{392}{Eh... ¿Tú querer unir a mí otra vez Tollo?}{}{-4}{}{384}{jo 0 396}
+{393}{E:}{}{1}{}{0}{}
+{396}{Sí, supongo. No me viene mal un poco de emoción ahora... Y salvar tu culo por lo general es más que suficiente. Salgamos de aquí...}{Sí, supongo. No me viene mal un poco de emoción ahora... Y salvar tu culo por lo general es más que suficiente. Salgamos de aquí...}{}{}{}{}
+{397}{E:}{}{1}{}{0}{}
+{404}{¿Este maldito pueblo? Colinas Cubiertas, creo que lo llaman. Aquí no hay mucho que ver... Pero he oído que aquí hay un buen banco del que podría necesitar retirar fondos...}{¿Este maldito pueblo? Colinas Cubiertas, creo que lo llaman. Aquí no hay mucho que ver... Pero he oído que aquí hay un buen banco del que podría necesitar retirar fondos...}{}{}{}{}
+{405}{K:}{}{1}{}{240}{}
+{406}{E:}{}{1}{}{0}{}
+{408}{¿Qué? ¿Es que estás tonto? ¡Esto es Tarant! ¡La maldita ciudad más grande de todo Arcanum! Y aquí también hay una importante sección de los Ladrones Clandestinos, si mi memoria no me falla...}{¿Qué? ¿Es que estás tonta? ¡Esto es Tarant! ¡La maldita ciudad más grande de todo Arcanum! Y aquí también hay una importante sección de los Ladrones Clandestinos, si mi memoria no me falla...}{}{}{}{}
+{409}{K:}{}{1}{}{240}{}
+{410}{E:}{}{1}{}{0}{}
+{496}{¿Dónde demonios crees que estamos estúpido? ¡Esto es Raíz negra! Un lugar tan bueno como cualquiera para conseguir un bote, si es eso lo que estás buscando. Yo mismo pasé la mayor parte de mi tiempo en el Percebe Agrio cuando vine a la ciudad. Los rumores dicen que Franklin Payne, el maldito famoso aventurero, también vive aquí...}{¿Dónde demonios crees que estamos estúpido? ¡Esto es Raíz negra! Un lugar tan bueno como cualquiera para conseguir un bote, si es eso lo que estás buscando. Yo mismo pasé la mayor parte de mi tiempo en el Percebe Agrio cuando vine a la ciudad. Los rumores dicen que Franklin Payne, el maldito famoso aventurero, también vive aquí...}{}{}{}{}
+{497}{K:}{}{1}{}{240}{}
+{498}{E:}{}{1}{}{0}{}
+{500}{Bien, puedo decir honestamente que eres el individuo más inútil que he conocido nunca. ¿Que qué sabe un ladrón sobre Caladon?  ¡Es como preguntarle a un pez que qué sabe sobre el agua! Hay un montón de dinero viejo aquí en Caladon, además del Palacio Real... el paraíso de un ladrón, si sabes lo que quiero decir. Y es evidente que no sabes mucho...}{Bien, puedo decir honestamente que eres el individuo más inútil que he conocido nunca. ¿Que qué sabe un ladrón sobre Caladon?  ¡Es como preguntarle a un pez que qué sabe sobre el agua! Hay un montón de dinero viejo aquí en Caladon, además del Palacio Real... el paraíso de un ladrón, si sabes lo que quiero decir. Y es evidente que no sabes mucho...}{}{}{}{}
+{501}{K:}{}{1}{}{240}{}
+{502}{E:}{}{1}{}{0}{}
+{504}{¿Cómo? ¿Que qué sé yo sobre este lugar? ¡He estado encerrado aquí durante los últimos 10 años! Dernholm no tiene mucho, pero tiene los Pozos y tiene al Rey Praetor. Eso ya es suficiente para mí... salgamos a toda prisa de este maldito lugar...}{¿Cómo? ¿Que qué sé yo sobre este lugar? ¡He estado encerrado aquí durante los últimos 10 años! Dernholm no tiene mucho, pero tiene los Pozos y tiene al Rey Praetor. Eso ya es suficiente para mí... salgamos a toda prisa de este maldito lugar...}{}{}{}{}
+{505}{K:}{}{1}{}{240}{}
+{506}{E:}{}{1}{}{0}{}
+{508}{El maldito Ashbury. ¿Qué demonios hay que saber de allí? Es un buen puerto, pero no tiene nada para un tipo como yo. Preferiría seguir con nuestros negocios y ponernos en camino, si no te importa...}{El maldito Ashbury. ¿Qué demonios hay que saber de allí? Es un buen puerto, pero no tiene nada para un tipo como yo. Preferiría seguir con nuestros negocios y ponernos en camino, si no te importa...}{}{}{}{}
+{509}{K:}{}{1}{}{240}{}
+{510}{E:}{}{1}{}{0}{}
+{512}{Mmm. Parece Aguastranquilas. ¡Oye! Hay un culto a Geshtianna por aquí, ¿no? [Tollo sonríe maliciosamente.] Pasé mucho tiempo allí abajo en esos pozos...}{Mmm. Parece Aguastranquilas. ¡Oye! Hay un culto a Geshtianna por aquí, ¿no? [Tollo sonríe maliciosamente.] Pasé mucho tiempo allí abajo en esos pozos...}{}{}{}{}
+{513}{K:}{}{1}{}{240}{}
+{514}{E:}{}{1}{}{0}{}
+{516}{[Tollo sigue susurrando.] Esto parece Tulla, Ciudad de Magos. Esos malditos magos siempre me ponen nervioso. Y ya que éste es el lugar más secreto de todo Arcanum, yo no sé una maldita cosa, así que deja de preguntar...}{[Tollo sigue susurrando.] Esto parece Tulla, Ciudad de Magos. Esos malditos magos siempre me ponen nervioso. Y ya que éste es el lugar más secreto de todo Arcanum, yo no sé una maldita cosa, así que deja de preguntar...}{}{}{}{}
+{517}{K:}{}{1}{}{240}{}
+{518}{E:}{}{1}{}{0}{}
+{520}{¿Roseborough? Todo lo que sé es que está cerca del Anillo de Brodgar. Eso, y que si tengo que permanecer aquí un minuto más voy a empezar a ensartar a los vecinos sólo por diversión. Y no creas que no te lo haré a ti justo después... ¿Queda claro?}{¿Roseborough? Todo lo que sé es que está cerca del Anillo de Brodgar. Eso, y que si tengo que permanecer aquí un minuto más voy a empezar a ensartar a los vecinos sólo por diversión. Y no creas que no te lo haré a ti justo después... ¿Queda claro?}{}{}{}{}
+{521}{K:}{}{1}{}{240}{}
+{522}{E:}{}{1}{}{0}{}
+{524}{[Tollo sonríe.] Esto es T'sen-Ang, hogar de los Elfos Oscuros. Y ESOS son ahora mi tipo de gente...}{[Tollo sonríe.] Esto es T'sen-Ang, hogar de los Elfos Oscuros. Y ESOS son ahora mi tipo de gente...}{}{}{}{}
+{525}{K:}{}{1}{}{240}{}
+{526}{E:}{}{1}{}{0}{}
+{528}{[Tollo parece preocupado.] Genial, la Isla de la Desesperación. Acabo de salir de una prisión y ahora, ¡tú me traes a otra! A veces no sé por qué accedí a este completo desastre...}{[Tollo parece preocupado.] Genial, la Isla de la Desesperación. Acabo de salir de una prisión y ahora, ¡tú me traes a otra! A veces no sé por qué accedí a este completo desastre...}{}{}{}{}
+{529}{K:}{}{1}{}{240}{}
+{530}{E:}{}{1}{}{0}{}
+{532}{[Tollo parece absolutamente aterrorizado.] ¿E-e-esto? S-son las malditas ruinas de Vendigroth, idiota, ¡el lugar más maligno en el que he estado en toda mi vida! ¡Cojamos lo que hemos venido a buscar y salgamos a toda leche!}{[Tollo parece absolutamente aterrorizado.] ¿E-e-esto? S-son las malditas ruinas de Vendigroth, idiota, ¡el lugar más maligno en el que he estado en toda mi vida! ¡Cojamos lo que hemos venido a buscar y salgamos a toda leche!}{}{}{}{}
+{533}{K:}{}{1}{}{240}{}
+{534}{E:}{}{1}{}{0}{}
+{536}{Esto parece Isla de Monstruos muchacho... la Isla de Thanatos. Será mejor que vigilemos nuestros pasos por aquí...}{Esto parece Isla de Monstruos muchacha... la Isla de Thanatos. Será mejor que vigilemos nuestros pasos por aquí...}{}{}{}{}
+{537}{K:}{}{1}{}{240}{}
+{538}{E:}{}{1}{}{0}{}
+

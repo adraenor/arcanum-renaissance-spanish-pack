@@ -1,0 +1,292 @@
+{1}{Yo soy un profesional, señor, juego a apostar fuerte.}{Yo soy un profesional, señora, juego a apostar fuerte.}{}{}{}{lf 17 1} 
+{2}{Por supuesto... Yo también juego a apostar fuerte.}{}{5}{}{207}{} 
+{3}{¿Cómo jugáis a los dados, Señor?}{}{5}{}{24}{} 
+{4}{Sí sí sí.}{}{-4}{}{207}{} 
+{5}{Yo no saber como. Yo querer saber.}{}{-4}{}{24}{} 
+{6}{E:}{}{1}{}{0}{lf 17 1} 
+{7}{}{}{}{}{}{} 
+{8}{}{}{}{}{}{} 
+{9}{Habéis perdido bastante dinero.  Creo que es el momento de parar antes de que perdáis más.}{Habéis perdido bastante dinero.  Creo que es el momento de parar antes de que perdáis más.}{}{}{}{} 
+{10}{E:}{}{1}{}{0}{lf 17 1} 
+{11}{}{}{}{}{}{} 
+{12}{}{}{}{}{}{} 
+{13}{}{}{}{}{}{} 
+{14}{}{}{}{}{}{} 
+{15}{}{}{}{}{}{} 
+{16}{}{}{}{}{}{} 
+{17}{¡No puedo creer que me hayáis dado una paliza tan tremenda! Será mejor que pare antes de que pierda más por vuestras trampas.}{¡No puedo creer que me hayáis dado una paliza tan tremenda! Será mejor que pare antes de que pierda más por vuestras trampas.}{}{}{}{lf 16 1} 
+{18}{E:}{}{1}{}{0}{lf 17 1} 
+{19}{}{}{}{}{}{} 
+{20}{}{}{}{}{}{} 
+{21}{}{}{}{}{}{} 
+{22}{}{}{}{}{}{} 
+{23}{}{}{}{}{}{} 
+{24}{Habéis venido al lugar equivocado. Yo no juego con principiantes.}{Habéis venido al lugar equivocado. Yo no juego con principiantes.}{}{}{}{} 
+{25}{I:}{}{5}{}{0}{re -10} 
+{26}{Sólo me refería a sólo aclarar las reglas, señor, ¡ya sé como jugar!}{}{5}{}{207}{} 
+{27}{I:}{}{-4}{}{0}{re -10} 
+{28}{Yo saber cómo. Yo no saber como tú saber cómo. ¡Yo jugar dados!}{}{-4}{}{207}{} 
+{29}{E:}{}{1}{}{0}{} 
+{30}{}{}{}{}{}{} 
+{31}{}{}{}{}{}{} 
+{32}{}{}{}{}{}{} 
+{33}{}{}{}{}{}{} 
+{34}{}{}{}{}{}{} 
+{35}{}{}{}{}{}{} 
+{36}{}{}{}{}{}{} 
+{37}{Habéis sacado un SEIS y un SEIS.}{Habéis sacado un SEIS y un SEIS.}{}{}{}{} 
+{38}{[Tiras otra vez.]}{}{5}{lf1 1, lf12 0}{-6}{} 
+{39}{¡UN DOCE!  ¡Maldición! Nunca haré esto.}{}{5}{lf1 0}{-6}{lf1 1, lf12 1} 
+{40}{Lo siento tío. ¡Soy imbatible!}{}{5}{lf1 1,lf12 1}{-53}{} 
+{41}{Yo tirar otra vez.}{}{-4}{lf1 1, lf12 0}{-6}{} 
+{42}{Yo intentar otra.}{}{-4}{lf1 0}{-6}{lf1 1, lf12 1} 
+{43}{¡Yo ganar jeeee!}{}{-4}{lf1 1,lf12 1}{-53}{} 
+{44}{Habéis sacado un SEIS y un CINCO.}{Habéis sacado un SEIS y un CINCO.}{}{}{}{} 
+{45}{[Tiras otra vez.]}{}{5}{lf 7 0, lf1 1}{-6}{} 
+{46}{ONCE gana. ¡Cuán dulce es!}{}{5}{lf 7 0, lf1 0}{-53}{} 
+{47}{SIN CORAJE, NO HAY GLORIA. ¡OTRO ÉXITO!}{}{5}{lf 7 1}{-53}{} 
+{48}{Yo tirar otra vez.}{}{-4}{lf 7 0, lf1 1}{-6}{} 
+{49}{¡Yo ganar jeeee!}{}{-4}{lf 7 0, lf1 0}{-53}{} 
+{50}{¡Yo ganar jeeee!}{}{-4}{lf 7 1}{-53}{} 
+{51}{Habéis sacado un SEIS y un CUATRO.}{Habéis sacado un SEIS y un CUATRO.}{}{}{}{} 
+{52}{[Tiras otra vez.]}{}{5}{lf1 1, lf10 0}{-6}{} 
+{53}{Hacen DIEZ. Siento la suerte. ¡Venga nena!}{}{5}{lf1 0}{-6}{lf1 1, lf10 1} 
+{54}{Oh, sí. Oh sííí. Soy lo mejor que hay.}{}{5}{lf1 1,lf10 1}{-53}{} 
+{55}{Yo tirar otra vez.}{}{-4}{lf1 1, lf10 0}{-6}{} 
+{56}{Yo intentar otra.}{}{-4}{lf1 0}{-6}{lf1 1, lf10 1} 
+{57}{¡Yo ganar jeeee!}{}{-4}{lf1 1,lf10 1}{-53}{} 
+{58}{Habéis sacado un SEIS y un TRES.}{Habéis sacado un SEIS y un TRES.}{}{}{}{} 
+{59}{[Tiras otra vez.]}{}{5}{lf1 1, lf9 0}{-6}{} 
+{60}{¡Maldita sea! Una puntuación de NUEVE es difícil de superar.}{}{5}{lf1 0}{-6}{lf1 1, lf9 1} 
+{61}{Huy huyyyy. ¡Ganando con suerte!}{}{5}{lf1 1,lf9 1}{-53}{} 
+{62}{Yo tirar otra vez.}{}{-4}{lf1 1, lf9 0}{-6}{} 
+{63}{Yo intentar otra.}{}{-4}{lf1 0}{-6}{lf1 1, lf9 1} 
+{64}{¡Yo ganar jeeee!}{}{-4}{lf1 1,lf9 1}{-53}{} 
+{65}{Habéis sacado un SEIS y un DOS.}{Habéis sacado un SEIS y un DOS.}{}{}{}{} 
+{66}{[Tiras otra vez.]}{}{5}{lf1 1, lf8 0}{-6}{} 
+{67}{¡Un OCHO!  No debería ser tan difícil de superar.}{}{5}{lf1 0}{-6}{lf1 1, lf8 1} 
+{68}{¡Dulce victoria! He ganado.}{}{5}{lf1 1,lf8 1}{-53}{} 
+{69}{Yo tirar otra vez.}{}{-4}{lf1 1, lf8 0}{-6}{} 
+{70}{Yo intentar otra.}{}{-4}{lf1 0}{-6}{lf1 1, lf8 1} 
+{71}{¡Yo ganar jeeee!}{}{-4}{lf1 1,lf8 1}{-53}{} 
+{72}{Habéis sacado un SEIS y un UNO.}{Habéis sacado un SEIS y un UNO.}{}{}{}{} 
+{73}{¡Al parecer, he ganado!}{}{5}{lf 7 0, lf1 0}{-53}{} 
+{74}{Maldita sea. He perdido.}{}{5}{lf 7 0, lf1 1}{-56}{} 
+{75}{¡PARECE QUE HE ENCONTRADO MI SUERTE SEÑOR!}{}{5}{lf 7 1}{-53}{} 
+{76}{¡Yo ganar jeeee!}{}{-4}{lf 7 0, lf1 0}{-53}{} 
+{77}{¡Yo perder! ¡Oh nooooo!}{}{-4}{lf 7 0, lf1 1}{-56}{} 
+{78}{¡Yo ganar jeeee!}{}{-4}{lf 7 1}{-53}{} 
+{79}{Habéis sacado un CINCO y un CINCO.}{Habéis sacado un CINCO y un CINCO.}{}{}{}{} 
+{80}{[Tiras otra vez.]}{}{5}{lf1 1, lf10 0}{-6}{} 
+{81}{Parece que voy a tener que ganar de la manera difícil.}{}{5}{lf1 0}{-6}{lf1 1, lf10 1} 
+{82}{¡Ahí está! ¡Ganééé!}{}{5}{lf1 1,lf10 1}{-53}{} 
+{83}{[Tiras otra vez.]}{}{-4}{lf1 1, lf10 0}{-6}{} 
+{84}{Yo intentar otra.}{}{-4}{lf1 0}{-6}{lf1 1, lf10 1} 
+{85}{¡Yo ganar jeeee!}{}{-4}{lf1 1,lf10 1}{-53}{} 
+{86}{Habéis sacado un CINCO y un CUATRO.}{Habéis sacado un CINCO y un CUATRO.}{}{}{}{} 
+{87}{[Tiras otra vez.]}{}{5}{lf1 1, lf9 0}{-6}{} 
+{88}{Una puntuación de NUEVE. Es una puntuación difícil de superar.}{}{5}{lf1 0}{-6}{lf1 1, lf9 1} 
+{89}{¡Oh, ven con papá! ¡He ganado!}{}{5}{lf1 1,lf9 1}{-53}{} 
+{90}{[Tiras otra vez.]}{}{-4}{lf1 1, lf9 0}{-6}{} 
+{91}{Yo intentar otra.}{}{-4}{lf1 0}{-6}{lf1 1, lf9 1} 
+{92}{¡Yo ganar jeeee!}{}{-4}{lf1 1,lf9 1}{-53}{} 
+{93}{Habéis sacado un CINCO y un TRES.}{Habéis sacado un CINCO y un TRES.}{}{}{}{} 
+{94}{[Tiras otra vez.]}{}{5}{lf1 1, lf8 0}{-6}{} 
+{95}{¡OCHO!  ¡Otra puntuación fácil!}{}{5}{lf1 0}{-6}{lf1 1, lf8 1} 
+{96}{Espero que tengáis más dinero. ¡Esto es tan fácil!}{}{5}{lf1 1,lf8 1}{-53}{} 
+{97}{[Tiras otra vez.]}{}{-4}{lf1 1, lf8 0}{-6}{} 
+{98}{Yo intentar otra.}{}{-4}{lf1 0}{-6}{lf1 1, lf8 1} 
+{99}{¡Yo ganar jeeee!}{}{-4}{lf1 1,lf8 1}{-53}{} 
+{100}{Habéis sacado un CINCO y un DOS.}{Habéis sacado un CINCO y un DOS.}{}{}{}{} 
+{101}{¡Hoy me sonríe la dama de la fortuna! Yo gano.}{}{5}{lf1 0, lf 7 0}{-53}{} 
+{102}{¡Mala Suerte! He perdido.}{}{5}{lf1 1, lf 7 0}{-56}{} 
+{103}{VICTORIA. ¡OTRA VEZ! ESTÁIS PERDIENDO.}{}{5}{lf 7 1}{-53}{} 
+{104}{¡Yo ganar jeeee!}{}{-4}{lf1 0, lf 7 0}{-53}{} 
+{105}{¡Yo perder! ¡Oh nooooo!}{}{-4}{lf1 1, lf 7 0}{-56}{} 
+{106}{¡Yo ganar jeeee!}{}{-4}{lf 7 1}{-53}{} 
+{107}{Habéis sacado un CINCO y un UNO.}{Habéis sacado un CINCO y un UNO.}{}{}{}{} 
+{108}{[Tiras otra vez.]}{}{5}{lf1 1, lf6 0}{-6}{} 
+{109}{¡Preparaos para darme un poco más de vuestro dinero!}{}{5}{lf1 0}{-6}{lf1 1, lf6 1} 
+{110}{¡Hora de pagar! Simplemente odio ganar así.}{}{5}{lf1 1,lf6 1}{-53}{} 
+{111}{[Tiras otra vez.]}{}{-4}{lf1 1, lf6 0}{-6}{} 
+{112}{Yo intentar otra.}{}{-4}{lf1 0}{-6}{lf1 1, lf6 1} 
+{113}{¡Yo ganar jeeee!}{}{-4}{lf1 1,lf6 1}{-53}{} 
+{114}{Habéis sacado un CUATRO y un CUATRO.}{Habéis sacado un CUATRO y un CUATRO.}{}{}{}{} 
+{115}{[Tiras otra vez.]}{}{5}{lf1 1, lf8 0}{-6}{} 
+{116}{Oh sí. Un bonito y fácil OCHO. Allá voy.}{}{5}{lf1 0}{-6}{lf1 1, lf8 1} 
+{117}{Eso fue bastante fácil.  He ganado.}{}{5}{lf1 1,lf8 1}{-53}{} 
+{118}{[Tiras otra vez.]}{}{-4}{lf1 1, lf8 0}{-6}{} 
+{119}{Yo intentar otra.}{}{-4}{lf1 0}{-6}{lf1 1, lf8 1} 
+{120}{¡Yo ganar jeeee!}{}{-4}{lf1 1,lf8 1}{-53}{} 
+{121}{Habéis sacado un CUATRO y un TRES.}{Habéis sacado un CUATRO y un TRES.}{}{}{}{} 
+{122}{¡Un afortunado número SIETE! ¡Me parece que vuelvo a ganar!}{}{5}{lf1 0, lf 7 0}{-53}{} 
+{123}{¡Un SIETE! ¡Malditos dados! He perdido.}{}{5}{lf1 1, lf 7 0}{-56}{} 
+{124}{¡QUIÉN SABE MÁS AHORA!}{}{5}{lf 7 1}{-53}{} 
+{125}{¡Yo ganar jeeee!}{}{-4}{lf1 0, lf 7 0}{-53}{} 
+{126}{¡Yo perder! ¡Oh nooooo!}{}{-4}{lf1 1, lf 7 0}{-56}{} 
+{127}{¡Yo ganar jeeee!}{}{-4}{lf 7 1}{-53}{} 
+{128}{Habéis sacado un CUATRO y un DOS.}{Habéis sacado un CUATRO y un DOS.}{}{}{}{} 
+{129}{[Tiras otra vez.]}{}{5}{lf1 1, lf6 0}{-6}{} 
+{130}{Un SEIS. ¡un punto fácil! Allá va.}{}{5}{lf1 0}{-6}{lf1 1, lf6 1} 
+{131}{¡Un SEIS! ¡Otro éxito!}{}{5}{lf1 1,lf6 1}{-53}{} 
+{132}{[Tiras otra vez.]}{}{-4}{lf1 1, lf6 0}{-6}{} 
+{133}{Yo intentar otra.}{}{-4}{lf1 0}{-6}{lf1 1, lf6 1} 
+{134}{¡Yo ganar jeeee!}{}{-4}{lf1 1,lf6 1}{-53}{} 
+{135}{Habéis sacado un CUATRO y un UNO.}{Habéis sacado un CUATRO y un UNO.}{}{}{}{} 
+{136}{[Tiras otra vez.]}{}{5}{lf1 1, lf5 0}{-6}{} 
+{137}{Un CINCO. Me parece que vais a quedar en deuda conmigo.}{}{5}{lf1 0}{-6}{lf1 1, lf5 1} 
+{138}{¡Un CINCO es un ganador afortunado! ¡Hola!}{}{5}{lf1 1,lf5 1}{-53}{} 
+{139}{[Tiras otra vez.]}{}{-4}{lf1 1, lf5 0}{-6}{} 
+{140}{Yo intentar otra.}{}{-4}{lf1 0}{-6}{lf1 1, lf5 1} 
+{141}{¡Yo ganar jeeee!}{}{-4}{lf1 1,lf5 1}{-53}{} 
+{142}{Habéis sacado un TRES y un TRES.}{Habéis sacado un TRES y un TRES.}{}{}{}{} 
+{143}{[Tiras otra vez.]}{}{5}{lf1 1, lf6 0}{-6}{} 
+{144}{Un SEIS. Ya siento la suerte.}{}{5}{lf1 0}{-6}{lf1 1, lf6 1} 
+{145}{¡Un SEIS! Mi sistema está valiendo la pena.}{}{5}{lf1 1,lf6 1}{-53}{} 
+{146}{Yo tirar otra vez.}{}{-4}{lf1 1, lf6 0}{-6}{} 
+{147}{Yo intentar otra.}{}{-4}{lf1 0}{-6}{lf1 1, lf6 1} 
+{148}{¡Yo ganar jeeee!}{}{-4}{lf1 1,lf6 1}{-53}{} 
+{149}{Habéis sacado un TRES y un DOS.}{Habéis sacado un TRES y un DOS.}{}{}{}{} 
+{150}{[Tiras otra vez.]}{}{5}{lf1 1, lf5 0}{-6}{} 
+{151}{Es una puntuación difícil de superar.}{}{5}{lf1 0}{-6}{lf1 1, lf5 1} 
+{152}{¡Un CINCO! ¡Perdonadme por arrebataros otra vez vuestro dinero!}{}{5}{lf1 1,lf5 1}{-53}{} 
+{153}{[Tiras otra vez.]}{}{-4}{lf1 1, lf5 0}{-6}{} 
+{154}{Yo intentar otra.}{}{-4}{lf1 0}{-6}{lf1 1, lf5 1} 
+{155}{¡Yo ganar jeeee!}{}{-4}{lf1 1,lf5 1}{-53}{} 
+{156}{Habéis sacado un TRES y un UNO.}{Habéis sacado un TRES y un UNO.}{}{}{}{} 
+{157}{[Tiras otra vez.]}{}{5}{lf1 1, lf4 0}{-6}{} 
+{158}{¡Un CUATRO no! Me estoy complicando la vida.}{}{5}{lf1 0}{-6}{lf1 1, lf4 1} 
+{159}{¡Un CUATRO! ¡Perdonadme por arrebataros otra vez vuestro dinero!}{}{5}{lf1 1,lf4 1}{-53}{} 
+{160}{[Tiras otra vez.]}{}{-4}{lf1 1, lf4 0}{-6}{} 
+{161}{Yo intentar otra.}{}{-4}{lf1 0}{-6}{lf1 1, lf4 1} 
+{162}{¡Yo ganar jeeee!}{}{-4}{lf1 1,lf4 1}{-53}{} 
+{163}{Habéis sacado un DOS y un DOS.}{Habéis sacado un DOS y un DOS.}{}{}{}{} 
+{164}{[Tiras otra vez.]}{}{5}{lf1 1, lf4 0}{-6}{} 
+{165}{¡Éste va a ser un objetivo difícil!}{}{5}{lf1 0}{-6}{lf1 1, lf4 1} 
+{166}{Oh sí, ¡un CUATRO y victoria!}{}{5}{lf1 1,lf4 1}{-53}{} 
+{167}{[Tiras otra vez.]}{}{-4}{lf1 1, lf4 0}{-6}{} 
+{168}{Yo intentar otra.}{}{-4}{lf1 0}{-6}{lf1 1, lf4 1} 
+{169}{¡Yo ganar jeeee!}{}{-4}{lf1 1,lf4 1}{-53}{} 
+{170}{Habéis sacado un 	DOS y un UNO.}{Habéis sacado UN DOS y un UNO.}{}{}{}{} 
+{171}{[Tiras otra vez.]}{}{5}{lf1 1, lf3 0}{-6}{} 
+{172}{¡Diantres! ¡Un TRES no! Es una puntuación pésima.}{}{5}{lf1 0}{-6}{lf1 1, lf3 1} 
+{173}{¡Un TRES! ¡Era imposible, pero lo hice igualmente!}{}{5}{lf1 1,lf3 1}{-53}{} 
+{174}{[Tiras otra vez.]}{}{-4}{lf1 1, lf3 0}{-6}{} 
+{175}{Yo intentar otra.}{}{-4}{lf1 0}{-6}{lf1 1, lf3 1} 
+{176}{¡Yo ganar jeeee!}{}{-4}{lf1 1,lf3 1}{-53}{} 
+{177}{¡Ojos de Serpiente¡ Habéis sacado un UNO y un UNO.}{Habéis sacado un UNO y un UNO.}{}{}{}{} 
+{178}{¡Dichosos dados!}{}{5}{lf2 0}{-56}{} 
+{179}{¡Dichosos dados!}{}{5}{lf2 1}{-56}{} 
+{180}{¡Oooh nooooooo!}{}{-4}{lf2 0}{-56}{} 
+{181}{¡Oooh nooooooo!}{}{-4}{lf2 1}{-56}{} 
+{182}{}{}{}{}{}{} 
+{183}{}{}{}{}{}{} 
+{184}{}{}{}{}{}{} 
+{185}{¡Maldita sea! Habéis ganado.}{¡Maldita sea! Habéis ganado.}{}{}{}{} 
+{186}{[Lo intentas de nuevo]}{}{1}{gv1019 500}{-59}{$$ 500} 
+{187}{[Lo intentas de nuevo]}{}{1}{gv1019 1000}{-59}{$$ 1000} 
+{188}{[Lo intentas de nuevo]}{}{1}{gv1019 1500}{-59}{$$ 1500} 
+{189}{}{}{}{}{}{} 
+{190}{}{}{}{}{}{} 
+{191}{}{}{}{}{}{} 
+{192}{}{}{}{}{}{} 
+{193}{}{}{}{}{}{} 
+{194}{}{}{}{}{}{} 
+{195}{}{}{}{}{}{} 
+{196}{Habéis perdido, amigo mío.}{Habéis perdido, amiga mía.}{}{}{}{} 
+{197}{[Lo intentas de nuevo]}{}{1}{gv1019 500, $$ 1000}{-59}{$$ -500} 
+{198}{[Lo intentas de nuevo]}{}{1}{gv1019 1000, $$ 2000}{-59}{$$ -1000} 
+{199}{[Lo intentas de nuevo]}{}{1}{gv1019 1500, $$ 3000}{-59}{$$ -1500} 
+{200}{[Lo intentas de nuevo]}{}{1}{gv1019 500, $$ -999}{231}{$$ -500} 
+{201}{[Lo intentas de nuevo]}{}{1}{gv1019 1000, $$ -1999}{231}{$$ -1000} 
+{202}{[Lo intentas de nuevo]}{}{1}{gv1019 1500, $$ -2999}{231}{$$ -1500} 
+{203}{}{}{}{}{}{} 
+{204}{}{}{}{}{}{} 
+{205}{}{}{}{}{}{} 
+{206}{}{}{}{}{}{} 
+{207}{Yo no juego por menos de 500 monedas. ¿Cuál es vuestra apuesta?}{Yo no juego por menos de 500 monedas. ¿Cuál es vuestra apuesta?}{}{}{}{} 
+{208}{[500 monedas por partida]}{}{1}{$$ 500}{216}{gv1019 500} 
+{209}{[1.000 monedas por partida]}{}{1}{$$ 1000}{216}{gv1019 1000} 
+{210}{[1.500 monedas por partida]}{}{1}{$$ 1500}{216}{gv1019 1500} 
+{211}{Lo siento, no puedo permitirme esa apuesta.}{}{5}{$$ -499}{0}{} 
+{212}{Yo no tener monedas.}{}{-4}{$$ -499}{0}{} 
+{213}{F:}{}{1}{}{0}{} 
+{214}{}{}{}{}{}{} 
+{215}{}{}{}{}{}{} 
+{216}{Lanza para establecer tu puntuación.}{Lanza para establecer tu puntuación.}{}{}{}{} 
+{217}{[Lanzar el dado.]}{}{1}{lf 7 0}{-9}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0} 
+{218}{[Lanzar el dado.]}{}{1}{lf 7 1, lc 2 0}{177}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lf 7 0} 
+{219}{[Lanzar el dado.]}{}{1}{lf 7 1, lc 2 6}{72}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lc 2 7} 
+{220}{[Lanzar el dado.]}{}{1}{lf 7 1, lc 2 7}{100}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lc 2 8} 
+{221}{[Lanzar el dado.]}{}{1}{lf 7 1, lc 2 8}{44}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lc 2 9} 
+{222}{[Lanzar el dado.]}{}{1}{lf 7 1, lc 2 9}{121}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lc 2 10} 
+{223}{Cambiar las apuestas.}{}{1}{lf 7 0}{207}{} 
+{224}{Cambiar las apuestas.}{}{1}{lf 7 1}{207}{} 
+{225}{He de retirarme.}{}{5}{}{0}{lf 17 1} 
+{226}{Yo marchar ahora.}{}{-4}{}{0}{lf 17 1} 
+{227}{}{}{}{}{}{} 
+{228}{}{}{}{}{}{} 
+{229}{Bien, quizás volváis cuando tengáis un poco más de valor, ¿eh?}{Bien, quizás volváis cuando tengáis un poco más de valor, ¿eh?}{}{}{}{} 
+{230}{E:}{}{1}{}{0}{lf 17 1} 
+{231}{Vuestros fondos, Señor, no son suficientes para tirar los dados. Yo pensaría en cambiar las apuestas.}{Vuestros fondos, Señora, no son suficientes para tirar los dados. Yo pensaría en cambiar las apuestas.}{}{}{}{} 
+{232}{Cambiemos las apuestas.}{}{5}{$$ 500}{207}{} 
+{233}{Maz monedas, ¡maz monedas ahora!}{}{-4}{$$ 500}{207}{} 
+{234}{F:}{}{1}{}{0}{lf 17 1} 
+{235}{E:}{}{1}{}{0}{lf 17 1} 
+{236}{}{}{}{}{}{} 
+{237}{}{}{}{}{}{} 
+{238}{}{}{}{}{}{} 
+{239}{}{}{}{}{}{} 
+{240}{}{}{}{}{}{} 
+{241}{[Este caballero moreno te mira con un aire de desprecio, mientras hace malabarismos con un par de dados en su mano izquierda.] ¿Sí? ¿Qué queréis de mí?}{[Este caballero moreno te mira con un aire de desprecio, mientras hace malabarismos con un par de dados en su mano izquierda.] ¿Sí? ¿Qué queréis de mí?}{}{}{}{}
+{242}{Se dice por ahí que tenéis un barco. Quiero jugar por él.}{}{5}{gf2469 1, tr8 3}{285}{}
+{243}{Yo querer jugar,. ¿yo ganar barco para mí?}{}{-4}{gf2469 1}{0}{lf21 1, fl 325}
+{244}{Se dice por ahí que tenéis un barco. Quiero jugar por él.}{}{5}{gf2469 1, tr8 -2}{315}{}
+{245}{No sé. ¿Quién sois?}{}{5}{gf2470 1}{275}{}
+{246}{No sé. ¿Quién sois?}{}{5}{gf2471 1, gf2469 0}{275}{}
+{247}{No sé. ¿Quién sois?}{}{5}{gf2471 0, gf2470 0, gf2469 0}{255}{}
+{248}{Yo no saber. ¿Quién ser tú?}{}{-4}{gf2469 0}{0}{lf21 1, fl 325}
+{253}{Yo tener que marchar. Adiós.}{}{-4}{}{0}{}
+{254}{Nada. Buenos días, señor.}{}{5}{}{0}{}
+{255}{Ja. Soy el Rey de los Dados, Capitán Killian Drake, chico. Preguntad por ahí al viejo Teach si queréis confirmación de mis habilidades.}{a. Soy el Rey de los Dados, Capitán Killian Drake, chica. Preguntad por ahí al viejo Teach si queréis confirmación de mis habilidades.}{}{}{}{}
+{256}{Lo haré. Buen día.}{}{5}{}{0}{lf23 1, lf22 1}
+{257}{Preferiría no hablar con ese viejo borracho, si se puede evitar.}{}{5}{}{265}{}
+{265}{Entiendo. Bien, si no hay nada más...}{Entiendo. Bien, si no hay nada más...}{}{}{}{}
+{266}{¿Qué tal una partida de dados?}{}{5}{lf 16 0}{1}{}
+{274}{E:}{}{1}{}{0}{}
+{275}{Soy el Capitán Killian Drake, Rey de los Dados, chico. ¿Estáis interesado en perder algo de dinero a mi favor?}{Soy el Capitán Killian Drake, Rey de los Dados, chica. ¿Estáis interesada en perder algo de dinero a mi favor?}{}{}{}{}
+{276}{¿Capitán? ¿Estaríais dispuesto a jugaros vuestro barco?}{}{5}{tr8 3}{285}{}
+{277}{¿Capitán? ¿Estaríais dispuesto a jugaros vuestro barco?}{}{5}{tr8 -3}{315}{}
+{284}{Hoy no. Buenos días.}{}{5}{}{0}{lf18 1, lf22 1}
+{285}{¡Ah! ¡Un tonto de los que a mí me gustan! Las apuestas empezarían bastante altas: 50.000 monedas.}{¡Ah! ¡Un tonto de los que a mí me gustan! Las apuestas empezarían bastante altas: 50.000 monedas.}{}{}{}{}
+{286}{No lo haría de otro modo. ¿Procedemos?}{}{5}{$$50000}{295}{re+10}
+{287}{Ahora mismo no alcanzo a tener esa cantidad, señor.}{}{5}{$$-50000}{320}{}
+{294}{Quizás vuelva más tarde. Buen día.}{}{5}{}{0}{lf19 1, lf22 1}
+{295}{Vuestras bravatas me impresionan señor. Tirad para ver que sacáis, si queréis. [Te entrega los dados.]}{Vuestras bravatas me impresionan señora. Tirad para ver que sacáis, si queréis. [Te entrega los dados.]}{}{}{}{}
+{296}{[Lanzar el dado.]}{}{5}{}{300}{}
+{300}{¡Por los dioses! ¡No puede ser! ¡Un siete! No es posible con estos dad... Quiero decir, ése fue un lanzamiento muy afortunado. [Aprieta los dientes.] Aplaudo vuestra habilidad, señor. Aquí está la escritura de la Sombra Gitana.}{¡Por los dioses! ¡No puede ser! ¡Un siete! No es posible con estos dad... Quiero decir, ése fue un lanzamiento muy afortunado. [Aprieta los dientes.] Aplaudo vuestra habilidad, señora. Aquí está la escritura de la Sombra Gitana.}{}{}{}{in-5681, gf2473 1, re-15}
+{301}{Ha sido un placer. ¿Tal vez podamos volver a jugar?}{}{5}{}{310}{}
+{310}{Me parece que no. Sé cuando me han derrotado. Adiós, señor.}{Me parece que no. Sé cuando me han derrotado. Adiós, señora.}{}{}{}{}
+{311}{E:}{}{5}{}{0}{}
+{315}{Para apuestas tan altas, solamente jugaría con virtuosos del juego. Vos estáis algo lejos de ese nivel, diría yo.}{Para apuestas tan altas, solamente jugaría con virtuosos del juego. Vos estáis algo lejos de ese nivel, diría yo.}{}{}{}{lf20 1, lf22 1}
+{316}{¿Y si son apuestas normales, entonces?}{}{5}{}{1}{}
+{319}{Comprendo. Entonces me despediré.}{}{5}{}{0}{}
+{320}{Bien, si alguna vez llegáis a reunir esa cantidad de dinero, será un placer para mí quitárosla.}{Bien, si alguna vez llegáis a reunir esa cantidad de dinero, será un placer para mí quitárosla.}{}{}{}{}
+{321}{¿Qué tal una partida con apuestas más bajas?}{}{5}{}{1}{}
+{324}{Comprendo. Entonces me despediré.}{}{5}{}{0}{}
+{325}{Largo de aquí, imbécil. No jugaré con estúpidos, ni hablaré con ellos.}{Largo de aquí, imbécil. No jugaré con estúpidos, ni hablaré con ellos.}{}{}{}{}
+{330}{¿Sí, qué pasa ahora?}{¿Sí, qué pasa ahora?}{}{}{}{}
+{331}{Se dice por ahí que tenéis un barco. Quiero jugar por él.}{}{5}{gf2469 1, tr8 3}{285}{}
+{332}{¿Qué tal una partida de dados?}{}{5}{ gf2469 0, lf 16 0}{1}{}
+{333}{¿Dijisteis que erais un capitán? ¿Jugaríais por vuestro barco?}{}{5}{lf241 1, gf2471 1, gf2469 0, tr8 3}{285}{}
+{334}{¿Dijisteis que erais un capitán? ¿Jugaríais por vuestro barco?}{}{5}{lf24 1, gf2471 1, gf2469 0, tr8 -2}{315}{}
+{335}{¿Capitán? ¿Estaráis dispuesto a apostaros vuestro barco?}{}{5}{tr8 3, lf18 1}{285}{}
+{336}{¿Capitán? ¿Estaráis dispuesto a apostaros vuestro barco?}{}{5}{tr8 -3, lf18 1}{315}{}
+{337}{Tengo el dinero, y estoy aquí para coger vuestro barco.}{}{5}{lf19 1, $$50000}{300}{}
+{338}{Todavía no tengo las 50.000. ¿Qué tal una partida con apuestas más bajas?}{}{5}{lf19 1, $$-50000, lf4 0, lf 16 0}{1}{}
+{339}{He vuelto para jugar por vuestro barco.}{}{5}{lf20 1, tr8 3}{285}{}
+{340}{¿Qué tal una partida de dados?}{}{5}{tr8 -2, lf 16 0}{1}{}
+{341}{Se dice por ahí que tenéis un barco. Quiero jugar por él.}{}{5}{gf2469 1, tr8 -2}{315}{}
+{345}{E:}{}{1}{}{0}{}
+{350}{Si estáis aquí para intentar desplumarme de nuevo, ya podéis mejor olvidarlo. ¡Buenos días, señor!}{Si estáis aquí para intentar desplumarme de nuevo, ya podéis mejor olvidarlo. ¡Buenos días, señora!}{}{}{}{}
+

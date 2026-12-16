@@ -1,0 +1,76 @@
+{1}{¡Bienvenido, amigo aventurero!}{¡Bienvenida, amiga aventurera!}{}{}{}{ }
+{2}{W:}{}{1}{lf1 0}{10}{lf1 1 }
+{3}{Quisiera hablar con vos sobre la Daga de Xerxes...}{}{5}{lf1 1, lf2 0, lf3 0}{160}{ }
+{4}{Necesito que consigáis la Daga para mí, después de todo...}{}{5}{lf2 1, lf3 0}{180}{ }
+{9}{E:}{}{1}{}{0}{ }
+{10}{¡Yo soy Jyheirad! ¡Noble guerrero de Guardallama! ¡Estos son mis valientes compañeros, Morrawynd, R'yn-Diak y Frondo! ¿Quién sois vos?}{¡Yo soy Jyheirad! ¡Noble guerrero de Guardallama! ¡Estos son mis valientes compañeros, Morrawynd, R'yn-Diak y Frondo! ¿Quién sois vos?}{}{}{}{ }
+{11}{Me llamo @pcname@.}{}{5}{}{20}{ }
+{12}{¡Yo ser @pcname@!}{}{-4}{}{0}{fl 190}
+{20}{¿Podríais decirme cuál es vuestra misión? ¿Estáis aquí para recuperar la famosa Daga de Xerxes?}{¿Podríais decirme cuál es vuestra misión? ¿Estáis aquí para recuperar la famosa Daga de Xerxes?}{}{}{}{ }
+{21}{Sí, de hecho, sí.}{}{5}{qa1103 1}{30}{ }
+{22}{Uh... Pues sí.}{}{5}{qu1103 0}{30}{ }
+{23}{Uh, no. ¿Por qué lo preguntáis?}{}{5}{}{200}{ }
+{30}{¡Todos nosotros estamos aquí por el mismo propósito! Hemos sido enviados por el mismísimo Barón Sug para recuperar la Daga! ¡Una fortuna considerable nos aguarda a nuestro retorno!}{¡Todos nosotros estamos aquí por el mismo propósito! Hemos sido enviados por el mismísimo Barón Sug para recuperar la Daga! ¡Una fortuna considerable nos aguarda a nuestro retorno!}{}{}{}{ }
+{31}{Yo estoy aquí para un propósito mucho más noble que el dinero...}{}{5}{ps12, qa1103 1}{40}{ }
+{32}{Bueno, intento recuperarla... ¿Vais a tratar de detenerme?}{}{5}{}{0}{fl 170}
+{33}{Yo estoy aquí para un propósito mucho más noble que el dinero...}{}{5}{ps-11, qa1103 1}{0}{fl 191}
+{39}{E:}{}{1}{}{0}{ }
+{40}{[Parece impresionado.] ¿De verdad? ¿Y cuál puede ser?}{[Parece impresionado.] ¿De verdad? ¿Y cuál puede ser?}{}{}{}{ }
+{41}{Necesito la espada para matar a un demonio abominable.}{}{5}{}{50}{ }
+{42}{¡Fuerzas demoníacas consumirán el mundo a menos que tenga la Daga!}{}{5}{}{70}{ }
+{50}{¡¿Un demonio de clase inferior? ¡¡Ja!! ¡Hay muchas formas de matar demonios, amigo mío! ¡La fortuna que podemos ganar no es fácilmente desdeñable por vuestra necesidad de encontrar una forma rápida de eliminar a un demonio!}{¡¿Un demonio de clase inferior? ¡¡Ja!! ¡Hay muchas formas de matar demonios, amiga mía! ¡La fortuna que podemos ganar no es fácilmente desdeñable por vuestra necesidad de encontrar una forma rápida de eliminar a un demonio!}{}{}{}{ }
+{51}{¡Una ciudad entera ha sido hecha prisionera por esta bestia maligna!}{}{5}{}{100}{ }
+{52}{La Daga es la única forma segura de matar a este demonio.}{}{5}{}{60}{ }
+{60}{¡Parece que vos mismo vais detrás de una pequeña fortuna! ¡Cualquier hechicero conoce cincuenta maneras posibles de eliminar demonios! ¡Os deseo suerte en vuestras aventuras, pero no os voy a poner las cosas nada fáciles!}{¡Parece que vos mismo vais detrás de una pequeña fortuna! ¡Cualquier hechicero conoce cincuenta maneras posibles de eliminar demonios! ¡Os deseo suerte en vuestras aventuras, pero no os voy a poner las cosas nada fáciles!}{}{}{}{ }
+{61}{¿Estáis loco? ¡Esto no es ningún mundo de fantasía, es la vida real!}{}{5}{}{0}{re-5, fl 150}
+{69}{Buena suerte para vos también.}{}{5}{}{0}{ }
+{70}{¡Por el gran Dios Bhuul! [Golpea su puño contra su otra mano.] ¿Cuál es la naturaleza de esa bestia?}{¡Por el gran Dios Bhuul! [Golpea su puño contra su otra mano.] ¿Cuál es la naturaleza de esa bestia?}{}{}{}{ }
+{71}{¡Ronda por la noche, alimentándose de los corazones de sus víctimas!}{}{5}{lf4 0}{130}{ }
+{72}{¡Consume la fuerza vital de sus víctimas con sólo mirarles fijamente!}{}{5}{}{80}{ }
+{73}{¡Ronda por la noche, alimentándose de los corazones de sus víctimas!}{}{5}{lf4 1}{120}{lf3 1 }
+{80}{[Se golpea la mejilla pensativo.] ¿Y aumenta su poder después de cada muerte?}{[Se golpea la mejilla pensativo.] ¿Y aumenta su poder después de cada muerte?}{}{}{}{ }
+{81}{¡Sí! ¡Y ya tiene el tamaño de una pequeña montaña!}{}{5}{lf4 1}{120}{lf3 1 }
+{82}{¡Sí! ¡Y ya tiene el tamaño de una pequeña montaña!}{}{5}{lf4 0}{140}{ }
+{83}{¡Su manjar favorito es la fuerza vital de niños pequeños!}{}{5}{}{90}{ }
+{90}{¡Dios! ¡Debemos detener a esa bestia ahora mismo! ¡Malditas sean nuestras miserables fortunas! Esperad aquí, regresaremos con la Daga!}{¡Dios! ¡Debemos detener a esa bestia ahora mismo! ¡Malditas sean nuestras miserables fortunas! Esperad aquí, regresaremos con la Daga!}{}{}{}{ }
+{91}{Que los dioses os acompañen...}{}{5}{}{-4}{ }
+{92}{Muchas gracias, pero creo que puedo valerme sin ayuda...}{}{5}{}{0}{lf2 1, fl 151}
+{100}{¿Sólo una ciudad? ¡Pensaba que ese demonio estaba amenazando al mundo entero!}{¿Sólo una ciudad? ¡Pensaba que ese demonio estaba amenazando al mundo entero!}{}{}{}{ }
+{101}{¿No es suficientemente importante salvar una ciudad?}{}{5}{}{110}{lf3 1 }
+{102}{¡La ciudad más grande del mundo! ¡Y ya ha destruido otras!}{}{5}{}{70}{lf4 1 }
+{110}{Por supuesto que sí... Pero hay muchas formas de matar a un demonio, amigo. ¡Parece que vos mismo vais detrás de una pequeña fortuna! ¡Os deseo suerte en vuestras aventuras, pero no os voy a poner las cosas nada fáciles!}{Por supuesto que sí... Pero hay muchas formas de matar a un demonio, amiga. ¡Parece que vos misma vais detrás de una pequeña fortuna! ¡Os deseo suerte en vuestras aventuras, pero no os voy a poner las cosas nada fáciles!}{}{}{}{ }
+{111}{¿Estáis loco? ¡Esto no es ningún mundo de fantasía, es la vida real!}{}{5}{}{0}{re-5, fl 150}
+{119}{Buena suerte a vos también.}{}{5}{}{0}{ }
+{120}{[Da la sensación de que no te cree.] ¡Ja! ¡A mí me parece más bien un demonio domesticado, amigo mío! "Fuerzas demoníacas consumirán el mundo entero"! ¡De verdad! ¡Tal y como yo lo veo, vos mismo vais tras una pequeña fortuna! ¡Os deseo suerte en vuestras aventuras, pero no os voy a poner las cosas nada fáciles!}{[Da la sensación de que no te cree.] ¡Ja! ¡A mí me parece más bien un demonio domesticado, amigo mío! "Fuerzas demoníacas consumirán el mundo entero"! ¡De verdad! ¡Tal y como yo lo veo, vos misma vais tras una pequeña fortuna! ¡Os deseo suerte en vuestras aventuras, pero no os voy a poner las cosas nada fáciles!}{}{}{}{ }
+{121}{¿Estáis loco? ¡Esto no es ningún mundo de fantasía, es la vida real!}{}{5}{}{0}{re-5, fl 150}
+{129}{Buena suerte a vos también.}{}{5}{}{0}{ }
+{130}{¿Mata a sus víctimas de una en una? ¡Eso no parece una gran amenaza para el mundo!}{¿Mata a sus víctimas de una en una? ¡Eso no parece una gran amenaza para el mundo!}{}{}{}{ }
+{131}{¿Qué? ¿Cómo podéis decir eso? ¡Cada vida es sagrada!}{}{5}{}{110}{lf3 1 }
+{132}{Nunca he dicho que mate una persona cada vez, ¡mata a miles!}{}{5}{}{90}{ }
+{140}{¿Una pequeña montaña? Eso parece un poco... ridículo.}{ ¿Una pequeña montaña? Eso parece un poco... ridículo.}{}{}{}{ }
+{141}{¡¿Es ridículo cuando roba la vida a pequeños bebés?!}{}{5}{}{90}{ }
+{142}{Tal vez sea más bien una colina que una montaña.}{}{5}{}{120}{ }
+{150}{Haré como si no hubiese oído lo que habéis dicho, amigo mío. ¡Estáis obviamente muy emocionado por la misión! ¡Os deseo suerte, como supongo que nos la deseáis a mí y a mis compañeros!}{Haré como si no hubiese oído lo que habéis dicho, amiga. ¡Estáis obviamente muy emocionada por la misión! ¡Os deseo suerte, como supongo que nos la deseáis a mí y a mis compañeros!}{}{}{}{ }
+{151}{Os deseo suerte entonces.}{Os deseo suerte entonces.}{}{}{}{ }
+{160}{¿Sí, qué deseáis? Nos estamos preparando para recuperar la Daga, incluso ahora.}{¿Sí, qué deseáis? Nos estamos preparando para recuperar la Daga, incluso ahora.}{}{}{}{ }
+{161}{Estoy aquí por un propósito mucho más noble que el dinero...}{}{5}{ps12, qa1103 1}{40}{ }
+{162}{Bueno, quiero recuperarla... ¿Vais a intentar detenerme?}{}{5}{}{0}{fl 170}
+{163}{Estoy aquí por un propósito mucho más noble que el dinero...}{}{5}{ps-11, qa1103 1}{0}{fl 191}
+{169}{E:}{}{1}{}{0}{ }
+{170}{¡Por supuesto que no! Os deseo suerte en vuestro propósito, al igual que seguramente nos la deseáis a nosotros!}{¡Por supuesto que no! Os deseo suerte en vuestro propósito, al igual que seguramente nos la deseáis a nosotros!}{}{}{}{ }
+{180}{¡Desde luego! ¡Esperad aquí y regresaré con la Daga!}{¡Desde luego! ¡Esperad aquí y regresaré con la Daga!}{}{}{}{ }
+{181}{Estaré esperando.}{}{5}{}{-4}{ }
+{190}{¡Oh, un tonto del pueblo! ¡Bienvenido, amigo!}{Oh, una tonta del pueblo! ¡Bienvenida, amiga!}{}{}{}{ }
+{191}{Bueno, entonces, os deseo suerte en vuestro propósito, ¡como seguramente vos nos la deseáis a nosotros!}{Bueno, entonces, os deseo suerte en vuestro propósito, ¡como seguramente vos nos la deseáis a nosotros!}{}{}{}{ }
+{200}{¡Ésa es la razón por la que estamos aquí, amigo mío! ¡Hemos sido enviados por el mismísimo Barón Sug para recuperar la Daga! ¡Una considerable fortuna aguarda a nuestro triunfal retorno!}{¡Ésa es la razón por la que estamos aquí, amiga mía! ¡Hemos sido enviados por el mismísimo Barón Sug para recuperar la Daga! ¡Una considerable fortuna aguarda a nuestro triunfal retorno!}{}{}{}{ }
+{201}{Yo... uh... Me confundí. Estoy aquí por la Daga. Por una noble causa...}{}{5}{ps12, qa1103 1}{40}{ }
+{202}{Yo... uh... Me confundí. Estoy aquí por la Daga. Por una noble causa...}{}{5}{ps-11, qa1103 1}{0}{fl 191}
+{209}{Buena suerte, entonces.}{}{5}{}{0}{ }
+{210}{¡Aquí está la Daga, amigo mío! ¡Qué los dioses aceleren vuestro viaje!}{¡Aquí está la Daga, amigo mío! ¡Qué los dioses aceleren vuestro viaje!}{}{}{}{in -2021, gf2628 1, gf2630 1 }
+{211}{Gracias.}{}{5}{}{0}{lf3 1 }
+{220}{Gracias por vuestra ayuda, amigo, pero me temo que habéis llegado demasiado tarde...}{Gracias por vuestra ayuda, amiga, pero me temo que habéis llegado demasiado tarde...}{}{}{}{ }
+{221}{¿A qué os referís?}{}{5}{}{225}{ }
+{225}{Estoy muerto...}{Estoy muerto...}{}{}{}{ }
+{230}{¡Gracias por resucitarme, amigo mío!}{¡Gracias por resucitarme, amiga mía!}{}{}{}{ }
+{231}{No hay de qué.}{}{5}{}{0}{lf5 1 }
+

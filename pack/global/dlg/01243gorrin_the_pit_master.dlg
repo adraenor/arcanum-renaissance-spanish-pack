@@ -1,0 +1,111 @@
+{1}{[El viejo que hay ante ti es delgado y está lleno de cicatrices.] Ten cuidado, muchacho. Éste no es lugar para debiluchos. Tal vez sea mejor que te vayas...}{[El viejo que hay ante ti es delgado y está lleno de cicatrices.] Ten cuidado, muchacha. Éste no es lugar para debiluchas. Tal vez sea mejor que te vayas...}{}{}{}{}
+{2}{¿En serio? ¿Y quién sois vos para pensar eso?}{}{5}{}{10}{lf2 1}
+{3}{No pretendo molestaros. ¿Puedo preguntar quién sois?}{}{5}{}{15}{}
+{4}{Uh... ¿Quién tú, viejo?}{}{-4}{}{20}{lf2 1}
+{10}{[Te mira silenciosamente, y luego sonríe.] Ése es el espíritu, muchacho. ¡Tal vez no seas un debilucho! Yo soy Gorrin, el jefe del Foso. ¿Qué haces aquí?}{[Te mira silenciosamente, y luego sonríe.] Ése es el espíritu, muchacha. ¡Tal vez no seas una debilucha! Yo soy Gorrin, el jefe del Foso. ¿Qué haces aquí?}{}{}{}{}
+{11}{Sólo echo un vistazo, Gorrin. ¿Qué es este "foso"?}{}{5}{}{39}{}
+{12}{E:}{}{5}{}{0}{}
+{15}{[Se ríe de ti.] No, no puedes. Tus modales de señorito no te darán beneficios aquí, gallina. Te recomiendo que busques otro sitio para hacerte el idiota. [Se da la vuelta.]}{[Se ríe de ti.] No, no puedes. Tus modales de señorita no te darán beneficios aquí, gallina. Te recomiendo que busques otro sitio para hacerte la idiota. [Se da la vuelta.]}{}{}{}{}
+{16}{Mi paciencia se agota, viejo. Quiero saber quién eres.}{}{5}{}{10}{lf2 1}
+{17}{Lo lamento. Me marcharé...}{}{5}{}{}{lf1 1, fl 25}
+{20}{¡Sangre y ceniza! ¡Un medio-tonto! Ni siquiera el viejo Gorrin tiene el corazón de escupir en TU ojo. ¿Qué quieres?}{¡Sangre y ceniza! ¡Una media-tonta! Ni siquiera el viejo Gorrin tiene el corazón de escupir en TU ojo. ¿Qué quieres?}{}{}{}{}
+{21}{¿Qué ser este lugar, Guarrin?}{}{-4}{}{39}{}
+{22}{E:}{}{-4}{}{0}{}
+{25}{Hazlo. Y no regreses hasta que tengas pelotas y dejes de actuar como un culo noble.}{Hazlo. Y no regreses hasta que tengas agallas y dejes de actuar como un culo noble.}{}{}{}{}
+{27}{¡Ah! Pero si es el gallina debilucho. ¿No te dije que no regresaras, chico? A ver si vas a despeinarte y todo...}{¡Ah! Pero si es la gallina debilucha. ¿No te dije que no regresaras, muchacha? A ver si vas a despeinarte y todo...}{}{}{}{}
+{28}{Tus burlas ya me están cansando, viejo. Te sugiero que pares. Ahora.}{}{5}{}{10}{lf2 1, lf1 0}
+{29}{De nuevo... Lo siento. Me marcharé...}{}{-4}{}{}{lf1 1, fl 328}
+{32}{Hola, muchacho. ¿Qué te trae de regreso?}{Hola, chica. ¿Qué te trae de regreso?}{}{}{}{}
+{33}{K:}{}{1}{}{44}{}
+{34}{E:}{}{1}{}{0}{}
+{39}{Esto es el Foso, muchacho. Si existe algún problema entre dos residentes de la isla, éste es el lugar donde suele resolverse. O aquí, o por mediación de Thorvald Dos Piedras. La gente hace un montón de apuestas, y hay unos cuantos hombres y mujeres que hacen progresos en la isla luchando aquí continuamente...}{Esto es el Foso, chica. Si existe algún problema entre dos residentes de la isla, éste es el lugar donde suele resolverse. O aquí, o por mediación de Thorvald Dos Piedras. La gente hace un montón de apuestas, y hay unos cuantos hombres y mujeres que hacen progresos en la isla luchando aquí continuamente...}{}{}{}{}
+{40}{K:}{}{1}{}{44}{}
+{41}{E:}{}{1}{}{0}{}
+{44}{¿Qué necesitas saber, muchacho?}{¿Qué necesitas saber, chica?}{}{}{}{}
+{45}{Estoy buscando entrenamiento para ser Hábil en combate Cuerpo a Cuerpo, Gorrin...}{}{5}{lf6 1, tr 2 -1}{155}{et 2 129}
+{46}{¿Qué hacéis aquí, Gorrin?}{}{5}{lf3 0}{85}{}
+{47}{Estoy buscando a unos enanos... ¿Con quién debo hablar sobre eso?}{}{5}{lf3 0, gf2727 0}{90}{}
+{48}{¿Quién es Thorvald Dos Piedras?}{}{5}{lf3 0, gf2727 0}{60}{}
+{49}{¿Cómo se programan las luchas?}{}{5}{gf1060 0, lf5 0, lf3 0}{69}{}
+{50}{Quiero programar una pelea...}{}{5}{gf1060 1, lf5 0, lf3 0}{75}{}
+{51}{Quiero luchar ahora, Gorrin.}{}{5}{lf5 1, lf3 0}{80}{}
+{52}{¿Tú en-trenar cu-er-po a cu-er-po, Guarrin...?}{}{-4}{lf6 1, tr 2 -1}{155}{et 2 129}
+{53}{¿Qué hacer, Guarrin? ¿Pelear?}{}{-4}{lf3 0}{85}{}
+{54}{Buscar enanos. ¿Tú ver enanos, Guarrin?}{}{-4}{lf3 0, gf2727 0}{90}{}
+{55}{¿Quién  Th-h-orva-ald Dos Perras?}{}{-4}{lf3 0, gf2727 0}{60}{}
+{56}{¡Yo querer luchar!}{}{-4}{gf1060 0, lf5 0, lf3 0}{69}{}
+{57}{¡Yo poder luchar ahora!}{}{-4}{gf1060 1, lf5 0, lf3 0}{75}{}
+{58}{¡Yo luchar en foso ahora, Guarrin!}{}{-4}{lf5 1, lf3 0}{80}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{¿Thorvald Dos Piedras? Es quién maneja las cosas en esta isla. Un enano duro... ha estado aquí durante más tiempo que cualquiera de nosotros, y nadie cuestiona lo que dice. Tiene a un medio-ogro grandote llamado Ogdin Puños Grandes para asegurarse de que todo siga así.}{¿Thorvald Dos Piedras? Es quién maneja las cosas en esta isla. Un enano duro... ha estado aquí durante más tiempo que cualquiera de nosotros, y nadie cuestiona lo que dice. Tiene a un medio-ogro grandote llamado Ogdin Puños Grandes para asegurarse de que todo siga así.}{}{}{}{}
+{61}{K:}{}{1}{}{44}{}
+{62}{E:}{}{1}{}{0}{}
+{69}{¿Quieres intentarlo en el foso, eh muchacho? Para eso tienes que hablar con Ogdin Puños Grandes. Es el segundo al mando después de Thorvald, y Thorvald es quien decide las cosas por aquí. Te lo advierto, muchacho... no te metas en el foso a menos que estés dispuesto a que te arrastren fuera. ¿Entiendes lo que quiero decir?}{¿Quieres intentarlo en el foso, eh muchacha? Para eso tienes que hablar con Ogdin Puños Grandes. Es el segundo al mando después de Thorvald, y Thorvald es quien decide las cosas por aquí. Te lo advierto, chica... no te metas en el foso a menos que estés dispuesta a que te arrastren fuera. ¿Entiendes lo que quiero decir?}{}{}{}{}
+{70}{Claramente. Hablaré con Ogdin al respecto. Unas preguntas más...}{}{5}{}{44}{}
+{72}{¡Bien! ¡Yo hablar con Oggin! ¡Más preguntas!}{}{-4}{}{44}{}
+{73}{E:}{}{1}{}{0}{}
+{75}{¿En serio? ¿Ogdin te envió aquí para luchar, chico? ¡No sé si eso significa que le gustas o te odia! [El viejo se ríe.] No importa... ¡Ya veremos de qué estás hecho! Lucharás con lo que sea que tengas. Aparte de eso no hay reglas. Sólo una persona sale del foso, chico. ¿Estás listo para luchar?}{¿En serio? ¿Ogdin te envió aquí para luchar, chica? ¡No sé si eso significa que le gustas o te odia! [El viejo se ríe.] No importa... ¡Ya veremos de qué estás hecha! Lucharás con lo que sea que tengas. Aparte de eso no hay reglas. Sólo una persona sale del foso, chica. ¿Estás lista para luchar?}{}{}{}{}
+{76}{Lo tendré en mente, Gorrin. Lucharé ahora... Envíame dentro...}{}{5}{}{-23}{}
+{77}{K:}{}{5}{}{0}{lf5 1}
+{78}{¡Bien Guarrin! Tú enviar yo a pelear...}{}{-4}{}{-23}{}
+{79}{K:}{}{-4}{}{0}{lf5 1}
+{80}{Muy bien entonces, muchacho. Te enviaré dentro. Buena suerte... La vas a necesitar...}{Muy bien entonces, chica.  Pasa por esta puerta que está justo detrás de mí. Buena suerte... La vas a necesitar...}{}{}{}{}
+{81}{Estoy a punto...}{}{5}{}{-23}{}
+{82}{¡A LUCHAR!}{}{-4}{}{-23}{}
+{85}{¿Yo? Soy el amo del foso... hace años solía ser un luchador. Superviso todas las peleas y me aseguro de que nadie entre sin permiso. He sido leal a Thorvald durante mucho tiempo, y él cuida de los suyos...}{¿Yo? Soy el amo del foso... hace años solía ser un luchador. Superviso todas las peleas y me aseguro de que nadie entre sin permiso. He sido leal a Thorvald durante mucho tiempo, y él cuida de los suyos...}{}{}{}{lf6 1}
+{86}{Así que solías pelear. Estoy buscando entrenamiento para ser Hábil en combate Cuerpo a Cuerpo...}{}{5}{lf6 1, tr 2 -1}{155}{et 2 129}
+{87}{¿Tú saber pelear? Tú en-trenar yo especio-lista cu-er-po a cu-er-po...?}{}{-4}{lf6 1, tr 2 -1}{155}{et 2 129}
+{88}{K:}{}{1}{}{44}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{¿Enanos? El único enano que hay por aquí es Thorvald Dos Piedras. Aunque si hubiera más, el viejo Thorvald es el único que importaría...}{¿Enanos? El único enano que hay por aquí es Thorvald Dos Piedras. Aunque si hubiera más, el viejo Thorvald es el único que importaría...}{}{}{}{}
+{91}{K:}{}{1}{}{44}{}
+{92}{E:}{}{1}{}{0}{}
+{96}{¡Enhorabuena, muchacho! Borag era uno de los luchadores más duros... Lo has hecho muy bien allí. ¿Irás a hablar con Thorvald ahora mismo?}{¡Enhorabuena, chica! Borag era uno de los luchadores más duros... Lo has hecho muy bien allí. ¿Irás a hablar con Thorvald ahora mismo?}{}{}{}{}
+{97}{¿No hay luchadores decentes por aquí, Gorrin?}{}{5}{}{105}{}
+{98}{Sí. Buenos días, Gorrin...}{}{5}{}{}{lf4 1, fl 103}
+{99}{¡Yo querer luchar más!}{}{-4}{}{105}{}
+{100}{¡Yo marchar ahora, Guarrin! ¡A-iós!}{}{-4}{}{}{lf4 1, fl 103}
+{103}{Qué lástima... no hemos visto un luchador como tú en mucho tiempo. ¡Regresa cuando quieras!}{Qué lástima... no hemos visto una luchadora como tú en mucho tiempo. ¡Regresa cuando quieras!}{}{}{}{}
+{105}{¡JA! ¡Tú eres un buen perro de pelea y yo he visto muchos! ¡Ve dentro! Habrá otra pelea esperándote...}{¡JA! ¡Eres una buena perra de pelea y yo he visto muchos! ¡Ve dentro! Habrá otra pelea esperándote...}{}{}{}{}
+{106}{Eso haré...}{}{5}{}{-23}{}
+{107}{¡Bien!}{}{-4}{}{-23}{}
+{109}{¡Has vuelto a ganar! ¿Quieres volver a probar tu valor?}{¡Has vuelto a ganar! ¿Quieres volver a probar tu valor?}{}{}{}{}
+{110}{Claro... Si tienes algún luchador para retarme...}{}{5}{}{105}{}
+{112}{¡Sí! ¡Pelea! ¡Pelea!}{}{-4}{}{105}{}
+{113}{E:}{}{1}{}{}{lf4 1, fl 103}
+{114}{¡Nunca he visto algo semejante! ¡Eres un perro loco, un maníaco! ¡El foso nunca ha visto un luchador con tanto coraje!}{¡Nunca he visto algo semejante! ¡Eres una perra loca, una maníaca! ¡El foso nunca ha visto una luchadora con tanto coraje!}{}{}{}{}
+{115}{¿Quién es el siguiente, Gorrin?}{}{5}{}{119}{}
+{116}{¡Más pelea! ¡Más pelea!}{}{-4}{}{119}{}
+{119}{Nadie sería tan tonto como para luchar contra ti, muchacho. Te has deshecho de los mejores. Yo diría que eso te convierte en el campeón. Imagino que la gente de por aquí no se interpondrá en tu camino...}{Nadie sería tan tonto como para luchar contra ti, chica. Te has deshecho de los mejores. Yo diría que eso te convierte en la campeona. Imagino que la gente de por aquí no se interpondrá en tu camino...}{}{}{}{rp 1042}
+{120}{K:}{}{1}{}{44}{lf3 1}
+{121}{Eso deberían. Buenos días, Gorrin.}{}{5}{}{0}{lf3 1}
+{122}{¡Bien, Guarrin! ¡Yo luchar mejor! ¡A-iós!}{}{-4}{}{0}{lf3 1}
+{123}{¡Ha regresado! ¿Quieres seguir peleando, muchacho?}{¡Ha regresado! ¿Quieres seguir peleando, chica?}{}{}{}{}
+{124}{Claro, Gorrin. Si encuentras a alguien que esté a mi altura...}{}{5}{}{105}{lf4 0}
+{125}{¡Sí! ¡Pelea! ¡Pelea!}{}{-4}{}{105}{lf4 0}
+{126}{Estoy buscando entrenamiento para ser Hábil en combate Cuerpo a Cuerpo, Gorrin...}{}{5}{lf6 1, tr 2 -1,}{155}{et 2 129}
+{127}{¿Tú en-trenar cu-er-po a cu-er-po, Guarrin...?}{}{-4}{lf6 1, tr 2 -1,}{155}{et 2 129}
+{128}{E:}{}{1}{}{0}{}
+{129}{Claro, chico. Sé como manejar las peleas. Pero va a costarte 500 monedas de oro. No hay nada gratis en la Isla de la Desesperación...}{Claro, muchacha. Sé como manejar las peleas. Pero va a costarte 500 monedas de oro. No hay nada gratis en la Isla de la Desesperación...}{}{}{}{}
+{130}{Claro. Aquí está el dinero... [Dáselo.]}{}{5}{$$500}{138}{$$-500}
+{131}{Ya veo. Tal vez regrese luego. Pero tengo más preguntas...}{}{5}{$$500}{44}{}
+{132}{No tengo el suficiente dinero ahora...}{}{5}{$$-499}{147}{}
+{133}{¡Sí! ¡Aquí dinero...! [Se lo das.]}{}{-4}{$$500}{138}{$$-500}
+{134}{Uh... tal vez luego. ¡Tener más preguntas!}{}{-4}{$$500}{44}{}
+{135}{No tener dinero ahora...}{}{-4}{$$-499}{147}{}
+{136}{E:}{}{1}{}{0}{}
+{138}{Bueno, cuando estás en una pelea, tienes que ponerte como... ¡NO! Fija tu vista en mí... bien. ¡Ahí está! Te estás convirtiendo en un gran luchador, chico...}{Bueno, cuando estás en una pelea, tienes que ponerte como... ¡NO! Fija tu vista en mí... bien. ¡Ahí está! Te estás convirtiendo en una gran luchadora, muchacha...}{}{}{}{tr 2 2, rq2179}
+{139}{Dime... ¿Quién entrena la Maestría de Cuerpo a Cuerpo?}{}{5}{}{142}{}
+{140}{Uh... ¿Quién Mastría Cuerpo-Cuerpo?}{}{-4}{}{142}{}
+{142}{No lo sé con certeza, chico. He estado mucho tiempo aquí. Su nombre podría ser Sir Garrick Pechofuerte, y estoy casi seguro que solía vivir en Dernholm. Te lo marcaré en el mapa si aún no sabes donde es. [Lo hace.] Intenta ir allí primero...}{No lo sé, muchacha. He estado mucho tiempo aquí. Su nombre podría ser Sir Garrick Pechofuerte, y estoy casi seguro que solía vivir en Dernholm. Te lo marcaré en el mapa si aún no sabes donde es. [Lo hace.] Intenta ir allí primero...}{}{}{}{ru 2164, mm 5}
+{143}{Gracias, Gorrin. ¿Unas preguntas más?}{}{5}{}{44}{}
+{144}{¡Bien, Guarrin! ¿Más preguntas?}{}{-4}{}{44}{}
+{145}{E:}{}{1}{}{0}{}
+{147}{Bueno, no serás Hábil si no vuelves con el dinero, chico...}{Bueno, no serás Hábil si no vuelves con el dinero, muchacha...}{}{}{}{}
+{148}{K:}{}{1}{}{44}{}
+{149}{E:}{}{1}{}{0}{}
+{150}{[Gorrin mira tras de ti.] Oh... no te lo dije. Entras en el foso solo, muchacho... Aquí abajo no puedes llevar a tus amigos. Tendrán que esperar hasta que hayas acabado de luchar. Regresa cuando estés listo...}{[Gorrin mira detrás de ti.] Oh... no te lo dije. Entras en el foso sola, muchacha... Aquí abajo no puedes llevar a tus amigos. Tendrán que esperar hasta que hayas acabado de luchar. Regresa cuando estés lista...}{}{}{}{}
+{151}{E:}{}{1}{}{0}{}
+{155}{¿Necesitas algo más, muchacho?}{¿Necesitas algo más, muchacha?}{}{}{}{}
+{156}{E:}{}{1}{}{0}{}
+

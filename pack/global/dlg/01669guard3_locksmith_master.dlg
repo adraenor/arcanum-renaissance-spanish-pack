@@ -1,0 +1,40 @@
+{1}{¡Deteneos! ¿Qué os trae por aquí a estas horas?}{¡Deteneos! ¿Qué os trae por aquí a estas horas?}{}{}{}{}
+{2}{Lamento la interrupción. No podía dormir. ¿Dónde estoy?}{}{5}{}{7}{}
+{3}{Sólo pasaba por aquí. Mis disculpas por la interrupción.}{}{5}{gf2225 1}{36}{}
+{4}{E:}{}{5}{}{0}{}
+{5}{Yo sentir. Yo sólo caminar, no poder dormir. ¿Dónde estar?}{}{-4}{}{7}{}
+{6}{E:}{}{-4}{}{0}{}
+{7}{Ésta es la mazmorra de máxima seguridad de Caladon. Aquí se encuentran los criminales más famosos de Caladon. Ahora marchaos de esta área. No me obliguéis a usar la violencia.}{Ésta es la mazmorra de máxima seguridad de Caladon. Aquí se encuentran los criminales más famosos de Caladon. Ahora marchaos de esta área. No me obliguéis a usar la violencia.}{}{}{}{re -5}
+{8}{Se rumorea que tenéis preso aquí a JT Morgan.}{}{5}{tr14 1}{11}{}
+{9}{E:}{}{5}{}{0}{}
+{10}{E:}{}{-4}{}{0}{}
+{11}{Sí, el célebre Sr. Morgan reside ciertamente tras estas puertas.}{Sí, el célebre Sr. Morgan reside ciertamente tras estas puertas.}{}{}{}{}
+{12}{Apostaría a que os mantiene ocupados, dada su gran habilidad para abrir cerraduras y todo eso...}{}{5}{}{15}{}
+{13}{¿Puedo entrar a echarle un vistazo?  Nunca he visto a un criminal de verdad.}{}{5}{}{22}{}
+{14}{E:}{}{5}{}{0}{}
+{15}{No mucho.  Desde que se le ocurrió intentar allanar el palacio real, hemos añadido numerosas defensas para garantizarle una larga estancia aquí. Además, es imposible que sea tan bueno como se rumorea. A él le capturaron, ¿no?}{No mucho. Desde que se le ocurrió intentar allanar el palacio real, hemos añadido numerosas defensas para garantizarle una larga estancia aquí. Además, es imposible que sea tan bueno como se rumorea. A él le capturaron, ¿no?}{}{}{}{}
+{16}{¿Entonces no os preocupa que pueda escaparse?}{}{5}{}{19}{}
+{17}{E:}{}{5}{}{0}{}
+{18}{¡Enemigo de Caladon!  ¡Enemigo de Caladon!  ¡Muerte al traidor!}{¡Enemiga de Caladon!  ¡Enemiga de Caladon!  ¡Muerte a la traidora!}{}{}{}{re-15}
+{19}{En absoluto. Como ya he dicho, ésta es la mazmorra de máxima seguridad de Caladon. Está bajo vigilancia constante. Además, su celda tiene el sistema de cerrajería más sólido e intrincado que he visto nunca.  El inventor real lo construyó especialmente para usarlo con el Sr. Morgan.}{En absoluto. Como ya he dicho, ésta es la mazmorra de máxima seguridad de Caladon.  Está bajo vigilancia constante. Además, su celda tiene el sistema de cerrajería más sólido e intrincado que he visto nunca.  El inventor real lo construyó especialmente para usarlo con el Sr. Morgan.}{}{}{}{}
+{20}{¿Qué hay que hacer para poder entrar a verle?}{}{5}{}{22}{re -5}
+{21}{E:}{}{5}{}{0}{}
+{22}{Al Sr. Morgan no se le permiten visitas, por orden del Rey.}{Al Sr. Morgan no se le permiten visitas, por orden del Rey.}{}{}{}{}
+{23}{¿Ningún visitante?  Eso podría volver loco a cualquiera.}{}{5}{}{25}{re -5}
+{24}{E:}{}{5}{}{0}{}
+{25}{Se le permite una visita. A su madre, la Sra. Morgan, se le permite ver a su hijo cada cierto tiempo para asegurarse de su bienestar.}{Se le permite una visita.  A su madre, la Sra. Morgan, se le permite ver a su hijo cada cierto tiempo para asegurarse de su bienestar.}{}{}{}{}
+{26}{Ah. ¿Así que ella vive cerca?}{}{5}{}{28}{}
+{27}{E:}{}{5}{}{0}{}
+{28}{No muy lejos. Su residencia está en Roseborough.}{No muy lejos. Su residencia está en Roseborough.}{}{}{}{gf2225 1}
+{29}{Bien. Supongo que tendré que hablar con ella...}{}{5}{}{32}{re -10}
+{30}{Una historia muy interesante. Gracias por vuestro tiempo. Adiós.}{}{5}{}{0}{}
+{31}{E:}{}{5}{}{0}{}
+{32}{¿Qué asuntos queréis tratar con ella?  ¡¿¡Os atrevéis a simpatizar con un enemigo de Caladon!?!}{¿Qué asuntos queréis tratar con ella?  ¡¿¡Os atrevéis a simpatizar con un enemigo de Caladon!?!}{}{}{}{}
+{33}{Uh... ¡No!  ¡No!  No es eso, en absoluto. Debo marcharme.  Adiós.}{}{5}{}{36}{}
+{34}{¿Y qué os incumbe a vos, con quién hablo?}{}{5}{}{}{co, fl 18}
+{35}{E:}{}{5}{}{0}{}
+{36}{Será mejor para vos que abandonéis este lugar, desconocido. Que no os vuelva a ver por aquí...}{Será mejor para vos que abandonéis este lugar, desconocida. Que no os vuelva a ver por aquí...}{}{}{}{re -5}
+{37}{E:}{}{5}{}{0}{}
+{38}{}{}{}{}{}{}
+{39}{}{}{}{}{}{}
+

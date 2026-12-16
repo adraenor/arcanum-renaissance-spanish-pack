@@ -1,0 +1,85 @@
+{1}{G:}{}{}{}{}{} 
+{2}{Hola. ¿Puedo saber vuestro nombre?}{}{5}{me0, re 41, qb 1137 2}{33}{} 
+{3}{¿Ésa es la manera de hablar de una dama? ¿Cuál es vuestro nombre?}{}{5}{me0, re-40, qb 1137 2}{33}{} 
+{4}{Hola Cynthia.}{}{5}{me1, re 41, qb 1137 2}{41}{} 
+{5}{Veo que aún os faltan maneras propias de las damas, Cynthia...}{}{5}{me1, re-40, qb 1137 2}{41}{} 
+{6}{¡Vos sois la bestia que está destruyendo los conejos, Cynthia!}{}{5}{qu1137 3}{80}{} 
+{7}{Me alegro de que volváis a estar bien Cynthia.}{}{5}{qu1138 4}{}{fl 79} 
+{8}{¡Es hora de morir!}{}{5}{qa 1137 5}{}{co, fl  99} 
+{9}{¡Te haré enfurecer para que puedas hacer el mal también!}{}{5}{qa 1137 5}{0}{} 
+{10}{¡Ser hora de morir!}{}{-4}{qa 1137 5}{}{co, fl  99} 
+{11}{Yo dejar tú vivir. ¡Yo decir: tú hacer el mal! Como yo. Yo marchar ahora.}{}{-4}{qa 1137 5}{0}{} 
+{12}{Uh... Hula. ¿Cuál nombre tuyo ser?}{}{-4}{me0, re 41, qb 1137 2}{33}{} 
+{13}{Uh... ¡Eso no estar bien ser dicho por mujeres! Yo sólo querer saber tu nombre...}{}{-4}{me0, re-40, qb 1137 2}{33}{} 
+{14}{Uh... Hola. Sinti.}{}{-4}{me1, re 41, qb 1137 2}{41}{} 
+{15}{Tú aún hablar mal Sinti...}{}{-4}{me1, re-40, qb 1137 2}{41}{} 
+{16}{Tú quien matar conejitos Sinti...}{}{-4}{qu1137 3}{80}{} 
+{17}{Yo feliz de que tú ya no ser hombre-lobo, Sinti.}{}{-4}{qu1138 4}{}{fl 79} 
+{33}{Me llamo Cynthia. ¿Puedo ayudaros en algo?}{Me llamo Cynthia. ¿Puedo ayudaros en algo?}{}{}{}{} 
+{34}{Me gustaría hablar con vos acerca de la masacre de los conejos...}{}{5}{qa1137 1, qb1137 3}{57}{} 
+{35}{Haré todo lo que esté en mi mano para encontrar algo que os cure, Cynthia.}{}{5}{qu1138 2}{76}{} 
+{36}{¿Tú y yo hablar ahora de cómo morir conejos?}{}{-4}{qa1137 1, qb1137 3}{57}{} 
+{37}{Yo intentar conseguir algo para hacer Sinti sentir mejor.}{}{-4}{qu1138 2}{76}{} 
+{38}{U:10}{}{1}{}{49}{} 
+{39}{T:10}{}{1}{}{49}{} 
+{40}{E:}{}{1}{}{0}{} 
+{41}{¡Oh!  Hola, @pcname@. ¿Puedo ayudaros en algo?}{Oh! Hola, @pcname@. ¿Puedo ayudaros en algo?}{}{}{}{} 
+{42}{Me gustaría hablar con vos acerca de la masacre de los conejos...}{}{5}{qa1137 1, qb1137 3}{57}{} 
+{43}{Haré todo lo que esté en mi mano para encontrar algo que os cure, Cynthia.}{}{5}{qu1138 2}{76}{} 
+{44}{¿Tú y yo hablar ahora de cómo morir conejos?}{}{-4}{qa1137 1, qb1137 3}{57}{} 
+{45}{Yo intentar conseguir algo para hacer Sinti sentir mejor.}{}{-4}{qu1138 2}{76}{} 
+{46}{U:10}{}{1}{}{49}{} 
+{47}{T:10}{}{1}{}{49}{} 
+{48}{E:}{}{1}{}{0}{} 
+{49}{¿Algo más?}{¿Algo más?}{}{}{}{} 
+{50}{Me gustaría hablar con vos acerca de la masacre de los conejos...}{}{5}{qa1137 1, qb1137 3}{57}{} 
+{51}{Haré todo lo que esté en mi mano para encontrar algo que os cure, Cynthia.}{}{5}{qu1138 2}{76}{} 
+{52}{¿Tú y yo hablar ahora de cómo morir conejos?}{}{-4}{qa1137 1, qb1137 3}{57}{} 
+{53}{Yo intentar conseguir algo para hacer Sinti sentir mejor.}{}{-4}{qu1138 2}{76}{} 
+{54}{U:10}{}{1}{}{49}{} 
+{55}{T:10}{}{1}{}{49}{} 
+{56}{E:}{}{1}{}{0}{} 
+{57}{¡Oh, es horrible! ¡Las pobres criaturas! ¡Devoradas en la noche por alguna horrible bestia!}{¡Oh, es horrible! ¡Las pobres criaturas! ¡Devoradas en la noche por alguna horrible bestia!}{}{}{}{} 
+{58}{¿Cómo sabéis que es una horrible bestia?}{}{5}{}{60}{} 
+{59}{¿Por qué tú creer ser besztia horruble?}{}{-4}{}{60}{} 
+{60}{Bueno. No lo sé con certeza. Es sólo que tengo pesadillas todas las noches... Sueño que una especie de bestia horrorosa ataca y devora a uno de mis conejos. Y cada mañana despierto para encontrar que es cierto. [Solloza] ¡Por favor!  ¡Ayudadnos a encontrar qué está haciendo esto!}{Bueno. No lo sé con certeza. Es sólo que tengo pesadillas todas las noches... Sueño que una especie de bestia horrorosa ataca y devora a uno de mis conejos. Y cada mañana despierto para encontrar que es cierto. [Solloza] ¡Por favor!  ¡Ayudadnos a encontrar qué está haciendo esto!}{}{}{}{} 
+{61}{¿Habéis visto algo...? ¿Tal vez cuando volvéis de vuestra cita romántica?}{}{5}{}{64}{} 
+{62}{¿Tú ver algo? ¿Tal vez cuando tú ver tu prometido?}{}{-4}{}{64}{} 
+{63}{E:}{}{1}{}{0}{} 
+{64}{[Se ruboriza recatadamente] ¡Oh! No... ¿Eso os dijo mi padre? Estuve viendo a mi prometido durante un tiempo... Pero he estado tan agotada últimamente, que no he estado levantándome para acudir a nuestras citas.}{[Se ruboriza recatadamente] ¡Oh! No... ¿Eso os dijo mi padre? Estuve viendo a mi prometido durante un tiempo... Pero he estado tan agotada últimamente, que no he estado levantándome para acudir a nuestras citas.}{}{}{}{} 
+{65}{¿Agotada? ¿Pero por qué?}{}{5}{}{68}{} 
+{66}{¿Por qué tú cansada?}{}{-4}{}{68}{} 
+{67}{E:}{}{-4}{}{0}{} 
+{68}{Estoy muy afligida por lo que les está sucediendo a mis conejos. En cuanto se pone el sol, voy a mi habitación y caigo en un profundo sueño, no me despierto hasta que es de día. Pero siempre me despierto por la pesadilla... Y cuando voy a ver a los conejos... descubro que otro ha muerto.}{Estoy muy afligida por lo que les está sucediendo a mis conejos. En cuanto se pone el sol, voy a mi habitación y caigo en un profundo sueño, no me despierto hasta que es de día. Pero siempre me despierto por la pesadilla... Y cuando voy a ver a los conejos... descubro que otro ha muerto.}{}{}{}{} 
+{69}{Hmm... Esto es muy extraño... Nadie ha visto a esa bestia...}{}{5}{}{72}{} 
+{70}{Hmm... Ser raro. Nadie haber visto que cosa mató conejos...}{}{-4}{}{72}{} 
+{71}{E:}{}{1}{}{0}{} 
+{72}{He intentado mantenerme despierta y vigilar, pero no he podido. ¡Rezo para que vos podáis resolver el misterio! No quiero que mi padre pierda su granja.}{He intentado mantenerme despierta y vigilar, pero no he podido. ¡Rezo para que vos podáis resolver el misterio! No quiero que mi padre pierda su granja.}{}{}{}{} 
+{73}{Seguiré buscando pistas. Gracias por vuestra ayuda, Cynthia.}{}{5}{}{0}{} 
+{74}{Yo buscar más. Graszcias por ayuda Sinti.}{}{-4}{}{0}{} 
+{75}{E:}{}{1}{}{0}{} 
+{76}{¡Oh, gracias a vos @pcname@! ¡Por favor daos prisa! Mi padre se asegurará de que estoy encerrada con llave mientras estéis fuera. Adiós.}{¡Oh, gracias a vos @pcname@! ¡Por favor daos prisa! Mi padre se asegurará de que estoy encerrada con llave mientras estéis fuera. Adiós.}{}{}{}{} 
+{77}{Adiós.}{}{5}{}{0}{} 
+{78}{¡A-diós!}{}{-4}{}{0}{} 
+{79}{¡Nos habéis salvado @pcname@! ¡Muchísimas gracias! ¡Bendita sea vuestra gratitud!}{¡Nos habéis salvado @pcname@! ¡Muchísimas gracias! ¡Bendita sea vuestra gratitud!}{}{}{}{ADD BLESSING} 
+{80}{[Sorprendida] ¡Yo! ¿De qué habláis? ¡Yo nunca haría daño a nuestros conejos!}{[Sorprendida] ¡Yo! ¿De qué habláis? ¡Yo nunca haría daño a nuestros conejos!}{}{}{}{} 
+{81}{Me temo que os transformáis en hombre-lobo por la noche, Cynthia.}{}{5}{}{84}{} 
+{82}{Tú ser hambre-lobo por la noche Sinti...}{}{-4}{}{84}{} 
+{83}{E:}{}{1}{}{0}{} 
+{84}{[Mueca de horror] ¡No! ¡No puede ser! [De pronto cae en la cuenta] ¡Los sueños...! ¡Eso explicaría los sueños! ¡Oh, no! ¡NO! ¿Qué hacemos ahora?}{[Mueca de horror] ¡No! ¡No puede ser! [De pronto cae en la cuenta] ¡Los sueños...! ¡Eso explicaría los sueños! ¡Oh, no! ¡NO! ¿Qué hacemos ahora?}{}{}{}{} 
+{85}{Voy a tener que mataros... Es la única manera.}{}{5}{}{94}{} 
+{86}{No tengo ni idea.}{}{5}{}{90}{} 
+{87}{Tú deber morir. Ser única manera...}{}{-4}{}{94}{} 
+{88}{Yo no saber.}{}{-4}{}{90}{} 
+{89}{E:}{}{1}{}{0}{} 
+{90}{¡Mi padre! ¡Él sabrá qué hacer! Id y hablad con él. [Sollozando] Yo esperaré aquí. Si es mi destino morir... Aquí estaré...}{¡Mi padre! ¡Él sabrá qué hacer! Id y hablad con él. [Sollozando] Yo esperaré aquí. Si es mi destino morir... Aquí estaré...}{}{}{}{} 
+{91}{Hablaré con él.}{}{5}{}{0}{} 
+{92}{Yo hablar con él.}{}{-4}{}{0}{} 
+{93}{E:}{}{1}{}{0}{} 
+{94}{[Palidece] ¡No! Por favor... [Sollozando] ¡Por favor, no me hagáis daño!... Hablad con mi padre... ¡Decidle lo que habéis descubierto, por favor!}{[Palidece] ¡No! Por favor... [Sollozando] ¡Por favor, no me hagáis daño!... Hablad con mi padre... ¡Decidle lo que habéis descubierto, por favor!}{}{}{}{} 
+{95}{Hablaré antes con él... No huyáis... U os seguiré.}{}{5}{}{0}{} 
+{96}{¡No! ¡Estáis maldita y debéis morir!}{}{5}{}{}{co, fl 99} 
+{97}{Yo ir a hablar con él... Tú no huir... O yo ir tras tuya.}{}{-4}{}{0}{} 
+{98}{¡No! ¡Tú ser bestia! ¡Tú deber morir!}{}{-4}{}{}{co, fl 99} 
+{99}{¡Augh! ¡No! ¡NO!... ¡Que alguien me ayude!}{¡Augh! ¡No! ¡NO!... ¡Que alguien me ayude!}{}{}{}{} 
+

@@ -1,0 +1,38 @@
+{1}{G:}{}{}{}{}{}
+{2}{Hola. ¿Quién eres tú? ¿Qué estás haciendo aquí?}{}{5}{lf1 0, GF2381 0}{26}{}
+{3}{¿Por qué no matas a esa aborrecible criatura, Maug?}{}{5}{lf1 1, GF2381 0}{32}{}
+{4}{He matado a tu amo.}{}{5}{GF2381 1}{}{fl 53}
+{15}{Uh... Hula. ¿Cuál ser tu nombre? ¿Qué hacer tú aquí?}{}{-4}{lf1 0, GF2381 0}{26}{}
+{16}{¿Por qué Mog no matar elfo malo?}{}{-4}{lf1 1, GF2381 0}{32}{}
+{17}{Yo matar tu amo.}{}{-4}{GF2381 1}{}{fl 53}
+{25}{E:}{}{1}{}{0}{}
+{26}{Yo ser Maug. Yo esclavo aquí.}{Yo ser Maug. Yo esclavo aquí.}{}{}{}{lf1 1}
+{27}{¿Esclavo? ¿Es por eso por lo que no has destruido a esa criatura insultante?}{}{5}{}{32}{}
+{28}{¿Es por eso por lo que permites que esa criatura ofensiva te trate tan mal?}{}{5}{}{32}{}
+{29}{¿Esclavo? ¿Por qué tú no matar a ese elfo?}{}{-4}{}{32}{}
+{30}{¿Por eso tú dejar que elfo ser malo?}{}{-4}{}{32}{}
+{31}{E:}{}{1}{}{0}{}
+{32}{[Mirándote extremadamente frustrado] Yo querer matar. ¡Yo querer matar mucho! Yo odiar elfos... a todos los de este lugar... ¡Muy mal para nosotros! No poder luchar. Gran hechizo. Gran magia hacer no luchar. No poder luchar contra elfos... hacer mucho daño. ¡Mucho daño!}{[Mirándote extremadamente frustrado] Yo querer matar. ¡Yo querer matar mucho! Yo odiar elfos... a todos los de este lugar... ¡Muy mal para nosotros! No poder luchar. Gran hechizo. Gran magia hacer no luchar. No poder luchar contra elfos... hacer mucho daño. ¡Mucho daño!}{}{}{}{}
+{33}{¿Gran hechizo? ¿Alguien te está reteniendo con magia? ¿Quién?}{}{5}{}{36}{}
+{34}{¿Gran hechizo?  ¿Retener tú aquí con magia?  ¿Quién hacer eso?}{}{-4}{}{36}{}
+{35}{E:}{}{1}{}{0}{}
+{36}{T'val N'or. Mago oscuro. Ser muy poderoso. ¡Yo odiar mucho! ¡Yo querer matarlo! Yo querer romper huesos con mis manos... ¡Eso hacer Maug feliz! Pero Maug no ser feliz... ¡No poder hacer nada!}{T'val N'or. Mago oscuro. Ser muy poderoso. ¡Yo odiar mucho! ¡Yo querer matarlo! Yo querer romper huesos con mis manos... ¡Eso hacer Maug feliz! Pero Maug no ser feliz... ¡No poder hacer nada!}{}{}{}{}
+{37}{¿No hay ninguna manera de romper este hechizo?}{}{5}{}{40}{}
+{38}{¿No poder detener magia?}{}{-4}{}{40}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{[Suelta un bufido de disgusto] Sí. Poder detener magia... Deber matar a T'val N'or.  ...Deber hacer cosas que Maug querer, pero no poder hacer. Eso hacer enfadar más a Maug...}{[Suelta un bufido de disgusto] Sí. Poder detener magia... Deber matar a T'val N'or.  ...Deber hacer cosas que Maug querer, pero no poder hacer. Eso hacer enfadar más a Maug...}{}{}{}{}
+{41}{¿Debes matarlo tú?... ¿O cualquiera puede matarlo?}{}{5}{}{44}{}
+{42}{¿Hechizo eliminar sólo si Mog matar él? ¿O eliminar si cualquier otro matar mago malo?}{}{-4}{}{44}{}
+{43}{E:}{}{1}{}{0}{}
+{44}{No tener que ser yo... Él sólo tener que morir, entonces hechizo ser roto y Maug luchar de nuevo. [Se da cuenta de repente] ¿Tú matar a T'val N'or por Maug?}{No tener que ser yo... Él sólo tener que morir, entonces hechizo ser roto y Maug luchar de nuevo. [Se da cuenta de repente] ¿Tú matar a T'val N'or por Maug?}{}{}{}{}
+{45}{Tal vez... ¿Qué harías a cambio si lo hiciera?}{}{5}{}{48}{}
+{46}{Tal vez yo poder... ¿Qué hacer tú entonces?}{}{-4}{}{48}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{Maug matar todos elfos malos aquí. Romper sus huesos uno a uno. ¡Maug divertir! ¡Maug gustar partir en trozos!  Lug, Thrall... Ellos también querer matar ellos. [Se mueve hacia el elfo que se ríe de él] Éste morir el primero... ¿Tú hacer T'val N'or morir?}{Maug matar todos elfos malos aquí. Romper sus huesos uno a uno. ¡Maug divertir! ¡Maug gustar partir en trozos!  Lug, Thrall... Ellos también querer matar ellos. [Se mueve hacia el elfo que se ríe de él] Éste morir el primero... ¿Tú hacer T'val N'or morir?}{}{}{}{QU1140 1}
+{49}{Veré lo que puedo hacer...}{}{5}{}{0}{QU1140 2}
+{50}{Yo intentar...}{}{-4}{}{0}{QU1140 2}
+{51}{F:}{}{1}{}{0}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{¡Tú ser gran guerrero! Hacer Maug feliz. Thrall y Lugg felices también. Gracias muchas. Nosotros asegurar todos elfos malos morir. A-diós.}{¡Tú ser gran guerrera! Hacer Maug feliz. Thrall y Lugg felices también. Gracias muchas. Nosotros asegurar todos elfos malos morir. A-diós.}{}{}{}{gf 2717 1}
+{54}{}{}{}{}{}{}
+

@@ -1,0 +1,113 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{qu1078 0, re 41, lf1 0}{10}{lf1 1 }
+{3}{He decidido llevarte a Tarant.}{}{5}{qu1078 1}{50}{lf3 1, qu1078 2 }
+{4}{¿Qué hay de ese trabajo de guía que mencionasteis?}{}{5}{qu1078 0, lf2 1}{40}{ }
+{6}{Perdonadme, no pretendía ofender.}{}{5}{re-40, ch-13}{150}{re+10 }
+{7}{¿Perdón?}{}{5}{re-40, ch14}{130}{re+15 }
+{9}{E:}{}{1}{}{0}{ }
+{10}{Me llamo Golondryna. Vos sois un aventurero, ¿verdad?}{Me llamo Golondryna. Vos sois una aventurera, ¿verdad?}{}{}{}{ }
+{13}{Si, de hecho, lo soy. ¿Por qué lo preguntáis?}{}{5}{}{20}{ }
+{14}{No, no lo soy.}{}{5}{}{0}{fl 180}
+{19}{E:}{}{1}{}{0}{ }
+{20}{Decidme, os lo ruego, ¿habéis estado alguna vez en esa fabulosa ciudad conocida como Tarant?}{Decidme, os lo ruego, ¿habéis estado alguna vez en esa fabulosa ciudad conocida como Tarant?}{}{}{}{ }
+{21}{Si, la he visitado.}{}{5}{ar21}{30}{ }
+{22}{No, jamás he estado allí.}{}{5}{ar-21}{160}{ }
+{23}{¿Y por qué debería importaros, señorita?}{}{5}{}{190}{re-5 }
+{30}{¿Estaríais interesado en un trabajo como guía?}{¿Estaríais interesada en un trabajo como guía?}{}{}{}{lf2 1 }
+{31}{¿Qué tenéis en mente?}{}{5}{}{40}{ }
+{32}{No creo que me interese en este momento.}{}{5}{}{60}{ }
+{40}{Os pagaré 300 monedas si me lleváis sana y salva a Tarant.}{Os pagaré 300 monedas si me lleváis sana y salva a Tarant.}{}{}{}{qu1078 1 }
+{41}{Parece un buen trato.}{}{5}{ha-11}{50}{lf3 1, qu1078 2 }
+{42}{Lo haré por 350.}{}{5}{ha12, ha-12}{80}{lf4 1, qu1078 2 }
+{43}{Lo haré por 400.}{}{5}{ha13, ha-13}{80}{lf5 1, qu1078 2 }
+{44}{Lo haré por 450.}{}{5}{ha14}{80}{lf6 1, qu1078 2 }
+{45}{¿Por qué queréis ir allí?}{}{5}{lf7 0}{120}{lf7 1 }
+{49}{No me interesa. Buenos días.}{}{5}{}{60}{ }
+{50}{¡Oooh! ¡Voy a ir a Tarant! ¡Estoy tan emocionada! [Comienza a dar saltos y te abraza.]}{¡Oooh! ¡Voy a ir a Tarant! ¡Estoy tan emocionada! [Comienza a dar saltos y te abraza.]}{}{}{}{ }
+{51}{¿Cuántos años tenéis exactamente?}{}{5}{}{70}{ }
+{52}{Uh... Bien. ¿Estáis lista para partir?}{}{5}{}{0}{jo1 90}
+{60}{¿Por qué no? ¿Por favor? ¡Necesito ir a Tarant!}{¿Por qué no? ¿Por favor? ¡Necesito ir a Tarant!}{}{}{}{ }
+{61}{Os costará 350 entonces.}{}{5}{ha-11}{80}{lf4 1, qu1078 2 }
+{62}{Os costará 400 entonces.}{}{5}{ha12, ha-12}{80}{lf5 1, qu1078 2 }
+{63}{Os costará 450 entonces.}{}{5}{ha13}{80}{lf6 1, qu1078 2 }
+{68}{¿Por qué queréis ir allí?}{}{5}{lf7 0}{120}{lf7 1 }
+{69}{No me interesa ser guía. Buenos días.}{}{5}{}{0}{ }
+{70}{Tengo 150 años. ¿Por qué?}{Tengo 150 años. ¿Por qué?}{}{}{}{ }
+{71}{¿No sois una elfa demasiado joven como para andar por ahí fuera sola?}{}{5}{ra-3}{100}{re-5 }
+{72}{Eso es ser muy joven para estar fuera por vuestra cuenta, ¿no os parece?}{}{5}{ra3}{100}{re-5 }
+{73}{No voy a llevar a una elfa inmadura a Tarant. Lo siento.}{}{5}{ra-3}{110}{re-10 }
+{74}{No voy a llevar a alguien tan inmaduro como vos a Tarant. Lo siento.}{}{5}{ra3}{110}{re-10 }
+{79}{Simple curiosidad. ¿Lista para partir?}{}{5}{}{0}{jo1 90}
+{80}{¡Eso es demasiado! [Se lo piensa un momento.] Bien, lo haré. Pero sois muy malo.}{¡Eso es demasiado! [Se lo piensa un momento.] Bien, lo haré. Pero sois muy mala.}{}{}{}{ }
+{81}{¿Ah, sí? ¿Qué edad tenéis realmente?}{}{5}{}{70}{ }
+{82}{Eh... Bien. ¿Estáis lista para partir?}{}{5}{}{0}{jo1 90}
+{90}{Sí, lo estoy.}{Sí, lo estoy.}{}{}{}{ }
+{91}{Pues vamos, entonces.}{}{5}{}{0}{ }
+{100}{¿Qué estáis intentando decir? ¡Soy lo bastante madura como para tomar mis propias decisiones!}{¿Qué estáis intentando decir? ¡Soy lo bastante madura como para tomar mis propias decisiones!}{}{}{}{ }
+{101}{No me cabe duda. ¿Lista para partir?}{}{5}{}{0}{jo1 90}
+{102}{Eso está abierto a debate.}{}{5}{}{110}{re-5 }
+{110}{[Comienza a llorar.] ¿Por qué estáis siendo tan desconsiderado conmigo?}{[Comienza a llorar.] ¿Por qué estáis siendo tan desconsiderada conmigo?}{}{}{}{ }
+{111}{No es eso, solamente soy realista. No puedo llevaros.}{}{5}{}{0}{qu1078 6, fl 200}
+{112}{Lo siento. No pretendía heriros. ¿Estáis lista para partir?}{}{5}{}{0}{jo1 90}
+{113}{Mira, estúpida papanatas. Deja de llorar o no te llevaré a ningún sitio.}{}{5}{}{0}{qu1078 6, fl 210}
+{120}{¡Todo el mundo va allí! Estoy cansada de este bosque, necesito algo de aventura, ¡de emoción! ¿Me llevaréis?}{¡Todo el mundo va allí! Estoy cansada de este bosque, necesito algo de aventura, ¡de emoción! ¿Me llevaréis?}{}{}{}{ }
+{121}{Si, lo haré.}{}{5}{ha-11}{50}{lf3 1, qu1078 2 }
+{122}{Lo haré por 350.}{}{5}{ha12, ha-12}{80}{lf4 1, qu1078 2 }
+{123}{Lo haré por 400.}{}{5}{ha13, ha-13}{80}{lf5 1, qu1078 2 }
+{124}{Lo haré por 450.}{}{5}{ha14}{80}{lf6 1, qu1078 2 }
+{129}{No me interesa. Lo siento.}{}{5}{}{60}{ }
+{130}{Oh, sois un aventurero, ¿no? Os tomé por otro aburrido comerciante. Siento haber sido grosera.}{Oh, sois una aventurera, ¿no? Os tomé por otro aburrido comerciante. Siento haber sido grosera.}{}{}{}{ }
+{131}{Esta bien, no pasa nada. ¿Y vos quién sois?}{}{5}{}{140}{lf1 1 }
+{132}{¡Vaya coincidencia! Yo os había tomado por otra aburrida elfa.}{}{5}{ra-3}{0}{lf8 1, re-10, fl 200}
+{133}{¡Vaya coincidencia! Yo os había tomado por otra aburrida papanatas.}{}{5}{ra3}{0}{lf8 1, re-10, fl 200}
+{139}{E:}{}{5}{}{0}{ }
+{140}{Me llamo Golondryna. Sois un aventurero, ¿no?}{Me llamo Golondryna. Sois una aventurera, ¿no?}{}{}{}{ }
+{141}{Sí, de hecho, lo soy. ¿Por qué lo preguntáis?}{}{5}{}{20}{ }
+{142}{No, no lo soy.}{}{5}{}{0}{fl 180}
+{147}{E:}{}{1}{}{0}{ }
+{150}{¿Por qué debería hablar con vos? No me caéis demasiado bien.}{¿Por qué debería hablar con vos? No me caéis demasiado bien.}{}{}{}{ }
+{151}{Está bien. De todos modos sólo pasaba por aquí.}{}{5}{}{130}{re+10 }
+{152}{De todas formas, preferiría daros una buena tunda a hablar con vos.}{}{5}{}{0}{fl 201 ,co}
+{160}{Oh, qué lástima. Yo estaba buscando un guía que me llevase hasta allí.}{Oh, qué lástima. Yo estaba buscando un guía que me llevase hasta allí.}{}{}{}{lf2 1 }
+{161}{Bueno, si descubro el camino, tal vez os lleve.}{}{5}{}{170}{ }
+{162}{E:}{}{5}{}{0}{ }
+{170}{¡Sería maravilloso! Gracias.}{¡Sería maravilloso! Gracias.}{}{}{}{ }
+{171}{E:}{}{5}{}{0}{ }
+{180}{Oh... Bueno, ya tengo que irme. Buenos días.}{Oh... Bueno, ya tengo que irme. Buenos días.}{}{}{}{ }
+{190}{Vaya, ¡sois realmente maleducado! No creo que me agradéis demasiado.}{Vaya, ¡sois realmente maleducada! No creo que me agradéis demasiado.}{}{}{}{ }
+{191}{Me disculpo. Y he visitado Tarant por si queréis saberlo.}{}{5}{ar21}{30}{re+5 }
+{192}{Mis disculpas. He de seguir mi camino. Buenos días.}{}{5}{ar-21}{0}{ }
+{193}{Ya sé que no te gusto, ramera.}{}{5}{}{0}{lf8 1, re-10, fl 200}
+{194}{Pues a mí me gusta matar gente a la que no le gusto.}{}{5}{}{0}{fl 201 ,co}
+{200}{¡No me gustas! ¡Déjame sola!}{¡No me gustas! ¡Déjame sola!}{}{}{}{ }
+{201}{¡Te mataré!}{¡Te mataré!}{}{}{}{ }
+{210}{¡No iré a ningún sitio contigo! ¡Te odio! ¡Déjame sola!}{¡No iré a ningún sitio contigo! ¡Te odio! ¡Déjame sola!}{}{}{}{ }
+{215}{¿Qué?}{¿Qué?}{}{}{}{ }
+{216}{Nunca os he preguntado por que queríais ir a Tarant.}{}{5}{lf7 0}{246}{lf7 1 }
+{219}{[Dar instrucciones.]}{}{1}{}{236}{ }
+{220}{B:}{}{1}{}{226}{ }
+{225}{E:}{}{1}{}{0}{ }
+{226}{¿Algo más?}{¿Algo más?}{}{}{}{ }
+{229}{[Dar instrucciones.]}{}{1}{}{236}{ }
+{230}{B:}{}{1}{}{226}{ }
+{235}{E:}{}{1}{}{0}{ }
+{236}{¿Qué queréis que haga?}{¿Qué queréis que haga?}{}{}{}{ }
+{237}{Aléjate.}{}{1}{}{226}{so }
+{238}{Acércate.}{}{1}{}{226}{sc }
+{239}{Espera aquí.}{}{1}{wa 0}{0}{wa, fl 245}
+{240}{Vuelve.}{}{1}{wa 1}{0}{jo1 226}
+{241}{Márchate.}{}{1}{}{270}{lv, gf2177 1 }
+{244}{[Volver]}{}{1}{}{226}{ }
+{245}{Estaré esperando aquí.}{Estaré esperando aquí.}{}{}{}{ }
+{246}{¡Todo el mundo va allí! Estaba aburrida en Quintarra, necesitaba algo de aventura, ¡de emoción!}{¡Todo el mundo va allí! Estaba aburrida en Quintarra, necesitaba algo de aventura, ¡de emoción!}{}{}{}{ }
+{247}{De acuerdo, debí imaginarlo.}{}{5}{}{250}{ }
+{250}{¿Hum? ¿Qué quieres decir?}{¿Hum? ¿Qué quieres decir?}{}{}{}{ }
+{251}{Nada. Sigamos nuestro camino.}{}{5}{}{0}{ }
+{255}{Gracias por traerme aquí. Supongo que seguiré sola. Aquí están las monedas que te prometí.}{Gracias por traerme aquí. Supongo que seguiré sola. Aquí están las monedas que te prometí.}{}{}{}{lf9 1, qu1078 4 }
+{256}{Gracias. Nos vemos.}{}{5}{lf3 1}{0}{$$300, lv }
+{257}{Gracias. Nos vemos.}{}{5}{lf4 1}{0}{$$350, lv }
+{258}{Gracias. Nos vemos.}{}{5}{lf5 1}{0}{$$400, lv }
+{259}{Gracias. Nos vemos.}{}{5}{lf6 1}{0}{$$450, lv }
+{260}{Gracias de nuevo por acompañarme a Tarant.}{Gracias de nuevo por acompañarme a Tarant.}{}{}{}{ }
+{270}{¡No me dirijas la palabra! Dijiste que me llevaríais a Tarant y no lo hiciste. ¡Te odio!}{¡No me dirijas la palabra! Dijiste que me llevaríais a Tarant y no lo hiciste. ¡Te odio!}{}{}{}{ }
+

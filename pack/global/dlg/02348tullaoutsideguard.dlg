@@ -1,0 +1,34 @@
+{1}{Saludos, viajero.}{Saludos, viajera.}{}{}{}{}
+{2}{Saludos. ¿Puedo entrar?}{}{5}{gf2527 1}{0}{fl 16}
+{3}{Yo querer ir dentro.}{}{-4}{gf2527 1}{0}{fl 16}
+{4}{¿Qué lugar es éste?}{}{5}{gf2527 0, qu1051 0, lf1 0}{17}{lf1 1}
+{5}{¿Qué este sitio aquí?}{}{-4}{gf2527 0, qu1051 0, lf1 0}{17}{lf1 1}
+{9}{¿Qué lugar es éste?}{}{5}{gf2527 0, qa1051 1, lf1 0}{33}{lf1 1}
+{10}{¿Qué este sitio aquí?}{}{-4}{gf2527 0, qa1051 1, lf1 0}{33}{lf1 1}
+{11}{Saludos. ¿Puedo entrar?}{}{5}{lf1 1, qu1051 0, gf2527 0}{42}{}
+{12}{Yo querer ir dentro.}{}{-4}{lf1 1, qu1051 0, gf2527 0}{42}{}
+{13}{Saludos. ¿Puedo entrar?}{}{5}{lf1 1, qa1051 1, gf2527 0}{33}{}
+{14}{Yo querer ir dentro.}{}{-4}{lf1 1, qa1051 1, gf2527 0}{33}{}
+{15}{E:}{}{1}{}{0}{}
+{16}{Por supuesto. Que los dioses guíen vuestro camino.}{Por supuesto. Que los dioses guíen vuestro camino.}{}{}{}{}
+{17}{Este lugar es para aquellos que se supone que deben estar aquí. Vos no debéis. Por favor, seguid vuestro camino, si queréis.}{Este lugar es para aquellos que se supone que deben estar aquí. Vos no debéis. Por favor, seguid vuestro camino, si queréis.}{}{}{}{}
+{18}{¿Cómo sabéis si yo debo estar aquí o no?}{}{5}{lf2 0}{0}{lf2 1, fl 31}
+{19}{¿Cómo tú saber para suponer si yo estar aquí o no?}{}{-4}{lf2 0}{0}{lf2 1, fl 31}
+{20}{¡Lo único que dejaré será tu cadáver, pudriéndose al sol!}{}{5}{}{0}{fl 32}
+{21}{Yo matar tú.}{}{-4}{}{0}{fl 32}
+{29}{Entiendo. Adiós.}{}{5}{}{0}{}
+{30}{E:}{}{-4}{}{0}{}
+{31}{Soy el guardián de aquí. Es mi trabajo saberlo. Adiós, señor.}{Soy el guardián de aquí. Es mi trabajo saberlo. Adiós, señora.}{}{}{}{}
+{32}{[Te sonríe.] Muy divertido. Si queréis luchar contra mí, procedamos. De lo contrario, me despediré de vos amablemente.}{[Te sonríe.] Muy divertido. Si queréis luchar contra mí, procedamos. De lo contrario, me despediré de vos amablemente.}{}{}{}{}
+{33}{[Te examina un momento antes de responder.] Ah, sois vos. Jorian nos dijo que os esperásemos. Podéis pasar.}{[Te examina un momento antes de responder.] Ah, sois vos. Jorian nos dijo que os esperásemos. Podéis pasar.}{}{}{}{gf2527 1}
+{34}{Gracias. ¿Pero quién es Jorian? ¿Y qué lugar es éste?}{}{5}{}{0}{fl 41}
+{35}{Gracias. ¿Pero quién ser Jorian? ¿Qué ser este sitio?}{}{-4}{}{0}{fl 41}
+{41}{Jorian el adivinador. Está ahí dentro, esperándoos... Y este lugar, este lugar es Tulla, la ciudad de los magos. Para entrar, simplemente pasa entre los pilares.}{Jorian el adivinador. Está ahí dentro, esperándoos... Y este lugar, este lugar es Tulla, la ciudad de los magos. Para entrar, simplemente pasa entre los pilares.}{}{}{}{}
+{42}{Como ya os he dicho, este lugar es para aquellos que deben estar aquí. Por favor, seguid vuestro camino.}{Como ya os he dicho, este lugar es para aquellos que deben estar aquí. Por favor, seguid vuestro camino.}{}{}{}{}
+{43}{¿Cómo sabéis si yo debo estar aquí o no?}{}{5}{lf2 0}{0}{lf2 1, fl 31}
+{44}{¿Cómo tú saber para suponer si yo estar aquí o no?}{}{-4}{lf2 0}{0}{lf2 1, fl 31}
+{45}{¡Lo único que dejaré será tu cadáver, pudriéndose al sol!}{}{5}{}{0}{fl 32}
+{46}{Yo matar tú.}{}{-4}{}{0}{fl 32}
+{54}{Entiendo. Adiós.}{}{5}{}{0}{}
+{55}{E:}{}{-4}{}{0}{}
+

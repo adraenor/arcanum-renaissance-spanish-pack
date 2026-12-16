@@ -1,0 +1,358 @@
+// This file contains game-defined background descriptions
+// Must start at 1000
+
+{1000}{Ningún antecedente de interés
+
+A este personaje nunca le ha ocurrido nada de importancia.}
+
+{1001}{Infancia con serpientes
+
+Creciste con un criador de serpientes. Recibes un aumento del 20% en tu Resistencia al Veneno, pero sufres penalización en tu Belleza (-1) debido al gran número de cicatrices por mordiscos en brazos y piernas.}
+
+{1002}{Aprendiz de Herrero
+
+Tu maestro es un hombre duro. Ganas una bonificación en Fuerza (+1) y en tu habilidad de Reparar, pero debido a tu dura, extenuante y repetitiva tarea, sufres una penalización en Destreza (-2).}
+
+{1003}{Infancia con Elfos
+
+Empiezas con una maravillosa cota de mallas élfica mágica, pero sufres una pequeña penalización en todas las habilidades técnicas.}
+
+{1004}{Infancia con Monjes
+
+La piedad tiene sus ventajas y sus desventajas. Ganas una bonificación en Percepción (+1) pero renunciar al mundo material te deja solamente con la cuarta parte de recursos económicos cuando comienzas.}
+
+{1005}{Tu padre es un Héroe
+
+Empiezas con la espada +1 de tu padre y se te conoce en toda la tierra, al ser tu padre un héroe. Desgraciadamente, esta reputación supone que tendrás una terrible reacción negativa ante cualquier acto maligno.}
+
+{1006}{Herencia
+
+Te quedaste sin padres en tu infancia y has heredado muchísimo dinero. La vida fácil te ha costado una penalización en tu Voluntad (-1). En este momento ya te has gastado la mayor parte del dinero, pero comienzas con el doble de riqueza de lo normal.}
+
+{1007}{Elfo Presumido
+
+Pasaste tu infancia en la ciudad, pierdes la bonificación élfica en Destreza pero ganas una bonificación en Persuasión.}
+
+{1008}{Enano sin clan
+
+Tus padres no pertenecían a ningún clan, y nunca te han hablado de las razones. No ganas la bonificación de los enanos en habilidades técnicas, pero empiezas con un excelente martillo de guerra de enano.}
+
+{1009}{Gnomo sin derechos cívicos
+
+No formas parte de la burguesía capitalista de los gnomos, y en vez de esto has crecido en la clase obrera. Sufres una penalización en Regatear, pero ganas una bonificación en Fuerza (+1).}
+
+{1010}{Huérfano Mediano
+
+Tus padres te abandonaron en la gran ciudad en tu infancia. Has sobrevivido robando y nunca has recibido ningún tipo de educación. Ganas una bonificación en Carterista, pero pierdes un punto en Inteligencia (-1).}
+
+{1011}{Persona Especial
+
+Sufres de daño cerebral congénito. Te falta inteligencia (-2), pero recibes más alabanzas cuando haces buenas obras (la gente tiene reacciones más favorables hacia ti.)}
+
+{1012}{Lanzador de Cuchillos
+
+Solías trabajar lanzando cuchillos en un circo, hasta que perdiste un ojo en un desgraciado accidente. Tu aptitud en Lanzamiento gana una bonificación excepcional, pero por desgracia pierdes un punto en Percepción (-1).}
+
+{1013}{Aprendiz de Comerciante
+
+Habiendo pasado toda tu infancia en una tienda, ganas una bonificación excepcional en Regatear, pero sufres una penalización en Destreza (-1).}
+
+{1014}{Escuela de Brujería
+
+En vez de una educación convencional, te enviaron a una escuela de brujería. Ganas bonificaciones tanto en Belleza (+1) como en Carisma (+2), pero tienes penalizaciones en Inteligencia  (-1) y en Fuerza (-2).}
+
+{1015}{Predestinación
+
+Tu nacimiento sobrevino durante un acontecimiento astronómico. En consecuencia, realizas menos ataques y fallos críticos, pero cuando eso ocurre, el resultado suele ser espectacular.}
+
+{1016}{Personalidad Extrema
+
+Posees una personalidad extrema. La gente tiene unas reacciones más acusadas ante tu presencia, y tienden o bien a adorarte o a detestarte.}
+
+{1017}{Evasión de una Fábrica
+
+Sufriste la esclavitud en una fábrica hasta tu reciente evasión. Tienes poco dinero, pero ganas una bonificación en Fuerza (+1).}
+
+{1018}{Guardaespaldas Liberado
+
+Tu amo gnomo ha muerto recientemente, y en su última voluntad te ha liberado y te ha dejado además un poco de dinero. No eres, sin embargo, ninguna lumbrera, lo que se manifiesta por una penalización en tu Inteligencia (-1).}
+
+{1019}{Rata de biblioteca
+
+Has pasado la mayor parte de tu vida leyendo. Ganas una bonificación en Inteligencia (+1). Desafortunadamente, esa miopía que has adquirido con el tiempo hace que pierdas un punto de Percepción (-1).}
+
+{1020}{Matón
+
+Eras el matón de la clase, grande y sin cerebro. La extorsión y la intimidación te proporcionan una bonificación de Fuerza (+1), pero eso de hacer que tus compañeros hicieran tus deberes por ti te ha acarreado una deficiente Inteligencia (-1).}
+
+{1021}{Medio-Ogro Salvaje
+
+Tu madre era una ogra y viviste en un clan de ogros hasta hace muy poco. Comparado con tus hermanos más civilizados, ganas una bonificación de Voluntad (+1) pero sufres una penalización en Carisma (-1).}
+
+{1022}{Progenie Rara de Medio-Ogro
+
+Naciste de madre humana, que milagrosamente sobrevivió a tu nacimiento. Habiendo vivido siempre en la ciudad, ganas una bonificación considerable en Inteligencia (+2). La vida en la  ciudad también ha apaciguado tu ferocidad, y pierdes puntos en Fuerza (-1) y en Constitución (-1).}
+
+{1023}{Rasgos Orcos Atenuados
+
+Por tu aspecto realmente no pareces tener sangre orca en tus venas, pero tienes muy mal genio. Ganas una ligera bonificación en Belleza (+2), pero sufres una penalización en tu Carisma (-2).}
+
+{1024}{Sangre Élfica
+
+La bisabuela de tu padre era una elfa. Tus Aptitudes Mágicas son mayores (5%), Pero sufres una pequeña penalización en todas las habilidades técnicas.}
+
+{1025}{Hiperactividad
+
+Siempre estás en plena efervescencia. Tu velocidad es mayor de la normal (+1), pero por la misma razón molestas a la mayoría de la gente, y tu Carisma sufre (-1).}
+
+{1026}{Entrenamiento Militar
+
+Recibiste algo de entrenamiento militar en tu juventud, pero te rechazaron por tener pies planos. Ganas bonificación en Fuerza (+1), y una leve mejoría en aptitudes como Tiro con Arco y Cuerpo a Cuerpo, pero tienes penalización en Destreza (-1).}
+
+{1027}{Piel Dura
+
+Tienes una piel dura y rugosa de nacimiento. Aunque resistes mejor los daños (10%), eso hace que desgraciadamente recibas una penalización en Belleza (-1).}
+
+{1028}{Infancia Protegida
+
+En tu infancia, tus padres te mimaban continuamente a todas horas.  A causa de esa sobreprotección has sufrido una notable reducción en tu Fuerza (-6), pero como eres más sensible, ganas puntos de Inteligencia (+2), Voluntad (+2), y Percepción (+1).}
+
+{1029}{Progenie de Troll
+
+Los dioses te dieron la espalda cuando naciste. Dado que te maldijeron dándote apariencia y modales de troll, recibes graves penalizaciones en Belleza (-4) y Carisma (-4).  Como todos parecen pensar que has sido engendrado por monstruos o algo peor, a menudo te encuentras rechazando a cazadores o religiosos, y en consecuencia ganas puntos en Fuerza (+2), Constitución (+2), y Destreza (+1).}
+
+{1030}{Escapaste de un circo
+
+Habiéndote escapado con una compañía local de artistas de circo, has aumentado considerablemente tu Fuerza física (+6), pero como no recibiste una buena educación tienes serias deficiencias en Inteligencia (-2), Voluntad (-3), y Percepción (-1).}
+
+{1031}{Infancia en la Arena
+
+Los combates en la Arena no tienen ningún secreto para ti, y por ello te beneficias de bonificaciones en Fuerza (+2), Destreza (+2) y mejoras en todas las habilidades de combate.  Pero estos repetidos enfrentamientos tienen un precio. Esos golpes continuados en la cabeza han lesionado gravemente tu Inteligencia (-6).  Por ese motivo no sabes administrar bien tu dinero. Los ahorros de toda tu vida sólo suponen unas miserables 100 monedas.}
+
+{1032}{Infancia Salvaje
+
+Tus padres te abandonaron en el bosque apenas te tenías en pie. El haberte criado con una manada de lobos supone una mayor Destreza (+1) y también te da ligeras ventajas en habilidades de Robo como las de Sigilo y Carterista.  Claro que no sabes lo que son buenas costumbres ni reglas de cortesía, lo cual hace que tu Inteligencia (-6) se resienta significativamente y sufres ligeras penalizaciones en habilidades Sociales como Persuasión y Regatear. Tu fortuna inicial es la mitad de la normal.}
+
+{1033}{Enfermedad
+
+La madre naturaleza es a veces ingrata. Tienes una deficiencia congénita en tu sistema inmunológico, por ello tu Fuerza (-2) Constitución (-4), y Destreza (-1) se han resentido notablemente. Pero no todo está perdido. Las largas temporadas pasadas en cama con fiebre y un buen libro han desarrollado tu Inteligencia de manera superlativa (+6).}
+
+{1034}{Fealdad Abominable
+
+Eres una verdadera monstruosidad.  No hay otro término para describirlo a menos que consideres engendro como un calificativo mejor.  Los niños huían de ti despavoridos y hasta las almas más caritativas tenían dificultades para soportar tu presencia.  Como consecuencia, tu Belleza sufre una penalización extrema (-6), pero como has tenido que defenderte, todas tus habilidades de combate tienen leves mejoras así como tu Fuerza (+2) y tu Destreza (+2).}
+
+{1035}{Galán
+
+Las mujeres se desmayan en cuanto te ven. Siendo tan increíblemente apuesto, ganas una gran bonificación en Belleza (+6). Desgraciadamente, esa exagerada manía por acicalarte y empolvarte te ha hecho desatender las disciplinas más viriles... Pierdes puntos en Constitución (-2), Fuerza (-2) y Destreza (-2).}
+
+{1036}{Ingenua
+
+Tu familia es una de las más influyentes de Arcanum.  Siendo una joven ingenua, estás dotada de una Belleza (+3) y un Carisma (+3) excepcionales.  Claro que, la vida regalada te ha reblandecido el cuerpo y el espíritu. Tienes penalizaciones en Fuerza (-1), Destreza (-1), y en todas las habilidades de combate.}
+
+{1037}{Infancia con orcos
+
+Te habías escapado del orfanato, y estabas sin comida y sin cobijo, cuando una familia de orcos que vivía en el monte, te recogió y te crió.  Sus costumbres brutales han permitido que desarrollaras tu  Fuerza (+2) y tu Percepción (+2), y te han dado una pequeña ventaja en todas las habilidades de Combate.  Lamentablemente, ello ha ido en detrimento de tu personalidad, lo que ha afectado mucho a tu Carisma (-6).}
+
+{1038}{Ayudante de un charlatán
+
+Después de haber decidido seguir a un vendedor ambulante para que te enseñara los rudimentos de su oficio, has renunciado a la vida en la academia militar en la que te habías alistado.  Ganas una gran bonificación en Carisma (+6), pero pierdes algo de Fuerza física (-2) y Constitución (-2) y todas tus habilidades de combate quedan algo disminuidas.}
+
+{1039}{Mervin Torrentera
+
+	Mervin Torrentera se crió en un pueblecito de Medianos, donde demostró una gran pericia en diversas disciplinas tecnológicas y una gran habilidad en cometer pequeños hurtos y robos ocasionales. Aunque no era un niño malo, en su armario había demasiadas cosas que había robado a amigos y vecinos, además de alguna que otra reliquia religiosa bañada en oro, que sustraía del templo de un poblado humano cercano. Cuando los gustos del joven Mervin comenzaron a decantarse por los explosivos y el contenido de los tesoros locales, sus padres creyeron que había llegado el momento de actuar.
+	Mervin había embarcado en el IFS Céfiro con destino a Tarant, donde iba a ser alistado para el primer semestre en la Academia Militar Westrel Para Jóvenes Prometedores. No hace falta decir que eso no despertaba en él el menor entusiasmo.}
+
+{1040}{Godfrey Castleburger
+
+	Godfrey Castleburger creció entre las onduladas colinas de la hacienda familiar. Hijo de un rico e influyente hombre de negocios, Godfrey recibió las enseñanzas de los mejores profesores, y sobresalió en económicas y  dialéctica. En su tiempo libre, fue entrenado por un maestro en Armería tecnológica, por lo que es muy competente en la fabricación de armas de fuego y espera convertirse en un tirador de élite.
+	Después de haber concluido su educación obligatoria, el joven Godfrey fue enviado a Tarant a bordo del IFS Céfiro para ampliar sus conocimientos del nuevo mundo y para que se corriera unas cuantas juergas antes de regresar para asumir el control de los negocios familiares.}
+
+{1041}{Horace McGinley
+
+	Horace McGinley tuvo mala estrella desde su nacimiento. Huérfano al nacer, tuvo que luchar día tras día para poder subsistir. Después de haberse fugado de numerosas residencias e instituciones, Horace se encontró en la calle, sin casa y sin comida. Hacerse un sitio en tamañas circunstancias es harto  difícil, pero Horace era alguien muy decidido. Tras juntarse con una pandilla de matones callejeros del lugar, Horace comenzó a aprender las técnicas de lucha y del robo, haciendo algunos progresos también con la magia.
+	Con el dinero de algunos buenos golpes, Horace se embarcó en el IFS Céfiro rumbo a Tarant. Para él, no es que la vida no quiera darte mucho, todo reside en la forma en que lo pidas.}
+
+{1042}{Mugre Ojomaligno
+
+	Mugre Ojomaligno nació en un remoto poblado ogro, resultado de una unión bastante particular entre un hombre e Histreg La Cachonda, una ogra de gustos un tanto exóticos.  Mugre creció como un proscrito, despreciado por los ogros por su herencia humana. Ha tenido que luchar muchas veces para defenderse de las difamaciones que se han hecho contra él y contra su familia; y con el tiempo, se convirtió en el guerrero más temible y despreciado de su pueblo.
+	Mugre, debido a su sangre humana, es algo más inteligente que un ogro común. Después de haber oído hablar de las posibilidades de un Medio-Ogro para encontrar empleo como guardaespaldas en el nuevo mundo, ha encontrado trabajo en la sala de máquinas del IFS Céfiro a cambio de un pasaje para Tarant.}
+
+{1043}{D'ren Le'lor
+
+	D'ren Le'lor es un soñador. Hijo de un cazador elfo, D'ren ha descubierto que estaba más interesado en la historia de Arcanum que en ser arquero, aunque él era bastante experto en esta disciplina; también estaba muy a menudo en las bibliotecas, estudiando textos y manuscritos antiguos. La magia llegaba fácilmente hasta él, y pasaba mucho tiempo estudiando antiguas runas, mientras sus amigos se dedicaban a librar competiciones de fuerza física y equitación.
+	Para D'ren el mundo es vasto y maravilloso. Así que esa noche, después de dejar una sentida nota a sus padres para prevenirles de que volverá pronto, se escabulló hasta la ciudad más cercana, donde ha comprado un pasaje para el IFS Céfiro, que saldrá hacia Tarant al despejar el alba.}
+
+{1044}{Salomon Doone
+
+	Salomon Doone es el treceavo hijo de Derzin Doone, el nigromante más maligno de una larga saga de nigromantes malignos. Nació en una noche de luna llena, y la madre de  Salomon, una espantosa bruja cuyo cuerpo estaba cubierto de extrañas marcas de nacimiento con las formas y configuraciones más diabólicas, murió en el parto a la medianoche. Bezzle Gerts, la comadrona deforme de un solo brazo que entregó al niño, observó que Fausto, el gato negro de los Doone, había atravesado el umbral de la habitación en el preciso momento en que Salomon irrumpió en su primer llanto.
+	A veces, el Destino no es nada sutil. Tras una disputa familiar que dejó a la mayor parte de los miembros del clan Doone inmóviles o irreconocibles, Salomon compró un billete para Tarant en el IFS Céfiro. No le preocupa mirar cual es el número de su asiento.}
+
+{1045}{Merik Luggerton
+
+	La historia de Merik Luggerton no tiene nada de excepcional. Nacido en la más negra miseria, Merik vivía con su familia en una cabaña de una sola habitación, trabajando en toda clase de pequeños trabajos en el distrito industrial de la ciudad en que vivía. Siendo los sueldos de los Orcos tal como eran, la familia tenía tremendos problemas para tener algo de comida en su mesa.
+	Como en muchos guetos orcos, había una gran demanda de púgiles, y era moneda corriente que muchos apostaran grandes sumas de dinero sobre el resultado de las luchas entre dos jóvenes semiorcos atados. Merik se vio una noche a sí mismo en el cuadrilátero y, al ganar, obtuvo bastante más que con su salario mensual.
+	Merik luchó y ganó. Tras ocuparse de su familia, ha comprado un billete a bordo del IFS Céfiro, con la esperanza de encontrar una nueva y mejor vida en la gran ciudad de Tarant.}
+
+{1046}{Lugard Piedrasangre
+
+	Lugard Piedrasangre es hijo de un minero, y sobre la puerta de entrada de su hogar hay una placa donde puede leerse: Nada Es Superior Al Trabajo Realizado Con Tus Propias Manos. Lamentablemente ya de niño Lugard parecía sobresalir en lo que su padre apodaba 'reparaciones sin sentido', y el regalo de cumpleaños del joven Lugard para su padre de una pala a vapor no hizo más que confirmar sus malos augurios. Sin embargo, y a pesar de padre, Lugard estudiaba día y noche, esperando el día en el que podría estudiar entre los grandes inventores y científicos de Tarant.
+	El padre de Lugard está chapado a la antigua, pero también es sabio. Tras cumplir los ritos enanos de la mayoría de edad, Lugard recibió el permiso para matricularse en la Universidad de Tarant, y ha embarcado en el IFS Céfiro, con destino a la mayor ciudad industrial de todo Arcanum.}
+
+{1047}{Victoria Warrington
+
+	Victoria Warrington era hija de la nobleza, miembro de una de las familias segundonas que perdieron tierras y poder tras las grandes guerras. Con el paso de los años, el apellido Warrington ha ido perdiendo prestigio, pero la familia ha sobrevivido, y se aferra con uñas y dientes a lo que le queda de su pasada gloria. Victoria es la menor de tres hermanas, bella e inteligente. Educada en las más distinguidas escuelas de magia y del conocimiento, es la encarnación de un fuerte temperamento y una buena educación.
+	Pero Victoria tiene ansias de aventuras. Muchas noches frecuenta disfrazada las tabernas locales, hambrienta de historias, de una gran jarra de cerveza y de una partida de dados.  Esta noche ha tenido suerte, y su desdichado contrincante ha perdido la última posesión que le quedaba... un billete a bordo del IFS Céfiro con destino a Tarant...}
+
+{1048}{Bel'an T'Seraa
+
+	El apellido de la familia de T'Seraa es un patronímico antiguo, y Bel'an ha sido educada en el respeto al honor élfico por encima de todo. Le han inculcado cuales son los verdaderos valores élficos desde su nacimiento, y ella los considera tan preciosos como si se trataran de la joya de sus ojos. La magia y el arte de la guerra le son tan familiares como los rayos del sol abriéndose paso a través de las hojas del árbol que cobija a su familia; se siente muy ligada a la Madre Naturaleza y a Sus misterios...
+	Pero no todo es de color de rosa en Arcanum, y Bel'an ha sido escogida por su pueblo para que se aventure en el mundo, y vea lo que haya que ver. Y aunque su corazón sufra al abandonar los frondosos bosques élficos que siempre ha conocido, siente una extraña excitación al embarcarse en esta... ¿aeronave? ...La IFS Céfiro, y viajar a ese sitio llamado Tarant...}
+
+{1049}{Clarisse Vorak
+
+	Hasta hace poco, Clarisse Vorak tenía un brillante porvenir. Habiéndose mudado recientemente a la ciudad desde una pequeña localidad, estuvo de aprendiz con un afamado médico de la ciudad y estaba a punto de colgar sus diplomas en Anatomía y Terapéutica. Era una estudiante con mucho talento y aprendía con mucha rapidez.
+	Todo cambió cuando se descubrió que la pequeña localidad de donde provenía abrigaba en realidad a una tribu orca. Los tiempos y costumbres son las que son, así que se la invitó a renunciar a su formación. Todos sus amigos la han abandonado, y su casero la ha desahuciado por razones "sociales".
+	Con la esperanza de que el nuevo mundo se haya librado de tales prejuicios, ha comprado un pasaje para el IFS Céfiro con rumbo a Tarant...}
+
+{1050}{Ke'ree Melange
+
+	Ke'ree Melange siempre ha vivido en dos mundos. Su padre era un político humano, y su madre una hechicera elfa, y ella aprendió un poco de los dos. Habiéndose criado tanto en poblados élficos como en ciudades bulliciosas, ha llegado a apreciar los poderes de la adaptación y la persuasión. Siempre ha sobresalido en todo lo que ha hecho.
+	Ke'ree siempre recuerda las discusiones entre su madre y su padre a propósito de magia y tecnología, y porqué una era mejor que la otra. Después de haber estudiado ambas, dedujo que las dos eran útiles y que cada una de ellas tenía su lugar. Después de todo, estimaba, si no eres capaz de vivir entre dos mundos, es evidente que eres prisionero de uno de ellos...
+	Después de llegar a esta conclusión, esta misma tarde ha comprado un pasaje para el IFS Céfiro con rumbo a Tarant. Si hay un nuevo mundo, ella quiere formar parte de él...}
+
+{1051}{Enseñando
+
+Tienes el don de la enseñanza. Mientras aprendes, eres capaz de enseñar a tus compañeros el nivel precedente de entrenamiento. De ese modo cuando eres Especialista, puedes enseñar a tus compañeros el nivel de Aprendiz, si son capaces de ello. De todas formas, puesto que pasas mucho más tiempo con cada compañero, tienes por ello un compañero menos de lo normal (-1 en el número máximo de seguidores).}
+
+{1052}{Super Modelo
+
+Eres una mujer extraordinariamente bella, y has sido consentida y mimada toda tu vida. Estás dotada de una incomparable Belleza (+6) a costa de tener menos Fuerza (-2) e Inteligencia (-4).}
+
+{1053}{Fugado de un Manicomio
+
+Has escapado de un manicomio y te has introducido a bordo del IFS Céfiro. Eres extremadamente resistente al daño (+25% de lo normal a la resistencia normal al daño, a la electricidad y al veneno) pero no tienes dinero, llevas puestos unos harapos robados, y causas repulsión o asustas a la mayoría de la gente (-25 reacción).}
+
+{1054}{Genio Idiota
+
+Siendo muy joven, te internaron en una institución médica porque juzgaron que tenías una importante deficiencia mental. Tras varios años, el instituto perdió las subvenciones y te han echado a la calle sin otra cosa que la ropa que llevas puesta. Pero, en realidad tienes una inteligencia extraordinaria, manejas cifras y matemáticas sin esfuerzo, aunque apenas eres capaz de hablar. Ganas una importante bonificación en Inteligencia (+6) y una bonificación excepcional en tu habilidad para Jugar.  Sin embargo, tantos años de encierro te han pasado factura, mermando considerablemente tus capacidades físicas y emocionales. Tu elocuencia es muy limitada y no refleja en absoluto tus capacidades intelectuales. Hablas como si tuvieras mucha menos Inteligencia y sufres penalizaciones en Fuerza (-1), Constitución (-1), Destreza (-2) y Voluntad (-2).}
+
+{1055}{Marimacho
+
+Cuando eras pequeña siempre estabas jugando con los niños. Siendo ya mujer, puedes defenderte de cualquier hombre, y has rechazado el rol femenino estereotipado impuesto por la sociedad. Este antecedente anula  el efecto de la elección de sexo, aumentando tu Fuerza (+1) mientras disminuye tu Constitución (-1).}
+
+{1056}{Infancia entre Bárbaros
+
+Has crecido entre una tribu de bárbaros salvajes de tierras muy remotas. Nadie conoce las razones de tu embarque en el IFS Céfiro, pero debido a tu feroz comportamiento, nadie ha intentado descubrirlo. Te beneficias de una gran Fuerza (+2) y Constitución (+1), y una pequeña bonificación en el combate Cuerpo a Cuerpo (+1), pero sufres penalizaciones en Inteligencia (-1), Carisma (-2), y en el Regatear (-1). También posees una armadura bárbara, pero menos dinero que otros personajes.}
+
+{1057}{Retoño de Nietzsche
+
+Nietzsche dijo una vez "Aquello que no nos mata, nos hace más fuertes", y con ello quizás se refería a ti. Has estado cometiendo errores durante toda tu vida, pero después siempre pareces resurgir mucho mejor de ellos. En otras palabras, cometes más fallos críticos de lo normal pero tienes un premio del 10% en experiencia.}
+
+{1058}{Mentalidad de Elfo Oscuro
+
+Como los elfos oscuros, crees que la tecnología debe ser erradicada a toda costa. Esta creencia ha reforzado tu determinación, lo que incrementa tu Voluntad (+2), pero la reciente revolución tecnológica ha aumentado tu amargura y se resiente tu Carisma (-2).}
+
+{1059}{Vendiste tu Alma
+
+Has hecho un pacto con un demonio. A cambio de más poder mágico, has consagrado tu vida al mal. Ganas un 20% de Aptitud Mágica, pero la reacción de la gente ante tu presencia es negativa (-20), así como tu alineamiento (-20). Y tu alineamiento NUNCA podrá volver a subir).}
+
+{1060}{Magia Diurna
+
+Naciste con una aptitud mágica estrechamente ligada al sol. Durante el día (entre las 6 AM y las 6 PM), tienes una bonificación del 20% en tu Aptitud Mágica, pero de noche, por el contrario, sufres una penalización del 20%.}
+
+{1061}{Magia Nocturna 
+
+Naciste con una aptitud mágica estrechamente ligada a la noche. Por la noche (entre las 6 PM y las 6 AM), tienes una bonificación del 20% en tu Aptitud Mágica, pero de día, por el contrario, sufres una penalización del 20%.}
+
+{1062}{Magia Celeste
+
+Naciste con una aptitud mágica estrechamente ligada con el cielo abierto. Cuando estás en el exterior, y nada te separa del cielo, posees una bonificación del 20% en tu Aptitud Mágica. Pero cuando estás en un subterráneo, bajo techo, o incluso en la espesura de un frondoso bosque, por contra, sufres una penalización del 20%.}
+
+{1063}{Magia de la Naturaleza
+
+Naciste con una aptitud mágica estrechamente ligada con la naturaleza. Cuando estás en una superficie natural,  posees una bonificación del 20% en tu Aptitud Mágica. Pero en una superficie artificial, por contra, sufres una penalización del 20%.}
+
+{1064}{Agorafobia
+
+Los espacios abiertos te aterrorizan. En tu niñez rara vez salías de casa y pasabas tu tiempo leyendo y estudiando, lo que te ha proporcionado una mayor Inteligencia (+2). Cuando estás en interiores o en la espesura de un frondoso bosque, te sientes a cubierto, pero si te aventuras en grandes espacios, sufres un ataque de pánico, perdiendo tu bonificación de Inteligencia y con afectación de tu Destreza (-2), Inteligencia (-2) y Voluntad (-2), aunque ganas una bonificación de Fuerza (+2) debido al miedo.}
+
+{1065}{Hidrofobia
+
+Tienes pánico al agua y a ahogarte. En tu niñez siempre encontrabas excusas para evitar entrar en el agua, incluso en la poco profunda, lo que te ha agudizado tu habilidad de Persuasión. Si te encuentras en el agua, sufres un ataque de pánico, lo que comporta penalizaciones en Destreza (-2), Inteligencia (-2) y Voluntad (-2), pero ganas una bonificación en Fuerza (+2) debido al miedo.}
+
+{1066}{Temor a la oscuridad
+
+No puedes soportar estar en la oscuridad. Te pasas el rato escudriñando lo que tienes a tu  alrededor, observando los rincones oscuros y las sombras para ver que están ocultando. Aunque eso mejora notablemente tu Percepción (+2), sufrirás un ataque de pánico si te encuentras en un área demasiado oscura- Eso conllevará penalizaciones en Destreza (-2), Inteligencia (-2) y Voluntad (-2), pero ganas una bonificación en Fuerza (+2) debido al miedo.}
+
+{1067}{Alergia a la Magia
+
+Tienes alergia a los objetos mágicos, hasta tal punto, que su simple contacto te produce un agudo dolor. Por lo tanto, te has consagrado a la tecnología desde muy joven y has desarrollado un talento natural para ello. Ganas una bonificación del +10% en Habilidad Tecnológica, pero no puedes llevar NINGÚN objeto mágico.}
+
+{1068}{Piromanía
+
+Te gusta el fuego. No, yo diría aún más, ¡AMAS el fuego! ¡Fuego! ¡Fuego! ¡FUEGO! En tu niñez siempre te señalaban con el dedo por enclenque, recibiendo penalizaciones en Fuerza (-1) y Constitución (-1), ¡pero te has tomado cumplida revancha! Como estuviste estudiando los explosivos, has mejorado algo tu experiencia en la materia (+20) y... ¡Quemaste las casas de tus detractores! ¡Las quemaste hasta los cimientos! ¡Je  Je! Luego huiste y te colaste a bordo del IFS Céfiro, que parecía altamente inflamable y un objetivo excelente. Si no llega a ser porque lo derribaron, probablemente tú habrías incendiado el dirigible.}
+
+{1069}{Bandidaje
+
+Te has dedicado a robar y a asaltar a punta de pistola. Tu estilo de vida te ha hecho ganar una bonificación en tu habilidad con Armas de Fuego, y también una penalización en el Carisma (-1). Estabas huyendo de la ley cuando abordaste el IFS Céfiro en las narices de las autoridades. Tienes tu arma y algo de munición, pero no tienes nada de dinero.}
+
+{1070}{Tecnofobia
+
+Te criaste en una granja patatera en un lugar rústico y apartado de una tierra lejana. Trabajaste muy duro, ganando una bonificación en Fuerza (+1) y Constitución (+1), pero nunca has tenido experiencias con tecnología de ningún tipo. Por consiguiente temes a los objetos tecnológicos hasta tal punto, que ni siquiera eres capaz de coger uno.}
+
+{1071}{Hijo único
+
+Has crecido sin hermanos, con unos padres muy tolerantes, y básicamente siempre has ido a la tuya. Ya en la edad adulta, de todos aquellos que te rodean no esperas más que una ciega obediencia, ganando una bonificación en Voluntad (+6), pero tu temperamento deja mucho que desear, dándote penalizaciones a tu Carisma (-4) y a tus habilidades en Persuasión y Regatear.}
+
+{1072}{Monstruo de Frankenstein 
+
+Un científico loco te reanimó reuniendo de diversas partes de cadáveres que había ido recogiendo por los cementerios, pero a pesar de todo lograste escapar de su laboratorio. Estás muy bien ensamblado, ganando bonificación en Fuerza (+4), Constitución (+4), Resistencia a la Electricidad (+30%) y al Veneno (+20%), pero tienes muy poca Destreza (-6), y tienes dañada la conexión cerebrolaríngea (tu conversación se resiente) y una gran vulnerabilidad al fuego (Resistencia al Fuego -20%). También empiezas sin dinero.}
+
+{1073}{Novia de Frankenstein
+
+Fuiste reanimada por un científico loco para ser la novia de su anterior creación, pero de alguna manera conseguiste escapar antes de la boda. Estás muy bien ensamblada, ganando puntos en Belleza (+4), Constitución (+4), Resistencia a la Electricidad (+20%) y al Veneno (+10%), pero tienes muy poca Destreza  (-4),y tienes dañada la conexión cerebrolaríngea (tu conversación se resiente) y una gran vulnerabilidad al fuego (Resistencia al Fuego -10%). También empiezas sin dinero.}
+
+{1074}{Doctor Loco
+
+Has realizado numerosos experimentos médicos peligrosos sobre tu persona y padeces ciertas secuelas. Tienes bonificación en Inteligencia (+2), Percepción (+2), Resistencia al Veneno (+20%) y a la Electricidad (+20%), y una bonificación en tu habilidad para Curar (+1), pero sufres penalizaciones en Belleza (-1), Carisma (-1), Destreza (-2) y Constitución (-3).}
+
+{1075}{Operación Milagrosa
+
+Proveniente de una rica familia, en tu infancia perdiste misteriosamente la vista. Se descubrió que habías contraído una enfermedad degenerativa y fatal. Con una ceguera desde la niñez, tu temprano desarrollo favoreció las actividades bajo techo y que más convienen a los más ricos. Mejoras en Inteligencia (+3) y Carisma (+3). Tus sentidos del tacto, el oído y el gusto aumentaron para compensar tu ceguera, dando como resultado una bonificación en Percepción (+5). Sin embargo, tuviste un gran sufrimiento físico que ha disminuido tu Fuerza (-3), Destreza (-3) y tu Constitución (-5).  Ya adulto, tus padres, desesperados, pagaron los servicios de un médico de gran renombre aunque poco ortodoxo, que milagrosamente te devolvió la vista. Esta operación le ha costado una fortuna a tu familia, así que te fuiste para conseguir la tuya.}
+
+{1076}{Nictalopía
+
+Tus ojos son ultrasensibles a la luz. A la luz del día tienes una ceguera casi absoluta, pero puedes ver perfectamente en la oscuridad. Por lo tanto, todas las penalizaciones de habilidades ligadas a luz están invertidas en tu caso.}
+
+{1077}{Ogro de las montañas
+
+Has vivido siempre en soledad en las montañas. Ni siquiera ibas en el dirigible, que se estrelló junto a tu cueva. Tu Belleza, Inteligencia y Carisma nunca podrán superar 1, pero recibes +4 a Fuerza, Constitución y Destreza y +4 rangos en todas las habilidades de combate. Empiezas sin un céntimo y vestido con harapos.}
+
+{1078}{Ogro culto
+
+Eras uno de los pocos ogros de pura sangre al servicio de la élite gnoma. Creciste en la ciudad y recibiste una educación y unos cuidados impensables para un ogro salvaje. Dedicabas tus ratos libres a leer y a imitar los modales de tu amo y sus allegados. Tu amo murió en el accidente del dirigible, pero tú sobreviviste. Recibes +4 a Inteligencia y +2 a Belleza y Carisma, aunque tu vida sedentaria te cuesta 4 puntos de Constitución y Destreza.}
+
+{1079}{Gigante bondadoso
+
+Tienes la fuerza de un buey y las luces de una piedra, pero también un gran corazón (alineamiento +50). Se te ve en los ojos. La gente pasa por alto tu aspecto (el modificador de reacción por Belleza nunca será negativo) y recibes +10 a la reacción de todos. Sin embargo, esperan tanto de ti que cualquier penalización a la reacción se multiplica por cinco y puede arruinar tu reputación.}
+
+{1080}{Orco psicópata
+
+Eres escoria. No hay otra palabra. En ti se cumplen todos los tópicos sobre la brutalidad de los orcos. Vives para matar y saquear o, mejor dicho, así sobrevives. Sufres una penalización adicional de -20 a la reacción, tu alineamiento no puede superar -40 y no puedes invertir puntos en Persuasión. Irónicamente, tu ingenio es diabólico. Recibes +3 a Inteligencia y Percepción y +4 rangos en todas las habilidades de ladrón.}
+
+{1081}{Orco humanista
+
+Siempre fuiste la oveja negra de la tribu. Leías los libros en vez de usarlos para encender el fuego. Soñabas con que los orcos llegaran a ser algo más. Precisamente por eso te desterraron. Recibes +2 a Inteligencia y Carisma, pero pierdes 2 puntos de Fuerza y Constitución y careces de las bonificaciones de combate de los demás orcos.}
+
+{1082}{Chamán orco
+
+Eras el chamán y guía espiritual de tu tribu hasta que una guerra territorial acabó con ella. Apenas lograste escapar gracias a tus artes arcanas. Eres un hechicero supersticioso, muy unido a la naturaleza y sus misterios. Recibes +20% a la aptitud mágica y +2 a Voluntad, pero pierdes 2 puntos de Fuerza y careces de las bonificaciones de combate de los demás orcos.}
+
+{1083}{Malek
+
+Malek, un cazador solitario de los Bedokaan, lleva dos meses cruzando las montañas hacia el sur, lejos de su tierra natal. Estaba a punto de salir a un claro cuando oyó un estruendo y el cielo entero se incendió. Era el accidente del IFS Zephyr. Parece que esta vez no podrá seguir de largo.
+
+Como miembro del pueblo bedokaan, esos esquivos «buenos salvajes», Malek no puede llevar armadura corporal y solo puede usar espadas, arcos y bastones. Su gruesa piel escamosa le proporciona cierta protección y siempre puede recurrir a sus afiladas garras.
+
+[El daño físico de las garras aumenta con la Fuerza y el del veneno con el nivel.]}
+

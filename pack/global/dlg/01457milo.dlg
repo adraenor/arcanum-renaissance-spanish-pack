@@ -1,0 +1,141 @@
+{1}{[Este gnomo excesivamente perfumado provocaría risa, si no fuera por las cicatrices de su cara o por la descomunal daga que cuelga de su cinturón.] ¿Qué os creéis que estáis haciendo aquí?}{[Este gnomo excesivamente perfumado provocaría risa, si no fuera por las cicatrices de su cara o por la descomunal daga que cuelga de su cinturón.] ¿Qué os creéis que estáis haciendo aquí?}{}{}{}{}
+{2}{Muggs me dijo que viniera a ver a Damian. Acabo de hacer un trabajo para él.}{}{5}{re41, qu1084 4}{11}{lf0 0}
+{3}{Perdonadme, pero he venido para ver a Damian, señor.}{}{5}{re-40, ch-15, qu1084 4}{11}{re+10, lf0 0}
+{4}{Muggs me dijo que viniera a ver a Damian. Acabo de hacer un trabajo para él.}{}{5}{ch15, re-40, qu1084 4}{91}{re+15, lf0 0}
+{5}{¡Nadie me habla de esa forma, y menos un mediano!}{}{5}{re-40, ra-6}{111}{re-10, lf0 0}
+{6}{Iba a entrar.}{}{5}{qb1084 2}{91}{lf0 0}
+{7}{No saber. ¿Yo entrar?}{}{-4}{qb1084 2}{91}{lf0 0}
+{8}{¿Cuálo? ¿Uh?}{}{-4}{ qu1084 4}{11}{lf0 0}
+{9}{He venido para ver a Damian. Por favor, quitaos de en medio.}{}{5}{re-40, ch-15, qu1084 4}{81}{re+10, lf0 0}
+{10}{E:}{}{1}{}{0}{lf0 1}
+{11}{Bueno, señor, soy Milo, la mano derecha del Sr. Maug, por así decirlo. Nadie entra aquí sin mi permiso.}{Bueno, señora, soy Milo, la mano derecha del Sr. Maug, por así decirlo. Nadie entra aquí sin mi permiso.}{}{}{}{}
+{12}{Pero Muggs me dijo que...}{}{5}{}{21}{}
+{13}{Uhm. ¿Sí?}{}{-4}{}{121}{}
+{14}{¿Sois hombre o mujer?}{}{5}{}{130}{re-10}
+{15}{¿Tú ser chica?}{}{-4}{}{130}{re-10}
+{16}{Si me permitís que os lo pregunte, ¿qué hace un gnomo en el Hervidero?}{}{5}{re41}{285}{}
+{21}{[Apoya la mano sobre su daga en un supuesto gesto amenazante, aunque resulta difícil tomarle en serio.] No me interesa lo que os haya dicho ese bruto de Muggs. Yo decido quién entra, como ya os he dicho. No me llevéis la contraria, porque me vuelvo bastante desagradable cuando me enfado.}{Apoya la mano sobre su daga en un supuesto gesto amenazante, aunque resulta difícil tomarle en serio.] No me interesa lo que os haya dicho ese bruto de Muggs. Yo decido quién entra, como ya os he dicho. No me llevéis la contraria, porque me vuelvo bastante desagradable cuando me enfado.}{}{}{}{}
+{22}{Me dijeron que viniera a ver al Sr. Maug. ¡Ya basta de tonterías!}{}{5}{}{140}{re-10}
+{23}{Está bien, ¿cuánto me va a costar el poder entrar?}{}{5}{}{31}{}
+{29}{Yo me vuelvo mentalmente inestable y excesivamente irascible, cuando me enfado.}{}{5}{}{140}{re-15}
+{30}{Me marcho, entonces.}{}{5}{}{0}{lf1 1}
+{31}{¡Oh, no me tentéis! Ojalá tuviera más tiempo para estas frivolidades. Bueno, siempre estamos necesitados de brazos fuertes... Yo, por lo menos, sí que lo estoy [Sonríe para sí mismo.] ¿Os interesa un poco del típico "trabajo duro"?}{¡Oh, no me tentéis! Ojalá tuviera más tiempo para estas frivolidades. Bueno, siempre estamos necesitados de brazos fuertes... Yo, por lo menos, sí que lo estoy [Sonríe para sí mismo.] ¿Os interesa un poco del típico "trabajo duro"?}{}{}{}{}
+{32}{¿Qué tipo de "trabajo duro"?}{}{5}{}{41}{}
+{33}{No me van mucho esos quehaceres, ¿no tenéis otro trabajo?}{}{5}{}{150}{}
+{40}{No, tengo que irme..}{}{5}{}{0}{lf2 1}
+{41}{Ya sabéis, los típicos asesinatos entre bandas, y todo eso. Hay un tipo moreno, que además resulta que pertenece a esa espantosa banda de Pollock, que anda detrás de mi chica. Me gustaría que desapareciera del mapa.}{Ya sabéis, los típicos asesinatos entre bandas, y todo eso. Hay un tipo moreno, que además resulta que pertenece a esa espantosa banda de Pollock, que anda detrás de mi chica. Me gustaría que desapareciera del mapa.}{}{}{}{qu1087 1}
+{42}{¿Vuestra chica? ¿Tenéis una chica? Me cuesta un poco creerlo.}{}{5}{}{160}{}
+{43}{¿Cuál es la paga por un trabajo de esa clase?}{}{5}{}{51}{}
+{44}{¿Tú pagar yo?}{}{-4}{}{51}{}
+{49}{E:}{}{-4}{}{0}{lf2 1}
+{50}{No me interesan los asesinatos. Buenos días.}{}{5}{}{0}{lf2 1}
+{51}{Digamos... unas 500 monedas, ¿os parece?}{Digamos... unas 500 monedas, ¿os parece?}{}{}{}{}
+{52}{Hecho. ¿Dónde puedo encontrar a ese tipo?}{}{5}{}{61}{qu1087 2}
+{53}{Esa suma es un poco pobre para un "trabajo duro".}{}{5}{}{170}{}
+{54}{500 estar bien.}{}{-4}{}{61}{qu1087 2}
+{55}{500 no estar bien.}{}{-4}{}{170}{}
+{61}{Siendo de la banda de Pollock, vivirá ahí abajo, en la asquerosa parte sur del Hervidero. Le llaman Morfo, un individuo feo con aspecto de orco. Él dice que sólo tiene algo de sangre orca, pero si lo veis, juraríais que es Orco hasta la médula.}{Siendo de la banda de Pollock, vivirá ahí abajo, en la asquerosa parte sur del Hervidero. Le llaman Morfo, un individuo feo con aspecto de orco. Él dice que sólo tiene algo de sangre orca, pero si lo veis, juraríais que es Orco hasta la médula.}{}{}{}{}
+{62}{Podéis darlo por difunto.}{}{5}{gf2184 0}{72}{re+5}
+{63}{¿Qué? ¡Ya he matado a ese maldito cambiaformas!}{}{5}{gf2184 1}{181}{}
+{70}{Yo ya matar ese tío serpiente. Antes.}{}{-4}{gf2184 1}{181}{}
+{71}{Yo matar él ahora.}{}{-4}{gf2184 0}{72}{re+5}
+{72}{¡Oooh! ¡Fabuloso!}{¡Oooh! ¡Fabuloso!}{}{}{}{}
+{73}{Buenos días.}{}{5}{}{0}{}
+{81}{¡Oh, cielos! Qué carácter. Muy precoz. Tengo debilidad por los tipos duros como vos. Permitid que me presente, mi nombre es Milo, la mano derecha del Sr. Maug, por así decirlo. Nadie entra aquí sin mi permiso. ¿Queda claro?}{¡Oh, cielos! Qué carácter. Muy precoz. Tengo debilidad por las chicas duras como vos. Permitid que me presente, mi nombre es Milo, la mano derecha del Sr. Maug, por así decirlo. Nadie entra aquí sin mi permiso. ¿Queda claro?}{}{}{}{}
+{82}{Pero Muggs me ha dicho que...}{}{5}{}{21}{}
+{84}{¿Sois hombre o mujer?}{}{5}{}{130}{re-10}
+{91}{Uh-oh, creo que eso no va a pasar. Sólo los del Clan Maug podemos estar aquí dentro, y sólo miembros selectos además. Así que daos la vueltita y volved por donde habéis venido.}{Uh-oh, creo que eso no va a pasar. Sólo los del Clan Maug podemos estar aquí dentro, y sólo miembros selectos además. Así que daos la vueltita y volved por donde habéis venido.}{}{}{}{}
+{92}{Voy a entrar ahí, os guste o no.}{}{5}{}{101}{re-10}
+{93}{Ya veo. Me voy, entonces.}{}{5}{}{0}{lf0 1}
+{94}{No. Yo entrar.}{}{-4}{}{101}{re-10}
+{95}{E:}{}{-4}{}{0}{lf0 1}
+{101}{Me encantaría rajarte esa estúpida garganta tuya de oreja a oreja, pero odio que se ponga todo hecho un asco. Largo de aquí, borrico.}{Me encantaría rajarte esa estúpida garganta tuya de oreja a oreja, pero odio que se ponga todo hecho un asco. Largo de aquí, borrica.}{}{}{}{}
+{102}{De acuerdo, me voy.}{}{5}{}{0}{lf3 1}
+{103}{No te preocupes por la sangre. Ya la limpiaré yo con tu cara.}{}{5}{}{0}{fl 180 ,co}
+{111}{¡Cómo te atreves a compararme con uno de esos lloricas descerebrados! Me encantaría rajarte esa estúpida garganta tuya de oreja a oreja, pero odio que se ponga todo hecho un asco. Largo de aquí, borrico.}{¡Cómo te atreves a compararme con uno de esos lloricas descerebrados! Me encantaría rajarte esa estúpida garganta tuya de oreja a oreja, pero odio que se ponga todo hecho un asco. Largo de aquí, borrica.}{}{}{}{}
+{112}{De acuerdo, me voy.}{}{5}{}{0}{lf3 1}
+{113}{No te preocupes por la sangre. Ya la limpiaré yo con tu cara.}{}{5}{}{0}{fl 180 ,co}
+{121}{¡Oh, qué cosa tan maravillosa! ¡Un mostrenco con la inteligencia de un orco! Tengo un trabajo para ti antes de dejarte entrar.}{¡Oh, qué cosa tan maravillosa! ¡Una mostrenca con la inteligencia de una orca! Tengo un trabajo para ti antes de dejarte entrar.}{}{}{}{}
+{122}{¿Cuálo ser?}{}{-4}{}{41}{}
+{130}{Vuestro pobre sentido del humor no me resulta en absoluto divertido. Os sugiero que me tratéis con el debido respeto, o me veré obligado a abofetearos.}{Vuestro pobre sentido del humor no me resulta en absoluto divertido. Os sugiero que me tratéis con el debido respeto, o me veré obligado a abofetearos.}{}{}{}{}
+{131}{Os pido disculpas. Ahora, si me dejáis pasar, tengo asuntos que atender.}{}{5}{}{21}{}
+{132}{Yo sentir. ¿Yo entrar?}{}{-4}{}{21}{}
+{133}{Me recordáis a una novia que tuve. Siempre la odié.}{1}{5}{}{0}{fl 180 ,co}
+{134}{Sois una vergüenza para las mujeres en general.}{0}{5}{}{0}{fl 180 ,co}
+{140}{Si seguís presionándome, lo vais a lamentar mucho.}{Si seguís presionándome, lo vais a lamentar mucho.}{}{}{}{}
+{141}{Nada me daría tanta satisfacción como matarte, ahora mismo...}{}{5}{}{0}{fl 180 ,co}
+{142}{Os pido perdón por mi arrebato. ¿Qué es lo que tengo que hacer para entrar?}{}{5}{}{31}{}
+{149}{No puedo soportar más esta conversación. Buenos días.}{}{5}{}{0}{lf1 1}
+{150}{¿Preferiríais algo más en plan conserje, quizás? Somos una banda, estúpido. Nos mantenemos en el poder sólo gracias a la intimidación y al terror. Si sois tan escrupuloso para este tipo de trabajo, quizás deberíais salir de aquí y punto.}{¿Preferiríais algo más en plan conserje, quizás? Somos una banda, estúpida. Nos mantenemos en el poder sólo gracias a la intimidación y al terror. Si sois tan escrupulosa para este tipo de trabajo, quizás deberíais salir de aquí y punto.}{}{}{}{}
+{151}{De acuerdo, ¿cuál es el trabajo, entonces?}{}{5}{}{41}{}
+{152}{Preferiría matarte a ti antes que a cualquier otro.}{}{5}{}{0}{fl 180 ,co}
+{159}{Supongo que me marcho, entonces. Buenos días.}{}{5}{}{0}{lf2 1}
+{160}{Qué chistoso. Sois de lo más gracioso. ¿Queréis el trabajo, o no?}{Qué chistosa. Sois de lo más graciosa. ¿Queréis el trabajo, o no?}{}{}{}{}
+{161}{Depende. ¿Cuál es la paga por ese tipo de trabajo?}{}{5}{}{51}{}
+{169}{No, no lo quiero. Buenos días.}{}{5}{}{0}{lf2 1}
+{170}{Eso es lo que vale, y es la única forma en que podréis entrar al Bentley. ¿Qué decís, entonces?}{Eso es lo que vale, y es la única forma en que podréis entrar al Bentley. ¿Qué decís, entonces?}{}{}{}{}
+{171}{De acuerdo, lo haré. ¿Dónde puedo encontrar a ese tipo?}{}{5}{}{61}{qu1087 2}
+{172}{Vale. ¿Dónde estar tipo?}{}{-4}{}{61}{qu1087 2}
+{173}{Hay otra forma de entrar... Por encima de tu cadáver.}{}{5}{}{0}{fl 180 ,co}
+{174}{Yo matar ahora, ¿vale?}{}{-4}{}{0}{fl 180 ,co}
+{178}{E:}{}{-4}{}{0}{}
+{179}{Supongo que me marcho, entonces.}{}{5}{}{0}{}
+{180}{¡Ohh! ¡Una pelea! ¡Adoro las matanzas!}{¡Ohh! ¡Una pelea! ¡Adoro las matanzas!}{}{}{}{}
+{181}{¡Ohhh! ¡Espléndido! Aquí están vuestras 500 monedas. ¡Sed bienvenido al majestuoso Bentley, hogar del Clan Maug!}{¡Ohhh! ¡Espléndido! Aquí están vuestras 500 monedas. ¡Sed bienvenida al majestuoso Bentley, hogar del Clan Maug!}{}{}{}{qu1087 4, gf2185 1}
+{182}{Gracias. Buenos días.}{}{5}{}{0}{$$500}
+{183}{E:}{}{-4}{}{0}{$$500}
+{190}{Habéis decidido deleitarnos con vuestra presencia de nuevo, ¡qué encantador! ¿Qué es lo que queréis ahora?}{Habéis decidido deleitarnos con vuestra presencia de nuevo, ¡qué encantadora! ¿Qué es lo que queréis ahora?}{}{}{}{}
+{191}{He decidido aceptar el trabajo. ¿Cuál sería la paga?}{}{5}{qu1087 1}{51}{}
+{192}{¿Habíais mencionado algo sobre un "trabajo duro"?}{}{5}{lf2 1, qu1087 0}{41}{}
+{193}{¿Qué es lo que tengo que hacer para entrar a hablar con Damian Maug?}{}{5}{lf1 1}{31}{}
+{194}{Voy a entrar.}{}{5}{qb1084 2}{91}{}
+{195}{Quiero trabajo de dinero. ¿Cuánto ser paga?}{}{-4}{qu1087 1}{51}{}
+{196}{¿Qué hacer yo para trabajo?}{}{-4}{lf2 1, qu1087 0}{41}{}
+{197}{¿Yo hablar con Dameun Mau?}{}{-4}{lf1 1}{31}{}
+{198}{Yo entrar.}{}{-4}{qb1084 2}{91}{}
+{210}{¡El gallardo guerrero ha regresado! Os lo ruego, decidme, ¿me traéis la cabeza de Morfo en su correspondiente bandeja, hmmm?}{¡La valiente guerrera ha regresado! Os lo ruego, decidme, ¿me traéis la cabeza de Morfo en su correspondiente bandeja, hmmm?}{}{}{}{}
+{211}{Está muerto.}{}{5}{gf2184 1, lf5 0}{181}{}
+{212}{¡Casualmente olvidasteis decirme que podía cambiar de forma!}{}{5}{gf2184 1, lf4 0}{235}{lf4 1}
+{213}{No, todavía no está muerto.}{}{5}{gf2184 0}{225}{}
+{214}{No está muerto, ¡se convirtió en una serpiente, cabrón!}{}{5}{gf2186 1, gf2184 0}{265}{lf4 1}
+{215}{Él muerto.}{}{-4}{gf2184 1, lf5 0}{181}{}
+{216}{¡Él cambiar! Uh... hacer tío serpiente...}{}{-4}{gf2184 1, lf4 0}{235}{lf4 1}
+{217}{Uh... ¿no?}{}{-4}{gf2184 0}{225}{}
+{218}{Él no muerto, ¡él serpuente!}{}{-4}{gf2186 1, gf2184 0}{265}{lf4 1}
+{219}{Está muerto.}{}{5}{gf2184 1, lf5 1}{245}{}
+{220}{Él muerto.}{}{-4}{gf2184 1, lf5 1}{245}{}
+{225}{[Hace como si sofocara un bostezo.] ¿Por qué venís a darme la lata? Largo de aquí, campesino.}{[Hace como si sofocara un bostezo.] ¿Por qué venís a darme la lata? Largo de aquí, campesina.}{}{}{}{}
+{226}{Buenos días.}{}{5}{}{0}{}
+{227}{E:}{}{-4}{}{0}{}
+{228}{¡Es difícil hacerse el aburrido si uno se queda sin cabeza!}{}{5}{}{0}{fl 180 ,co}
+{235}{[Chasquea la lengua] Qué expresividad. ¿Por qué creéis que no hice el trabajo yo mismo? Esas... "cosas", los cambiaformas de serpiente, son tan agotadoramente difíciles de eliminar. Y feos, además. Supongo que puedo añadir otras 50 monedas por los problemas de más, ¡si os vais a poner tan pesado!}{[Chasquea la lengua] Qué expresividad. ¿Por qué creéis que no hice el trabajo yo mismo? Esas... "cosas", los cambiaformas de serpiente, son tan agotadoramente difíciles de eliminar. Y feos, además. Supongo que puedo añadir otras 50 monedas por los problemas de más, ¡si os vais a poner tan pesada!}{}{}{}{}
+{236}{Hecho.}{}{5}{}{245}{}
+{237}{Va-le.}{}{-4}{}{245}{}
+{238}{¡Debéis estar bromeando! ¡Una miseria como ésa es un insulto!}{}{5}{}{255}{re-5}
+{239}{No ser bastante.}{}{-4}{}{255}{re-5}
+{245}{¡Ohhh! ¡Espléndido! Aquí tenéis vuestras 550 monedas. ¡Sed bienvenido al majestuoso Bentley, hogar del Clan Maug!}{¡Ohhh! ¡Espléndido! Aquí tenéis vuestras 550 monedas. ¡Sed bienvenida al majestuoso Bentley, hogar del Clan Maug!}{}{}{}{qu1087 4, gf2185 1}
+{246}{Gracias. Buenos días.}{}{5}{}{0}{$$550}
+{247}{E:}{}{-4}{}{0}{$$550}
+{255}{Es mi última oferta. También puedo no pagaros, si lo preferís.}{Es mi última oferta. También puedo no pagaros, si lo preferís.}{}{}{}{}
+{256}{De acuerdo, acepto.}{}{5}{}{245}{}
+{257}{Va-le.}{}{-4}{}{245}{}
+{258}{¡Creo que voy a sacudir ese cuerpo escuálido hasta que sueltes mi paga, estúpido!}{}{5}{}{0}{fl 180 ,co}
+{259}{Yo matar tú. ¿Vale?}{}{-4}{}{0}{fl 180 ,co}
+{265}{[Chasquea la lengua] Qué expresividad. ¿Por qué creéis que no hice el trabajo yo mismo? Esas... "cosas", los cambiaformas de serpiente, son tan agotadoramente difíciles de eliminar. Y feos, además. Supongo que puedo añadir otras 50 monedas por los problemas de más, ¡si os vais a poner tan pesado!}{[Chasquea la lengua] Qué expresividad. ¿Por qué creéis que no hice el trabajo yo mismo? Esas... "cosas", los cambiaformas de serpiente, son tan agotadoramente difíciles de eliminar. Y feos, además. Supongo que puedo añadir otras 50 monedas por los problemas de más, ¡si os vais a poner tan pesada!}{}{}{}{}
+{266}{Eso me parece bien.}{}{5}{}{275}{lf5 1}
+{267}{Va-le.}{}{-4}{}{275}{lf5 1}
+{268}{Me repugna la idea de que sigas con vida...}{}{5}{}{0}{fl 180 ,co}
+{269}{Yo matar tú. ¿Vale?}{}{-4}{}{0}{fl 180 ,co}
+{275}{Fuera de aquí, entonces. Estáis empezando a aburrirme.}{Fuera de aquí, entonces. Estáis empezando a aburrirme.}{}{}{}{}
+{276}{E:}{}{1}{}{0}{}
+{277}{¡Es difícil hacerse el aburrido si uno se queda sin cabeza!}{}{5}{}{0}{fl 180 ,co}
+{285}{¿Me imagino que con eso queréis decir por qué no estoy nadando en lujos con mis hermanos de la "alta sociedad"? En realidad, es muy sencillo. Yo saco más en un mes que cualquiera de ellos en un año. Satisfacer los instintos más bajos siempre ha sido un negocio muy provechoso.}{¿Me imagino que con eso queréis decir por qué no estoy nadando en lujos con mis hermanos de la "alta sociedad"? En realidad, es muy sencillo. Yo saco más en un mes que cualquiera de ellos en un año. Satisfacer los instintos más bajos siempre ha sido un negocio muy provechoso.}{}{}{}{}
+{286}{Entiendo. ¿Entonces, no es porque os hayan rechazado en la alta sociedad?}{}{5}{}{130}{re-10}
+{287}{Interesante. Bien, si os hacéis a un lado, tengo que entrar.}{}{5}{}{295}{}
+{295}{[Apoya la mano sobre su daga en un supuesto gesto amenazante, aunque resulta difícil tomarle en serio.] Yo decido quién entra, como ya os he dicho. No me llevéis la contraria, porque me vuelvo bastante desagradable cuando me enfado.}{Apoya la mano sobre su daga en un supuesto gesto amenazante, aunque resulta difícil tomarle en serio.] Yo decido quién entra, como ya os he dicho. No me llevéis la contraria, porque me vuelvo bastante desagradable cuando me enfado.}{}{}{}{}
+{296}{Me dijeron que viniera a ver al Sr. Maug. ¡Ya basta de tonterías!}{}{5}{}{140}{re-10}
+{297}{Está bien, ¿cuánto me va a costar el poder entrar?}{}{5}{}{31}{}
+{303}{Yo me vuelvo mentalmente inestable y con excesivamente irascible, cuando me enfado.}{}{5}{}{140}{re-15}
+{304}{Me marcho, entonces.}{}{5}{}{0}{lf1 1}
+{305}{Pasad, por favor.}{Pasad, por favor.}{}{}{}{}
+

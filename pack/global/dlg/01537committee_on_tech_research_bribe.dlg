@@ -1,0 +1,33 @@
+{1}{Buenas, señor.  ¿Podría disponer de unos minutos de su valioso tiempo?}{Buenas, señora.  ¿Podría disponer de unos minutos de su valioso tiempo?}{}{}{}{}
+{2}{Claro que sí...}{}{5}{}{5}{}
+{3}{No... Tengo que ir inmediatamente a los aposentos del consejero...}{}{5}{}{9}{}
+{4}{}{}{}{}{}{}
+{5}{[En su amplia sonrisa distingues unos dientes blancos y perfectos.] Vuestra reputación os precede, señor. Hemos oído grandes cosas sobre vuestras habilidades y vuestra capacidad de discernimiento.  Yo represento al Comité de Investigación Tecnológica de Caladon...}{[En su amplia sonrisa, distingues unos dientes blancos y perfectos.] Vuestra reputación os precede, señor. Hemos oído grandes cosas sobre vuestras habilidades y vuestra capacidad de discernimiento.  Yo represento al Comité de Investigación Tecnológica de Caladon...}{}{}{}{}
+{6}{Gracias por el cumplido.  ¿Qué puedo hacer por vos?}{}{5}{ta 41}{19}{}
+{7}{Gracias por el cumplido.  ¿Qué puedo hacer por vos?}{}{5}{ta -40}{16}{}
+{8}{}{}{}{}{}{}
+{9}{¿Estáis realmente seguro, señor?   No me cabe la menor duda de que esta reunión nos beneficiaría mutuamente...}{¿Estáis realmente segura, señora?   No me cabe la menor duda de que esta reunión nos beneficiaría mutuamente...}{}{}{}{}
+{10}{Bien, dispongo de unos minutos...}{}{5}{}{5}{}
+{11}{Lo estoy.  Debo irme...}{}{5}{}{13}{}
+{12}{}{}{}{}{}{}
+{13}{¡No era mi intención ofenderos, señor!  Seguid vuestro camino, por favor.  Pero permaneceré aquí por si os apeteciese hablar conmigo antes de que la reunión del consejero dé comienzo...}{¡No era mi intención ofenderos, señora!  Seguid vuestro camino, por favor.  Pero permaneceré aquí por si os apeteciese hablar conmigo antes de que la reunión del consejero dé comienzo...}{}{}{}{}
+{14}{}{}{}{}{}{}
+{15}{}{}{}{}{}{}
+{16}{[El hombre tira de un pequeño dispositivo que se encuentra entre los pliegues de su chaqueta, moviéndolo hacia delante y atrás en tu presencia.]  ¡Oh...! Pensaba que podíais tener una... inclinación tecnológica más acusada, pero no es éste el caso.  No creo que tengamos nada más de que hablar, señor. Buenos días.}{[El hombre tira de un pequeño dispositivo que se encuentra entre los pliegues de su chaqueta, moviéndolo hacia delante y atrás en tu presencia.]  ¡Oh...! Pensaba que podíais tener una... inclinación tecnológica más acusada, pero no es ése el caso.  No creo que tengamos nada más de que hablar, señora. Buenos días.}{}{}{}{}
+{17}{E:}{}{5}{}{0}{lf2 1}
+{18}{}{}{}{}{}{}
+{19}{[El hombre tira de un pequeño dispositivo que se encuentra entre los pliegues de su chaqueta, moviéndolo hacia delante y atrás en tu presencia.]  Sí, sí... ¡Estaba en lo cierto en cuanto a vos!  ¡Sois un verdadero tecnólogo!  Necesitamos aliados como vos en las inminentes negociaciones...}{[El hombre tira de un pequeño dispositivo que se encuentra entre los pliegues de su chaqueta, moviéndolo hacia delante y atrás en tu presencia.]  Sí, sí... ¡Estaba en lo cierto en cuanto a vos!  ¡Sois una verdadera tecnóloga!  Necesitamos aliados como vos en las inminentes negociaciones...}{}{}{}{}
+{20}{A lo mejor.  ¿Qué estáis sugiriendo, señor?}{}{5}{}{22}{}
+{21}{}{}{}{}{}{}
+{22}{Estoy convencido de que estáis al corriente de que la compañía 'Máquinas de Vapor Bates' está mirando de establecer sus oficinas centrales en Caladon.  Creemos que si se permitiera la expansión de esa compañía sin ningún tipo de control, los negocios de Caladon se resentirían.  Si os cercioráis de que a Máquinas de Vapor Bates se le grava en Caladon con fuertes impuestos, estaríamos dispuestos a ofreceros una... beca de investigación... de 1200 piezas de oro...}{Estoy convencido de que estáis al corriente de que la compañía 'Máquinas de Vapor Bates' está mirando de establecer sus oficinas centrales en Caladon.  Creemos que si se permitiera la expansión de esa compañía sin ningún tipo de control, los negocios de Caladon se resentirían.  Si os cercioráis de que a Máquinas de Vapor Bates se le grava en Caladon con fuertes impuestos, estaríamos dispuestos a ofreceros una... beca de investigación... de 1200 piezas de oro...}{}{}{}{gf2233 1}
+{23}{Entiendo.  Puede que sea capaz de hacer algo al respecto...}{}{5}{}{}{lf1 1, fl 25}
+{24}{}{}{}{}{}{}
+{25}{Si tenéis éxito y conseguís un acuerdo por escrito, volved aquí...}{Si tenéis éxito y conseguís un acuerdo por escrito, volved aquí...}{}{}{}{}
+{26}{}{}{}{}{}{}
+{27}{¡Ah!  ¡Las negociaciones fueron un éxito e hicisteis la elección correcta con respecto a Máquinas de Vapor Bates!  Estamos muy agradecidos.  [Te entrega una bolsa de oro.] Muy agradecidos, de verdad...}{¡Ah!  ¡Las negociaciones fueron un éxito e hicisteis la elección correcta con respecto a Máquinas de Vapor Bates!  Estamos muy agradecidos.  [Te entrega una bolsa de oro.] Muy agradecidos, de verdad...}{}{}{}{$$1200}
+{28}{Gracias y buenos días...}{}{5}{}{0}{lf3 1}
+{29}{}{}{}{}{}{}
+{30}{¡Seréis siempre un amigo del Comité, señor!}{¡Seréis siempre una amiga del Comité, señora!}{}{}{}{}
+{31}{}{}{}{}{}{}
+{32}{[El hombre finge deliberadamente que no estás aquí.]}{[El hombre finge deliberadamente que no estás aquí.]}{}{}{}{}
+

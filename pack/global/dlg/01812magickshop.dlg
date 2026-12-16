@@ -1,0 +1,48 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:10, 4}{}{1}{}{25}{}
+{4}{¿Qué clase de mercancías lleváis aquí?}{}{5}{}{30}{}
+{5}{Uh...  ¿Qué tener tú aquí?}{}{-4}{}{30}{}
+{6}{C:}{}{1}{}{25}{}
+{7}{E:}{}{1}{}{0}{}
+{8}{Será un placer serviros, gran mago.  ¿Qué necesitáis?}{Será un placer serviros, gran maga.  ¿Qué necesitáis?}{}{}{}{re +10}
+{9}{T:10, 4}{}{1}{}{25}{}
+{10}{¿Qué clase de mercancías lleváis aquí?}{}{5}{}{30}{}
+{11}{Uh...  ¿Qué tener tú aquí?}{}{-4}{}{30}{}
+{12}{B:}{}{1}{}{25}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{Gracias por vuestro mecenazgo, @pcname@.  ¿Qué puedo hacer por vos?}{Gracias por vuestro mecenazgo, @pcname@.  ¿Qué puedo hacer por vos?}{}{}{}{}
+{15}{T:10, 4}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{C:}{}{1}{}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Parecéis un hombre de medios tecnológicos.  No sois de los nuestros.}{Parecéis una mujer de medios tecnológicos.  No sois de los nuestros.}{}{}{}{lf1 1}
+{20}{I:}{}{1}{}{0}{re -5}
+{21}{F:}{}{1}{}{0}{re -2}
+{22}{E:}{}{1}{}{0}{}
+{23}{}{}{}{}{}{}
+{24}{}{}{}{}{}{}
+{25}{¿Hay algo más que pueda hacer por vos?}{¿Hay algo más que pueda hacer por vos?}{}{}{}{}
+{26}{T:10, 4}{}{1}{}{25}{}
+{27}{C:}{}{1}{}{25}{}
+{28}{B:}{}{1}{}{25}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Dispongo de una amplia selección de armaduras y armas mejoradas mágicamente, además de los atavíos y atuendos propios de los magos.  También tenemos en existencias una estupenda selección de pergaminos mágicos para el caballero perspicaz.  Si necesitáis alguna clase de ayuda, hacédmelo saber, por favor.}{Dispongo de una amplia selección de armaduras y armas mejoradas mágicamente, además de los atavíos y atuendos propios de los magos.  También tenemos en existencias una estupenda selección de pergaminos mágicos para el caballero perspicaz.  Si necesitáis alguna clase de ayuda, hacédmelo saber, por favor.}{}{}{}{}
+{31}{T:10, 4}{}{1}{}{25}{}
+{32}{C:}{}{1}{}{25}{}
+{33}{B:}{}{1}{}{25}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{¿Qué queréis, @pcname@?}{¿Qué queréis, @pcname@?}{}{}{}{}
+{36}{T:10, 4}{}{1}{}{25}{}
+{37}{B:}{}{1}{}{25}{}
+{38}{C:}{}{1}{}{25}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{¡Por favor!  No quiero que la integridad de mis mercancías mágicas se vea comprometida. ¡Marchaos de una vez!}{¡Por favor!  No quiero que la integridad de mis mercancías mágicas se vea comprometida. ¡Marchaos de una vez!}{}{}{}{}
+{41}{I:}{}{1}{}{0}{re -5}
+{42}{F:}{}{1}{}{0}{re -1}
+{43}{E:}{}{1}{}{0}{}
+{44}{¡Sal de mi tienda, abominación moderna!}{¡Sal de mi tienda, abominación moderna!}{}{}{}{}
+{45}{I:}{}{1}{}{0}{re -5}
+{46}{F:}{}{1}{}{0}{re -1}
+{47}{E:}{}{1}{}{0}{}
+

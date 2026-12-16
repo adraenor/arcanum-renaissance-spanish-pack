@@ -1,0 +1,80 @@
+// This is the Bless Message File
+// Each Bless starts on a multiple of 10
+// The first line is the log entry. This line is mandatory.
+// The second line is the effect number that should be applied when the Bless activates. This line is mandatory.
+// The third line is the message that appears when the Bless activates. This line is optional.
+
+{500}{Bendición de Imineemee}
+{501}{4}
+
+{510}{Mientras estés en posesión del Sagrado Cáliz, sentirás su bendición.}
+{511}{8}
+{512}{Bendición del Sagrado Cáliz}
+
+{520}{Por ayudar a Madame Toussaude, has recibido la bendición gitana.}
+{521}{115}
+{522}{Madame Toussaude agita sus manos ante ti, y sientes un cosquilleo.}
+
+{530}{La Sacerdotisa Brigitte te ha bendecido por devolverle el ídolo de Geshtianna.}
+{531}{126}
+{532}{Sientes que te invade una alegría interior cuando Brigitte te bendice.}
+
+{540}{Aquellos que lleven la Joya de Hebe serán bendecidos con muchos admiradores.}
+{541}{164}
+{542}{De repente te sientes muy a gusto con tu cuerpo.}
+
+{550}{Al haber hecho una ofrenda al dios Ter'el, recibes su Bendición.}
+{551}{191}
+{552}{¡La Bendición de Ter'el!}
+
+{560}{Al haber hecho una ofrenda al dios Makaal, recibes su Bendición.}
+{561}{192}
+{562}{¡La Bendición de Makaal!}
+
+{570}{Al haber hecho una ofrenda al dios Alberich, recibes su Bendición.}
+{571}{193}
+{572}{¡La Bendición de Alberich!}
+
+{580}{Al haber hecho una ofrenda a la diosa Geshtianna, recibes su Bendición.}
+{581}{194}
+{582}{¡La Bendición de Geshtianna!}
+
+{590}{Has completado el Primer Círculo, el de la Bondad. Recibes por tanto la Bendición de Halcyon, dios de la Verdad.}
+{591}{195}
+{592}{¡La Bendición de Halcyon!}
+
+{600}{Al haber hecho una ofrenda al dios Torg, recibes su Bendición.}
+{601}{196}
+{602}{La Bendición de Torg}
+
+{610}{Al haber hecho una ofrenda al dios Bolo, recibes su Bendición.}
+{611}{197}
+{612}{¡La Bendición de Bolo!}
+
+{620}{Al haber hecho una ofrenda al dios Kerlin, recibes su Bendición.}
+{621}{198}
+{622}{¡La Bendición de Kerlin!}
+
+{630}{Al haber hecho una ofrenda al dios Shakar, recibes su Bendición.}
+{631}{199}
+{632}{¡La Bendición de Shakar!}
+
+{640}{Has completado el Segundo Círculo, el de la Maldad. Recibes por tanto la Bendición de Moorindal, dios de la Sombra.}
+{641}{200}
+{642}{¡La Bendición de Moorindal!}
+
+{650}{Has completado el Tercer Círculo, el de la Neutralidad. Recibes por tanto la Bendición de Kai'tan, Diosa del Equilibrio.}
+{651}{201}
+{652}{¡La Bendición de Kai'tan!}
+
+{660}{Has unido los Tres Círculos y has ofrecido tu vida a Velorien, el Padre-de-Todo. ¡Recibes por tanto su Bendición de Poder Supremo!}
+{661}{202}
+{662}{¡Bendición de Poder Supremo de Velorien!}
+
+{670}{Por haber devuelto a Arbalah su artefacto sagrado, has recibido su Bendición.}
+{671}{327}
+{672}{Sientes una sensación cálida y agradable cuando Arbalah te otorga su bendición.}
+
+// Messages used by the bless module
+
+{1000}{¡Has recibido una Bendición!}

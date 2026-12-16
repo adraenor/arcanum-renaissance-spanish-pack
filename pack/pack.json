@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "locale": "es",
+  "name": "Español",
+  "author": "Clan DLAN, L@Zar0 and Arcanum Renaissance contributors",
+  "license": "See notices/Clan-DLAN-V3.txt, notices/Clan-DLAN-license.rtf and notices/AID.txt",
+  "version": "1.0.0",
+  "minimum": "2.5.0",
+  "maximum": "2.99.99",
+  "editions": [
+    "en"
+  ],
+  "uap": "2.0.2",
+  "hotfix": "1.2.0",
+  "modules": [
+    "Arcanum"
+  ],
+  "encoding": "windows-1252"
+}

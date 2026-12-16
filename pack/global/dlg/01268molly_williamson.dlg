@@ -1,0 +1,71 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{¿Podría preguntar quién sois, señora?}{}{5}{re 41, me 0}{44}{}
+{3}{¡Señora!  ¿Por qué me habláis de ese modo?}{}{5}{re -40, me 0}{17}{}
+{6}{Gracias, Molly Williamson.  ¿Tenéis un momento?}{}{5}{re 41, me 1}{51}{}
+{7}{¡Señora  Williamson!  ¿Qué he hecho para merecer semejante trato?}{}{5}{re -40, me 1}{17}{}
+{8}{¡Hola! Yo no ser muy inteligente. ¿Quién ser tú?}{}{-4}{me 0}{44}{}
+{9}{¡Hola Molly!  ¿Poder hacer preguntas?}{}{-4}{me 1}{51}{}
+{10}{E:}{}{1}{me 1}{0}{}
+{17}{Lo siento, señor, pero no me gustan los extraños, y vos aún me gustáis menos...}{Lo siento, señora, pero no me gustan los extraños, y vos aún me gustáis menos...}{}{}{}{}
+{18}{Señora, ¿estáis MUY segura de esa opinión?}{}{5}{ch 16}{23}{re +15}
+{19}{No estoy aquí para causar problemas, señora...}{}{5}{}{27}{re +10}
+{20}{Realmente vas a lamentar hablarme de ese modo, fulana...}{}{5}{}{35}{re -5}
+{21}{E:}{}{5}{}{0}{}
+{23}{[Te devuelve una mirada astuta, luego sonríe un poco.]  Quizás tengáis razón.  Perdonadme señor... algunas veces mi temperamento se adelanta a mi mejor juicio.  Sois a toda luces un buen tipo...}{[Te devuelve una mirada astuta, luego sonríe un poco.]  Quizás tengáis razón.  Perdonadme señora... algunas veces mi temperamento se adelanta a mi mejor juicio.  Sois a toda luces una buena chica...}{}{}{}{}
+{24}{Vamos a olvidar lo ocurrido, señora.  ¿Puedo preguntar quién sois?}{}{5}{me 0}{44}{}
+{25}{Estar olvidado, Molly.  ¿Tener un momento?}{}{5}{me 1}{51}{}
+{27}{[La mujer se relaja un poco.]  Lo siento, señor.  La vida es muy dura para nosotros fuera de aquí.  Perdonad mi temperamento...}{[La mujer se relaja un poco.]  Lo siento, señora.  La vida es muy dura para nosotros fuera de aquí.  Perdonad mi temperamento...}{}{}{}{}
+{28}{Vamos a olvidar lo ocurrido, señora.  ¿Puedo preguntar quién sois?}{}{5}{me 0}{44}{}
+{29}{Estar olvidado, Molly.  ¿Tener un momento?}{}{5}{me 1}{51}{}
+{35}{[Escupe en el suelo.]  ¿Es que vas a amenazarme, chaval? ¡No me das miedo!  La vida ha sido muy dura para nosotros, los Williamson, y ya he dado sus buenas palizas a la parte de extranjeros bocazas que han ido a caer por casualidad en mi territorio.  ¡Así que deja de dar el rollo y lárgate!}{[Escupe en el suelo.]  ¿Es que vas a amenazarme, chavala? ¡No me das miedo!  La vida ha sido muy dura para nosotros, los Williamson, y ya he dado sus buenas palizas a la parte de extranjeros bocazas que han ido a caer por casualidad en mi territorio.  ¡Así que deja de dar el rollo y lárgate!}{}{}{}{}
+{36}{No creo que eso sea necesario.  Aceptad mis disculpas, por favor...}{}{5}{}{27}{re +10}
+{37}{La existencia para ti es ir a tener todavía MÁS dificultades, señora...}{}{5}{}{}{co, fl 40}
+{38}{E:}{}{5}{}{0}{}
+{40}{¡Maldito intruso! ¡Yo te enseñaré!}{¡Maldita intrusa! ¡Yo te enseñaré!}{}{}{}{}
+{44}{Mi nombre es Molly Williamson, señor...}{Mi nombre es Molly Williamson, señora...}{}{}{}{}
+{45}{Mucho gusto, Molly.  ¿Tenéis un momento para charlar?}{}{5}{}{51}{}
+{48}{¡Yo @PCNAME@!  ¿Poder preguntar?}{}{-4}{}{51}{}
+{51}{Claro.  ¿Qué necesitáis saber?}{Claro.  ¿Qué necesitáis saber?}{}{}{}{}
+{52}{¿Qué hacéis aquí, Molly?}{}{5}{lf2 0}{65}{}
+{53}{Todavía estoy buscando el tesoro y las hebillas...}{}{5}{lf2 1, ni 5624, ni 5625}{101}{}
+{54}{Todavía estoy buscando el tesoro y las hebillas...}{}{5}{lf2 1, in 5624, ni 5625}{101}{}
+{55}{Todavía estoy buscando el tesoro y las hebillas...}{}{5}{lf2 1, ni 5624, in 5625}{101}{}
+{56}{Te he traído el tesoro y las hebillas...}{}{5}{lf2 1, in 5624, in 5625}{104}{in 5624, in 5625}
+{57}{¿Qué hacer tú aquí, Mochy?}{}{-4}{lf2 0}{65}{}
+{58}{¡Todavía estar buscando tesoro y hebillas!}{}{-4}{lf2 1, ni 5624, ni 5625}{101}{}
+{59}{¡Todavía estar buscando tesoro y hebillas!}{}{-4}{lf2 1, in 5624, ni 5625}{101}{}
+{60}{¡Todavía estar buscando tesoro y hebillas!}{}{-4}{lf2 1, ni 5624, in 5625}{101}{}
+{61}{¡Yo traer tesoro y hebillas...!}{}{-4}{lf2 1, in 5624, in 5625}{104}{in 5624, in 5625}
+{62}{E:}{}{1}{}{0}{}
+{65}{Bueno, señor... vivir aquí fuera en mitad de ninguna parte es barato.  Comemos lo que va saliendo del mar, fabricamos nuestras propias vestimentas y fuera de eso no necesitamos mucho más. El clan Williamson jamás ha tenido mucho dinero. No desde aquello que le sucedió a mi tatarabuelo Jonas Williamson, de todos modos...}{Bueno, señora... vivir aquí fuera en mitad de ninguna parte es barato.  Comemos lo que va saliendo del mar, fabricamos nuestras propias vestimentas y fuera de eso no necesitamos mucho más.  El clan Williamson jamás ha tenido mucho dinero. No desde aquello que le sucedió a mi tatarabuelo Jonas Williamson, de todos modos...}{}{}{}{lf1 1}
+{66}{En realidad, por eso es por lo que estoy aquí...}{}{5}{qa1054 1}{83}{}
+{67}{No comprendo... ¿Qué sucedió?}{}{5}{qu1054 0}{74}{}
+{68}{¡Por eso ser que yo est-tar aquí!}{}{-4}{qa1054 1}{83}{}
+{69}{Uh... ¿Q-qué suceder?}{}{-4}{qu1054 0}{74}{}
+{72}{E:}{}{1}{}{0}{}
+{74}{Bueno, los antepasados de los Williamson no eran precisamente ricos, pero estábamos bien, poseíamos tierras y teníamos una bonita casa.  Pero un día el viejo Pete el Pérfido, el pirata, vino a merodear por la ciudad y asesinó a mi tatarabuelo Jonas, justo en medio de la calle.  La leyenda dice que el viejo Pete se reía a carcajadas mientras lo hacía, ¡incluso cuando robó las hebillas de plata de las botas de mi tatarabuelo!}{Bueno, los antepasados de los Williamson no eran precisamente ricos, pero estábamos bien, poseíamos tierras y teníamos una bonita casa.  Pero un día el viejo Pete el Pérfido, el pirata, vino a merodear por la ciudad y asesinó a mi tatarabuelo Jonas, justo en medio de la calle.  La leyenda dice que el viejo Pete se reía a carcajadas mientras lo hacía, ¡incluso cuando robó las hebillas de plata de las botas de mi tatarabuelo!}{}{}{}{}
+{75}{Entiendo.  Una historia bastante trágica...}{}{5}{}{78}{}
+{76}{Eso muy triste...}{}{-4}{}{78}{}
+{78}{Sí... definitivamente no es un cuento para niños, señor.  Los Williamson... vivimos tiempos duros después de eso.  Sin un hombre que trabajara el lugar, perdimos las tierras y nuestra casa.  Mi familia había estado viviendo aquí, en esta barraca, por lo menos 100 años.  ¡Por eso no pasa un día en el que no maldiga el nombre de aquel sanguinario de Pete el Pérfido!  [Escupe en el suelo.]}{Sí... definitivamente no es un cuento para niños, señora.  Los Williamson... vivimos tiempos duros después de eso.  Sin un hombre que trabajara el lugar, perdimos las tierras y nuestra casa.  Mi familia había estado viviendo aquí, en esta barraca, por lo menos 100 años.  ¡Por eso no pasa un día en el que no maldiga el nombre de aquel sanguinario de Pete el Pérfido!  [Escupe en el suelo.]}{}{}{}{}
+{79}{K:}{}{1}{}{51}{}
+{80}{E:}{}{1}{}{0}{}
+{83}{¿De qué estáis hablando?}{¿De qué estáis hablando?}{}{}{}{}
+{84}{Sé que esto os sonará extraño, pero... [Le cuentas la historia.]}{}{5}{}{87}{}
+{85}{Uh... [Le cuentas la historia.]}{}{-4}{}{87}{}
+{87}{Vaya.  [La mujer sacude la cabeza.]  He oído multitud de relatos extraños pero el vuestro se lleva la palma, señor. Pensar que el fantasma de ese viejo pirata quiera arreglar lo que hizo después de que pasaran casi 200 años...}{Vaya.  [La mujer sacude la cabeza.]  He oído multitud de relatos extraños pero el vuestro se lleva la palma, señora. Pensar que el fantasma de ese viejo pirata quiera arreglar lo que hizo después de que pasaran casi 200 años...}{}{}{}{}
+{88}{Sí, parece increíble...}{}{5}{}{91}{}
+{89}{Sí, curioso, ¿eh?}{}{-4}{}{91}{}
+{91}{Entonces... ¿Vos me traéis aquel antiguo tesoro y las hebillas?}{Entonces... ¿Vos me traéis aquel antiguo tesoro y las hebillas?}{}{}{}{}
+{92}{Sí.  [Se los das.]}{}{5}{in 5624, in 5625}{104}{in 5624, in 5625, qu1054 4}
+{93}{Sí.  [Se los das.]}{}{-4}{in 5624, in 5625}{104}{in 5624, in 5625, qu1054 4}
+{94}{Uh... no todavía.  Lo haré, pronto...}{}{5}{}{101}{lf2 1}
+{95}{Uh... Yo todavía no tener.  ¡Pero yo traer!}{}{-4}{}{101}{lf2 1}
+{96}{En realidad, Creo que te voy a matar y me quedaré con el tesoro...}{}{5}{}{}{co, fl 99}
+{97}{¡En lugar de eso yo matar!  ¡Guardar tesoro para mí!}{}{-4}{}{}{co, fl 99}
+{99}{¡Estás cometiendo un grave error!  ¡Nosotros los Williamson no nos quedaremos cruzados de brazos!}{¡Estás cometiendo un grave error!  ¡Nosotros los Williamson no nos quedaremos cruzados de brazos!}{}{}{}{}
+{101}{Huh.  Bueno, si alguna vez lo encuentras, supongo que podríamos hacer buen uso de ello...}{Huh.  Bueno, si alguna vez lo encuentras, supongo que podríamos hacer buen uso de ello...}{}{}{}{}
+{102}{E:}{}{1}{}{0}{}
+{104}{Bueno, gracias.  Supongo que el viejo Pete el Pérfido no es tan maldito sodomita después de todo. Adiós, señor...}{Bueno, gracias.  Supongo que el viejo Pete el Pérfido no es tan maldito sodomita después de todo. Adiós, señora...}{}{}{}{lf3 1, gf2748 1}
+{105}{E:}{}{1}{}{0}{}
+{107}{Os doy amablemente las gracias, señor.  A los Williamson no nos vendría mal ese tesoro...}{Os doy amablemente las gracias, señora.  A los Williamson no nos vendría mal ese tesoro...}{}{}{}{}
+

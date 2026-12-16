@@ -1,0 +1,42 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{¿Me podéis dedicar un momento de vuestro tiempo, por favor?}{}{5}{}{13}{}
+{3}{Uh...  Saludos, señor.}{}{5}{}{13}{}
+{7}{Uh...  Eso no estar bien.}{}{-4}{}{13}{}
+{8}{Uh...  hula.}{}{-4}{}{13}{}
+{12}{E:}{}{1}{}{0}{}
+{13}{[Parece muy nervioso ante tu presencia.] ¿Qué queréis, desconocido?}{[Parece muy nervioso ante tu presencia.] ¿Qué queréis, desconocida?}{}{}{}{}
+{14}{Sólo quería haceros algunas preguntas.}{}{5}{tr4 -2, sk4 -17}{}{fl 21}
+{15}{Me gustaría que vos me entrenarais como Maestro en Puñalada, Dr. Craig...}{}{5}{tr4 2, tr4 -2, sk4 18}{22}{}
+{17}{Uh...  ¿Yo preguntar unaz preguntaz?}{}{-4}{tr4 -2, sk4 -17}{}{fl 21}
+{18}{Uh...  Yo querer entrenar ser Ezpecializta Apanalamiento, Doctorr Krayg...}{}{-4}{tr4 2, tr4 -2, sk4 18}{22}{}
+{20}{E:}{}{1}{}{0}{}
+{21}{[Mira a todas partes pensativo, y luego te habla rebosando sarcasmo en cada palabra.]  ¿Os parece esto una taberna?  ¿Os gustaría tal vez una bebida, mientras mantenemos una larga charla?  [De repente sus modales se vuelven amenazadores.]  ¡No tengo "nada" que deciros!  Ahora, ¡marchaos inmediatamente de mi casa!  No me forcéis a utilizar la violencia...}{[Mira a todas partes pensativo, y luego te habla rebosando sarcasmo en cada palabra.]  ¿Os parece esto una taberna?  ¿Os gustaría tal vez una bebida, mientras mantenemos una larga charla?  [De repente sus modales se vuelven amenazadores.]  ¡No tengo "nada" que deciros!  Ahora, ¡marchaos inmediatamente de mi casa!  No me forcéis a utilizar la violencia...}{}{}{}{}
+{22}{[La sorpresa aflora en su cara, luego vuelve a aparecer el recelo.]  ¿Quién os dijo donde estaba?}{[La sorpresa aflora en su cara, luego vuelve a aparecer el recelo.]  ¿Quién os dijo donde estaba?}{}{}{}{}
+{23}{Nadie.  Habéis sido muy difícil de localizar.}{}{5}{}{30}{}
+{26}{Uh...  Nadie decir...  Yo buzcar...  ser difícil encontrar Doctorr...}{}{-4}{}{30}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{¿Qué vais a hacer ahora que me habéis encontrado?}{¿Qué vais a hacer ahora que me habéis encontrado?}{}{}{}{}
+{31}{Yo sólo quiero entrenamiento, simplemente.  Lo que "vos" hagáis, es cosa vuestra.}{}{5}{}{38}{}
+{34}{Uh... ¿Tú entrenar?  Yo querer ser Ezpecializta Apanalamiento también.  ¿Tú enseñar?}{}{-4}{}{38}{}
+{37}{E:}{}{1}{}{0}{}
+{38}{Sospecho que hay una gran recompensa por cualquier información referente a mi paradero.}{Sospecho que hay una gran recompensa por cualquier información referente a mi paradero.}{}{}{}{}
+{39}{A mí eso no me interesa.  Yo sólo quiero que recibir entrenamiento.}{}{5}{}{46}{}
+{42}{Uh... ¡Yo no querer dinero!  ¡Yo querer tú enseñar!}{}{-4}{}{46}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Si accediera a entrenaros... ¿Me prometéis que os iréis, y olvidaréis haberme visto jamás?}{Si accediera a entrenaros... ¿Me prometéis que os iréis, y olvidaréis haberme visto jamás?}{}{}{}{}
+{47}{Lo prometo.  No tengo ninguna pista sobre vuestro paradero.}{}{5}{}{54}{}
+{50}{Uh... valen.}{}{-4}{}{54}{}
+{53}{E:}{}{1}{}{0}{}
+{54}{[Asiente de mala gana, aunque sigue pareciendo receloso.]  Muy bien.  Venid, os voy a entrenar.  Pasa las siguientes horas hablándote de anatomía, y la precisa colocación de las armas, que podrían causar una muerte instantánea. Muy bien @pcname@.  Vuestro entrenamiento ha acabado.  Ahora marchaos de este lugar, y nunca volváis a pronunciar mi nombre.}{[Asiente de mala gana, aunque sigue pareciendo receloso.]  Muy bien.  Venid, os voy a entrenar.  Pasa las siguientes horas hablándote de anatomía, y la precisa colocación de las armas, que podrían causar una muerte instantánea. Muy bien @pcname@.  Vuestro entrenamiento ha acabado.  Ahora marchaos de este lugar, y nunca volváis a pronunciar mi nombre.}{}{}{}{tr4 3, rq2166}
+{55}{Gracias.}{}{5}{}{62}{}
+{58}{Uh... valen.}{}{-4}{}{62}{}
+{62}{No vais a decir ni una palabra sobre mi paradero, ¡¿entendéis?! [Su inquietud parece ir en aumento.]}{No vais a decir ni una palabra sobre mi paradero, ¡¿entendéis?! [Su inquietud parece ir en aumento.]}{}{}{}{}
+{63}{No tengo la más mínima intención de traicionaros, Doctor Craig.}{}{5}{}{70}{}
+{66}{Uh...  valen.}{}{-4}{}{70}{}
+{70}{¿Cómo puedo estar seguro? [Parece estar luchando contra alguna confusión interior, luego parece decidirse.]  Muy bien.  Confiaré en vos.  Creo que es hora de que os marchéis.  Adiós, @pcname@.}{¿Cómo puedo estar seguro? [Parece estar luchando contra alguna confusión interior, luego parece decidirse.]  Muy bien.  Confiaré en vos.  Creo que es hora de que os marchéis.  Adiós, @pcname@.}{}{}{}{}
+{71}{Adiós Doctor.}{}{5}{}{74}{}
+{72}{Me iré.  Podéis confiar en mí...  Adiós Doctor Craig.}{}{5}{}{74}{}
+{73}{Uh... A-diós.}{}{-4}{}{74}{}
+{74}{[Cuando te das la vuelta, saca de pronto una daga, hundiéndola en tu espalda con precisión milimétrica.  Un dolor atroz te nubla la vista, mientras tratas desesperadamente de defenderte.]}{[Cuando te das la vuelta, saca de pronto una daga, hundiéndola en tu espalda con precisión milimétrica.  Un dolor atroz te nubla la vista, mientras tratas desesperadamente de defenderte.]}{}{}{}{}
+{75}{[Te defiendes.]}{}{1}{}{-3}{}
+

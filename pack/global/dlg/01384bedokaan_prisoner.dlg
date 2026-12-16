@@ -1,0 +1,22 @@
+{1}{[Cuchicheando.] ¡Por favor!  ¡Ayudadme! }{[Cuchicheando.] ¡Por favor!  ¡Ayudadme! }{}{}{}{}
+{2}{Los elfos me enviaron... ¿Qué está pasando aquí?  }{}{5}{}{4}{}
+{4}{¡Estos hombres lagarto me capturaron y me tienen atrapado aquí!  No sé lo que planean hacer conmigo, pero no creo que quiera descubrirlo...}{¡Estos hombres lagarto me capturaron y me tienen atrapado aquí!  No sé lo que planean hacer conmigo, pero no creo que quiera descubrirlo...}{}{}{}{}
+{5}{¿Hubo lucha?  ¿Provocasteis vos a estas criaturas?}{}{5}{}{7}{}
+{7}{No... Yo estaba simplemente cazando cuando cayeron sobre nosotros.  Me llamaron asesino y traidor... Intenté razonar con ellos, ¡pero no me escucharon!  Me ataron y me trajeron aquí...  ¡Por favor!  ¡Sacadme de este foso!}{No... Yo estaba simplemente cazando cuando cayeron sobre nosotros.  Me llamaron asesino y traidor... Intenté razonar con ellos, ¡pero no me escucharon!  Me ataron y me trajeron aquí...  ¡Por favor!  ¡Sacadme de este foso!}{}{}{}{}
+{8}{Calmaos.  Tienen guardias apostados... ¿Qué me recomendáis?}{}{5}{}{10}{}
+{10}{Si sois mago, puede que tengáis algunos hechizos que me liberarán.  Si no lo sois, podéis conseguir algún tipo de soga y podría trepar para salir de aquí, pero tendréis que hacer algo con los guardias...}{Si sois maga, puede que tengáis algunos hechizos que me liberarán.  Si no lo sois, podéis conseguir algún tipo de soga y podría trepar para salir de aquí, pero tendréis que hacer algo con los guardias...}{}{}{}{}
+{11}{Puede que vaya a hablar con su líder, para resolver esto...}{}{5}{}{13}{}
+{12}{Es una suerte que tenga algo de cuerda justo aquí...}{}{5}{in 5640}{-6}{}
+{13}{No sé... Parecen bastante hostiles hacia los que ellos llaman "sangre-caliente"... Cualquiera que no sea un lagarto como ellos.  Tened cuidado, y andaos con pies de plomo...}{No sé... Parecen bastante hostiles hacia los que ellos llaman "sangre-caliente"... Cualquiera que no sea un lagarto como ellos.  Tened cuidado, y andaos con pies de plomo...}{}{}{}{}
+{14}{Lo haré.  Esperad... Os sacaré de ahí, sin embargo...}{}{5}{}{0}{lf1 1}
+{16}{Ahí estáis... ¿Me habéis traído alguna cuerda? }{Ahí estáis... ¿Me habéis traído alguna cuerda? }{}{}{}{}
+{17}{No... No tengo ninguna...}{}{5}{ni 5640}{}{fl 21}
+{18}{Sí... Encontré una...}{}{5}{in 5640}{-6}{}
+{21}{¡Por favor daos prisa!  ¡Estos salvajes van a matarme!  ¡Simplemente lo sé!}{¡Por favor daos prisa!  ¡Estos salvajes van a matarme!  ¡Simplemente lo sé!}{}{}{}{}
+{23}{Gracias, pero los guardias aún están aquí... ¡Libraos de ellos de alguna manera, y luego regresad y ayudadme a salir de aquí...! }{Gracias, pero los guardias aún están aquí... ¡Libraos de ellos de alguna manera, y luego regresad y ayudadme a salir de aquí...! }{}{}{}{}
+{24}{Así lo haré...}{}{5}{}{0}{}
+{40}{¡Muchísimas gracias!  ¡Y también os habéis encargado de los guardias!  ¿Podéis pasarme la cuerda...?}{¡Muchísimas gracias!  ¡Y también os habéis encargado de los guardias!  ¿Podéis pasarme la cuerda...?}{}{}{}{}
+{41}{Aquí tenéis...}{}{5}{}{-16}{}
+{43}{Os lo agradezco desconocido.  Regreso a Qintarra... Os recomiendo que hagáis lo mismo...}{Os lo agradezco desconocida.  Regreso a Qintarra... Os recomiendo que hagáis lo mismo...}{}{}{}{}
+{44}{Puede que lo haga.  Que paséis un buen día...}{}{5}{}{-21}{}
+

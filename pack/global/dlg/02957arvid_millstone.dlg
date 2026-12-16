@@ -1,0 +1,75 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Hola, señor.  ¿Puedo preguntaros quién sois?}{}{5}{me 0, re 41}{32}{}
+{3}{Hola, Arvid. ¿Podría hablar con vos un momento?}{}{5}{me 1, re 41}{69}{}
+{4}{¡Señor!  ¿Por qué estáis hablando conmigo así?}{}{5}{me 0, re -40}{11}{}
+{5}{¡Arvid! ¿Qué he hecho yo para ofenderos?}{}{5}{me 1, re -40}{11}{}
+{7}{¡Hola!  ¿Quién tú?}{}{-4}{me 0}{32}{}
+{8}{¡Ehh Arvid! ¿Tú hablar conmigo...?}{}{-4}{me 1}{69}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{¡Un enano ve muchas cosas aquí abajo, en las minas, pero nunca había visto una criatura más asquerosa que tú!  ¡Aléjate de mí!}{¡Un enano ve muchas cosas aquí abajo, en las minas, pero nunca había visto una criatura más asquerosa que tú!  ¡Aléjate de mí!}{}{}{}{}
+{12}{¿Estáis seguro sobre esa opinión, señor?}{}{5}{ch 13}{18}{}
+{13}{¡Buen enano! ¿Podríamos dejar a un lado nuestras pequeñas diferencias?}{}{5}{me 0}{28}{re +10}
+{14}{Por favor, Arvid. Creía que vos y yo teníamos un acuerdo...}{}{5}{me 1}{28}{re +10}
+{15}{Vuelve a decir eso, y esta mina será tu tumba...}{}{5}{}{22}{re -5}
+{16}{E:}{}{5}{}{0}{}
+{18}{[El enano parece un poco sorprendido, después exhibe una amplia sonrisa.]  ¡Bien! ¡No quiero que se diga que este enano no admite cuando comete un error!  Si hubiera sabido que erais un tipo de primera, no hubiese pronunciado esas estupideces.  Perdonadme, señor...}{El enano parece un poco sorprendido, después exhibe una amplia sonrisa.]  ¡Bien! ¡No quiero que se diga que este enano no admite cuando comete un error!  Si hubiera sabido que erais toda una dama, no hubiese pronunciado esas estupideces.  Perdonadme, señora...}{}{}{}{}
+{19}{Todo perdonado, señor. ¿Podría preguntaros quién sois?}{}{5}{me 0}{32}{}
+{20}{Por supuesto, Arvid.  ¿Podría hablar con vos un momento?}{}{5}{me 1}{69}{}
+{21}{E:}{}{5}{}{0}{}
+{22}{¿Perdón? ¿Estáis amenazando a un enano en su propio hogar? Yo no os recomiendo que lo hagáis, señor.  Podría estar dispuesto a hacer algo al respecto... Yo y mis camaradas...}{¿Perdón? ¿Estáis amenazando a un enano en su propio hogar? Yo no os recomiendo que lo hagáis, señora.  Podría estar dispuesto a hacer algo al respecto... Yo y mis camaradas...}{}{}{}{}
+{23}{Por supuesto, señor. Perdonadme por tener la lengua tan larga, por favor...}{}{5}{}{28}{re +10}
+{24}{Ya mentiré a tu familia y les diré que moriste con clase...}{}{5}{}{}{co, fl 26}
+{25}{E:}{}{5}{}{0}{}
+{26}{No puedes hablarle así a un enano y seguir con vida, chico...}{No puedes hablarle así a un enano y seguir con vida, muchacha...}{}{}{}{}
+{28}{[El enano considera tus palabras, luego esboza una media sonrisa.]  Bien, supongo que podría demostrar algo de compasión por alguien como vos.  Al menos por ahora.  ¿En qué puedo ayudaros?}{[El enano considera tus palabras, luego esboza una media sonrisa.]  Bien, supongo que podría demostrar algo de compasión por alguien como vos.  Al menos por ahora.  ¿En qué puedo ayudaros?}{}{}{}{}
+{29}{Gracias por vuestra consideración.  ¿Puedo preguntaros quién sois?}{}{5}{me 0}{32}{re +5}
+{30}{Lo agradezco, Arvid. ¿Tenéis un momento?}{}{5}{me 1}{69}{}
+{31}{E:}{}{5}{}{0}{}
+{32}{[El enano que hay ante ti es corpulento, cubierto de hollín y con tatuajes en sus antebrazos.]  Mi nombre es Arvid Piedramolino, y soy el capataz aquí, en las Minas del Clan Rueda...}{[El enano que hay ante ti es corpulento, cubierto de hollín y con tatuajes en sus antebrazos.]  Mi nombre es Arvid Piedramolino, y soy el capataz aquí, en las Minas del Clan Rueda...}{}{}{}{}
+{33}{Tanto gusto, Arvid. ¿Por qué están todos estos mineros aquí?}{}{5}{}{38}{}
+{35}{¡Hula Arvid!  ¿Qué estar haciendo vosotros aquí?}{}{-4}{}{38}{}
+{36}{E:}{}{-4}{}{0}{}
+{38}{Bien señor, últimamente estamos teniendo algún problema aquí, en las minas.  Hace unos días hicimos una voladura para un nuevo túnel, y desde entonces estoy perdiendo mineros.  [El viejo enano se estremece, inconscientemente.]  A veces cuando cavas a esta profundidad, puedes tropezarte con cosas que se suponía que nunca has de encontrar.  Creo que hay algo malo allí atrás, algo maligno...}{Bien señora, últimamente estamos teniendo algún problema aquí, en las minas.  Hace unos días hicimos una voladura para un nuevo túnel, y desde entonces estoy perdiendo mineros.  [El viejo enano se estremece, inconscientemente.]  A veces cuando cavas a esta profundidad, puedes tropezarte con cosas que se suponía que nunca has de encontrar.  Creo que hay algo malo allí atrás, algo maligno...}{}{}{}{}
+{39}{En realidad, ya me he encargado de la bestia...}{}{5}{gf2614 1}{90}{}
+{40}{¡Yo ya matar eso!}{}{-4}{gf2614 1}{90}{}
+{41}{Parece que podrías necesitar algo de ayuda aquí, Arvid...}{}{5}{gf2614 0}{46}{}
+{42}{¡A lo mejor yo ayudar, Arvid! ¡Yo matar cosas!}{}{-4}{gf2614 0}{46}{}
+{43}{Eso tiene mala pinta.  Evitaré esta zona. Que tengáis buenos días...}{}{5}{gf2614 0}{0}{}
+{44}{¡Eso parece terrorífico!  ¡Me voy de aquí! ¡Adiós!}{}{-4}{gf2614 0}{0}{}
+{46}{Hmmm.  Sois mucho más valiente que yo. Yo he visto cosas ahí abajo que no podríais ni imaginar, pero sea lo que sea eso de ahí atrás me podría dejar petrificado.  Os agradecería mucho vuestra ayuda, forastero, aunque yo no sé si recomendaría a NADIE que volviera allí...}{Hmmm.  Sois mucho más valiente que yo. Yo he visto cosas ahí abajo que no podríais ni imaginar, pero sea lo que sea eso de ahí atrás me podría dejar petrificado.  Os agradecería mucho vuestra ayuda, forastera, aunque yo no sé si recomendaría a NADIE que volviera allí...}{}{}{}{}
+{47}{No dudo de que seré capaz de afrontar la tarea, Arvid...}{}{5}{}{52}{}
+{48}{¡Yo matar eso sin problemas! ¡Yo no asustar!}{}{-4}{}{52}{}
+{49}{Ya veo.  Tal vez tengáis razón. Me despediré de vos...}{}{5}{}{90}{}
+{50}{Uh... Ser pena para tú.  A-diós...}{}{-4}{}{90}{}
+{52}{[Te examina, asintiendo con la cabeza.]  Quizá lo seáis. No puedo ofreceros nada por el trabajo, pero sé que los enanos del Clan Rueda os lo agradecerían sinceramente si destruís a lo que ha estado matando a todos nuestros mineros...}{[Te examina, asintiendo con la cabeza.]  Quizá lo seáis. No puedo ofreceros nada por el trabajo, pero sé que los enanos del Clan Rueda os lo agradecerían sinceramente si destruís a lo que ha estado matando a todos nuestros mineros...}{}{}{}{qu1156 1}
+{53}{Todo lo que necesito es su respeto.  Yo me encargaré de ese monstruo...}{}{5}{}{60}{re +10, qu1156 2}
+{54}{¡Claro! ¡Yo hacer eso por ellos! ¡Matar, matar!}{}{-4}{}{60}{re +10, qu1156 2}
+{56}{Hmmm.  No hay suficiente compensación por el riesgo.  Buenos días, señor...}{}{5}{}{0}{re -5}
+{57}{Yo no hacer nada gratis.  Adiós.}{}{-4}{}{0}{re -5}
+{58}{Tal vez más tarde.  Buenos días...}{}{5}{}{0}{}
+{59}{Uh, igual luego.  A-diós...}{}{-4}{}{0}{}
+{60}{[Arvid hace un saludo con la cabeza tendiendo su mano.]  Gracias, señor.  Estoy completamente a vuestro servicio... Yo, y todo el equipo que está conmigo aquí...}{[Arvid hace un saludo con la cabeza tendiendo su mano.]  Gracias, señora.  Estoy completamente a vuestro servicio... Yo, y todo el equipo que está conmigo aquí...}{}{}{}{}
+{61}{De nada, Arvid.  Volveré cuando haya liquidado a la criatura...}{}{5}{}{65}{}
+{62}{¡Claro Arvid! ¡Volveré cuando la mate!}{}{-4}{}{65}{}
+{65}{Gracias otra vez.  Os estaremos esperando aquí...}{Gracias otra vez.  Os estaremos esperando aquí...}{}{}{}{}
+{67}{E:}{}{1}{}{0}{}
+{69}{¿Qué necesitáis?}{¿Qué necesitáis?}{}{}{}{}
+{70}{¿Por qué estáis todos vosotros aquí parados, Arvid?}{}{5}{qu1156 0}{38}{}
+{71}{Yo podría hacerme cargo de ese monstruo, Arvid...}{}{5}{qu1156 1, gf2614 0}{46}{}
+{72}{Todavía tengo que matar a esa criatura, Arvid...}{}{5}{qu1156 2, gf2614 0}{82}{}
+{73}{Ya he matado a las criaturas, Arvid...}{}{5}{qa1156 1, gf2614 1}{90}{}
+{76}{¿Por qué estar todos aquí?}{}{-4}{qu1156 0}{38}{}
+{77}{Uh... ¡Yo talves matar cosa por tú!}{}{-4}{qu1156 1, gf2614 0}{46}{}
+{78}{Yo aún no matar monstruo, Arvid...}{}{-4}{qu1156 2, gf2614 0}{82}{}
+{79}{¡Yo matar monstruos! ¡Yo matado monstruo!}{}{-4}{qa1156 1, gf2614 1}{90}{}
+{80}{E:}{}{1}{}{0}{}
+{82}{Tened cuidado ahí fuera.  Buena suerte...}{Tened cuidado ahí fuera.  Buena suerte...}{}{}{}{}
+{83}{K:}{}{1}{}{69}{}
+{84}{E:}{}{1}{}{0}{}
+{90}{¡Lo habéis hecho! ¡Señor, estoy impresionado! ¿Qué eran exactamente?}{¡Lo habéis hecho! ¡Señora, estoy impresionado! ¿Qué eran exactamente?}{}{}{}{}
+{91}{Parece que era una familia de Arañas Cristalinas.  Unas bestias espantosas...}{}{5}{}{96}{}
+{92}{¡Parecer como arañas cros-ta-linas! ¡Espantoso!}{}{-4}{}{96}{}
+{96}{Había oído leyendas sobre Arañas Cristalinas Horrorosas... Tal vez os tropezasteis con alguna de ellas.  Nunca creí que existieran realmente... [Vuelve a estremecerse.]  Gracias, amigo... El Clan Rueda está en deuda con vos...}{Había oído leyendas sobre Arañas Cristalinas Horrorosas... Tal vez os tropezasteis con alguna de ellas.  Nunca creí que existieran realmente... [Vuelve a estremecerse.]  Gracias, amiga... El Clan Rueda está en deuda con vos...}{}{}{}{qu1156 4, rp 1048, lf1 1}
+{97}{E:}{}{1}{}{0}{}
+{99}{Todos en el Clan Rueda sabrán de vuestra valentía, señor...}{Todos en el Clan Rueda sabrán de vuestra valentía, señora...}{}{}{}{}
+

@@ -1,0 +1,120 @@
+{1}{G:}{}{}{}{}{}
+{2}{Saludos, Maestro.  ¿Puedo preguntar en qué escuela de magia tenéis Maestría?}{}{5}{lf1 0, re 41}{28}{}
+{3}{¿De qué escuela sois Maestro, gran mago?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Entonces, ¿de qué sois Maestro, mago?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonad cualquier ofensa que os haya podido causar, gran mago.  ¿Os podría preguntar vuestro nombre?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Esto...  ¿Os importaría decirme vuestro nombre, señor?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Bastante grosero para un "Maestro".  ¿Quién sois de todos modos?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Me gustaría haceros una pregunta.}{}{5}{lf1 1, re 41}{36}{}
+{9}{¿Maestro Ferko?  ¿Os podría hacer una pregunta?}{}{5}{lf1 1, re 41}{36}{}
+{10}{¿Me podríais conceder un momento, Maestro Ferko?}{}{5}{lf1 1, re 41}{36}{}
+{11}{¡Pfff!  ...Tengo una pregunta... "Maestro".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Perdonad mi intromisión, Maestro Ferko.  ¿Os podría hacer una pregunta?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{¿Me podríais conceder un momento, Maestro Ferko?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Eh...  ¿Cómo llamar tú?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Eh...  ¿Cómo llamar tú, antipático?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh...  ¿Yo poder preguntar tú?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Uh...  ¿Yo poder preguntar tú, antipático?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{He perfeccionado mis habilidades en la magia de la Naturaleza, Maestro Ferko.}{}{5}{lf4 1, sc10 5, lf5 0}{78}{}
+{19}{He aumentado mi aura mágica, Maestro Ferko.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Me interesaría alcanzar la Maestría en magia de la Naturaleza.}{}{5}{gf2411 0, ma30, lf1 1, sc10 5}{101}{}
+{21}{Aún no he terminado para alcanzar la Maestría, Ferko.}{}{5}{LF7 1, gf2422 0}{115}{}
+{22}{¡He finalizado la prueba y he alcanzado la Maestría en magia de la Naturaleza!}{}{5}{gf2422 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Soy Ferko Lydell, Maestro en magia de la Naturaleza.}{Soy Ferko Lydell, Maestro en magia de la Naturaleza.}{}{}{}{lf1 1}
+{29}{Señor, es un honor para mí conoceros.}{}{5}{sc10 1, sc10 -4, lf4 0}{73}{}
+{30}{Señor, es un honor para mí conoceros.}{}{5}{sc10 5, lf5 0}{78}{}
+{31}{¿No os veis amenazado por el avance de la tecnología?}{}{5}{sc10 0, lf3 0}{65}{}
+{32}{¿Podéis explicadme en qué consiste la magia de la Naturaleza, por favor?}{}{5}{sc10 0, lf2 0}{57}{}
+{33}{¿Qué ser magia de nar-tuleza?}{}{-4}{sc10 0, lf2 0}{57}{}
+{34}{¿Tú creer tecnoszlogía poder herir tú?}{}{-4}{sc10 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc10 0}{0}{}
+{36}{Por supuesto. ¿Cómo puedo ayudaros?}{Por supuesto. ¿Cómo puedo ayudaros?}{}{}{}{}
+{37}{He perfeccionado mis habilidades en magia de la Naturaleza, Maestro Ferko.}{}{5}{lf4 1, sc10 5, lf5 0}{78}{}
+{38}{He aumentado mi aura mágica, Maestro Ferko.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Me interesaría alcanzar la Maestría en magia de la Naturaleza.}{}{5}{gf2411 0, ma30, sc10 5}{101}{}
+{40}{¿No os veis amenazado por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
+{41}{¿Podéis explicadme en qué consiste la magia de la Naturaleza, por favor?}{}{5}{lf2 0}{57}{}
+{42}{¿Qué ser magia de nar-tuleza?}{}{-4}{lf2 0}{57}{}
+{43}{¿Tú creer tecnoszlogía poder herir tú?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{¿Necesitaréis algo más?}{¿Necesitaréis algo más?}{}{}{}{}
+{47}{He perfeccionado mis habilidades en magia de la Naturaleza, Maestro Ferko.}{}{5}{lf4 1, sc10 5, lf5 0}{78}{}
+{48}{He aumentado mi aura mágica, Maestro Ferko.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Me interesaría alcanzar la Maestría en magia de la Naturaleza.}{}{5}{gf2411 0, ma30, sc10 5}{101}{}
+{50}{¿No os veis amenazado por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
+{51}{Por favor, buen hombre, ¿podríais explicarme en qué consiste la magia de la Naturaleza?}{}{5}{lf2 0}{57}{}
+{52}{No.  Gracias por vuestro tiempo.}{}{5}{}{0}{}
+{53}{¿Qué ser magia de nar-tuleza?}{}{-4}{lf2 0}{57}{}
+{54}{¿Tú creer tecnoszlogía poder herir tú?}{}{-4}{lf3 0}{65}{}
+{55}{Nuh-uh.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{La magia de la Naturaleza está relacionada con todas las cosas que nos rodean, como pueden ser la vegetación o la vida salvaje.  La magia de la Naturaleza es, en su mayor parte, una magia benévola, que permite al lanzador del hechizo encantar a las criaturas y una rápida curación.  Aunque también se puede usar de manera defensiva, si alguien así lo elige.}{La magia de la Naturaleza está relacionada con todas las cosas que nos rodean, como pueden ser la vegetación o la vida salvaje.  La magia de la Naturaleza es, en su mayor parte, una magia benévola, que permite al lanzador del hechizo encantar a las criaturas y una rápida curación.  Aunque también se puede usar de manera defensiva, si alguien así lo elige.}{}{}{}{lf2 1}
+{58}{Parece que la magia de la Naturaleza es muy versátil y poderosa.}{}{5}{}{46}{re+2}
+{59}{Mmm...  interesante.}{}{5}{}{46}{}
+{60}{Entonces, ¿consideráis una gran hazaña mágica invocar a un conejito?}{}{5}{ma-29}{}{re-5, fl 123}
+{61}{¿No os veis amenazado por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
+{62}{¿Tú creer tecnoszlogía poder herir tú?}{}{-4}{lf3 0}{65}{}
+{63}{Eh...  vale.  Gracias.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Mmm...  Últimamente he oído hablar mucho de esa "tecnología".  En realidad yo "no" la veo como una amenaza...  Parece más bien la magia de los pobres, si queréis mi opinión.  Carece de la fuerza y la disciplina que proporciona la magia.  Cuando la gente se dé cuenta de esto, dudo que perdure mucho más tiempo.}{Mmm...  Últimamente he oído hablar mucho de esa "tecnología".  En realidad yo "no" la veo como una amenaza...  Parece más bien la magia de los pobres, si queréis mi opinión.  Carece de la fuerza y la disciplina que proporciona la magia.  Cuando la gente se dé cuenta de esto, dudo que perdure mucho más tiempo.}{}{}{}{lf3 1}
+{66}{Sí.  Sois realmente sabio, Maestro Ferko, para ver semejante realidad.}{}{5}{}{46}{re+3}
+{67}{En cuestiones de tecnología sois sin lugar a dudas un ingenuo, mago.}{}{5}{ma-29}{}{re-5, fl 124}
+{68}{Mmm...  Una interesante opinión.  Gracias por compartirla conmigo.}{}{5}{}{46}{}
+{69}{¿Podéis explicadme en qué consiste la magia de la Naturaleza, por favor?}{}{5}{lf2 0}{57}{}
+{70}{¿Qué ser magia de nar-tuleza?}{}{-4}{lf2 0}{57}{}
+{71}{Eh...  vale.  Gracias.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Ah...  Ya habéis estudiado en la escuela mágica de la Naturaleza...  Una inteligente elección, caballero.  Es un placer para mí haberos conocido, @pcname@.}{Ah...  Ya habéis estudiado en la escuela mágica de la Naturaleza...  Una inteligente elección, señora.  Es un placer para mí haberos conocido, @pcname@.}{}{}{}{lf4 1}
+{74}{Gracias, señor.  Decidme, ¿no os veis amenazado por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
+{75}{Gracias, señor.  ¿Podríais explicarme algo más acerca en magia de la Naturaleza?}{}{5}{lf2 0}{57}{}
+{76}{Gracias, Maestro.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Veo que sois competente en todas las áreas de la magia de la Naturaleza.  Estoy impresionado.  Decidme señor, ¿encontrasteis difícil llegar a dominar el hechizo de Regenerar?}{Veo que sois competente en todas las áreas de la magia de la Naturaleza.  Estoy impresionado.  Decidme señora, ¿encontrasteis difícil llegar a dominar el hechizo de Regenerar?}{}{}{}{lf5 1}
+{79}{Era innato en mí, señor.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Costó un poco, pero mereció la pena el esfuerzo.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Tremendamente difícil, señor.  Sin embargo, mi esfuerzo se ha visto recompensado.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Era innato en mí, señor.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Costó un poco, pero mereció la pena el esfuerzo.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Tremendamente difícil, señor.  Sin embargo, pienso que definitivamente mereció la pena.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Era innato en mí, señor.}{}{5}{gf2411 1}{46}{}
+{86}{Costó un poco, pero mereció la pena el esfuerzo.}{}{5}{gf2411 1}{46}{}
+{87}{Tremendamente difícil, señor.  Sin embargo, creo que mereció la pena.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Decidme señor, es evidente que habéis adquirido conocimientos en todas las áreas en magia de la Naturaleza, aunque percibo alguna debilidad en vos.  ¿Habéis estado excesivamente rodeado por la tecnología?  Si ha sido así, deberíais incrementar vuestro poder mágico. Me gustaría poder hablar con vos acerca de un entrenamiento extra.}{Decidme señora, es evidente que habéis adquirido conocimientos en todas las áreas en magia de la Naturaleza, aunque percibo alguna debilidad en vos.  ¿Habéis estado excesivamente rodeado por la tecnología?  Si ha sido así, deberíais incrementar vuestro poder mágico. Me gustaría poder hablar con vos acerca de un entrenamiento extra.}{}{}{}{lf8 1}
+{90}{¿No os veis amenazado por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
+{91}{Estoy tratando de mantener un equilibrio entre magia y tecnología.}{}{5}{}{46}{re-2}
+{92}{He rechazado la magia para centrarme en la tecnología.}{}{5}{}{46}{re-5}
+{93}{Estoy trabajando para aumentar mis habilidades mágicas, señor.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Mmm...  Percibo en vos una magia poderosa...  ¿Me pregunto si estaríais interesado en alcanzar la Maestría en la magia de la Naturaleza?}{Mmm...  Percibo en vos una magia poderosa...  ¿Me pregunto si estaríais interesada en alcanzar la Maestría en la magia de la Naturaleza?}{}{}{}{lf6 1}
+{96}{¿Maestría?  ¿Qué implica la adquisición de ese título?}{}{5}{}{101}{}
+{97}{¿Qué es lo que tengo que hacer?}{}{5}{}{101}{}
+{98}{Por ahora no, gracias, aunque os agradezco el ofrecimiento, señor.}{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Para alcanzar la Maestría, primero debéis superar una prueba. Es tan difícil como peligrosa. ¡Aunque para aquellos que tienen éxito la recompensa es grandiosa! ¡...El esfuerzo preciso para lanzar cada hechizo de la escuela de la que seáis Maestro disminuye enormemente! ¿...Estáis interesado en intentar realizar la prueba?}{Para alcanzar la Maestría, primero debéis superar una prueba. Es tan difícil como peligrosa. ¡Aunque para aquellos que tienen éxito la recompensa es grandiosa! ¡...El esfuerzo preciso para lanzar cada hechizo de la escuela de la que seáis Maestra disminuye enormemente! ¿...Estáis interesada en intentar realizar la prueba?}{}{}{}{}
+{102}{Por supuesto, señor.}{}{5}{}{106}{}
+{103}{Sí.}{}{5}{}{106}{}
+{104}{Creo que aún no es el momento, gracias.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{No obstante, debo advertiros...  Sólo podéis adquirir la Maestría en una única escuela de magia.  ¿Queréis que la de la Naturaleza sea vuestra escuela?}{No obstante, debo advertiros...  Sólo podéis adquirir la Maestría en una de las escuelas de magia.  ¿Queréis que la de la Naturaleza sea vuestra escuela?}{}{}{}{}
+{107}{Sí, así es.}{}{5}{}{111}{}
+{108}{Debo pensar en ello, señor.}{}{5}{}{46}{}
+{109}{De momento no, gracias, aunque gracias por vuestra oferta, señor.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Una excelente elección.  Acercaos.  [Lentamente retira el medallón que lleva colgando de su cuello.]  Tomad este medallón.  Cuando estéis preparado para enfrentaros a la prueba, ponéoslo y pasad a través del portal situado en el centro de esta gran sala.  Eso dará comienzo a la prueba.  Os deseo lo mejor, @pcname@.}{Una excelente elección.  Acercaos.  [Lentamente retira el medallón que lleva colgando de su cuello.]  Tomad este medallón.  Cuando estéis preparada para enfrentaros a la prueba, ponéoslo y pasad a través del portal situado en el centro de esta gran sala.  Eso dará comienzo a la prueba.  Os deseo lo mejor, @pcname@.}{}{}{}{in-2842, lf7 1, gf2411 1}
+{112}{Muchas gracias por todo, señor.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Sí...  A veces es complicado prepararse para una prueba como ésa.  Cuando os sintáis realmente preparado, pasad a través de los arcos situados en el centro de Tulla.  Recordad, debéis llevar puesto el medallón que he creado para vos.}{Sí...  A veces es complicado prepararse para una prueba como ésa.  Cuando os sintáis realmente preparada, pasad a través de los arcos situados en el centro de Tulla.  Recordad, debéis llevar puesto el medallón que he creado para vos.}{}{}{}{}
+{116}{Voy a terminar los preparativos para llevar a cabo la prueba.  Gracias.}{}{5}{}{0}{}
+{117}{¡Voy a alcanzar la Maestría!  ¡Adiós!}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{¡Muy bien hecho!  ¡Estoy orgulloso de poder felicitaros, @pcname@!  Tras conseguir la Maestría, notaréis que lanzar un hechizo en magia de la Naturaleza sólo os costará la mitad de esfuerzo.  Os felicito nuevamente.}{¡Muy bien hecho!  ¡Estoy orgulloso de poder felicitaros, @pcname@!  Tras conseguir la Maestría, notaréis que lanzar un hechizo en magia de la Naturaleza sólo os costará la mitad de esfuerzo.  Os felicito nuevamente.}{}{}{}{lf9 1}
+{120}{Gracias, Maestro Ferko.}{}{5}{}{0}{}
+{121}{Gracias, Maestro Ferko.  ¿Podría preguntaros otra cosa?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+{123}{[Se muestra muy ofendido]  Veo que vos no entendéis los matices de la magia.  No puedo perder el tiempo con cachorros ignorantes.  ¡Adiós!}{[Se muestra muy ofendido]  Veo que vos no entendéis los matices de la magia.  No puedo perder el tiempo con cachorros ignorantes.  ¡Adiós!}{}{}{}{}
+{124}{[Se muestra muy ofendido]  Demostráis ser muy grosero al insultarme por expresar mi opinión.  Después de todo, "vos" me la pedisteis.  No tengo tiempo para gente como vos, @pcname@.  ¡Adiós!}{[Se muestra muy ofendido]  Demostráis ser muy grosera al insultarme por expresar mi opinión.  Después de todo, "vos" me la pedisteis.  No tengo tiempo para gente como vos, @pcname@.  ¡Adiós!}{}{}{}{}
+

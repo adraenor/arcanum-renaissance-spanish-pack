@@ -1,0 +1,61 @@
+{1}{¡Ha llegado alguien del otro lado!}{¡Ha llegado alguien del otro lado!}{}{}{}{ }
+{2}{¿Quién sois?}{}{5}{}{10}{ }
+{3}{¿Quién ser tú?}{}{-4}{}{10}{ }
+{8}{Yo largarme.}{}{-4}{}{0}{ }
+{9}{Volveré más tarde.}{}{5}{}{0}{ }
+{10}{Soy Grenjar Martillo de Plata. Decidme, ¿fue Stennar quién os localizó?}{Soy Grenjar Martillo de Plata. Decidme, ¿fue Stennar quién os localizó?}{}{}{}{ }
+{11}{Sí, pero murió antes de que pudiera decirme qué estaba pasando.}{}{5}{}{20}{ }
+{12}{Él morir.}{}{-4}{}{20}{ }
+{20}{Stennar. [Baja la cabeza por un momento.] ¿Cómo murió?}{Stennar. [Baja la cabeza por un momento.] ¿Cómo murió?}{}{}{}{ }
+{21}{Pereció en un horrible accidente de zepelín.}{}{5}{}{30}{ }
+{22}{Hizo aaagghhhh. Y entonces él dejar respirar.}{}{-4}{}{130}{ }
+{30}{¿Un zepelín? ¿Qué es eso?}{¿Un zepelín? ¿Qué es eso?}{}{}{}{ }
+{31}{Es una aeronave. Un barco que vuela, suspendido bajo un gran globo.}{}{5}{}{40}{ }
+{40}{¿Qué? ¡Nunca he oído algo así! ¿Cómo es posible?}{¿Qué? ¡Nunca he oído algo así! ¿Cómo es posible?}{}{}{}{ }
+{41}{El mundo ha cambiado mucho desde que vos estabais allí.}{}{5}{}{50}{ }
+{50}{¡Sin duda llevado por el ingenio de los enanos y los avances tecnológicos!}{¡Sin duda llevado por el ingenio de los enanos y los avances tecnológicos!}{}{}{}{ }
+{51}{Después del motor de Bates, los humanos empezaron a desarrollar máquinas.}{}{5}{}{60}{ }
+{52}{Eh... Sí, tenéis razón.}{}{5}{}{140}{ }
+{60}{Entonces, nuestra insensatez nos atormenta una vez más. Si sólo hubiéramos aprovechado aquellas ideas juveniles, lo que podría haber sucedido... bien, eso no es trascendente ahora mismo. Si no hubiéramos cometido algún error juzgando lo que los Elfos Oscuros podrían aprovechar, algún otro clan lo habría hecho.}{Entonces, nuestra insensatez nos atormenta una vez más. Si sólo hubiéramos aprovechado aquellas ideas juveniles, lo que podría haber sucedido... bien, eso no es trascendente ahora mismo. Si no hubiéramos cometido algún error juzgando lo que los Elfos Oscuros podrían aprovechar, algún otro clan lo habría hecho.}{}{}{}{ }
+{61}{¿Podéis contarme lo que pasó?}{}{5}{}{70}{ }
+{69}{Tengo algo que debo atender antes de escuchar vuestro relato.}{}{5}{}{0}{lf1 1 }
+{70}{Los Elfos Oscuros han estado al acecho, buscando un modo de traer a algunos enanos a este lado. Sabían que la tecnología debilitaría finalmente las defensas hasta el punto en que fallarían, pero decidieron acelerar el proceso. Necesitaban una máquina para volver a abrir la brecha mediante la distorsión de las ya debilitadas defensas. Un elfo no podría hacer una máquina ni para salvar su vida...}{Los Elfos Oscuros han estado al acecho, buscando un modo de traer a algunos enanos a este lado. Sabían que la tecnología debilitaría finalmente las defensas hasta el punto en que fallarían, pero decidieron acelerar el proceso. Necesitaban una máquina para volver a abrir la brecha mediante la distorsión de las ya debilitadas defensas. Un elfo no podría hacer una máquina ni para salvar su vida...}{}{}{}{ }
+{71}{Y entonces Bates creó su máquina de vapor...}{}{5}{pa-6557}{80}{ }
+{72}{Je. Bates hacer máquina y vosotros despedidos.}{}{-4}{pa-6557}{80}{ }
+{73}{Y entonces Bates creó su máquina de vapor...}{}{5}{pa6557}{170}{ }
+{74}{Je. Bates hacer máquina y vosotros despedidos.}{}{-4}{pa6557}{170}{ }
+{80}{Exacto. De algún modo, convencieron al Rey Loghaire para que nos desterrase. Nosotros estábamos conmocionados, sin exagerar... Pero nuestro rey había hablado. Nos dijeron que nuestro destierro era a la Isla de la Desesperación, pero aquí es donde terminamos. Sólo podemos asumir que nuestro rey no sabía nada de sus verdaderas intenciones.}{Exacto. De algún modo, convencieron al Rey Loghaire para que nos desterrase. Nosotros estábamos conmocionados, sin exagerar... Pero nuestro rey había hablado. Nos dijeron que nuestro destierro era a la Isla de la Desesperación, pero aquí es donde terminamos. Sólo podemos asumir que nuestro rey no sabía nada de sus verdaderas intenciones.}{}{}{}{ }
+{82}{No creo que lo hiciese.}{}{5}{}{90}{ }
+{89}{Argh.}{}{-4}{}{90}{ }
+{90}{Tan pronto como llegamos aquí nos apalearon sin piedad y nos encadenaron. Conforme progresaba nuestro trabajo en el portal, Stennar trazó un plan. Tan pronto como el portal tuviese cualquier funcionalidad, lo atravesaría e intentaría avisar al otro lado. Sabíamos que se darían cuenta de su ausencia, y que intentarían detenerlo.}{Tan pronto como llegamos aquí nos apalearon sin piedad y nos encadenaron. Conforme progresaba nuestro trabajo en el portal, Stennar trazó un plan. Tan pronto como el portal tuviese cualquier funcionalidad, lo atravesaría e intentaría avisar al otro lado. Sabíamos que se darían cuenta de su ausencia, y que intentarían detenerlo.}{}{}{}{ }
+{91}{Por favor, continuad.}{}{5}{}{100}{ }
+{92}{[Balbuceas]}{}{-4}{}{100}{ }
+{100}{Empezó las preparaciones para disfrazarse de gnomo. Se privó de la comida hasta el punto de caer enfermo, y cuando el portal estaba a punto de estar disponible, él... él se afeitó la barba. Creía que toda la responsabilidad de lo que nos estaba ocurriendo era por su culpa... Habría hecho lo que hubiese creído necesario para arreglar las cosas. Incluso eso.}{Empezó las preparaciones para disfrazarse de gnomo. Se privó de la comida hasta el punto de caer enfermo, y cuando el portal estaba a punto de estar disponible, él... él se afeitó la barba. Creía que toda la responsabilidad de lo que nos estaba ocurriendo era por su culpa... Habría hecho lo que hubiese creído necesario para arreglar las cosas. Incluso eso.}{}{}{}{ }
+{101}{¿Qué pasó después de que lo atravesara?}{}{5}{}{110}{ }
+{102}{Je. Él afeitar barba.}{}{-4}{}{110}{ }
+{110}{Torturaron a algunos del clan para forzarnos a revelar sus planes, pero nosotros no nos rendimos. Sabíamos que nos necesitaban para terminar el portal, y, je je, lo habíamos estado inutilizando de varias formas desde hacía tiempo. Por lo poco que sabían, a nosotros todavía nos quedaban meses por delante para terminarlo, cuando podríamos haber acabado mucho antes.}{Torturaron a algunos del clan para forzarnos a revelar sus planes, pero nosotros no nos rendimos. Sabíamos que nos necesitaban para terminar el portal, y, je je, lo habíamos estado inutilizando de varias formas desde hacía tiempo. Por lo poco que sabían, a nosotros todavía nos quedaban meses por delante para terminarlo, cuando podríamos haber acabado mucho antes.}{}{}{}{ }
+{111}{¿Y entonces?}{}{5}{}{120}{ }
+{112}{Ji ji. Eso gracioso.}{}{-4}{}{120}{ }
+{120}{Mataron a la mitad del clan en un último esfuerzo para forzarnos a hablar. Seguimos sin venirnos abajo. Y ahora, nosotros somos todo lo que queda de nuestro una vez gran clan.}{Mataron a la mitad del clan en un último esfuerzo para forzarnos a hablar. Seguimos sin venirnos abajo. Y ahora, nosotros somos todo lo que queda de nuestro una vez gran clan.}{}{}{}{lf2 1, lf1 0 }
+{121}{Volveré a liberaros cuando haya matado a los responsables.}{}{5}{}{0}{ }
+{122}{¡Lo tienes bien merecido, enano arrogante! Espero que te pudras aquí.}{}{5}{ra-2}{0}{re-15, lf3 1 }
+{129}{Eh, yo ir matar gente ahora.}{}{-4}{}{0}{lf1 1 }
+{130}{Por los dioses, ¡eres realmente imbécil! ¿Cómo has conseguido sobrevivir?}{Por los dioses, ¡eres realmente imbécil! ¿Cómo has conseguido sobrevivir?}{}{}{}{ }
+{131}{No sé. ¿Qué ocurrir vosotros?}{}{-4}{}{70}{ }
+{139}{E:}{}{1}{}{0}{ }
+{140}{Si sólo hubiéramos estado allí para verlo. Pero el destino tenía otras ideas...}{Si sólo hubiéramos estado allí para verlo. Pero el destino tenía otras ideas...}{}{}{}{ }
+{141}{¿Podéis contarme lo que pasó?}{}{5}{}{70}{ }
+{149}{Tengo algo que debo atender antes de escuchar vuestro relato.}{}{5}{}{0}{lf1 1 }
+{150}{Habéis vuelto.}{Habéis vuelto.}{}{}{}{ }
+{151}{Sí, estoy preparado para escuchar vuestra historia.}{}{5}{lf1 1}{70}{ }
+{152}{¿Podéis contarme lo que pasó otra vez?}{}{5}{lf2 1}{70}{ }
+{153}{Tú contar mí historia.}{}{-4}{lf1 1}{70}{ }
+{159}{E:}{}{1}{}{0}{ }
+{160}{¡Déjanos estar, perro!}{¡Déjanos estar, zorra!}{}{}{}{ }
+{170}{Exacto. El Rey Loghaire debería poder poneros al corriente del resto. [La amargura en su voz apenas se disimula.] ¡Él fue quien los convenció para que nos desterraran! Nosotros estábamos conmocionados, sin exagerar... Pero nuestro rey había hablado. [Inclina la cabeza.] Nos dijeron que nuestro destierro era a la Isla de la Desesperación, pero aquí es donde terminamos.}{Exacto. El Rey Loghaire debería poder poneros al corriente del resto. [La amargura en su voz apenas se disimula.] ¡Él fue quien los convenció para que nos desterraran! Nosotros estábamos conmocionados, sin exagerar... Pero nuestro rey había hablado. [Inclina la cabeza.] Nos dijeron que nuestro destierro era a la Isla de la Desesperación, pero aquí es donde terminamos.}{}{}{}{ }
+{171}{Puedo aseguraros, que el Rey Loghaire no tenía ni idea de sus verdaderas intenciones.}{}{5}{}{180}{ }
+{172}{¡Lojaire no idea de lo que ellos hacer vosotros!}{}{-4}{}{180}{ }
+{180}{[Piensa por un momento antes de responder.] Por supuesto, tenéis razón. Nuestro Rey nunca nos traicionaría, intencionadamente. [Loghaire asiente, gravemente, en silencio.]}{[Piensa por un momento antes de responder.] Por supuesto, tenéis razón. Nuestro Rey nunca nos traicionaría, intencionadamente. [Loghaire asiente, gravemente, en silencio.]}{}{}{}{ }
+{181}{Continuad con vuestro relato, si queréis.}{}{5}{}{90}{ }
+{182}{¡Contar mí más!}{}{-4}{}{90}{ }
+

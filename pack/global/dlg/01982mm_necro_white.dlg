@@ -1,0 +1,119 @@
+{1}{G:}{}{}{}{}{}
+{2}{Saludos, señor.  ¿Puedo preguntar en qué escuela de magia tenéis Maestría?}{}{5}{lf1 0, re 41}{28}{}
+{3}{¿En qué escuela tenéis Maestría, gran mago?}{}{5}{lf1 0, re 41}{28}{}
+{4}{¿Así que sois Maestro de qué, mago?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonadme por cualquier ofensa, gran mago.  ¿Puedo preguntar como os llamáis?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Eh...  ¿Puedo preguntar vuestro nombre, señor?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Bastante descortés para un "Maestro".  De todos modos, ¿quién sois?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Tengo una pregunta, señor.}{}{5}{lf1 1, re 41}{36}{}
+{9}{¿Maestro Gavin?  ¿Puedo haceros una pregunta?}{}{5}{lf1 1, re 41}{36}{}
+{10}{¿Puedo robaros un poco de vuestro tiempo, Maestro Gavin?}{}{5}{lf1 1, re 41}{36}{}
+{11}{¡Humph! ... Tengo una pregunta... "Maestro".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Por favor, perdonad que os interrumpa Maestro Gavin.  ¿Puedo haceros una pregunta?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Por favor, ¿puedo robaros un poco de vuestro tiempo, Maestro Gavin?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Eh...  ¿Cuálo ser tu nombre?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Eh...  ¿Cuálo ser tu nombre, antipático?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh...  ¿Yo poder preguntar?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Uh...  ¿Yo poder preguntar, antipático?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{He mejorado mis habilidades en la Nigromancia Blanca, Maestro Gavin.}{}{5}{lf4 1, sc12 5, lf5 0}{78}{}
+{19}{He aumentado mi aura mágica, Maestro Gavin.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Me interesaría alcanzar la Maestría en la Nigromancia Blanca.}{}{5}{gf2411 0, ma30, lf1 1, sc12 5}{101}{}
+{21}{Aún no he completado la prueba para alcanzar la Maestría, Maestro Gavin.}{}{5}{LF7 1, gf2424 0}{115}{}
+{22}{¡He completado la prueba y he alcanzado la Maestría en la Nigromancia blanca!}{}{5}{gf2424 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Soy Bilko Gavin, Maestro de Nigromancia Blanca.  ¿En qué puedo ayudaros?}{Soy Bilko Gavin, Maestro de Nigromancia Blanca.  ¿En qué puedo ayudaros?}{}{}{}{lf1 1}
+{29}{Es un honor conoceros, señor.}{}{5}{sc12 1, sc12 -4, lf4 0}{73}{}
+{30}{Es un honor conoceros, buen señor.}{}{5}{sc12 5, lf5 0}{78}{}
+{31}{¿Veis la tecnología como una amenaza para la magia?}{}{5}{sc12 0, lf3 0}{65}{}
+{32}{Por favor, explicadme qué es la Nigromancia Blanca, Maestro Gavin.}{}{5}{sc12 0, lf2 0}{57}{}
+{33}{¿Qué ser... uh... Ne-gro-rancia Blanca?}{}{-4}{sc12 0, lf2 0}{57}{}
+{34}{¿Tú pensar que tecnnilogía matar magia?}{}{-4}{sc12 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc12 0}{0}{}
+{36}{¿En qué puedo ayudaros, @pcname@?}{¿En qué puedo ayudaros, @pcname@?}{}{}{}{}
+{37}{He mejorado mis habilidades en la Nigromancia Blanca, Maestro Gavin.}{}{5}{lf4 1, sc12 5, lf5 0}{78}{}
+{38}{He aumentado mi aura mágica, Maestro Gavin.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Me interesaría alcanzar la Maestría en la Nigromancia Blanca.}{}{5}{gf2411 0, ma30, sc12 5}{101}{}
+{40}{¿Veis la tecnología como una amenaza para la magia?}{}{5}{lf3 0}{65}{}
+{41}{Por favor, explicadme qué es la Nigromancia Blanca, Maestro Gavin.}{}{5}{lf2 0}{57}{}
+{42}{¿Qué ser... uh... Ne-gro-rancia Blanca?}{}{-4}{lf2 0}{57}{}
+{43}{¿Tú pensar que tecnnilogía matar magia?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{¿... Necesitáis alguna otra cosa, @pcname@?}{¿... Necesitáis alguna otra cosa, @pcname@?}{}{}{}{}
+{47}{He mejorado mis habilidades en la Nigromancia Blanca, Maestro Gavin.}{}{5}{lf4 1, sc12 5, lf5 0}{78}{}
+{48}{He aumentado mi aura mágica, Maestro Gavin.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Me interesaría alcanzar la Maestría en la Nigromancia Blanca.}{}{5}{gf2411 0, ma30, sc12 5}{101}{}
+{50}{¿Veis la tecnología como una amenaza para la magia?}{}{5}{lf3 0}{65}{}
+{51}{Por favor, explicadme qué es la Nigromancia Blanca, Maestro Gavin.}{}{5}{lf2 0}{57}{}
+{52}{No, señor.  Gracias por vuestro tiempo.}{}{5}{}{0}{}
+{53}{¿Qué ser... uh... Ne-gro-rancia Blanca?}{}{-4}{lf2 0}{57}{}
+{54}{¿Tú pensar que tecnnilogía matar magia?}{}{-4}{lf3 0}{65}{}
+{55}{Nuh-uh.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{La escuela de la Nigromancia Blanca usa la magia para realizar curaciones instantáneamente.  Es una magia de incomparable poder, puede superar las fragilidades del cuerpo mortal, incluso vencer a la muerte.}{La escuela de la Nigromancia Blanca usa la magia para realizar curaciones instantáneamente.  Es una magia de incomparable poder, puede superar las fragilidades del cuerpo mortal, incluso vencer a la muerte.}{}{}{}{lf2 1}
+{58}{¡Una maravillosa habilidad!  Más allá de las grandezas de cualquier otra magia, señor.}{}{5}{}{46}{re+2}
+{59}{Muy interesante...}{}{5}{}{46}{}
+{60}{¡Ja! Yo no necesito a la magia para curar... ¿Habéis oído hablar de la medicina?}{}{5}{ma-29}{46}{re-2}
+{61}{¿Veis la tecnología como una amenaza para la magia?}{}{5}{lf3 0}{65}{}
+{62}{¿Tú pensar que tecnnilogía matar magia?}{}{-4}{lf3 0}{65}{}
+{63}{Uh...  vale.  Graszcias.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{En absoluto, @pcname@.  A pesar de su atractivo, la tecnología nunca será capaz de curar el cuerpo humano en la misma medida que la magia...  Cuando la gente se dé cuenta de esto, aceptarán la magia como el único y verdadero método de curación, dejando a la tecnología muy atrás.}{En absoluto, @pcname@.  A pesar de su atractivo, la tecnología nunca será capaz de curar el cuerpo humano en la misma medida que la magia...  Cuando la gente se dé cuenta de esto, aceptarán la magia como el único y verdadero método de curación, dejando a la tecnología muy atrás.}{}{}{}{lf3 1}
+{66}{Sí, estoy completamente de acuerdo con vos, Maestro Gavin.}{}{5}{}{46}{re+3}
+{67}{Os sugiero que investiguéis mucho más este asunto, ya que estáis equivocado.}{}{5}{ma-29}{46}{re-3}
+{68}{Hmm...  Una interesante opinión.  Gracias por compartirla conmigo.}{}{5}{}{46}{}
+{69}{Señor, por favor, explicadme los fundamentos de la Nigromancia Blanca.}{}{5}{lf2 0}{57}{}
+{70}{¿Qué ser... uh... Ne-gro-rancia Blanca?}{}{-4}{lf2 0}{57}{}
+{71}{Uh...  vale.  Graszcias.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Me complace observar que sois un estudiante de la Nigromancia Blanca.  Ésta es con mucho la magia más beneficiosa de todas.  Yo también me siento honrado al conoceros, @pcname@.}{Me complace observar que sois una estudiante de la Nigromancia Blanca.  Ésta es con mucho la magia más beneficiosa de todas.  Yo también me siento honrado al conoceros, @pcname@.}{}{}{}{lf4 1}
+{74}{Gracias...  ¿Veis a la tecnología como una amenaza para la magia?}{}{5}{lf3 0}{65}{}
+{75}{Gracias, señor.  ¿Podéis decirme algo más sobre la Nigromancia Blanca?}{}{5}{lf2 0}{57}{}
+{76}{Gracias, Maestro Gavin.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Me complace observar que domináis todos los hechizos de la Nigromancia Blanca.  Mis felicitaciones por haberlo conseguido.  Vuestro poder como curandero debe de estar muy solicitado. ¿Os resultó muy difícil aprender el hechizo de resurrección, si se me permite la pregunta?}{Me complace observar que domináis todos los hechizos de la Nigromancia Blanca.  Mis felicitaciones por haberlo conseguido.  Vuestro poder como curandera debe de estar muy solicitada. ¿Os resultó muy difícil aprender el hechizo de resurrección, si se me permite la pregunta?}{}{}{}{lf5 1}
+{79}{Fue algo innato, señor.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Me tomó su tiempo, pero el esfuerzo mereció la pena.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Muchísimo, señor.  De todos modos creo que mis esfuerzos han dado su fruto.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Fue algo innato, señor.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Me tomó su tiempo, pero el esfuerzo mereció la pena.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Muchísimo, señor.  De todos modos creo que mis esfuerzos han dado su fruto.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Oh, Fue algo innato, señor.}{}{5}{gf2411 1}{46}{}
+{86}{Me tomó su tiempo, pero el esfuerzo mereció la pena.}{}{5}{gf2411 1}{46}{}
+{87}{Muchísimo, señor.  De todos modos creo que mis esfuerzos han dado su fruto.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Aun cuando habéis tenido éxito en todos los hechizos de la Nigromancia Blanca, siento una debilidad en vuestra aura mágica.  Habéis estudiado tecnología también, supongo.  [Parece desaprobarlo ligeramente]  Si alguna vez queréis ampliar vuestras habilidades mágicas, volved a mí.  Puede que haya más cosas que aprender.}{Aun cuando habéis tenido éxito en todos los hechizos de la Nigromancia Blanca, siento una debilidad en vuestra aura mágica.  Habéis estudiado tecnología también, supongo.  [Parece desaprobarlo ligeramente]  Si alguna vez queréis ampliar vuestras habilidades mágicas, volved a mí.  Puede que haya más cosas que aprender.}{}{}{}{lf8 1}
+{90}{¿Veis la tecnología como una amenaza para la magia?}{}{5}{lf3 0}{65}{}
+{91}{Prefiero recorrer un camino equidistante entre las dos, Maestro Gavin,}{}{5}{}{46}{re-2}
+{92}{Señor, Creo que al final la tecnología prevalecerá, dadle tiempo.}{}{5}{}{46}{re-5}
+{93}{Estoy trabajando en mejorar mis habilidades mágicas, señor.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Veo que vuestra magia es fuerte @pcname@...  Me preguntaba... ¿Os gustaría alcanzar la Maestría en Nigromancia Blanca?}{Veo que vuestra magia es fuerte @pcname@...  Me preguntaba... ¿Os gustaría alcanzar la Maestría en Nigromancia Blanca?}{}{}{}{lf6 1}
+{96}{¿Maestría?  ¿Y qué comporta lograr ese título?}{}{5}{}{101}{}
+{97}{¿Qué necesitáis que haga?}{}{5}{}{101}{}
+{98}{Todavía no tengo la disposición necesaria, Maestro Gavin.}{}{5}{}{46}{}
+{99}{F:}{}{1}{}{0}{re-2}
+{100}{E:}{}{1}{}{0}{}
+{101}{La Maestría requiere que paséis primero una prueba muy difícil.  Si la pasáis, seréis recompensado con la habilidad de lanzar cualquier hechizo de Nigromancia Blanca pero sólo con la mitad del esfuerzo que cuesta normalmente. ¿...Os gustaría intentar realizarla, @pcname@?}{La Maestría requiere que paséis primero una prueba muy difícil.  Si la pasáis, seréis recompensada con la habilidad de lanzar cualquier hechizo de Nigromancia Blanca pero sólo con la mitad del esfuerzo que cuesta normalmente. ¿...Os gustaría intentar realizarla, @pcname@?}{}{}{}{}
+{102}{Sí, señor.}{}{5}{}{106}{}
+{103}{¡Sí!}{}{5}{}{106}{}
+{104}{Creo que no, señor.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Sin embargo, debo advertiros...  Sólo podéis ganar la Maestría en una escuela de magia.  ¿Deseáis elegir la escuela de Nigromancia Blanca sobre todas las demás?}{Sin embargo, debo advertiros...  Sólo podéis ganar la Maestría en una escuela de magia.  ¿Deseáis elegir la escuela de Nigromancia Blanca sobre todas las demás?}{}{}{}{}
+{107}{Sí, señor, me gustaría.}{}{5}{}{111}{}
+{108}{Necesito pensarlo, señor.}{}{5}{}{46}{}
+{109}{No, gracias.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Una excelente elección.  Tened.  [Se quita el medallón que lleva colgado al cuello.]  Tomad este medallón.  Cuando estéis preparado, ponéoslo y atravesad el portal que hay en el centro de esta habitación.  Eso dará comienzo a vuestra prueba.  Os deseo suerte, @pcname@.}{Una excelente elección.  Tened.  [Se quita el medallón que lleva colgado al cuello.]  Tomad este medallón.  Cuando estéis preparada, ponéoslo y atravesad el portal que hay en el centro de esta habitación.  Eso dará comienzo a vuestra prueba.  Os deseo suerte, @pcname@.}{}{}{}{in-2844, lf7 1, gf2411 1}
+{112}{Muchas gracias, Maestro Gavin.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Sí...  A veces es difícil prepararse uno mismo para una prueba así.  Cuando os sintáis preparado, pasad a través de los arcos que hay en el centro de Tulla.  Recordad, debéis llevar puesto el medallón que creé para vos. }{Sí...  A veces es difícil prepararse uno mismo para una prueba así.  Cuando os sintáis preparada, pasad a través de los arcos que hay en el centro de Tulla.  Recordad, debéis llevar puesto el medallón que creé para vos.}{}{}{}{}
+{116}{Terminaré mi preparación y realizaré la prueba.  Gracias.}{}{5}{}{0}{}
+{117}{¡Voy a alcanzar la Maestría!  ¡Adiós!}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{¡Bien hecho!  ¡Muy bien hecho @pcname@! He tenido el placer de felicitar a muy pocos por un logro semejante.  Descubriréis que vuestra fuerza en nuestra escuela se ha multiplicado por dos.  Que vuestra magia os rodee de júbilo y buena salud hasta el fin de vuestros días.}{Bien hecho!  ¡Muy bien hecho @pcname@! He tenido el placer de felicitar a muy pocos por un logro semejante.  Descubriréis que vuestra fuerza en nuestra escuela se ha multiplicado por dos.  Que vuestra magia os rodee de júbilo y buena salud hasta el fin de vuestros días.}{}{}{}{lf9 1}
+{120}{Gracias, Maestro Gavin.}{}{5}{}{0}{}
+{121}{Gracias, Maestro Gavin.  ¿Puedo preguntaros algo más?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+

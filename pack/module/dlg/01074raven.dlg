@@ -1,0 +1,840 @@
+{50}{G:}{G:}{}{2}{}{}
+{51}{Lo siento, no creo que nos conozcamos...}{}{5}{me 0, re 41}{91}{}
+{52}{Hola, Alondra.  ¿Podemos hablar un momento...?}{}{5}{me 1, re 41}{101}{}
+{53}{¡Señora!  ¡Jamás nos hemos visto!  ¿Por qué me tratáis así?}{}{5}{me 0, re -40}{70}{}
+{54}{¡Alondra!  ¿Qué hice para ofenderte?}{}{5}{me 1, re -40}{70}{}
+{55}{Uh... ¡Yo no conocer tú!}{}{-4}{me 0}{825}{re -5}
+{56}{¡Ehh, chica guapa!  ¿Yo poder hacer preguntas?}{}{-4}{me 1}{835}{}
+{57}{E:}{}{1}{}{0}{}
+{70}{Lo siento, pero no puedo pasar por alto vuestros evidentes defectos.  Dejadme sola, por favor...}{Lo siento, pero no puedo pasar por alto vuestros evidentes defectos.  Dejadme sola, por favor...}{}{3}{}{}
+{71}{Hummm.  ¿Os gustaría reconsiderarlo tal vez, señora?}{}{5}{ch 16}{76}{re +10}
+{72}{Perdonadme, por favor. ¿Podríais hacer una excepción conmigo...?}{}{5}{}{86}{re +10}
+{73}{Estáis cometiendo un grave error, señora...}{}{5}{}{81}{re -5}
+{74}{E:}{}{5}{}{0}{}
+{76}{Oh, Lo siento mucho.  Tendréis que perdonarme... Seguramente sois una persona de buen corazón...}{Oh, Lo siento mucho.  Tendréis que perdonarme... Seguramente sois una persona de buen corazón...}{}{4}{}{}
+{77}{Está olvidado, señora.  ¿Puedo saber cual es vuestro nombre?}{}{5}{me 0}{94}{}
+{78}{Por supuesto, Alondra.  ¿Podríamos hablar un momento?}{}{5}{me 1}{101}{}
+{79}{E:}{}{5}{}{0}{}
+{81}{Oh, ¿de verdad?  No creo que tengáis ni la más remota idea de en dónde os estáis metiendo...}{Oh, ¿de verdad?  No creo que tengáis ni la más remota idea de en dónde os estáis metiendo...}{}{5}{}{}
+{82}{Quizás estéis en lo cierto.  Perdonadme por favor...}{}{5}{}{86}{re +10}
+{83}{Habéis amenazado a la persona equivocada, señora...}{}{5}{}{}{co, fl 251}
+{84}{E:}{}{5}{}{0}{}
+{86}{[Esboza una sonrisa.]  Hummm.  Sí, supongo que de momento puedo pasar por alto vuestros defectos.  ¿Qué es lo que queréis de mí?}{[Esboza una sonrisa.]  Hummm.  Sí, supongo que de momento puedo pasar por alto vuestros defectos.  ¿Qué es lo que queréis de mí?}{}{6}{}{}
+{87}{¿Podría saber vuestro nombre, señora?}{}{5}{me 0}{94}{}
+{88}{¿Tienes un momento para hablar, Alondra?}{}{5}{me 1}{101}{}
+{89}{E:}{}{5}{}{0}{}
+{91}{No... tenéis razón.  Jamás nos hemos visto... [Esta mujer elfa te mira impasible.  Su piel es clara, casi transparente, su pelo es de color carmesí oscuro, casi negro. Es hermosa, pero muy seria.]}{No... tenéis razón.  Jamás nos hemos visto... [Esta mujer elfa te mira impasible.  Su piel es clara, casi transparente, su pelo es de color carmesí oscuro, casi negro. Es hermosa, pero muy seria.]}{}{7}{}{}
+{92}{Uh... de acuerdo.  ¿Cómo os llamáis, señora?}{}{5}{}{94}{}
+{94}{Mi nombre es muy largo y muy antiguo.  [Piensa un momento, sus ojos verdes centellean.] Quizás sería mejor si me llamarais simplemente "Alondra".}{Mi nombre es muy largo y muy antiguo.  [Piensa un momento, sus ojos verdes centellean.] Quizás sería mejor si me llamarais simplemente "Alondra".}{}{8}{}{}
+{95}{Interesante.  ¿Tenéis un momento?}{}{5}{}{97}{}
+{97}{Por supuesto.}{Por supuesto.}{}{9}{}{}
+{98}{Me gustaría haceros algunas preguntas...}{}{5}{}{101}{}
+{101}{Naturalmente.  ¿En qué puedo ayudaros?}{Naturalmente.  ¿En qué puedo ayudaros?}{}{10}{}{}
+{102}{Tengo que hablar con la Dama de Plata...}{}{5}{lf6 0, lf7 0, qb1019 1, lf11 0, lf22 0}{139}{}
+{103}{Ya he vuelto... ¿Tenéis tiempo para hablar conmigo?}{}{5}{lc2 0, lf6 1, qb1019 3, lf22 0}{256}{lc2 1}
+{104}{Ya he vuelto... ¿Tenéis tiempo para hablar conmigo?}{}{5}{lc2 1, lf6 1, qb1019 3, lf22 0}{256}{lc2 2}
+{105}{Ya he vuelto... ¿Tenéis tiempo para hablar conmigo?}{}{5}{lc2 2, lf6 1, qb1019 3, lf22 0}{128}{}
+{106}{Ya he vuelto... ¿Tenéis tiempo para hablar conmigo?}{}{5}{lc3 0, lf7 1, qb1019 3, lf22 0}{263}{lc3 1}
+{107}{Ya he vuelto... ¿Tenéis tiempo para hablar conmigo?}{}{5}{lc3 1, lf7 1, qb1019 3, lf22 0}{263}{lc3 2}
+{108}{Ya he vuelto... ¿Tenéis tiempo para hablar conmigo?}{}{5}{lc3 2, lf7 1, qb1019 3, lf22 0}{128}{}
+{109}{He hablado con los humanos de Dolor de Halcón...}{}{5}{gf1071 1, gf1070 0, qu1019 2, lf14 1, lf22 0}{270}{}
+{110}{He echado a los humanos de Dolor de Halcón...}{}{5}{gf1070 1, lf11 0, lf14 1, lf22 0}{280}{}
+{111}{He hablado con vuestra madre sobre lo que ha sucedido...}{}{5}{gf1084 1, gf1086 0, qb1046 1, lf22 0}{295}{}
+{112}{Me gustaría hablar otra vez sobre las visiones de vuestra madre...}{}{5}{qa1046 2, gf1097 0, lf22 0}{300}{}
+{113}{Traigo información sobre el poblado de los Elfos Oscuros...}{}{5}{qu1020 4, lf12 1,  lf17 0, lf18 0, gf1098 0, gf2003 0, lf22 0, ss 15}{522}{}
+{114}{Traigo información sobre el poblado de los Elfos Oscuros...}{}{5}{qu1020 4, lf12  0, lf17 0, lf18 0, gf1098 0, gf2003 0, lf22 0, ss 15}{516}{}
+{115}{Traigo información sobre el poblado de los Elfos Oscuros...}{}{5}{qu1025 2, gf2003 1, lf22 0, ss 15}{799}{lf12 0, gf2364 0}
+{116}{Hablemos de nuevo de los Elfos Oscuros...}{}{5}{qu1020 4, lf17 1, lf18 0, gf1098 0, gf2003 0, lf22 0}{710}{}
+{117}{Hablemos de nuevo de los Elfos Oscuros...}{}{5}{qu1020 4, lf17 0, lf18 1, gf1098 0, gf2003 0, lf22 0}{721}{}
+{118}{He hablado con vuestra madre sobre Arronax...}{}{5}{gf1088 1, lf22 0, lf24 0}{735}{lf24 1}
+{119}{Me preguntaba si querríais uniros a mí, Alondra...}{}{5}{lf12 0, lf22 1}{796}{jo 0 762}
+{120}{Me preguntaba si querríais uniros a mí, Alondra...}{}{5}{lf12 1, lf22 1}{796}{jo 0 776}
+{121}{E:}{}{5}{}{0}{}
+{128}{Lo siento, pero parece que no tenéis más alternativa que ayudar.  Si no, no puedo decir si se os presentará alguna vez la ocasión de ver a mi madre.  ¿Qué me decís?}{Lo siento, pero parece que no tenéis más alternativa que ayudar.  Si no, no puedo decir si se os presentará alguna vez la ocasión de ver a mi madre.  ¿Qué me decís?}{}{11}{}{}
+{129}{Supongo que no tengo elección.  ¿Qué hay que hacer?}{}{5}{}{189}{}
+{130}{Eso no me gusta.  Odiaría tener que forzar así mi destino...}{}{5}{}{133}{re -5}
+{131}{Bien.  Preferiría irme sin más.  Adiós.}{}{5}{}{0}{}
+{133}{[Su mirada se endurece.]  Yo no haría ninguna broma con eso, extranjero.  Estaríais muerto incluso antes de que os lo pensarais dos veces.  Bien, ¿estáis dispuesto a ayudarnos o no?  Si es que no, os sugiero que os vayáis...}{[Su mirada se endurece.]  Yo no haría ninguna broma con eso, extranjera.  Estaríais muerta incluso antes de que os lo pensarais dos veces.  Bien, ¿estáis dispuesto a ayudarnos o no?  Si es que no, os sugiero que os vayáis...}{}{12}{}{}
+{134}{De acuerdo, está bien.  ¿Qué tengo que hacer?}{}{5}{}{189}{}
+{135}{Ya me estoy hartando de vuestras amenazas.  Voy a acabar con esto de una vez...}{}{5}{}{}{co, fl 251}
+{136}{Entonces me voy.  Adiós.}{}{5}{}{0}{}
+{139}{¿La Dama de Plata?  Oh... queréis decir mi madre. [Su mirada se endurece.]  Ésta es una petición en toda regla, y una nada fácil de conceder...}{¿La Dama de Plata?  Oh... queréis decir mi madre. [Su mirada se endurece.]  Esta es una petición en toda regla, y una nada fácil de conceder...}{}{13}{}{}
+{140}{Creedme, Alondra... Ella va a querer hablar conmigo...}{}{5}{ra -2, ra -3}{154}{}
+{141}{Creedme, Alondra... Ella va a querer hablar conmigo...}{}{5}{ra 2}{149}{}
+{142}{¿Incluso para alguien de raza élfica? Quiero decir, yo SOY como vosotros...}{}{5}{ra 3}{144}{}
+{144}{Eso podría estar muy bien... Pero vos no sois de aquí, y yo soy EXTREMADAMENTE prudente cuando alguien viene a ver a mi madre.  Puede que ella sea nuestra reina, pero aquí, en Qintarra, soy yo quien supervisa las cuestiones diarias...}{Eso podría estar muy bien... Pero vos no sois de aquí, y yo soy EXTREMADAMENTE prudente cuando alguien viene a ver a mi madre.  Puede que ella sea nuestra reina, pero aquí, en Qintarra, soy yo quien supervisa las cuestiones diarias...}{}{14}{}{}
+{145}{Entiendo.  ¿Cómo puedo convenceros de la urgencia de mi petición...?}{}{5}{}{159}{}
+{146}{Tal vez ella necesita dejar a otra persona al mando...}{}{5}{}{241}{re -5}
+{147}{E:}{}{5}{}{0}{}
+{149}{Eso podría estar muy bien... Pero me vais a perdonar si no dejo que un enano desconocido entre tranquilamente a conversar con mi madre.  Puede que ella sea nuestra reina, pero aquí, en Qintarra, soy yo quien supervisa las cuestiones diarias...}{Eso podría estar muy bien... Pero me vais a perdonar si no dejo que una enana desconocida entre tranquilamente a conversar con mi madre.  Puede que ella sea nuestra reina, pero aquí, en Qintarra, soy yo quien supervisa las cuestiones diarias...}{}{15}{}{}
+{150}{Entiendo.  ¿Cómo puedo convenceros de la urgencia de mi petición...?}{}{5}{}{159}{}
+{151}{Quizás necesite otra persona en el cargo...}{}{5}{}{241}{re -5}
+{152}{E:}{}{5}{}{0}{}
+{154}{Y podéis creerme cuando os digo que NADIE verá a mi madre hasta que YO lo considere necesario.  Puede que ella sea nuestra reina, pero aquí, en Qintarra, soy yo quien supervisa las cuestiones diarias...}{Y podéis creerme cuando os digo que NADIE verá a mi madre hasta que YO lo considere necesario.  Puede que ella sea nuestra reina, pero aquí, en Qintarra, soy yo quien supervisa las cuestiones diarias...}{}{16}{}{}
+{155}{Entiendo.  ¿Cómo puedo convenceros de la urgencia de mi petición...?}{}{5}{}{159}{}
+{156}{Tal vez ella necesita dejar a otra persona al mando...}{}{5}{}{241}{re -5}
+{157}{E:}{}{5}{}{0}{}
+{159}{Tendréis vuestra oportunidad.  Debéis perdonadme si parezco un tanto cortante, pero tengo muchas cosas en las que pensar diariamente, y hay mucho que hacer.  Una vez que haya atendido algunas de las cuestiones más importantes, hablaré con vos sobre vuestras necesidades...}{Tendréis vuestra oportunidad.  Debéis perdonadme si parezco un tanto cortante, pero tengo muchas cosas en las que pensar diariamente, y hay mucho que hacer.  Una vez que haya atendido algunas de las cuestiones más importantes, hablaré con vos sobre vuestras necesidades...}{}{17}{}{}
+{160}{Entiendo. ¿Tal vez yo podría ayudaros?}{}{5}{ra 1}{183}{}
+{161}{Entiendo. ¿Tal vez yo podría ayudaros?}{}{5}{ra 2}{177}{}
+{162}{Entiendo. ¿Tal vez yo podría ayudaros?}{}{5}{ra 3}{172}{}
+{163}{Entiendo. ¿Tal vez yo podría ayudaros?}{}{5}{ra -1, ra -2, ra -3}{167}{}
+{164}{Entiendo.  Volveré más tarde.}{}{5}{}{256}{}
+{165}{E:}{}{5}{}{0}{}
+{167}{Agradezco mucho vuestra oferta, amigo mío... apreciaríamos cualquier ayuda que estuvierais dispuesto a darnos...}{Agradezco mucho vuestra oferta, amiga mía... apreciaríamos cualquier ayuda que estuvierais dispuesta a darnos...}{}{18}{}{}
+{168}{No hay de qué... ¿Qué puedo hacer?}{}{5}{}{189}{re +10}
+{169}{Tal vez me mantenga al margen por ahora.  ¿Podría volver más adelante?}{}{5}{}{256}{}
+{172}{Sí, por supuesto.  Siempre es un placer trabajar con un hermano elfo del exterior... Estaríamos encantados de tener vuestra ayuda... [Te ofrece una radiante sonrisa.]}{Sí, por supuesto.  Siempre es un placer trabajar con una hermana elfa del exterior... Estaríamos encantados de tener vuestra ayuda... [Te ofrece una radiante sonrisa.]}{}{19}{}{}
+{173}{No hay de qué... ¿Qué puedo hacer?}{}{5}{}{189}{re +10}
+{174}{Tal vez me mantenga al margen por ahora.  ¿Podría volver más adelante?}{}{5}{}{256}{}
+{177}{Hummm.  No estoy segura... SOIS un enano, después de todo.  No estoy haciendo juicios sobre VOS como individuo, pero elfos y enanos no siempre se llevan bien...}{Hummm.  No estoy segura... SOIS una enana, después de todo.  No estoy haciendo juicios sobre VOS como individuo, pero elfos y enanos no siempre se llevan bien...}{}{20}{}{}
+{178}{Tengo la intención de pasar por alto esas diferencias por ahora...}{}{5}{}{189}{re +10}
+{179}{Vuestros modales son un claro testimonio de porqué esto es así...}{}{5}{}{236}{re -10}
+{180}{Creo que he cambiado de idea.  ¿Podría volver en otro momento?}{}{5}{}{256}{}
+{183}{Hmmm.  Es posible... SOIS un humano, y uno de nuestros problemas tiene que ver con humanos.  No os ofendáis, pero vuestra raza es un misterio para mí...}{Hmmm.  Es posible... SOIS una humana, y uno de nuestros problemas tiene que ver con humanos.  No os ofendáis, pero vuestra raza es un misterio para mí...}{}{21}{}{}
+{184}{No pasa nada.  ¿Cuál parece ser el problema...?}{}{5}{}{189}{re +10}
+{185}{Posiblemente no sea un misterio mayor que el de vuestros malos modales hacia mí...}{}{5}{}{236}{re -10}
+{186}{Creo que he cambiado de idea.  ¿Podría volver más adelante?}{}{5}{}{256}{}
+{189}{A unos días de viaje de aquí hay un campamento de humanos . No sabemos lo que quieren, pero por donde pasan los humanos suelen seguirles los problemas.}{A unos días de viaje de aquí hay un campamento de humanos . No sabemos lo que quieren, pero por donde pasan los humanos suelen seguirles los problemas.}{}{22}{}{}
+{190}{¿Qué queréis que haga?}{}{5}{}{194}{}
+{194}{El lugar donde están acampados se llama Dolor de Halcón, y los elfos de Qintarra lo consideran un lugar sagrado.  Me gustaría saber por qué los humanos están allí y echarlos...}{El lugar donde están acampados se llama Dolor de Halcón, y los elfos de Qintarra lo consideran un lugar sagrado.  Me gustaría saber por qué los humanos están allí y echarlos...}{}{23}{}{lf5 1, qu1019 1}
+{195}{Ya lo he hecho...}{}{5}{gf1070 1}{280}{}
+{196}{Tengo unas cuantas preguntas sobre eso...}{}{5}{}{200}{}
+{197}{Lo haré...}{}{5}{}{227}{qu1019 2, lf14 1}
+{198}{No me interesa.  ¿Podría volver más tarde?}{}{5}{}{263}{}
+{200}{Por supuesto... ¿Qué queréis saber?}{Por supuesto... ¿Qué queréis saber?}{}{24}{}{}
+{201}{Dolor de Halcón... ¿Qué clase de sitio es?}{}{5}{}{208}{lf1 1}
+{202}{Esos humanos... ¿Cómo habría que "echarlos"?}{}{5}{}{218}{lf2 1}
+{203}{¿Cómo llego hasta Dolor de Halcón?}{}{5}{}{222}{lf3 1, lf4 1}
+{204}{Nada más.  Volveré cuando haya acabado el trabajo.}{}{5}{qu1019 2, lf4 1}{0}{}
+{205}{Realizaré el trabajo...}{}{5}{lf4 1}{227}{qu1019 2, lf14 1}
+{206}{Lo pensaré y ya volveré más tarde.}{}{5}{}{0}{}
+{208}{Como ya os había dicho, Dolor de Halcón es tierra élfica sagrada.  Hace muchos años, hubo una reina elfa que se llamaba Halcón. Un día, cuando estaba cazando, disparó a un ciervo con su arco.  Cuando lo alcanzó, yacía junto a un estanque de agua, e iba sangrando lentamente por una herida en su costado... [La voz de Alondra es melódica... Sus manos gesticulan, recreando la escena...]}{Como ya os había dicho, Dolor de Halcón es tierra élfica sagrada.  Hace muchos años, hubo una reina elfa que se llamaba Halcón. Un día, cuando estaba cazando, disparó a un ciervo con su arco.  Cuando lo alcanzó, yacía junto a un estanque de agua, e iba sangrando lentamente por una herida en su costado... [La voz de Alondra es melódica... Sus manos gesticulan, recreando la escena...]}{}{25}{}{}
+{209}{¿Qué sucedió?}{}{5}{}{211}{}
+{211}{El ciervo le habló, y en su interior habitaban los espíritus de elfos que se habían convertido en el alma del ciervo, y con su flecha ella los había atravesado a ambos.   Y estaban a la vez tristes y asustados, ya que la vida del ciervo era la suya propia, y cuando murió, ellos también lo hicieron...}{El ciervo le habló, y en su interior habitaban los espíritus de elfos que se habían convertido en el alma del ciervo, y con su flecha ella los había atravesado a ambos.   Y estaban a la vez tristes y asustados, ya que la vida del ciervo era la suya propia, y cuando murió, ellos también lo hicieron...}{}{26}{}{}
+{212}{¿Y qué hizo Halcón después?}{}{5}{}{214}{}
+{214}{[Alondra parecía estar absorta, sus ojos dejaban translucir una antigua melancolía.]  No pudo hacer nada.  Se sentó, con la cabeza del ciervo entre sus brazos, y cantó historias, y lavó su herida con sus lágrimas.  Y el dolor de su corazón creció a medida que las voces de los viejos elfos se desvanecían, y creció y creció tanto, que cuando finalmente ellos fallecieron, ella falleció con ellos...}{[Alondra parecía estar absorta, sus ojos dejaban translucir una antigua melancolía.]  No pudo hacer nada.  Se sentó, con la cabeza del ciervo entre sus brazos, y cantó historias, y lavó su herida con sus lágrimas.  Y el dolor de su corazón creció a medida que las voces de los viejos elfos se desvanecían, y creció y creció tanto, que cuando finalmente ellos fallecieron, ella falleció con ellos...}{}{27}{}{}
+{215}{Que historia más triste.  Tengo unas cuantas preguntas al respecto...}{}{5}{}{200}{}
+{216}{E:}{}{5}{}{0}{}
+{218}{Cómo los echéis no es asunto mío, pero DEBÉIS entender esto... No podéis derramar sangre en ese territorio BAJO NINGUNA CIRCUNSTANCIA.  Los espíritus de allí hacen pagar su precio, y a vos no os gustaría pagarlo... ¿comprendéis?  No alcéis vuestra mano contra otro...}{Cómo los echéis no es asunto mío, pero DEBÉIS entender esto... No podéis derramar sangre en ese territorio BAJO NINGUNA CIRCUNSTANCIA.  Los espíritus de allí hacen pagar su precio, y a vos no os gustaría pagarlo... ¿comprendéis?  No alcéis vuestra mano contra otro...}{}{28}{}{}
+{219}{Perfectamente... Unas preguntas más sobre este asunto...}{}{5}{}{200}{}
+{222}{No está lejos de aquí... Os marcaré la localización en vuestro mapa...}{No está lejos de aquí... Os marcaré la localización en vuestro mapa...}{}{29}{}{mm 12}
+{223}{Gracias. Unas cuantas preguntas más sobre esto...}{}{5}{}{200}{}
+{224}{Gracias. Regresaré cuando el trabajo esté terminado...}{}{5}{lf4 1}{0}{qu1019 2, lf14 1}
+{227}{Espléndido. [Sonríe afectuosamente.]  ¿Estáis seguro de que comprendéis lo que hay que hacer?  Hay algunas cosas MUY importantes que debéis saber...}{Espléndido. [Sonríe afectuosamente.]  ¿Estáis segura de que comprendéis lo que hay que hacer?  Hay algunas cosas MUY importantes que debéis saber...}{}{30}{}{ru 2052}
+{228}{Pensando en ello, tengo unas cuantas preguntas...}{}{5}{}{200}{}
+{229}{Creo que me lo habéis contado todo.  Volveré cuando haya concluido...}{}{5}{lf1 1, lf2 1, lf3 1}{232}{lf14 1}
+{230}{Necesito saber dónde está...}{}{5}{lf4 0}{222}{lf4 1}
+{232}{Bien.  Gracias por vuestra ayuda. [Apoya ligeramente una mano en tu brazo.]  Y buena suerte. Esperaré vuestro regreso...}{Bien.  Gracias por vuestra ayuda. Y buena suerte. Esperaré vuestro regreso...}{}{31}{}{}
+{233}{E:}{}{5}{}{0}{}
+{236}{Mis modales, y vuestra opinión sobre ellos, son de poca importancia en comparación con la seguridad de esta aldea, extranjero.  Si tenéis algún problema con eso, es mucho mejor que os marchéis...}{Mis modales, y vuestra opinión sobre ellos, son de poca importancia en comparación con la seguridad de esta aldea, extranjera.  Si tenéis algún problema con eso, es mucho mejor que os marchéis...}{}{32}{}{}
+{237}{Entendido.  ¿Estáis segura de que no puedo ayudar?}{}{5}{}{189}{}
+{238}{Vuestra carencia de buenos modales podría resultar dolorosa, señora...}{}{5}{}{246}{lc1 1}
+{239}{Parece que no hemos empezado con buen pie.  Adiós...}{}{5}{}{0}{}
+{241}{Oh, ¿de veras extranjero?  Estáis agotando rápidamente vuestra bienvenida, así como mi paciencia.  Hay una manera muy rápida de bajar a ras de suelo... ¿Quéréis probarlo, tal vez?}{Oh, ¿de veras extranjera?  Estáis agotando rápidamente vuestra bienvenida, así como mi paciencia.  Hay una manera muy rápida de bajar a ras de suelo... ¿Quéréis probarlo, tal vez?}{}{33}{}{}
+{242}{Perdonadme... ¿Puedo convenceros de la urgencia de mi petición...?}{}{5}{}{159}{re +5}
+{243}{No sobreviviríais a la presentación, Alondra...}{}{5}{}{246}{re -10, lc1 1}
+{244}{Parece que no hemos empezado con buen pie.  Adiós...}{}{5}{}{0}{}
+{246}{Volved a amenazarme, o a insultarme, extranjero, y os juro que no veréis el fin de este día...}{Volved a amenazarme, o a insultarme, extranjera, y os juro que no veréis el fin de este día...}{}{34}{}{}
+{247}{Perdonadme... ¿Puedo convenceros de la urgencia de mi petición...?}{}{5}{}{159}{re +5}
+{248}{Ahorremos tiempo para ambos... Eres una idiota de tomo y lomo...}{}{5}{}{}{co, fl 251}
+{249}{Será mejor que me vaya...}{}{5}{}{0}{}
+{251}{¡Estúpido!  ¡Lamentarás el día en que pusiste los pies en Qintarra!}{¡Estúpida!  ¡Lamentarás el día en que pusiste los pies en Qintarra!}{}{35}{}{}
+{256}{Estoy muy ocupada, y no puedo deciros cuánto tiempo estaréis esperando, pero podéis desplazaros por Qintarra con toda libertad... intentad hablar conmigo más tarde...}{Estoy muy ocupada, y no puedo deciros cuánto tiempo estaréis esperando, pero podéis desplazaros por Qintarra con toda libertad... intentad hablar conmigo más tarde...}{}{36}{}{}
+{257}{Lo haré...}{}{5}{}{0}{lf6 1}
+{258}{¡Esperad! Quizás yo pueda ayudaros...}{}{5}{ra 1}{183}{}
+{259}{¡Esperad! Quizás yo pueda ayudaros...}{}{5}{ra 2}{177}{}
+{260}{¡Esperad! Quizás yo pueda ayudaros...}{}{5}{ra 3}{172}{}
+{261}{¡Esperad! Quizás yo pueda ayudaros...}{}{5}{ra -1, ra -2, ra -3}{167}{}
+{263}{Estoy muy ocupada, y no puedo deciros cuánto tiempo estaréis esperando, pero podéis desplazaros por Qintarra con toda libertad... intentad hablar conmigo más tarde...}{Estoy muy ocupada, y no puedo deciros cuánto tiempo estaréis esperando, pero podéis desplazaros por Qintarra con toda libertad... intentad hablar conmigo más tarde...}{}{37}{}{}
+{264}{Lo haré...}{}{5}{}{0}{lf7 1}
+{265}{¡Esperad!  Me lo he pensado, haré el trabajo...}{}{5}{lf5 0}{189}{qu1019 2}
+{266}{¡Esperad!  Me lo he pensado, haré el trabajo...}{}{5}{lf5 1}{227}{qu1019 2}
+{270}{¿Sí?  ¿Quiénes eran?}{¿Sí?  ¿Quiénes eran?}{}{38}{}{}
+{271}{Topógrafos de una compañía maderera...}{}{5}{}{273}{}
+{273}{¿Y conseguisteis que se marcharan?}{¿Y conseguisteis que se marcharan?}{}{39}{}{}
+{274}{No... no quieren irse.  ¿Qué debería hacer?}{}{5}{}{}{fl 276}
+{276}{Ése es vuestro problema, amigo mío.  Conocéis las reglas... NO alzar una mano contra ellos. Pensad en ello.  Estoy segura de que algo se os ocurrirá...}{Ése es vuestro problema, amiga mía.  Conocéis las reglas... NO alzar una mano contra ellos. Pensad en ello.  Estoy segura de que algo se os ocurrirá...}{}{40}{}{}
+{280}{Muchísimas gracias... aprecio mucho tu ayuda en esta cuestión.   Ahora, ¿sobre qué tenías que hablar con mi madre?}{Muchísimas gracias... aprecio mucho tu ayuda en esta cuestión.   Ahora, ¿sobre qué tenías que hablar con mi madre?}{}{41}{}{qu1019 4, lf11 1}
+{281}{Es una larga historia, Alondra... [Se la cuentas.]}{}{5}{}{283}{}
+{283}{[Alondra permanece en pie, pensativa.  Y luego...]  Una historia tenebrosa, llena de dolor.  Y al parecer, la culpa recae en nosotros, los elfos...}{[Alondra permanece en pie, pensativa.  Y luego...]  Una historia tenebrosa, llena de dolor.  Y al parecer, la culpa recae en nosotros, los elfos...}{}{42}{}{}
+{284}{Hay elfos involucrados... ¿Conoces el nombre de M'in Gorad?}{}{5}{}{286}{}
+{286}{Yo no, y ninguno de los elfos que viven aquí han oído hablar de él.  Pero eso me molesta enormemente, enturbiando mi mente y mi corazón.  Existe otra posibilidad, una en que preferiría no creer...}{Yo no, y ninguno de los elfos que viven aquí han oído hablar de él.  Pero eso me molesta enormemente, enturbiando mi mente y mi corazón.  Existe otra posibilidad, una en que preferiría no creer...}{}{43}{}{}
+{287}{¿Cuál, Alondra?  ¿Sabes dónde podría encontrar a M'in Gorad?}{}{5}{}{289}{}
+{289}{No... Tienes que hablar con mi madre de estas cosas... Ella sabrá qué hacer...}{No... Tienes que hablar con mi madre de estas cosas... Ella sabrá qué hacer...}{}{44}{}{}
+{290}{De acuerdo... ¿Dónde puedo encontrarla?}{}{5}{}{292}{}
+{292}{Ella se encuentra tras la gran puerta que hay a mis espaldas. Pero te prevengo... mi madre es una hechicera de gran poder.  Su espíritu nada en la corriente, y a veces ella es más del otro mundo que de éste. Lo que ella ve no es siempre lo que nosotros vemos, así que sus respuestas podrían resultar extrañas para ti.  Pregunta lo que desees saber, y ESCUCHA.  Cuando acabes de hablar con ella, ven a buscarme...}{Ella se encuentra tras la gran puerta que hay a mis espaldas. Pero te prevengo... mi madre es una hechicera de gran poder.  Su espíritu nada en la corriente, y a veces ella es más del otro mundo que de éste. Lo que ella ve no es siempre lo que nosotros vemos, así que sus respuestas podrían resultar extrañas para ti.  Pregunta lo que deseéis saber, y ESCUCHA.  Cuando acabes de hablar con ella, ven a buscarme....}{}{45}{}{ru 2053}
+{293}{Así lo haré, Alondra.  Gracias por tu ayuda...}{}{5}{}{}{}
+{295}{¿Y sobre qué le preguntaste?}{¿Y sobre qué le preguntaste?}{}{46}{}{}
+{296}{Apenas nada, de momento...}{}{5}{gf1082 0, gf1083 0}{304}{}
+{297}{Le pregunté sobre el Clan Montaña Negra...}{}{5}{gf1082 1}{308}{}
+{298}{Le pregunté sobre M'in Gorad.}{}{5}{gf1083 1}{315}{}
+{300}{Por supuesto... ¿De qué querías hablar?}{Por supuesto... ¿De qué querías hablar?}{}{47}{}{}
+{301}{Hablemos de las visiones que ella tuvo del Clan Montaña Negra...}{}{5}{gf1082 1}{308}{}
+{302}{Hablemos de las visiones que tuvo con M'in Gorad...}{}{5}{gf1083 1}{315}{}
+{304}{Entiendo... bien, búscame cuando hayas hablado con ella.  Es posible que pueda ayudarte a comprender lo que diga...}{Entiendo... bien, búscame cuando hayas hablado con ella.  Es posible que pueda ayudarte a comprender lo que diga...}{}{48}{}{}
+{305}{Lo haré.  Aunque tengo unas cuantas preguntas primero...}{}{5}{}{101}{}
+{306}{E:}{}{5}{}{0}{}
+{308}{El Clan Montaña Negra... ¿Qué vio?}{El Clan Montaña Negra... ¿Qué vio?}{}{49}{}{}
+{309}{Vio cuervos, y relámpagos, y una violenta tormenta...}{}{5}{}{328}{}
+{310}{Al Clan Montaña Negra con un pequeño niño-máquina...}{}{5}{}{334}{}
+{311}{Una llama que consumía un campo de trigo y un estanque de agua...}{}{5}{}{340}{}
+{312}{Un lugar tenebroso, con un fuego oscuro... y una llanura de reflejos...}{}{5}{}{346}{}
+{313}{E:}{}{5}{}{0}{}
+{315}{M'in Gorad... ¿Qué vio?}{M'in Gorad... ¿Qué vio?}{}{50}{}{}
+{316}{Un hombre sin ojos, lleno de dolor, esculpiendo una llave... un lobo con una garra levantada..}{}{5}{}{352}{}
+{317}{Una cortina desgarrada... un dedo roto con un anillo, apuntando al este...}{}{5}{}{361}{}
+{318}{Una mano que ve, pero está ciega... un hombre veraz con una máscara...}{}{5}{}{367}{}
+{319}{Niños perdidos, escondidos... un hombre huye de ellos y caen hojas...}{}{5}{qb1046 1}{399}{}
+{320}{E:}{}{5}{}{0}{}
+{323}{Como dijimos, el hombre corriendo podría representar a Renford A. Terwilliger, un investigador que fue capturado, y que luego escapó de los Elfos Oscuros.  Sobre las hojas no estamos seguras, pero creo que sería juicioso que buscaras al Sr. Terwilliger en Tarant.}{Como dijimos, el hombre corriendo podría representar a Renford A. Terwilliger, un investigador que fue capturado, y que luego escapó de los Elfos Oscuros.  Sobre las hojas no estamos seguras, pero creo que sería juicioso que buscaras al Sr. Terwilliger en Tarant.}{}{51}{}{}
+{324}{Había otra visión de M'in Gorad...}{}{5}{}{315}{}
+{325}{También tuvo una visión del Clan Montaña Negra...}{}{5}{}{308}{}
+{326}{Me despediré de ti, por ahora...}{}{5}{}{510}{}
+{328}{¿Cuervos y una tormenta?  ¿Y por qué la tormenta decae, y luego arremete con furia otra vez?  En las visiones de mi madre, nada es lo que parece ... tendremos que pensar en ello. }{¿Cuervos y una tormenta?  ¿Y por qué la tormenta decae, y luego arremete con furia otra vez?  En las visiones de mi madre, nada es lo que parece ... tendremos que pensar en ello. }{}{52}{}{}
+{329}{Había otras visiones del Clan Montaña Negra...}{}{5}{}{308}{}
+{330}{También tuvo visiones de M'in Gorad...}{}{5}{}{315}{}
+{331}{Me despediré de ti, por ahora...}{}{5}{qb1046 1}{506}{}
+{332}{Me despediré de ti, por ahora...}{}{5}{qa1046 2}{510}{}
+{334}{Como le dijiste, debe haber sido el hombre que conoces como Gilbert Bates.  Ella le vio porque él desempeña un gran papel en su destino...}{Como le dijiste, debe haber sido el hombre que conoces como Gilbert Bates.  Ella le vio porque él desempeña un gran papel en su destino...}{}{53}{}{}
+{335}{Había otra visión del Clan Montaña Negra...}{}{5}{}{308}{}
+{336}{También tuvo visiones de M'in Gorad...}{}{5}{}{315}{}
+{337}{Me despediré de ti, por ahora...}{}{5}{qb1046 1}{506}{}
+{338}{Me despediré de ti, por ahora...}{}{5}{qa1046 2}{510}{}
+{340}{No estoy segura de lo que eso representa, pero sé que ese fuego, en sus visiones, a menudo representa magia.  Y el agua, ¿lo apaga, dices?  ¿O las llamas también la consumen a ella...?}{No estoy segura de lo que eso representa, pero sé que ese fuego, en sus visiones, a menudo representa magia.  Y el agua, ¿lo apaga, dices?  ¿O las llamas también la consumen a ella...?}{}{54}{}{}
+{341}{Había otra visión del Clan Montaña Negra...}{}{5}{}{308}{}
+{342}{También tuvo visiones de M'in Gorad...}{}{5}{}{315}{}
+{343}{Me despediré de ti, por ahora...}{}{5}{qb1046 1}{506}{}
+{344}{Me despediré de ti, por ahora...}{}{5}{qa1046 2}{510}{}
+{346}{Hay dos visiones separadas.  Las llamas, otra vez, representan la magia... pero están distorsionadas en cierto modo, ardiendo tenebrosamente.  ¿Y decías que el Clan Montaña Negra estaba cerca de esta llama?  La llanura de reflejos, un cielo blanco, una figura solitaria.  Los mundos a ambos lados del espejo son iguales... ¿Quién podría decir cuál de ellos es real?  Que raro. [Te mira con extrañeza...]}{Hay dos visiones separadas.  Las llamas, otra vez, representan la magia... pero están distorsionadas en cierto modo, ardiendo tenebrosamente.  ¿Y decías que el Clan Montaña Negra estaba cerca de esta llama?  La llanura de reflejos, un cielo blanco, una figura solitaria.  Los mundos a ambos lados del espejo son iguales... ¿Quién podría decir cuál de ellos es real?  Que raro. [Te mira con extrañeza...]}{}{55}{}{}
+{347}{Había otra visión del Clan Montaña Negra...}{}{5}{}{308}{}
+{348}{Ella también tuvo visiones de M'in Gorad...}{}{5}{}{315}{}
+{349}{Me despediré de ti, por ahora...}{}{5}{qb1046 1}{506}{}
+{350}{Me despediré de ti, por ahora...}{}{5}{qa1046 2}{510}{}
+{352}{Lo que el hombre gritando y su llave representan, no tengo ni idea... Pero sé que el símbolo oficial de la ciudad de Caladon es un lobo con una garra levantada en el aire...}{Lo que el hombre gritando y su llave representan, no tengo ni idea... Pero sé que el símbolo oficial de la ciudad de Caladon es un lobo con una garra levantada en el aire... }{}{56}{}{}
+{353}{Quizás tenemos que empezar nuestra búsqueda allí, Alondra...}{}{5}{}{355}{}
+{355}{No estoy segura.  Recuerda que las visiones de mi madre no están sujetas ni a nuestros ojos ni a nuestro tiempo... Los acontecimientos que ella describe podrían pertenecer tanto al futuro como al pasado... veamos todo lo que dijo antes de que vayamos más allá...}{No estoy segura.  Recuerda, las visiones de mi madre sujetas ni a nuestros ojos ni a nuestro tiempo... Los acontecimientos que ella describe podrían pertenecer tanto al futuro como al pasado... veamos todo lo que dijo antes de que vayamos más allá...}{}{57}{}{}
+{356}{Había otras visiones de M'in Gorad...}{}{5}{}{315}{}
+{357}{También tuvo visiones del Clan Montaña Negra...}{}{5}{}{308}{}
+{358}{Me despediré de ti, por ahora...}{}{5}{qb1046 1}{506}{}
+{359}{Me despediré de ti, por ahora...}{}{5}{qa1046 2}{510}{}
+{361}{Hay algo sobre toda esa visión que me viene a la memoria... Especialmente el anillo.  Pensaré sobre ello más adelante...}{Hay algo sobre toda esa visión que me viene a la memoria... Especialmente el anillo.  Pensaré sobre ello más adelante...}{}{58}{}{}
+{362}{Había otras visiones de M'in Gorad...}{}{5}{}{315}{}
+{363}{También había otras visiones del Clan Montaña Negra...}{}{5}{}{308}{}
+{364}{Me despediré de ti, por ahora...}{}{5}{qb1046 1}{506}{}
+{365}{Me despediré de ti, por ahora...}{}{5}{qa1046 2}{510}{}
+{367}{No tengo ni idea...}{No tengo ni idea...}{}{59}{}{}
+{368}{¡Espera!  Eso se parece al símbolo de un amuleto que he visto...}{}{5}{gf1045 1}{374}{}
+{369}{Había otras visiones de M'in Gorad...}{}{5}{}{315}{}
+{370}{También tuvo visiones del Clan Montaña Negra...}{}{5}{}{308}{}
+{371}{Me despediré de ti, por ahora...}{}{5}{qb1046 1}{506}{}
+{372}{Me despediré de ti, por ahora...}{}{5}{qa1046 2}{510}{}
+{374}{Interesante.  Es el antiguo símbolo de la Mano de los Moloqueos.  ¿Los conoces?}{Interesante.  Es el antiguo símbolo de la Mano de los Moloqueos.  ¿Los conoces?}{}{60}{}{}
+{375}{Sigamos con el asunto que tenemos entre manos... ¿Qué significa la visión?}{}{5}{}{393}{}
+{376}{Sí... Sé que era una antigua orden de asesinos...}{}{5}{gf1085 1}{379}{}
+{377}{No... ¿Podrías hablarme de ellos?}{}{5}{gf1085 0}{379}{}
+{379}{Los de la Mano de los Moloqueos eran asesinos que solían ser conocidos como la Derian-Ka... La antigua Orden de los Muertos...}{Los de la Mano de los Moloqueos eran asesinos que solían ser conocidos como la Derian-Ka... La antigua Orden de los Muertos...}{}{61}{}{gf1085 1}
+{380}{¿La Orden de los Muertos?  ¿Quiénes eran?}{}{5}{gf1087 0}{384}{}
+{381}{Magnus Puño de Esquisto mencionó algo sobre ellos...}{}{5}{gf1087 1}{384}{}
+{382}{Interesante... Pero yo preferiría simplemente saber lo que significa la visión...}{}{5}{}{393}{}
+{384}{La Derian-Ka era un sombrío grupo que se formó durante la Edad de las Leyendas.  Sus miembros y objetivos eran siempre muy secretos.  Sé realmente poco sobre ellos, aparte de los conocimientos más superfluos, pero siempre han existido rumores sobre quienes eran, y lo que hacían...}{La Derian-Ka era un sombrío grupo que se formó durante la Edad de las Leyendas.  Sus miembros y objetivos eran siempre muy secretos.  Sé realmente poco sobre ellos, aparte de los conocimientos más superfluos, pero siempre han existido rumores sobre quienes eran, y lo que hacían...}{}{62}{}{}
+{385}{¿Y su conexión con la Mano de los Moloqueos?}{}{5}{}{387}{}
+{387}{Como decía, la Mano de los Moloqueos eran sus asesinos. De lo que yo recuerdo de lo escrito sobre ellos, la Mano fue expulsada de la Orden de los Muertos a causa de diferencias de doctrina... hubo una corta lucha, y después la Mano desapareció.  Siempre hay rumores de su resurgimiento, pero, por lo que yo sé, eso es todo lo que son... rumores...}{Como decía, la Mano de los Moloqueos eran sus asesinos. De lo que yo recuerdo de lo escrito sobre ellos, la Mano fue expulsada de la Orden de los Muertos a causa de diferencias de doctrina... hubo una corta lucha, y después la Mano desapareció.  Siempre hay rumores de su resurgimiento, pero, por lo que yo sé, eso es todo lo que son... rumores...}{}{63}{}{}
+{388}{Estos amuletos y los atentados contra mi vida podrían decir lo contrario...}{}{5}{}{390}{}
+{390}{Estoy de acuerdo... Pero no sé el motivo por el que te involucrarían en este asunto.  Muy interesante...}{Estoy de acuerdo... Pero no sé el motivo por el que te involucrarían en este asunto.  Muy interesante...}{}{64}{}{}
+{391}{¿Qué crees que puede significar la visión?}{}{5}{}{393}{}
+{393}{Realmente no lo sé, aunque parece que quizás estén siendo engañados... La ceguera en las visiones de mi madre a veces está asociada al engaño. ¿Y en cuanto al hombre con la máscara cubierto de verdad?  No tengo ni idea...}{Realmente no lo sé, aunque parece que quizás estén siendo engañados... La ceguera en las visiones de mi madre a veces está asociada al engaño. ¿Y en cuanto al hombre con la máscara cubierto de verdad?  No tengo ni idea...}{}{65}{}{}
+{394}{Había otras visiones de M'in Gorad...}{}{5}{}{315}{}
+{395}{También tuvo visiones del Clan Montaña Negra...}{}{5}{}{308}{}
+{396}{Me despediré de ti, por ahora...}{}{5}{qb1046 1}{506}{}
+{397}{Me despediré de ti, por ahora...}{}{5}{qa1046 2}{510}{}
+{399}{Ésta es la más interesante de todas.  Y parece que mis temores pueden ser ciertos...}{Ésta es la más interesante de todas.  Y parece que mis temores pueden ser ciertos...}{}{66}{}{}
+{400}{¿Por qué, Alondra?  ¿Qué crees que significa?}{}{5}{}{402}{}
+{402}{¿Recuerdas cuando te conté que el nombre de M'in Gorad me preocupaba en cierto modo?  Bueno, creo que puede ser porque M'in Gorad es un nombre OSCURO...}{¿Recuerdas cuando te conté que el nombre de M'in Gorad me preocupaba en cierto modo?  Bueno, creo que puede ser porque M'in Gorad es un nombre OSCURO...}{}{67}{}{}
+{403}{¿Qué significa eso, un nombre oscuro?}{}{5}{}{405}{}
+{405}{Un nombre Élfico Oscuro.  ¿Conoces a los Elfos Oscuros?}{Un nombre Élfico Oscuro.  ¿Conoces a los Elfos Oscuros?}{}{68}{}{ru 2054}
+{406}{He oído muy pocas cosas sobre ellos... ¿Podrías entrar en detalles?}{}{5}{}{409}{}
+{407}{En realidad me importa poco saberlo.  Sólo que me gustaría encontrar a M'in Gorad...}{}{5}{}{433}{}
+{409}{Es una larga historia, pero hace tiempo, durante la Edad de las Leyendas, muchos años antes de que mi madre naciera, hubo un grupo de elfos que se separaron de su raza... había diferencias filosóficas, y ya no fueron bienvenidos en nuestros bosques... esos elfos se convirtieron en lo que conocemos como Elfos Oscuros...}{Es una larga historia, pero hace tiempo, durante la Edad de las Leyendas, muchos años antes de que mi madre naciera, hubo un grupo de elfos que se separaron de su raza... habían diferencias filosóficas, y ya no fueron bienvenidos en nuestros bosques... esos elfos se convirtieron en lo que conocemos como Elfos Oscuros...}{}{69}{}{}
+{410}{¿Cuáles eran las diferencias?}{}{5}{}{418}{}
+{411}{¿Qué es la 'Edad de las Leyendas'?}{}{5}{}{413}{}
+{413}{La Edad de las Leyendas se refiere a un tiempo de la historia de Arcanum en que las cosas eran muy diferentes a las actuales.  Había un concilio élfico que gobernaba sobre todas las razas, y la magia era una GRAN parte de la vida de todo el mundo.  Fueron tiempos de héroes y grandes virtudes, y también de gran maldad.  Un tiempo anterior al advenimiento de la tecnología, antes de la Guerra de Clanes de los enanos, antes de que los magos partieran hacia Tulla...}{La Edad de las Leyendas se refiere a un tiempo de la historia de Arcanum en que las cosas eran muy diferentes a las actuales.  Había un concilio élfico que gobernaba sobre todas las razas, y la magia era una GRAN parte de la vida de todo el mundo.  Fueron tiempos de héroes y grandes virtudes, y también de gran maldad.  Un tiempo anterior al advenimiento de la tecnología, antes de la Guerra de Clanes de los enanos, antes de que los magos partieran hacia Tulla...}{}{70}{}{}
+{414}{Entiendo... ¿Y las diferencias entre vosotros y los Elfos Oscuros?}{}{5}{gf1098 0}{418}{}
+{415}{¿Y qué más hay de la historia de Arronax...?}{}{5}{gf1098 1}{688}{}
+{416}{¿El Vacío?  ¿Qué es el Vacío?}{}{5}{gf1098 1}{681}{}
+{418}{Ellos creen que este mundo, y TODAS sus razas, están sujetas al dominio de los elfos.  Creen que los elfos son superiores debido a nuestra íntima conexión con la naturaleza, nuestro poder en los aspectos de la magia, la longevidad de nuestra forma física.  Ellos ven a las demás razas como niños torpes que necesitan de nuestra guía, sin tener en cuenta su severidad...}{Ellos creen que este mundo, y TODAS sus razas, están sujetas al dominio de los elfos.  Creen que los elfos son superiores debido a nuestra íntima conexión con la naturaleza, nuestro poder en los aspectos de la magia, la longevidad de nuestra forma física.  Ellos ven a las demás razas como niños torpes que necesitan de nuestra guía, sin tener en cuenta su severidad...}{}{71}{}{}
+{419}{¿Y los elfos de Qintarra?  ¿Qué creen ellos?}{}{5}{}{422}{}
+{420}{¿Y tú?  ¿Qué es lo que crees TÚ?}{}{5}{}{429}{}
+{422}{Los elfos de Qintarra... de hecho TODOS los demás elfos... creen que todo y cada uno tienen un lugar legítimo en la vivencia que conforma esta realidad.  Los Elfos consideran que muy pocas cosas, si es que hay alguna, llegan a suceder sin formar parte de la progresión natural de esa situación.  Ellos no se sienten superiores debido a sus... ventajas... sino que eso es simplemente el papel que les ha tocado desempeñar...}{Los elfos de Qintarra... de hecho TODOS los demás elfos... creen que todo y cada uno tiene un lugar legítimo en la vivencia que conforma esta realidad.  Los Elfos consideran que muy pocas cosas, si es que hay alguna, llegan a suceder sin formar parte de la progresión natural de esa situación.  Ellos no se sienten superiores debido a sus... ventajas... sino que eso es simplemente el papel que les ha tocado desempeñar...}{}{72}{}{}
+{423}{¿Y ven a los Elfos Oscuros como una violación de ese orden...?}{}{5}{}{425}{}
+{425}{Desgraciadamente no.  Los Elfos Oscuros ven con la misma claridad que los demás sólo que... ellos tienen sus reglas y las siguen...}{Desafortunadamente no.  Los Elfos Oscuros ven con la misma claridad que los demás sólo que... ellos tienen sus reglas y las siguen...}{}{73}{}{}
+{426}{Comprendo.  Volvamos a la visión de tu madre.}{}{5}{}{433}{}
+{427}{Dices 'desgraciadamente'.  ¿Qué crees tú, Alondra?}{}{5}{}{429}{}
+{429}{[Sus rasgos se endurecen]  Yo creo... bueno, digamos que yo no siempre estoy de acuerdo con los de Qintarra en lo que respecta a la 'legítima' posición de los Elfos Oscuros.  Mi papel aquí es el de protectora.  Y así lo haré, cueste lo que cueste.}{[Sus rasgos se endurecen]  Yo creo... bueno, digamos que yo no siempre estoy de acuerdo con los de Qintarra en lo que respecta a la 'legítima' posición de los Elfos Oscuros.  Mi papel aquí es el de protectora.  Y así lo haré, cueste lo que cueste.}{}{74}{}{}
+{430}{Entiendo.  Volvamos a la visión de tu madre.}{}{5}{}{433}{}
+{431}{¿Y qué creen los elfos de AQUÍ?}{}{5}{}{422}{}
+{433}{La visión de mi madre de los niños perdidos se refería, creo, a los Elfos Oscuros.  Se escondían de ella, porque ellos están ocultos para TODOS nosotros... mediante la magia y el aislamiento, no hemos sabido donde viven desde hace casi 500 años...}{La visión de mi madre de los niños perdidos se refería, creo, a los Elfos Oscuros.  Se escondían de ella, porque ellos están ocultos para TODOS nosotros... mediante la magia y el aislamiento, no hemos sabido donde viven desde hace casi 500 años...}{}{75}{}{}
+{434}{¿Pero quién era el hombre que huía de ellos?}{}{5}{}{436}{}
+{436}{Hubo un hombre... hace muchos años... que vino al Bosque Trémulo para estudiar a los elfos, y recuerdo que estaba especialmente interesado en los Elfos Oscuros. Hubo rumores de que ellos lo habían capturado, y de una fuga...}{Hubo un hombre... hace muchos años... que vino al Bosque Trémulo para estudiar a los elfos, y recuerdo que estaba especialmente interesado en los Elfos Oscuros. Hubo rumores de que ellos lo habían capturado, y de una fuga...}{}{76}{}{}
+{437}{¿Quién era?}{}{5}{}{439}{}
+{439}{Como ya te dije, era un investigador... un hombrecito extraño, un poco cursi en cuanto a ropa, pero bondadoso, amable y muy inteligente... Yo era joven entonces, apenas tenía 160 años escasos... él fue el primer humano que había visto jamás... [Sonríe levemente.]}{Como ya te dije, era un investigador... un hombrecito extraño, un poco cursi en cuanto a ropa, pero bondadoso, amable y muy inteligente... Yo era joven entonces, apenas tenía 160 años escasos... él fue el primer humano que había visto jamás... [Sonríe levemente.]}{}{77}{}{}
+{440}{¿Recuerdas su nombre?}{}{5}{}{445}{lf8 1}
+{445}{Su nombre... fue hace mucho tiempo... pero lo recuerdo, porque lo decía tan a menudo... Creo que a los humanos les gusta escuchar el sonido de sus propios nombres.  [Se ríe un poco.]   Terwilliger... Dr. Renford A. Terwilliger... Puedo oírselo decir incluso ahora... [Vuelve a reírse...]}{Su nombre... fue hace mucho tiempo... pero lo recuerdo, porque lo decía tan a menudo... Creo que a los humanos les gusta escuchar el sonido de sus propios nombres.  [Se ríe un poco.]   Terwilliger... Dr. Renford A. Terwilliger... Puedo oírselo decir incluso ahora... [Vuelve a reírse...]}{}{78}{}{gf1086 1, ss 10, ru 2055}
+{446}{¿Qué eran las 'hojas' que iba dejando caer?}{}{5}{lf9 0}{451}{lf9 1}
+{447}{¿Qué es el 'lugar de humo y agua'?}{}{5}{lf10 0}{468}{lf10 1}
+{448}{Bueno, ¿y ahora qué?}{}{5}{lf8 1 , lf9 1, lf10 1, qb1046 1}{474}{}
+{451}{No lo sé.  En la visión, casi parecía que esa 'bandada' que le consumía estaba más interesada en las 'hojas'... y mi madre incluso dijo que hay que buscar qué dejó atrás... esas 'hojas' podrían muy bien ser lo que estamos buscando...}{No lo sé.  En la visión, casi parecía que esa 'bandada' que le consumía estaba más interesada en las 'hojas'... y mi madre incluso dijo que hay que buscar qué dejó atrás... esas 'hojas' podrían muy bien ser lo que estamos buscando...}{}{79}{}{}
+{452}{He establecido una relación interesante entre las visiones...}{}{16}{}{457}{}
+{454}{¿Qué es el 'lugar de humo y agua'?}{}{5}{lf10 0}{468}{lf10 1}
+{455}{Bien, ¿y ahora qué?}{}{5}{lf8 1 , lf9 1, lf10 1, qb1046 1}{474}{}
+{457}{¿Qué es lo que viste?}{¿Qué es lo que viste?}{}{80}{}{}
+{458}{En muchas de las visiones había bandadas de pájaros...}{}{5}{}{460}{}
+{460}{¿Sí?}{¿Sí?}{}{81}{}{}
+{461}{Creo que las bandadas siempre representan a los Elfos Oscuros...}{}{5}{}{463}{}
+{463}{Interesante... Eso dibuja un cuadro muy interesante, y podría cambiar el modo en que pensamos sobre algunos de ellos... Los cuervos dando vueltas alrededor de la tormenta, el hombre a quién los pájaros le arrancaron los ojos, y ahora este hombre dejando caer hojas... Muy interesante...}{Interesante... Eso dibuja un cuadro muy interesante, y podría cambiar el modo en que pensamos sobre algunos de ellos... Los cuervos dando vueltas alrededor de la tormenta, el hombre a quién los pájaros le arrancaron los ojos, y ahora este hombre dejando caer hojas... Muy interesante...}{}{82}{}{}
+{465}{¿Qué es el 'lugar de humo y agua'?}{}{5}{lf10 0}{468}{lf10 1}
+{466}{Bien, ¿y ahora qué?}{}{5}{lf8 1 , lf9 1, lf10 1, qb1046 1}{474}{}
+{468}{Casi podría significar cualquier cosa, pero si tuviera que hacer conjeturas, diría que ella estaba hablando de la ciudad humana de Tarant.  Tarant se encuentra en el Golfo de Morbihan, y esas... ¿cómo las llamáis? ¿fábricas...? siempre están escupiendo humo a los cielos.  Eso, y... [Te guiña un ojo, y sonríe astutamente] que sé que Terwilliger era de allí...}{Casi podría significar cualquier cosa, pero si tuviera que hacer conjeturas, diría que ella estaba hablando de la ciudad humana de Tarant.  Tarant se encuentra en el Golfo de Morbihan, y esas... ¿cómo las llamáis? ¿fábricas...? siempre están escupiendo humo a los cielos.  Eso, y... [Te guiña un ojo, y sonríe astutamente] que sé que Terwilliger era de allí...}{}{83}{}{}
+{470}{¿Y qué eran las 'hojas' que iba soltando?}{}{5}{lf9 0}{451}{lf9 1}
+{471}{Bien, ¿y ahora qué?}{}{5}{lf8 1 , lf9 1, lf10 1, qb1046 1}{474}{}
+{474}{Ya tienes un lugar por el que comenzar a buscar, amigo mío.  Si quieres encontrar a ese M'in Gorad, vas a tener que encontrar el poblado de los Elfos Oscuros.  La única persona que puede saber donde se encuentra es Renford A. Terwilliger.  Puede estar en Tarant o no, pero es un buen sitio para empezar a buscar...}{Ya tienes un lugar por el que comenzar a buscar, amiga mía.  Si quieres encontrar a ese M'in Gorad, vas a tener que encontrar el poblado de los Elfos Oscuros.  La única persona que puede saber donde se encuentra es Renford A. Terwilliger.  Puede estar en Tarant o no, pero es un buen sitio para empezar a buscar...}{}{84}{}{qu1020 1, qu1021 1}
+{475}{Entonces encontraré a los Elfos Oscuros.  Iré a Tarant...}{}{5}{}{476}{qu1020 2, qu1021 2}
+{476}{Me impresionas, amigo mío. [Te coge la mano.]  Pocos son los que, como tú, tomarían esta pesada carga sobre sus hombros.  Te has ganado mi admiración...}{Me impresionas, amiga mía. Pocos son los que, como tú, tomarían esta pesada carga sobre sus hombros.  Te has ganado mi admiración...}{}{85}{}{}
+{477}{Los actos heroicos no son lo mío... Solamente quiero que la gente deje de intentar matarme...}{}{5}{}{487}{}
+{478}{Tu admiración hace que todo sea aún más valioso...}{0}{5}{}{490}{}
+{479}{Tu admiración hace que todo sea aún más valioso...}{1}{5}{}{-31}{}
+{486}{No importa.  ¿Te importaría soltarme la mano para pueda marcharme?}{}{5}{}{501}{}
+{487}{[Su mano se suelta de la tuya.] Tal vez me equivoqué, tú... no importa.  Tus actos, aunque motivados, son nobles.  Buena suerte.  Vuelve cuando hayas encontrado a los Elfos Oscuros, y cuéntame lo que hayas descubierto...}{[Su mano se suelta de la tuya.] Tal vez me equivoqué, tú... no importa.  Tus actos, aunque motivados, son nobles.  Buena suerte.  Vuelve cuando hayas encontrado a los Elfos Oscuros, y cuéntame lo que hayas descubierto...}{}{86}{}{qu1046 1}
+{488}{Volveré cuando sepa más...adiós...}{}{5}{}{0}{qu1046 2}
+{490}{[Te mira fijamente a los ojos.]  Existen fuertes lazos entre mujeres como nosotras.  Buena suerte.  Regresa cuando hayas encontrado a los Elfos Oscuros, y cuéntame lo que hayas descubierto...}{[Te mira fijamente a los ojos.]  Existen fuertes lazos entre mujeres como nosotras.  Buena suerte.  Regresa cuando hayas encontrado a los Elfos Oscuros, y cuéntame lo que hayas descubierto...}{}{87}{}{qu1046 1}
+{491}{Volveré cuando sepa más cosas... Adiós...}{}{5}{}{0}{qu1046 2}
+{493}{[Sonríe.]  Gracias por el cumplido.  Parece que vamos a ser buenos amigos, @PCNAME@.    Vuelve cuando hayas encontrado a los Elfos Oscuros, y cuéntame lo que hayas descubierto.  Tendremos mucho de que hablar cuando regreses...}{[Sonríe.]  Gracias por el cumplido.  Parece que vamos a ser buenas amigas, @PCNAME@.  Vuelve cuando hayas encontrado a los Elfos Oscuros, y cuéntame lo que hayas descubierto.  Tendremos mucho de que hablar cuando regreses...}{}{88}{}{qu1046 1}
+{494}{Volveré cuando sepa más cosas... Adiós...}{}{5}{}{0}{qu1046 2}
+{498}{[Alondra se sonroja, luego se aproxima, hablando suavemente.]  Cuando hayas encontrado a los Elfos Oscuros, vuelve, y cuéntame lo que hayas descubierto.  [Y casi en un susurro.] Tendremos mucho de que hablar...}{[Alondra se sonroja, luego se aproxima, hablando suavemente.]  Cuando hayas encontrado a los Elfos Oscuros, vuelve, y cuéntame lo que hayas descubierto.  [Y casi en un susurro.] Tendremos mucho de que hablar...}{}{89}{}{qu1046 1, lf12 1, gf2364 1}
+{499}{Volveré cuando sepa más cosas, Alondra... Adiós, por ahora...}{}{5}{}{0}{qu1046 2}
+{501}{[Suelta tu mano con cierto embarazo.] S-s-í, por supuesto.  Perdóname.  No te retendré por más tiempo.  Vuelve cuando hayas encontrado a los Elfos Oscuros, y cuéntame lo que hayas descubierto...}{[Suelta tu mano con cierto embarazo.] S-s-í, por supuesto.  Perdóname.  No te retendré por más tiempo.  Vuelve cuando hayas encontrado a los Elfos Oscuros, y cuéntame lo que hayas descubierto...}{}{90}{}{qu1046 1}
+{502}{Volveré cuando tenga más información sobre todo esto...}{}{5}{}{}{qu1046 2}
+{506}{De acuerdo... ¡Pero vuelve pronto! Tenemos que hablar más a fondo sobre estas visiones.  No creo que hayamos encontrado aún lo que estamos buscando...}{De acuerdo... ¡Pero vuelve pronto! Tenemos que hablar más a fondo sobre estas visiones. No creo que hayamos encontrado aún lo que estamos buscando...}{}{91}{}{}
+{507}{Por supuesto... Pero tengo que hacer unas cuantas preguntas más generales...}{}{5}{}{101}{}
+{508}{Lo haré, Alondra...}{}{5}{}{0}{}
+{510}{De acuerdo.  Pero regresa en cualquier momento si quisieras hablar sobre ellos.  ¿Había algo más?}{De acuerdo.  Pero regresa en cualquier momento si quisieras hablar sobre ellos.  ¿Había algo más?}{}{92}{}{}
+{511}{Tengo que hacer unas cuantas preguntas más generales...}{}{5}{}{101}{}
+{512}{E:}{}{5}{}{0}{}
+{516}{Estoy muy contenta de que hayas regresado.  ¿Encontraste el poblado de los Elfos Oscuros? ¿Qué ha ocurrido desde que te fuiste?}{Estoy muy contenta de que hayas regresado.  ¿Encontraste el poblado de los Elfos Oscuros? ¿Qué ha ocurrido desde que te fuiste?}{}{93}{}{qu1046 4}
+{517}{Viajé a Tarant, y... [Le cuentas cómo encontraste T'sen-Ang.]}{}{5}{}{552}{}
+{522}{Estoy tan contenta de que hayas vuelto sano y salvo, @PCNAME@, estoy tan aliviada... [Te aprieta ambas manos, sus ojos te examinan.]  ¿Estás herido?  ¿Quizás necesites curación...?}{Estoy tan contenta de que hayas vuelto sana y salva, @PCNAME@, estoy tan aliviada... [Te aprieta ambas manos, sus ojos te examinan.]  ¿Estás herida?  ¿Quizás necesites curación...?}{}{94}{}{qu1046 4}
+{523}{No, Alondra.  Estoy bien.  Pero me alegro de verte...}{}{5}{}{527}{re +5}
+{524}{Tu oferta es muy generosa, Alondra.  Eso me encantaría...}{}{5}{}{530}{re +5}
+{525}{Tenemos cosas urgentes que atender... Traigo noticias...}{}{5}{}{539}{lf12 0, re -5, gf2364 0}
+{527}{Muy bien, quizás en otro momento. [Sonríe lentamente, sus ojos se detienen más tiempo de lo que deberían.]  ¿Qué noticias traes de M'in Gorad?  ¿Le encontraste?}{Muy bien, quizás en otro momento. [Sonríe lentamente, sus ojos se detienen más tiempo de lo que deberían.]  ¿Qué noticias traes de M'in Gorad?  ¿Le encontraste?}{}{95}{}{}
+{528}{Traigo noticias de los Elfos Oscuros...}{}{5}{}{542}{}
+{530}{Entonces te curaré... [Se acerca más, deslizando sus manos sobre tus hombros y apoyando su frente contra tu pecho.  Su respiración es pausada y profunda... Sus manos te aprietan un poco más mientras te estrecha contra sí.  Una cálida sensación va aumentando de intensidad en tu interior... Y hay un leve zumbido en tus oídos.  Ella murmura...]  ¿Estás dispuesto?}{Entonces te curaré... [Se acerca más, deslizando sus manos sobre tus hombros y apoyando su frente contra tu pecho.  Su respiración es pausada y profunda... Sus manos te aprietan un poco más mientras te estrecha contra sí.  Una cálida sensación va aumentando de intensidad en tu interior... Y hay un leve zumbido en tus oídos.  Ella murmura...]  ¿Estás dispuesta?}{}{96}{}{}
+{531}{Sí...}{}{5}{}{-49}{}
+{536}{Vaya... [Ella retrocede, sonriente, sus manos se detienen en tus hombros antes de dejarlas caer.]  ¿Dices que tienes noticias?}{Vaya... [Ella retrocede, sonriente, sus manos se detienen en tus hombros antes de dejarlas caer.]  ¿Dices que tienes noticias?}{}{98}{}{}
+{537}{Traigo noticias de los Elfos Oscuros...}{}{5}{}{542}{}
+{539}{[Se pone rígida.] S-s-sí, por supuesto. [Sus manos se retiran con rapidez mientras da un paso atrás.]  ¿Qué averiguaste?}{[Se pone rígida.] S-s-sí, por supuesto. [Sus manos se retiran con rapidez mientras da un paso atrás.]  ¿Qué averiguaste?}{}{99}{}{}
+{540}{Traigo nuevas de los Elfos Oscuros...}{}{5}{}{542}{}
+{542}{¿Encontraste el poblado de los Elfos Oscuros?  Cuéntame qué sucedió...}{¿Encontraste el pueblo de los Elfos Oscuros?  Cuéntame qué sucedió...}{}{100}{}{}
+{543}{Viajé a Tarant, y... [Le cuentas cómo encontraste T'sen-Ang.]}{}{5}{}{545}{}
+{545}{Ha sido toda una aventura... Pero parece que has encontrado lo que estabas buscando.  ¿Y al tal M'in Gorad?  ¿Le encontraste?  ¿Te contó lo que le sucedió al Clan Montaña Negra?}{Ha sido toda una aventura... pero parece que has encontrado lo que estabas buscando.  ¿Y al tal M'in Gorad?  ¿Le encontraste?  ¿Te contó lo que le sucedió al Clan Montaña Negra?}{}{101}{}{lc4 1}
+{546}{Sí, ELLA estaba en el poblado.  Hablé con ella...}{}{5}{lf12 1, gf2001 1}{568}{}
+{547}{Sí, ELLA estaba en el poblado.  Hablé con ella...}{}{5}{lf12  0, gf2001 1}{552}{}
+{548}{Sí, ELLA estaba en el poblado...}{}{5}{gf2001 0, lf12 0}{552}{}
+{549}{Sí, ELLA estaba en el poblado...}{}{5}{gf2001 0, lf12 1}{568}{}
+{550}{Hablemos de ello más tarde...}{}{5}{}{700}{}
+{552}{Entonces... M'in Gorad es una mujer.  [Los rasgos de Alondra se endurecen, y frunce el ceño.]  Me encantaría conocerla...}{Entonces... M'in Gorad es una mujer.  [Los rasgos de Alondra se endurecen, y frunce el ceño.]  Me encantaría conocerla...}{}{102}{}{}
+{553}{Puede que sea difícil programar un encuentro. Yo la maté...}{}{5}{gf1097 1}{562}{}
+{554}{Espero que tengas la oportunidad.}{}{5}{gf1097 0}{556}{}
+{556}{Y yo, y yo. ¿Y qué averiguaste de la tal M'in Gorad...?}{Y yo, y yo. ¿Y qué averiguaste de la tal M'in Gorad...?}{}{103}{}{lc4 2}
+{557}{Me habló del Clan Montaña Negra... [Le cuentas a Alondra lo que sabes.]}{}{5}{gf2000 1, gf2001 1}{653}{}
+{558}{Conseguí esta nota...}{}{5}{ gf1099 1}{645}{}
+{559}{Preferiría hablar de ello más tarde...}{}{5}{}{700}{}
+{562}{¿La mataste?  Eso es ciertamente lamentable, las costumbres de los elfos son como son... [Se inclina hacia ti, y susurra...] Bien hecho.  Bueno, ¿qué te contó?}{¿La mataste?  Eso es ciertamente lamentable, las costumbres de los elfos son como son... [Se inclina hacia ti, y susurra...] Bien hecho.  Bueno, ¿qué te contó?}{}{104}{}{lc4 2}
+{563}{Todo lo que dijo fue "Ahora no podéis detenerlo.  Arronax..."}{}{5}{gf2000 0}{658}{}
+{564}{Me habló del Clan Montaña Negra... [Le Cuentas a Alondra lo que sabes.]}{}{5}{gf2000 1}{653}{}
+{565}{Conseguí esta nota...}{}{5}{ gf1099 1}{645}{}
+{566}{Preferiría hablar de ello más tarde...}{}{5}{}{700}{}
+{568}{¿ELLA?  [La mirada de Alondra se endurece al mismo tiempo que se incorpora.]  ¿Y qué es lo que ELLA tenía que decir?  Estuviste allí bastante tiempo... Es evidente que teníais muchas cosas de qué hablar...}{¿ELLA?  [La mirada de Alondra se endurece al mismo tiempo que se incorpora.]  ¿Y qué es lo que ELLA tenía que decir?  Estuviste allí bastante tiempo... es evidente que teníais muchas cosas de qué hablar...}{}{105}{}{}
+{569}{Yo no pensaría eso.  Dijo muy pocas cosas antes de que la matara...}{}{5}{gf1097 1}{579}{re +10}
+{570}{Sí... hablamos sobre la dedicatoria del libro del Sr. Terwilliger...}{}{5}{ru 2001, lf15 0}{585}{lf15 1}
+{571}{Sólo el tiempo que fue necesario... Tenía razones para volver rápidamente...}{}{5}{}{575}{re +10}
+{572}{¡Me vas a oír, mujer!  ¡El destino del mundo pende de un hilo!}{}{5}{}{593}{lf12 0, re -10, gf2364 0}
+{575}{Y ése, @PCNAME@, tal vez sea el mejor cumplido que haya recibido en mi vida.  Gracias... [Vuelve a cogerte la mano...]  Háblame de esa tal M'in Gorad... ¿Qué te dijo?}{Y ése, @PCNAME@, tal vez sea el mejor cumplido que haya recibido en mi vida.  Gracias... [Vuelve a cogerte la mano...]  Háblame de esa tal M'in Gorad... ¿Qué te dijo?}{}{106}{}{}
+{576}{¿Antes o después de que la matase?}{}{5}{gf1097 1}{579}{re +5}
+{577}{Me habló del Clan Montaña Negra... [Le cuentas a Alondra lo que sabes.]}{}{5}{gf2000 1}{653}{}
+{579}{¿La mataste?  [Alondra suprime una sonrisa.]  Era realmente necesario, quiero decir... La costumbre élfica dice... [Se recuesta contra ti, susurrando...]  Estoy segura de que se lo merecía.  ¿Qué te contó?}{¿La mataste?  [Alondra suprime una sonrisa.]  Era realmente necesario, quiero decir... La costumbre élfica dice... [Se recuesta contra ti, susurrando...]  Estoy segura de que se lo merecía.  ¿Qué te contó?}{}{107}{}{lc4 2}
+{580}{Todo lo que dijo fue que "Ahora no podéis detenerlo.  Arronax..."}{}{5}{gf1097 1}{658}{}
+{581}{Me habló del Clan Montaña Negra... [Le cuentas a Alondra lo que sabes.]}{}{5}{gf1097 1, gf2000 1}{653}{}
+{582}{Conseguí esta nota...}{}{5}{ gf1099 1}{645}{}
+{583}{Preferiría hablar de ello más tarde...}{}{5}{}{700}{}
+{585}{¿Dedicatoria...?  ¿Escribió algo...? Quiero decir, ¿por qué haría...?  [Visiblemente nerviosa]  ¿Qué? Eh, ¿qué decía...?}{¿Dedicatoria...?  ¿Escribió algo...? quiero decir, ¿por qué haría...?  [Visiblemente nerviosa]  ¿Qué? Eh, ¿qué decía...?}{}{108}{}{}
+{586}{[Le cuentas lo que decía la dedicatoria...]}{}{5}{}{588}{}
+{588}{[Se sonroja.]  Qué bonito... [Con nostalgia, mira hacia otro lado, y luego a ti...]  Siempre fue muy atento...}{[Se sonroja.]  Qué bonito... [Con nostalgia, mira hacia otro lado, y luego a ti...]  Siempre fue muy atento...}{}{109}{}{}
+{589}{[Con picardía.] ¿Y qué es lo que hubo entre vosotros dos?}{}{5}{}{600}{}
+{590}{Ya está bien.  Eso ya pasó... Sigamos con la tarea que tenemos ahora...}{}{5}{}{597}{lf12 0, gf2364 0}
+{591}{Esta conversación me aburre... Ya hablaremos de ello más tarde...}{}{5}{}{705}{lf12 0, gf2364 0}
+{593}{Claro... Estoy TAN arrepentida de haberte hecho perder el tiempo. [Un poco fríamente.]  ¿Y entonces?  ¿Qué hay de esta mujer? ¿De esa tal M'in Gorad?  ¿Qué te contó?}{Claro... Estoy TAN arrepentida de haberte hecho perder el tiempo. [Un poco fríamente.]  ¿Y entonces?  ¿Qué hay de esta mujer? ¿De esa tal M'in Gorad?  ¿Qué te contó?}{}{110}{}{}
+{594}{La maté...}{}{5}{}{562}{re +5}
+{595}{Me habló del Clan Montaña Negra... [Le cuentas a Alondra lo que sabes.]}{}{5}{}{}{}
+{597}{Por supuesto... Estoy TAN arrepentida de haber malgastado tu tiempo. [Fríamente.]  ¿Así que...?  ¿Y Renford?  ¿Cómo está?  ¿Sigue viviendo en Tarant?}{Por supuesto... Estoy TAN arrepentida de haber malgastado tu tiempo. [Fríamente.]  ¿Así que...?  ¿Y Renford?  ¿Cómo está?  ¿Sigue viviendo en Tarant?}{}{111}{}{}
+{598}{No, Alondra.  Está muerto desde hace mucho tiempo...}{}{5}{}{617}{}
+{600}{Oh, nada... Eso fue hace mucho tiempo.  ¿No estás molesto, verdad?}{Oh, nada... Eso fue hace mucho tiempo.  ¿No estás molesta, verdad?}{}{112}{}{}
+{601}{Por supuesto que no.  Si su recuerdo te hace sonreír, está bien...}{}{5}{}{613}{re +10}
+{602}{Por supuesto que no.  ¿Flirtear es un rasgo común de los elfos?}{}{5}{}{605}{}
+{603}{Esta conversación me aburre... Ya hablaremos de ello más tarde...}{}{5}{}{705}{lf12 0, gf2364 0}
+{605}{¡Flirtear!  ¿Te atreves a realizar un juicio así sobre mi reputación?  Vas demasiado lejos...}{¡Flirtear!  ¿Te atreves a realizar un juicio así sobre mi reputación?  Vas demasiado lejos...}{}{113}{}{}
+{606}{Perdóname, Alondra.  Mira, tengo malas noticias sobre Renford...}{}{5}{}{617}{}
+{607}{Yo no soy quien para decir que una piedra azul es roja...}{}{5}{}{609}{lf12 0, gf2364 0}
+{609}{Y yo al parecer he sobrestimado TU reputación. [Fríamente.] Muy bien.  ¿Y Renford?  ¿Sigue viviendo en Tarant?}{Y yo al parecer he sobrestimado TU reputación. [Fríamente.] Muy bien.  ¿Y Renford?  ¿Sigue viviendo en Tarant?}{}{114}{}{}
+{610}{No, Alondra.  Hace tiempo que está muerto...}{}{5}{}{617}{}
+{611}{Esta conversación me aburre... Ya hablaremos de ello más tarde...}{}{5}{}{705}{lf12 0, gf2364 0}
+{613}{Y ése, @PCNAME@, tal vez sea el mejor cumplido que haya recibido en mi vida.  Gracias... [Vuelve a cogerte la mano...]  Cuéntame ,por favor... ¿Encontraste a Renford?  ¿Cómo se encuentra?}{Y ése, @PCNAME@, tal vez sea el mejor cumplido que haya recibido en mi vida.  Gracias... [Vuelve a cogerte la mano...]  Cuéntame ,por favor... ¿Encontraste a Renford?  ¿Cómo se encuentra?}{}{115}{}{}
+{614}{Lo siento, Alondra.  Hace tiempo que ha muerto...}{}{5}{}{617}{}
+{617}{No... [Las lágrimas brotan de sus ojos.]  ¿Qué sucedió?  ¿Fue asesinado por los Elfos Oscuros?  ¿'Consumido' como en la visión de mi madre...?}{No... [Las lágrimas brotan de sus ojos.]  ¿Qué sucedió?  ¿Fue asesinado por los Elfos Oscuros?  ¿'Consumido' como en la visión de mi madre...?}{}{116}{}{}
+{618}{Su muerte fue misteriosa, pero al parecer ése fue el caso...}{}{5}{}{620}{}
+{620}{Pobre, Renford... tenía toda la vida por delante...}{Pobre, Renford... tenía toda la vida por delante...}{}{117}{}{}
+{621}{La verdad es que no... Murió de viejo...}{}{5}{ra 1, lf12 1}{632}{}
+{622}{La verdad es que no... Murió de viejo...}{}{5}{ra -1, lf12 1}{628}{}
+{623}{La verdad es que no... Murió de viejo...}{}{5}{lf12 0}{625}{}
+{625}{Sí, claro.  Era humano después de todo.  Siempre olvido lo poco que viven... Pobre Renford... [Mira hacia otro lado, mientras seca sus ojos...]  ¿Y qué hallaste en T'sen-Ang?}{Sí, claro.  Era humano después de todo.  Siempre olvido lo poco que viven... Pobre Renford... [Mira hacia otro lado, mientras seca sus ojos...]  ¿Y qué hallaste en T'sen-Ang?}{}{118}{}{}
+{626}{Como ya dije, encontré a M'in Gorad...}{}{5}{}{653}{}
+{628}{¿De viejo?  Oh, cielos... Sí, lo había olvidado.  Los humanos tienen tan poco tiempo... Son tan diferentes a nosotros. [Soltando tu mano] Te echaré de menos, Renford.  ¿Y qué encontraste en T'sen-Ang?}{¿De viejo?  Oh, cielos... Sí, lo había olvidado.  Los humanos tienen tan poco tiempo... Son tan diferentes a nosotros. [Soltando tu mano] Te echaré de menos, Renford.  ¿Y qué encontraste en T'sen-Ang?}{}{119}{}{}
+{629}{Como ya dije, encontré a M'in Gorad...}{}{5}{}{638}{}
+{632}{¿De viejo?  Oh, cielos... Sí, lo había olvidado.  [Te mira con tristeza, soltando tu mano.]  Vosotros los humanos tenéis tan poco tiempo...}{¿De viejo?  Oh, cielos... Sí, lo había olvidado.  [Te mira con tristeza, soltando tu mano.]  Vosotros los humanos tenéis tan poco tiempo...}{}{120}{}{gf2366 1}
+{633}{Alondra, yo...}{}{5}{}{635}{}
+{635}{No... hablaremos de ello más tarde. [Secando sus lágrimas.]  ¿Y qué averiguaste en T'sen-Ang?}{No... hablaremos de ello más tarde. [Secando sus lágrimas.]  ¿Y qué averiguaste en T'sen-Ang?}{}{121}{}{}
+{636}{Como ya dije, encontré a M'in Gorad...}{}{5}{}{638}{}
+{638}{¿Y qué te dijo?}{¿Y qué te dijo?}{}{122}{}{lc4 2}
+{639}{¿Quieres decir antes o después de matarla?}{}{5}{gf1097 1, lf12 0}{562}{}
+{640}{¿Quieres decir antes o después de matarla?}{}{5}{gf1097 1, lf12 1}{579}{}
+{641}{Me habló del Clan Montaña Negra... [Le cuentas a Alondra lo que sabes.]}{}{5}{gf2000 1, gf2001 1}{653}{}
+{642}{Conseguí esta nota...}{}{5}{ gf1099 1}{645}{}
+{643}{Preferiría hablar de esto más tarde...}{}{5}{}{700}{}
+{645}{¿Qué dice?}{¿Qué dice?}{}{123}{}{lc4 3}
+{646}{Habla del Clan Montaña Negra, y de un hombre llamado Arronax... [Se la enseñas.]}{}{5}{}{653}{lf13 1}
+{653}{Entonces... El Clan Montaña Negra fue desterrado para ayudar a Arronax a debilitar las defensas.  Va a regresar de verdad.  Nosotros, los elfos, somos una raza mágica, y conocemos bien el sentido de las runas y profecías, pero jamás llegué a creerlo de verdad... No obstante, debemos actuar.  Debes hablar con mi madre... Puede que ella sea capaz de ver lo que hay que hacer...}{Entonces... El Clan Montaña Negra fue desterrado para ayudar a Arronax a debilitar las defensas.  Va a regresar de verdad.  Nosotros, los elfos, somos una raza mágica, y conocemos bien el sentido de las runas y profecías, pero jamás llegué a creerlo de verdad... No obstante, debemos actuar.  Debes hablar con mi madre... Puede que ella sea capaz de ver lo que hay que hacer...}{}{124}{}{gf1098 1, lc4 3}
+{654}{Lo haré, Alondra.  Volveré cuando lo haya hecho...}{}{5}{}{0}{lf17 1}
+{655}{Espera... tengo algunas preguntas sobre Arronax...}{}{5}{}{673}{}
+{656}{¿Cuál es la referencia a Vendigroth?}{}{5}{lf13 1}{695}{lf19 1}
+{658}{¿Arronax?  ¿Qué tendría que ver él con todo esto?...}{¿Arronax?  ¿Qué tendría que ver él con todo esto?...}{}{125}{}{}
+{659}{Stennar Tajador de Piedra dijo algo sobre que iba a regresar...}{}{5}{}{661}{}
+{661}{Sí, y ahora M'in Gorad dice que "...no podéis detenerlo" y menciona a Arronax... quizás esto sea más grave de lo que suponíamos...}{Sí, y ahora M'in Gorad dice que "...no puedes detenerlo" y menciona a Arronax... quizás esto sea más grave de lo que suponíamos...}{}{126}{}{gf1098 1}
+{662}{¿Quién es Arronax?}{}{5}{}{673}{}
+{663}{¿Qué vamos a hacer?}{}{5}{}{667}{}
+{664}{También leí una nota que ella tenía...}{}{5}{gf1099 1, lf13 0}{645}{}
+{665}{¿Y la referencia de la nota a Vendigroth?}{}{5}{gf1099 1, lf13 1, lf19 0}{695}{lf19 1}
+{667}{Mi madre sabrá el curso que debemos seguir...está capacitada para ver a través de todo esto y nos dirá lo que se debe hacer...}{Mi madre sabrá el curso que debemos seguir...está capacitada para ver a través de todo esto y nos dirá lo que se debe hacer...}{}{127}{}{gf1098 1}
+{668}{Hablaré con ella, Alondra, y volveré una vez que lo haya hecho...}{}{5}{}{0}{lf17 1}
+{669}{¿Qué me puedes contar de Arronax?}{}{5}{}{673}{}
+{670}{También leí una nota que tenía...}{}{5}{gf1099 1, lf13 0}{645}{}
+{671}{¿Y la referencia de la nota a Vendigroth?}{}{5}{gf1099 1, lf13 1, lf19 0}{695}{lf19 1}
+{673}{La historia de Arronax es muy antigua... era un poderoso elfo que vivió en la Edad de las Leyendas.  En aquellos tiempos, existía un concilio élfico que gobernaba todo el mundo, y Arronax lo desafió.  Hubo una gran lucha entre ellos, y Arronax fue desterrado al Vacío.  La historia, por supuesto, es mucho más complicada, pero estos son los puntos más importantes...}{La historia de Arronax es muy antigua... era un poderoso elfo que vivió en la Edad de las Leyendas.  En aquellos tiempos, existía un concilio élfico que gobernaba todo el mundo, y Arronax lo desafió.  Hubo una gran lucha entre ellos, y Arronax fue desterrado al Vacío.  La historia, por supuesto, es mucho más complicada, pero estos son los puntos más importantes...}{}{128}{}{}
+{674}{¿El Vacío?  ¿Qué es el Vacío?}{}{5}{}{681}{}
+{675}{¿Qué entiendes tú por 'Edad de las Leyendas'?}{}{5}{}{413}{}
+{676}{¿Cuál es el resto de la historia?}{}{5}{}{688}{}
+{677}{¿Qué vamos a hacer?}{}{5}{}{667}{}
+{678}{También leí una nota que ella tenía...}{}{5}{gf1099 1, lf13 0}{645}{}
+{679}{¿Y la referencia de la nota a Vendigroth?}{}{5}{gf1099 1, lf13 1, lf19 0}{695}{lf19 1}
+{681}{El Vacío es a donde va la gente cuando es desterrada.  No me preguntes sobre eso... no sé cómo es.  De hecho, nadie lo sabe, porque nadie ha regresado de allí jamás. }{El Vacío es a donde va la gente cuando es desterrada.  No me preguntes sobre eso... no sé cómo es.  De hecho, nadie lo sabe, porque nadie ha regresado de allí jamás. }{}{129}{}{}
+{682}{¿Qué entiendes tú por 'Edad de las Leyendas'?}{}{5}{}{413}{}
+{683}{¿Qué más hay de la historia de Arronax...?}{}{5}{}{688}{}
+{684}{¿Qué vamos a hacer?}{}{5}{}{667}{}
+{685}{También leí una nota que ella tenía...}{}{5}{gf1099 1, lf13 0}{645}{}
+{686}{¿Y la referencia de la nota a Vendigroth?}{}{5}{gf1099 1, lf13 1, lf19 0}{695}{lf19 1}
+{688}{Yo sé tan poco de la historia como los demás.  La religión Panarii está muy preocupada sobre Arronax... La profecía de su retorno proviene de ellos.  Si tienes preguntas sobre esto, ellos tienen templos por todo Arcanum... cualquier sacerdote sería capaz de darte los detalles...}{Yo sé tan poco de la historia como los demás.  La religión Panarii está muy preocupada sobre Arronax... La profecía de su retorno proviene de ellos.  Si tienes preguntas sobre esto, ellos tienen templos por todo Arcanum... cualquier sacerdote sería capaz de darte los detalles...}{}{130}{}{}
+{689}{¿Qué entiendes tú por 'Edad de las Leyendas'?}{}{5}{}{413}{}
+{690}{¿El Vacío?  ¿Qué es el Vacío?}{}{5}{}{681}{}
+{691}{¿Qué vamos a hacer?}{}{5}{}{667}{}
+{692}{También leí una nota que ella tenía...}{}{5}{gf1099 1, lf13 0}{645}{}
+{693}{¿Y la referencia de la nota a Vendigroth?}{}{5}{gf1099 1, lf13 1, lf19 0}{695}{lf19 1}
+{695}{¿Vendigroth?  Sé que los Yermos de Vendigroth están hacia el norte, y que Vendigroth representa un papel en las leyendas Panarii sobre Arronax.  Había una controversia sobre si era una ciudad real, o simplemente algo simbólico.  Parece ser que los Elfos Oscuros, y ese tal K'an Hua, podrían haber encontrado algo allí...}{¿Vendigroth?  Sé que los Yermos de Vendigroth están hacia el norte, y que Vendigroth representa un papel en las leyendas Panarii sobre Arronax.  Había una controversia sobre si era una ciudad real, o simplemente algo simbólico.  Parece ser que los Elfos Oscuros, y ese tal K'an Hua, podrían haber encontrado algo allí...}{}{131}{}{}
+{696}{Tengo algunas preguntas sobre Arronax...}{}{5}{}{673}{}
+{697}{¿Qué vamos a hacer?}{}{5}{}{667}{}
+{700}{De acuerdo... ¡Pero vuelve pronto! Todavía tenemos mucho de que hablar...}{De acuerdo... ¡Pero vuelve pronto! Todavía tenemos mucho de que hablar...}{}{132}{}{lf18 0}
+{701}{Lo haré, Alondra. }{}{5}{}{}{lf17 1}
+{705}{Sí, quizás sea mejor que hablemos de ello más tarde.  Me canso enseguida de tu compañía.  [Fríamente.]  Vuelve cuando mejore tu humor.}{Sí, quizás sea mejor que hablemos de ello más tarde.  Me canso enseguida de tu compañía.  [Fríamente.]  Vuelve cuando mejore tu humor.}{}{133}{}{lf17 0}
+{706}{Adiós, Alondra.}{}{5}{}{}{lf18 1}
+{710}{Sí, creo que tenemos que hablar de esto... ¿Por dónde íbamos?}{Sí, creo que tenemos que hablar de esto... ¿Por dónde íbamos?}{}{134}{}{}
+{711}{Hablé con M'in Gorad... ELLA era una persona muy interesante...}{}{5}{lf12 1, gf2001 1, lc4 1}{568}{}
+{712}{Hablé con M'in Gorad... ELLA era una persona muy interesante...}{}{5}{lf12  0, gf2001 1, lc4 1}{552}{}
+{713}{M'in Gorad... ELLA era una persona muy interesante...}{}{5}{gf2001 0, lf12 0, lc4 1}{552}{}
+{714}{M'in Gorad... ELLA era una persona muy interesante...}{}{5}{gf2001 0, lf12 1, lc4 1}{568}{}
+{715}{Todo lo que M'in Gorad dijo fue "Ahora no podéis detenerlo.  Arronax..."}{}{5}{gf2000 0, gf2001 1, lc4 2}{658}{}
+{716}{Me habló del Clan Montaña Negra... [Le cuentas a Alondra lo que sabes.]}{}{5}{gf2000 1, gf2001 1, lc4 2}{653}{}
+{717}{No hablé con ella, pero conseguí esta nota...}{}{5}{gf2001 0, gf1099 1, lc4 2}{645}{}
+{718}{Ahora que sabemos lo de Arronax, ¿qué vamos a hacer?}{}{5}{lc4 3}{667}{}
+{719}{Lo siento.  Preferiría hablar de ello más tarde...}{}{5}{}{0}{}
+{721}{Sí, bien.  Quizá podamos hablar entre nosotros civilizadamente.  ¿Por dónde íbamos?}{Sí, bien.  Quizá podamos hablar entre nosotros civilizadamente.  ¿Por dónde íbamos?}{}{135}{}{}
+{722}{Hablé con M'in Gorad... ELLA era una persona muy interesante...}{}{5}{lf12  0, gf2001 1, lc4 1}{552}{}
+{723}{M'in Gorad... ELLA era una persona muy interesante...}{}{5}{gf2001 0, lf12 0, lc4 1}{552}{}
+{724}{Todo lo que M'in Gorad dijo fue "Ahora no podéis detenerlo.  Arronax..."}{}{5}{gf2000 0, gf2001 1, lc4 2}{658}{}
+{725}{Me habló del Clan Montaña Negra... [Le cuentas a Alondra lo que sabes.]}{}{5}{gf2000 1, gf2001 1, lc4 2}{653}{}
+{726}{No hablé con ella, pero conseguí esta nota...}{}{5}{gf2001 0, gf1099 1, lc4 2}{645}{}
+{727}{Ahora que sabemos lo de Arronax, ¿qué vamos a hacer?}{}{5}{lc4 3}{667}{}
+{728}{Lo siento.  Preferiría hablar de esto más tarde...}{}{5}{}{0}{}
+{735}{¿Lo hiciste?  ¿Y qué te contó, @PCNAME@?}{¿Lo hiciste?  ¿Y qué te contó, @PCNAME@?}{}{136}{}{}
+{736}{Me dijo que "Tu respuesta yace junto a Nasrudin..."}{}{5}{}{738}{}
+{738}{Eso es extraño, muy extraño...}{Eso es extraño, muy extraño...}{}{137}{}{}
+{739}{¿Por qué?}{}{5}{}{741}{}
+{741}{Porque Nasrudin lleva muerto más de 2.000 años...}{Porque Nasrudin lleva muerto más de 2.000 años...}{}{138}{}{}
+{742}{Parece que eso complica un poco las cosas...}{}{5}{}{744}{}
+{744}{[Sonríe, irónicamente.] Sí, eso parece.}{[Sonríe, irónicamente.] Sí, eso parece.}{}{139}{}{}
+{745}{Nasrudin y el concilio... Ellos desterraron a Arronax...}{}{5}{}{747}{}
+{747}{Sí, lo sé.  Al menos ésa es la historia.  Como dije, no conozco los detalles...}{Sí, lo sé.  Al menos ésa es la historia.  Como dije, no conozco los detalles...}{}{140}{}{}
+{748}{Bueno, eso me pone en un aprieto.  Estoy buscando a un muerto...}{}{5}{lf12 0}{753}{}
+{749}{Bueno, eso me pone en un aprieto.  Estoy buscando a un muerto...}{}{5}{lf12 1}{768}{}
+{753}{Sí, es muy extraño.  Yo te recomiendo que viajes a Caladon.  Allí encontrarás el Primer Templo de los Panarii, y a lo mejor algunas respuestas más...}{Sí, es muy extraño.  Yo te recomiendo que viajes a Caladon.  Allí encontrarás el Primer Templo de los Panarii, y a lo mejor algunas respuestas más...}{}{141}{}{ru 2056}
+{754}{Parece una buena idea.  ¿Te gustaría venir conmigo?}{}{5}{}{796}{lf22 1, jo 0 762}
+{755}{Lo haré, Alondra.  Muchas gracias por tu ayuda...}{}{5}{}{}{fl 757}
+{757}{Buena suerte, @PCNAME@. Espero que esto termine bien... para todos nosotros...}{Buena suerte, @PCNAME@. Espero que esto termine bien... para todos nosotros...}{}{142}{}{}
+{759}{Tengo muchas cosas que hacer aquí en Qintarra.  Pero mis mejores deseos van contigo, así como mi agradecimiento.  Espero que esto acabe bien.... para todos nosotros...}{Tengo muchas cosas que hacer aquí en Qintarra.  Pero mis mejores deseos van contigo, así como mi agradecimiento.  Espero que esto acabe bien.... para todos nosotros...}{}{143}{}{}
+{760}{Gracias, Alondra.  Adiós.}{}{5}{}{0}{}
+{762}{[Se inclina acercándose, diciendo con suavidad...]  Tenía la esperanza de que me lo ofrecieras.  [Y luego, para que todos puedan oírlo...]  En Qintarra tengo muchas responsabilidades, pero creo que mi lugar está contigo. Esta cuestión afecta a todo Arcanum, y más directamente a los elfos.  Sí, @PCNAME@, iré contigo y haré lo que sea necesario, si tú me aceptas...}{[Se inclina acercándose, diciendo con suavidad...]  Tenía la esperanza de que me lo ofrecieras.  [Y luego, para que todos puedan oírlo...]  En Qintarra tengo muchas responsabilidades, pero creo que mi lugar está contigo. Esta cuestión afecta a todo Arcanum, y más directamente a los elfos.  Sí, @PCNAME@, iré contigo y haré lo que sea necesario, si tú me aceptas...}{}{144}{}{}
+{763}{Sí, Alondra.  Será un honor aceptarte...}{}{5}{}{765}{}
+{765}{Y será un honor para mí asociarme con alguien de un coraje y una integridad más que probados. ¿Vamos entonces?}{Y será un honor para mí asociarme con alguien de un coraje y una integridad más que probados. ¿Vamos entonces?}{}{145}{}{}
+{766}{Sí, vamos...}{}{5}{}{0}{}
+{768}{Sí, es muy extraño.  Yo te recomiendo que viajemos a Caladon.  Allí encontraremos el Primer Templo de los Panarii, y a lo mejor algunas respuestas más...}{Sí, es muy extraño.  Yo te recomiendo que viajemos a Caladon.  Allí encontraremos el Primer Templo de los Panarii, y a lo mejor algunas respuestas más...}{}{146}{}{}
+{769}{Perdona... ¿Dijiste 'viajemos'?}{}{5}{}{771}{}
+{771}{Sí, lo dije.  [Te lanza una mirada desafiante.]  Esta cuestión afecta a todo Arcanum, y especialmente a los elfos.  ¿Dónde debería estar, sino donde sea más necesaria?}{Sí, lo dije.  [Te lanza una mirada desafiante.]  Esta cuestión afecta a todo Arcanum, y especialmente a los elfos.  ¿Dónde debería estar, sino donde sea más necesaria?}{}{147}{}{}
+{772}{No estaba cuestionando la decisión.  ¿Entonces te gustaría venir conmigo?}{}{5}{}{796}{lf22 1, jo 0 776}
+{773}{Supongo que está bien, siempre y cuando sepas quien está al mando...}{}{5}{}{782}{re -10, lf12  0, gf2364 0}
+{774}{Lo siento mucho, Alondra.  Nuestros caminos se separan aquí...}{}{5}{}{792}{lf12 0, gf2364 0}
+{776}{[Te dirige una brillante sonrisa.]  Pues claro... Me encantaría ir contigo.  ¿Y a ti?}{[Te dirige una brillante sonrisa.]  Pues claro... Me encantaría ir contigo.  ¿Y a ti?}{}{148}{}{}
+{777}{No aceptaría otra manera...}{}{5}{}{779}{}
+{779}{[Se acerca más a ti, deslizando suavemente su mano en las tuyas.]  Entonces vayamos juntos a afrontar cualquier cosa que haya ahí fuera...}{[Se acerca más a ti, deslizando suavemente su mano en las tuyas.]  Entonces vayamos juntos a afrontar cualquier cosa que haya ahí fuera...}{}{149}{}{}
+{780}{Sí, vayamos...}{}{5}{}{0}{}
+{782}{¿Quién está al mando...? ¿Cómo te atreves? ¡Soy hija de la Reina de los elfos!  ¡Yo no recibo órdenes de nadie!  ¡Harías bien en aceptarme en tu grupo, @PCNAME@!}{¿Quién está al mando...? ¿Cómo te atreves? ¡Soy hija de la Reina de los elfos!  ¡Yo no recibo órdenes de nadie!  ¡Harías bien en aceptarme en tu grupo, @PCNAME@!}{}{150}{}{}
+{783}{Perdóname... Viajaremos como iguales.  ¿Te unirás a mí?}{}{5}{}{796}{lf22 1, jo 0 786}
+{784}{Ahora que lo pienso, preferiría no tener compañía...}{}{5}{}{792}{}
+{786}{Sí, como iguales.  [Su comportamiento es un poco distante.]  Entonces, ¿me aceptarás, amigo mío?}{Sí, como iguales.  [Su comportamiento es un poco distante.]  Entonces, ¿me aceptarás, amiga mía?}{}{151}{}{}
+{787}{Sí...}{}{5}{}{789}{}
+{789}{Entonces, en marcha.  Estoy ansiosa por hacer lo que tiene que hacerse...}{Entonces, en marcha.  Estoy ansiosa por hacer lo que tiene que hacerse...}{}{152}{}{}
+{790}{Igual que yo. ¿Vamos...?}{}{5}{}{0}{}
+{792}{¿De veras?  [Fríamente.]  Entiendo.  Bien, buena suerte en tu misión, amigo.  Espero que esto termine bien... para todos nosotros.}{¿De veras?  [Fríamente.]  Entiendo.  Bien, buena suerte en tu misión, amiga.  Espero que esto termine bien... para todos nosotros.}{}{153}{}{}
+{793}{Adiós, Alondra.}{}{5}{}{0}{}
+{796}{¿Alguna cosa más? Tengo muchas cosas que hacer aquí, en Qintarra...}{¿Alguna cosa más? Tengo muchas cosas que hacer aquí, en Qintarra...}{}{154}{}{}
+{797}{E:}{}{5}{}{0}{}
+{799}{Espera... Aquí algo va mal... Eres diferente...}{Espera... Aquí algo va mal... Eres diferente...}{}{155}{}{}
+{800}{¿Qué?  ¿De qué estás hablando?}{}{5}{}{802}{}
+{801}{¿Uh?  ¿De qué hablar tú?}{}{-4}{}{977}{}
+{802}{Has tratado con ellos, ¿verdad?  ¡Con los Elfos Oscuros!  Puedo notarlo... ¡Has aceptado ayudarlos! No puedo creerlo.  Creí que eras diferente...}{Has tratado con ellos, ¿verdad?  ¡Con los Elfos Oscuros!  Puedo notarlo... ¡Has aceptado ayudarlos! No puedo creerlo.  Creí que eras diferente...}{}{156}{}{}
+{803}{¡Espera, Alondra! ¡Lo acepté solamente para poder volver aquí!}{}{5}{}{806}{}
+{804}{¿Sí?  ¿Y qué?  ¿Qué PLANEAS hacer al respecto?}{}{5}{}{806}{}
+{806}{[Alondra da un paso atrás, cerrando con fuerza sus puños.]  Haz tu elección ahora mismo.  ¿Estás con nosotros o en contra?}{[Alondra da un paso atrás, cerrando con fuerza sus puños.]  Haz tu elección ahora mismo.  ¿Estás con nosotros o en contra?}{}{157}{}{}
+{807}{¡Estoy contigo!}{}{5}{}{814}{}
+{808}{Nadie me forzará a elegir...}{}{5}{}{810}{}
+{810}{[El aire que rodea a Alondra empieza a resplandecer con un brillo carmesí... al igual que sus ojos.]  ¡Elige! ¡Ahora!}{[El aire que rodea a Alondra empieza a resplandecer con un brillo carmesí... al igual que sus ojos.]  ¡Elige! ¡Ahora!}{}{158}{}{}
+{811}{De acuerdo, de acuerdo... Estoy contigo.}{}{5}{}{814}{}
+{812}{Que pena, querida.  Lamentaré tener que matarte...}{}{5}{}{}{co, fl 820}
+{814}{Bien... [Se calma.]  Te creo, @PCNAME@.  Pero debes demostrarme que no estás aliado con los Elfos Oscuros.  Ve.  Mata a M'in Gorad y vuelve...}{Bien... [Se calma.]  Te creo, @PCNAME@.  Pero debes demostrarme que no estás aliada con los Elfos Oscuros.  Ve.  Mata a M'in Gorad y vuelve...}{}{159}{}{}
+{815}{Pero si ni siquiera sabes que está pasando...}{}{5}{}{817}{}
+{817}{¡Ahora!  No hablaré más contigo hasta que lo hayas hecho.  No vuelvas junto a mí hasta que M'in Gorad esté muerta.}{¡Ahora!  No hablaré más contigo hasta que lo hayas hecho.  No vuelvas junto a mí hasta que M'in Gorad esté muerta.}{}{160}{}{}
+{818}{Muy bien... Lo haré y volveré...}{}{5}{}{0}{gf2002 1}
+{820}{¡No toleraré ninguna maldad en Qintarra!  Morirás aquí hoy mismo...}{¡No toleraré ninguna maldad en Qintarra!  Morirás aquí hoy mismo...}{}{161}{}{}
+{825}{Y yo no te conozco a TI.  [Esta mujer elfa es hermosa, pero está visiblemente enfadada contigo. No estás seguro, pero crees que podría ser debido a tus deficiencias mentales.]}{Y yo no te conozco a TI.  [Esta mujer elfa es hermosa, pero está visiblemente enfadada contigo. No estás segura, pero crees que podría ser debido a tus deficiencias mentales.]}{}{162}{}{}
+{826}{Uh... ¿Cuál ser tu nombre, hermosa elfa?}{}{-4}{ch 16}{829}{re +10}
+{827}{Uh... ¿Cuál ser tu nombre, hermosa elfa?}{}{-4}{ch -15}{832}{}
+{829}{[Sus rasgos se suavizan, y crees ver un ligero atisbo de sonrisa.]  Tú no podrías comprender mi verdadero nombre.  Puedes llamarme Alondra.}{[Sus rasgos se suavizan, y crees ver un ligero atisbo de sonrisa.]  Tú no podrías comprender mi verdadero nombre.  Puedes llamarme Alondra.}{}{163}{}{}
+{830}{¡De acuerdo, hermosa elfa! ¿Yo poder preguntar?}{}{-4}{}{835}{}
+{832}{[La expresión de esta muchacha es pétrea.]  Ahórrate los cumplidos.  Mi nombre no importa, pero puedes llamarme Alondra si has de llamarme de alguna forma.}{[La expresión de esta muchacha es pétrea.]  Ahórrate los cumplidos.  Mi nombre no importa, pero puedes llamarme Alondra si has de llamarme de alguna forma.}{}{164}{}{}
+{833}{¡De acuerdo, hermosa elfa!  ¿Yo poder preguntar?}{}{-4}{}{835}{}
+{835}{Si debes...}{Si debes...}{}{165}{}{}
+{836}{¡Yo necesitar ayuda!  ¡Cosas malas suceder!}{}{-4}{qu1019 0}{848}{}
+{837}{¡Yo necesitar ayuda!  ¡Cosas malas suceder!}{}{-4}{qu1019 1}{870}{}
+{838}{¡Yo necesitar ayuda!  ¡Cosas malas suceder!}{}{-4}{qu1019 2, gf1070 0, gf1071 0}{}{fl 874}
+{839}{¡Humanos malos no querer marchar!}{}{-4}{gf1071 1, gf1070 0, qu1019 2}{}{fl 876}
+{840}{¡Yo deshacerme de humanos malos!}{}{-4}{gf1070 1, qb1020 1}{878}{}
+{841}{¡Yo buscar Elfos Oscuros!}{}{-4}{qu1021 2}{}{fl 902}
+{842}{¡Yo encontrar Elfos Oscuros!}{}{-4}{qu1025 2, gf2003 1}{977}{}
+{843}{¡Yo encontrar Elfos Oscuros!}{}{-4}{qu1020 4, gf1088 0, lf20 0, gf2003 0}{904}{}
+{844}{¡Yo encontrar Elfos Oscuros!}{}{-4}{lf20 1, gf1088 0, gf2003 0}{}{fl 941}
+{845}{¡Yo hablar con Mamá!}{}{-4}{gf1088 1, lf21 0, lf24 0}{943}{lf24 1}
+{846}{¡Yo encontrar Nasruedin!}{}{-4}{lf21 1}{}{fl 952}
+{847}{Yo marchar ahora.}{}{-4}{}{0}{}
+{848}{Lo siento... pero ahora estoy muy ocupada.  Puede que tenga tiempo para hablar contigo más tarde, pero ahora mismo tengo cosas que atender.  ¿A no ser, claro, que te gustara ayudar?}{Lo siento... pero ahora estoy muy ocupada.  Puede que tenga tiempo para hablar contigo más tarde, pero ahora mismo tengo cosas que atender.  ¿A no ser, claro, que te gustara ayudar?}{}{166}{}{}
+{849}{¡De acuerdo, hermosa elfa!  ¡Yo ayudar!}{}{-4}{}{853}{re +5}
+{850}{Uh...Yo volver más tarde...}{}{-4}{}{0}{}
+{851}{E:}{}{-4}{}{0}{}
+{853}{[Sonríe ligeramente, obviamente complacida.]  De acuerdo.  Hay un grupo de humanos acampados no lejos de aquí... el lugar se llama Dolor de Halcón... Lo marcaré en tu mapa.  Es tierra élfica sagrada.  ¿Comprendes?}{[Sonríe ligeramente, obviamente complacida.]  De acuerdo.  Hay un grupo de humanos acampados no lejos de aquí... el lugar se llama Dolor de Halcón... Lo marcaré en tu mapa.  Es tierra élfica sagrada.  ¿Comprendes?}{}{167}{}{mm 12}
+{854}{¿T-ie-r-r-aaa Sa-qué...?}{}{-4}{}{856}{}
+{856}{Espera... tierra especial, es tierra muy especial para mí.  ¿De acuerdo?}{Espera... tierra especial, es tierra muy especial para mí.  ¿De acuerdo?}{}{168}{}{}
+{857}{¡De acuerdo!  ¡Especial para hermosa elfa!}{}{-4}{}{859}{}
+{859}{Sí, sí.  Tienes que descubrir por qué se encuentran allí, y luego asegurarte de que se vayan.  ¡PERO!  ¡ESTO ES MUY IMPORTANTE!  No puedes alzar una mano contra ellos... allí hay espíritus, y harán cosas malas a cualquiera que ejerza la violenta contra alguien... ¿Comprendes?}{Sí, sí.  Tienes que descubrir por qué se encuentran allí, y luego asegurarte de que se vayan.  ¡PERO!  ¡ESTO ES MUY IMPORTANTE!  No puedes alzar una mano contra ellos... allí hay espíritus, y harán cosas malas a cualquiera que ejerza la violenta contra alguien... ¿Comprendes?}{}{169}{}{qu1019 1}
+{860}{Uhhh...}{}{-4}{gf1070 0}{863}{}
+{861}{¡Yo ya hacer eso!  ¡Ellos marchar!}{}{-4}{gf1070 1}{878}{}
+{863}{¡No lastimar!  ¿Entendido?  ¡No lastimar!}{¡No lastimar!  ¿Entendido?  ¡No lastimar!}{}{170}{}{}
+{864}{¡Sí!  ¡Yo ent-tender!  ¡No lastimar!  ¡Yo hacer ellos marchar!}{}{-4}{}{867}{qu1019 2}
+{865}{Uh... Yo no querer hacer esto ahora.  Yo volver más tarde.}{}{-4}{}{0}{}
+{867}{Gracias, amigo simplón.  Aquí es dónde están... [Te lo señala en tu mapa.]  ¡Ten cuidado!  Y vuelve cuando lo hayas hecho...}{Gracias, amiga simplona.  Aquí es dónde están... [Te lo señala en tu mapa.]  ¡Ten cuidado!  Y vuelve cuando lo hayas hecho...}{}{171}{}{ru 2052, mm 12}
+{868}{¡Lo haré!  ¡Lo haré!  ¡A-diós!}{}{-4}{}{0}{}
+{870}{Ya te lo dije... necesitamos ayuda en Dolor de Halcón.  ¿Lo harás? }{Ya te lo dije... necesitamos ayuda en Dolor de Halcón.  ¿Lo harás? }{}{172}{}{}
+{871}{¡Sí!  ¡Yo hacerlo!}{}{-4}{}{867}{}
+{872}{No... Yo volver más tarde...}{}{-4}{}{0}{}
+{874}{Debes encargarte de los humanos de Dolor de Halcón... después vuelve conmigo...}{Debes encargarte de los humanos de Dolor de Halcón... después vuelve conmigo...}{}{173}{}{}
+{876}{Yo no dije que fuera fácil, ¡pero deberás imaginar una manera de librarte de ellos!  ¡NO LOS HIERAS!}{Yo no dije que fuera fácil, ¡pero deberás imaginar una manera de librarte de ellos!  ¡NO LOS HIERAS!}{}{174}{}{}
+{878}{¡Muy bien!  Muchas gracias... ¿Y ahora en qué puedo ayudarte?}{¡Muy bien!  Muchas gracias... ¿Y ahora en qué puedo ayudarte?}{}{175}{}{qu1019 4}
+{879}{¡Cosas malas suceder! [Le cuentas a Alondra todo lo que ha sucedido.]}{}{-4}{}{881}{}
+{881}{[Alondra permanece en pie, pensativa. Y luego...]  Una historia tenebrosa, llena de dolor.  Y al parecer, la culpa recae en nosotros, los elfos...}{[Alondra permanece en pie, pensativa.  Y luego...]  Una historia tenebrosa, llena de dolor.  Y al parecer, la culpa recae en nosotros, los elfos...}{}{176}{}{}
+{882}{Uh... Yo necesitar encontrar M'in Gorad...}{}{-4}{}{884}{}
+{884}{Lo siento, pero aquí no hay elfos con ese nombre.  Normalmente, te permitiría hablar con mi madre, pero no puedo admitir que alguien con tu condición mental hable con la Reina de los elfos.  Existe UNA posibilidad...}{Lo siento, pero aquí no hay elfos con ese nombre.  Normalmente, te permitiría hablar con mi madre, pero no puedo admitir que alguien con tu condición mental hable con la Reina de los elfos.  Existe UNA posibilidad...}{}{177}{}{}
+{885}{¿Cuála, hermosa elfa?}{}{-4}{}{887}{}
+{887}{M'in Gorad podría ser un Elfo Oscuro.  Podrías buscar a los Elfos Oscuros y ver si este tal M'in Gorad está entre ellos...}{M'in Gorad podría ser un Elfo Oscuro.  Podrías buscar a los Elfos Oscuros y ver si este tal M'in Gorad está entre ellos...}{}{178}{}{ru 2100}
+{888}{¿E-e-lf-o O-s-cur-o?  ¿Cuálo Elfo Oscuro?  ¿Dónde Elfo Oscuro?}{}{-4}{}{890}{}
+{890}{Los Elfos Oscuros son diferentes a nosotros... son malos... piensan cosas malas.  No sé donde están... ellos se ocultan de nosotros, incluso de mi madre.  Lo siento, tendrás que descubrir por ti mismo donde se encuentran...}{Los Elfos Oscuros son diferentes a nosotros... son malos... piensan cosas malas.  No sé donde están... ellos se ocultan de nosotros, incluso de mi madre.  Lo siento, tendrás que descubrir por ti misma donde se encuentran...}{}{179}{}{qu1020 1}
+{891}{Uh... dacuerdo.  ¡Yo ir a buscarlos!}{}{-4}{}{893}{qu1020 2}
+{893}{¡Espera!  Puede que tenga una pista...}{¡Espera!  Puede que tenga una pista...}{}{180}{}{}
+{894}{¿Sí?  ¿Cuál?}{}{-4}{}{896}{}
+{896}{Hace muchos años, hubo un hombre que llegó hasta aquí buscando a los Elfos Oscuros.  Era un humano muy inteligente, que vestía un poco cursi.  [Se sonríe para sí.]  Se llamaba Renford... Renford A. Terwilliger.  No sé dónde está o qué le sucedió, pero si lo encuentras, él podría saber algo de los Elfos Oscuros...}{Hace muchos años, hubo un hombre que llegó hasta aquí buscando a los Elfos Oscuros.  Era un humano muy inteligente, que vestía un poco cursi.  [Se sonríe para sí.]  Se llamaba Renford... Renford A. Terwilliger.  No sé dónde está o qué le sucedió, pero si lo encuentras, él podría saber algo de los Elfos Oscuros...}{}{181}{}{qu1021 1, ss 10, ru 2055}
+{897}{¡Yo encontrar!  ¿Dónde Tu-u-r-r-bil-l-igrrr?}{}{-4}{}{899}{qu1021 2}
+{899}{No lo sé, pero yo comenzaría a buscar por las ciudades humanas más importantes.  Vuelve conmigo si encuentras el poblado de los Elfos Oscuros.  En realidad estaría MUY interesada en saber si ellos están detrás de esto.  ¡Buena suerte!}{No lo sé, pero yo comenzaría a buscar por las ciudades humanas más importantes.  Vuelve conmigo si encuentras el poblado de los Elfos Oscuros.  En realidad estaría MUY interesada en saber si ellos están detrás de esto.  ¡Buena suerte!}{}{182}{}{qu1046 1}
+{900}{¡Bueno! ¡Yo volver si encontrar ellos, hermosa elfa!  ¡Adiós!}{}{-4}{}{0}{qu1046 2}
+{902}{Ojalá pudiera ayudarte más.  Encuentra a Renford A. Terwilliger... Puede que esté en una de las grandes ciudades humanas.  ¡Buena suerte!}{Ojalá pudiera ayudarte más.  Encuentra a Renford A. Terwilliger... Puede que esté en una de las grandes ciudades humanas.  ¡Buena suerte!}{}{183}{}{}
+{904}{¡Los encontraste!  ¡Felicidades!  ¡Tal vez tu estado mental no sea un obstáculo tan grande como creía!  ¿Y encontraste a M'in Gorad?}{¡Los encontraste!  ¡Felicidades!  ¡Tal vez tu estado mental no sea un obstáculo tan grande como creía!  ¿Y encontraste a M'in Gorad?}{}{184}{}{qu1046 4}
+{905}{Uh... no. Yo no hablar con M'in Gorad.}{}{-4}{gf1097 0, gf1099 0}{912}{}
+{906}{Uh... Yo no hablar con M'in Gorad...  ¡Pero encontrar papel! [Le cuentas lo de la nota.]}{}{-4}{gf1097 0, gf1099 1}{918}{}
+{907}{¡Sí!  Yo matar ella, ¡también!}{}{-4}{gf1097 1}{928}{}
+{908}{Uh... Yo querer marchar ahora.}{}{-4}{}{0}{}
+{912}{¿No has obtenido información en el poblado?}{¿No has obtenido información en el poblado?}{}{185}{}{}
+{913}{Uhhh... Ummm... Ooohhh..}{}{-4}{}{915}{}
+{915}{Entonces tendrás que volver cuando tengas algo más.  Vuélvete a ir.  Encuentra a M'in Gorad o algo que nos ayude a descubrir que está ocurriendo aquí.  (A lo mejor toda esta historia no es más que las delirantes divagaciones de un idiota.  Espero que éste sea el caso.)  Buena suerte...}{Entonces tendrás que volver cuando tengas algo más.  Vuélvete a ir.  Encuentra a M'in Gorad o algo que nos ayude a descubrir que está ocurriendo aquí.  (A lo mejor toda esta historia no es más que las delirantes divagaciones de un idiota.  Espero que éste sea el caso.)  Buena suerte...}{}{186}{}{}
+{916}{A-diós...}{}{-4}{}{0}{}
+{918}{Interesante.  Al parecer, el Clan Montaña Negra fue desterrado para ayudar a Arronax a debilitar las defensas.  Va a regresar de verdad.  Nosotros, los elfos, somos una raza mágica, y conocemos bien el sentido de las runas y profecías, pero jamás llegué a creerlo del todo... No obstante, debemos actuar.}{Interesante.  Al parecer, el Clan Montaña Negra fue desterrado para ayudar a Arronax a debilitar las defensas.  Va a regresar de verdad.  Nosotros, los elfos, somos una raza mágica, y conocemos bien el sentido de las runas y profecías, pero jamás llegué a creerlo del todo... No obstante, debemos actuar.}{}{187}{}{}
+{919}{¿Qué suponer nosotros hacer, hermosa Alfombra?}{}{-4}{}{922}{}
+{920}{Uh... ¿Cuálo Arronax?}{}{-4}{}{935}{}
+{922}{Cuando partiste a buscar a los Elfos Oscuros, hablé de ti con mi madre, la Dama de Plata.  Ella dijo que si regresabas, era MUY importante que hablaras con ella...}{Cuando partiste a buscar a los Elfos Oscuros, hablé de ti con mi madre, la Dama de Plata.  Ella dijo que si regresabas, era MUY importante que hablaras con ella...}{}{188}{}{gf1098 1}
+{923}{¿Da-m-m-a de Pl-la-ntt-a...?}{}{-4}{}{925}{}
+{925}{Sí, la Dama de Plata.  Ve con ella... está justo tras la gran puerta que hay detrás de mí.  Ve al grano... pregúntale qué se supone que tienes que a hacer a continuación. Con suerte, ella tendrá la respuesta que necesitamos.  Vuelve conmigo cuando hayas hablado con ella...}{Sí, la Dama de Plata.  Ve con ella... está justo tras la gran puerta que hay detrás de mí.  Ve al grano... pregúntale qué se supone que tienes que a hacer a continuación. Con suerte, ella tendrá la respuesta que necesitamos.  Vuelve conmigo cuando hayas hablado con ella...}{}{189}{}{lf20 1, gf1098 1}
+{926}{¡Dacuerdo!  ¡Yo volver después!}{}{-4}{}{0}{}
+{928}{¿Ella?  ¿Era una mujer? [Sus ojos centellean de ira.]  Es una pena que te encargaras de ella.  Me hubiera gustado haber conocido a esa M'in Gorad.  Da igual... ¿Qué te dijo?}{¿Ella?  ¿Era una mujer? [Sus ojos centellean de ira.]  Es una pena que te encargaras de ella.  Me hubiera gustado haber conocido a esa M'in Gorad.  Da igual... ¿Qué te dijo?}{}{190}{}{}
+{929}{Uh... Ella sólo decir... Uh... ¿A-a-ar-r-oz-nac-s?}{}{-4}{gf1099 0}{932}{}
+{930}{No decir mucho... ¡Pero yo encontrar papel! [Se lo cuentas.]}{}{-4}{gf1099 1}{918}{}
+{932}{¡Arronax!  ¿Dijo Arronax?}{¡Arronax!  ¿Dijo Arronax?}{}{191}{}{}
+{933}{¡Sí!  ¡Arronax!  Uh... ¿Cuálo Arronax?}{}{-4}{}{935}{}
+{935}{Arronax es un antiguo elfo, amigo mío.  Un antiguo elfo que fue desterrado... expulsado... hace muchos años.  Parece que va a regresar, tal y como decían las profecías.  Si tienes más preguntas sobre él, ve a cualquier templo Panarii.  Los sacerdotes que hay allí pueden ayudarte...}{Arronax es un antiguo elfo, amigo mío.  Un antiguo elfo que fue desterrado... expulsado... hace muchos años.  Parece que va a regresar, tal y como decían las profecías.  Si tienes más preguntas sobre él, ve a cualquier templo Panarii.  Los sacerdotes que hay allí pueden ayudarte...}{}{192}{}{}
+{936}{¿Pa-n-na-r-ii?}{}{-4}{}{938}{}
+{938}{Olvídalo.  Estoy segura de que lo entenderás.}{Olvídalo.  Estoy segura de que lo entenderás.}{}{193}{}{}
+{939}{¿Qué suponer nosotros hacer, hermosa elfa?}{}{-4}{}{922}{}
+{941}{Lo sé, lo sé... ¡Pero debes hablar con mi madre ahora!  Vuelve cuando hayas terminado...}{Lo sé, lo sé... ¡Pero debes hablar con mi madre ahora!  Vuelve cuando hayas terminado...}{}{194}{}{}
+{943}{¿Lo hiciste?  ¿Y qué te contó?}{¿Lo hiciste?  ¿Y qué te contó?}{}{195}{}{}
+{944}{Uh... respuesta... Uh... ¿Nas-r-u-d-in-n...?}{}{-4}{}{946}{}
+{946}{¿Tu respuesta está con Nasrudin?  Que raro, mi simplón amigo.  Nasrudin lleva muerto más de 2000 años...}{¿Tu respuesta está con Nasrudin?  Que raro, mi simplona amiga.  Nasrudin lleva muerto más de 2000 años...}{}{196}{}{}
+{947}{Uhhh... Ummm.. Ooohhh..}{}{-4}{}{949}{}
+{949}{Sí, sí.  Yo siento lo mismo.  [Se ríe.]  Yo te recomendaría que empezaras tu búsqueda en el Primer Templo de los Panarii en Caladon.  Ellos tendrán más información sobre Nasrudin y Arronax que yo. Buena suerte, y buen viaje.  Mi corazón y mi espíritu te acompañarán...}{Sí, sí.  Yo siento lo mismo.  [Se ríe.]  Yo te recomendaría que empezaras tu búsqueda en el Primer Templo de los Panarii en Caladon.  Ellos tendrán más información sobre Nasrudin y Arronax que yo. Buena suerte, y buen viaje.  Mi corazón y mi espíritu te acompañarán...}{}{197}{}{lf21 1, ru 2056}
+{950}{¡Yo encontrar Nasrudin, hermosa elfa!  ¡A-diós!}{}{-4}{}{0}{}
+{952}{Sí, estoy segura de que lo harás.  Recuerda... Ve al Primer Templo de los Panarii en Caladon... Allí encontrarás más información sobre Nasrudin y Arronax... ¡Buena suerte!}{Sí, estoy segura de que lo harás.  Recuerda... Ve al Primer Templo de los Panarii en Caladon... Allí encontrarás más información sobre Nasrudin y Arronax... ¡Buena suerte!}{}{198}{}{}
+{960}{[El espíritu de Alondra te mira con frialdad.]  Así que tengo a un asesino ante mí.  Mi asesino.  ¿Y tienes la osadía de invocarme?  Ahora resido en las tierras de mi madre.  No tienes poder sobre mí...}{[El espíritu de Alondra te mira con frialdad.]  Así que tengo a una asesina ante mí.  Mi asesina.  ¿Y tienes la osadía de invocarme?  Ahora resido en las tierras de mi madre.  No tienes poder sobre mí...}{}{199}{}{}
+{961}{¿Entonces por qué estás aquí?  Márchate...}{}{5}{}{963}{}
+{962}{E:}{}{5}{}{0}{}
+{963}{Sabes que no puedo.   Pero no tengo intención de ayudarte más.  Puedo esperar aquí por mucho tiempo...}{Sabes que no puedo.   Pero no tengo intención de ayudarte más.  Puedo esperar aquí por mucho tiempo...}{}{200}{}{}
+{964}{Sólo necesito una respuesta, Alondra. }{}{5}{}{966}{}
+{965}{E:}{}{5}{}{0}{}
+{966}{¿Y por qué debería responder, asesino de elfos?  [Se ríe, amargamente.]  No, perdóname.  Por favor... haz tu pregunta.}{¿Y por qué debería responder, asesino de elfos?  [Se ríe, amargamente.]  No, perdóname.  Por favor... haz tu pregunta.}{}{201}{}{}
+{967}{¿Dónde puedo encontrar a M'in Gorad?}{}{5}{}{969}{}
+{968}{E:}{}{5}{}{0}{}
+{969}{[Alondra se queda callada durante un buen rato.  Luego comienza a reír, de forma maliciosa, sin sentimiento.]  Busca al único que amo, asesino.  Busca al único que amo...}{[Alondra se queda callada durante un buen rato.  Luego comienza a reír, de forma maliciosa, sin sentimiento.]  Busca al único que amo, asesina.  Busca al único que amo...}{}{202}{}{}
+{970}{¿Quién?  ¿Quién es?}{}{5}{}{972}{}
+{971}{E:}{}{5}{}{0}{}
+{972}{[Alondra calla.  No dice nada...]}{[Alondra calla.  No dice nada...]}{}{203}{}{lf16 1}
+{973}{¡Alondra!  ¿Quién es?}{}{5}{}{972}{}
+{974}{E:}{}{5}{}{0}{}
+{975}{[Alondra calla.  No dice nada...]}{[Alondra calla.  No dice nada...]}{}{204}{}{}
+{977}{Has tratado con ellos, ¿verdad?  ¡Con los Elfos Oscuros!  Puedo notarlo... ¡Has aceptado ayudarlos! No puedo creerlo.  Creí que eras diferente...}{Has tratado con ellos, ¿verdad?  ¡Con los Elfos Oscuros!  Puedo notarlo... ¡Has aceptado ayudarlos! No puedo creerlo.  Creí que eras diferente...}{}{205}{}{}
+{978}{¡Yo sólo hacer eso para volver aquí...!}{}{-4}{}{981}{}
+{979}{Uh... ¿Y qué?  ¿Qué hacer TÚ sobre ello?}{}{-4}{}{981}{}
+{981}{[Alondra da un paso atrás, cerrando con fuerza sus puños.]  Haz tu elección ahora mismo.  ¿Estás con nosotros o en contra?}{[Alondra da un paso atrás, cerrando con fuerza sus puños.]  Haz tu elección ahora mismo.  ¿Estás con nosotros o en contra?}{}{206}{}{}
+{982}{¡Bueno!  ¡Bueno!  ¡Yo contigo!  ¡Contigo!}{}{-4}{}{989}{}
+{983}{¡Yo no tener que hacer lo que tú decir, chica elfa!}{}{-4}{}{985}{}
+{985}{[El aire que rodea a Alondra empieza a resplandecer con un brillo carmesí... al igual que sus ojos.]  ¡Elige! ¡Ahora!}{[El aire que rodea a Alondra empieza a resplandecer con un brillo carmesí... al igual que sus ojos.]  ¡Elige! ¡Ahora!}{}{207}{}{}
+{986}{¡Bien!  ¡Yo contigo!}{}{-4}{}{989}{}
+{987}{Que pena yo tener que matar a ti, chica elfa...}{}{-4}{}{}{co, fl 820}
+{989}{Bien... [Se calma.]  Te creo, @PCNAME@.  Pero debes demostrarme que no estás aliado con los Elfos Oscuros.  Ve.  Mata a M'in Gorad y vuelve...}{Bien... [Se calma.]  Te creo, @PCNAME@.  Pero debes demostrarme que no estás aliada con los Elfos Oscuros.  Ve.  Mata a M'in Gorad y vuelve...}{}{208}{}{}
+{990}{Uh... ¡Yo tener que hablar contigo primero!}{}{-4}{}{992}{}
+{992}{¡Ahora! No hablaré más contigo hasta que lo hayas hecho.  Y no vuelvas hasta que M'in Gorad esté muerta.}{¡Ahora! No hablaré más contigo hasta que lo hayas hecho.  Y no vuelvas hasta que M'in Gorad esté muerta.}{}{209}{}{}
+{993}{Bien.  Yo marchar ahora...}{}{-4}{}{0}{gf2002 1}
+{1040}{¿En qué puedo ayudarte?}{¿En qué puedo ayudarte?}{}{210}{}{}
+{1041}{B:}{}{5}{wa 0}{}{}
+{1042}{Tengo unas cuantas preguntas para ti, Alondra...}{}{5}{wa 0}{1079}{}
+{1043}{Me gustaría que hicieras algo por mí, Alondra...}{}{5}{wa 0}{1161}{}
+{1045}{Ya puedes dejar de esperar, Alondra...}{}{5}{wa 1, pa -6613}{1198}{uw 0 1169}
+{1046}{Ya puedes dejar de esperar, Alondra...}{}{5}{wa 1, pa 6613}{1183}{}
+{1047}{E:}{}{5}{}{0}{}
+{1048}{Ein...}{}{-4}{}{}{fl 1070}
+{1070}{[Alondra te mira fijamente con arrogancia, visiblemente enfadada por tu actual estado mental.  No dice nada.]}{[Alondra te mira fijamente con arrogancia, visiblemente enfadada por tu actual estado mental.  No dice nada.]}{}{}{}{}
+{1079}{Entonces te contestaré lo mejor que pueda...}{Entonces te contestaré lo mejor que pueda...}{}{211}{}{}
+{1080}{Me gustaría saber algunas cosas sobre ti, Alondra...}{}{1}{}{}{ce}
+{1094}{¿Qué me puedes contar de Arronax, Alondra?}{}{1}{ss 15, ss -15, lf12 0}{1400}{}
+{1095}{¿Qué me puedes contar de Arronax, Alondra?}{}{1}{ss 15, ss -15, lf12 1}{1404}{}
+{1097}{¿Qué sabes sobre Nasrudin, Alondra?}{}{1}{ss 16, ss -16}{1408}{}
+{1100}{¿Qué sabes del anillo de Brodgar, Alondra?}{}{1}{ss 19, ss -19}{1412}{}
+{1102}{¿Qué sabes del Vacío, Alondra?}{}{1}{ss 21, ss -21}{1416}{}
+{1104}{Alondra, ¿qué sabes de Kerghan?}{}{1}{ss 22, ss -22}{1420}{}
+{1105}{¡Alondra!  ¿Qué vamos a hacer ahora?}{}{1}{ss 24, ss -24}{1429}{}
+{1107}{¿Qué sabes de este lugar?}{}{1}{ia 21, lf12 0, gf2364 0}{1213}{}
+{1108}{¿Qué sabes de este lugar?}{}{1}{ia 21, lf12 1, gf2364 1}{1217}{}
+{1110}{¿Qué sabes de este lugar?}{}{1}{ia 4, lf12 0, gf2364 0}{1221}{}
+{1113}{¿Qué sabes de este lugar?}{}{1}{ia 4, lf12 1, gf2364 1}{1225}{}
+{1116}{¿Qué sabes de este lugar?}{}{1}{ia 9}{1239}{}
+{1118}{¿Qué sabes de este lugar?}{}{1}{ia 11, lf12 0, gf2364 0}{1243}{}
+{1119}{¿Qué sabes de este lugar?}{}{1}{ia 11, lf12 1, gf2364 1}{1247}{}
+{1122}{¿Qué sabes de este lugar?}{}{1}{ia 16}{1257}{}
+{1124}{¿Qué sabes de este lugar?}{}{1}{ia 3, lf12 0, gf2364 0}{1261}{}
+{1125}{¿Qué sabes de este lugar?}{}{1}{ia 3, lf12 1, gf2364 1, lf26 0}{1265}{lf26 1}
+{1126}{¿Qué sabes de este lugar?}{}{1}{ia 22}{1290}{}
+{1127}{¿Qué sabes de este lugar?}{}{1}{ia 23,lf12 0, gf2364 0}{1294}{}
+{1128}{¿Qué sabes de este lugar?}{}{1}{ia 23, lf12 1, gf2364 1}{1298}{}
+{1129}{Alondra, parece que estás molesta conmigo.  ¿Hay algo que yo pueda hacer?}{}{1}{re -20}{1140}{}
+{1130}{E:}{}{1}{}{0}{}
+{1140}{[Alondra te dirige una fulminante mirada.]  Este viaje no está saliendo como yo planeé. En absoluto.  Como compañera, puede que haya sido muy insensata al elegirte.  Debo decir, sin embargo, que un buen trago de Agua de Manantial Élfico siempre me ayuda a ver las cosas de forma diferente...}{[Alondra te dirige una fulminante mirada.]  Este viaje no está saliendo como yo planeé. En absoluto.  Como compañera, puede que haya sido muy insensata al elegirte.  Debo decir, sin embargo, que un buen trago de Agua de Manantial Élfico siempre me ayuda a ver las cosas de forma diferente...}{}{253}{}{}
+{1141}{Querida Alondra, ¿estás segura de sentirte así...?}{}{1}{ch 20}{1147}{re +20}
+{1142}{Pues es una suerte, Alondra, porque da la casualidad de que tengo un poco precisamente aquí...}{}{1}{in 3615, ch -19}{-53}{re +20}
+{1143}{Interesante.  Trataré de conseguirte un poco...}{}{1}{ni 3615, ch -19}{1156}{}
+{1144}{Hummm.  Está bien tener deseos, aunque sean estupideces...}{}{1}{}{}{gf2364  0, re -5, fl 1159}
+{1147}{[Alondra trata de luchar contra tu poderoso carisma, pero fracasa.]  Sí, supongo que tienes razón.  Tal vez estaba siendo un poco quisquillosa. Sigamos adelante...}{[Alondra trata de luchar contra tu poderoso carisma, pero fracasa.]  Sí, supongo que tienes razón.  Tal vez estaba siendo un poco quisquillosa. Sigamos adelante...}{}{254}{}{}
+{1148}{Sí, sigamos...}{}{1}{}{0}{}
+{1150}{[Alondra coge la botella, vaciándola de un sólo trago.]  Ah, ¡sí!  Esto está mucho mejor.  Tengo que admitir que estoy de mucho mejor humor.  Gracias...}{[Alondra coge la botella, vaciándola de un sólo trago.]  Ah, ¡sí!  Esto está mucho mejor.  Tengo que admitir que estoy de mucho mejor humor.  Gracias...}{}{255}{}{}
+{1151}{Me preguntaba si te gustaría unirte a mí de nuevo, Alondra.}{}{1}{pa -6613, pa -6426}{1198}{jo 0 1201}
+{1152}{Me preguntaba si te gustaría unirte a mí de nuevo, Alondra.}{}{1}{pa 6613, pa -6426}{1183}{}
+{1153}{De nada.  ¿Vamos...?}{}{1}{}{0}{}
+{1156}{Bien.  Y espero que sea más bien pronto que tarde, amigo mío...}{Bien.  Y espero que sea más bien pronto que tarde, amiga mía...}{}{256}{}{}
+{1157}{Lo consideraré, amiga mía.  Vamos...}{}{1}{}{0}{}
+{1159}{¡Bien!  Si así es como van a ir las cosas por aquí, no puedo decir por cuánto más tiempo estaré viajando contigo...}{¡Bien!  Si así es como van a ir las cosas por aquí, no puedo decir por cuánto más tiempo estaré viajando contigo...}{}{257}{}{}
+{1161}{¿Sí?  ¿Qué te gustaría que hiciera?}{¿Sí?  ¿Qué te gustaría que hiciera?}{}{212}{}{}
+{1162}{Aléjate, Alondra.}{}{1}{}{0}{so}
+{1163}{Ven un poco más cerca, Alondra.}{}{1}{}{0}{sc}
+{1164}{Espera aquí un momento...}{}{1}{wa 0}{1172}{wa}
+{1165}{Ya puedes dejar de esperar Alondra.}{}{1}{wa 1, pa -6613}{1198}{uw 0 1169}
+{1166}{Ya puedes dejar de esperar Alondra.}{}{1}{wa 1, pa 6613}{1183}{}
+{1167}{Creo que sería mejor que abandonaras el grupo.}{}{1}{}{1174}{lv}
+{1168}{[Volver]}{}{1}{}{1040}{}
+{1169}{Estoy dispuesta a partir cuando tú lo estés...}{Estoy dispuesta a partir cuando tú lo estés...}{}{213}{}{}
+{1170}{E:}{}{1}{}{0}{}
+{1172}{Sí, te esperaré aquí.  Pero procura no hacerme esperar demasiado tiempo...}{Sí, te esperaré aquí.  Pero procura no hacerme esperar demasiado tiempo...}{}{214}{}{}
+{1173}{E:}{}{1}{}{0}{}
+{1174}{¿Qué?  Yo... bueno, supongo que la decisión es tuya.  Que tengas buena suerte, allá a donde te lleven tus viajes...}{¿Qué?  Yo... bueno, supongo que la decisión es tuya.  Que tengas buena suerte, allá a donde te lleven tus viajes...}{}{215}{}{lf31 1}
+{1175}{E:}{}{1}{}{0}{}
+{1176}{Hola. [Alondra parece un poco distante.]  ¿Qué te trae de regreso?  ¿Pasabas por aquí o era por algo en particular...?}{Hola. [Alondra parece un poco distante.]  ¿Qué te trae de regreso?  ¿Pasabas por aquí o era por algo en particular...?}{}{216}{}{}
+{1177}{Me preguntaba si te gustaría unirte de nuevo a mí, Alondra.}{}{5}{pa -6613}{1198}{jo 0 1201}
+{1178}{Me preguntaba si te gustaría unirte de nuevo a mí, Alondra.}{}{5}{pa 6613}{1183}{}
+{1179}{Alondra, pareces molesta conmigo.  ¿Hay algo que yo pueda hacer?}{}{5}{re -20}{1140}{}
+{1180}{E:}{}{5}{}{0}{}
+{1181}{Duh...}{}{-4}{}{}{fl 1070}
+{1183}{[Alondra mira duramente a Z'an Al'urin.]  Yo no voy a ninguna parte con la Elfa Oscura.  Si ella está contigo, entonces yo no... Así de simple.}{[Alondra mira duramente a Z'an Al'urin.]  Yo no voy a ninguna parte con la Elfa Oscura.  Si ella está contigo, entonces yo no... Así de simple.}{}{217}{}{}
+{1184}{Alondra, no me cabe duda de que mi presencia eclipsa a la de Z'an Al'urin...}{}{1}{ch 20}{1195}{}
+{1185}{¡Alondra!  ¡Ella no es como los demás!  ¿No me crees?}{}{1}{ch -19, lf23 0}{1189}{lf23 1}
+{1186}{Te elijo a ti, Alondra.  Espera un momento, y me libraré de ella...}{}{1}{lf23 1}{0}{}
+{1187}{Entonces me parece que vas a marcharte, Alondra...}{}{1}{lf23 1}{1174}{lf12 0, gf2364 0, lv}
+{1188}{E:}{}{1}{lf23 1}{0}{}
+{1189}{Lo siento, pero no tienes ni idea de lo que son capaces de hacer los de su raza.  ¡Piénsalo!  ¡Todo lo que ha sucedido ha sido causado por la maldad de los Elfos Oscuros!}{Lo siento, pero no tienes ni idea de lo que son capaces de hacer los de su raza.  ¡Piénsalo!  ¡Todo lo que ha sucedido ha sido causado por la maldad de los Elfos Oscuros!}{}{218}{}{}
+{1190}{¡Sí, pero Z'an Al'urin no tiene nada que ver con ello...!}{}{1}{}{1192}{}
+{1192}{Ella es una Elfa Oscura, y eso es todo lo que importa.  ¿No ha vivido con ellos?  ¿No ha recibido sus enseñanzas?  ¡No puedes confiar en ella!  Se volverá contra ti... ella sólo sirve a sus propios fines.  Mírale a los ojos y dime que no es verdad...}{Ella es una Elfa Oscura, y eso es todo lo que importa.  ¿No ha vivido con ellos?  ¿No ha recibido sus enseñanzas?  ¡No puedes confiar en ella!  Se volverá contra ti... ella sólo sirve a sus propios fines.  Mírale a los ojos y dime que no es verdad...}{}{219}{}{}
+{1193}{[Escuchas.]}{}{1}{}{-17}{}
+{1195}{[Alondra parece estar en un dilema, pero asiente con la cabeza.]  Sí, estás en lo cierto.  Podría pasar por alto el hecho de hayas tenido tratos con esa... basura...}{[Alondra parece estar en un dilema, pero asiente con la cabeza.]  Sí, estás en lo cierto.  Podría pasar por alto el hecho de hayas tenido tratos con esa... basura...}{}{220}{}{}
+{1196}{Entonces, ¿volverás a unirte a mí?}{}{1}{pa -6426}{1198}{jo 0 1201}
+{1197}{Bien, y ahora Z'an Al'urin...}{}{1}{pa 6426}{-41}{}
+{1198}{¿Había alguna cosa más?}{¿Había alguna cosa más?}{}{221}{}{}
+{1199}{E:}{}{1}{}{0}{}
+{1201}{[Alondra aparenta indiferencia...]  Bueno, supongo.  [... Pero luego exhibe una resplandeciente sonrisa.]  Sí, claro que me uniré a ti.  Sé que verás lo equivocado de tu comportamiento tarde o temprano.  ¿Vamos...?}{[Alondra aparenta indiferencia...]  Bueno, supongo.  [... Pero luego exhibe una resplandeciente sonrisa.]  Sí, claro que me uniré a ti.  Sé que verás lo equivocado de tu comportamiento tarde o temprano.  ¿Vamos...?}{}{222}{}{lf31 0}
+{1202}{E:}{}{1}{}{0}{}
+{1203}{[Los ojos de Alondra centellean.]  ¡Tienes el descaro de volver a por mí después de hacerme esperar todo este tiempo!  ¡A mí no se me trata así!  ¡Ya puedes dar media vuelta y volver por donde viniste...!}{[Los ojos de Alondra centellean.]  ¡Tienes el descaro de volver a por mí después de hacerme esperar todo este tiempo!  ¡A mí no se me trata así!  ¡Ya puedes dar media vuelta y volver por donde viniste...!}{}{223}{}{}
+{1204}{Por favor, Alondra... Perdóname.  ¿Te gustaría unirte a mí de nuevo?}{}{5}{pa -6613}{1198}{jo 0 1209}
+{1205}{Por favor, Alondra... Perdóname.  ¿Te gustaría unirte a mí de nuevo?}{}{5}{pa 6613}{1183}{}
+{1206}{Alondra, pareces molesta conmigo.  ¿Hay algo que yo pueda hacer?}{}{5}{re -20}{1140}{}
+{1207}{E:}{}{5}{}{0}{}
+{1208}{Duh...}{}{-4}{}{}{fl 1070}
+{1209}{[Te dirige una gélida mirada.]  Sí, viajaré contigo.  Pero si vuelves a tratarme de esa forma otra vez... bueno, la próxima vez no saldrás tan bien parado... }{[Te dirige una gélida mirada.]  Sí, viajaré contigo.  Pero si vuelves a tratarme de esa forma otra vez... bueno, la próxima vez no saldrás tan bien parada... }{}{224}{}{}
+{1210}{E:}{}{1}{}{0}{}
+{1213}{¿No es esto Tarant?  Renford solía hablarme de ella, y me rogaba que viniera a visitarle aquí...}{¿No es esto Tarant?  Renford solía hablarme de ella, y me rogaba que viniera a visitarle aquí...}{}{225}{}{}
+{1214}{K:}{}{1}{}{1040}{}
+{1215}{E:}{}{1}{}{0}{}
+{1217}{¿No es esto Tarant?  Renford solía hablarme de ella, y me rogaba que viniera a visitarle aquí... [Te mira, susurrando.]  Claro que estoy muy contenta de estar aquí contigo...}{¿No es esto Tarant?  Renford solía hablarme de ella, y me rogaba que viniera a visitarle aquí... [Te mira, susurrando.]  Claro que estoy muy contenta de estar aquí contigo...}{}{226}{}{}
+{1218}{K:}{}{1}{}{1040}{}
+{1219}{E:}{}{1}{}{0}{}
+{1221}{Esto es Caladon.  Aquí está el Primer Templo Panarii.  Si buscamos respuestas sobre Nasrudin, entonces es dónde deberíamos ir...}{Esto es Caladon.  Aquí está el Primer Templo Panarii.  Si buscamos respuestas sobre Nasrudin, entonces es dónde deberíamos ir...}{}{227}{}{}
+{1222}{K:}{}{1}{}{1040}{}
+{1223}{E:}{}{1}{}{0}{}
+{1225}{Esto es Caladon.  Aquí está el Primer Templo Panarii.  Si buscamos respuestas sobre Nasrudin, entonces es dónde deberíamos ir...  [Se recuesta contra ti, susurrando.]  He oído que un paseo de noche por el malecón es impresionante, y no puedo pensar en nadie más con quien quisiera verlo... Si no hubiera tantas cosas por hacer.}{Esto es Caladon.  Aquí está el Primer Templo Panarii.  Si buscamos respuestas sobre Nasrudin, entonces es dónde deberíamos ir...  [Se recuesta contra ti, susurrando.]  He oído que un paseo de noche por el malecón es impresionante, y no puedo pensar en otra persona con quien quisiera verlo... Si no hubiera tantas cosas por hacer.}{}{228}{}{}
+{1226}{Alondra, deja de ser tan tonta.  ¡Tenemos un mundo que salvar!}{}{5}{lf25 0}{1231}{lf12 0, gf2364 0, re -10, lf25 1}
+{1227}{Y yo no puedo imaginar ALGO más impresionante que tú...}{}{5}{lf25 0}{1235}{re +10, lf25 1}
+{1228}{K:}{}{1}{}{1040}{}
+{1229}{E:}{}{1}{}{0}{}
+{1231}{[Se pone rígida.]  S-sí, por supuesto.  Tan tonta como para hacerte perder tu precioso tiempo.  No volverá a suceder...}{[Se pone rígida.]  S-sí, por supuesto.  Tan tonta como para hacerte perder tu precioso tiempo.  No volverá a suceder...}{}{229}{}{}
+{1232}{K:}{}{1}{}{1040}{}
+{1233}{E:}{}{1}{}{0}{}
+{1235}{Mmmm.  Me estás poniendo difícil seguir con lo que nos ocupa ahora.  Tú y yo tendremos que volver aquí cuando nuestro viaje haya concluido...}{Mmmm.  Me estás poniendo difícil seguir con lo que nos ocupa ahora.  Tú y yo tendremos que volver aquí cuando nuestro viaje haya concluido...}{}{230}{}{}
+{1236}{K:}{}{1}{}{1040}{}
+{1237}{E:}{}{1}{}{0}{}
+{1239}{Estamos en las cavernas del Clan Rueda, hogar del Rey de los Enanos.  Las casas enanas no me gustan demasiado... son tan... limitadas.  Me siento tan encerrada. Y, como probablemente ya sabes, enanos y elfos no nos podemos ver.  Nosotros somos criaturas de magia, y ellos... bueno... ellos son enanos...}{Estamos en las cavernas del Clan Rueda, hogar del Rey de los Enanos.  Las casas enanas no me gustan demasiado... son tan... limitadas.  Me siento tan encerrada. Y, como probablemente ya sabes, enanos y elfos no nos podemos ver.  Nosotros somos criaturas de magia, y ellos... bueno... ellos son enanos...}{}{231}{}{}
+{1240}{K:}{}{1}{}{1040}{}
+{1241}{E:}{}{1}{}{0}{}
+{1243}{Ésta es la legendaria Tulla... La Ciudad de los Magos.  Es una hermosa ciudad, llena de magia y cosas maravillosas.  Aquí, el mago maestro es Simeon Tor... quizás debiéramos ir en su busca...}{Ésta es la legendaria Tulla... La Ciudad de los Magos.  Es una hermosa ciudad, llena de magia y cosas maravillosas.  Aquí, el mago maestro es Simeon Tor... quizás debiéramos ir en su busca...}{}{232}{}{}
+{1244}{K:}{}{1}{}{1040}{}
+{1245}{E:}{}{1}{}{0}{}
+{1247}{Ésta es la legendaria Tulla... La Ciudad de los Magos.  Es una hermosa ciudad, llena de magia y cosas maravillosas.  Aquí, el mago maestro es Simeon Tor... quizás debiéramos ir en su busca...  [Luego, cuchichea.]  Sabes, éste es realmente un lugar maravilloso... Y aún más porque estás aquí conmigo...}{Ésta es la legendaria Tulla... La Ciudad de los Magos.  Es una hermosa ciudad, llena de magia y cosas maravillosas.  Aquí, el mago maestro es Simeon Tor... quizás debiéramos ir en su busca...  [Luego, cuchichea.]  Sabes, éste es realmente un lugar maravilloso... Y aún más porque estás aquí conmigo...}{}{233}{}{}
+{1248}{Alondra, deja de ser tan tonta.  ¡Tenemos un mundo que salvar!}{}{5}{lf26 0}{1231}{lf12 0, gf2364 0, re -10, lf26 1}
+{1249}{Y tú conmigo, queridísima Alondra...}{}{5}{lf26 0}{1253}{re +5, lf26 1}
+{1250}{K:}{}{1}{}{1040}{}
+{1251}{E:}{}{1}{}{0}{}
+{1253}{Y tú siempre dices las cosas más maravillosas, también.  [Mirando a izquierda y derecha y sonrojándose.]  Volvamos a lo que estamos haciendo...}{Y tú siempre dices las cosas más maravillosas, también.  [Mirando a izquierda y derecha y sonrojándose.]  Volvamos a lo que estamos haciendo...}{}{234}{}{}
+{1254}{K:}{}{1}{}{1040}{}
+{1255}{E:}{}{1}{}{0}{}
+{1257}{Esto es T'sen-Ang, el hogar de los Elfos Oscuros.  Su mera presencia me repugna.  Abandonemos este lugar lo antes posible...}{Esto es T'sen-Ang, el hogar de los Elfos Oscuros.  Su mera presencia me repugna.  Abandonemos este lugar lo antes posible...}{}{235}{}{}
+{1258}{K:}{}{1}{}{1040}{}
+{1259}{E:}{}{1}{}{0}{}
+{1261}{Creo que esto es Raíz Negra... una pequeña ciudad pesquera de la costa oriental.  No sé mucho de ella, me temo...}{Creo que esto es Raíz Negra...una pequeña ciudad de marineros en la costa Oriental.  No sé mucho sobre esto, Lo siento...}{}{236}{}{}
+{1262}{K:}{}{1}{}{1040}{}
+{1263}{E:}{}{1}{}{0}{}
+{1265}{Creo que esto es Raíz Negra... Una pequeña ciudad pesquera de la costa oriental.  No sé mucho de ella, me temo... [Se recuesta contra ti, murmurando.]  He estado pensando en ti... Q-quiero decir, en nosotros.  Después de que esto acabe, quiero decir...}{Creo que esto es Raíz Negra... una pequeña ciudad pesquera de la costa oriental.  No sé mucho de ella, me temo... [Se recuesta contra ti, murmurando.]  He estado pensando en ti... Q-quiero decir, en nosotros.  Después de que esto acabe, quiero decir...}{}{237}{}{}
+{1266}{¡Alondra!  ¡Concéntrate en lo que estamos haciendo aquí...!}{}{5}{}{1231}{lf12 0, gf2364 0, re -10}
+{1267}{¿Sí?  ¿En qué has estado pensando...?}{}{5}{}{1271}{}
+{1268}{K:}{}{1}{}{1040}{}
+{1269}{E:}{}{1}{}{0}{}
+{1271}{Oh... En nada.  Es que... bueno, estoy disfrutando realmente de tu compañía.  Quizás podríamos pasar algún tiempo juntos cuando nos hayamos encargado de todo...  Quiero decir, sólo si te gustase...}{Oh... En nada.  Es que... bueno, estoy disfrutando realmente de tu compañía.  Quizás podríamos pasar algún tiempo juntos cuando nos hayamos encargado de todo...  Quiero decir, sólo si te gustase...}{}{238}{}{}
+{1272}{Olvídalo.  Esto es estrictamente un asunto de aventuras...}{}{1}{}{1278}{lf12 0, gf2364 0, re -10}
+{1273}{Quizás.  Hablaremos de ello cuando todo esto haya acabado...}{}{1}{}{1282}{}
+{1274}{Por supuesto.  ¿Cómo podría querer otra cosa...?}{}{1}{}{1286}{}
+{1275}{K:}{}{1}{}{1040}{}
+{1276}{E:}{}{1}{}{0}{}
+{1278}{[Fríamente.]  Oh.  Entiendo.  Siento haberlo mencionado.  Pongámonos en marcha...}{[Fríamente.]  Oh.  Entiendo.  Siento haberlo mencionado.  Pongámonos en marcha...}{}{239}{}{}
+{1279}{K:}{}{1}{}{1040}{}
+{1280}{E:}{}{1}{}{0}{}
+{1282}{De acuerdo.  Pero me gustaría tener esa conversación, en serio...}{De acuerdo.  Pero me gustaría tener esa conversación, en serio...}{}{240}{}{}
+{1283}{K:}{}{1}{}{1040}{}
+{1284}{E:}{}{1}{}{0}{}
+{1286}{[Se sonroja.]  Tú... me haces muy feliz.  Incluso a la vista de todo lo que hay ante nosotros.  Muchísimas gracias...}{[Se sonroja.]  Tú... me haces muy feliz.  Incluso a la vista de todo lo que hay ante nosotros.  Muchísimas gracias...}{}{241}{}{}
+{1287}{K:}{}{1}{}{1040}{}
+{1288}{E:}{}{1}{}{0}{}
+{1290}{Creo que éstas son las ruinas de la antigua Vendigroth.  Siempre han habido rumores y leyendas de su existencia, pero nunca creí que las vería de verdad.  [Parece preocupada.]  Este lugar es tenebroso... un lugar maléfico.  Hagamos lo que sea necesario y vayámonos tan pronto como sea posible...}{Creo que éstas son las ruinas de la antigua Vendigroth.  Siempre han habido rumores y leyendas de su existencia, pero nunca creí que las vería de verdad.  [Parece preocupada.]  Este lugar es tenebroso... un lugar maléfico.  Hagamos lo que sea necesario y vayámonos tan pronto como sea posible...}{}{242}{}{}
+{1291}{K:}{}{1}{}{1040}{}
+{1292}{E:}{}{1}{}{0}{}
+{1294}{¿Thanatos?  ¿La isla de la muerte?  Sé muy poco de ella, aparte de su reputación.  Te recomiendo que seamos muy cautelosos...}{¿Thanatos?  ¿La isla de la muerte?  Sé muy poco de ella, aparte de su reputación.  Te recomiendo que seamos muy cautelosos...}{}{243}{}{}
+{1295}{K:}{}{1}{}{1040}{}
+{1296}{E:}{}{1}{}{0}{}
+{1298}{¿Thanatos?  ¿La isla de la muerte?  Sé muy poco de ella, aparte de su reputación.  Te recomiendo que seamos muy cautelosos. [Se recuesta contra ti, susurrando.]  Y tú... permanece cerca de mí.  No permitiré que te suceda nada malo...}{¿Thanatos?  ¿La isla de la muerte?  Sé muy poco de ella, aparte de su reputación.  Te recomiendo que seamos muy cautelosos. [Se recuesta contra ti, susurrando.]  Y tú... permanece cerca de mí.  No permitiré que te suceda nada malo...}{}{244}{}{}
+{1299}{K:}{}{1}{}{1040}{}
+{1300}{E:}{}{1}{}{0}{}
+{1400}{¿Arronax?  Un elfo muy poderoso de la Edad de Leyendas que parece que va a regresar del Vacío.  Eso, y que parece haber tomado una extremada aversión hacia ti...}{¿Arronax?  Un elfo muy poderoso de la Edad de Leyendas que parece que va a regresar del Vacío.  Eso, y que parece haber tomado una extremada aversión hacia ti...}{}{245}{}{}
+{1401}{K:}{}{1}{}{1040}{}
+{1402}{E:}{}{1}{}{0}{}
+{1404}{¿Arronax?  Un elfo muy poderoso de la Edad de Leyendas que parece que va a regresar del Vacío.  Eso, y que parece haber tomado una extremada aversión hacia ti...  [Luego, susurra.]  Claro que para llegar hasta ti, primero tendrá que vérselas conmigo...}{¿Arronax?  Un elfo muy poderoso de la Edad de Leyendas que parece que va a regresar del Vacío.  Eso, y que parece haber tomado una extremada aversión hacia ti...  [Luego, susurra.]  Claro que para llegar hasta ti, primero tendrá que vérselas conmigo...}{}{246}{}{}
+{1405}{K:}{}{1}{}{1040}{}
+{1406}{E:}{}{1}{}{0}{}
+{1408}{¿Nasrudin?  Él era el líder del Concilio Élfico durante la Edad de las Leyendas.  Y desde entonces mi madre dice que tus respuestas están unidas a él, recomiendo que averigüemos sobre él tanto como sea posible...}{¿Nasrudin?  Él era el líder del Concilio Élfico durante la Edad de las Leyendas.  Y desde entonces mi madre dice que tus respuestas están unidas a él, recomiendo que averigüemos sobre él tanto como sea posible...}{}{247}{}{}
+{1409}{K:}{}{1}{}{1040}{}
+{1410}{E:}{}{1}{}{0}{}
+{1412}{El Anillo de Brodgar es el lugar dónde Arronax fue desterrado al Vacío... Las piedras del anillo son defensas que lo retienen allí.  Es un lugar antiguo, pero desolado. Cuando estás allí, puedes sentir la vacuidad que el destierro causó...}{El Anillo de Brodgar es el lugar dónde Arronax fue desterrado al Vacío... Las piedras del anillo son defensas que lo retienen allí.  Es un lugar antiguo, pero desolado. Cuando estás allí, puedes sentir la vacuidad que el destierro causó...}{}{248}{}{}
+{1413}{K:}{}{1}{}{1040}{}
+{1414}{E:}{}{1}{}{0}{}
+{1416}{No puedo decir que sepa algo de este lugar.  No se parece a nada que yo haya visto... tan extraño, y tan inmóvil... no siento el viento en absoluto.  Y aquí no hay sol... ¿De dónde proviene la luz?  Es como si el propio tiempo se hubiese olvidado de que esto estuvo alguna vez aquí...}{No puedo decir que sepa algo de este lugar.  No se parece a nada que yo haya visto... tan extraño, y tan inmóvil... no siento el viento en absoluto.  Y aquí no hay sol... ¿De dónde proviene la luz?  Es como si el propio tiempo se hubiese olvidado de que esto estuvo alguna vez aquí...}{}{249}{}{}
+{1417}{K:}{}{1}{}{1040}{}
+{1418}{E:}{}{1}{}{0}{}
+{1420}{¿Kerghan?  Sólo que fue el primer nigromante negro, y que fue desterrado por ello.  Parece que finalmente va a exigir su venganza... Y sólo nosotros tenemos el poder para detenerlo. Yo, por lo pronto, estoy preparada para hacerlo...}{¿Kerghan?  Sólo que fue el primer nigromante negro, y que fue desterrado por ello.  Parece que finalmente va a exigir su venganza... Y sólo nosotros tenemos el poder para detenerlo. Yo, por lo pronto, estoy preparada para hacerlo...}{}{250}{}{}
+{1421}{Y tú lo harás conmigo a tu lado, mi amor...}{}{5}{lf12 1, gf2364 1, lf27 0}{1425}{re +5, lf27 1}
+{1422}{K:}{}{1}{}{1040}{}
+{1423}{E:}{}{1}{}{0}{}
+{1425}{Lo sé, mi amor.  Lo sé...}{Lo sé, mi amor.  Lo sé...}{}{251}{}{}
+{1426}{K:}{}{1}{}{1040}{}
+{1427}{E:}{}{1}{}{0}{}
+{1429}{Ésta es una pregunta estúpida.  Vas a apagar el ordenador e irte a la cama. Quiero decir que la partida ha terminado.  No hay nada que hacer. Si quieres puedes esperar a la próxima tradu del Clan DLAN pero tardará un poquito. O prueba otra partida con otro perfil. Buenas noches...}{Ésta es una pregunta estúpida.  Vas a apagar el ordenador e irte a la cama. Quiero decir que la partida ha terminado.  No hay nada que hacer. Si quieres puedes esperar a la próxima tradu del Clan DLAN pero tardará un poquito. O prueba otra partida con otro perfil. Buenas noches...}{}{252}{}{}
+{1430}{K:}{}{1}{}{1040}{}
+{1431}{E:}{}{1}{}{0}{}
+

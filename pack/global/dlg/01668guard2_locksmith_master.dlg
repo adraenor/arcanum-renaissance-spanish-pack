@@ -1,0 +1,85 @@
+{1}{¡No avancéis más! Explicad qué os trae por aquí, desconocido.}{¡No avancéis más! Explicad qué os trae por aquí, desconocida.}{}{}{}{}
+{2}{¿Qué es este lugar?}{}{5}{}{6}{}
+{3}{Sólo pasaba por aquí. Mis disculpas por la interrupción.}{}{5}{gf2225 1}{35}{}
+{4}{¿Dónde estar esto?}{}{-4}{}{6}{}
+{5}{E:}{}{1}{}{0}{}
+{6}{Ésta es la mazmorra de máxima seguridad de Caladon. Aquí se encuentran los criminales más famosos de Caladon. Ahora marchaos, ¡si no queréis pasar a ser uno de nuestros "invitados"!}{Ésta es la mazmorra de máxima seguridad de Caladon. Aquí se encuentran los criminales más famosos de Caladon. Ahora marchaos, ¡si no queréis pasar a ser una de nuestras "invitadas"!}{}{}{}{re -2}
+{7}{Se rumorea que tenéis preso aquí a JT Morgan.}{}{5}{tr14 1}{9}{}
+{8}{E:}{}{1}{}{0}{}
+{9}{Sí, el célebre Sr. Morgan reside ciertamente tras estas puertas.}{Sí, el célebre Sr. Morgan reside ciertamente tras estas puertas.}{}{}{}{}
+{10}{Apostaría a que os mantiene ocupados, dadas sus habilidades de cerrajería y todo eso...}{}{5}{}{13}{}
+{11}{¿Puedo entrar a echarle un vistazo?  Nunca he visto a un criminal de verdad.}{}{5}{}{21}{}
+{12}{E:}{}{1}{}{0}{}
+{13}{No mucho.  Desde que se le ocurrió intentar allanar el palacio real, hemos añadido numerosas defensas para garantizarle una larga estancia aquí. Además, es imposible que sea tan bueno como se rumorea. A él le capturaron, ¿no?}{No mucho. Desde que se le ocurrió intentar allanar el palacio real, hemos añadido numerosas defensas para garantizarle una larga estancia aquí. Además, es imposible que sea tan bueno como se rumorea.  A él le capturaron, ¿no?}{}{}{}{}
+{14}{¿Quién capturó a Morgan?}{}{5}{}{37}{}
+{15}{¿Entonces no os preocupa que pueda escaparse?}{}{5}{}{18}{}
+{16}{E:}{}{1}{}{0}{}
+{17}{¡Enemigo de Caladon!  ¡Enemigo de Caladon!  ¡Muerte al traidor!}{¡Enemiga de Caladon!  ¡Enemiga de Caladon!  ¡Muerte a la traidora!}{}{}{}{re -5}
+{18}{En absoluto. Como ya he dicho, ésta es la mazmorra de máxima seguridad de Caladon. Está bajo vigilancia constante. Además, su celda tiene el sistema de cerrajería más sólido e intrincado que he visto nunca.  El inventor real lo construyó especialmente para usarlo con el Sr. Morgan.}{En absoluto. Como ya he dicho, ésta es la mazmorra de máxima seguridad de Caladon.  Está bajo vigilancia constante. Además, su celda tiene el sistema de cerrajería más sólido e intrincado que he visto nunca.  El inventor real lo construyó especialmente para usarlo con el Sr. Morgan.}{}{}{}{}
+{19}{¿Qué hay que hacer para poder entrar a verle?}{}{5}{}{21}{re -2}
+{20}{E:}{}{1}{}{0}{}
+{21}{Al Sr. Morgan no se le permiten visitas, por orden del Rey.}{Al Sr. Morgan no se le permiten visitas, por orden del Rey.}{}{}{}{}
+{22}{¿Ningún visitante?  Eso podría volver loco a cualquiera.}{}{5}{}{24}{re -2}
+{23}{E:}{}{1}{}{0}{}
+{24}{Se le permite una visita. A su madre, la Sra. Morgan, se le permite ver a su hijo cada cierto tiempo para asegurarse de su bienestar.}{Se le permite una visita. A su madre, la Sra. Morgan, se le permite ver a su hijo cada cierto tiempo para asegurarse de su bienestar.}{}{}{}{}
+{25}{Ah. ¿Así que ella vive cerca?}{}{5}{}{27}{}
+{26}{E:}{}{1}{}{0}{}
+{27}{No muy lejos. Su residencia está en Roseborough.}{No muy lejos. Su residencia está en Roseborough.}{}{}{}{gf2225 1}
+{28}{Bien. Supongo que tendré que hablar con ella...}{}{5}{}{31}{re -5}
+{29}{Una historia muy interesante. Gracias por vuestro tiempo. Adiós.}{}{5}{}{0}{}
+{30}{E:}{}{1}{}{0}{}
+{31}{¿Qué asuntos queréis tratar con ella?  ¡¿¡Os atrevéis a simpatizar con un enemigo de Caladon!?!}{¿Qué asuntos queréis tratar con ella?  ¡¿¡Os atrevéis a simpatizar con un enemigo de Caladon!?!}{}{}{}{}
+{32}{Uh... ¡No!  ¡No!  No es eso, en absoluto. Debo marcharme. Adiós.}{}{5}{}{35}{}
+{33}{¿Y qué os incumbe a vos, con quién hablo?}{}{5}{}{}{co, fl 17}
+{34}{E:}{}{1}{}{0}{}
+{35}{Os aconsejo que os vayáis de aquí, a no ser que queráis convertiros en residente. ¡Todavía tenemos celdas vacías!}{Os aconsejo que os vayáis de aquí, a no ser que queráis convertiros en residente. ¡Todavía tenemos celdas vacías!}{}{}{}{re -2}
+{36}{E:}{}{1}{}{0}{}
+{37}{Ese hombre se llama Daniel McPherson. Es un maestro fabricando trampas. Es el asesor de palacio en temas de seguridad, y suele estar muy ocupado. Si tenéis algún interés en su actividad podríais ir a verlo. Como ya he dicho, capturó a Morgan con una de sus trampas. Morgan está encerrado y ya no puede hacer más daño.}{Ese hombre se llama Daniel McPherson. Es un maestro fabricando trampas. Es el asesor de palacio en temas de seguridad, y suele estar muy ocupado. Si tenéis algún interés en su actividad podríais ir a verlo. Como ya he dicho, capturó a Morgan con una de sus trampas. Morgan está encerrado y ya no puede hacer más daño.}{}{}{}{}
+{38}{¿Así que no os preocupa que pueda escaparse?}{}{5}{}{18}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{}{}{}{}{}{}
+{41}{}{}{}{}{}{}
+{42}{}{}{}{}{}{}
+{43}{}{}{}{}{}{}
+{44}{}{}{}{}{}{}
+{45}{}{}{}{}{}{}
+{46}{}{}{}{}{}{}
+{47}{}{}{}{}{}{}
+{48}{}{}{}{}{}{}
+{49}{}{}{}{}{}{}
+{50}{Ugh...  ¿uh?  ¿Qué?... ¡Ehhh, vos! ¡Deteneos!  ¿Qué asuntos os traen por aquí a estas horas?}{Ugh...  ¿uh?  ¿Qué?... ¡Ehhh, vos! ¡Deteneos!  ¿Qué asuntos os traen por aquí a estas horas?}{}{}{}{}
+{51}{Perdón por la interrupción. No podía dormir. ¿Dónde estoy?}{}{5}{}{55}{}
+{52}{Sólo pasaba por aquí  Mis disculpas por la interrupción.}{}{5}{gf2225 1}{83}{}
+{53}{Yo sentir.  Yo sólo caminar, no poder dormir. ¿Dónde estar?}{}{-4}{}{55}{}
+{54}{E:}{}{1}{}{0}{}
+{55}{Ésta es la mazmorra de máxima seguridad de Caladon. Aquí es donde se encuentran los criminales más famosos de Caladon. Ahora marchaos de esta área. No me obliguéis a usar la violencia.}{Ésta es la mazmorra de máxima seguridad de Caladon. Aquí es donde se encuentran los criminales más famosos de Caladon. Ahora marchaos de esta área. No me obliguéis a usar la violencia.}{}{}{}{re -2}
+{56}{Se rumorea que tenéis encerrado aquí a JT Morgan.}{}{5}{tr14 1}{58}{}
+{57}{E:}{}{1}{}{0}{}
+{58}{Sí, el célebre Sr. Morgan reside ciertamente tras estas puertas.}{Sí, el célebre Sr. Morgan reside ciertamente tras estas puertas.}{}{}{}{}
+{59}{Apostaría a que os mantiene ocupados, dadas sus habilidades de cerrajería y todo eso...}{}{5}{}{62}{}
+{60}{¿Puedo entrar a echarle un vistazo?  Nunca he visto a un criminal de verdad.}{}{5}{}{69}{}
+{61}{E:}{}{1}{}{0}{}
+{62}{No mucho.  Desde que se le ocurrió intentar allanar el palacio real, hemos añadido numerosas defensas para garantizarle una larga estancia aquí. Además, es imposible que sea tan bueno como se rumorea. A él le capturaron, ¿no?}{No mucho. Desde que se le ocurrió intentar allanar el palacio real, hemos añadido numerosas defensas para garantizarle una larga estancia aquí. Además, es imposible que sea tan bueno como se rumorea. A él le capturaron, ¿no?}{}{}{}{}
+{63}{¿Entonces no os preocupa que pueda escaparse?}{}{5}{}{66}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{¡Enemigo de Caladon!  ¡Enemigo de Caladon!  ¡Muerte al traidor!}{¡Enemiga de Caladon!  ¡Enemiga de Caladon!  ¡Muerte a la traidora!}{}{}{}{re -5}
+{66}{En absoluto. Como ya he dicho, ésta es la mazmorra de máxima seguridad de Caladon. Está bajo vigilancia constante. Además, su celda tiene el sistema de cerrajería más sólido y complejo que he visto nunca.  El inventor real lo construyó especialmente para usarlo con el Sr. Morgan.}{En absoluto. Como ya he dicho, ésta es la mazmorra de máxima seguridad de Caladon. Está bajo vigilancia constante. Además, su celda tiene el sistema de cerrajería más sólido y complejo que he visto nunca.  El inventor real lo construyó especialmente para usarlo con el Sr. Morgan.}{}{}{}{}
+{67}{¿Qué hay que hacer para poder entrar a verle?}{}{5}{}{69}{re -2}
+{68}{E:}{}{1}{}{0}{}
+{69}{Al Sr. Morgan no se le permiten visitas, por orden del Rey.}{Al Sr. Morgan no se le permiten visitas, por orden del Rey.}{}{}{}{}
+{70}{¿Ningún visitante?  Eso podría volver loco a cualquiera.}{}{5}{}{72}{re -2}
+{71}{E:}{}{1}{}{0}{}
+{72}{Se le permite una visita. A su madre, la Sra. Morgan, se le permite ver a su hijo cada cierto tiempo para asegurarse de su bienestar.}{Se le permite una visita. A su madre, la Sra. Morgan, se le permite ver a su hijo cada cierto tiempo para asegurarse de su bienestar.}{}{}{}{}
+{73}{Ah. ¿Así que ella vive cerca?}{}{5}{}{75}{}
+{74}{E:}{}{1}{}{0}{}
+{75}{No muy lejos. Su residencia está en Roseborough.}{No muy lejos. Su residencia está en Roseborough.}{}{}{}{gf2225 1}
+{76}{Bien. Supongo que tendré que hablar con ella...}{}{5}{}{79}{re -5}
+{77}{Una historia muy interesante. Gracias por vuestro tiempo. Adiós.}{}{5}{}{0}{}
+{78}{E:}{}{1}{}{0}{}
+{79}{¿Qué asuntos queréis tratar con ella?  ¡¿¡Os atrevéis a simpatizar con un enemigo de Caladon!?!}{¿Qué asuntos queréis tratar con ella?  ¡¿¡Os atrevéis a simpatizar con un enemigo de Caladon!?!}{}{}{}{}
+{80}{Uh... ¡No!  ¡No!  No es eso, en absoluto. Debo marcharme. Adiós.}{}{5}{}{83}{}
+{81}{¿Y qué os incumbe a vos, con quién hablo?}{}{5}{}{}{co, fl 65}
+{82}{E:}{}{1}{}{0}{}
+{83}{Será mejor para vos que abandonéis este lugar, desconocido. Que no os vuelva a ver por aquí...}{Será mejor para vos que abandonéis este lugar, desconocida. Que no os vuelva a ver por aquí...}{}{}{}{re -2}
+{84}{E:}{}{1}{}{0}{}
+

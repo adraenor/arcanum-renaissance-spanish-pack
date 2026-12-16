@@ -1,0 +1,27 @@
+{1}{Hola, señor.  ¿Os puedo ayudar en algo?}{Hola, señora.  ¿Os puedo ayudar en algo?}{}{}{}{}
+{2}{¿Podría preguntar quién sois, buen ogro?}{}{5}{me 0}{9}{}
+{3}{Hola, Lorham.  ¿Podríais tener un momento?}{}{5}{me 1}{21}{}
+{5}{Uh... ¿Quién tú?}{}{-4}{me 0}{9}{}
+{6}{¡Hola Lorchan!  ¿Yo preguntar tú preguntas?}{}{-4}{me 1}{21}{}
+{7}{E:}{}{1}{}{0}{}
+{8}{}{}{}{}{}{}
+{9}{Sí, desde luego.  Me llamo Lorham.  Soy un empleado del Sr. Edward Willoughsby, en cuyo hogar estáis actualmente.}{Sí, desde luego.  Me llamo Lorham.  Soy un empleado del Sr. Edward Willoughsby, en cuyo hogar estáis actualmente.}{}{}{}{}
+{10}{Ya veo.  ¿Está el Sr. Willoughsby en casa?}{}{5}{}{13}{}
+{11}{Uh... ¿Dónde Wiyoví?}{}{-4}{}{13}{}
+{12}{}{}{}{}{}{}
+{13}{No... Me temo que el Sr. Willoughsby está actualmente en Caladon por cierto importante asunto del Ayuntamiento Industrial de Tarant.  Estoy seguro de que dispondrá de algún tiempo para hablar con vos cuando regrese.}{No... Me temo que el Sr. Willoughsby está actualmente en Caladon por cierto importante asunto del Ayuntamiento Industrial de Tarant.  Estoy seguro de que dispondrá de algún tiempo para hablar con vos cuando regrese.}{}{}{}{}
+{14}{¿Cuándo volverá?}{}{5}{}{17}{}
+{15}{¿Cuándo él volver?}{}{-4}{}{17}{}
+{16}{}{}{}{}{}{}
+{17}{No estoy seguro, pero está claro que puede visitarnos en cualquier momento.  Siempre estoy aquí, vigilando cosas.}{No estoy seguro, pero está claro que puede visitarnos en cualquier momento.  Siempre estoy aquí, vigilando cosas.}{}{}{}{}
+{18}{E:}{}{1}{}{0}{}
+{20}{}{}{}{}{}{}
+{21}{¿En qué puedo serviros?}{¿En qué puedo serviros?}{}{}{}{}
+{22}{¿Ha vuelto ya el Sr. Willoughsby?}{}{5}{}{27}{}
+{24}{Uh... ¿Wiyoví volver ya?}{}{-4}{}{27}{}
+{25}{E:}{}{1}{}{0}{}
+{26}{}{}{}{}{}{}
+{27}{No... Me temo que no.}{No... Me temo que no.}{}{}{}{}
+{28}{K:}{}{1}{}{21}{}
+{29}{E:}{}{1}{}{0}{}
+

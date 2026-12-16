@@ -1,0 +1,17 @@
+{1}{Bienvenido a la Estación D del Tren a Vapor. Un billete os costará 5 monedas de oro.  ¿Para qué estación os gustaría comprar un billete?}{Bienvenida a la Estación D del Tren a Vapor. Un billete os costará 5 monedas de oro.  ¿Para qué estación os gustaría comprar un billete?}{}{}{}{}
+{2}{Estación A: Puente Oeste de Garrillon}{}{1}{$$5, ma -40}{-4}{$$-5}
+{3}{Estación B: Estación Bermellón}{}{1}{$$5, ma -40}{-8}{$$-5}
+{4}{Estación C: Universidad de Tarant}{}{1}{$$5, ma -40}{-10}{$$-5}
+{5}{Estación E: Distrito Comercial}{}{1}{$$5, ma -40}{-16}{$$-5}
+{6}{[Más.]}{}{1}{$$5, ma -40}{10}{}
+{7}{No tengo el dinero. Volveré luego...}{}{1}{$$-4, ma -40}{0}{}
+{8}{¿Qué estaciones hay...?}{}{5}{ma 41}{15}{}
+{9}{Uh... ¿Cuálo istaciones...?}{}{-4}{ma 41}{15}{}
+{10}{Aquí está el resto de las estaciones...}{Aquí está el resto de las estaciones...}{}{}{}{}
+{11}{Estación F: Muelles de Tarant}{}{1}{$$5}{-2}{$$-5}
+{12}{Estación G: Parque Kensington}{}{1}{$$5}{-12}{$$-5}
+{13}{Estación H: El Hervidero (No hay servicio de retorno.)}{}{1}{$$5}{-6}{$$-5}
+{14}{E:}{}{1}{}{0}{}
+{15}{[El encargado agita un pequeño artilugio frente a ti.]  Uh... Lo siento señor, pero me temo que no podéis subir al tren.  Sois un tanto demasiado... err, mágico para eso...}{[El encargado agita un pequeño artilugio frente a ti.]  Uh... Lo siento señora, pero me temo que no podéis subir al tren.  Sois un tanto demasiado... err, mágica para eso...}{}{}{}{}
+{16}{E:}{}{1}{}{0}{}
+

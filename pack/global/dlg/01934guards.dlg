@@ -1,0 +1,197 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Hola, caballero. ¿Podría haceros algunas preguntas?}{}{5}{re 41, lf1 0}{11}{}
+{3}{Saludos. ¿Podría haceros algunas preguntas?}{}{5}{re 41, lf1 1}{33}{}
+{4}{Por favor, no deseo ofenderos.}{}{5}{re -40}{180}{re41}
+{5}{No aprecio ese tono. Te sugiero que lo cambies, perro.}{}{5}{re-40, ch-9}{}{re-10,  fl 210}
+{6}{¡Ho-hola! ¿Mí preguntar algo?}{}{-4}{ lf1 0}{200}{re41}
+{7}{Ehh... ¿Mí preguntar algo más?}{}{-4}{ lf1 1}{33}{}
+{8}{No creo que haya motivos para semejante falta de educación.}{}{5}{re-40, ch10}{190}{re50}
+{10}{E:}{}{1}{}{0}{}
+{11}{Sí, ¿qué hay?}{¿Qué hay, desconocida?}{}{}{}{lf1 1}
+{12}{T:1, 2, 3, 7}{}{1}{}{22}{}
+{13}{¿Dónde puedo encontrar un entrenador Hábil en Esquivar?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{14}{¿Dónde puedo encontrar un entrenador Hábil en Cuerpo a Cuerpo?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{15}{¿Dónde puedo encontrar un entrenador Hábil en Lanzamiento?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{16}{¿Dónde puedo encontrar un entrenador Hábil en Detectar Trampas?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{17}{¿Dónde estar hombre Jábil en Ezquivar?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{18}{¿Dónde estar hombre Jábil en Corpo, uh, Cuarpo, err, que dar palizasz?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{19}{¡Yo querer ser Jábil en Lanzar! ¿Dónde estar tipo ése?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{20}{¿Dónde estar hombre Jábil en Deteztar Trampaz?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{21}{E:}{}{1}{}{0}{}
+{22}{¿Hay alguna otra cosa?}{¿Hay alguna otra cosa?}{}{}{}{}
+{23}{T:1, 2, 3, 7}{}{1}{}{22}{}
+{24}{¿Dónde puedo encontrar un entrenador Hábil en Esquivar?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{25}{¿Dónde puedo encontrar un entrenador Hábil en Cuerpo a Cuerpo?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{26}{¿Dónde puedo encontrar un entrenador Hábil en Lanzamiento?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{27}{¿Dónde puedo encontrar un entrenador Hábil en Detectar Trampas?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{28}{¿Dónde estar hombre Jábil en Ezquivar?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{29}{¿Dónde estar hombre Jábil en Corpo, uh, Cuarpo, err, que dar palizasz?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{30}{¡Yo querer ser Jábil en Lanzar! ¿Dónde estar tipo ése?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{31}{¿Dónde estar hombre Jábil en Deteztar Trampaz?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{¿Qué es esta vez?}{¿Qué es esta vez?}{}{}{}{}
+{34}{T:1, 2, 3, 7}{}{1}{}{22}{}
+{35}{¿Dónde puedo encontrar un entrenador Hábil en Esquivar?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{36}{¿Dónde puedo encontrar un entrenador Hábil en Cuerpo a Cuerpo?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{37}{¿Dónde puedo encontrar un entrenador Hábil en Lanzamiento?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{38}{¿Dónde puedo encontrar un entrenador Hábil en Detectar Trampas?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{39}{¿Dónde estar hombre Jábil en Ezquivar?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{40}{¿Dónde estar hombre Jábil en Corpo, uh, Cuarpo, err, que dar palizasz?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{41}{¡Yo querer ser Jábil en Lanzar! ¿Dónde estar tipo ése?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{42}{¿Dónde estar hombre Jábil en Deteztar Trampaz?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{43}{E:}{}{1}{}{0}{}
+{44}{G:}{G:}{}{}{}{}
+{45}{Hola caballero. ¿Podría haceros algunas preguntas?}{}{5}{re 41, lf1 0}{54}{}
+{46}{Saludos caballero. ¿Podría haceros algunas preguntas?}{}{5}{re 41, lf1 1}{84}{}
+{47}{Err... ¿Podría haceros algunas preguntas, "señor"?}{}{5}{re -40, lf1 0}{54}{}
+{48}{Uh... ¿Podría haceros algunas preguntas?}{}{5}{re -40, lf1 1}{84}{}
+{49}{¡Ho-hola! ¿Mí preguntar algo?}{}{-4}{re 41, lf1 0}{54}{}
+{50}{Ehh... ¿Mí preguntar algo más?}{}{-4}{re 41, lf1 1}{84}{}
+{51}{¡Ehh! Eszo no estar bien  Uh... ¿Mí preguntar algo?}{}{-4}{re -40, lf1 0}{54}{}
+{52}{Uh... ¿Mí preguntar algo más?}{}{-4}{re -40, lf1 1}{84}{}
+{53}{E:}{}{1}{}{0}{}
+{54}{Sí, sí... ¿Qué hay?}{Sí, sí... ¿Qué hay?}{}{}{}{lf1 1}
+{55}{T:1, 2, 3, 7}{}{1}{}{69}{}
+{56}{¿Quién está al cargo por aquí?}{}{5}{lf2 0}{99}{}
+{57}{¿Quién ser jefe aquí?}{}{-4}{lf2 0}{99}{}
+{58}{Vos no parece que tengais muy buen concepto de él...}{}{5}{lf2 1, lf3 0}{104}{}
+{59}{¿Él no gustar a tú?}{}{-4}{lf2 1, lf3 0}{104}{}
+{60}{¿Dónde puedo encontrar un entrenador Hábil en Esquivar?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{61}{¿Dónde puedo encontrar un entrenador Hábil en Cuerpo a Cuerpo?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{62}{¿Dónde puedo encontrar un entrenador Hábil en Lanzamiento?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{63}{¿Dónde puedo encontrar un entrenador Hábil en Detectar Trampas?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{64}{¿Ande haber hombre Eszquiva?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{65}{¿Ande haber hombre Corpocorpo?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{66}{¿Ande haber hombre Lanzsamento?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{67}{¿Ande haber hombre Deteztar Trampaz?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{¿...algo más?}{¿...algo más?}{}{}{}{}
+{70}{T:1, 2, 3, 7}{}{1}{}{69}{}
+{71}{¿Quién está al cargo por aquí?}{}{5}{lf2 0}{99}{}
+{72}{¿Quién ser jefe aquí?}{}{-4}{lf2 0}{99}{}
+{73}{Vos no parece que tengais muy buen concepto de él...}{}{5}{lf2 1, lf3 0}{104}{}
+{74}{¿Él no gustar a tú?}{}{-4}{lf2 1, lf3 0}{104}{}
+{75}{¿Dónde puedo encontrar un entrenador Hábil en Esquivar?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{76}{¿Dónde puedo encontrar un entrenador Hábil en Cuerpo a Cuerpo?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{77}{¿Dónde puedo encontrar un entrenador Hábil en Lanzamiento?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{78}{¿Dónde puedo encontrar un entrenador Hábil en Detectar Trampas?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{79}{¿Ande haber hombre Eszquiva?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{80}{¿Ande haber hombre Corpocorpo?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{81}{¿Ande haber hombre Lanzsamento?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{82}{¿Ande haber hombre Deteztar Trampaz?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{83}{E:}{}{1}{}{0}{}
+{84}{[Suspiro]  ¿Y ahora qué, @pcname@?}{[Suspiro]  ¿Y ahora qué, @pcname@?}{}{}{}{}
+{85}{T:1, 2, 3, 7}{}{1}{}{69}{}
+{86}{¿Quién está al cargo por aqui?}{}{5}{lf2 0}{99}{}
+{87}{¿Quién ser jefe aquí?}{}{-4}{lf2 0}{99}{}
+{88}{Vos no parece que tengais muy buen concepto de él...}{}{5}{lf2 1, lf3 0}{104}{}
+{89}{¿Él no gustar a tú?}{}{-4}{lf2 1, lf3 0}{104}{}
+{90}{¿Dónde puedo encontrar un entrenador Hábil en Esquivar?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{91}{¿Dónde puedo encontrar un entrenador Hábil en Cuerpo a Cuerpo?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{92}{¿Dónde puedo encontrar un entrenador Hábil en Lanzamiento?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{93}{¿Dónde puedo encontrar un entrenador Hábil en Detectar Trampas?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{94}{¿Ande haber hombre Eszquiva?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{95}{¿Ande haber hombre Corpocorpo?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{96}{¿Ande haber hombre Lanzsamento?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{97}{¿Ande haber hombre Deteztar Trampaz?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{98}{E:}{}{1}{}{0}{}
+{99}{Ese seria Garrick Pechofuerte. [burlonamente] O "Sir" Garrick Pechofuerte, como él insiste en ser llamado...}{Ese seria Garrick Pechofuerte. [burlonamente] O "Sir" Garrick Pechofuerte, como él insiste en ser llamado...}{}{}{}{lf2 1}
+{100}{Vos no parece que tengais muy buen concepto de él...}{}{5}{}{104}{}
+{101}{¿Él no gustar a tú?}{}{-4}{}{104}{}
+{102}{K:}{}{1}{}{69}{}
+{103}{E:}{}{1}{}{0}{}
+{104}{No soy el único... Ese pretencioso bruto no es muy apreciado por muchos.  [Mirando cautelosamente] Pero vos no habéis oído eso de mí, por supuesto...}{No soy el único... Ese pretencioso bruto no es muy apreciado por muchos. [Mirando cautelosamente] Pero vos no habéis oído eso de mí, por supuesto...}{}{}{}{lf3 1}
+{105}{K:}{}{1}{}{69}{}
+{106}{E:}{}{1}{}{0}{}
+{107}{¡Saludos ciudadano!}{¡Saludos ciudadana!}{}{}{}{}
+{108}{Hola caballero. ¿Podría haceros algunas preguntas?}{}{5}{re 41, lf1 0}{117}{}
+{109}{Saludos caballero.  ¿Podría haceros algunas preguntas?}{}{5}{re 41, lf1 1}{144}{}
+{110}{Err...  ¿Podría haceros algunas preguntas, "señor"?}{}{5}{re -40, lf1 0}{117}{}
+{111}{Uh... ¿Podría haceros algunas preguntas?}{}{5}{re -40, lf1 1}{144}{}
+{112}{¡Ho-hola! ¿Mí preguntar algo?}{}{-4}{re 41, lf1 0}{117}{}
+{113}{¡Ho-hola! ¿Mí preguntar algo más?}{}{-4}{re 41, lf1 1}{144}{}
+{114}{Uh... ¿Mí preguntar algo?}{}{-4}{re -40, lf1 0}{117}{}
+{115}{Uh... ¿Mí preguntar algo más?}{}{-4}{re -40, lf1 1}{144}{}
+{116}{E:}{}{1}{}{0}{}
+{117}{Intentaré ayudaros lo mejor que pueda, forastero.}{Intentaré ayudaros lo mejor que pueda, forastera.}{}{}{}{lf1 1}
+{118}{T:1, 2, 3, 7}{}{1}{}{131}{}
+{119}{¿Podríais indicarme cuál es la casa de Victor Misk?}{}{5}{ss2, ss-13, lf4 0}{158}{}
+{120}{¿Mi buscar casa de Misk?}{}{-4}{ss2, ss-13, lf4 0}{158}{}
+{121}{R:$0, 1155-1165}{}{1}{}{131}{}
+{122}{¿Dónde puedo encontrar un entrenador Hábil en Esquivar?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{123}{¿Dónde puedo encontrar un entrenador Hábil en Cuerpo a Cuerpo?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{124}{¿Dónde puedo encontrar un entrenador Hábil en Lanzamiento?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{125}{¿Dónde puedo encontrar un entrenador Hábil en Detectar Trampas?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{126}{¿Ande haber hombre Eszquiva?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{127}{¿Ande haber hombre Corpocorpo?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{128}{¿Ande haber hombre Lanzsamento?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{129}{¿Ande haber hombre Deteztar Trampaz?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{130}{E:}{}{1}{}{0}{}
+{131}{¿Puedo ayudaros en alguna otra cosa?}{¿Puedo ayudaros en alguna otra cosa?}{}{}{}{}
+{132}{T:1, 2, 3, 7}{}{1}{}{131}{}
+{133}{¿Podríais indicarme cuál es la casa de Victor Misk?}{}{5}{ss2, ss-13, lf4 0}{158}{}
+{134}{¿Mi buscar casa de Misk?}{}{-4}{ss2, ss-13, lf4 0}{158}{}
+{135}{¿Dónde puedo encontrar un entrenador Hábil en Esquivar?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{136}{¿Dónde puedo encontrar un entrenador Hábil en Cuerpo a Cuerpo?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{137}{¿Dónde puedo encontrar un entrenador Hábil en Lanzamiento?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{138}{¿Dónde puedo encontrar un entrenador Hábil en Detectar Trampas?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{139}{¿Ande haber hombre Eszquiva?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{140}{¿Ande haber hombre Corpocorpo?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{141}{¿Ande haber hombre Lanzsamento?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{142}{¿Ande haber hombre Deteztar Trampaz?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{143}{E:}{}{1}{}{0}{}
+{144}{¡Estoy aquí para prestar un servicio! ¿Qué necesitais @pcname@?}{¡Estoy aquí para prestar un servicio! ¿Qué necesitais @pcname@?}{}{}{}{}
+{145}{T:1, 2, 3, 7}{}{1}{}{131}{}
+{146}{¿Podríais indicarme cuál es la casa de Victor Misk?}{}{5}{ss2, ss-13, lf4 0}{158}{}
+{147}{¿Mi buscar casa de Misk?}{}{-4}{ss2, ss-13, lf4 0}{158}{}
+{148}{R:$0, 1155-1165}{}{1}{}{131}{}
+{149}{¿Dónde puedo encontrar un entrenador Hábil en Esquivar?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{150}{¿Dónde puedo encontrar un entrenador Hábil en Cuerpo a Cuerpo?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{151}{¿Dónde puedo encontrar un entrenador Hábil en Lanzamiento?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{152}{¿Dónde puedo encontrar un entrenador Hábil en Detectar Trampas?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{153}{¿Ande haber hombre Eszquiva?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{154}{¿Ande haber hombre Corpocorpo?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{155}{¿Ande haber hombre Lanzsamento?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{156}{¿Ande haber hombre Deteztar Trampaz?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{157}{E:}{}{1}{}{0}{}
+{158}{Creo que está por la calle del Lobo Gris, cerca de la tienda de Rosemary.}{Creo que está por la calle del Lobo Gris, cerca de la tienda de Rosemary.}{}{}{}{lf4 1}
+{159}{K:}{}{1}{}{131}{}
+{160}{E:}{}{1}{}{0}{}
+{161}{¿Un entrenador Hábil en Esquivar?  Podéis tratar de mirar por Raíz Negra o en Qintarra.  Ahí es donde habían, la última vez que tuve noticias.}{¿Un entrenador Hábil en Esquivar?  Podéis tratar de mirar por Raíz Negra o en Qintarra.  Ahí es donde habían, la última vez que tuve noticias.}{}{}{}{ru2178}
+{162}{Gracias.}{}{5}{}{0}{}
+{163}{Gdacias.}{}{-4}{}{0}{}
+{164}{E:}{}{1}{}{0}{}
+{165}{Yo intentaría buscar un entrenador Hábil en Cuerpo a Cuerpo por Raíz Negra, o en la Isla de la Desesperación.}{Yo intentaría buscar un entrenador Hábil en Cuerpo a Cuerpo por Raíz Negra, o en la Isla de la Desesperación.}{}{}{}{ru2179}
+{166}{Gracias.}{}{5}{}{0}{}
+{167}{Gdacias.}{}{-4}{}{0}{}
+{168}{E:}{}{1}{}{0}{}
+{169}{Se podría encontrar un entrenador Hábil en Lanzamiento en Dernholm... o podríais mirar en Ashbury. No estoy seguro de en cuál de las dos.}{Se podría encontrar un entrenador Hábil en Lanzamiento en Dernholm... o podríais mirar en Ashbury. No estoy seguro de cuál de las dos.}{}{}{}{ru2180}
+{170}{Gracias.}{}{5}{}{0}{}
+{171}{Gdacias.}{}{-4}{}{0}{}
+{172}{E:}{}{1}{}{0}{}
+{173}{Podríais encontrar un entrenador Hábil en Detectar Trampas en Raíz Negra. Otro buen lugar para buscar posiblemente sería en el Clan Rueda.}{Podríais encontrar un entrenador Hábil en Detectar Trampas en Raíz Negra. Otro buen lugar para buscar posiblemente sería en el Clan Rueda.}{}{}{}{ru2181}
+{174}{Gracias.}{}{5}{}{0}{}
+{175}{Gdacias.}{}{-4}{}{0}{}
+{176}{E:}{}{1}{}{0}{}
+{177}{}{}{}{}{}{}
+{178}{}{}{}{}{}{}
+{179}{}{}{}{}{}{}
+{180}{Supongo que no es culpa vuestra, vos solo sois una persona desagradable. Bien, supongo que si podéis actuar civilizadamente, incluso aunque vaya en contra de vuestra... "baja" educación, yo puedo disponer de uno o dos momentos para vos. ¿Qué puedo hacer por vos?}{Supongo que no es culpa vuestra, vos solo sois una persona desagradable. Bien, supongo que si podéis actuar civilizadamente, incluso aunque vaya en contra de vuestra... "baja" educación, yo puedo disponer de uno o dos momentos para vos. ¿Qué puedo hacer por vos?}{}{}{}{}
+{181}{¿Puedo haceros una pregunta?}{}{5}{lf1 0}{11}{}
+{182}{¿Puedo haceros una pregunta?}{}{5}{lf1 1}{33}{}
+{183}{¡Puedes morir de una muerte lenta y agonizante, cerdo!}{}{5}{}{0}{re-10, fl 210}
+{189}{Sí así es como os sentís, no os molestaré más.}{}{5}{}{0}{}
+{190}{¡Oh, pues claro, caballero! Yo, err, os tomé por uno de esos de las clases bajas... Os doy mis más vehementes excusas. ¿Qué puedo hacer por vos?}{¡Oh, pues claro, señora! Yo, err, os tomé por una de esas de las clases bajas... Os doy mis más vehementes excusas. ¿Qué puedo hacer por vos?}{}{}{}{}
+{191}{¿Puedo haceros una pregunta?}{}{5}{lf1 0}{11}{}
+{192}{¿Puedo haceros una pregunta?}{}{5}{lf1 1}{33}{}
+{193}{¡Puedes morir de una muerte lenta y agonizante, cerdo burgués!}{}{5}{}{0}{re-10, fl 210}
+{199}{He cambiado de idea. Adiós.}{}{5}{}{0}{}
+{200}{Oh, un idiota. ¿Qué es lo que quieres?}{Oh, una idiota. ¿Qué es lo que quieres?}{}{}{}{lf1 1}
+{201}{T:1, 2, 3, 7}{}{1}{}{22}{}
+{202}{¿Dónde estar hombre Jábil en Ezquivar?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{203}{¿Dónde estar hombre Jábil en Corpo, uh, Cuarpo, err, que dar palizasz?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{204}{¡Yo querer ser Jábil en Lanzar! ¿Dónde estar tipo ése?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{205}{¿Dónde estar hombre Jábil en Deteztar Trampaz?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{206}{E:}{}{1}{}{0}{}
+{210}{Muy gracioso. Y ahora muévase, antes de que me vea forzado a arrestarle.}{Muy graciosa. Y ahora muévase, antes de que me vea forzado a arrestarle.}{}{}{}{}
+

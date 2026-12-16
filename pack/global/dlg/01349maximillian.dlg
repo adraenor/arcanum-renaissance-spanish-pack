@@ -1,0 +1,160 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Hola. ¿Quién sois vos?}{}{5}{me 0, re 41}{23}{}
+{3}{Saludos, Maximillian. ¿Tenéis un momento?}{}{5}{me 1, re 41}{26}{}
+{4}{¡Señor!  ¿Es ésa forma de hablar para un caballero?}{1}{5}{me 0, re -40}{13}{re +5}
+{5}{Te estás ganando una paliza, hablando así...}{}{5}{me 0, re -40}{17}{re -5}
+{6}{¡Maximillian!  ¿Por qué me habláis así?}{}{5}{me 1, re -40}{13}{}
+{7}{Será mejor que te retractes de ese comentario o te partiré la cara, Maximillian...}{}{5}{me 1, re -40}{17}{}
+{8}{¡Señor!  ¿Hay alguna forma de que un caballero hable con una dama?}{0}{5}{me 0, re -40}{13}{re +5}
+{9}{Uh, ¡hola!  ¿Quién tú?}{}{-4}{me 0}{23}{}
+{10}{¡Eh, Max!  ¡Yo tener preguntas!}{}{-4}{me 1}{26}{}
+{11}{E:}{}{1}{}{0}{}
+{13}{[Te estudia durante un momento, y luego te saluda con una inclinación de cabeza.]  Veo que sois un individuo con clase y buena educación.  Mi valoración de vos ha sido equivocada, y lo siento...}{[Te estudia durante un momento, y luego te saluda con una inclinación de cabeza.]  Veo que sois una persona con clase y buena educación.  Mi valoración de vos ha sido equivocada, y lo siento...}{}{}{}{}
+{14}{No hay problema, señor. ¿Podría saber quién sois?}{}{5}{me 0}{23}{}
+{15}{Está olvidado, Maximillian.  ¿Podría haceros algunas preguntas?}{}{5}{me 1}{26}{}
+{17}{¿De verdad?  [Da un paso hacia ti, frunciendo el ceño y apretando los puños.]  ¿Y quién se supone que me va a dar esa paliza, chico?}{¿De verdad?  [Da un paso hacia ti, frunciendo el ceño y apretando los puños.]  ¿Y quién se supone que me va a dar esa paliza, mujer?}{}{}{}{}
+{18}{Pues mismamente yo, viejo.  Prepárate...}{}{5}{}{}{co, fl 21}
+{19}{Por favor... ¿No podríamos hablarnos de forma civilizada?}{}{5}{}{13}{re +10}
+{21}{Nadie le habla así a Maximillian, chico. Ahora morirás...}{Nadie le habla así a Maximillian, mujer. Ahora morirás...}{}{}{}{}
+{23}{[El hombre ante ti es anciano, pero aún se aprecia fuerza y dignidad en su porte.  Parece hacerse una idea de ti de inmediato, sopesando lo que ve ante él.]  Me llamo Maximillian.}{[El hombre ante ti es anciano, pero aún se aprecia fuerza y dignidad en su porte.  Parece hacerse una idea de ti de inmediato, sopesando lo que ve ante él.]  Me llamo Maximillian.}{}{}{}{}
+{24}{Un placer, Maximillian.  ¿Podría haceros algunas preguntas?}{}{5}{}{26}{}
+{25}{¡Hola, Max!  ¿Yo hacer unas preguntas?}{}{-4}{}{26}{}
+{26}{Por supuesto...}{Por supuesto...}{}{}{}{}
+{27}{¿Qué estáis haciendo aquí?}{}{5}{lf1 0, lc1 0, lf3 0}{49}{}
+{28}{Hablé con Norian en la ciudad... Mencionó que estabais por aquí...}{}{5}{qu1070 1}{43}{re -5}
+{29}{Os he traído un jarro de licor casero de Norian...}{}{5}{qu1070 2, in 3602, lf6 0}{37}{lf6 1, in 3602, re +5}
+{30}{¿Podríamos continuar con nuestra conversación anterior...?}{}{5}{lf3 0, lf1 1}{180}{}
+{32}{¿Qué hacer tú aquí, Max?}{}{-4}{}{49}{}
+{33}{¡Yo traer jarro de licor quesero!}{}{-4}{qu1070 2, in 3602}{37}{lf6 1, in 3602, re +5}
+{34}{E:}{}{1}{}{0}{}
+{37}{¿Lo habéis traído vos? Ya veo que Norian no tuvo narices de traerlo él mismo.  (Maximillian ríe.)  No es que le culpe... Los páramos no son lugar para arriesgar el cuello por un jarro de vino de patatas.  Os lo agradezco, desconocido.  ¿Seguro que encima querrá un recibo?  Por supuesto... aquí tenéis.  [Te da una nota.]}{¿Lo habéis traído vos? Ya veo que Norian no tuvo narices de traerlo él mismo.  (Maximillian ríe.)  No es que le culpe... Los páramos no son lugar para arriesgar el cuello por un jarro de vino de patatas.  Os lo agradezco, desconocida.  ¿Seguro que encima querrá un recibo?  Por supuesto... aquí tenéis.  [Te da una nota.]}{}{}{}{in -5223, lf5 1}
+{38}{Gracias. ¿Podría haceros algunas preguntas?}{}{5}{}{26}{}
+{40}{¡Gracias! ¿Yo poder hacer preguntas?}{}{-4}{}{26}{}
+{41}{E:}{}{1}{}{0}{}
+{43}{¿Lo hizo?  [Parece un poco desconcertado.]  ¿Por qué va Norian hablando de mí por ahí?  Sólo quiero que me dejen tranquilo.  Ni siquiera aquí en los páramos puedo tener paz...}{¿Lo hizo?  [Parece un poco desconcertado.]  ¿Por qué va Norian hablando de mí por ahí?  Sólo quiero que me dejen tranquilo.  Ni siquiera aquí en los páramos puedo tener paz...}{}{}{}{}
+{44}{¿Por qué vivís aquí solo?}{}{5}{}{49}{}
+{45}{Entiendo.  Bueno, os dejaré tranquilo.  Que tengáis un buen día...}{}{5}{}{0}{}
+{46}{¿Por qué tú aquí solo, Max?}{}{-4}{}{49}{}
+{47}{E:}{}{-4}{}{0}{}
+{49}{Eso es asunto mío, amigo.  La Isla de la Desesperación no es lugar para preguntarle a un hombre por su pasado.  Os recomiendo que os preocupéis de vuestros asuntos, señor.}{Eso es asunto mío, señora.  La Isla de la Desesperación no es lugar para preguntarle a un hombre por su pasado.  Os recomiendo que os preocupéis de vuestros asuntos.}{}{}{}{}
+{50}{Toda persona tiene sus secretos.  Creedme, lo entiendo...}{}{5}{}{74}{re +5}
+{51}{Quizás podríais darme unas lecciones sobre la mente criminal...}{}{5}{}{57}{re -10}
+{52}{No dudo que tenéis bastante que ocultar, señor...}{}{5}{}{67}{re -5}
+{54}{Uh... vale.  ¿Yo hacer más preguntas...?}{}{-4}{}{26}{}
+{55}{E:}{}{1}{}{0}{}
+{57}{[Se acerca un paso más a ti, amenazadoramente.]  ¿Qué?  ¿Estáis insinuando que soy un criminal?  No sabéis nada de mí, amigo. Os sugiero que reconsideréis vuestras palabras... No soy un hombre al que se pueda insultar...}{[Se acerca un paso más a ti, amenazadoramente.]  ¿Qué?  ¿Estáis insinuando que soy un criminal?  No sabéis nada de mí, amiga. Os sugiero que reconsideréis vuestras palabras... No soy un hombre al que se pueda insultar...}{}{}{}{}
+{58}{No deseo problemas.  Si no sois un criminal, entonces, ¿qué sois?}{}{5}{}{62}{}
+{59}{He tratado con bazofia criminal como tú antes.  Apártate.}{}{5}{}{}{co, fl 21}
+{60}{E:}{}{5}{}{0}{}
+{62}{Ya os lo he dicho... no deseo hablar de ello.  Especialmente con los habitantes de esta Isla olvidada de dios.  Ni uno sólo de vosotros podría entender las cosas que he padecido...}{Ya os lo he dicho... no deseo hablar de ello.  Especialmente con los habitantes de esta Isla olvidada de dios.  Ni uno sólo de vosotros podría entender las cosas que he padecido...}{}{}{}{}
+{63}{Seguramente tenéis razón.  Yo también he superado muchas situaciones difíciles...}{}{5}{}{67}{}
+{64}{Tu autocompasión me disgusta, viejo...}{}{5}{}{}{co, fl 21}
+{65}{E:}{}{5}{}{0}{}
+{67}{[Sonríe con burla.]  No os ofendáis, joven, pero no tenéis la menor idea de lo que es mi vida aquí, o de lo que fue anteriormente.  Seguro que habéis sido enviado aquí debido a algún delito censurable... robo, asesinato.  Sois todos iguales...}{[Sonríe con burla.]  No os ofendáis, joven, pero no tenéis la menor idea de lo que es mi vida aquí, o de lo que fue anteriormente.  Seguro que habéis sido enviada aquí debido a algún delito censurable... robo, asesinato.  Sois todos iguales...}{}{}{}{}
+{68}{En realidad, he venido aquí por mi propia voluntad...}{}{5}{}{187}{}
+{69}{Estáis haciendo suposiciones injustificadas.  Un error propio de jóvenes...}{}{5}{ch 15}{74}{re +5}
+{70}{Estáis haciendo suposiciones injustificadas.  Un error propio de jóvenes...}{}{5}{ch -14}{79}{re -5}
+{71}{Todos los viejos son iguales, también... seniles y débiles...}{}{5}{}{}{co, fl 21}
+{72}{E:}{}{5}{}{0}{}
+{74}{[Parece un poco sorprendido. Te lanza una mirada astuta, evaluándote de nuevo.]  Tenéis razón.  Por favor, perdonad mi estrechez de miras.  Sin duda también tenéis cosas de valor que compartir.  Quizás vos y yo tengamos algo de que hablar, después de todo...}{[Parece un poco sorprendido. Te lanza una mirada astuta, evaluándote de nuevo.]  Tenéis razón.  Por favor, perdonad mi estrechez de miras.  Sin duda también tenéis cosas de valor que compartir.  Quizás vos y yo tengamos algo de que hablar, después de todo...}{}{}{}{}
+{75}{Eso me gustaría.  Habladme de vos, Maximillian...}{}{5}{}{89}{}
+{76}{Lo dudo.  No cuento mis cosas a degenerados como tú...}{}{5}{}{}{co, fl 21}
+{77}{Quizás más tarde.  Volveré dentro de un rato...}{}{5}{}{0}{lf1 1}
+{79}{[Tu comentario no hace sino irritarle.]  ¿Y quién sois vos para juzgarme?  No tenéis edad para merecer semejante opinión, chico.  Quizá sea mejor que os marchéis...}{[Tu comentario no hace sino irritarle.]  ¿Y quién sois vos para juzgarme?  No tenéis edad para merecer semejante opinión, chica.  Quizá sea mejor que os marchéis...}{}{}{}{}
+{80}{La sabiduría no sólo se mide por los años, sino también por las palabras...}{}{5}{}{74}{re +10}
+{81}{El vino añejo es suave, pero el vino viejo es agrio...}{}{5}{}{}{re -5, fl 85}
+{82}{Me aburren tus palabras, viejo.  Voy a poner fin a esto...}{}{5}{}{}{co, fl 21}
+{83}{E:}{}{5}{}{0}{}
+{85}{Esta conversación se ha acabado, amigo.  Será mejor que os vayáis, ahora mismo.  No os lo advertiré de nuevo...}{Esta conversación se ha acabado, amiga.  Será mejor que os vayáis, ahora mismo.  No os lo advertiré de nuevo...}{}{}{}{}
+{89}{Quizás ahora sea buen momento para contar historias.  Pero perdonadme si soy un poco cauteloso en cuanto a compañía.  He pasado muchos años aquí, en los páramos, yo solo.  ¿Podría pediros que me hablarais de vos antes de empezar yo?}{Quizás ahora sea buen momento para contar historias.  Pero perdonadme si soy un poco cauteloso en cuanto a compañía.  He pasado muchos años aquí, en los páramos, yo solo.  ¿Podría pediros que me hablarais de vos antes de empezar yo?}{}{}{}{}
+{90}{Preferiría no hablar de mi pasado, ni de las razones que me trajeron aquí...}{}{5}{}{}{lf2 1, re -5, fl 94}
+{91}{Por supuesto.  Empezó no hace mucho tiempo... [Le cuentas tu historia.]}{}{5}{}{96}{re +5}
+{92}{Quizás en otro momento.  Volveré más tarde.}{}{5}{}{0}{lf1 1, lc1 1, fl 93}
+{93}{Sí... Me gustaría volver a hablar con vos... Por favor, volved...}{Sí... Me gustaría volver a hablar con vos... Por favor, volved...}{}{}{}{}
+{94}{Es una lástima.  Quizás os haya juzgado mal, amigo.  Quizás sea mejor que no hablemos, después de todo.  Os deseo un buen día...}{Es una lástima.  Quizás os haya juzgado mal, amiga.  Quizás sea mejor que no hablemos, después de todo.  Os deseo un buen día...}{}{}{}{}
+{95}{Creo que ya hemos hablado bastante, amigo.  Dejadme tranquilo...}{Creo que ya hemos hablado bastante, amiga.  Dejadme tranquilo...}{}{}{}{}
+{96}{[Se queda en silencio durante un buen rato.  Luego...]  Parece que corren tiempos difíciles en Arcanum.  Y, de algún modo, os habéis visto involucrado en sus problemas.  Tenéis un alma valiente, señor.  Pocos harían las cosas que vos habéis hecho...}{[Se queda en silencio durante un buen rato.  Luego...]  Parece que corren tiempos difíciles en Arcanum.  Y, de algún modo, os habéis visto involucrado en sus problemas.  Tenéis un alma valiente, señora.  Pocos harían las cosas que vos habéis hecho...}{}{}{}{}
+{97}{Sólo quiero que la gente deje de intentar matarme...}{}{5}{}{101}{}
+{98}{El valor y la virtud no me permiten actuar de otro modo...}{}{5}{}{104}{re +5}
+{99}{Mis razones son personales.  No hagáis juicios sobre ellas...}{}{5}{}{101}{re -5}
+{101}{Todos tenemos nuestras razones, supongo.  No soy quién para juzgar a nadie.  Pero sé que, al final, un hombre es la suma de sus actos.  A vos os juzgarán de la misma forma...}{Todos tenemos nuestras razones, supongo.  No soy quién para juzgar a nadie.  Pero sé que, al final, un hombre es la suma de sus actos.  A vos os juzgarán de la misma forma...}{}{}{}{}
+{102}{¿Por qué no me contáis vuestra historia, Maximillian...?}{}{5}{}{107}{}
+{104}{[Maximillian sonríe.]  No tenéis ni idea de lo refrescante que es escuchar a alguien hablar de una forma tan noble, señor.  Hubo años en los que creí que ya no quedaba ningún hombre en esta tierra que supiera el significado de esas palabras...}{[Maximillian sonríe.]  No tenéis ni idea de lo refrescante que es escuchar a alguien hablar de una forma tan noble, señora.  Hubo años en los que creí que ya no quedaba ningún hombre en esta tierra que supiera el significado de esas palabras...}{}{}{}{}
+{105}{¿Por qué no me contáis vuestra historia, Maximillian...?}{}{5}{}{107}{}
+{107}{Sí... Ya va siendo hora de que alguien conozca mi historia.  Decidme, amigo... ¿Sabéis algo del Reino de Cumbria?  ¿De su capital, la ciudad de Dernholm?  ¿Del Rey Praetor I?}{Sí... Ya va siendo hora de que alguien conozca mi historia.  Decidme, amiga... ¿Sabéis algo del Reino de Cumbria?  ¿De su capital, la ciudad de Dernholm?  ¿Del Rey Praetor I?}{}{}{}{}
+{108}{He oído cosas de ese lugar, pero sé muy poco...}{}{5}{}{112}{}
+{109}{Ya he estado allí...}{}{5}{}{112}{}
+{110}{No sé nada de Cumbria...}{}{5}{}{112}{}
+{112}{Entiendo.  La Cumbria de la que hablo era un lugar muy diferente... muy distinta de la actual, estoy seguro.  Hablo de un tiempo en el que Cumbria era un reino poderoso, cuando elfos y enanos venían hasta sus murallas para pagar tributo a su rey.  Cuando los estandartes de los famosos Caballeros Dragón eran algo respetado y temido...}{Entiendo.  La Cumbria de la que hablo era un lugar muy diferente... muy distinta de la actual, estoy seguro.  Hablo de un tiempo en el que Cumbria era un reino poderoso, cuando elfos y enanos venían hasta sus murallas para pagar tributo a su rey.  Cuando los estandartes de los famosos Caballeros Dragón eran algo respetado y temido...}{}{}{}{}
+{113}{¿Entiendo que Cumbria ya no es ese lugar?}{}{5}{}{116}{}
+{114}{He visto Cumbria... queda más bien lejos de lo que vos describís...}{}{5}{}{116}{}
+{116}{No... no cabe duda de que Cumbria no es sino una sombra de su anterior gloria.  Su destino quedó sellado ya antaño.  El día en que la tecnología comenzó a rivalizar con la magia, cuando las viejas costumbres empezaron a ceder paso a las nuevas...}{No... no cabe duda de que Cumbria no es sino una sombra de su anterior gloria.  Su destino quedó sellado ya antaño.  El día en que la tecnología comenzó a rivalizar con la magia, cuando las viejas costumbres empezaron a ceder paso a las nuevas...}{}{}{}{}
+{117}{¿Qué sucedió?  ¿Se resistió Cumbria al cambio?}{}{5}{}{120}{}
+{118}{Hablaremos de esto más tarde...}{}{5}{}{}{lc1 2, fl 178}
+{120}{Sí, y con vehemencia.  Mi... El rey por aquel entonces, Torren, era un hombre sabio y valiente, pero muy estrecho de miras. [Maximillian sonríe, tristemente.]  Estaba hecho de otra pasta, pero era como la piedra... inquebrantable, pero inflexible. No se dio cuenta que Cumbria necesitaba crecer, cambiar...}{Sí, y con vehemencia.  Mi... El rey por aquel entonces, Torren, era un hombre sabio y valiente, pero muy estrecho de miras. [Maximillian sonríe, tristemente.]  Estaba hecho de otra pasta, pero era como la piedra... inquebrantable, pero inflexible.  No se dio cuenta que Cumbria necesitaba crecer, cambiar...}{}{}{}{}
+{121}{¿Y entonces?}{}{5}{}{123}{}
+{123}{Entonces, aprobó leyes prohibiendo el uso de la tecnología en sus tierras, y creó un consejo de magos para gobernar a su lado.  Durante años Cumbria siguió siendo muy fuerte e influyente, pero era sólo cuestión de tiempo...}{Entonces, aprobó leyes prohibiendo el uso de la tecnología en sus tierras, y creó un consejo de magos para gobernar a su lado.  Durante años Cumbria siguió siendo muy fuerte e influyente, pero era sólo cuestión de tiempo...}{}{}{}{}
+{124}{¿Qué sucedió?}{}{5}{}{127}{}
+{125}{Hablaremos de esto más tarde...}{}{5}{}{}{lc1 3, fl 178}
+{127}{Bueno, Cumbria fue superada, tanto en comercio como en poder.  Cuando la poderosa Tarant demandó la restitución de ciertas tierras en disputa, Cumbria aprendió una brutal lección.  Los ejércitos de Cumbria fueron aniquilados, los Caballeros Dragón abatidos por pistolas y cañones.  La gloria de antaño se había perdido...}{Bueno, Cumbria fue superada, tanto en comercio como en poder.  Cuando la poderosa Tarant demandó la restitución de ciertas tierras en disputa, Cumbria aprendió una brutal lección.  Los ejércitos de Cumbria fueron aniquilados, los Caballeros Dragón abatidos por pistolas y cañones.  La gloria de antaño se había perdido...}{}{}{}{}
+{128}{¿Y el Rey Torren?  ¿Qué le sucedió?...}{}{5}{}{131}{}
+{131}{[Maximillian mira al horizonte, perdido en sus pensamientos.]  Fue asesinado.  Él dirigió la carga final de los Caballeros Dragón, y le dispararon como a un soldado más.  Inquebrantable y valiente hasta el final...}{[Maximillian mira al horizonte, perdido en sus pensamientos.]  Fue asesinado.  Él dirigió la carga final de los Caballeros Dragón, y le dispararon como a un soldado más.  Inquebrantable y valiente hasta el final...}{}{}{}{}
+{132}{Entiendo.  ¿Qué tenéis vos que ver con todo esto, Maximillian...?}{}{5}{}{135}{}
+{133}{Hablaremos de esto más tarde...}{}{5}{}{}{lc1 4, fl 178}
+{135}{[Parece volver en sí, te devuelve la mirada.]  Con la muerte de Torren se desencadenó una lucha por el poder. Había quienes creían que Cumbria debía abrazar la nueva era, buscar un camino mejor y hacerse poderosa de nuevo...}{[Parece volver en sí, te devuelve la mirada.]  Con la muerte de Torren se desencadenó una lucha por el poder. Había quienes creían que Cumbria debía abrazar la nueva era, buscar un camino mejor y hacerse poderosa de nuevo...}{}{}{}{}
+{136}{¿Pero otros pensaban de forma diferente...?}{}{5}{}{138}{}
+{138}{Sí. Algunos no podían ver la respuesta, incluso postrada ante ellos en forma de un Rey muerto.  Torren tenía dos hijos... El mayor creía en las nuevas costumbres, y el más joven no creía en nada.  Y así, el concilio de magos que Torren había implantado ejerció su influencia a favor del hijo más joven...}{Sí. Algunos no podían ver la respuesta, incluso postrada ante ellos en forma de un Rey muerto.  Torren tenía dos hijos... El mayor creía en las nuevas costumbres, y el más joven no creía en nada.  Y así, el concilio de magos que Torren había implantado ejerció su influencia a favor del hijo más joven...}{}{}{}{}
+{139}{¿El hijo mayor no era heredero al trono por derecho de nacimiento?}{}{5}{}{146}{}
+{140}{Esperad, me estoy confundiendo un poco con todo esto...}{}{5}{}{143}{}
+{141}{Hablaremos de esto más tarde...}{}{5}{}{}{lc1 5, fl 178}
+{143}{Cumbria era un reino poderoso antes de la llegada de la tecnología.  El Rey Torren se resistió a los cambios que estaban sucediendo en el mundo y prohibió el uso de la tecnología.  Murió en una batalla con Tarant, y hubo una lucha de poder por el trono entre sus dos hijos.}{Cumbria era un reino poderoso antes de la llegada de la tecnología.  El Rey Torren se resistió a los cambios que estaban sucediendo en el mundo y prohibió el uso de la tecnología.  Murió en una batalla con Tarant, y hubo una lucha de poder por el trono entre sus dos hijos.}{}{}{}{}
+{144}{Gracias.  ¿Pero no tenía el hijo mayor derecho al trono?}{}{5}{}{146}{}
+{146}{Sí, pero los hombres crean toda clase de maldades en su ansia de poder.  El concilio de magos, que controlaba al hijo menor, aportó falsas alegaciones contra el hijo mayor, acusándole de traición.  Fue apresado una noche, y encarcelado para pudrirse en prisión el resto de sus días...}{Sí, pero los hombres crean toda clase de maldades en su ansia de poder.  El concilio de magos, que controlaba al hijo menor, aportó falsas alegaciones contra el hijo mayor, acusándole de traición.  Fue apresado una noche, y encarcelado para pudrirse en prisión el resto de sus días...}{}{}{}{}
+{147}{¡El hijo mayor...! ¡Por los dioses...!}{}{5}{}{149}{}
+{149}{Sí, desconocido.  El hijo mayor era yo.  Fui enviado aquí por mi propio hermano, el Rey Praetor I de Cumbria.  Y he estado aquí desde entonces...}{Sí, desconocida.  El hijo mayor era yo.  Fui enviado aquí por mi propio hermano, el Rey Praetor I de Cumbria.  Y he estado aquí desde entonces...}{}{}{}{}
+{150}{No sé qué decir.  No tengo palabras...}{}{5}{}{154}{re +5}
+{151}{Así son los caprichos de la política, Maximillian.}{}{5}{}{158}{re -5}
+{152}{Es una lástima, amigo.  Bueno... debo marcharme...}{}{5}{}{161}{re -5}
+{154}{No hacen falta palabras, amigo.  Ya habéis hecho suficiente al sentaros aquí y escuchar mi historia.  He hecho las paces con mi pasado... La vida aquí en la Isla es dura, pero un hombre aprende a vivir consigo mismo, a aceptar lo que la vida le brinda.}{No hacen falta palabras, amiga.  Ya habéis hecho suficiente al sentaros aquí y escuchar mi historia.  He hecho las paces con mi pasado... La vida aquí en la Isla es dura, pero un hombre aprende a vivir consigo mismo, a aceptar lo que la vida le brinda.}{}{}{}{}
+{155}{Pero ha sido tan injusto.  Quizás podría llevaros de regreso a casa...}{}{5}{}{164}{}
+{156}{Entiendo.  Debo irme, Maximillian...}{}{5}{}{161}{}
+{158}{Eso me parece una evaluación bastante superficial de mi situación, amigo.  No tengo interés en hablar más de esto...}{Eso me parece una evaluación bastante superficial de mi situación, amiga.  No tengo interés en hablar más de esto...}{}{}{}{}
+{159}{Tampoco yo.  Que tengáis un buen día.}{}{5}{}{}{lf2 1, fl 94}
+{160}{Esperad, perdonad la ofensa.  Quizás podría llevaros a casa...}{}{5}{}{164}{}
+{161}{[Parece un poco decepcionado, pero no demasiado.]  Entiendo.  Bueno, me alegro de que hayáis estado aquí escuchando mi historia.  Puedo descansar tranquilo sabiendo que mi recuerdo no morirá conmigo.  Gracias, amigo...}{[Parece un poco decepcionado, pero no demasiado.]  Entiendo.  Bueno, me alegro de que hayáis estado aquí escuchando mi historia.  Puedo descansar tranquilo sabiendo que mi recuerdo no morirá conmigo.  Gracias, amiga...}{}{}{}{}
+{162}{Que tengáis un buen día, Maximillian...}{}{5}{}{0}{lf4 1}
+{164}{No.  Mi lugar en Cumbria ya no existe.  Si mi hermano vive, estoy seguro de que habrá pagado el precio por lo que hizo.  Era joven y estúpido... Cuando uno es Rey, la vida es implacable con ese comportamiento...}{No.  Mi lugar en Cumbria ya no existe.  Si mi hermano vive, estoy seguro de que habrá pagado el precio por lo que hizo.  Era joven y estúpido... Cuando uno es Rey, la vida es implacable con ese comportamiento...}{}{}{}{}
+{165}{Pero Cumbria... quizás el reino todavía os necesite...}{}{5}{}{167}{}
+{167}{[Te mira, luego vuelve la vista hacia el oeste.]  Todavía puedo sentirla, ¿sabéis?... Las murallas de piedra de Dernholm, las colinas y valles ondulados, el sonido de las trompetas de los Caballeros Dragón marchando hacia la batalla.  A veces me despierto y se me olvida dónde estoy...}{[Te mira, luego vuelve la vista hacia el oeste.]  Todavía puedo sentirla, ¿sabéis?... Las murallas de piedra de Dernholm, las colinas y valles ondulados, el sonido de las trompetas de los Caballeros Dragón marchando hacia la batalla.  A veces me despierto y se me olvida dónde estoy...}{}{}{}{}
+{168}{Regresad conmigo, Maximillian.  No es demasiado tarde...}{}{5}{}{170}{}
+{170}{[Te mira de nuevo.]  Quizás.  Os pediré esto, amigo.  El Capitán de los Caballeros Dragón era un hombre llamado Warren Pel Dar.  Era mi único amigo de verdad.  Si todavía vive, y aún le importa, decidle que estoy aquí, y que me gustaría disfrutar una vez más del placer de su compañía...}{[Te mira de nuevo.]  Quizás.  Os pediré esto, amiga.  El Capitán de los Caballeros Dragón era un hombre llamado Warren Pel Dar.  Era mi único amigo de verdad.  Si todavía vive, y aún le importa, decidle que estoy aquí, y que me gustaría disfrutar una vez más del placer de su compañía...}{}{}{}{}
+{171}{Ya he oído hablar Warren Pel Dar... [Le hablas de Lianna.]}{}{5}{gf2750 1}{195}{}
+{172}{Lo haré, Maximillian.  Os lo juro...}{}{5}{gf2750 0}{174}{qu1072 2, re +5}
+{173}{Si tengo la oportunidad, me ocuparé del asunto...}{}{5}{gf2750 0}{174}{qu1072 1}
+{174}{Os lo agradezco, amigo mío.  Y si está muerto, entonces olvidaos de mí.  No siento deseos de volver a una Cumbria donde no queden hombres de su clase...}{Os lo agradezco, amiga mía.  Y si está muerto, entonces olvidaos de mí.  No siento deseos de volver a una Cumbria donde no queden hombres de su clase...}{}{}{}{}
+{175}{Entiendo.  ¿Podría haceros algunas preguntas más?}{}{5}{}{26}{lf3 1}
+{176}{E:}{}{5}{}{0}{lf3 1}
+{178}{Sí.  Todavía tengo mucho que contaros.  Hablaremos de nuevo, más tarde...}{Sí.  Todavía tengo mucho que contaros.  Hablaremos de nuevo, más tarde...}{}{}{}{}
+{180}{Por supuesto.  ¿Por dónde íbamos?}{Por supuesto.  ¿Por dónde íbamos?}{}{}{}{}
+{181}{Ibais a hablarme de vuestro pasado...}{}{5}{lc1 1}{89}{}
+{182}{Estabais contándome cómo Cumbria se resistía al cambio...}{}{5}{lc1 2}{120}{}
+{183}{Estabais contándome cómo el Rey Torren prohibió la tecnología...}{}{5}{lc1 3}{127}{}
+{184}{Me preguntaba qué tiene Cumbria que ver con vos...}{}{5}{lc1 4}{135}{}
+{185}{¿No era el mayor de los dos hijos de Torren heredero al trono?}{}{5}{lc1 5}{146}{}
+{186}{E:}{}{5}{}{0}{}
+{187}{Nadie llega a la Isla por propia voluntad... aquí todos somos prisioneros, y prisioneros permaneceremos...}{Nadie llega a la Isla por propia voluntad... aquí todos somos prisioneros, y prisioneros permaneceremos...}{}{}{}{}
+{188}{¿Por qué presumís conocerme, o conocer mi historia?}{}{5}{}{74}{re +5}
+{189}{Veo que vuestro confinamiento os ha vuelto amargado y ciego...}{}{5}{}{79}{re -5}
+{190}{Seguramente tenéis razón.  Os dejaré tranquilo...}{}{5}{}{0}{}
+{192}{Adiós, amigo.  Quizás algún día volvamos a encontrarnos de nuevo...}{Adiós, amiga.  Quizás algún día volvamos a encontrarnos de nuevo...}{}{}{}{}
+{195}{[El dolor surca su rostro.]  Así que mi viejo amigo ha muerto.  Le echaré de menos.  Pero esa tal Lianna... ¿Su hija, decís?  Contadme... ¿Cómo es ella?}{[El dolor surca su rostro.]  Así que mi viejo amigo ha muerto.  Le echaré de menos.  Pero esa tal Lianna... ¿Su hija, decís?  Contadme... ¿Cómo es ella?}{}{}{}{}
+{196}{Es una luchadora, como su padre...}{}{5}{gf2685 0}{200}{}
+{197}{No merece la pena hablar de ella, la verdad.  ¿He mencionado ya que la maté?}{}{5}{gf2685 1}{}{co, fl 210}
+{198}{Uh... En realidad, no me acuerdo...}{}{5}{gf2685 1}{}{}
+{200}{Entiendo.  [Sonríe.]  Quizás Cumbria todavía tenga un corazón ardiente.  Si lo deseáis, visitad a Lianna Pel Dar y decidle que estoy aquí.  ¿Quién sabe lo que puede llegar a suceder...?  [Ves una mirada dura aparecer en su rostro.  Una mirada orgullosa.]}{Entiendo.  [Sonríe.]  Quizás Cumbria todavía tenga un corazón ardiente.  Si lo deseáis, visitad a Lianna Pel Dar y decidle que estoy aquí.  ¿Quién sabe lo que puede llegar a suceder...?  [Ves una mirada dura aparecer en su rostro.  Una mirada orgullosa.]}{}{}{}{qu1164 1}
+{201}{Lo haré, Maximillian. Os lo juro...}{}{5}{}{205}{qu1164 2, re +5}
+{202}{Si tengo la oportunidad, me ocuparé del asunto...}{}{5}{}{205}{qu1164 1}
+{205}{Os estaría enormemente agradecido, amigo.  Que tengáis buena suerte, donde quiera que os lleven vuestros viajes...}{Os estaría enormemente agradecido, amiga.  Que tengáis buena suerte, donde quiera que os lleven vuestros viajes...}{}{}{}{}
+{206}{Adiós, Maximillian...}{}{5}{}{}{lf3 1, fl 192}
+{210}{¿¡Qué!?  ¡Perro sanguinario!  ¡Te voy a destripar aquí mismo!}{¿¡Qué!?  ¡Perra sanguinaria!  ¡Te voy a destripar aquí mismo!}{}{}{}{}
+

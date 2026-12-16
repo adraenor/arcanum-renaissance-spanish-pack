@@ -1,0 +1,108 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{3}{Lo siento, ¿me estabais hablando a mí?}{}{5}{re-40, ch10}{240}{re50 }
+{4}{Por favor, disculpad mi presencia, señora. No pretendía ofenderos.}{}{5}{re-40, ch-9}{250}{re41 }
+{5}{Vuelve a hablarme de ese modo y lo lamentarás seriamente.}{}{5}{re-40, sk2 8}{260}{re41 }
+{6}{K:}{}{5}{lf1 1}{120}{ }
+{7}{Urgh.}{}{-4}{lf1 0}{270}{lf1 1 }
+{8}{Os he traído las escrituras de la mina. [Le entregas las escrituras.]}{}{5}{in6698, lf1 1}{-7}{in6698, gf2586 1, qu1152 4, rp1047, al+25 }
+{9}{He recuperado las escrituras para vuestro hermano.}{}{5}{lf1 1, qu1152 4}{0}{lf4 1, re-10, fl 230}
+{10}{No creo que haya motivos para hablarme de ese modo.}{}{5}{re-40, sk2 8}{240}{re45 }
+{19}{E:}{}{1}{}{0}{ }
+{20}{Me llamo Sara Toone. Encantada de conoceros.}{Me llamo Sara Toone. Encantada de conoceros.}{}{}{}{ }
+{21}{Lo mismo digo. ¿Sois la hija de Bessie?}{}{5}{}{30}{ }
+{30}{[De repente parece ponerse muy triste.] Sí, sí lo soy. ¿Por qué lo preguntáis?}{[De repente parece ponerse muy triste.] Sí, sí lo soy. ¿Por qué lo preguntáis?}{}{}{}{ }
+{31}{Estoy intentado buscar la forma de liberar al espíritu de vuestra madre.}{}{5}{}{40}{ }
+{40}{¿Oh? ¿Y por qué estáis haciendo eso, si puede saberse?}{¿Oh? ¿Y por qué estáis haciendo eso, si puede saberse?}{}{}{}{ }
+{41}{Vuestro hermano está bastante preocupado, como es comprensible. Me ofrecí a ayudarle.}{}{5}{}{50}{ }
+{50}{¿Mi hermano? ¿Preocupado? ¿Por qué? ¡Debería estar contento, el muy cerdo! Ya ha conseguido lo que quería, al fin y al cabo.}{¿Mi hermano? ¿Preocupado? ¿Por qué? ¡Debería estar contento, el muy cerdo! Ya ha conseguido lo que quería, al fin y al cabo.}{}{}{}{ }
+{51}{Ya me había dicho que no le teníais cariño.}{}{5}{}{60}{ }
+{52}{El fantasma de vuestra madre ha "echado a perder" el mineral, y él teme por su vida.}{}{5}{}{70}{ }
+{60}{¿Que "no le tengo cariño"? Eso es decir poco. ¿Sabéis lo que hizo? ¡Convenció a mi madre para que le dejase la mina en propiedad, y después se la vendió a esos matones de Tarant! ¡Ella se suicidó por ese motivo!}{¿Que "no le tengo cariño"? Eso es decir poco. ¿Sabéis lo que hizo? ¡Convenció a mi madre para que le dejase la mina en propiedad, y después se la vendió a esos matones de Tarant! ¡Ella se suicidó por ese motivo!}{}{}{}{ }
+{61}{¿Cómo la convenció para que firmase?}{}{5}{}{90}{ }
+{62}{¿Por qué se suicidó por la mina?}{}{5}{}{100}{ }
+{70}{Disculpadme mientras derramo una lágrima por mi "querido" hermano. Como ya he dicho, está recibiendo lo que se merece.}{Disculpadme mientras derramo una lágrima por mi "querido" hermano. Como ya he dicho, está recibiendo lo que se merece.}{}{}{}{ }
+{71}{¿Por qué sois tan hostil hacia él?}{}{5}{}{80}{ }
+{80}{¿"Hostil hacia él"? Eso es decir poco. ¿Sabéis lo que hizo? ¡Convenció a mi madre para que le dejase la mina en propiedad, y después se la vendió a esos matones de Tarant! ¡Ella se suicidó por ese motivo!}{¿"Hostil hacia él"? Eso es decir poco. ¿Sabéis lo que hizo? ¡Convenció a mi madre para que le dejase la mina en propiedad, y después se la vendió a esos matones de Tarant! ¡Ella se suicidó por ese motivo!}{}{}{}{ }
+{81}{¿Cómo la convenció para que firmase?}{}{5}{}{90}{ }
+{82}{¿Por qué se suicidó por la mina?}{}{5}{}{100}{ }
+{90}{Ella siempre quiso que la llevase yo, ya que mi hermano siempre ha tenido fama de ser un chapuzas. Él convenció a mi madre de que "por razones legales", era mejor que estuviese a nombre de él, ya que ella se hacía mayor y yo todavía era menor de edad. Al principio ella se resistió, pero mi hermano siempre ha tenido la capacidad de agotar su resistencia. Era así de insidioso.}{Ella siempre quiso que la llevase yo, ya que mi hermano siempre ha tenido fama de ser un chapuzas. Él convenció a mi madre de que "por razones legales", era mejor que estuviese a nombre de él, ya que ella se hacía mayor y yo todavía era menor de edad. Al principio ella se resistió, pero mi hermano siempre ha tenido la capacidad de agotar su resistencia. Era así de insidioso.}{}{}{}{ }
+{91}{¿Pero por qué se suicidó ella cuando él vendió la mina?}{}{5}{}{100}{ }
+{92}{¿Sabíais que ella os está llamando? ¿Por qué lo hará?}{}{5}{}{280}{ }
+{100}{Su único deseo era que la mina se quedase en la familia, tal y como había sido durante más de tres generaciones. Era nuestra herencia. A menudo me decía que preferiría estar muerta antes que dejar que alguien que no fuese de la familia Toone la poseyese.}{Su único deseo era que la mina se quedase en la familia, tal y como había sido durante más de tres generaciones. Era nuestra herencia. A menudo me decía que preferiría estar muerta antes que dejar que alguien que no fuese de la familia Toone la poseyese.}{}{}{}{ru2206 }
+{101}{¿Podéis decirme quién posee ahora la mina de vuestra familia?}{}{5}{}{110}{ }
+{102}{¿Sabíais que ella os está llamando? ¿Por qué lo hará?}{}{5}{}{280}{ }
+{109}{E:}{}{1}{}{0}{ }
+{110}{No lo recuerdo ahora mismo, pero creo que lo apunté en algún sitio... [Rebusca entre algunos papeles.] Sí, aquí está. Importaciones Stanton, Ronda Cabeza de León número 25, Tarant.}{No lo recuerdo ahora mismo, pero creo que lo apunté en algún sitio... [Rebusca entre algunos papeles.] Sí, aquí está. Importaciones Stanton, Ronda Cabeza de León número 25, Tarant.}{}{}{}{ru2207 }
+{111}{K:}{}{5}{}{120}{ }
+{118}{}{}{}{}{}{ }
+{119}{E:}{}{1}{}{0}{ }
+{120}{Sí, ¿qué pasa?}{Sí, ¿qué pasa?}{}{}{}{ }
+{121}{¿Por qué os habéis mudado aquí? Este lugar ha visto tiempos mejores.}{}{5}{}{200}{ }
+{122}{¿Podéis decirme quién posee ahora la mina de vuestra familia?}{}{5}{ru-2207}{110}{ }
+{123}{¿Con qué excusa vendió vuestro hermano la mina?}{}{5}{}{190}{ }
+{124}{¿Estaríais interesada en poseer de nuevo la mina?}{}{5}{lf2 0}{130}{lf2 1 }
+{125}{¿Sabíais que ella os está llamando? ¿Por qué lo hará?}{}{5}{}{280}{ }
+{129}{E:}{}{1}{}{0}{ }
+{130}{Por supuesto que me interesaría... Pero creía que trabajabais para mi hermano.}{Por supuesto que me interesaría... Pero creía que trabajabais para mi hermano.}{}{}{}{qu1163 1 }
+{131}{Así era, pero creo que ya no me cae muy bien.}{}{5}{}{140}{re+10 }
+{132}{Aún no he decidido para quién estoy trabajando. ¿Cuánto podéis pagarme vos?}{}{5}{}{170}{ }
+{139}{Tenéis razón. Me marcho ya.}{}{5}{}{0}{lf2 0 }
+{140}{¡Ja! Bienvenido al club. Sabéis, estáis empezando a gustarme. [Suspira.] No puedo pagaros por vuestra ayuda, sabéis.}{¡Ja! Bienvenida al club. Sabéis, estáis empezando a gustarme. [Suspira.] No puedo pagaros por vuestra ayuda, sabéis.}{}{}{}{ }
+{141}{No pasa nada. Quiero ayudaros.}{}{5}{}{160}{gf2584 1, qu1163 2 }
+{142}{Me gustaría ayudaros, pero el dinero que me ofreció vuestro hermano me vendría muy bien.}{}{5}{}{150}{re-5 }
+{143}{Bueno, entonces no conseguiréis ayuda por mi parte. Yo sólo trabajo por dinero.}{}{5}{}{180}{re-10 }
+{150}{[Mira al suelo.] Lo entiendo. Todos hacemos lo que podemos por sobrevivir. Gracias por venir a hablar conmigo, de todas formas.}{[Mira al suelo.] Lo entiendo. Todos hacemos lo que podemos por sobrevivir. Gracias por venir a hablar conmigo, de todas formas.}{}{}{}{ }
+{151}{Está bien, vale. Os ayudaré.}{}{5}{}{160}{ }
+{159}{E:}{}{1}{}{0}{ }
+{160}{Os lo agradezco... Pero me doy cuenta del fuerte atractivo que supone el dinero. Quiero que sepáis que no os guardaré rencor si al final decidís ayudar a mi hermano.}{Os lo agradezco... Pero me doy cuenta del fuerte atractivo que supone el dinero. Quiero que sepáis que no os guardaré rencor si al final decidís ayudar a mi hermano.}{}{}{}{ }
+{161}{K:}{}{5}{}{120}{ }
+{169}{Espero regresar pronto con noticias...}{}{5}{}{0}{ }
+{170}{Me temo que no tengo nada con que pagaros por vuestra ayuda. Mirad dónde tengo que vivir. Tal vez deberíais seguir trabajando para mi hermano...}{Me temo que no tengo nada con que pagaros por vuestra ayuda. Mirad dónde tengo que vivir. Tal vez deberíais seguir trabajando para mi hermano...}{}{}{}{ }
+{171}{Me gustaría ayudaros, pero el dinero que me ofreció vuestro hermano me vendría muy bien.}{}{5}{}{150}{re-5 }
+{172}{He cambiado de idea. Os ayudaré gratis.}{}{5}{}{160}{gf2584 1, re+10, qu1163 2 }
+{179}{Tenéis razón. Me marcho ya.}{}{5}{}{0}{lf2 0 }
+{180}{Si el dinero es lo único que os importa, entonces os sugiero que trabajéis para mi hermano.}{Si el dinero es lo único que os importa, entonces os sugiero que trabajéis para mi hermano.}{}{}{}{ }
+{181}{He cambiado de idea. Os ayudaré gratis.}{}{5}{}{160}{gf2584 1, re+5, qu1163 2 }
+{189}{Tenéis razón. Me marcho ya.}{}{5}{}{0}{lf2 0 }
+{190}{Se inventó una historia sobre que los compradores le amenazaban de muerte si no vendía. Creo que en realidad les debía dinero, pero él nunca lo admitió.}{Se inventó una historia sobre que los compradores le amenazaban de muerte si no vendía. Creo que en realidad les debía dinero, pero él nunca lo admitió.}{}{}{}{ }
+{191}{K:}{}{5}{}{120}{ }
+{199}{E:}{}{1}{}{0}{ }
+{200}{Sabía lo que iba a hacer mi hermano en cuanto nos "robara" la mina a mí y a mi madre. No podía soportar la idea. Intenté que mi madre se viniese conmigo, pero ella no quería abandonar su hogar. Yo me mudé aquí porque no tenía nada... Ni siquiera poseo este lugar, estaba abandonado.}{Sabía lo que iba a hacer mi hermano en cuanto nos "robara" la mina a mí y a mi madre. No podía soportar la idea. Intenté que mi madre se viniese conmigo, pero ella no quería abandonar su hogar. Yo me mudé aquí porque no tenía nada... Ni siquiera poseo este lugar, estaba abandonado.}{}{}{}{ }
+{201}{¿Vuestro hermano no os echó una mano? Parece tener bastante dinero.}{}{5}{}{210}{ }
+{202}{K:}{}{5}{}{120}{ }
+{209}{E:}{}{1}{}{0}{ }
+{210}{¿Lo decís en serio? Yo nunca le pediría ayuda.}{¿Lo decís en serio? Yo nunca le pediría ayuda.}{}{}{}{ }
+{211}{K:}{}{5}{}{120}{ }
+{219}{E:}{}{5}{}{0}{ }
+{220}{¡Oh, gracias, es una noticia estupenda! No puedo agradecéroslo lo suficiente. [Mira las escrituras un momento, y de repente parece recordar algo.] Esperad... hay algo que puedo daros. No creo que tenga mucho valor, nunca lo he llevado a identificar, pero al menos sé que es mágico... [Te entrega una espada].}{¡Oh, gracias, es una noticia estupenda! No puedo agradecéroslo lo suficiente. [Mira las escrituras un momento, y de repente parece recordar algo.] Esperad... hay algo que puedo daros. No creo que tenga mucho valor, nunca lo he llevado a identificar, pero al menos sé que es mágico... [Te entrega una espada].}{}{}{}{xp1, qu1163 4 }
+{221}{Gracias. Buenos días.}{}{5}{}{0}{lf3 1 }
+{229}{Gracias de nuevo por devolverme la mina...}{Gracias de nuevo por devolverme la mina...}{}{}{}{ }
+{230}{Lamento oír eso, pero supongo que habéis hecho lo que debíais. Ahora me gustaría que me dejaseis a solas, por favor.}{Lamento oír eso, pero supongo que habéis hecho lo que debíais. Ahora me gustaría que me dejaseis a solas, por favor.}{}{}{}{ }
+{231}{Por favor, dejadme tranquila. No me apetece hablar con vos.}{Por favor, dejadme tranquila. No me apetece hablar con vos.}{}{}{}{ }
+{240}{Por favor, señor, disculpad mi grosería, debo haberos confundido con alguien de clase baja.}{Por favor, señora, disculpad mi grosería, debo haberos confundido con alguien de clase baja.}{}{}{}{ }
+{241}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{242}{K:}{}{5}{lf1 1}{120}{ }
+{243}{Os he traído las escrituras de la mina. [Le entregas las escrituras.]}{}{5}{in6698}{-7}{in6698, gf2586 1, qu1152 4, rp1047 }
+{244}{He recuperado las escrituras para vuestro hermano.}{}{5}{lf1 1, qu1152 4}{0}{lf4 1, re-10, fl 465}
+{249}{E:}{}{1}{}{0}{ }
+{250}{No, soy yo quien os pide disculpas. No tengo por qué trataros de esa forma, seáis quien seáis.}{No, soy yo quien os pide disculpas. No tengo por qué trataros de esa forma, seáis quien seáis.}{}{}{}{ }
+{251}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{252}{K:}{}{5}{lf1 1}{120}{ }
+{253}{Os he traído las escrituras de la mina. [Le entregas las escrituras.]}{}{5}{in6698}{-7}{in6698, gf2586 1, qu1152 4, rp1047 }
+{254}{He recuperado las escrituras para vuestro hermano.}{}{5}{lf1 1, qu1152 4}{0}{lf4 1, re-10, fl 475}
+{255}{¡Ya es demasiado tarde, zorra! ¡Prepárate para morir!}{}{5}{}{0}{co }
+{259}{E:}{}{1}{}{0}{ }
+{260}{[Te dedica una amplia sonrisa.] ¡Ja! Me gustáis. [Se inclina ante ti de forma teatral.] Por favor, disculpadme, señor.}{[Te dedica una amplia sonrisa.] ¡Ja! Me gustáis. [Se inclina ante ti de forma teatral.] Por favor, disculpadme, señora.}{}{}{}{ }
+{261}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{262}{K:}{}{5}{lf1 1}{120}{ }
+{263}{Os he traído las escrituras de la mina. [Le entregas las escrituras.]}{}{5}{in6698}{-7}{in6698, gf2586 1, qu1152 4, rp1047 }
+{264}{He recuperado las escrituras para vuestro hermano.}{}{5}{lf1 1, qu1152 4}{0}{lf4 1, re-10, fl 485}
+{265}{¡Ya es demasiado tarde, zorra! ¡Prepárate para morir!}{}{5}{}{0}{co }
+{269}{E:}{}{1}{}{0}{ }
+{270}{[Toca tu mejilla.] Oh, lo siento mucho, pero no tengo nada que darte hoy, mi bobalicón amigo.}{[Toca tu mejilla.] Oh, lo siento mucho, pero no tengo nada que darte hoy, mi bobalicona amiga.}{}{}{}{ }
+{271}{E:}{}{1}{}{0}{ }
+{280}{Sí, lo había oído... no sé por qué. Creo que se dio cuenta que soy la única persona en quien podía confiar. Tal vez lamenta no haberse venido conmigo... o... [Se traga las lágrimas] ...o piensa que la abandoné cuándo más me necesitaba... Sencillamente, no podía soportar contemplar como le arrancaban la vida.}{Sí, lo había oído... no sé por qué. Creo que se dio cuenta que soy la única persona en quien podía confiar. Tal vez lamenta no haberse venido conmigo... o... [Se traga las lágrimas] ...o piensa que la abandoné cuándo más me necesitaba... Sencillamente, no podía soportar contemplar como le arrancaban la vida.}{}{}{}{ }
+{282}{K:}{}{5}{}{120}{ }
+{289}{E:}{}{1}{}{0}{ }
+

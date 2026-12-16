@@ -1,0 +1,50 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Por favor, señor. ¿Puedo haceros una pregunta?}{}{5}{re-40}{10}{}
+{3}{¿Puedo haceros una pregunta, señor?}{}{5}{re41}{31}{}
+{4}{Uh... ¿Yo poder hacer pregunta, por favor?}{}{-4}{re-40}{10}{}
+{5}{Uh... ¿Yo preguntar algo?}{}{-4}{re41}{31}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{No quiero problemas por aquí, desconocido.  Recordad que no os perderé de vista...  Bien, ¿qué queréis?}{No quiero problemas por aquí, desconocida.  Recordad que no os perderé de vista...  Bien, ¿qué queréis?}{}{}{}{}
+{11}{R:$0,1070-1080}{}{1}{}{46}{}
+{12}{C:}{}{1}{}{46}{}
+{13}{T:0, 1, 2, 3}{}{1}{}{46}{}
+{14}{Me gustaría pagar la fianza de Guido.}{}{5}{gf2679 1}{52}{}
+{15}{Me gustaría pagar la fianza del Sr. Aymes.}{}{5}{gf2680 1}{62}{}
+{16}{Uh... ¿Yo dar moneda por Guindo?}{}{-4}{gf2679 1}{52}{}
+{17}{Uh...  ¿Yo dar moneda por señor Aymas?}{}{-4}{gf2680 1}{62}{}
+{18}{F:}{}{1}{}{0}{}
+{31}{¿Sí?  ¿Qué puedo hacer por vos, señor?}{¿Sí?  ¿Qué puedo hacer por vos, señora?}{}{}{}{}
+{32}{R:$0,1070-1080}{}{1}{}{46}{}
+{33}{C:}{}{1}{}{46}{}
+{34}{T:0, 1, 2, 3}{}{1}{}{46}{}
+{36}{Me gustaría pagar la fianza de Guido.}{}{5}{gf2678 0, gf2679 1}{52}{}
+{37}{Me gustaría pagar la fianza del Sr. Aymes.}{}{5}{gf2677 0, gf2680 1}{62}{}
+{38}{Uh... ¿Yo dar moneda por Guindo?}{}{-4}{gf2678 0, gf2679 1}{52}{}
+{39}{Uh...  ¿Yo dar moneda por señor Aymas?}{}{-4}{gf2677 0, gf2680 1}{62}{}
+{40}{F:}{}{1}{}{0}{}
+{46}{¿Algo más?}{¿Algo más?}{}{}{}{}
+{47}{R:$0,1070-1080}{}{1}{}{46}{}
+{48}{C:}{}{1}{}{46}{}
+{49}{T:0, 1, 2, 3}{}{1}{}{46}{}
+{51}{No, gracias. Buenos días.}{}{1}{}{0}{}
+{52}{¿Ese ladrón?  Está aquí por hurto...  tiene una fianza de 500 monedas.  ¿Estáis seguro de que queréis pagarla?}{¿Ese ladrón?  Está aquí por hurto...  tiene una fianza de 500 monedas.  ¿Estáis segura de que queréis pagarla?}{}{}{}{}
+{53}{Sí, lo estoy.}{}{5}{$$500}{57}{}
+{54}{Bueno... Tal vez debería pensármelo.}{}{5}{$$-499}{0}{}
+{55}{Uh, sí.}{}{-4}{$$500}{57}{}
+{56}{Uh...  Yo pensar eszo.}{}{-4}{$$-499}{0}{}
+{57}{Bien, supongo que el dinero no os importa.  No sé lo que os ha contado, pero él "nunca" os devolverá el dinero, muchacho.}{Bien, supongo que el dinero no os importa.  No sé lo que os ha contado, pero él "nunca" os devolverá el dinero, señora.}{}{}{}{}
+{58}{Aquí está el dinero.}{}{5}{}{-2}{$$-500, gf2678 1}
+{59}{Tener dinero.}{}{-4}{}{-2}{$$-500, gf2678 1}
+{60}{F:}{}{1}{}{0}{}
+{61}{[Gritando en dirección a la celda de Guido.] ¡¡Ehh, Guido...!!  No sé que te traes entre manos, pero este tipo ha pagado tu fianza!  Eres libre, ¡pero que no te vuelva a ver otra vez por aquí!}{[Gritando en dirección a la celda de Guido.] ¡¡Ehh, Guido...!!  No sé que te traes entre manos, pero esta dama ha pagado tu fianza!  Eres libre, ¡pero que no te vuelva a ver otra vez por aquí!}{}{}{}{}
+{62}{¿Ese rufián?  Está aquí por asaltar a un marinero en el bar...  tiene una fianza de 500 monedas.  ¿Estáis seguro de que queréis pagarla?}{¿Ese rufián?  Está aquí por asaltar a un marinero en el bar..  consiguió una fianza de 500 monedas.  ¿Estáis segura de que queréis pagarla?}{}{}{}{}
+{63}{Sí, lo estoy.}{}{5}{$$500}{67}{}
+{64}{Bueno... Tal vez debería pensármelo.}{}{5}{$$-499}{0}{}
+{65}{Uh, sí.}{}{-4}{$$500}{67}{}
+{66}{Uh...  Yo pensar eszo.}{}{-4}{$$-499}{0}{}
+{67}{Bien, supongo que el dinero no os importa.  No sé lo que os ha contado, pero él "nunca" os devolverá el dinero, muchacho.}{Bien, supongo que el dinero no os importa.  No sé lo que os ha contado, pero él "nunca" os devolverá el dinero, señora.}{}{}{}{}
+{68}{Aquí está el dinero.}{}{5}{}{-7}{$$-500, gf2677 1}
+{69}{Tener dinero.}{}{-4}{}{-7}{$$-500, gf2677 1}
+{70}{F:}{}{1}{}{0}{}
+{71}{[Gritando en dirección a la celda de Jerrold]  ¡¡Ehh, Jerrold...!!  No sé que te traes entre manos, pero este tipo ha pagado tu fianza!  Eres libre, ¡pero que no te vuelva a ver otra vez por aquí!}{[Gritando en dirección a la celda de Jerrold]  ¡¡Ehh, Jerrold...!!  No sé que te traes entre manos, pero esta dama ha pagado tu fianza!  Eres libre, ¡pero que no te vuelva a ver otra vez por aquí!}{}{}{}{}
+

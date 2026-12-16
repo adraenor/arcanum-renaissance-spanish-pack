@@ -1,0 +1,30 @@
+{1}{Hola, señor. ¿E-en qué puedo ayudaros?}{Hola, damisela. ¿En qué puedo ayudaros?}{}{}{}{}
+{2}{Sí. ¿Puedo saber quién sois vos?}{}{5}{me 0}{8}{}
+{3}{Hola, Brinda. ¿Tenéis un momento?}{}{5}{me 1}{16}{}
+{4}{Uh... ¡Hula! ¿Quién ser tú?}{}{-4}{me 0}{8}{}
+{5}{¡Hola Binda! ¿Yo poder hablar contigo?}{}{-4}{me 1}{13}{}
+{6}{E:}{}{1}{me 1}{}{}
+{8}{S-sí, Yo Brinda... quiero decir, yo SER Brinda, la criada. [Parece que le cuesta expresarse bien. Tiene un marcado acento orco.]}{S-sí, Yo Brinda... quiero decir, yo SER Brinda, la criada. [Parece que le cuesta expresarse bien. Tiene un marcado acento orco.]}{}{}{}{}
+{9}{Ya veo. ¿Podría haceros unas cuantas preguntas, Brinda?}{}{5}{}{16}{}
+{10}{¡Hula! ¿Yo poder preguntarte cosas Binda?}{}{-4}{}{13}{}
+{11}{E:}{}{1}{}{0}{}
+{13}{[Parece que ella no puede entender tus desvaríos infantiles.] Lo siento, señor. Yo no hablar...quiero decir, YO NO HABLAR tan bien. Yo irme ahora...}{[Parece que ella no puede entender tus desvaríos infantiles.] Lo siento, señor. Yo no hablar...quiero decir, YO NO HABLAR tan bien. Yo irme ahora...}{}{}{}{}
+{14}{E:}{}{1}{}{0}{}
+{16}{D-desde luego, señor...}{D-desde luego, señora...}{}{}{}{}
+{17}{¿Dónde puedo encontrar al Sr. Victor Misk?}{}{5}{gf2521 0, lf1 0}{20}{lf1 1}
+{18}{Tengo unas preguntas sobre "La Maldición de T'sen-Ang"...}{}{5}{gf2521 1, qa1052 1}{25}{}
+{19}{No tener preguntas ahora, Binda. Buen día a ti...}{}{5}{}{0}{}
+{20}{[Parece encogerse de miedo al oír la pregunta.] Oh, yo, uh... tú no hablarme de esos temas. Quiero decir, uh... tal vez tú encontrar Sra. Misk. Ella en la otra... Ella ESTAR en la otra habitación, señor...}{[Parece encogerse de miedo al oír la pregunta.] Oh, yo, uh... tú no hablarme de esos temas. Quiero decir, uh... tal vez tú encontrar Sra. Misk. Ella en la otra... Ella ESTAR en la otra habitación, señora...}{}{}{}{}
+{21}{La encontraré. Gracias, Brinda...}{}{5}{}{0}{}
+{25}{[Parece muy nerviosa.] Uh... ¿Por qué preguntáis acerca del libro malo? ¡Ese libro llevar Sr. Misk a su muerte! Yo no querer hablar de ello...}{[Parece muy nerviosa.] Uh... ¿Por qué preguntáis acerca del libro malo? ¡Ese libro llevar Sr. Misk a su muerte! Yo no querer hablar de ello...}{}{}{}{}
+{26}{Estoy investigando el asunto por orden de la Sra. Misk...}{}{5}{}{28}{}
+{28}{Oh. Uh, ¿q-qué queréis saber, señor?}{Oh. Uh, ¿q-qué queréis saber, señora?}{}{}{}{}
+{29}{¿Sabéis vos cómo supo el Sr. Wales que el Sr. Misk tenía el libro?}{}{5}{}{31}{}
+{31}{No... Yo... [Mira a su alrededor, asustada.] Yo no saber nada de eso... quiero decir, yo querer al Sr. y a la Sra. Misk... Yo nunca hacerles daño... Yo, uh... [Parece aturdida, incapaz de encontrar las palabras adecuadas.]}{No... Yo... [Mira a su alrededor, asustada.] Yo no saber nada de eso... quiero decir, yo querer al Sr. y a la Sra. Misk... Yo nunca hacerles daño... Yo, uh... [Parece aturdida, incapaz de encontrar las palabras adecuadas.]}{}{}{}{}
+{32}{Parece que estáis muy a la defensiva por ese asunto, Brinda...}{}{5}{}{35}{}
+{33}{No os estoy acusando. ¿Tenéis información que pueda ayudarme?}{}{5}{}{38}{}
+{35}{[Mira hacia atrás y hacia delante, tartamudeando.] Yo no... ¡Yo ya hablar con policía! ¡Yo nunca hacer daño! ¡Nunca! ¡Grrrr! [Sus ojos se encienden de ira.] ¡Déjame en paz! ¡Yo no querer hablar de eso nunca más!}{[Mira hacia atrás y hacia delante, tartamudeando.] Yo no... ¡Yo ya hablar con policía! ¡Yo nunca hacer daño! ¡Nunca! ¡Grrrr! [Sus ojos se encienden de ira.] ¡Déjame en paz! ¡Yo no querer hablar de eso nunca más!}{}{}{}{lf2 1}
+{36}{Tengo el convencimiento de que nos volveremos a ver, Brinda. Que tengáis un buen día...}{}{5}{}{0}{}
+{38}{[Parece que se calma poco a poco.] Uh... Yo no saber nada... Yo sólo hacer mi trabajo... intentar conseguir dinero para mi familia. [Se pone roja; está obviamente nerviosa por tus preguntas.] Yo no saber nada, señor. Mi único deseo ser ojalá Sr. Misk poder volver.}{[Parece que se calma poco a poco.] Uh... Yo no saber nada... Yo sólo hacer mi trabajo... intentar conseguir dinero para mi familia. [Se pone roja; está obviamente nerviosa por tus preguntas.] Yo no saber nada, señor. Mi único deseo ser ojalá Sr. Misk poder volver.}{}{}{}{lf2 1}
+{39}{Yo no querer hablar, señor.}{Yo no querer hablar, señora.}{}{}{}{}
+

@@ -1,0 +1,45 @@
+{1}{G:}{}{}{}{}{}
+{2}{Hola señor. ¿Puedo haceros algunas preguntas?}{}{5}{re 41, lf1 0}{13}{}
+{3}{Hola. ¿Puedo haceros algunas preguntas?}{}{5}{re 41, lf1 1}{24}{}
+{4}{Err... ¿Puedo haceros algunas preguntas, "señor"?}{}{5}{re -40, lf1 0}{13}{}
+{5}{Uh... ¿Puedo haceros algunas preguntas?}{}{5}{re -40, lf1 1}{24}{}
+{6}{¡Hola! ¿Yo poder preguntar algo?}{}{-4}{re 41, lf1 0}{13}{}
+{7}{Uh... ¿Yo poder preguntar algo más?}{}{-4}{re 41, lf1 1}{24}{}
+{8}{¡Ehh! Eso no estar bien... Uh... ¿Poder preguntar algo?}{}{-4}{re -40, lf1 0}{13}{}
+{9}{Uh... ¿Poder preguntar algo más?}{}{-4}{re -40, lf1 1}{24}{}
+{10}{¡Ehh! ¿Vos no sois Dudley Crosston?}{}{5}{ru2216, lf9 0}{33}{}
+{11}{Uh... ¡Ehh! ¿Tú ser Dudli Cruston?}{}{-4}{ru2216, lf9 0}{33}{}
+{12}{E:}{}{1}{}{0}{}
+{13}{Claro. ¿Qué necesitáis?}{Claro. ¿Qué necesitáis?}{}{}{}{lf1 1}
+{14}{T:0, 6, 4}{}{1}{}{19}{}
+{15}{¿Quién puede entrenarme para ser Hábil con el Arco?}{}{5}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{16}{Uh... ¿Yo poder preguntar algo más?}{}{-4}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{17}{R:$0, 1110-1117}{}{1}{}{19}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{¿Algo más?}{¿Algo más?}{}{}{}{}
+{20}{T:0, 6, 4}{}{1}{}{19}{}
+{21}{¿Quién puede entrenarme para ser Hábil con el Arco?}{}{5}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{22}{Uh... ¿Yo poder preguntar algo más?}{}{-4}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{23}{E:}{}{1}{}{0}{}
+{24}{Claro, @pcname@.}{Claro, @pcname@.}{}{}{}{}
+{25}{T:0, 6, 4}{}{1}{}{19}{}
+{26}{¿Quién puede entrenarme para ser Hábil con el Arco?}{}{5}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{27}{Uh... ¿Yo poder preguntar algo más?}{}{-4}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{28}{R:$0, 1110-1117}{}{1}{}{19}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Deberíais hablar con nuestro Capitán. Posiblemente él pueda ayudaros.}{Deberíais hablar con nuestro Capitán. Posiblemente él pueda ayudaros.}{}{}{}{lf3 1}
+{31}{K:}{}{1}{}{19}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{Vaya... sí, soy yo. ¿Os conozco?  ¿Para qué me buscáis?}{Vaya... sí, soy yo. ¿Os conozco?  ¿Para qué me buscáis?}{}{}{}{}
+{34}{Kietzel Taladren me pidió que estuviera alerta por si os veía.}{}{5}{}{36}{}
+{35}{Quietsi Pirs querer yo encontrar tú.}{}{-4}{}{36}{}
+{36}{¡Uf! ¡Ese pingüino arrogante! [Protestando por lo bajo] ¡Se piensa que puede tratarme como si fuese un maldito recadero, eh![Subiendo el tono de voz] ¿Qué quiere "él", después de todo?}{¡Uf! ¡Ese pingüino arrogante! [Protestando por lo bajo] ¡Se piensa que puede tratarme como si fuese un maldito recadero, eh![Subiendo el tono de voz] ¿Qué quiere "él", después de todo?}{}{}{}{}
+{37}{Estaba preocupado. Os mandó a por algo y nunca volvisteis.}{}{5}{}{39}{}
+{38}{Él no encontrar tú. Decir que tú marchar... y no volver...}{}{-4}{}{39}{}
+{39}{Bueno, decidle que me he alistado a la guardia de Dernholm... ¡Un gran cuerpo de élite! ¡Recibiré mi entrenamiento aquí y no corriendo de aquí para allá cazando gansos salvajes para él! Ahora, tengo asuntos que atender. ¿Hay algún requerimiento oficial para mí?}{Bueno, decidle que me he alistado a la guardia de Dernholm... ¡Un gran cuerpo de élite! ¡Recibiré mi entrenamiento aquí y no corriendo de aquí para allá cazando gansos salvajes para él! Ahora, tengo asuntos que atender. ¿Hay algún requerimiento oficial para mí?}{}{}{}{lf9 1, gf2658 1}
+{40}{T:0, 6, 4}{}{1}{}{19}{}
+{41}{¿Quién puede entrenarme para ser Hábil con el Arco?}{}{5}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{42}{Uh... ¿Yo poder preguntar algo más?}{}{-4}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{43}{R:$0, 1110-1117}{}{1}{}{19}{}
+{44}{E:}{}{1}{}{0}{}
+

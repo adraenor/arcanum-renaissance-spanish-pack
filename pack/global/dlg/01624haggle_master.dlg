@@ -1,0 +1,121 @@
+{1}{Os doy la bienvenida, señor mío. }{Os doy la bienvenida, señora. Sois la perfección personificada.}{}{}{}{re 50}
+{2}{Hola de nuevo, Sr. Morat. ¿Podría haceros unas preguntas?}{}{5}{lf1 1}{43}{}
+{3}{Y yo a vos, buen gnomo. ¿Podría saber vuestro nombre?}{}{5}{lf1 0}{16}{}
+{4}{Saludos, gnomo. ¿Cómo os llamáis?}{}{5}{lf1 0}{16}{}
+{5}{He decidido que os conseguiré la cantidad que queréis por el entrenamiento.}{}{5}{qu1106 1}{101}{qu1106 2}
+{6}{Todavía no he conseguido fondos suficientes para pagaros...}{}{5}{qu1106 2}{58}{}
+{7}{He reunido la cantidad que pedíais por el entrenamiento.}{}{5}{qu1106 2, $$10000}{65}{qu1106 3}
+{8}{He conseguido la cantidad que pedíais por el entrenamiento.}{}{5}{qu1106 2, $$-9999}{82}{}
+{9}{¿Yo preguntar algo a Sr. Moras?}{}{-4}{lf1 1}{43}{}
+{10}{Uh... Hola. ¿Cuál ser tu nombre?}{}{-4}{lf1 0}{16}{}
+{11}{Yo ir traer monedas a tú... Luego tú entrenar yo.}{}{-4}{qu1106 1}{101}{qu1106 2}
+{12}{Yo todavía buscar muchas monedas... Ser muy difícil.}{}{-4}{qu1106 2}{58}{}
+{13}{¡Yo tener bastantes monedas! ¡Yo tener bastantes monedas! ¡Tú entrenar ahora!}{}{-4}{qu1106 2, $$10000}{65}{qu1106 3}
+{14}{¡Yo tener bastantes monedas! ¡Yo tener bastantes monedas! ¡Tú entrenar ahora!}{}{-4}{qu1106 2, $$-9999}{82}{}
+{15}{E:}{}{1}{}{0}{}
+{16}{J.M. Morat, a vuestro servicio. ¿Podría preguntaros a mi vez por vuestro apelativo?}{J.M. Morat, a vuestro servicio. ¿Podría preguntaros a mi vez por vuestro apelativo?}{}{}{}{lf1 1}
+{17}{Naturalmente que sí, soy @pcname@.}{}{5}{}{24}{}
+{18}{Me llaman @pcname@.}{}{5}{}{24}{}
+{19}{¡Sois el Maestro en Regatear!  Es un placer, señor. Soy @pcname@.}{}{5}{tr9 2, tr9 -2}{54}{}
+{20}{¡Tú ser Maestro Regatero!  ¡Yo buscar...! ¡Yo encontrar!  Yo ser @pcname@.}{}{-4}{tr9 2, tr9 -2}{54}{}
+{21}{Uh... ¿Cuálo?}{}{-4}{}{22}{}
+{22}{Vuestro nombre, amigo.  Estoy preguntando por vuestro nombre, si no os importa...}{Vuestro nombre, señora.  Estoy preguntando por vuestro nombre, si no os importa...}{}{}{}{}
+{23}{Oh, yo llamar @pcname@.}{}{-4}{}{24}{}
+{24}{¿Qué os trae por este excelente establecimiento, @pcname@?  Permitidme que os recomiende la cerveza.  Es sin lugar a dudas la mejor de Tarant.}{¿Qué os trae por este excelente establecimiento, @pcname@?  Permitidme que os recomiende la cerveza.  Es sin lugar a dudas la mejor de Tarant.}{}{}{}{}
+{25}{Acabo de llegar. ¿Podría haceros unas preguntas?}{}{5}{}{43}{}
+{26}{Necesitaba un trago. Tengo algunas preguntas...}{}{5}{}{43}{}
+{27}{Yo llegar justo ahora. ¿Yo hacer preguntas?}{}{-4}{}{43}{}
+{28}{E:}{}{1}{}{0}{}
+{29}{¡Oh! ¡Qué retrógrado!  ¡Chicos!  ¡Haceos cargo de este degenerado!}{¡Oh! ¡Que retrógrada! ¡Chicos! ¡Haceos cargo de esta degenerada!}{}{}{}{}
+{30}{¡Oh! ¡La de lugares dignos que hay por ver en Tarant!  Si tenéis ocasión... la Locomotora es de obligada visita en cualquier excursión.}{¡Oh! ¡La de lugares dignos que hay por ver en Tarant!  Si tenéis ocasión... la Locomotora es de obligada visita en cualquier excursión.}{}{}{}{}
+{31}{He escuchado rumores sobre esa bestia. Seguramente me quedaré sin habla viendo semejante poder.}{}{5}{}{37}{}
+{32}{¡Ese maligno artilugio tecnológico! He escuchado rumores sobre él.}{}{5}{}{37}{}
+{33}{Dudo que sea tan asombrosa. ¿Hay algo más que ver?}{}{5}{}{37}{}
+{34}{¿Loco motero? Eso pueser divertido... ¿Más?}{}{-4}{}{37}{}
+{35}{¡Bestia tesnológica mala! Yo oír cosas de eso. Yo no saber...}{}{-4}{}{37}{}
+{36}{E:}{}{1}{}{0}{}
+{37}{Para ver algo aparte de tecnología, os recomendaría la gran biblioteca. ¡En ningún otro lugar encontraréis tan magnífica reserva de conocimientos!  Es realmente increíble sumergirse en nuestra historia. Lo recomiendo encarecidamente.}{Para ver algo aparte de tecnología, os recomendaría la gran biblioteca. ¡En ningún otro lugar encontraréis tan magnífica reserva de conocimientos! Es realmente increíble sumergirse en nuestra historia. Lo recomiendo encarecidamente.}{}{}{}{}
+{38}{Me encantará hacerle una visita. ¿Podría haceros otra pregunta?}{}{5}{}{43}{}
+{39}{¡Con eso sí que voy a disfrutar! ¿Puedo preguntar algo más?}{}{5}{}{43}{}
+{40}{Hmm... Quizás. Hay otra cosa...}{}{5}{}{43}{}
+{41}{Yo no saber. Yo no leer bien. ¿Poder preguntar más?}{}{-4}{}{43}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{Por supuesto que sí.  Preguntad lo que queráis... Intentaré responder lo mejor posible.}{Por supuesto que sí.  Preguntad lo que queráis... Intentaré responder lo mejor posible.}{}{}{}{}
+{44}{Acabo de llegar a Tarant. ¿Qué me recomendáis visitar?}{}{5}{me 0}{30}{}
+{45}{Me gustaría alcanzar la Maestría en Regatear. ¿Me entrenaréis?}{}{5}{tr9 2, tr9 -2, sk9 18, qu1106 0}{87}{}
+{46}{Me gustaría alcanzar la Maestría en Regatear. ¿Me entrenaréis?}{}{5}{tr9 2, tr9 -2, sk9 -17, qu1106 0}{106}{}
+{47}{¿Qué podéis decirme de este lugar?}{}{5}{me 1,  tr9 -1}{30}{}
+{48}{Eres un poco demasiado agradable. Me temo que vas a tener que morir...}{}{5}{}{}{co, fl 29}
+{49}{Yo acabar de llegar. ¿Qué hacer primero?}{}{-4}{}{30}{}
+{50}{¿Tú entrenar yo? ¿Tener Maestría como tú?}{}{-4}{tr9 2, tr9 -2, sk9 18, qu1106 0}{87}{}
+{51}{¿Tú entrenar yo? ¿Tener Maestría como tú?}{}{-4}{tr9 2, tr9 -2, sk9 -17, qu1106 0}{106}{}
+{52}{Tú ser demasiado de bueno. No ser normal. Yo matar tú ahora.}{}{-4}{}{}{co, fl 29}
+{53}{E:}{}{1}{}{0}{}
+{54}{Pues sí. Se me conoce como el Maestro en Regatear. Habéis debido tener un entrenamiento formal, si habéis oído hablar de mí. ¿Así que sois Hábil en nuestro campo?}{Pues sí. Se me conoce como el Maestro en Regatear. Habéis debido tener un entrenamiento formal, si habéis oído hablar de mí. ¿Así que sois Hábil en nuestro campo?}{}{}{}{}
+{55}{¡Sí! He estudiado con mucha diligencia. ¿Podría pediros un favor?}{}{5}{}{43}{}
+{56}{¡Sí-í! ¡Sí-í! ¡Yo Es-pecialista! ¡Yo hacer bien! ¿Yo preguntar algo?}{}{-4}{}{43}{}
+{57}{E:}{}{1}{}{0}{}
+{58}{No os preocupéis. Estaré esperándoos aquí una vez hayáis reunido la suma necesaria. ¡Ahhh, el retiro será la mejor recompensa!}{No os preocupéis. Estaré esperándoos aquí una vez hayáis reunido la suma necesaria. ¡Ahhh, el retiro será la mejor recompensa!}{}{}{}{}
+{59}{Continuaré trabajando por vuestro objetivo. Estoy deseando mi entrenamiento.}{}{5}{}{0}{}
+{60}{Esto es demasiado trabajo. Quizás sería más fácil si estuvieras muerto...}{}{5}{}{}{co, fl 29}
+{61}{Va-le. Yo ir traer dinero... Luego tú entrenar.}{}{-4}{}{0}{}
+{62}{K:}{}{1}{}{43}{}
+{63}{Ser muy duro.  Mejor si tú muerto...}{}{-4}{}{}{co, fl 29}
+{64}{E:}{}{1}{}{0}{}
+{65}{¡Ése es mi chico! Sabía que podíais hacerlo. Tenía el presentimiento de que erais el único estudiante, de los que he conocido últimamente, con el suficiente carácter para lograr la Maestría en Regatear. ¿Podríais darme el dinero, por favor?}{¡Ése es el espíritu, señora! Sabía que podíais hacerlo. Tenía el presentimiento de que erais la única estudiante, de las que he conocido últimamente, con el suficiente carácter para lograr la Maestría en Regatear. ¿Podríais darme el dinero, por favor?}{}{}{}{}
+{66}{Sí. Ha sido un verdadero desafío. Aquí tenéis...}{}{5}{}{71}{$$ -10000}
+{67}{Aquí tenéis, Sr. Morat. Y ahora, ese entrenamiento...}{}{5}{}{71}{$$ -10000}
+{68}{¡Después de lo que me ha costado, he decidido que mejor me quedo yo con el dinero!}{}{5}{}{}{co, fl 29}
+{69}{Tomar. ¡Ser difícil de conseguir!}{}{-4}{}{71}{$$ -10000}
+{70}{Yo pensar que no dar. Ser difícil de conseguir. Mejor yo matar tú...}{}{-4}{}{}{co, fl 29}
+{71}{¡Oh, bien hecho! ¡Muy bien hecho!  Os impartiré, por supuesto, mis secretos y así lograréis el rango de Maestría en Regatear. Ahora, escuchad atentamente... Para alcanzar la Maestría en el arte del regateo, sólo tenéis que comprender que las personas son criaturas inferiores. ¡Halagadlas de la manera apropiada, haced de ellas vuestras amigas, y os venderán lo que sea!}{¡Oh, bien hecho! ¡Muy bien hecho!  Os impartiré, por supuesto, mis secretos y así lograréis el rango de Maestría en Regatear. Ahora, escuchad atentamente... Para alcanzar la Maestría en el arte del regateo, sólo tenéis que comprender que las personas son criaturas inferiores. ¡Halagadlas de la manera apropiada, haced de ellas vuestras amigas, y os venderán lo que sea!}{}{}{}{qu1106 4, tr9 3, rq2169, rp1017}
+{72}{Sois muy sabio, Sr. Morat. Me tomaré muy en serio vuestras palabras.}{}{5}{}{76}{}
+{73}{¡¿¡Eso es todo!?!  ¡¿¡Os he dado todo ese dinero para eso!?!  ¡Defendeos!}{}{5}{}{}{co, fl 29}
+{74}{Tú listo. Yo escuchar bien... ¡Yo ahora tener Maestría!}{}{-4}{}{76}{}
+{75}{¡¿¡Eso ser todo?!?  ¡Tú no decir nada nuevo!  ¡Yo ahora golpear, tú devolver dinero!}{}{-4}{}{}{co, fl 29}
+{76}{Además, permitidme que os obsequie con mi "ayudante secreto". Aquí está. Yo lo llamo cariñosamente "El Anillo del Maestro Regateador". Si sabéis que vais a acometer una transacción difícil, aseguraos de llevarlo puesto. ¡La competición será pan comido! Os deseo lo mejor. ¡Consideradme jubilado!}{Además, permitidme que os obsequie con mi "ayudante secreto". Aquí está. Yo lo llamo cariñosamente "El Anillo del Maestro Regateador". Si sabéis que vais a acometer una transacción difícil, aseguraos de llevarlo puesto. ¡La competición será pan comido! Os deseo lo mejor. ¡Consideradme jubilado!}{}{}{}{in -2817}
+{77}{Os agradezco vuestros conocimientos y vuestro regalo, Sr. Morat.}{}{5}{}{0}{}
+{78}{Ah, excelente. Ahora te despacharé y recuperaré mi dinero...}{}{5}{}{}{co, fl 29}
+{79}{Gracias, Sr. Moras. Yo tener Maestría ahora. ¡Chupi! ¡A-diós!}{}{-4}{}{0}{}
+{80}{¡Oh, chupi! Yo tener Maestría. Tú morir ahora... Yo recoger dinero...}{}{-4}{}{}{co, fl 29}
+{81}{E:}{}{1}{}{0}{}
+{82}{Oh, esperad un momento. Parece que os habéis equivocado con la cantidad. Me temo que os faltan unas monedas. Por favor, volved cuando tengáis la suma completa.}{Oh, esperad un momento. Parece que os habéis equivocado con la cantidad. Me temo que os faltan unas monedas. Por favor, volved cuando tengáis la suma completa.}{}{}{}{}
+{83}{Oh, lo siento mucho...  Volveré con la cantidad correcta.}{}{5}{}{0}{}
+{84}{Qué cabeza tengo... Se me olvidó matarte...  Permíteme que corrija mi error...}{}{5}{}{}{co, fl 29}
+{85}{Uh. ¡Uy! Yo deber contar mal. Yo ir traer más.}{}{-4}{}{0}{}
+{86}{¡No!  ¡Tú contar mal!  ¡Mentiroso!  ¡Yo dar tunda ahora!}{}{-4}{}{}{co, fl 29}
+{87}{¿Os gustaría entrenaros para alcanzar la Maestría en Regatear? La experiencia, desde luego, la tenéis. Creo que seríais excelente en esta disciplina. Me gustaría pediros un favor, antes de comenzar...}{¿Os gustaría entrenaros para alcanzar la Maestría en Regatear? La experiencia, desde luego, la tenéis. Creo que seríais excelente en esta disciplina. Me gustaría pediros un favor, antes de comenzar...}{}{}{}{}
+{88}{¿Qué os gustaría que hiciese?}{}{5}{}{91}{}
+{89}{¿Qué hacer yo?}{}{-4}{}{91}{}
+{90}{E:}{}{1}{}{0}{}
+{91}{En el arte del regateo, yo llevo siendo el Maestro muchísimo tiempo. Estoy cansado de regatear. Me encantaría dejar este puesto y retirarme. Si me trajeseis 10.000 monedas, de forma que pudiera retirarme con las comodidades a las que estoy acostumbrado, gustosamente os cedería el título a vos. ¿Qué decís?}{En el arte del regateo, yo llevo siendo el Maestro muchísimo tiempo. Estoy cansado de regatear. Me encantaría dejar este puesto y retirarme. Si me trajeseis 10.000 monedas, de forma que pudiera retirarme con las comodidades a las que estoy acostumbrado, gustosamente os cedería el título a vos. ¿Qué decís?}{}{}{}{qu1106 1}
+{92}{Es una suma importante. Pero la reuniré, si eso es lo que deseáis.}{}{5}{$$-9999}{101}{qu1106 2}
+{93}{¡Ya tengo la cantidad! ¿Empezamos el entrenamiento?}{}{5}{$$10000}{113}{qu1106 2}
+{94}{Tendré que considerar vuestra petición. Es una cantidad muy importante.}{}{5}{}{0}{}
+{95}{¡¿¡Quizás debería ayudarte a abandonar este mundo?!? ¡Costaría mucho menos!}{}{5}{}{}{co, fl 29}
+{96}{¡Buf! Eso ser muchas monedas. Pero yo traer, si tú querer...}{}{-4}{$$-9999}{101}{qu1106 2}
+{97}{Yo tener dinero. Yo querer entrenamiento.}{}{-4}{$$10000}{113}{qu1106 2}
+{98}{Ugh. Eso ser muchas monedas. Yo pensar, luego volver.}{}{-4}{}{0}{}
+{99}{¡Eso ser mucho! Yo no traer... ¿Igual ser mejor si tú morir?}{}{-4}{}{}{co, fl 29}
+{100}{E:}{}{1}{}{0}{}
+{101}{¡Oh, excelente!  Sé que para un hombre con vuestras habilidades será fácil reunir esa cantidad. Por favor, volved cuando hayáis reunido lo suficiente, y os entrenaré. ¡Vais a ser el mejor que ha habido en esta disciplina, estoy seguro de ello!}{¡Oh, excelente! Sé que para una mujer con vuestras habilidades será fácil reunir esa cantidad. Por favor, volved cuando hayáis reunido lo suficiente, y os entrenaré. ¡Vais a ser la mejor que ha habido en esta disciplina, estoy seguro de ello!}{}{}{}{}
+{102}{Gracias, Sr. Morat. Volveré en breve con vuestro dinero.}{}{5}{}{0}{}
+{103}{Vale. Yo ir traer dinero para tú... Luego tú entrenar. Estar bien.}{}{-4}{}{0}{}
+{104}{K:}{}{1}{}{43}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Hmmm. Sí. Ya veo que os habéis vuelto Hábil en Regatear, lo cual es todo un logro. Desgraciadamente, me temo que vuestra habilidad no está todavía a la altura de la Maestría. Por favor, @pcname@, seguid incrementado vuestra habilidad en el regateo. Entonces reconsideraré vuestra petición. Espero vuestro regreso con impaciencia.}{Hmmm.  Sí. Ya veo que os habéis vuelto Hábil en Regatear, lo cual es todo un logro. Desgraciadamente, me temo que vuestra habilidad no está todavía a la altura de la Maestría. Por favor, @pcname@, seguid incrementado vuestra habilidad en el regateo. Entonces reconsideraré vuestra petición. Espero vuestro regreso con impaciencia.}{}{}{}{}
+{107}{Gracias. Volveré pronto.}{}{5}{}{0}{}
+{108}{¡¿¡Qué!?! Me insultáis con vuestra prepotencia. ¡Defendeos!}{}{5}{}{}{co, fl 29}
+{109}{Gracias. Yo mejorar, luego volver.}{}{-4}{}{0}{}
+{110}{K:}{}{1}{}{43}{}
+{111}{¿Qué? ¿Yo no hacer bastante bien todavía? ¡Ahora yo enseñar!}{}{-4}{}{}{co, fl 29}
+{112}{E:}{}{1}{}{0}{}
+{113}{¡Oh, excelente! Alguien que tiene la previsión de contar con un amplio suministro de dinero para oportunidades imprevistas será un buen Maestro en Regatear. ¡Estoy seguro de ello!}{¡Oh, excelente! Alguien que tiene la previsión de contar con un amplio suministro de dinero para oportunidades imprevistas será una buena Maestra en Regatear. ¡Estoy seguro de ello!}{}{}{}{}
+{114}{Gracias. ¿Podéis darme algún consejo más?}{}{5}{}{116}{$$ -10000}
+{115}{Yo decir gracias. Yo querer aprender más.}{}{-4}{}{116}{$$ -10000}
+{116}{Ahora escuchad atentamente... Para alcanzar la Maestría en el arte del regateo, sólo tenéis que comprender que las personas son criaturas inferiores. ¡Halagadlas de la manera apropiada, haced de ellas vuestras amigas, y os venderán lo que sea! Empleado correctamente, este simple secreto de la negociación elevará vuestro rango hasta la Maestría en Regatear.}{Ahora, escuchad atentamente... Para alcanzar la Maestría en el arte del regateo, sólo tenéis que comprender que las personas son criaturas inferiores. ¡Halagadlas de la manera apropiada, haced de ellas vuestras amigas, y os venderán lo que sea! Empleado correctamente, este simple secreto de la negociación elevará vuestro rango hasta la Maestría en Regatear.}{}{}{}{qu1106 4, tr9 3, rq2169, rp1017}
+{117}{Sois muy sabio, Sr. Morat.  Me tomaré muy en serio vuestras palabras.}{}{5}{}{76}{}
+{118}{¡¿¡Eso es todo!?!  ¡¿¡Os he dado todo ese dinero para eso!?!  ¡Defendeos!}{}{5}{}{}{co, fl 29}
+{119}{Tú listo. Yo escuchar bien... ¡Yo tener Maestría ahora!}{}{-4}{}{76}{}
+{120}{¿¡¿Eso ser todo?!? ¡Tú no decir nada nuevo!  ¡Yo ahora golpear, tú devolver dinero!}{}{-4}{}{}{co, fl 29}
+

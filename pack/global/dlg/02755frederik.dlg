@@ -1,0 +1,46 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1}
+{3}{No debo haberos oído bien...}{}{5}{re-40, ch10, lf1 0}{110}{lf1 1}
+{4}{Disculpad mi presencia señor, por favor. No pretendía ofender.}{}{5}{re-40, ch-9, lf1 0}{120}{lf1 1}
+{5}{Vuélveme a hablar de ese modo y lo lamentarás seriamente.}{}{5}{re-40, sk2 12, lf1 0}{50}{lf1 1}
+{6}{W:}{}{-4}{lf1 0, re41}{20}{}
+{7}{Frederik, he tenido una interesante conversación con Renzo...}{}{5}{lf1 1, qa1157 1, gf2637 0}{30}{}
+{19}{E:}{}{1}{}{0}{}
+{20}{¡Me llamo Frederik, por si querías saberlo, palurdo! ¡Ahora, por favor, déjame en paz!}{¡Me llamo Frederik, por si querías saberlo, palurda! ¡Ahora, por favor, déjame en paz!}{}{}{}{}
+{21}{Supongo que no os importa lo que vuestro amigo Renzo quiere que yo haga...}{}{5}{qa1157 1, gf2637 0}{30}{re-5}
+{29}{E:}{}{1}{}{0}{}
+{30}{¿Qué? ¿Qué te ha contado ese pequeño gusano? ¡Son todo mentiras!}{¿Qué? ¿Qué te ha contado ese pequeño gusano? ¡Son todo mentiras!}{}{}{}{}
+{31}{Quería que yo os tendiera una trampa para que os capturaran por el robo.}{}{5}{}{40}{qu1157 6, gf2639 1, al-50}
+{32}{Averiguar lo que me dijo os va a costar caro, señor...}{}{5}{}{70}{re-10}
+{33}{Ya lo descubriréis. Buenos días, señor.}{}{5}{}{90}{re-20}
+{40}{¡El muy cabrón! ¡Mataré a ese pequeño imbécil!}{¡El muy cabrón! ¡Mataré a ese pequeño imbécil!}{}{}{}{}
+{41}{¿Qué tal si me pagas algo por esta información?}{}{5}{}{50}{}
+{49}{Bueno, que os divirtáis. Adiós.}{}{5}{}{0}{lf2 1, re-10}
+{50}{[Te mira con sincero disgusto en sus ojos.] Debes estar bromeando. ¡Largo de aquí, sapo!}{[Te mira con sincero disgusto en sus ojos.] Debes estar bromeando. ¡Largo de aquí, rana!}{}{}{}{}
+{51}{[Le agarras.] Déjame expresar mi petición con otras palabras. Dame 500 monedas o morirás.}{}{5}{sk2 12}{60}{}
+{52}{[Le agarras.] Déjame expresar mi petición con otras palabras. Dame 500 monedas o morirás.}{}{5}{sk2 -11}{100}{re-10}
+{59}{Vale, entonces. Adiós.}{}{5}{}{0}{lf2 1}
+{60}{[Una mirada de terror cruza su cara] Sí, sí, por supuesto... [Busca a tientas el dinero.] Aquí tienes... no me hagas daño, por favor...}{[Una mirada de terror cruza su cara] Sí, sí, por supuesto... [Busca a tientas el dinero.] Aquí tienes... no me hagas daño, por favor...}{}{}{}{$$500}
+{61}{Puedes marcharte, palurdo. [Le dejas ir.]}{}{5}{}{0}{lf2 1, re-10}
+{69}{Gracias por el dinero... pero creo que te voy a matar, a pesar de todo.}{}{5}{}{0}{co}
+{70}{¿Qué? ¡Eso es chantaje! ¡No haré tal cosa!}{¿Qué? ¡Eso es chantaje! ¡No haré tal cosa!}{}{}{}{}
+{71}{Entonces supongo que se lo tendré que decir al Capitán de la Guardia...}{}{5}{}{80}{}
+{79}{Si eso es lo que opinas, adiós.}{}{5}{}{0}{lf2 1, re-10}
+{80}{[Te agarra.] ¡No, no puedes! ¡No te dejaré!}{[Te agarra.] ¡No, no puedes! ¡No te dejaré!}{}{}{}{}
+{81}{Ya que tú me has abordado a mí, ahora tu vida te costará 500 monedas.}{}{5}{sk2 12}{60}{}
+{82}{Ya que tú me has abordado a mí, ahora tu vida te costará 500 monedas.}{}{5}{sk2 -11}{100}{re-10}
+{89}{Vale, vale. Déjame ir y lo olvidaremos todo.}{}{5}{}{100}{}
+{90}{[Te agarra] ¡¿Qué es lo que vas a hacer?! ¡Tú no me puedes hacer esto, yo no he hecho nada malo!}{[Te agarra] ¡¿Qué es lo que vas a hacer?! ¡Tú no me puedes hacer esto, yo no he hecho nada malo!}{}{}{}{}
+{91}{Ya que tú me has abordado a mí, ahora tu vida te costará 500 monedas.}{}{5}{sk2 12}{60}{}
+{92}{Ya que tú me has abordado a mí, ahora tu vida te costará 500 monedas.}{}{5}{sk2 -11}{100}{re-10}
+{99}{Vale, vale. Déjame ir y lo olvidaremos todo.}{}{5}{}{100}{}
+{100}{¡Ahh, ahora entiendo cual es tu juego!! ¡Tú no sabes nada e intentas tomarme por tonto! ¡Fuera de aquí, cerdo!}{¡¡Ahh, ahora entiendo cual es tu juego!! ¡Tú no sabes nada e intentas tomarme por tonto! ¡Fuera de aquí, ramera!}{}{}{}{}
+{101}{En vez de eso, prefería contemplar como sufres una muerte dolorosa.}{}{5}{}{0}{co}
+{109}{Puedes creer lo que quieras. Adiós.}{}{5}{}{0}{lf2 1, re-10}
+{110}{¡Escúchame, imbécil! Frederik no se dejará dominar por tus suaves maneras! ¡Déjame en paz!}{¡Escúchame, imbécil! Frederik no se dejará dominar por tus suaves maneras! ¡Déjame en paz!}{}{}{}{}
+{111}{Supongo que no te importa lo que tu amigo Renzo quiere que yo haga...}{}{5}{qa1157 1}{30}{re-5}
+{119}{E:}{}{1}{}{0}{}
+{120}{¡No hay disculpas para los de tu calaña, imbécil! Déjame en paz. ¡Me llamo Frederik, y soy una persona muy importante! ¡No tengo tiempo que perder una vulgar escoria como tú!}{¡No hay disculpas para los de tu calaña, imbécil! Déjame en paz. ¡Me llamo Frederik, y soy una persona muy importante! ¡No tengo tiempo que perder una vulgar escoria como tú!}{}{}{}{}
+{121}{Vuélveme a hablar de ese modo y lo lamentarás seriamente.}{}{5}{sk2 12}{50}{}
+{129}{Bueno, entonces. Adiós.}{}{5}{}{0}{lf2 1, re-10}
+

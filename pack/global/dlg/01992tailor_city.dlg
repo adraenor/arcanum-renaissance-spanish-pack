@@ -1,0 +1,65 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{B:}{}{1}{}{33}{}
+{3}{T:9, 11}{}{1}{}{33}{}
+{4}{¿Qué clase de cosas vendéis aquí?}{}{5}{lf1 0}{40}{}
+{5}{Uh...  ¿Qué tener tú aquí?}{}{-4}{lf1 0}{40}{}
+{6}{C:}{}{1}{}{40}{}
+{7}{¿Me entrenaréis para ser Hábil en Persuadir?}{}{5}{tr11 -1}{33}{et11 54}
+{8}{Yo querer... uh... ser Jál-bil in Persidir.}{}{-4}{tr11 -1}{33}{et11 54}
+{9}{E:}{}{1}{}{0}{}
+{10}{Ah...  Parecéis ser un hombre con grandes poderes mágicos.  Es un honor conoceros.  ¿Cómo podría ayudaros hoy, buen señor?}{Ah...  Parecéis ser una mujer con grandes poderes mágicos.  Es un honor conoceros.  ¿Cómo podría ayudaros hoy, buena señora?}{}{}{}{}
+{11}{T:9, 11}{}{1}{}{33}{}
+{12}{¿Qué clase de cosas vendéis aquí?}{}{5}{lf1 0}{40}{}
+{13}{Uh...  ¿Qué tener tú aquí?}{}{-4}{lf1 0}{40}{}
+{14}{B:}{}{1}{}{33}{}
+{15}{¿Me entrenaréis para ser Hábil en Persudair?}{}{5}{tr11 -1}{33}{et11 54}
+{16}{Yo querer... uh... ser Jál-bil in Persidir.}{}{-4}{tr11 -1}{33}{et11 54}
+{17}{E:}{}{1}{}{0}{}
+{18}{Es un verdadero placer encontrarme con vos de nuevo, @pcname@.  Por favor, decidme que puedo hacer para serviros de la manera más eficiente en esta visita.}{Es un verdadero placer encontrarme con vos de nuevo, @pcname@.  Por favor, decidme que puedo hacer para serviros de la manera más eficiente en esta visita.}{}{}{}{}
+{19}{T:9, 11}{}{1}{}{33}{}
+{20}{B:}{}{1}{}{33}{}
+{21}{C:}{}{1}{}{33}{}
+{22}{¿Me entrenaréis para ser Hábil en Persuadir?}{}{5}{tr11 -1}{33}{et11 54}
+{23}{Yo querer... uh... ser Jál-bil in Persidir.}{}{-4}{tr11 -1}{33}{et11 54}
+{24}{E:}{}{1}{}{0}{}
+{25}{Ah...  Parecéis ser un hombre instruido.  Me siento honrado de conocer a tan eminente tecnólogo.  ¿Cómo puedo ayudaros hoy, buen señor?}{Ah...  Parecéis ser una mujer instruida.  Me siento honrado de conocer a tan eminente tecnóloga.  ¿Cómo puedo ayudaros hoy, señora?}{}{}{}{}
+{26}{T:9, 11}{}{1}{}{33}{}
+{27}{¿Qué clase de cosas vendéis aquí?}{}{5}{lf1 0}{40}{}
+{28}{Uh...  ¿Qué tener tú aquí?}{}{-4}{lf1 0}{40}{}
+{29}{B:}{}{1}{}{33}{}
+{30}{¿Me entrenaréis para ser Hábil en Persuadir?}{}{5}{tr11 -1}{33}{et11 54}
+{31}{Yo querer... uh... ser Jál-bil in Persidir.}{}{-4}{tr11 -1}{33}{et11 54}
+{32}{E:}{}{1}{}{0}{}
+{33}{¿Hay algo más en lo que pueda serviros de ayuda, señor?}{¿Hay algo más en lo que pueda serviros de ayuda, señora?}{}{}{}{}
+{34}{T:9, 11}{}{1}{}{33}{}
+{35}{C:}{}{1}{}{33}{}
+{36}{B:}{}{1}{}{33}{}
+{37}{¿Me entrenaréis para ser Hábil en Persuadir?}{}{5}{tr11 -1}{33}{et11 54}
+{38}{Yo querer... uh... ser Jál-bil in Persidir.}{}{-4}{tr11 -1}{33}{et11 54}
+{39}{E:}{}{1}{}{0}{}
+{40}{¡Negocio con las más finas ropas y adornos que nunca podréis encontrar!  Nuestros trajes y vestidos son meticulosamente cosidos puntada a puntada para estar a la última moda.  Nuestras joyas están primorosamente engarzadas por los mejores artesanos.  Estamos aquí para satisfacer todas vuestras necesidades, señor.}{¡Negocio con las más finas ropas y adornos que nunca podréis encontrar!  Nuestros trajes y vestidos son meticulosamente cosidos puntada a puntada para estar a la última moda.  Nuestras joyas están primorosamente engarzadas por los mejores artesanos.  Estamos aquí para satisfacer todas vuestras necesidades, señora.}{}{}{}{}
+{41}{T:9, 11}{}{1}{}{33}{}
+{42}{C:}{}{1}{}{33}{}
+{43}{B:}{}{1}{}{33}{}
+{44}{¿Me entrenaréis para ser Hábil en Persuadir?}{}{5}{tr11 -1}{33}{et11 54}
+{45}{Yo querer... uh... ser Jál-bil in Persidir.}{}{-4}{tr11 -1}{33}{et11 54}
+{46}{E:}{}{1}{}{0}{}
+{47}{¿Qué es lo que queréis, "señor"?}{¿Qué es lo que queréis, "señora"?}{}{}{}{}
+{48}{T:9, 11}{}{1}{}{33}{}
+{49}{B:}{}{1}{}{33}{}
+{50}{C:}{}{1}{}{33}{}
+{51}{¿Me entrenaréis para ser Hábil en Persuadir?}{}{5}{tr11 -1}{33}{et11 54}
+{52}{Yo querer... uh... ser Jál-bil in Persidir.}{}{-4}{tr11 -1}{33}{et11 54}
+{53}{E:}{}{1}{}{0}{}
+{54}{Desde luego, señor.  Soy el mejor en lo que a la persuasión se refiere.  Por la pequeña cantidad de 500 monedas estaré más que feliz de entrenaros.}{Desde luego, señora.  Soy el mejor en lo que a la persuasión se refiere.  Por la pequeña cantidad de 500 monedas estaré más que feliz de entrenaros.}{}{}{}{lf1 1}
+{55}{Muy bien. Aquí están las 500 monedas.}{}{5}{$$500}{60}{}
+{56}{Tendré que reunir más dinero antes.}{}{5}{$$-499}{33}{}
+{57}{Uh...  bien.  Aquí está el dinero.}{}{-4}{$$500}{60}{}
+{58}{Uh...  bien. Yo tener monedas.}{}{-4}{$$-499}{33}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Gracias señor.  [Durante un rato, te explica y demuestra los puntos más importantes de la persuasión.]  A partir de este momento, sois Hábil en el arte de la persuasión.  Os felicito.  Si deseáis alcanzar la Maestría, por favor buscad al Sr. Willoughsby.  Él tiene su hogar en Tarant, pero a menudo viaja a Caladon por negocios.  Buenos días, señor.}{Gracias señora.  [Durante un rato, te explica y demuestra los puntos más importantes de la persuasión.]  A partir de este momento, sois Hábil en el arte de la persuasión.  Os felicito.  Si deseáis alcanzar la Maestría, por favor buscad al Sr. Willoughsby.  Él tiene su hogar en Tarant, pero a menudo viaja a Caladon por negocios.  Buenos días, señora.}{}{}{}{$$-500, tr11 2, ru2157}
+{61}{Gracias.  Adiós.}{}{5}{}{0}{}
+{62}{Uh...  Gracias.}{}{-4}{}{0}{}
+{63}{E:}{}{1}{}{0}{}
+{64}{¡Por favor, señor!  ¡Deseo estar solo con mi bebida!  ¡Buenas noches!}{¡Por favor señora!  Prefiero la compañía de mi vaso esta noche.  ¡No necesito vuestras artimañas femeninas a esta hora!}{}{}{}{}
+

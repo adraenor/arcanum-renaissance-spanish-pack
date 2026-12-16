@@ -1,0 +1,188 @@
+{1}{G: 1 20, 2 20, 3 20, 4 26, 5 20, 6 20, 7 28, 8 36}{G: 1 20, 2 20, 3 20, 4 26, 5 20, 6 20, 7 28, 8 36}{}{}{}{}
+{2}{¿Quién sois?}{}{5}{gf1055 0, lf1 0, lf5 0, re41}{43}{lf1 1}
+{3}{¿Quién sois?}{}{5}{gf1055 1, lf1 0, lf5 0, re41}{51}{lf1 1}
+{4}{Necesito hablar con el Dr. Fenwick sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 0, gf1055 0, lf5 0, re41}{62}{}
+{5}{Necesito hablar con vos sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 1, gf1055 0, lf2 0, lf5 0, re41}{78}{}
+{6}{Necesito hablar con el Dr. Fenwick sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 0, gf1055 1, lf5 0, re41}{70}{}
+{7}{Necesito hablar con vos sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 0, re41}{85}{}
+{8}{Os he traído el Gigante de Aguastranquilas para que lo veáis. [Le enseñas la jaula.]}{}{5}{lf2 1, in5610, lf5 0, re41}{96}{}
+{9}{¿Estáis seguro de que el gigante es un engaño? Necesito encontrar la piel de uno.}{}{5}{lf3 0, ni 5612, lf5 0, lf4 1, re41}{105}{}
+{10}{Perdonad mi intrusión, buen señor.}{}{5}{re-40}{195}{re+10}
+{11}{Necesito hablar con vos sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 1, re41}{78}{}
+{12}{No me gusta vuestro tono de voz. Os sugiero que os disculpéis.}{}{5}{ch-13, re-40}{220}{re-10}
+{13}{Yo trajje gigante.}{}{-4}{lf2 1, in5610, lf5 0}{159}{}
+{14}{¿Quién tú?}{}{-4}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{15}{¿Quién tú?}{}{-4}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{16}{Yo hablar con Fen Güic sobre gigante aguas anguilas.}{}{-4}{gf2125 1, gf1055 0, lf2 0, lf5 0, lf1 1}{149}{}
+{17}{Yo hablar con Fen Güic sobre gigante aguas anguilas.}{}{-4}{gf2125 1, gf1055 1, lf2 0, lf5 0, lf1 1}{172}{}
+{18}{Os agradecería que cambiarais vuestro tono de voz, señor.}{}{5}{ch14, re-40}{225}{re+20}
+{19}{E:}{}{1}{}{0}{}
+{20}{¡Je! La mayoría de los "Usuarios de la Magia" son sutiles, pero veo que éste no es vuestro caso, ¿eh?}{¡Je! La mayoría de los "Usuarios de la Magia" son sutiles, pero veo que éste no es vuestro caso, ¿eh?}{}{}{}{}
+{21}{No era mi intención hacer alarde de mi poder. ¿Podría preguntaros algunas cosas?}{}{5}{}{125}{}
+{24}{¿Cuán sutil te parece una muerte lenta y dolorosa?}{}{5}{}{0}{fl  176 , co}
+{25}{E:}{}{5}{}{0}{}
+{26}{¿Quién dejó entrar este animal? De todas formas estos malditos asistentes no saben cómo preparar los espécimenes para la disección. Ya me ocupare de éste yo mismo.}{¿Quién dejó entrar este animal? De todas formas estos malditos asistentes no saben cómo preparar los espécimenes para la disección. Ya me ocupare de éste yo mismo.}{}{}{}{}
+{27}{(Bee.)}{}{1}{}{0}{co}
+{28}{Je, je. Por aquí nos gusta llevar algo de ropa, chico.}{Je, je. Por aquí nos gusta llevar algo de ropa, chica.}{}{}{}{}
+{29}{Perdonad mi falta de vestuario, ¿pero podría haceros unas preguntas?}{}{5}{}{125}{}
+{30}{¿Quién tú?}{}{-4}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{31}{¿Quién tú?}{}{-4}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{32}{Yo hablar con Fen Güic sobre gigante aguas anguilas.}{}{-4}{gf2125 1, gf1055 0, lf2 0, lf5 0}{149}{}
+{33}{Yo hablar con Fen Güic sobre gigante aguas anguilas.}{}{-4}{gf2125 1, gf1055 1, lf2 0, lf5 0}{172}{}
+{34}{A-diós.}{}{-4}{}{0}{}
+{35}{E:}{}{5}{}{0}{}
+{36}{¿Y ahora para qué demonios os habéis disfrazado?}{Por aquí no solemos ver unas ropas como ésas, pero debo admitir que os quedan bien, señora. Siempre digo que las mujeres cuanto menos ropa lleven, mejor.}{}{}{}{}
+{37}{Perdonad mi atuendo, ¿pero podría haceros unas preguntas?}{}{5}{}{125}{}
+{38}{¿Quién tú?}{}{-4}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{39}{¿Quién tú?}{}{-4}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{40}{Yo hablar con Fen Güic sobre gigante aguas anguilas.}{}{-4}{gf2125 1, gf1055 0, lf2 0, lf5 0}{149}{}
+{41}{Yo hablar con Fen Güic sobre gigante aguas anguilas.}{}{-4}{gf2125 1, gf1055 1, lf2 0, lf5 0}{172}{}
+{42}{Adió.}{}{-4}{}{0}{}
+{43}{Bueno, para vuestra información, soy el director de esta Sociedad Zoológica. El Dr. Tristán Fenwick, ése soy yo. A vuestro servicio, y todas esas idioteces.}{Bueno, para vuestra información, soy el director de esta Sociedad Zoológica. El Dr. Tristán Fenwick, ése soy yo. A vuestro servicio, y todas esas idioteces.}{}{}{}{}
+{44}{¿Vos sois el  Dr. Fenwick? No sois lo que esperaba.}{}{5}{gf2125 1}{58}{}
+{45}{Dr. Fenwick, he venido para hablar con vos sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1}{78}{}
+{46}{¿Qué es lo que hace la Sociedad Zoológica?}{}{5}{}{120}{}
+{47}{¿Tú Fengüic?}{}{-4}{gf2125 1}{144}{}
+{48}{Yo hablar con Fen Güic sobre gigante aguas anguilas.}{}{-4}{gf2125 1}{149}{}
+{49}{Hazta lego.}{}{-4}{}{0}{}
+{50}{E:}{}{5}{}{0}{}
+{51}{Bueno, si debes saberlo, soy el director de esta Sociedad Zoológica. Soy el Dr. Tristán Fenwick. ¿Por qué hueles peor que una meada de oso?}{Bueno, si debes saberlo, soy el director de esta Sociedad Zoológica. Soy el Dr. Tristán Fenwick. ¿Por qué hueles peor que una meada de oso?}{}{}{}{lf1 1}
+{52}{Es porque... Esto... bueno, no importa. ¿De verdad eres el Dr. Fenwick?}{}{5}{gf2125 1}{58}{}
+{53}{Dr. Fenwick, he venido para hablar con vos sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1}{78}{}
+{54}{¿Qué es lo que hace la Sociedad Zoológica?}{}{5}{}{120}{}
+{55}{¿Tú fenwack?}{}{-4}{gf2125 1}{144}{}
+{56}{Yo hablar con Fen Güic sobre gigante aguas anguilas.}{}{-4}{gf2125 1}{149}{}
+{57}{E:}{}{5}{}{0}{}
+{58}{Sí, eso me pasa muchas veces. La mayoría de la gente me confunde con el portero, o cosas así. En gran parte debe de ser porque no me interesa toda esa verborrea rimbombante de la que hablan incansablemente la mayoría de los "Doctores", me parece.}{Sí, eso me pasa muchas veces. La mayoría de la gente me confunde con el portero, o cosas así. En gran parte debe de ser porque no me interesa toda esa verborrea rimbombante de la que hablan incansablemente la mayoría de los "Doctores", me parece.}{}{}{}{}
+{59}{Dr. Fenwick, he venido para hablar con vos sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1}{78}{}
+{60}{¿Qué es lo que hace la Sociedad Zoológica?}{}{5}{}{120}{}
+{61}{E:}{}{5}{}{0}{}
+{62}{Dr. Tristán Fenwick, ése soy yo. A vuestro servicio, y todas esas tonterías.}{Dr. Tristán Fenwick, ése soy yo. A vuestro servicio, y todas esas tonterías.}{}{}{}{lf1 1}
+{63}{¿Vos sois el  Dr. Fenwick? No sois lo que esperaba.}{}{5}{gf2125 1}{58}{}
+{64}{Dr. Fenwick, he venido para hablar con vos sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1}{78}{}
+{65}{¿Qué es lo que hace la Sociedad Zoológica?}{}{5}{}{120}{}
+{69}{E:}{}{5}{}{0}{}
+{70}{Dr. Tristán Fenwick, ése soy yo. A vuestro servicio, y todas esas tonterías. ¿Por qué oléis a meada de oso, chico?}{Dr. Tristán Fenwick, ése soy yo. A vuestro servicio, y todas esas tonterías. ¿Por qué oléis a meada de oso, jovencita?}{}{}{}{lf1 1}
+{71}{Es porque... bueno, da igual. ¿De verdad sois vos el Dr. Fenwick?}{}{5}{gf2125 1}{58}{}
+{72}{Dr. Fenwick, he venido para hablar con vos sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1}{78}{}
+{73}{¿Qué es lo que hace la Sociedad Zoológica?}{}{5}{}{120}{}
+{77}{E:}{}{5}{}{0}{}
+{78}{¿El Gigante de Aguastranquilas? ¿Qué pasa con él? Por favor, decidme que no es otra excéntrica teoría. Las únicas excéntricas teorías que valen son las mías, no lo olvidéis. Je, je.}{¿El Gigante de Aguastranquilas? ¿Qué pasa con él? Por favor, decidme que no es otra excéntrica teoría. Las únicas excéntricas teorías que valen son las mías, no lo olvidéis. Je, je.}{}{}{}{}
+{79}{¡Yo lo he capturado! [Le enseñas la jaula.]}{}{5}{in 5610}{96}{}
+{80}{Yo lo he capturado, pero no lo tengo aquí.}{}{5}{ni 5610}{91}{}
+{84}{Entonces, será mejor que perfeccione mis teorías. Hasta otra.}{}{5}{}{0}{}
+{85}{¿El Gigante de Aguastranquilas? ¿Qué pasa con él? Por favor, decidme que no es otra excéntrica teoría. Las únicas excéntricas teorías que valen son las mías, no lo olvidéis. Je, je. ¿Qué demonios es ese olor? ¡Huele a meada de oso!}{¿El Gigante de Aguastranquilas? ¿Qué pasa con él? Por favor, decidme que no es otra excéntrica teoría. Las únicas excéntricas teorías que valen son las mías, no lo olvidéis. Je, je. ¿Qué demonios es ese olor? ¡Huele a meada de oso!}{}{}{}{}
+{86}{No lo sé  ¡Pero yo he capturado al Gigante! [Le enseñas la jaula.]}{}{5}{in 5610}{96}{}
+{87}{No lo sé. Yo he capturado al Gigante, pero no lo tengo aquí.}{}{5}{ni 5610}{91}{}
+{90}{Entonces, será mejor que perfeccione mis teorías. Hasta otra.}{}{5}{}{0}{}
+{91}{¡Qué gracioso! ¡Tú capturaste al Gigante! Me encantaría ver eso...}{¡Qué gracioso! ¡Tú capturaste al Gigante! Me encantaría ver eso...}{}{}{}{lf2 1}
+{92}{Es cierto. Lo traeré.}{}{5}{}{0}{}
+{93}{No necesito vuestras mofas, señor. Adiós.}{}{5}{}{0}{}
+{96}{Jajajajajajaja. Oh, precisamente me encantan los bromistas pesados... ¡Un conejo azul! ¡Ja! Un acabado de pintura perfecto, sin embargo.}{Jajajajajajaja. Oh, precisamente me encantan los bromistas pesados... ¡Un conejo azul! ¡Ja! Un acabado de pintura perfecto, sin embargo.}{}{}{}{gf1054 1, ru2102}
+{97}{Es el gigante y no un conejo. Vos sabéis que es un cambiaformas, ¿verdad?}{}{5}{}{99}{}
+{98}{El Dr. Hippington lo ha examinado, y me aseguró que es el gigante.}{}{5}{lf4 0}{110}{}
+{99}{Sinceramenre, vos no podéis creeros todas esas patrañas sobre el Gigante de Aguastranquilas... ¿O sí? ¡Ja! ¡Gigantopithecus Arcanus! ¡Me encanta! ¡Eso es un completo engaño de cabo a rabo, chico!}{Sinceramenre, vos no podéis creeros todas esas patrañas sobre el Gigante de Aguastranquilas... ¿O sí? ¡Ja! ¡Gigantopithecus Arcanus! ¡Me encanta! ¡Eso es un completo engaño de cabo a rabo, jovencita!}{}{}{}{}
+{100}{No puede ser un engaño. Necesito encontrar la piel de uno.}{}{5}{}{105}{}
+{101}{El Dr. Hippington tiene pruebas exhaustivas de su existencia.}{}{5}{lf4 0}{110}{}
+{104}{No necesito vuestras mofas, señor. Adiós.}{}{5}{}{0}{}
+{105}{El único sitio donde podríais encontrar algo tan obviamente falso es en el museo de H.T. Parnell. Creo que tienen en exposición una piel toscamente unida de "Gigante de Aguastranquilas".}{El único sitio donde podríais encontrar algo tan obviamente falso es en el museo de H.T. Parnell. Creo que tienen en exposición una piel toscamente unida de "Gigante de Aguastranquilas".}{}{}{}{lf3 1, gf1063 1, ru2103}
+{106}{No me lo puedo creer. ¿Y qué hay de las teorías del Dr. Hippington?}{}{5}{lf4 0}{110}{lf5 1}
+{107}{...¿Pero yo necesitar piel?}{}{-4}{lf4 0}{169}{}
+{108}{Jhuujk.}{}{-4}{}{0}{}
+{109}{Gracias por el consejo. Adiós.}{}{5}{}{0}{lf5 1}
+{110}{¿Hippington? ¡Está como una cabra! Pobre tipo, convencido de que el gigante es real. Todas sus pruebas se basan en un esqueleto mal reconstruido, compuesto por huesos de gigante mezclados con otros de mono y quién sabe que otras cosas raras. Nunca tuvo muchas luces.}{¿Hippington? ¡Está como una cabra! Pobre tipo, convencido de que el gigante es real. Todas sus pruebas se basan en un esqueleto mal reconstruido, compuesto por huesos de gigante mezclados con otros de mono y quién sabe que otras cosas raras. Nunca tuvo muchas luces.}{}{}{}{lf4 1}
+{111}{Él dice que vos sois una eminencia.}{}{5}{}{115}{}
+{112}{No puede ser un engaño. Tengo que encontrar la piel de uno.}{}{5}{lf3 0}{105}{}
+{113}{Es una pena. Debo marcharme.}{}{5}{}{0}{}
+{115}{¡Je! Eso prueba que está loco. Llamarme eminencia a mí, imagináoslo. Si yo fuera una eminencia estaría ganando algo de dinero del bueno en vez de trabajar aquí.}{¡Je! Eso prueba que está loco. Llamarme eminencia a mí, imagináoslo. Si yo fuera una eminencia estaría ganando algo de dinero del bueno en vez de trabajar aquí.}{}{}{}{}
+{116}{Sea o no un engaño, tengo que encontrar la piel de uno... Como sea.}{}{5}{lf3 0}{105}{}
+{117}{E:}{}{5}{}{0}{}
+{120}{Bien, de acuerdo con el catálogo, nosotros "nos ocupamos de los animales y la vida animal, incluyendo el estudio de la estructura, fisiología, desarrollo, y clasificación de los animales". Algunos dirían que sólo hacemos que malgastar el dinero de los contribuyentes.}{Bien, de acuerdo con el catálogo, nosotros "nos ocupamos de los animales y la vida animal, incluyendo el estudio de la estructura, fisiología, desarrollo, y clasificación de los animales". Algunos dirían que sólo hacemos que malgastar el dinero de los contribuyentes.}{}{}{}{}
+{121}{¿Puedo haceros unas preguntas?}{}{5}{}{125}{}
+{122}{Gracias por vuestro tiempo.}{}{5}{}{0}{}
+{125}{Preguntad.}{Preguntad.}{}{}{}{}
+{126}{¿Quién sois?}{}{5}{gf1055 0, lf1 0}{43}{lf1 1}
+{127}{¿Quién sois?}{}{5}{gf1055 1, lf1 0}{51}{lf1 1}
+{128}{Necesito hablar con el Dr. Fenwick sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 0, gf1055 0}{62}{}
+{129}{Necesito hablar con vos sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 1, gf1055 0, lf2 0}{78}{}
+{130}{Necesito hablar con el Dr. Fenwick sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 0, gf1055 1}{70}{}
+{131}{Necesito hablar con el Dr. Fenwick sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0}{85}{}
+{132}{Os he traído el Gigante de Aguastranquilas para que lo veáis. [Le enseñas la jaula.]}{}{5}{lf2 1, in5610}{96}{}
+{133}{¿Estáis seguro de que el gigante es un engaño? Necesito encontrar la piel de uno.}{}{5}{lf3 0, ni 5612, lf4 1}{105}{}
+{143}{E:}{}{5}{}{0}{}
+{144}{Sí, eso me pasa muchas veces. La mayoría de la gente me confunde con el portero, o cosas así. ¿Qué te pasa? Pareces un poco tonto, chico.}{Sí, eso me pasa muchas veces. La mayoría de la gente me confunde con el portero, o cosas así. ¿Qué te pasa? Pareces un poco tonta, chica.}{}{}{}{}
+{145}{Yo hablar con Fen Güic sobre gigante aguas anguilas.}{}{-4}{gf2125 1}{149}{}
+{146}{A-dioz.}{}{-4}{}{0}{}
+{149}{¿El Gigante de Aguastranquilas? Comprendo que alguien con una inteligencia tan limitada como la tuya crea en esas cosas, es la gente normal la que me deja perplejo. Es un fraude. ¿Por qué lo dices?}{¿El Gigante de Aguastranquilas? Comprendo que alguien con una inteligencia tan limitada como la tuya crea en esas cosas, es la gente normal la que me deja perplejo. Es un fraude. ¿Por qué lo dices?}{}{}{}{}
+{150}{¡Yo tener! [Le enseñas la jaula.]}{}{-4}{in 5610}{159}{}
+{151}{¡Yo tener!}{}{-4}{ni 5610}{155}{lf2 1}
+{152}{A-diós.}{}{-4}{}{0}{}
+{155}{Estoy seguro de que lo tienes. Me encantaría verlo. Por favor, vuelve y siéntate conmigo un rato cuando te apetezca. Me diviertes mucho, chico.}{Estoy seguro de que lo tienes. Me encantaría verlo. Por favor, vuelve y siéntate conmigo un rato cuando te apetezca. Me diviertes mucho, jovencita.}{}{}{}{}
+{156}{A-dioz.}{}{-4}{}{0}{}
+{159}{Hala. ¿Has pintado ese conejo tú mismo? ¡Esto es divertidísimo! ¿Quién te ha hecho hacer esto?}{Hala. ¿Has pintado ese conejo tú mismo? ¡Esto es divertidísimo! ¿Quién te ha hecho hacer esto?}{}{}{}{gf1054 1, ru2102}
+{160}{¿Hip-pin-tom?}{}{-4}{}{164}{}
+{161}{Yo atrapar él. Yo necesitar piel de gigante.}{}{-4}{}{169}{}
+{164}{¿Hippington? Pobre loco, intentando demostrar todavía que el gigante existe. No puedo creer que haya caído tan bajo.}{¿Hippington? Pobre loco, intentando demostrar todavía que el gigante existe. No puedo creer que haya caído tan bajo.}{}{}{}{lf4 1}
+{165}{Pero yo necesitar piel...}{}{-4}{}{169}{}
+{169}{El viejo H.T. Parnell tiene uno falso en exposición... VETE A PREGUNTAR AL MUSEO.}{El viejo H.T. Parnell tiene uno falso en exposición... VETE A PREGUNTAR AL MUSEO.}{}{}{}{gf1063 1, ru2103}
+{170}{Asias.}{}{-4}{}{0}{lf5 1}
+{172}{¿Sabes que hueles a meada de oso? Necesitas aprender a lavarte mejor, hijo... Ahora, hablando del Gigante de Aguastranquilas... Es un engaño. ¿Algo más?}{¿Sabes que hueles a meada de oso? Necesitas aprender a lavarte mejor, muchacha... Ahora, hablando del Gigante de Aguastranquilas... Es un engaño. ¿Algo más?}{}{}{}{}
+{173}{¡Yo tener! [Le enseñas la jaula.]}{}{-4}{in 5610}{159}{}
+{174}{¡Yo tener!}{}{-4}{ni 5610}{155}{lf2 1}
+{175}{A-diós.}{}{-4}{}{0}{}
+{176}{¡Je je! Sácalo, chico.}{¡Je je! Sácalo, chica.}{}{}{}{}
+{178}{¿Por qué me haces esto? Déjame descansar.}{¿Por qué me haces esto? Déjame descansar.}{}{}{}{}
+{179}{¿Cómo hago que el Gigante de Aguastranquilas se transforme?}{}{5}{gf1054 0, gf1057 1, ni 5610}{185}{}
+{180}{¿Dónde puedo conseguir la piel del Gigante de Aguastranquilas?}{}{5}{qa1043 1, gf1093 0, ni5612, ni5613, gf1054 1}{189}{}
+{181}{¿Cómo puedo conseguir que el Gigante de Aguastranquilas se transforme?}{}{5}{gf1054 0, in 5610}{192}{}
+{182}{E:}{}{1}{}{0}{}
+{185}{¡Jajajaja! ¿Has vuelto a llamarme para esto? No existe ningún Gigante de Aguastranquilas. ¡Es un engaño! ¡La próxima vez me enseñarás un conejo azul!}{¡Jajajaja! ¿Has vuelto a llamarme para esto? No existe ningún Gigante de Aguastranquilas. ¡Es un engaño! ¡La próxima vez me enseñarás un conejo azul!}{}{}{}{gf1054 1, ru2102}
+{186}{Pero yo necesito la piel del gigante de Aguastranquilas, a pesar de todo.}{}{5}{qa1043 1, gf1093 0, ni5613}{189}{}
+{187}{E:}{}{5}{}{0}{}
+{189}{El Emporio de Maravillas de H.T. Parnell tiene uno falso en exhibición. Es el único lugar del mundo donde puedes encontrar uno.}{El Emporio de Maravillas de H.T. Parnell tiene uno falso en exhibición. Es el único lugar del mundo donde puedes encontrar uno.}{}{}{}{gf1063 1, ru2103}
+{190}{E:}{}{5}{}{0}{}
+{192}{¡Jajajaja! ¿Has vuelto a llamarme para esto? No existe ningún Gigante de Aguastranquilas. ¡Es un engaño! Pero me gusta ese tono azul con el que has pintado el conejo.}{¡Jajajaja! ¿Has vuelto a llamarme para esto? No existe ningún Gigante de Aguastranquilas. ¡Es un engaño! Pero me gusta ese tono azul con el que has pintado el conejo.}{}{}{}{gf1054 1, ru2102}
+{193}{Pero yo necesito la piel del gigante de Aguastranquilas, a pesar de todo.}{}{5}{qa1043 1, gf1093 0, ni5613}{189}{}
+{194}{E:}{}{5}{}{0}{}
+{195}{No sé. Por lo general no me gustan los de vuestro tipo.}{No sé. Por lo general no me gustan los de vuestro tipo.}{}{}{}{}
+{196}{Intentaré comportarme bien, entonces. Tengo solamente unas cuantas preguntas.}{}{5}{}{200}{re+10}
+{197}{A mí tampoco me gustan los de tu tipo, cerdo. Creo que voy a matarte.}{}{5}{}{0}{fl 176 ,co}
+{198}{Entonces me iré...}{}{5}{}{0}{}
+{200}{Supongo que podría soportaros unos cuantos minutos. No parecéis tan malo como la mayoría de los de vuestra clase. ¿Qué es lo que queréis?}{Supongo que podría soportaros unos cuantos minutos. No parecéis tan mala como la mayoría de los de vuestra clase. ¿Qué es lo que queréis?}{}{}{}{}
+{201}{¿Quién sois?}{}{5}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{202}{¿Quién sois?}{}{5}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{203}{Necesito hablar con el Dr. Fenwick sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 0, gf1055 0, lf5 0}{62}{}
+{204}{Necesito hablar con vos sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 1, gf1055 0, lf2 0, lf5 0}{78}{}
+{205}{Necesito hablar con el Dr. Fenwick sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 0, gf1055 1, lf5 0}{70}{}
+{206}{Necesito hablar con vos sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 0}{85}{}
+{207}{Os he traído el Gigante de Aguastranquilas para que lo veáis. [Le enseñas la jaula.]}{}{5}{lf2 1, in5610, lf5 0}{96}{}
+{208}{¿Estáis seguro de que el gigante es un engaño? Necesito encontrar la piel de uno.}{}{5}{lf3 0, ni 5612, lf5 0, lf4 1}{105}{}
+{210}{Necesito hablar con vos sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 1}{78}{}
+{212}{Yo trajje gigante.}{}{-4}{lf2 1, in5610, lf5 0}{159}{}
+{213}{¿Quién tú?}{}{-4}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{214}{¿Quién tú?}{}{-4}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{215}{Yo hablar con Fen Güic sobre gigante aguas anguilas.}{}{-4}{gf2125 1, gf1055 0, lf2 0, lf5 0, lf1 1}{149}{}
+{216}{Yo hablar con Fen Güic sobre gigante aguas anguilas..}{}{-4}{gf2125 1, gf1055 1, lf2 0, lf5 0, lf1 1}{172}{}
+{217}{A-diós.}{}{-4}{}{0}{}
+{218}{E:}{}{5}{}{0}{}
+{220}{¡Yo nunca le pediría perdón a alguien como tú! ¡Lárgate de aquí!}{¡Yo nunca le pediría perdón a alguien como tú! ¡Lárgate de aquí!}{}{}{}{}
+{221}{¡Entonces tendrás una muerte agónica!}{}{5}{}{0}{fl 176 ,co}
+{223}{Bueno, os pido perdón por ofenderos de ese modo. ¿Podríamos hablar?}{}{5}{}{195}{re+10}
+{224}{Seguiré mi camino si es eso lo que deseáis.}{}{5}{}{0}{}
+{225}{¡Claro, claro! Por favor, aceptad mis disculpas, no sé en que estaría pensando... ¿En qué puedo ayudaros?}{¡Claro, claro! Por favor, aceptad mis disculpas, no sé en que estaría pensando... ¿En qué puedo ayudaros?}{}{}{}{}
+{226}{¿Quién sois?}{}{5}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{227}{¿Quién sois?}{}{5}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{228}{Necesito hablar con el Dr. Fenwick sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 0, gf1055 0, lf5 0}{62}{}
+{229}{Necesito hablar con vos sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 1, gf1055 0, lf2 0, lf5 0}{78}{}
+{230}{Necesito hablar con el Dr. Fenwick sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 0, gf1055 1, lf5 0}{70}{}
+{231}{Necesito hablar con vos sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 0}{85}{}
+{232}{Os he traído el gigante. [Le enseñas la jaula.]}{}{5}{lf2 1, in5610, lf5 0}{96}{}
+{233}{¿Estáis seguro de que el gigante es un engaño? Necesito encontrar la piel de uno.}{}{5}{lf3 0, ni 5612, lf5 0, lf4 1}{105}{}
+{235}{Necesito hablar con vos sobre el Gigante de Aguastranquilas.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 1}{78}{}
+{237}{Yo trajje gigante.}{}{-4}{lf2 1, in5610, lf5 0}{159}{}
+{238}{¿Quién tú?}{}{-4}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{239}{¿Quién tú?}{}{-4}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{240}{Yo hablar con Fen Güic sobre gigante aguas anguilas.}{}{-4}{gf2125 1, gf1055 0, lf2 0, lf5 0, lf1 1}{149}{}
+{241}{Yo hablar con Fen Güic sobre gigante aguas anguilas.}{}{-4}{gf2125 1, gf1055 1, lf2 0, lf5 0, lf1 1}{172}{}
+{242}{E:}{}{1}{}{0}{}
+

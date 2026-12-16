@@ -1,0 +1,171 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Saludos, buena mujer. ¿Podría saber vuestro nombre?}{}{5}{lf1 0, re 41}{46}{}
+{3}{¡Señora!  ¡Eso no era necesario!}{}{5}{lf1 0, re -40}{27}{}
+{4}{Hola, Sra. Morgan. Vos sois la madre de JT Morgan, ¿no es así?}{}{5}{lf1 1, gf2225 1, qu1112 0, gf2278 0}{77}{}
+{5}{Hola, Sra. Morgan.}{}{5}{lf1 1, gf2225 0, qu1112 0, gf2278 0}{54}{}
+{6}{Ah. Sra. Morgan. Nos volvemos a encontrar...}{}{5}{gf 2277 1, gf 2278 0, qu1112 4, ni 2819}{60}{re +20}
+{7}{Ah. Sra. Morgan. Nos volvemos a encontrar...}{}{5}{gf 2277 1, gf 2278 0, qu1112 4, in 2819}{142}{}
+{8}{Ah. Sra. Morgan. Nos volvemos a encontrar...}{}{5}{gf 2278 1, qa1112 4}{0}{co, fl 146}
+{9}{He mejorado mis habilidades, Sra. Morgan...}{}{5}{lf2 1, tr14 2, tr14 -2, sk14 18}{134}{}
+{10}{He mejorado mis habilidades, Sra. Morgan...}{}{5}{lf2 1, tr14 -2, sk14 -17}{128}{}
+{11}{He decidido ayudar a JT.}{}{5}{qu1112 1}{114}{}
+{12}{Todavía no le he llevado sus herramientas a JT.}{}{5}{qu1112 2}{138}{}
+{13}{Tengo un paquete para vos, Sra. Morgan.}{}{5}{qa1121 1, in5664}{147}{lf1 1, in 5664}
+{14}{Yo tener paquete para tú, Señora Morgan.}{}{-4}{qa1121 1, in5664}{147}{lf1 1, in 5664}
+{15}{¡Eh, señora! ¿Cúalo tu nombre?}{}{-4}{re 41}{27}{}
+{16}{¡Eh, señora! Eso no estar bien...}{}{-4}{re -40}{27}{}
+{17}{¿Señora Murga? Tú ser mamá de Jota Té, ¿no?}{}{-4}{lf1 1, gf2225 1, qu1112 0, gf2278 0}{77}{}
+{18}{Uh... Ho-la, Señora Murga.}{}{-4}{lf1 1, gf2225 0, qu1112 0, gf2278 0}{54}{}
+{19}{Yo volver, Señora Murga.}{}{-4}{gf 2277 1, gf 2278 0, qu1112 4, ni 2819}{60}{re +20}
+{20}{Yo volver, Señora Murga.}{}{-4}{gf 2277 1, gf 2278 0, qu1112 4, in 2819}{142}{}
+{21}{Yo volver, Señora Murga.}{}{-4}{gf 2278 1, qa1112 4}{0}{co, fl 146}
+{22}{Yo ahora tener habilidad buena, Señora Murga.}{}{-4}{lf2 1, tr14 2, tr14 -2, sk14 18}{134}{}
+{23}{Yo ahora tener habilidad buena, Señora Murga.}{}{-4}{lf2 1, tr14 -2, sk14 -17}{128}{}
+{24}{Yo querer ayudar a Jota Té.}{}{-4}{qu1112 1}{114}{}
+{25}{Yo todavía no dar sus cosas a Jota Té.}{}{-4}{qu1112 2}{138}{}
+{26}{E:}{}{1}{}{0}{}
+{27}{¡Hay que tener cara...! ¡Entrar en casa de la gente así, sin invitación!  ¿Dónde están vuestros modales?}{¡Hay que tener cara...! ¡Entrar en casa de la gente así, sin invitación!  ¿Dónde están vuestros modales?}{}{}{}{}
+{28}{Os pido disculpas. Estoy tratando de encontrar a la Sra. Morgan.}{}{5}{gf 2225 1, lf1 0}{46}{re +10}
+{29}{Os pido disculpas, señora. Acabo de llegar. ¿Podría saber vuestro nombre?}{}{5}{lf1 0, gf2225 0}{46}{re +5}
+{30}{¿No dais la bienvenida a una visita?  ¿...Dónde están vuestros modales?}{}{5}{}{35}{re -10}
+{31}{¿Moda-qué?  ¿Yo no estar a moda?  ¿Uh... cuálo?}{}{-4}{}{35}{re -10}
+{32}{Yo sentir. Yo buscar a Señora Murga.}{}{-4}{gf 2225 1, lf1 0}{46}{re +10}
+{33}{Yo sentir. Yo llevar poco aquí. ¿Cuál ser tu nombre?}{}{-4}{lf1 0, gf2225 0}{46}{re +5}
+{34}{E:}{}{1}{}{0}{}
+{35}{¡Imbécil!  ¡Sal de mi casa inmediatamente o me veré obligada a llamar a las autoridades!}{¡Imbécil!  ¡Sal de mi casa inmediatamente o me veré obligada a llamar a las autoridades!}{}{}{}{}
+{36}{Por favor, sólo deseo saber vuestro nombre...}{}{5}{gf2225 1}{46}{}
+{37}{Por favor, sólo deseo saber vuestro nombre...}{}{5}{gf2225 0}{64}{}
+{38}{Ya veo que tu sabiduría no es mucho mejor...  ¡Muere, maleducada!}{}{5}{}{}{re -20, co, fl 45}
+{39}{¡No tengo tiempo para tus groserías!  ¡Adiós!}{}{5}{}{0}{re -10}
+{40}{Pofavó... Yo sólo querer saber nombre de tú...}{}{-4}{gf2225 1}{46}{}
+{41}{Pofavó... Yo sólo querer saber nombre de tú...}{}{-4}{gf2225 0}{64}{}
+{42}{Uh, oh...  Vale.  Yo marchar. Yo sentir.}{}{-4}{}{0}{re +10}
+{43}{Tú no linda.  Ahora yo hacer daño...}{}{-4}{}{}{re -20, co, fl 45}
+{44}{E:}{}{1}{}{0}{}
+{45}{¡Socorro!  ¡Que alguien me ayude!}{¡Socorro!  ¡Que alguien me ayude!}{}{}{}{}
+{46}{Oh. Por supuesto. Soy la Sra. Morgan.}{Oh. Por supuesto. Soy la Sra. Morgan.}{}{}{}{lf1 1}
+{47}{¡Oh, gracias a dios! Os estaba buscando.}{}{5}{tr14 1, gf2225 1, gf2278 0}{72}{re -5}
+{48}{¿Podría haceros algunas preguntas?}{}{5}{tr14 -1, sk14 -4, gf2278 0}{54}{}
+{49}{¿Podríais concederme un momento?}{}{5}{gf2225 0, gf2278 0}{54}{}
+{50}{¡Oh, bien!  ¡Yo buscar tú mucho!}{}{-4}{tr14 1, gf2225 1, gf2278 0}{72}{re -5}
+{51}{Uh... ¿Yo preguntar algo?}{}{-4}{tr14 -1, sk14 -4, gf2278 0}{54}{}
+{52}{Uh... ¿Yo preguntar algo, pofavó?}{}{-4}{gf2225 0, gf2278 0}{54}{}
+{53}{E:}{}{1}{}{0}{}
+{54}{Ahora mismo tengo un pequeño problema. Me temo que no tengo tiempo para vos. Por favor, disculpad mi descortesía. Adiós.}{Ahora mismo tengo un pequeño problema. Me temo que no tengo tiempo para vos. Por favor, disculpad mi descortesía. Adiós.}{}{}{}{}
+{55}{¿Tal vez podría ayudaros?}{}{5}{tr14 -2, sk 14 -17}{70}{}
+{56}{¿Tal vez podría ayudaros?}{}{5}{tr14 2, sk 14 18}{161}{}
+{57}{¿Igual yo ayudar?}{}{-4}{tr14 -2, sk 14 -17}{70}{}
+{58}{¿Igual yo ayudar?}{}{-4}{tr14 2, sk 14 18}{161}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Oh, bendito seáis. ¡Gracias por ayudar a mi JT a escapar de ese horrible lugar!  Estaba esperando vuestro regreso. Tengo un regalo para vos. Tomad.  Este anillo perteneció al padre de JT. Os ayudará a moveros más sigilosamente cuando lo llevéis puesto. ¡Usadlo con mi bendición!  ¡Que los dioses os sonrían siempre!  ¡Gracias otra vez!  No sabéis lo feliz que me habéis hecho.}{Oh, bendita seáis. ¡Gracias por ayudar a mi JT a escapar de ese horrible lugar! Estaba esperando vuestro regreso. Tengo un regalo para vos. Tomad. Este anillo perteneció al padre de JT. Os ayudará a moveros más sigilosamente cuando lo llevéis puesto. ¡Usadlo con mi bendición!  ¡Que los dioses os sonrían siempre!  ¡Gracias otra vez!  No sabéis lo feliz que me habéis hecho.}{}{}{}{in -2819}
+{61}{Gracias. Vuestro hijo es realmente un Maestro. Me alegra haber sido de ayuda.}{}{5}{}{0}{}
+{62}{¡Gra-cias!  ¡Tu chico ser bueno con cerrajas!  Yo feliz de yo ayudar. A-diós.}{}{-4}{}{0}{}
+{63}{E:}{}{1}{}{0}{}
+{64}{Debéis perdonar mi descortesía, pero ahora mismo tengo un pequeño problema. Me temo que no tengo tiempo para vos. Adiós.}{Debéis perdonar mi descortesía, pero ahora mismo tengo un pequeño problema. Me temo que no tengo tiempo para vos. Adiós.}{}{}{}{}
+{65}{¿Tal vez yo pueda ayudaros?}{}{5}{tr14 -2, sk 14 -17}{70}{}
+{66}{¿Tal vez yo pueda ayudaros?}{}{5}{tr14 2, sk 14 18}{161}{}
+{67}{¿Igual yo ayudar?}{}{-4}{tr14 -2, sk 14 -17}{70}{}
+{68}{¿Igual yo ayudar?}{}{-4}{tr14 2, sk 14 18}{161}{}
+{69}{E:}{}{1}{}{0}{}
+{70}{[Te mira lentamente de arriba a abajo.] Parecéis muy poco experimentado. Me temo que no me serviríais de nada. Aun así, os agradezco vuestro interés. Adiós.}{[Te mira lentamente de arriba a abajo.]  Parecéis muy poco experimentada. Me temo que no me serviríais de nada. Aun así, os agradezco vuestro interés. Adiós.}{}{}{}{}
+{71}{E:}{}{5}{}{0}{}
+{72}{[Suspicazmente.] ¿Me estabais buscando? ¿Por qué me buscabais?}{[Suspicazmente.] ¿Me estabais buscando? ¿Por qué me buscabais?}{}{}{}{}
+{73}{El guardia de la prisión de JT dijo que vos sois la única persona autorizada que puede visitarlo.}{}{5}{}{77}{}
+{74}{Me han dicho que sois la única que podéis ver a JT con autorización.}{}{5}{}{77}{}
+{75}{Guardia en Cala Don decir sólo Señora Murga entrar a ver Jota Té.}{}{-4}{}{77}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Es verdad.}{Es verdad.}{}{}{}{}
+{78}{Esperaba poder contar con su experiencia para entrenarme...}{}{5}{}{82}{}
+{79}{Os compadezco... ¡Que vuestro hijo se haya convertido en semejante inmundicia!}{}{5}{}{}{co, fl 45}
+{80}{Yo querer tener Maestría como Jota Té.  Él entrenar yo.}{}{-4}{}{82}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{Eso es un tanto difícil, considerando su situación, ¿no creéis?}{Eso es un tanto difícil, considerando su situación, ¿no creéis?}{}{}{}{}
+{83}{Sí. ¿Pero tal vez haya algo que yo pueda hacer para ayudar?}{}{5}{tr14 1, tr14 -1}{122}{}
+{84}{Estoy de acuerdo. Pero había pensado que quizás podría seros de utilidad.}{}{5}{tr14 2, sk14 -17}{124}{}
+{85}{Estoy de acuerdo. Pero había pensado que quizás podría seros de utilidad.}{}{5}{tr14 2, tr14 -2, sk14 18}{92}{}
+{86}{Sí. Pero tal vez haya algo que yo pueda hacer al respecto...}{}{5}{tr14 2, tr14 -2, sk14 18}{96}{}
+{87}{¿Igual yo ayudar?}{}{-4}{tr14 1, tr14 -1}{122}{}
+{88}{Sí... ¿Pero igual yo ser útil a Señora Murga y Jota Té?}{}{-4}{tr14 2, sk14 -17}{124}{}
+{89}{Sí... ¿Pero igual yo ser útil a Señora Murga y Jota Té?}{}{-4}{tr14 2, tr14 -2, sk14 18}{92}{}
+{90}{¿Igual yo ayudar?}{}{-4}{tr14 2, tr14 -2, sk14 18}{96}{}
+{91}{E:}{}{1}{}{0}{}
+{92}{¿Serme de utilidad?  ¿De qué manera?}{¿Serme de utilidad?  ¿De qué manera?}{}{}{}{}
+{93}{¿Tal vez haya algo que yo pueda hacer para corregir esa "situación"?}{}{5}{}{96}{}
+{94}{¿Igual yo ayudar?}{}{-4}{}{96}{}
+{95}{E:}{}{1}{}{0}{}
+{96}{Entiendo. Y si hubiera algo que vos pudierais hacer... ¿Qué pediríais a cambio?}{Entiendo. Y si hubiera algo que vos pudierais hacer... ¿Qué pediríais a cambio?}{}{}{}{}
+{97}{Sólo que me entrenase hasta alcanzar la Maestría, nada más.}{}{5}{}{100}{}
+{98}{Yo querer tener Maestría como Jota Té.  Él entrenar yo.}{}{-4}{}{100}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Hmmm. Él podría entrenaros...}{Hmmm. Él podría entrenaros...}{}{}{}{}
+{101}{No me parece mucho pedir, considerando los riesgos que yo correría...}{}{5}{}{104}{}
+{102}{Yo no pedir mucho... Y yo estar en mucho peligro...}{}{-4}{}{104}{}
+{103}{E:}{}{1}{}{0}{}
+{104}{Tal vez podáis ser de ayuda.  Dejadme pensar un momento...  [Hace una pausa, quedando sumida en sus pensamientos un rato. Luego, de repente, todo su ser parece iluminarse de inspiración.]  ¡Tengo una idea!  Escuchad atentamente...}{Tal vez podáis ser de ayuda.  Dejadme pensar un momento...  [Hace una pausa, quedando sumida en sus pensamientos un rato. Luego, de repente, todo su ser parece iluminarse de inspiración.]  ¡Tengo una idea!  Escuchad atentamente...}{}{}{}{}
+{105}{¿Sí?}{}{5}{}{108}{}
+{106}{Uh... ¿Sí-í?}{}{-4}{}{108}{}
+{107}{E:}{}{1}{}{0}{}
+{108}{Aquí tengo un juego de herramientas de cerrajero de JT. Si consiguierais entregárselas a él, estoy segura de que conseguiría escaparse. ¿Os sentís capaz de hacerlo?}{Aquí tengo un juego de herramientas de cerrajero de JT. Si consiguierais entregárselas a él, estoy segura de que conseguiría escaparse. ¿Os sentís capaz de hacerlo?}{}{}{}{qu1112 1}
+{109}{Soy capaz.  Pero, ¿me aseguráis que él me entrenará?}{}{5}{}{114}{re +5}
+{110}{No sé si seré capaz de hacerlo.  Dejadme pensarlo mejor.}{}{5}{}{0}{}
+{111}{Uh... Sí-í. ¿Pero él entrenar yo?}{}{-4}{}{114}{re +5}
+{112}{Uh...  igual. Yo pensar antes.}{}{-4}{}{0}{}
+{113}{E:}{}{1}{}{0}{}
+{114}{¡Oh, gracias!  Mañana iré donde él y le informaré de nuestro acuerdo. Os doy mi palabra de madre.  Si le entregáis estas herramientas, él os entrenará.}{¡Oh, gracias!  Mañana iré donde él y le informaré de nuestro acuerdo. Os doy mi palabra de madre.  Si le entregáis estas herramientas, él os entrenará.}{}{}{}{}
+{115}{De acuerdo. Confío en vuestra palabra, señora.}{}{5}{}{118}{}
+{116}{Vale. Yo confiar en Jota Té y Señora Murga.}{}{-4}{}{118}{}
+{117}{E:}{}{1}{}{0}{}
+{118}{Un consejo. Hay varios pasadizos cerrados con llave que deberéis atravesar, además de patrullas de guardias. Sed muy cauteloso. Tendréis que aprovechar al máximo vuestra habilidad. Otra cosa, el guardia nocturno parece un memo holgazán. Eso podría obrar en vuestro favor, o quizás no. Aquí tenéis las herramientas. ¡Por favor, ayudad a mi hijo a salir de ese horrible lugar! Gracias.}{Un consejo. Hay varios pasadizos cerrados con llave que deberéis atravesar, además de patrullas de guardias. Sed muy cautelosa. Tendréis que aprovechar al máximo vuestra habilidad. Otra cosa, el guardia nocturno parece un memo holgazán. Eso podría obrar en vuestro favor, o quizás no. Aquí tenéis las herramientas. ¡Por favor, ayudad a mi hijo a salir de ese horrible lugar! Gracias.}{}{}{}{qu1112 2, in -5659}
+{119}{Me voy ya. Tenéis mi palabra de que saldrá libre.}{}{5}{}{0}{}
+{120}{¡Yo ir!  ¡Él ser libre pronto!}{}{-4}{}{0}{}
+{121}{E:}{}{1}{}{0}{}
+{122}{[Te mira lentamente de arriba a abajo.] Parecéis bastante inexperto. JT está encerrado en la prisión de máxima seguridad de Caladon. Me temo que tendríais que ser mucho más habilidoso para poder ayudarnos. Volved a mí cuando estéis más capacitado.}{[Te mira lentamente de arriba a abajo.] Parecéis bastante inexperta. JT está encerrado en la prisión de máxima seguridad de Caladon. Me temo que tendríais que ser mucho más habilidosa para poder ayudarnos. Volved a mí cuando estéis más capacitada.}{}{}{}{lf2 1}
+{123}{E:}{}{1}{}{0}{}
+{124}{[Te mira lentamente de arriba a abajo.] Parecéis inexperto. JT esta encerrado en la prisión de máxima seguridad de Caladon. Me temo que vuestras habilidades no estén a la altura de este reto.}{[Te mira lentamente de arriba a abajo.] Parecéis inexperta. JT esta encerrado en la prisión de máxima seguridad de Caladon. Me temo que vuestras habilidades no estén a la altura de este reto.}{}{}{}{lf2 1}
+{125}{¡Señora!  ¡Soy Hábil en Abrir Cerraduras!}{}{5}{}{128}{}
+{126}{¡Yo ser Jábil!}{}{-4}{}{128}{}
+{127}{E:}{}{1}{}{0}{}
+{128}{Sí. Pero no creo que estéis cualificado todavía para iniciar el entrenamiento hasta la Maestría. Tal vez sólo necesitéis practicar un poco más...}{Sí. Pero no creo que estéis cualificada todavía para iniciar el entrenamiento hasta la Maestría. Tal vez sólo necesitéis practicar un poco más...}{}{}{}{}
+{129}{Estoy de acuerdo en que debería practicar más. ¡Regresaré pronto!}{}{5}{}{0}{}
+{130}{¡Cómo os atrevéis a insultarme así!}{}{5}{}{}{co, fl 45}
+{131}{Uh... vale. Yo ir y practicar más. ¡Yo volver!}{}{-4}{}{0}{}
+{132}{¡Tú no hablar así A YO! Yo zurrar ahora...}{}{-4}{}{}{co, fl 45}
+{133}{E:}{}{1}{}{0}{}
+{134}{Ya lo veo...}{Ya lo veo...}{}{}{}{}
+{135}{Deseo ayudar a vuestro hijo a salir de esta situación.}{}{5}{}{96}{}
+{136}{Yo querer ayudar Jota Té.}{}{-4}{}{96}{}
+{137}{E:}{}{1}{}{0}{}
+{138}{Por favor, llevádselas lo antes posible. ¡No puedo soportar la idea de que se pudra en ese espantoso lugar!}{Por favor, llevádselas lo antes posible. ¡No puedo soportar la idea de que se pudra en ese espantoso lugar!}{}{}{}{}
+{139}{Entiendo como debéis sentiros. Me daré toda la prisa posible.}{}{5}{}{0}{}
+{140}{Vale. ¡Yo ir!}{}{-4}{}{0}{}
+{141}{E:}{}{1}{}{0}{}
+{142}{¡Muchísimas gracias por ayudar a mi hijo!  Tenéis mi eterna gratitud.}{¡Muchísimas gracias por ayudar a mi hijo!  Tenéis mi eterna gratitud.}{}{}{}{}
+{143}{El placer ha sido mío, Sra. Morgan.}{}{5}{}{0}{}
+{144}{Eso estar bien.  Gra-cias, Señora Murga.}{}{-4}{}{0}{}
+{145}{E:}{}{1}{}{0}{}
+{146}{¡Asesino!  ¡Cómo os atrevéis a aparecer por aquí!  ¡Mi pobre niño!  ¡Asesinado por un cobarde mientras estaba encerrado en su celda!}{¡Asesina!  ¡Cómo os atrevéis a aparecer por aquí!  ¡Mi pobre niño!  ¡Asesinado por una cobarde mientras estaba encerrado en su celda!}{}{}{}{re -50}
+{147}{Oh, sí. Os estaba esperando. No sois uno de los mensajeros habituales...  ¿Por qué os han enviado?}{Oh, sí. Os estaba esperando. No sois una de las mensajeras habituales...  ¿Por qué os han enviado?}{}{}{}{}
+{148}{Me dijeron que os entregara esto, sin más explicaciones.}{}{5}{}{151}{}
+{149}{Hombre decir yo dar esto a tú. No decir nada más.}{}{-4}{}{151}{}
+{150}{E:}{}{1}{}{0}{}
+{151}{Entiendo. Os están probando. Lo habéis hecho muy bien. Venid. Dadme el paquete.}{Entiendo. Os están probando. Lo habéis hecho muy bien. Venid. Dadme el paquete.}{}{}{}{}
+{152}{Aquí tenéis.}{}{5}{}{155}{qu1121 3}
+{153}{Tomar.}{}{-4}{}{155}{qu1121 3}
+{154}{E:}{}{1}{}{155}{}
+{155}{Puesto que no tenéis más instrucciones, os pagaré la "tarifa ordinaria". Gracias por vuestra fidelidad a los Clandestinos.}{Puesto que no tenéis más instrucciones, os pagaré la "tarifa ordinaria". Gracias por vuestra fidelidad a los Clandestinos.}{}{}{}{$$ 250, qu1121 4}
+{156}{Gracias. Ha sido un placer.}{}{5}{}{0}{}
+{157}{Gracias. Ha sido un placer. ¿Puedo haceros una pregunta?}{}{5}{}{54}{}
+{158}{Gra-cias.}{}{-4}{}{0}{}
+{159}{Gra-cias. ¿Yo hacer pregunta?}{}{-4}{}{54}{}
+{160}{E:}{}{1}{}{0}{}
+{161}{[Te mira lentamente de arriba a abajo.]  Sí, parecéis bastante experimentado. ¿Habéis oído hablar de la situación en que se encuentra mi hijo?}{[Te mira lentamente de arriba a abajo.]  Sí, parecéis bastante experimentado. ¿Habéis oído hablar de la situación en que se encuentra mi hijo?}{}{}{}{}
+{162}{Así es. Está encerrado en la prisión de máxima seguridad de Caladon.}{}{5}{}{77}{}
+{163}{No. ¿Qué ha ocurrido?}{}{5}{}{167}{}
+{164}{Uh... Sí-í.  Él estar en presión de Cala Don.}{}{-4}{}{77}{}
+{165}{No. ¿Cuálo pasar?}{}{-4}{}{167}{}
+{166}{E:}{}{1}{}{0}{}
+{167}{¡Le atraparon tratando de entrar al Castillo de Caladon, y el Rey le sentenció a cadena perpetua!}{¡Le atraparon tratando de entrar al Castillo de Caladon, y el Rey le sentenció a cadena perpetua!}{}{}{}{}
+{168}{¿Así que está encerrado en la prisión de máxima seguridad de Caladon?}{}{5}{}{77}{}
+{169}{Oh. Uh...  ¿Él estar en presión en Cala Don?}{}{-4}{}{77}{}
+{170}{E:}{}{1}{}{0}{}
+

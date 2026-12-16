@@ -1,0 +1,81 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{3}{Debo de haberos oído mal...}{}{5}{re-40, ch10}{120}{re50 }
+{4}{Por favor, disculpad mi presencia, señor. No pretendía ofender.}{}{5}{re-40, ch-9}{130}{ }
+{5}{Vuélveme a hablar así y te mataré.}{}{5}{re-40, sk2 12}{160}{re45 }
+{6}{W:}{}{-4}{lf1 0}{110}{re45 }
+{7}{Deseo hablar con vos sobre un barco.}{}{5}{lf1 1, re41, ss17}{90}{ }
+{8}{¡Yo querer hablar contigo de barco!}{}{-4}{lf1 1, ss17}{90}{ }
+{9}{¿Tenéis algún barco en venta?}{}{5}{lf1 1, re41, ss-16}{0}{lf4 1, fl 80}
+{10}{¿Tú tener barco que yo poder comprar?}{}{-4}{lf1 1, re41, ss-16}{0}{lf4 1, fl 80}
+{19}{E:}{}{1}{}{0}{ }
+{20}{Yo soy el maestro constructor naval de Raíz Negra. Encantado de conoceros.}{Yo soy el maestro constructor naval de Raíz Negra. Encantado de conoceros.}{}{}{}{ }
+{21}{¿Constructor naval? ¿Tenéis algún barco en venta?}{}{5}{ss17}{30}{ }
+{22}{¿Constructor naval? ¿Tenéis algún barco en venta?}{}{5}{ss-16}{0}{fl 80}
+{29}{E:}{}{1}{}{0}{ }
+{30}{[Te dirige una amplia sonrisa.] Pues claro que sí, naturalmente [Te indica un barco situado tras él.] Acabamos de terminar de construir éste de aquí ¡Es una ganga de 50.000 monedas!}{[Te dirige una amplia sonrisa.] Pues claro que sí, naturalmente [Te indica un barco situado tras él.] Acabamos de terminar de construir éste de aquí ¡Es una ganga de 50.000 monedas!}{}{}{}{lf4 1 }
+{31}{50.000 parece un precio desorbitado. ¿Qué tal 35.000?}{}{5}{sk9 20, tr9 -2}{40}{ }
+{32}{50.000 parece un precio desorbitado. ¿Qué tal 25.000?}{}{5}{tr9 3}{50}{ }
+{33}{Trato hecho.}{}{5}{$$50000}{60}{$$-50000 }
+{34}{No tengo tanto dinero. Pero quizá podamos llegar a un acuerdo.}{}{5}{}{70}{ }
+{36}{¡Eso demasiado!}{}{-4}{}{70}{ }
+{37}{¡Perfesto!}{}{-4}{$$50000}{60}{$$-50000 }
+{38}{Yo marchar.}{}{-4}{}{0}{ }
+{39}{Me lo tengo que pensar. Adiós.}{}{5}{}{0}{ }
+{40}{Hummm. Ni siquiera sé por qué me lo estoy pensando, ¡normalmente no regatearía por un barco de esta calidad! [Piensa por un momento.] ¡Bien! ¡35.000 está bien!}{Hummm. Ni siquiera sé por qué me lo estoy pensando, ¡normalmente no regatearía por un barco de esta calidad! [Piensa por un momento.] ¡Bien! ¡35.000 está bien!}{}{}{}{ }
+{41}{Trato hecho.}{}{5}{$$35000}{60}{$$-35000 }
+{42}{No tengo tanto dinero ahora mismo. Volveré en otro momento.}{}{5}{}{0}{lf2 1 }
+{50}{Hummm. Ni siquiera sé por qué me lo estoy pensando, ¡normalmente no regatearía con un barco de esta calidad! [Se lo piensa por un momento .] ¡Bien! ¡25.000 está bien!}{Hummm. Ni siquiera sé por qué me lo estoy pensando, ¡normalmente no regatearía con un barco de esta calidad! [Se lo piensa por un momento .] ¡Bien! ¡25.000 está bien!}{}{}{}{ }
+{51}{Trato hecho.}{}{5}{$$25000}{60}{$$-25000 }
+{52}{No tengo tanto dinero ahora mismo. Volveré en otro momento.}{}{5}{}{0}{lf3 1 }
+{60}{¡Excelente! ¡Es todo vuestro! Qué os vaya bien en la navegación, señor.}{¡Excelente! ¡Es todo vuestro! Qué os vaya bien en la navegación, señora.}{}{}{}{gf2670 1, re+25 }
+{61}{Gracias.}{}{5}{}{0}{ }
+{70}{[Se ríe.]  ¡Lo siento muchísimo, no tengo ninguna aventura épica a donde enviaros a recuperar una reliquia familiar mágica! ¡Ja! 50.000 es su precio y punto final.}{[Se ríe.]  ¡Lo siento muchísimo, no tengo ninguna aventura épica a donde enviaros a recuperar una reliquia familiar mágica! ¡Ja! 50.000 es su precio y punto final.}{}{}{}{ }
+{71}{¿Estáis seguro? parece un poco desorbitante. ¿Qué tal 35.000?}{}{5}{sk9 20, tr9 -2}{40}{ }
+{72}{¿Estáis seguro? parece un poco desorbitante. ¿Qué tal 25.000?}{}{5}{tr9 3}{50}{ }
+{73}{Bien, trato hecho.}{}{5}{$$50000}{60}{$$-50000 }
+{74}{¡Bien!}{}{-4}{$$50000}{60}{$$-50000 }
+{78}{E:}{}{-4}{}{0}{ }
+{79}{Ya veo. Adiós, entonces.}{}{5}{}{0}{ }
+{80}{En este momento no. Ahora mismo estamos acabando de trabajar en este de aquí. [Señala al barco que está detrás suyo.] Tal vez queráis intentarlo de nuevo más tarde.}{En este momento no. Ahora mismo estamos acabando de trabajar en este de aquí. [Señala al barco que está detrás suyo.] Tal vez queráis intentarlo de nuevo más tarde.}{}{}{}{ }
+{90}{¿Sí?}{¿Sí?}{}{}{}{ }
+{91}{He traído el dinero para comprar el barco.}{}{5}{lf2 1, $$35000}{60}{$$-35000 }
+{92}{He traído el dinero para comprar el barco.}{}{5}{lf3 1, $$25000}{60}{$$-25000 }
+{93}{Querría haceros una contraoferta para vuestro barco.}{}{5}{lf4 1, lf3 0, lf2 0, tr9 3}{100}{ }
+{94}{Querría haceros una contraoferta para vuestro barco.}{}{5}{lf4 1, lf3 0, lf2 0, sk9 20, tr9 -2}{100}{ }
+{95}{He traído el dinero para comprar el barco.}{}{5}{lf4 1, lf3 0, lf2 0, sk9 -19, $$50000}{60}{$$-50000 }
+{96}{¡Yo tener dinero para barco!}{}{-4}{$$50000}{60}{$$-50000 }
+{97}{¿Tenéis algo en venta?}{}{5}{lf3 0, lf2 0}{30}{ }
+{98}{¿Cuánto por barco?}{}{-4}{lf3 0, lf2 0}{30}{ }
+{99}{Nada. Adiós.}{}{5}{}{0}{ }
+{100}{¿Y cuánto sería eso?}{¿Y cuánto sería eso?}{}{}{}{ }
+{101}{Serán 35.000.}{}{5}{sk9 20, tr9 -2}{40}{ }
+{102}{Serán 25,000.}{}{5}{tr9 3}{50}{ }
+{110}{Oh, dios un imbécil. SOY UN TIPO QUE CONSTRUYE BARCOS. ¿QUÉ QUIERES?}{Oh, dios una imbécil. SOY UN TIPO QUE CONSTRUYE BARCOS. ¿QUÉ QUIERES?}{}{}{}{ }
+{111}{¿Barcos? ¿Tú tener uno para yo comprar?}{}{-4}{ss17}{30}{ }
+{112}{¿Barcos? ¿Tú tener uno para yo comprar?}{}{-4}{ss-16}{0}{fl 80}
+{119}{E:}{}{1}{}{0}{ }
+{120}{Perdonadme, ¿dónde están mis modales? No sé en qué estaba pensando... ¿Qué puedo hacer por vos?}{Perdonadme, ¿dónde están mis modales? No sé en qué estaba pensando... ¿Qué puedo hacer por vos?}{}{}{}{ }
+{121}{W:}{}{5}{lf1 0}{20}{lf1 1 }
+{122}{Me gustaría hablar con vos acerca de un barco...}{}{5}{lf1 1, ss17}{90}{ }
+{123}{¿Tenéis algún barco en venta?}{}{5}{lf1 1, ss-16}{0}{fl 80}
+{129}{E:}{}{1}{}{0}{ }
+{130}{Sí, bueno, normalmente no me junto con gente de tan... mala reputación.}{Sí, bueno, normalmente no me junto con gente de tan... mala reputación.}{}{}{}{ }
+{131}{Sólo necesito un momento de vuestro tiempo, señor...}{}{5}{}{140}{re41 }
+{132}{¿Cada cuánto tiempo te atizan, cerdo?}{}{5}{}{0}{co }
+{139}{E:}{}{1}{}{0}{ }
+{140}{Oh, muy bien. ¿Qué pasa?}{Oh, muy bien. ¿Qué pasa?}{}{}{}{ }
+{141}{¿Puedo preguntar quién sois, buen señor?}{}{5}{lf1 0}{150}{lf1 1 }
+{142}{Me gustaría hablar con vos de un barco...}{}{5}{lf1 1, ss17}{90}{re45 }
+{143}{¿Tenéis algún barco en venta?}{}{5}{lf1 1, ss-16}{0}{fl 80}
+{149}{E:}{}{1}{}{0}{ }
+{150}{Soy el maestro constructor naval de Raíz Negra. Ahora, si no hay nada más...}{Soy el maestro constructor naval de Raíz Negra. Ahora, si no hay nada más...}{}{}{}{ }
+{151}{¿Constructor naval? ¿Tenéis algún barco en venta?}{}{5}{ss17}{30}{re50 }
+{152}{¿Constructor naval? ¿Tenéis algún barco en venta?}{}{5}{ss-16}{0}{re50, fl 80}
+{159}{E:}{}{1}{}{0}{ }
+{160}{No lo creo, señor. Estos amigos míos de aquí me ofrecen una protección más que adecuada. Es igual, mis disculpas por cualquier ofensa que haya podido causar. ¿Qué puedo hacer por vos?}{No lo creo, señora. Estos amigos míos de aquí me ofrecen una protección más que adecuada. Es igual, mis disculpas por cualquier ofensa que haya podido causar. ¿Qué puedo hacer por vos?}{}{}{}{ }
+{161}{W:}{}{5}{lf1 0}{20}{lf1 1 }
+{162}{Me gustaría hablar con vos acerca de un barco...}{}{5}{lf1 1, ss17}{90}{ }
+{163}{¿Tenéis algún barco en venta?}{}{5}{lf1 1, ss-16}{0}{fl 80}
+{169}{E:}{}{1}{}{0}{ }
+

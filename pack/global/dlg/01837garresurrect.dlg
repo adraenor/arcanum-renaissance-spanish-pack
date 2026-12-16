@@ -1,0 +1,16 @@
+{1}{Debo de daros mis más sinceras gracias por rescatarme de la tumba, señor.}{Debo de daros mis más sinceras gracias por rescatarme de la tumba, señora.}{}{1}{}{}
+{2}{En realidad es algo que no merece ni mencionarse. ¿Te gustaría unirte a mí otra vez?}{}{5}{}{15}{jo 0 10 lf30 1}
+{3}{Tú unir.}{}{-4}{}{15}{jo 0 10 lf30 1}
+{9}{E:}{}{1}{}{0}{}
+{10}{Sería un placer para mí, señor.}{Sería un placer para mí, señora.}{}{2}{}{}
+{11}{Procedamos entonces.}{}{5}{}{-10}{}
+{12}{Nosotros marchar ahora.}{}{-4}{}{-10}{}
+{15}{Por favor, no creáis que soy un ingrato por rechazar vuestra oferta. ¿Hay alguna cosa más?}{Por favor, no creáis que soy un ingrato por rechazar vuestra oferta. ¿Hay alguna cosa más?}{}{3}{}{}
+{16}{N:}{}{1}{}{0}{}
+{20}{Qué angustioso. Estoy muerto. Si me ayudarais a retornar al mundo de los vivos, os lo agradecería en grado sumo... ya que esto es bastante doloroso, ¿sabéis?}{Qué angustioso. Estoy muerto. Si me ayudarais a retornar al mundo de los vivos, os lo agradecería en grado sumo... ya que esto es bastante doloroso, ¿sabéis?}{}{4}{}{}
+{21}{Saludos, ¿en qué puedo ayudaros?}{Saludos, ¿en qué puedo ayudaros?}{}{5}{}{}
+{22}{¿Quieres volver a unirte a mí?}{}{5}{}{15}{jo 0 10}
+{23}{Tú unir.}{}{-4}{}{15}{jo 0 10}
+{29}{E:}{}{1}{}{0}{}
+{30}{Debo de daros mis más sinceras gracias por rescatarme de la tumba, señor.}{Debo de daros mis más sinceras gracias por rescatarme de la tumba, señora.}{}{6}{}{}
+
