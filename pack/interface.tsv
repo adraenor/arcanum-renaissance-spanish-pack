@@ -445,6 +445,7 @@
 @s5@:+2 for 27 min.	@s5@:+2 durante 27 min.
 @s7@:(+3) @s3@:(+3) @k11@:(+3/20) @k9@:(+3/20) MC:60	@s7@:(+3) @s3@:(+3) @k11@:(+3/20) @k9@:(+3/20) CM:60
 AP	PA
+ARCANUM_UI_LANGUAGE controls the language.	ARCANUM_UI_LANGUAGE controla el idioma.
 Action in progress	Acción en curso
 Add favorite	Añadir a favoritos
 Additional native expressions	Expresiones nativas adicionales
@@ -485,6 +486,7 @@ By coordinates	Por coordenadas
 Camera mode	Modo de cámara
 Can be repaired and reused if not destroyed [Crafting]	Puede repararse y reutilizarse si no se destruye [Fabricación]
 Cancel	Cancelar
+Cancelling language change…	Cancelando el cambio de idioma…
 Casts a bolt of raw lightning on target.	Descarga un rayo sobre el objetivo.
 Casts a light that lowers light penalty around the target.	Ilumina la zona para reducir la penalización por oscuridad.
 Casts any random spell:30% chance you will be the target	Lanza un hechizo al azar (30% contra ti)
@@ -581,6 +583,8 @@ Display	Pantalla
 Display mode	Modo de pantalla
 Don’t ask again	No volver a preguntar
 Doubles the target creature's base speed.	Duplica la velocidad base de la criatura.
+Download & select	Descargar y elegir
+Downloading language…	Descargando el idioma…
 Drag the image to frame the face. Use the wheel or buttons to zoom.	Arrastra la imagen para encuadrar la cara. Usa la rueda o los botones para ajustar el zoom.
 Dug ancient burial ground and file cabinets for this.	Hubo que rebuscar en tumbas antiguas y archivadores.
 Each campaign keeps its saves in a separate subdirectory. You can choose to move existing saves.	Cada campaña guarda sus partidas en una subcarpeta distinta. Puedes trasladar las partidas existentes.
@@ -594,6 +598,7 @@ Enemies and automatic allies consider light, obstacles and hazards. They plan th
 Enemy AI	IA de los enemigos
 Enemy turn	Turno enemigo
 Enter: new line	Intro para saltar de línea
+Environment override	Configurado por el entorno
 Equip or remove a weapon or armour. You can then restore your preferred equipment.	Equipa o quítate un arma o una armadura. Después puedes volver a tu equipo favorito.
 Error code: %d (0x%08X)	Código de error %d (0x%08X)
 Escape cancels. Backspace clears the binding.	Esc cancela. Retroceso borra la asignación.
@@ -615,6 +620,7 @@ Found on the crashsite on the name Preston Radiffe.	Encontrado en el lugar del a
 Free	Libre
 Game difficulty stays the same. You can adjust enemy and ally AI separately in %s, under %s.	La dificultad del juego no cambia. Puedes ajustar por separado la IA de los enemigos y la de los aliados en %s, en la pestaña %s.
 Game folder	Carpeta del juego
+Game language	Idioma del juego
 Game rules	Reglas del juego
 Gamepad	Mando
 Gamepad support	Usar mando
@@ -677,6 +683,9 @@ Keyboard / mouse	Teclado / ratón
 Known to have died	Fallecimiento confirmado
 LB: quick slots · RB: menus · LT / RT: zoom · Start: pause	LB accesos · RB menús · LT / RT zoom · Start pausa
 LT: Alt bar	LT para barra Alt
+Language change cancelled	Cambio de idioma cancelado
+Language change failed	Error al cambiar el idioma
+Language selected	Idioma seleccionado
 Last active shortcut	Último acceso activo
 Last known location	Última ubicación conocida
 Last known locations. Some earlier separations cannot be recovered.	Últimas ubicaciones conocidas. Faltan algunas separaciones antiguas.
@@ -699,6 +708,7 @@ Makes living targets flee	Hace huir a los objetivos vivos
 Makes living targets flee [Crafting]	Hace huir a los objetivos vivos [Fabricación]
 Makes living targets flee [Quest]	Hace huir a los objetivos vivos [Misión]
 Makes the target invisible to undead unless provoked.	Oculta al objetivo de los no muertos hasta que los provoque.
+Manage languages…	Gestionar idiomas…
 Manual allies	Aliados manuales
 Maps are generated from your installed game files.	Los mapas se generan a partir de los archivos de tu juego.
 Maximum fatigue	Fatiga máxima
@@ -818,6 +828,7 @@ Revert	Revertir
 Right stick	Palanca derecha
 Round	Ronda
 Save directory	Carpeta de partidas
+Saved language unavailable	El idioma guardado no está disponible
 Saves with the same names already exist in this directory. None were replaced. Choose another directory or change directories without moving saves.	Ya hay partidas con esos nombres en esta carpeta. Todas se han conservado. Elige otra carpeta o cambia sin mover las partidas.
 Search items…	Buscar objetos…
 Search this section...	Buscar en esta sección...
@@ -1117,6 +1128,7 @@ en	es
 entries	entradas
 entry	entrada
 expected +, -, *, /, min or max	Se esperaba +, -, *, /, min o max.
+fallback	alternativo
 invalid multiplier or divisor (0..10; divisor cannot be zero)	Factor de 0 a 10. El divisor no puede ser cero.
 invalid number (-10000 to 10000)	Escribe un número entre -10000 y 10000.
 percentage must be between -99 and 1000	El porcentaje debe estar entre -99 y 1000.
