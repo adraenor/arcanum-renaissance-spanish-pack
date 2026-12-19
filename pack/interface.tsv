@@ -455,6 +455,7 @@ After:	Después
 All	Todo
 Allows use of the picklocks skill.	Permite usar Forzar cerraduras.
 Allows you to teleport to known locations.	Permite teletransportarse a lugares conocidos.
+Ally AI	IA de los aliados
 Already used	Ya en uso
 Alt bar	Barra Alt
 Apply	Aplicar
@@ -499,6 +500,7 @@ Choose a category such as Weapons. All shows every category again.	Elige una cat
 Choose an image in the open dialog.	Elige una imagen en la ventana abierta.
 Choose directory…	Elegir carpeta…
 Choose image…	Elegir imagen…
+Classic	Clásica
 Click here to stop automatic travel.	Haz clic aquí para detener el viaje automático.
 Click the map to choose a destination. You can add several waypoints to the route. Then click here to start automatic travel.	Haz clic en el mapa para elegir un destino. Puedes añadir varias paradas. Después, haz clic aquí para iniciar el viaje automático.
 Click the map to place your note.	Haz clic en el mapa para colocar tu nota.
@@ -520,6 +522,7 @@ Combat log	Registro de combate
 Companion	Compañero
 Companion turn	Turno del compañero
 Companions	Compañeros
+Companions can switch weapons and use consumables, including rare ones. Recognized quest items are protected. You can take manual control at any time.	Tus compañeros pueden cambiar de arma y usar consumibles, incluso los más raros. Los objetos que el juego reconoce como objetos de misión quedan protegidos. Puedes retomar el control en cualquier momento.
 Companions collect items from the ground. Yes is the original game’s default.	Los compañeros recogen objetos del suelo. Sí es el valor original.
 Companions: change after the current action	El control cambiará tras la acción actual
 Compare equipment	Comparar equipo
@@ -584,8 +587,11 @@ Each campaign keeps its saves in a separate subdirectory. You can choose to move
 Effects	Efectos
 Electrical resistance	Resistencia eléctrica
 Enable Compare equipment, then hover over the sword given by the guard.	Activa Comparar equipo y pasa el puntero sobre la espada que te dio el guardia.
+Enable Expert	Activar IA experta
 Enabled	Activado
 End turn	Fin del turno
+Enemies and automatic allies consider light, obstacles and hazards. They plan their turn or reassess the situation between actions in real time.	Los enemigos y los aliados que controla la IA tienen en cuenta la luz, los obstáculos y los peligros. En combate por turnos planifican sus acciones. En tiempo real, evalúan la situación tras cada acción.
+Enemy AI	IA de los enemigos
 Enemy turn	Turno enemigo
 Enter: new line	Intro para saltar de línea
 Equip or remove a weapon or armour. You can then restore your preferred equipment.	Equipa o quítate un arma o una armadura. Después puedes volver a tu equipo favorito.
@@ -594,6 +600,7 @@ Escape cancels. Backspace clears the binding.	Esc cancela. Retroceso borra la as
 Example: reaction -20, alignment max -200	Ejemplo de uso de reaction -20, alignment max -200
 Exclusive fullscreen	Pantalla completa exclusiva
 Experience gain	Ganancia de experiencia
+Expert	Experta
 Explodes for 10-100 acid damage to items [Crafting]	Explota e inflige 10-100 de daño ácido a objetos [Fabricación]
 Face the guard and interact [A]. Choose a reply with the directional pad and confirm [A] to invite him along.	Ponte frente al guardia y habla con él [A]. Elige una respuesta con la cruceta y confirma [A] para que se una a ti.
 Fatigue	Fatiga
@@ -606,6 +613,7 @@ Follow the plotted route	Seguir la ruta trazada
 Follows you and sheds light around itself.	Te sigue e ilumina su entorno.
 Found on the crashsite on the name Preston Radiffe.	Encontrado en el lugar del accidente a nombre de Preston Radiffe.
 Free	Libre
+Game difficulty stays the same. You can adjust enemy and ally AI separately in %s, under %s.	La dificultad del juego no cambia. Puedes ajustar por separado la IA de los enemigos y la de los aliados en %s, en la pestaña %s.
 Game folder	Carpeta del juego
 Game rules	Reglas del juego
 Gamepad	Mando
@@ -662,6 +670,7 @@ It's Mithril, what did you expect?	Es mithril, ¿qué esperabas?
 Items	Objetos
 Its magnetic inversion bubble protects for @i51@:20 TC:50	Su burbuja de inversión magnética protege durante @i51@:20 CT:50
 Keep	Conservar
+Keep Classic	Mantener IA clásica
 Keep these display settings? Reverting in %d s.	¿Conservar los ajustes? Se restaurarán en %d s.
 Key bindings	Controles
 Keyboard / mouse	Teclado / ratón
@@ -713,6 +722,7 @@ Movement	Movimiento
 Movement / navigation	Movimiento / navegación
 Moves randomly and draws enemy attention [Crafting]	Se mueve al azar y distrae a los enemigos [Fabricación]
 Negative reactions	Reacciones negativas
+New combat AI	Nueva IA de combate
 New location	Nueva ubicación
 Next	Siguiente
 Next >	Siguiente >
