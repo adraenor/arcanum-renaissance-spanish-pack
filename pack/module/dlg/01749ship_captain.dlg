@@ -1,48 +1,48 @@
 {1}{G:}{G:}{}{}{}{}
 {2}{Hola, deseo reservar un pasaje a bordo de vuestro barco.}{}{5}{lf6 0, lf15 0}{27}{}
-{3}{Necesito un pasaje a la Isla de la Desesperación.}{}{5}{lf8 0, ss 5, ss -6}{542}{gv 1036 7}
-{4}{¿Podéis darme un pasaje a la Isla de la Desesperación?}{}{5}{lf8 1, ss 5, ss -6}{654}{gv 1036 7}
-{5}{Me gustaría un pasaje a Thanatos.}{}{5}{lf3 0, ss 17, ss -17, gf2037 1}{527}{}
-{6}{¿Puedo reservar un pasaje a Thanatos?}{}{5}{lf3 1, ss 17, ss -17, gf2037 1}{538}{}
+{3}{Necesito un pasaje a la Isla de la DesesperaciÃ³n.}{}{5}{lf8 0, ss 5, ss -6}{542}{gv 1036 7}
+{4}{Â¿PodÃ©is darme un pasaje a la Isla de la DesesperaciÃ³n?}{}{5}{lf8 1, ss 5, ss -6}{654}{gv 1036 7}
+{5}{Me gustarÃ­a un pasaje a Thanatos.}{}{5}{lf3 0, ss 17, ss -17, gf2037 1}{527}{}
+{6}{Â¿Puedo reservar un pasaje a Thanatos?}{}{5}{lf3 1, ss 17, ss -17, gf2037 1}{538}{}
 {7}{Necesito a alguien que me lleve a Caladon.}{}{5}{lf4 0, ss 12, ss -12}{44}{gv 1036 4, ss13}
 {8}{Necesito a alguien que me lleve a Caladon.}{}{5}{lf4 0, ss 13}{44}{gv 1036 4}
-{9}{¡Tarant es realmente una ciudad asombrosa!}{}{5}{lf21 1}{559}{}
-{10}{¿Qué me podéis decir de Ashbury?}{}{5}{lf8 1}{578}{}
-{11}{Los astilleros de Raíz Negra son bastante imponentes.}{}{5}{lf3 1}{588}{}
-{12}{¿Cuáles son los sitios de interés, aquí en Caladon?}{}{5}{lf4 1}{595}{}
+{9}{Â¡Tarant es realmente una ciudad asombrosa!}{}{5}{lf21 1}{559}{}
+{10}{Â¿QuÃ© me podÃ©is decir de Ashbury?}{}{5}{lf8 1}{578}{}
+{11}{Los astilleros de RaÃ­z Negra son bastante imponentes.}{}{5}{lf3 1}{588}{}
+{12}{Â¿CuÃ¡les son los sitios de interÃ©s, aquÃ­ en Caladon?}{}{5}{lf4 1}{595}{}
 {13}{Busco un pasaje para la Isla de los Medio-Ogros.}{}{5}{lf 6 0, qa1143 2}{44}{gv 1036 6}
-{14}{Me gustaría volver a Caladon, por favor.}{}{5}{lf6 1}{705}{}
-{15}{Me gustaría volver a Ashbury, por favor.}{}{5}{lf15 1}{705}{}
-{16}{¡Oh!  ¡Tarant divertido!}{}{-4}{lf21 1}{559}{}
-{17}{¿Qué contar tú de Ashburri?}{}{-4}{lf8 1}{578}{}
-{18}{Raíz Negra tener sitio bueno de hacer barcos.}{}{-4}{lf3 1}{588}{}
-{19}{¿Qué ver bueno en Caladon?}{}{-4}{lf4 1}{595}{}
+{14}{Me gustarÃ­a volver a Caladon, por favor.}{}{5}{lf6 1}{705}{}
+{15}{Me gustarÃ­a volver a Ashbury, por favor.}{}{5}{lf15 1}{705}{}
+{16}{Â¡Oh!  Â¡Tarant divertido!}{}{-4}{lf21 1}{559}{}
+{17}{Â¿QuÃ© contar tÃº de Ashburri?}{}{-4}{lf8 1}{578}{}
+{18}{RaÃ­z Negra tener sitio bueno de hacer barcos.}{}{-4}{lf3 1}{588}{}
+{19}{Â¿QuÃ© ver bueno en Caladon?}{}{-4}{lf4 1}{595}{}
 {20}{Yo querer ir a Thangatos.}{}{-4}{lf3 0, ss 17, ss -17, gf2037 1}{527}{}
 {21}{Yo querer ir a Thangatos.}{}{-4}{lf3 1, ss 17, ss -17, gf2037 1}{538}{}
-{22}{¿Yo ir con tú en barco?}{}{-4}{lf6 0, lf15 0}{608}{}
-{23}{¿Yo volver ahora a Calenton?}{}{-4}{lf6 1}{705}{}
-{24}{¿Yo volver ahora a Ashburri?}{}{-4}{lf15 1}{705}{}
-{25}{¿Yo volver ahora a Tartant?}{}{-4}{lf21 0, lf4 1}{711}{}
+{22}{Â¿Yo ir con tÃº en barco?}{}{-4}{lf6 0, lf15 0}{608}{}
+{23}{Â¿Yo volver ahora a Calenton?}{}{-4}{lf6 1}{705}{}
+{24}{Â¿Yo volver ahora a Ashburri?}{}{-4}{lf15 1}{705}{}
+{25}{Â¿Yo volver ahora a Tartant?}{}{-4}{lf21 0, lf4 1}{711}{}
 {26}{E:}{}{1}{}{0}{}
-{27}{¿Adónde queríais ir?}{¿Adónde queríais ir?}{}{}{}{}
-{28}{¿No lo sé? ¿Adónde debería ir?}{}{5}{ss -1}{0}{fl 516}
-{29}{Me gustaría ir a Tarant.}{}{5}{lf21 0, ss 2}{44}{gv 1036 1}
-{30}{Ashbury sería un buen destino.}{}{5}{lf8 0, lf21 0,ss 5}{44}{gv 1036 2}
-{31}{Me gustaría ir a Ashbury.}{}{5}{lf21 1,ss 5}{520}{gv 1036 2}
-{32}{¿Qué tal Raíz Negra?}{}{5}{lf8 0, lf3 0, lf21 0, ss 3}{44}{gv 1036 3}
-{33}{Raíz Negra, por favor.}{}{5}{lf21 1, ss 3}{517}{gv 1036 3}
+{27}{Â¿AdÃ³nde querÃ­ais ir?}{Â¿AdÃ³nde querÃ­ais ir?}{}{}{}{}
+{28}{Â¿No lo sÃ©? Â¿AdÃ³nde deberÃ­a ir?}{}{5}{ss -1}{0}{fl 516}
+{29}{Me gustarÃ­a ir a Tarant.}{}{5}{lf21 0, ss 2}{44}{gv 1036 1}
+{30}{Ashbury serÃ­a un buen destino.}{}{5}{lf8 0, lf21 0,ss 5}{44}{gv 1036 2}
+{31}{Me gustarÃ­a ir a Ashbury.}{}{5}{lf21 1,ss 5}{520}{gv 1036 2}
+{32}{Â¿QuÃ© tal RaÃ­z Negra?}{}{5}{lf8 0, lf3 0, lf21 0, ss 3}{44}{gv 1036 3}
+{33}{RaÃ­z Negra, por favor.}{}{5}{lf21 1, ss 3}{517}{gv 1036 3}
 {34}{Quiero ir a Caladon.}{}{5}{lf4 0, ss 12, ss -12}{44}{gv 1036 4, ss13}
 {35}{Quiero ir a Caladon.}{}{5}{lf4 0,  ss13}{44}{gv 1036 4}
-{36}{¿Puedo ir a Thanatos?}{}{5}{lf3 0, ss 17, ss -17, gf2037 1}{527}{gv 1036 6}
-{37}{Me gustaría ir a Thanatos.}{}{5}{lf3 1, ss 17, ss -17, gf2037 1}{538}{gv 1036 6}
+{36}{Â¿Puedo ir a Thanatos?}{}{5}{lf3 0, ss 17, ss -17, gf2037 1}{527}{gv 1036 6}
+{37}{Me gustarÃ­a ir a Thanatos.}{}{5}{lf3 1, ss 17, ss -17, gf2037 1}{538}{gv 1036 6}
 {38}{Yo querer ir a Thangatos.}{}{-4}{lf3 0, ss 17, ss -17, gf2037 1}{527}{gv 1036 6}
 {39}{Yo querer ir a Thangatos.}{}{-4}{lf3 1, ss 17, ss -17, gf2037 1}{538}{gv 1036 6}
-{40}{A la Isla de la Desesperación, por favor.}{}{5}{lf15 0, lf8 0, ss 5, ss -6}{542}{gv 1036 7}
-{41}{Me gustaría ir a la Isla de la Desesperación.}{}{5}{lf15 0, lf8 1, ss 5, ss -6}{654}{gv 1036 7}
-{42}{Me gustaría ir a la Isla de los Medio-Ogros.}{}{5}{lf 6 0, qa1143 2}{44}{gv 1036 6}
+{40}{A la Isla de la DesesperaciÃ³n, por favor.}{}{5}{lf15 0, lf8 0, ss 5, ss -6}{542}{gv 1036 7}
+{41}{Me gustarÃ­a ir a la Isla de la DesesperaciÃ³n.}{}{5}{lf15 0, lf8 1, ss 5, ss -6}{654}{gv 1036 7}
+{42}{Me gustarÃ­a ir a la Isla de los Medio-Ogros.}{}{5}{lf 6 0, qa1143 2}{44}{gv 1036 6}
 {43}{E:}{}{1}{}{0}{}
-{44}{El pasaje os costará 100 monedas por cabeza.}{El pasaje os costará 100 monedas por cabeza.}{}{}{}{}
-{45}{Pasaje sólo para uno.}{}{1}{gv 1035 1}{81}{}
+{44}{El pasaje os costarÃ¡ 100 monedas por cabeza.}{El pasaje os costarÃ¡ 100 monedas por cabeza.}{}{}{}{}
+{45}{Pasaje sÃ³lo para uno.}{}{1}{gv 1035 1}{81}{}
 {46}{Pasaje para dos.}{}{1}{gv 1035 2}{119}{}
 {47}{Pasaje para tres.}{}{1}{gv 1035 3}{157}{}
 {48}{Pasaje para cuatro.}{}{1}{gv 1035 4}{195}{}
@@ -54,660 +54,660 @@
 {54}{Pasaje para diez.}{}{1}{gv 1035 10}{404}{}
 {55}{Pasaje para once.}{}{1}{gv 1035 11}{423}{}
 {56}{Pasaje para doce.}{}{1}{gv 1035 12}{442}{}
-{57}{Pasaje para trece o más.}{}{1}{gv 1035 13}{461}{}
-{58}{¡Esa tarifa es muy cara! ¿No hay una tarifa mejor disponible?}{}{5}{ha 12}{485}{}
-{59}{¡Esa tarifa es muy cara! ¿No hay una tarifa mejor disponible?}{}{5}{ha -11}{480}{}
-{60}{Me gustaría ir a otro sitio.}{}{5}{}{27}{}
-{61}{Uh...  Yo no querer ir allí.  Ir a otro sitio difidente.}{}{-4}{}{27}{}
-{62}{Si sabéis hacer cuentas, entonces ya sabréis que son 50 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 50 monedas.}{}{}{}{}
+{57}{Pasaje para trece o mÃ¡s.}{}{1}{gv 1035 13}{461}{}
+{58}{Â¡Esa tarifa es muy cara! Â¿No hay una tarifa mejor disponible?}{}{5}{ha 12}{485}{}
+{59}{Â¡Esa tarifa es muy cara! Â¿No hay una tarifa mejor disponible?}{}{5}{ha -11}{480}{}
+{60}{Me gustarÃ­a ir a otro sitio.}{}{5}{}{27}{}
+{61}{Uh...  Yo no querer ir allÃ­.  Ir a otro sitio difidente.}{}{-4}{}{27}{}
+{62}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 50 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 50 monedas.}{}{}{}{}
 {63}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 50}{-20}{$$ -50}
 {64}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 50}{-22}{$$ -50}
-{65}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 50}{-24}{$$ -50}
+{65}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 50}{-24}{$$ -50}
 {66}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 50}{-26}{$$ -50}
 {67}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 50}{-30}{$$ -50}
-{68}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 50}{-32}{$$ -50}
+{68}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 50}{-32}{$$ -50}
 {69}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -49}{514}{}
 {70}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -49}{644}{}
-{71}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{71}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {72}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 50}{-20}{$$ -50}
 {73}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 50}{-22}{$$ -50}
 {74}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 50}{-24}{$$ -50}
 {75}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 50}{-26}{$$ -50}
 {76}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 50}{-30}{$$ -50}
-{77}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 50}{-32}{$$ -50}
+{77}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 50}{-32}{$$ -50}
 {78}{Yo a punto marchar.}{}{-4}{$$ -49}{514}{}
 {79}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -49}{644}{}
-{80}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{81}{Si sabéis hacer cuentas, entonces ya sabréis que son 100 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 100 monedas.}{}{}{}{}
+{80}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{81}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 100 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 100 monedas.}{}{}{}{}
 {82}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 100}{-20}{$$ -100}
 {83}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 100}{-22}{$$ -100}
-{84}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 100}{-24}{$$ -100}
+{84}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 100}{-24}{$$ -100}
 {85}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 100}{-26}{$$ -100}
 {86}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 100}{-30}{$$ -100}
-{87}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 100}{-32}{$$ -100}
+{87}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 100}{-32}{$$ -100}
 {88}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -99}{514}{}
 {89}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -99}{644}{}
-{90}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{90}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {91}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 100}{-20}{$$ -100}
 {92}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 100}{-22}{$$ -100}
 {93}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 100}{-24}{$$ -100}
 {94}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 100}{-26}{$$ -100}
 {95}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 100}{-30}{$$ -100}
-{96}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 100}{-32}{$$ -100}
+{96}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 100}{-32}{$$ -100}
 {97}{Yo a punto marchar.}{}{-4}{$$ -99}{514}{}
 {98}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -99}{644}{}
-{99}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{100}{Si sabéis hacer cuentas, entonces ya sabréis que son 150 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 150 monedas.}{}{}{}{}
+{99}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{100}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 150 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 150 monedas.}{}{}{}{}
 {101}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 150}{-20}{$$ -150}
 {102}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 150}{-22}{$$ -150}
-{103}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 150}{-24}{$$ -150}
+{103}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 150}{-24}{$$ -150}
 {104}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 150}{-26}{$$ -150}
 {105}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 150}{-30}{$$ -150}
-{106}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 150}{-32}{$$ -150}
+{106}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 150}{-32}{$$ -150}
 {107}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -149}{514}{}
 {108}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -149}{644}{}
-{109}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{109}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {110}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 150}{-20}{$$ -150}
 {111}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 150}{-22}{$$ -150}
 {112}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 150}{-24}{$$ -150}
 {113}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 150}{-26}{$$ -150}
 {114}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 150}{-30}{$$ -150}
-{115}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 150}{-32}{$$ -150}
+{115}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 150}{-32}{$$ -150}
 {116}{Yo a punto marchar.}{}{-4}{$$ -149}{514}{}
 {117}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -149}{644}{}
-{118}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{119}{Si sabéis hacer cuentas, entonces ya sabréis que son 200 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 200 monedas.}{}{}{}{}
+{118}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{119}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 200 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 200 monedas.}{}{}{}{}
 {120}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 200}{-20}{$$ -200}
 {121}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 200}{-22}{$$ -200}
-{122}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 200}{-24}{$$ -200}
+{122}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 200}{-24}{$$ -200}
 {123}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 200}{-26}{$$ -200}
 {124}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 200}{-30}{$$ -200}
-{125}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 200}{-32}{$$ -200}
+{125}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 200}{-32}{$$ -200}
 {126}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -199}{514}{}
 {127}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -199}{644}{}
-{128}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{128}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {129}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 200}{-20}{$$ -200}
 {130}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 200}{-22}{$$ -200}
 {131}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 200}{-24}{$$ -200}
 {132}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 200}{-26}{$$ -200}
 {133}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 200}{-30}{$$ -200}
-{134}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 200}{-32}{$$ -200}
+{134}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 200}{-32}{$$ -200}
 {135}{Yo a punto marchar.}{}{-4}{$$ -199}{514}{}
 {136}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -199}{644}{}
-{137}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{138}{Si sabéis hacer cuentas, entonces ya sabréis que son 250 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 250 monedas.}{}{}{}{}
+{137}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{138}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 250 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 250 monedas.}{}{}{}{}
 {139}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 250}{-20}{$$ -250}
 {140}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 250}{-22}{$$ -250}
-{141}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 250}{-24}{$$ -250}
+{141}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 250}{-24}{$$ -250}
 {142}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 250}{-26}{$$ -250}
 {143}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 250}{-30}{$$ -250}
-{144}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 250}{-32}{$$ -250}
+{144}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 250}{-32}{$$ -250}
 {145}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -249}{514}{}
 {146}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -249}{644}{}
-{147}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{147}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {148}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 250}{-20}{$$ -250}
 {149}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 250}{-22}{$$ -250}
 {150}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 250}{-24}{$$ -250}
 {151}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 250}{-26}{$$ -250}
 {152}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 250}{-30}{$$ -250}
-{153}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 250}{-32}{$$ -250}
+{153}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 250}{-32}{$$ -250}
 {154}{Yo a punto marchar.}{}{-4}{$$ -249}{514}{}
 {155}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -249}{644}{}
-{156}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{157}{Si sabéis hacer cuentas, entonces ya sabréis que son 300 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 300 monedas.}{}{}{}{}
+{156}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{157}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 300 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 300 monedas.}{}{}{}{}
 {158}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 300}{-20}{$$ -300}
 {159}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 300}{-22}{$$ -300}
-{160}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 300}{-24}{$$ -300}
+{160}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 300}{-24}{$$ -300}
 {161}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 300}{-26}{$$ -300}
 {162}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 300}{-30}{$$ -300}
-{163}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 300}{-32}{$$ -300}
+{163}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 300}{-32}{$$ -300}
 {164}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -299}{514}{}
 {165}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -299}{644}{}
-{166}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{166}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {167}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 300}{-20}{$$ -300}
 {168}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 300}{-22}{$$ -300}
 {169}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 300}{-24}{$$ -300}
 {170}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 300}{-26}{$$ -300}
 {171}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 300}{-30}{$$ -300}
-{172}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 300}{-32}{$$ -300}
+{172}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 300}{-32}{$$ -300}
 {173}{Yo a punto marchar.}{}{-4}{$$ -299}{514}{}
 {174}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -299}{644}{}
-{175}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{176}{Si sabéis hacer cuentas, entonces ya sabréis que son 350 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 350 monedas.}{}{}{}{}
+{175}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{176}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 350 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 350 monedas.}{}{}{}{}
 {177}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 350}{-20}{$$ -350}
 {178}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 350}{-22}{$$ -350}
-{179}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 350}{-24}{$$ -350}
+{179}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 350}{-24}{$$ -350}
 {180}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 350}{-26}{$$ -350}
 {181}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 350}{-30}{$$ -350}
-{182}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 350}{-32}{$$ -350}
+{182}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 350}{-32}{$$ -350}
 {183}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -349}{514}{}
 {184}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -349}{644}{}
-{185}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{185}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {186}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 350}{-20}{$$ -350}
 {187}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 350}{-22}{$$ -350}
 {188}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 350}{-24}{$$ -350}
 {189}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 350}{-26}{$$ -350}
 {190}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 350}{-30}{$$ -350}
-{191}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 350}{-32}{$$ -350}
+{191}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 350}{-32}{$$ -350}
 {192}{Yo a punto marchar.}{}{-4}{$$ -349}{514}{}
 {193}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -349}{644}{}
-{194}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{195}{Si sabéis hacer cuentas, entonces ya sabréis que son 400 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 400 monedas.}{}{}{}{}
+{194}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{195}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 400 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 400 monedas.}{}{}{}{}
 {196}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 400}{-20}{$$ -400}
 {197}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 400}{-22}{$$ -400}
-{198}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 400}{-24}{$$ -400}
+{198}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 400}{-24}{$$ -400}
 {199}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 400}{-26}{$$ -400}
 {200}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 400}{-30}{$$ -400}
-{201}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 400}{-32}{$$ -400}
+{201}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 400}{-32}{$$ -400}
 {202}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -399}{514}{}
 {203}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -399}{644}{}
-{204}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{204}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {205}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 400}{-20}{$$ -400}
 {206}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 400}{-22}{$$ -400}
 {207}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 400}{-24}{$$ -400}
 {208}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 400}{-26}{$$ -400}
 {209}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 400}{-30}{$$ -400}
-{210}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 400}{-32}{$$ -400}
+{210}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 400}{-32}{$$ -400}
 {211}{Yo a punto marchar.}{}{-4}{$$ -399}{514}{}
 {212}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -399}{644}{}
-{213}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{214}{Si sabéis hacer cuentas, entonces ya sabréis que son 450 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 450 monedas.}{}{}{}{}
+{213}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{214}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 450 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 450 monedas.}{}{}{}{}
 {215}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 450}{-20}{$$ -450}
 {216}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 450}{-22}{$$ -450}
-{217}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 450}{-24}{$$ -450}
+{217}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 450}{-24}{$$ -450}
 {218}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 450}{-26}{$$ -450}
 {219}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 450}{-30}{$$ -450}
-{220}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 450}{-32}{$$ -450}
+{220}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 450}{-32}{$$ -450}
 {221}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -449}{514}{}
 {222}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -449}{644}{}
-{223}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{223}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {224}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 450}{-20}{$$ -450}
 {225}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 450}{-22}{$$ -450}
 {226}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 450}{-24}{$$ -450}
 {227}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 450}{-26}{$$ -450}
 {228}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 450}{-30}{$$ -450}
-{229}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 450}{-32}{$$ -450}
+{229}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 450}{-32}{$$ -450}
 {230}{Yo a punto marchar.}{}{-4}{$$ -449}{514}{}
 {231}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -449}{644}{}
-{232}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{233}{Si sabéis hacer cuentas, entonces ya sabréis que son 500 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 500 monedas.}{}{}{}{}
+{232}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{233}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 500 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 500 monedas.}{}{}{}{}
 {234}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 500}{-20}{$$ -500}
 {235}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 500}{-22}{$$ -500}
-{236}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 500}{-24}{$$ -500}
+{236}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 500}{-24}{$$ -500}
 {237}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 500}{-26}{$$ -500}
 {238}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 500}{-30}{$$ -500}
-{239}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 500}{-32}{$$ -500}
+{239}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 500}{-32}{$$ -500}
 {240}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -499}{514}{}
 {241}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -499}{644}{}
-{242}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{242}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {243}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 500}{-20}{$$ -500}
 {244}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 500}{-22}{$$ -500}
 {245}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 500}{-24}{$$ -500}
 {246}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 500}{-26}{$$ -500}
 {247}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 500}{-30}{$$ -500}
-{248}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 500}{-32}{$$ -500}
+{248}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 500}{-32}{$$ -500}
 {249}{Yo a punto marchar.}{}{-4}{$$ -499}{514}{}
 {250}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -499}{644}{}
-{251}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{252}{Si sabéis hacer cuentas, entonces ya sabréis que son 550 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 550 monedas.}{}{}{}{}
+{251}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{252}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 550 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 550 monedas.}{}{}{}{}
 {253}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 550}{-20}{$$ -550}
 {254}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 550}{-22}{$$ -550}
-{255}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 550}{-24}{$$ -550}
+{255}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 550}{-24}{$$ -550}
 {256}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 550}{-26}{$$ -550}
 {257}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 550}{-30}{$$ -550}
-{258}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 550}{-32}{$$ -550}
+{258}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 550}{-32}{$$ -550}
 {259}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -549}{514}{}
 {260}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -549}{644}{}
-{261}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{261}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {262}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 550}{-20}{$$ -550}
 {263}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 550}{-22}{$$ -550}
 {264}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 550}{-24}{$$ -550}
 {265}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 550}{-26}{$$ -550}
 {266}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 550}{-30}{$$ -550}
-{267}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 550}{-32}{$$ -550}
+{267}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 550}{-32}{$$ -550}
 {268}{Yo a punto marchar.}{}{-4}{$$ -549}{514}{}
 {269}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -549}{644}{}
-{270}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{271}{Si sabéis hacer cuentas, entonces ya sabréis que son 600 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 600 monedas.}{}{}{}{}
+{270}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{271}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 600 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 600 monedas.}{}{}{}{}
 {272}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 600}{-20}{$$ -600}
 {273}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 600}{-22}{$$ -600}
-{274}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 600}{-24}{$$ -600}
+{274}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 600}{-24}{$$ -600}
 {275}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 600}{-26}{$$ -600}
 {276}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 600}{-30}{$$ -600}
-{277}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 600}{-32}{$$ -600}
+{277}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 600}{-32}{$$ -600}
 {278}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -599}{514}{}
 {279}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -599}{644}{}
-{280}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{280}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {281}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 600}{-20}{$$ -600}
 {282}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 600}{-22}{$$ -600}
 {283}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 600}{-24}{$$ -600}
 {284}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 600}{-26}{$$ -600}
 {285}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 600}{-30}{$$ -600}
-{286}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 600}{-32}{$$ -600}
+{286}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 600}{-32}{$$ -600}
 {287}{Yo a punto marchar.}{}{-4}{$$ -599}{514}{}
 {288}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -599}{644}{}
-{289}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{290}{Si sabéis hacer cuentas, entonces ya sabréis que son 650 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 650 monedas.}{}{}{}{}
+{289}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{290}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 650 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 650 monedas.}{}{}{}{}
 {291}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 650}{-20}{$$ -650}
 {292}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 650}{-22}{$$ -650}
-{293}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 650}{-24}{$$ -650}
+{293}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 650}{-24}{$$ -650}
 {294}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 650}{-26}{$$ -650}
 {295}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 650}{-30}{$$ -650}
-{296}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 650}{-32}{$$ -650}
+{296}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 650}{-32}{$$ -650}
 {297}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -649}{514}{}
 {298}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -649}{644}{}
-{299}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{299}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {300}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 650}{-20}{$$ -650}
 {301}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 650}{-22}{$$ -650}
 {302}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 650}{-24}{$$ -650}
 {303}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 650}{-26}{$$ -650}
 {304}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 650}{-30}{$$ -650}
-{305}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 650}{-32}{$$ -650}
+{305}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 650}{-32}{$$ -650}
 {306}{Yo a punto marchar.}{}{-4}{$$ -649}{514}{}
 {307}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -649}{644}{}
-{308}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{309}{Si sabéis hacer cuentas, entonces ya sabréis que son 700 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 700 monedas.}{}{}{}{}
+{308}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{309}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 700 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 700 monedas.}{}{}{}{}
 {310}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 700}{-20}{$$ -700}
 {311}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 700}{-22}{$$ -700}
-{312}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 700}{-24}{$$ -700}
+{312}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 700}{-24}{$$ -700}
 {313}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 700}{-26}{$$ -700}
 {314}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 700}{-30}{$$ -700}
-{315}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 700}{-32}{$$ -700}
+{315}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 700}{-32}{$$ -700}
 {316}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -699}{514}{}
 {317}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -699}{644}{}
-{318}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{318}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {319}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 700}{-20}{$$ -700}
 {320}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 700}{-22}{$$ -700}
 {321}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 700}{-24}{$$ -700}
 {322}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 700}{-26}{$$ -700}
 {323}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 700}{-30}{$$ -700}
-{324}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 700}{-32}{$$ -700}
+{324}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 700}{-32}{$$ -700}
 {325}{Yo a punto marchar.}{}{-4}{$$ -699}{514}{}
 {326}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -699}{644}{}
-{327}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{328}{Si sabéis hacer cuentas, entonces ya sabréis que son 750 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 750 monedas.}{}{}{}{}
+{327}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{328}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 750 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 750 monedas.}{}{}{}{}
 {329}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 750}{-20}{$$ -750}
 {330}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 750}{-22}{$$ -750}
-{331}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 750}{-24}{$$ -750}
+{331}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 750}{-24}{$$ -750}
 {332}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 750}{-26}{$$ -750}
 {333}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 750}{-30}{$$ -750}
-{334}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 750}{-32}{$$ -750}
+{334}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 750}{-32}{$$ -750}
 {335}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -749}{514}{}
 {336}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -749}{644}{}
-{337}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{337}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {338}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 750}{-20}{$$ -750}
 {339}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 750}{-22}{$$ -750}
 {340}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 750}{-24}{$$ -750}
 {341}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 750}{-26}{$$ -750}
 {342}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 750}{-30}{$$ -750}
-{343}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 750}{-32}{$$ -750}
+{343}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 750}{-32}{$$ -750}
 {344}{Yo a punto marchar.}{}{-4}{$$ -749}{514}{}
 {345}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -749}{644}{}
-{346}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{347}{Si sabéis hacer cuentas, entonces ya sabréis que son 800 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 800 monedas.}{}{}{}{}
+{346}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{347}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 800 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 800 monedas.}{}{}{}{}
 {348}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 800}{-20}{$$ -800}
 {349}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 800}{-22}{$$ -800}
-{350}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 800}{-24}{$$ -800}
+{350}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 800}{-24}{$$ -800}
 {351}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 800}{-26}{$$ -800}
 {352}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 800}{-30}{$$ -800}
-{353}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 800}{-32}{$$ -800}
+{353}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 800}{-32}{$$ -800}
 {354}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -799}{514}{}
 {355}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -799}{644}{}
-{356}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{356}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {357}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 800}{-20}{$$ -800}
 {358}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 800}{-22}{$$ -800}
 {359}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 800}{-24}{$$ -800}
 {360}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 800}{-26}{$$ -800}
 {361}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 800}{-30}{$$ -800}
-{362}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 800}{-32}{$$ -800}
+{362}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 800}{-32}{$$ -800}
 {363}{Yo a punto marchar.}{}{-4}{$$ -799}{514}{}
 {364}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -799}{644}{}
-{365}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{366}{Si sabéis hacer cuentas, entonces ya sabréis que son 850 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 850 monedas.}{}{}{}{}
+{365}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{366}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 850 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 850 monedas.}{}{}{}{}
 {367}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 850}{-20}{$$ -850}
 {368}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 850}{-22}{$$ -850}
-{369}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 850}{-24}{$$ -850}
+{369}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 850}{-24}{$$ -850}
 {370}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 850}{-26}{$$ -850}
 {371}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 850}{-30}{$$ -850}
-{372}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 850}{-32}{$$ -850}
+{372}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 850}{-32}{$$ -850}
 {373}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -849}{514}{}
 {374}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -849}{644}{}
-{375}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{375}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {376}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 850}{-20}{$$ -850}
 {377}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 850}{-22}{$$ -850}
 {378}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 850}{-24}{$$ -850}
 {379}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 850}{-26}{$$ -850}
 {380}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 850}{-30}{$$ -850}
-{381}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 850}{-32}{$$ -850}
+{381}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 850}{-32}{$$ -850}
 {382}{Yo a punto marchar.}{}{-4}{$$ -849}{514}{}
 {383}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -849}{644}{}
-{384}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{385}{Si sabéis hacer cuentas, entonces ya sabréis que son 900 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 900 monedas.}{}{}{}{}
+{384}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{385}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 900 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 900 monedas.}{}{}{}{}
 {386}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 900}{-20}{$$ -900}
 {387}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 900}{-22}{$$ -900}
-{388}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 900}{-24}{$$ -900}
+{388}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 900}{-24}{$$ -900}
 {389}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 900}{-26}{$$ -900}
 {390}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 900}{-30}{$$ -900}
-{391}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 900}{-32}{$$ -900}
+{391}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 900}{-32}{$$ -900}
 {392}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -899}{514}{}
 {393}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -899}{644}{}
-{394}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{394}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {395}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 900}{-20}{$$ -900}
 {396}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 900}{-22}{$$ -900}
 {397}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 900}{-24}{$$ -900}
 {398}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 900}{-26}{$$ -900}
 {399}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 900}{-30}{$$ -900}
-{400}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 900}{-32}{$$ -900}
+{400}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 900}{-32}{$$ -900}
 {401}{Yo a punto marchar.}{}{-4}{$$ -899}{514}{}
 {402}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -899}{644}{}
-{403}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{404}{Si sabéis hacer cuentas, entonces ya sabréis que son 1.000 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 1.000 monedas.}{}{}{}{}
+{403}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{404}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 1.000 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 1.000 monedas.}{}{}{}{}
 {405}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 1000}{-20}{$$ -1000}
 {406}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 1000}{-22}{$$ -1000}
-{407}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 1000}{-24}{$$ -1000}
+{407}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 1000}{-24}{$$ -1000}
 {408}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 1000}{-26}{$$ -1000}
 {409}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 1000}{-30}{$$ -1000}
-{410}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 1000}{-32}{$$ -1000}
+{410}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 1000}{-32}{$$ -1000}
 {411}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -999}{514}{}
 {412}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -999}{644}{}
-{413}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{413}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {414}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 1000}{-20}{$$ -1000}
 {415}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 1000}{-22}{$$ -1000}
 {416}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 1000}{-24}{$$ -1000}
 {417}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 1000}{-26}{$$ -1000}
 {418}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 1000}{-30}{$$ -1000}
-{419}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 1000}{-32}{$$ -1000}
+{419}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 1000}{-32}{$$ -1000}
 {420}{Yo a punto marchar.}{}{-4}{$$ -999}{514}{}
 {421}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -999}{644}{}
-{422}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{423}{Si sabéis hacer cuentas, entonces ya sabréis que son 1100 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 1100 monedas.}{}{}{}{}
+{422}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{423}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 1100 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 1100 monedas.}{}{}{}{}
 {424}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 1100}{-20}{$$ -1100}
 {425}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 1100}{-22}{$$ -1100}
-{426}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 1100}{-24}{$$ -1100}
+{426}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 1100}{-24}{$$ -1100}
 {427}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 1100}{-26}{$$ -1100}
 {428}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 1100}{-30}{$$ -1100}
-{429}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 1100}{-32}{$$ -1100}
+{429}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 1100}{-32}{$$ -1100}
 {430}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -1099}{514}{}
 {431}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -1099}{644}{}
-{432}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{432}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {433}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 1100}{-20}{$$ -1100}
 {434}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 1100}{-22}{$$ -1100}
 {435}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 1100}{-24}{$$ -1100}
 {436}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 1100}{-26}{$$ -1100}
 {437}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 1100}{-30}{$$ -1100}
-{438}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 1100}{-32}{$$ -1100}
+{438}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 1100}{-32}{$$ -1100}
 {439}{Yo a punto marchar.}{}{-4}{$$ -1099}{514}{}
 {440}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -1099}{644}{}
-{441}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{442}{Si sabéis hacer cuentas, entonces ya sabréis que son 1200 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 1200 monedas.}{}{}{}{}
+{441}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{442}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 1200 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 1200 monedas.}{}{}{}{}
 {443}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 1200}{-20}{$$ -1200}
 {444}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 1200}{-22}{$$ -1200}
-{445}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 1200}{-24}{$$ -1200}
+{445}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 1200}{-24}{$$ -1200}
 {446}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 1200}{-26}{$$ -1200}
 {447}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 1200}{-30}{$$ -1200}
-{448}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 1200}{-32}{$$ -1200}
+{448}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 1200}{-32}{$$ -1200}
 {449}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -1199}{514}{}
 {450}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -1199}{644}{}
-{451}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{451}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {452}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 1200}{-20}{$$ -1200}
 {453}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 1200}{-22}{$$ -1200}
 {454}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 1200}{-24}{$$ -1200}
 {455}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 1200}{-26}{$$ -1200}
 {456}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 1200}{-30}{$$ -1200}
-{457}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 1200}{-32}{$$ -1200}
+{457}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 1200}{-32}{$$ -1200}
 {458}{Yo a punto marchar.}{}{-4}{$$ -1199}{514}{}
 {459}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -1199}{644}{}
-{460}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{461}{Si sabéis hacer cuentas, entonces ya sabréis que son 1300 monedas.}{Si sabéis hacer cuentas, entonces ya sabréis que son 1300 monedas.}{}{}{}{}
+{460}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{461}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 1300 monedas.}{Si sabÃ©is hacer cuentas, entonces ya sabrÃ©is que son 1300 monedas.}{}{}{}{}
 {462}{Estoy a punto para ir a Tarant.}{}{5}{gv 1036 1,$$ 1300}{-20}{$$ -1300}
 {463}{Estoy a punto para ir a Ashbury.}{}{5}{gv 1036 2,$$ 1300}{-22}{$$ -1300}
-{464}{Estoy a punto para ir a Raíz Negra.}{}{5}{gv 1036 3,$$ 1300}{-24}{$$ -1300}
+{464}{Estoy a punto para ir a RaÃ­z Negra.}{}{5}{gv 1036 3,$$ 1300}{-24}{$$ -1300}
 {465}{Estoy a punto para ir a Caladon.}{}{5}{gv 1036 4,$$ 1300}{-26}{$$ -1300}
 {466}{Estoy a punto para ir a la Isla de los Medio-Ogros.}{}{5}{gv 1036 6,$$ 1300}{-30}{$$-1300}
-{467}{Estoy a punto para ir a la Isla de la Desesperación.}{}{5}{gv 1036 7,$$ 1300}{-32}{$$ -1300}
+{467}{Estoy a punto para ir a la Isla de la DesesperaciÃ³n.}{}{5}{gv 1036 7,$$ 1300}{-32}{$$ -1300}
 {468}{Eso es razonable, partamos de inmediato.}{}{5}{$$ -1299}{514}{}
 {469}{No tengo suficiente dinero para el pasaje.}{}{5}{$$ -1299}{644}{}
-{470}{Volveré cuando esté a punto para el viaje.}{}{5}{}{0}{}
+{470}{VolverÃ© cuando estÃ© a punto para el viaje.}{}{5}{}{0}{}
 {471}{Yo ir a Tartant.}{}{-4}{gv 1036 1,$$ 1300}{-20}{$$ -1300}
 {472}{Yo ir a Asshburri.}{}{-4}{gv 1036 2,$$ 1300}{-22}{$$ -1300}
 {473}{Yo ir a Nariz negra.}{}{-4}{gv 1036 3,$$ 1300}{-24}{$$ -1300}
 {474}{Yo ir a Calenton.}{}{-4}{gv 1036 4,$$ 1300}{-26}{$$ -1300}
 {475}{Yo ir a Isla Medio-Agros.}{}{-4}{gv 1036 6,$$ 1300}{-30}{$$ -1300}
-{476}{Yo ir a Isla de la desasparición.}{}{-4}{gv 1036 7,$$ 1300}{-32}{$$ -1300}
+{476}{Yo ir a Isla de la desaspariciÃ³n.}{}{-4}{gv 1036 7,$$ 1300}{-32}{$$ -1300}
 {477}{Yo a punto marchar.}{}{-4}{$$ -1299}{514}{}
 {478}{Yo no tener dineros, yo querer ir en barcos.}{}{-4}{$$ -1299}{644}{}
-{479}{Yo volver aquí luego.}{}{-4}{}{0}{}
-{480}{Eso es lo que cobro.  Podéis tomarlo o dejarlo... A mí me da igual... ¿Y pues, qué va a ser?}{Eso es lo que cobro, señorita.  Podéis tomarlo o dejarlo... A mí no me importa...}{}{}{}{}
-{481}{Entiendo. ¿Podríais repetirme el precio?}{}{5}{}{44}{}
+{479}{Yo volver aquÃ­ luego.}{}{-4}{}{0}{}
+{480}{Eso es lo que cobro.  PodÃ©is tomarlo o dejarlo... A mÃ­ me da igual... Â¿Y pues, quÃ© va a ser?}{Eso es lo que cobro, seÃ±orita.  PodÃ©is tomarlo o dejarlo... A mÃ­ no me importa...}{}{}{}{}
+{481}{Entiendo. Â¿PodrÃ­ais repetirme el precio?}{}{5}{}{44}{}
 {482}{F:}{}{5}{}{0}{}
-{483}{Uh...  ¿Cuántas monedas?}{}{-4}{}{44}{}
+{483}{Uh...  Â¿CuÃ¡ntas monedas?}{}{-4}{}{44}{}
 {484}{F:}{}{-4}{}{0}{}
-{485}{Vos tenéis algo especial, señor.  Tal vez nos deis suerte en el mar.  Aceptaré 50 por cabeza...  Por esta vez... ¡Ni una moneda menos!  Esta es mi última oferta, así que mejor la aceptáis antes que cambie de opinión.}{Vos tenéis algo especial, señorita.  Tal vez nos deis suerte en el mar.  Aceptaré 50 por cabeza...  Por esta vez... ¡Ni una moneda menos!  Esta es mi última oferta, así que mejor la aceptáis antes que cambie de opinión.}{}{}{}{}
-{486}{Es un buen trato, Capitán. ¡No os arrepentiréis!}{}{5}{gv 1035 1}{62}{}
-{487}{Es un buen trato, Capitán. ¡No os arrepentiréis!}{}{5}{gv 1035 2}{81}{}
-{488}{Es un buen trato, Capitán. ¡No os arrepentiréis!}{}{5}{gv 1035 3}{100}{}
-{489}{Es un buen trato, Capitán. ¡No os arrepentiréis!}{}{5}{gv 1035 4}{119}{}
-{490}{Es un buen trato, Capitán. ¡No os arrepentiréis!}{}{5}{gv 1035 5}{138}{}
-{491}{Es un buen trato, Capitán. ¡No os arrepentiréis!}{}{5}{gv 1035 6}{157}{}
-{492}{Es un buen trato, Capitán. ¡No os arrepentiréis!}{}{5}{gv 1035 7}{176}{}
-{493}{Es un buen trato, Capitán. ¡No os arrepentiréis!}{}{5}{gv 1035 8}{195}{}
-{494}{Es un buen trato, Capitán. ¡No os arrepentiréis!}{}{5}{gv 1035 9}{214}{}
-{495}{Es un buen trato, Capitán. ¡No os arrepentiréis!}{}{5}{gv 1035 10}{233}{}
-{496}{Es un buen trato, Capitán. ¡No os arrepentiréis!}{}{5}{gv 1035 11}{252}{}
-{497}{Es un buen trato, Capitán. ¡No os arrepentiréis!}{}{5}{gv 1035 12}{271}{}
-{498}{Es un buen trato, Capitán. ¡No os arrepentiréis!}{}{5}{gv 1035 13}{290}{}
+{485}{Vos tenÃ©is algo especial, seÃ±or.  Tal vez nos deis suerte en el mar.  AceptarÃ© 50 por cabeza...  Por esta vez... Â¡Ni una moneda menos!  Esta es mi Ãºltima oferta, asÃ­ que mejor la aceptÃ¡is antes que cambie de opiniÃ³n.}{Vos tenÃ©is algo especial, seÃ±orita.  Tal vez nos deis suerte en el mar.  AceptarÃ© 50 por cabeza...  Por esta vez... Â¡Ni una moneda menos!  Esta es mi Ãºltima oferta, asÃ­ que mejor la aceptÃ¡is antes que cambie de opiniÃ³n.}{}{}{}{}
+{486}{Es un buen trato, CapitÃ¡n. Â¡No os arrepentirÃ©is!}{}{5}{gv 1035 1}{62}{}
+{487}{Es un buen trato, CapitÃ¡n. Â¡No os arrepentirÃ©is!}{}{5}{gv 1035 2}{81}{}
+{488}{Es un buen trato, CapitÃ¡n. Â¡No os arrepentirÃ©is!}{}{5}{gv 1035 3}{100}{}
+{489}{Es un buen trato, CapitÃ¡n. Â¡No os arrepentirÃ©is!}{}{5}{gv 1035 4}{119}{}
+{490}{Es un buen trato, CapitÃ¡n. Â¡No os arrepentirÃ©is!}{}{5}{gv 1035 5}{138}{}
+{491}{Es un buen trato, CapitÃ¡n. Â¡No os arrepentirÃ©is!}{}{5}{gv 1035 6}{157}{}
+{492}{Es un buen trato, CapitÃ¡n. Â¡No os arrepentirÃ©is!}{}{5}{gv 1035 7}{176}{}
+{493}{Es un buen trato, CapitÃ¡n. Â¡No os arrepentirÃ©is!}{}{5}{gv 1035 8}{195}{}
+{494}{Es un buen trato, CapitÃ¡n. Â¡No os arrepentirÃ©is!}{}{5}{gv 1035 9}{214}{}
+{495}{Es un buen trato, CapitÃ¡n. Â¡No os arrepentirÃ©is!}{}{5}{gv 1035 10}{233}{}
+{496}{Es un buen trato, CapitÃ¡n. Â¡No os arrepentirÃ©is!}{}{5}{gv 1035 11}{252}{}
+{497}{Es un buen trato, CapitÃ¡n. Â¡No os arrepentirÃ©is!}{}{5}{gv 1035 12}{271}{}
+{498}{Es un buen trato, CapitÃ¡n. Â¡No os arrepentirÃ©is!}{}{5}{gv 1035 13}{290}{}
 {499}{F:}{}{5}{}{0}{}
-{500}{Capitán listo. ¡Ahora tener buen trato!}{}{-4}{gv 1035 1}{62}{}
-{501}{Capitán listo. ¡Ahora tener buen trato!}{}{-4}{gv 1035 2}{81}{}
-{502}{Capitán listo. ¡Ahora tener buen trato!}{}{-4}{gv 1035 3}{100}{}
-{503}{Capitán listo. ¡Ahora tener buen trato!}{}{-4}{gv 1035 4}{119}{}
-{504}{Capitán listo. ¡Ahora tener buen trato!}{}{-4}{gv 1035 5}{138}{}
-{505}{Capitán listo. ¡Ahora tener buen trato!}{}{-4}{gv 1035 6}{157}{}
-{506}{Capitán listo. ¡Ahora tener buen trato!}{}{-4}{gv 1035 7}{176}{}
-{507}{Capitán listo. ¡Ahora tener buen trato!}{}{-4}{gv 1035 8}{195}{}
-{508}{Capitán listo. ¡Ahora tener buen trato!}{}{-4}{gv 1035 9}{214}{}
-{509}{Capitán listo. ¡Ahora tener buen trato!}{}{-4}{gv 1035 10}{233}{}
-{510}{Capitán listo. ¡Ahora tener buen trato!}{}{-4}{gv 1035 11}{252}{}
-{511}{Capitán listo. ¡Ahora tener buen trato!}{}{-4}{gv 1035 12}{271}{}
-{512}{Capitán listo. ¡Ahora tener buen trato!}{}{-4}{gv 1035 13}{290}{}
+{500}{CapitÃ¡n listo. Â¡Ahora tener buen trato!}{}{-4}{gv 1035 1}{62}{}
+{501}{CapitÃ¡n listo. Â¡Ahora tener buen trato!}{}{-4}{gv 1035 2}{81}{}
+{502}{CapitÃ¡n listo. Â¡Ahora tener buen trato!}{}{-4}{gv 1035 3}{100}{}
+{503}{CapitÃ¡n listo. Â¡Ahora tener buen trato!}{}{-4}{gv 1035 4}{119}{}
+{504}{CapitÃ¡n listo. Â¡Ahora tener buen trato!}{}{-4}{gv 1035 5}{138}{}
+{505}{CapitÃ¡n listo. Â¡Ahora tener buen trato!}{}{-4}{gv 1035 6}{157}{}
+{506}{CapitÃ¡n listo. Â¡Ahora tener buen trato!}{}{-4}{gv 1035 7}{176}{}
+{507}{CapitÃ¡n listo. Â¡Ahora tener buen trato!}{}{-4}{gv 1035 8}{195}{}
+{508}{CapitÃ¡n listo. Â¡Ahora tener buen trato!}{}{-4}{gv 1035 9}{214}{}
+{509}{CapitÃ¡n listo. Â¡Ahora tener buen trato!}{}{-4}{gv 1035 10}{233}{}
+{510}{CapitÃ¡n listo. Â¡Ahora tener buen trato!}{}{-4}{gv 1035 11}{252}{}
+{511}{CapitÃ¡n listo. Â¡Ahora tener buen trato!}{}{-4}{gv 1035 12}{271}{}
+{512}{CapitÃ¡n listo. Â¡Ahora tener buen trato!}{}{-4}{gv 1035 13}{290}{}
 {513}{F:}{}{-4}{}{0}{}
-{514}{¡Augh!  ¡No tenéis billete!  Si pierdo la marea por vuestra culpa...  Ya os pillaré... ¡Contad con ello!  ¡Y ahora, fuera de mi barco! }{¡Augh!  ¡No tenéis billete!  Si pierdo la marea por vuestra culpa...  Ya os pillaré... ¡Contad con ello!  ¡Y ahora fuera de mi barco! }{}{}{}{re -5}
+{514}{Â¡Augh!  Â¡No tenÃ©is billete!  Si pierdo la marea por vuestra culpa...  Ya os pillarÃ©... Â¡Contad con ello!  Â¡Y ahora, fuera de mi barco! }{Â¡Augh!  Â¡No tenÃ©is billete!  Si pierdo la marea por vuestra culpa...  Ya os pillarÃ©... Â¡Contad con ello!  Â¡Y ahora fuera de mi barco! }{}{}{}{re -5}
 {515}{E:}{}{5}{}{0}{}
-{516}{¡Salid de mi barco!  Y no volváis hasta que sepáis dónde queréis ir.}{¡Salid de mi barco!  Y no volváis hasta que sepáis dónde queréis ir.}{}{}{}{}
-{517}{¡Augh!  ¿Sois estúpido?  ¡Este barco nunca va allí!}{¡Augh!  ¿Sois estúpida?  ¡Este barco nunca va allí!}{}{}{}{}
-{518}{Uh...  Quizás a un sitio diferente...}{}{5}{}{27}{}
-{519}{¿Podéis decirme dónde se encuentra Raíz Negra? }{}{5}{}{535}{}
-{520}{¡Bah!  ¡El ferrocarril de Dern se aseguró de que mi barco no fuese útil para Ashbury!  ¡Ese armatoste del demonio será mi perdición!  ¡Tened presente lo que digo!}{¡Bah!  ¡El ferrocarril de Dern se aseguró de que mi barco no fuese útil para Ashbury!  ¡Ese armatoste del demonio será mi perdición!  ¡Tened presente lo que digo!}{}{}{}{}
+{516}{Â¡Salid de mi barco!  Y no volvÃ¡is hasta que sepÃ¡is dÃ³nde querÃ©is ir.}{Â¡Salid de mi barco!  Y no volvÃ¡is hasta que sepÃ¡is dÃ³nde querÃ©is ir.}{}{}{}{}
+{517}{Â¡Augh!  Â¿Sois estÃºpido?  Â¡Este barco nunca va allÃ­!}{Â¡Augh!  Â¿Sois estÃºpida?  Â¡Este barco nunca va allÃ­!}{}{}{}{}
+{518}{Uh...  QuizÃ¡s a un sitio diferente...}{}{5}{}{27}{}
+{519}{Â¿PodÃ©is decirme dÃ³nde se encuentra RaÃ­z Negra? }{}{5}{}{535}{}
+{520}{Â¡Bah!  Â¡El ferrocarril de Dern se asegurÃ³ de que mi barco no fuese Ãºtil para Ashbury!  Â¡Ese armatoste del demonio serÃ¡ mi perdiciÃ³n!  Â¡Tened presente lo que digo!}{Â¡Bah!  Â¡El ferrocarril de Dern se asegurÃ³ de que mi barco no fuese Ãºtil para Ashbury!  Â¡Ese armatoste del demonio serÃ¡ mi perdiciÃ³n!  Â¡Tened presente lo que digo!}{}{}{}{}
 {521}{Entonces tal vez yo debiera navegar a otro sitio diferente...}{}{5}{}{27}{}
-{522}{¿Podéis decirme dónde se encuentra Ashbury?}{}{5}{}{524}{}
+{522}{Â¿PodÃ©is decirme dÃ³nde se encuentra Ashbury?}{}{5}{}{524}{}
 {523}{E:}{}{1}{}{0}{}
-{524}{Está justo ahí.  [Señala un punto de tu mapa.]}{Está justo ahí.  [Señala un punto de tu mapa.]}{}{}{}{mm 8}
-{525}{¿Puedo reservar pasaje para un destino diferente?}{}{5}{}{27}{}
+{524}{EstÃ¡ justo ahÃ­.  [SeÃ±ala un punto de tu mapa.]}{EstÃ¡ justo ahÃ­.  [SeÃ±ala un punto de tu mapa.]}{}{}{}{mm 8}
+{525}{Â¿Puedo reservar pasaje para un destino diferente?}{}{5}{}{27}{}
 {526}{E:}{}{1}{}{0}{}
-{527}{¡Thanatos!  ¡Por aquí no encontraréis a nadie tan estúpido como para llevaros a ese destino!  Probad Raíz Negra. ¡Ese sitio está lleno de idiotas desesperados! }{¡Thanatos!  ¡Por aquí no encontraréis a nadie tan estúpido como para llevaros a ese destino!  Probad Raíz Negra. ¡Ese sitio está lleno de idiotas desesperados! }{}{}{}{}
-{529}{¿Puedo reservar pasaje para un destino diferente, entonces?}{}{5}{}{27}{}
-{530}{Uh...  ¿Yo ir en barco?}{}{-4}{}{608}{}
+{527}{Â¡Thanatos!  Â¡Por aquÃ­ no encontrarÃ©is a nadie tan estÃºpido como para llevaros a ese destino!  Probad RaÃ­z Negra. Â¡Ese sitio estÃ¡ lleno de idiotas desesperados! }{Â¡Thanatos!  Â¡Por aquÃ­ no encontrarÃ©is a nadie tan estÃºpido como para llevaros a ese destino!  Probad RaÃ­z Negra. Â¡Ese sitio estÃ¡ lleno de idiotas desesperados! }{}{}{}{}
+{529}{Â¿Puedo reservar pasaje para un destino diferente, entonces?}{}{5}{}{27}{}
+{530}{Uh...  Â¿Yo ir en barco?}{}{-4}{}{608}{}
 {531}{E:}{}{1}{}{0}{}
 {532}{Sin duda.  Permitidme echar un vistazo a vuestro mapa...}{Sin duda.  Permitidme echar un vistazo a vuestro mapa...}{}{}{}{}
-{533}{[Le enseñas tu mapa]}{}{5}{}{535}{}
+{533}{[Le enseÃ±as tu mapa]}{}{5}{}{535}{}
 {534}{F:}{}{1}{}{0}{}
-{535}{Está ahí.  [Señala un lugar de tu mapa.]}{Está ahí.  [Señala un lugar de tu mapa.]}{}{}{}{mm 3}
-{536}{¿Podría conseguir pasaje a alguna otra parte?}{}{5}{}{27}{}
+{535}{EstÃ¡ ahÃ­.  [SeÃ±ala un lugar de tu mapa.]}{EstÃ¡ ahÃ­.  [SeÃ±ala un lugar de tu mapa.]}{}{}{}{mm 3}
+{536}{Â¿PodrÃ­a conseguir pasaje a alguna otra parte?}{}{5}{}{27}{}
 {537}{E:}{}{1}{}{0}{}
-{538}{¿Thanatos?  ¿Sois tonto?  ¡Este barco nunca irá allí!}{¿Thanatos?  ¿Sois tonta?  ¡Este barco nunca irá allí!}{}{}{}{}
-{539}{¿Puedo reservar pasaje para un destino diferente, entonces?}{}{5}{}{27}{}
-{540}{Uh...  ¿Yo ir en barco?}{}{-4}{}{608}{}
+{538}{Â¿Thanatos?  Â¿Sois tonto?  Â¡Este barco nunca irÃ¡ allÃ­!}{Â¿Thanatos?  Â¿Sois tonta?  Â¡Este barco nunca irÃ¡ allÃ­!}{}{}{}{}
+{539}{Â¿Puedo reservar pasaje para un destino diferente, entonces?}{}{5}{}{27}{}
+{540}{Uh...  Â¿Yo ir en barco?}{}{-4}{}{608}{}
 {541}{E:}{}{1}{}{0}{}
-{542}{¿Isla de la Desesperación?  ¡Si tuvierais dos dedos de frente, evitaríais desembarcar en esa roca!}{¿Isla de la Desesperación?  ¡Si tuvierais dos dedos de frente, evitaríais desembarcar en esa roca!}{}{}{}{}
-{543}{¿Por qué?  ¿Qué clase de sitio es?}{}{5}{}{545}{}
+{542}{Â¿Isla de la DesesperaciÃ³n?  Â¡Si tuvierais dos dedos de frente, evitarÃ­ais desembarcar en esa roca!}{Â¿Isla de la DesesperaciÃ³n?  Â¡Si tuvierais dos dedos de frente, evitarÃ­ais desembarcar en esa roca!}{}{}{}{}
+{543}{Â¿Por quÃ©?  Â¿QuÃ© clase de sitio es?}{}{5}{}{545}{}
 {544}{E:}{}{1}{}{0}{}
-{545}{Dicen que nadie ha abandonado nunca la isla con vida.  Los cuerpos de los que lo intentaron arribaban a la costa con la marea de la mañana...}{Dicen que nadie ha abandonado nunca la isla con vida.  Los cuerpos de los que lo intentaron arribaban a la costa con la marea de la mañana...}{}{}{}{}
-{546}{Oh, vaya...  ¿Puedo reservar pasaje para un destino diferente, entonces?}{}{5}{}{27}{}
+{545}{Dicen que nadie ha abandonado nunca la isla con vida.  Los cuerpos de los que lo intentaron arribaban a la costa con la marea de la maÃ±ana...}{Dicen que nadie ha abandonado nunca la isla con vida.  Los cuerpos de los que lo intentaron arribaban a la costa con la marea de la maÃ±ana...}{}{}{}{}
+{546}{Oh, vaya...  Â¿Puedo reservar pasaje para un destino diferente, entonces?}{}{5}{}{27}{}
 {547}{Tengo que llegar a la isla, de verdad.}{}{5}{}{647}{}
-{548}{¡Venga, daos prisa!  ¡No puedo estar aquí todo el día mientras vos miráis con la boca abierta!}{¡Venga, daos prisa!  ¡No puedo estar aquí todo el día mientras vos miráis con la boca abierta!}{}{}{}{}
+{548}{Â¡Venga, daos prisa!  Â¡No puedo estar aquÃ­ todo el dÃ­a mientras vos mirÃ¡is con la boca abierta!}{Â¡Venga, daos prisa!  Â¡No puedo estar aquÃ­ todo el dÃ­a mientras vos mirÃ¡is con la boca abierta!}{}{}{}{}
 {549}{Deseo reservar pasaje a bordo de vuestro barco.}{}{5}{}{555}{}
-{550}{Necesito a alguien que me lleve a la Isla de la Desesperación.}{}{5}{lf8 0, ss 5, ss -6}{542}{}
-{551}{Necesito a alguien que me lleve a la Isla de la Desesperación.}{}{5}{lf8 1, ss 5, ss -6}{654}{}
+{550}{Necesito a alguien que me lleve a la Isla de la DesesperaciÃ³n.}{}{5}{lf8 0, ss 5, ss -6}{542}{}
+{551}{Necesito a alguien que me lleve a la Isla de la DesesperaciÃ³n.}{}{5}{lf8 1, ss 5, ss -6}{654}{}
 {552}{Necesito a alguien que me lleve a Thanatos.}{}{5}{lf3 0, ss 17, ss -17, gf2037 1}{527}{}
 {553}{Necesito a alguien que me lleve a Thanatos.}{}{5}{lf3 1, ss 17, ss -17, gf2037 1}{538}{}
 {554}{Necesito a alguien que me lleve a Caladon.}{}{5}{lf4 0, ss 12, ss -12}{555}{}
-{555}{¡No tengo tiempo para vos!  Tengo que descargar el barco y vos estáis en medio.  Volved más tarde.}{¡No tengo tiempo para vos!  Tengo que descargar el barco y vos estáis en medio.  Volved más tarde.}{}{}{}{}
+{555}{Â¡No tengo tiempo para vos!  Tengo que descargar el barco y vos estÃ¡is en medio.  Volved mÃ¡s tarde.}{Â¡No tengo tiempo para vos!  Tengo que descargar el barco y vos estÃ¡is en medio.  Volved mÃ¡s tarde.}{}{}{}{}
 {556}{E:}{}{1}{}{0}{}
 {557}{S:}{}{1}{}{0}{re 2}
 {558}{I:}{}{1}{}{0}{re -5}
-{559}{Sí, sí que lo es...  ¿Tuvisteis ocasión de contemplar aquella gran bestia de hierro... El tren?}{Sí, sí que lo es...  ¿Tuvisteis ocasión de contemplar aquella gran bestia de hierro... El tren?}{}{}{}{}
-{560}{Sí.  Verdaderamente, es una maravilla de la mecánica moderna.}{}{5}{}{566}{}
-{561}{Sí.  Pero me pasé la mayor parte del tiempo en el Wellington.}{}{5}{}{575}{}
-{562}{No, no tuve tiempo.  He oído que es una excelente forma de desplazarse.}{}{5}{}{571}{}
-{563}{Sí, sí.  Yo ver.  ¡Ser muy grande!  ¡...Y hacer ruido!}{}{-4}{}{566}{}
+{559}{SÃ­, sÃ­ que lo es...  Â¿Tuvisteis ocasiÃ³n de contemplar aquella gran bestia de hierro... El tren?}{SÃ­, sÃ­ que lo es...  Â¿Tuvisteis ocasiÃ³n de contemplar aquella gran bestia de hierro... El tren?}{}{}{}{}
+{560}{SÃ­.  Verdaderamente, es una maravilla de la mecÃ¡nica moderna.}{}{5}{}{566}{}
+{561}{SÃ­.  Pero me pasÃ© la mayor parte del tiempo en el Wellington.}{}{5}{}{575}{}
+{562}{No, no tuve tiempo.  He oÃ­do que es una excelente forma de desplazarse.}{}{5}{}{571}{}
+{563}{SÃ­, sÃ­.  Yo ver.  Â¡Ser muy grande!  Â¡...Y hacer ruido!}{}{-4}{}{566}{}
 {564}{No.  Yo no ver tren.  Decir ser bueno para viajar.}{}{-4}{}{571}{}
 {565}{E:}{}{1}{}{0}{}
-{566}{Sí que lo es.  Sí que lo es.  Aun así, no puede ofrecer la sensación de aventura que se consigue navegando en mar abierto.  No para mí, por lo menos.}{Sí que lo es.  Sí que lo es.  Aun así, no puede ofrecer la sensación de aventura que se consigue navegando en mar abierto.  No para mí, por lo menos.}{}{}{}{}
-{567}{Pero sí que ofrece seguridad a las masas, y un viaje cómodo.}{}{5}{}{571}{}
-{568}{Estoy absolutamente de acuerdo.  ¿Puedo reservar un pasaje con vos?}{}{5}{}{27}{}
-{569}{Sí...  ¿Yo ir en barco?}{}{-4}{}{608}{}
+{566}{SÃ­ que lo es.  SÃ­ que lo es.  Aun asÃ­, no puede ofrecer la sensaciÃ³n de aventura que se consigue navegando en mar abierto.  No para mÃ­, por lo menos.}{SÃ­ que lo es.  SÃ­ que lo es.  Aun asÃ­, no puede ofrecer la sensaciÃ³n de aventura que se consigue navegando en mar abierto.  No para mÃ­, por lo menos.}{}{}{}{}
+{567}{Pero sÃ­ que ofrece seguridad a las masas, y un viaje cÃ³modo.}{}{5}{}{571}{}
+{568}{Estoy absolutamente de acuerdo.  Â¿Puedo reservar un pasaje con vos?}{}{5}{}{27}{}
+{569}{SÃ­...  Â¿Yo ir en barco?}{}{-4}{}{608}{}
 {570}{E:}{}{1}{}{0}{}
 {571}{Mientras no haya magos rondando...  No.  Yo creo que la mejor manera de viajar a grandes distancias es navegando.}{Mientras no haya magos rondando...  No.  Yo creo que la mejor manera de viajar a grandes distancias es navegando.}{}{}{}{}
-{572}{Entiendo vuestro punto de vista.  ¿Puedo reservar un pasaje con vos?}{}{5}{}{27}{}
+{572}{Entiendo vuestro punto de vista.  Â¿Puedo reservar un pasaje con vos?}{}{5}{}{27}{}
 {573}{E:}{}{1}{}{0}{}
-{574}{Sí...  ¿Yo ir en barco?}{}{-4}{}{608}{}
+{574}{SÃ­...  Â¿Yo ir en barco?}{}{-4}{}{608}{}
 {575}{Ya veo que sois de los que disfrutan las cosas buenas que ofrece la vida...}{Ya veo que sois de las que disfrutan las cosas buenas que ofrece la vida...}{}{}{}{}
-{576}{Desde luego que sí...  ¿Puedo reservar un pasaje a bordo de vuestro barco?}{}{5}{}{27}{}
+{576}{Desde luego que sÃ­...  Â¿Puedo reservar un pasaje a bordo de vuestro barco?}{}{5}{}{27}{}
 {577}{E:}{}{1}{}{0}{}
-{578}{Ashbury...  Es un lugar bastante tranquilo.  Probablemente lo más interesante allí sea el castillo encantado.}{Ashbury...  Es un lugar bastante tranquilo.  Probablemente lo más interesante allí sea el castillo encantado.}{}{}{}{}
-{579}{¿Castillo encantado? ¿Dónde está?}{}{5}{}{584}{}
-{580}{Sí.  Esa fue toda una experiencia.  ¿Puedo reservar pasaje? }{}{5}{}{27}{}
-{581}{¿Dónde estar eso? }{}{-4}{}{584}{}
-{582}{Sí...  ¿Yo ir en barco?}{}{-4}{}{608}{}
+{578}{Ashbury...  Es un lugar bastante tranquilo.  Probablemente lo mÃ¡s interesante allÃ­ sea el castillo encantado.}{Ashbury...  Es un lugar bastante tranquilo.  Probablemente lo mÃ¡s interesante allÃ­ sea el castillo encantado.}{}{}{}{}
+{579}{Â¿Castillo encantado? Â¿DÃ³nde estÃ¡?}{}{5}{}{584}{}
+{580}{SÃ­.  Esa fue toda una experiencia.  Â¿Puedo reservar pasaje? }{}{5}{}{27}{}
+{581}{Â¿DÃ³nde estar eso? }{}{-4}{}{584}{}
+{582}{SÃ­...  Â¿Yo ir en barco?}{}{-4}{}{608}{}
 {583}{E:}{}{1}{}{0}{}
-{584}{Preguntad por el pueblo. Os dirán como llegar.}{Preguntad por el pueblo. Os dirán como llegar.}{}{}{}{}
-{585}{Tal vez más tarde.  Estoy buscando pasaje a bordo de un barco.}{}{5}{}{27}{}
+{584}{Preguntad por el pueblo. Os dirÃ¡n como llegar.}{Preguntad por el pueblo. Os dirÃ¡n como llegar.}{}{}{}{}
+{585}{Tal vez mÃ¡s tarde.  Estoy buscando pasaje a bordo de un barco.}{}{5}{}{27}{}
 {586}{E:}{}{1}{}{0}{}
-{587}{Sí...  ¿Yo ir en barco?}{}{-4}{}{608}{}
-{588}{Y tanto.  No encontraréis mejor barco que uno hecho aquí, en Raíz Negra.  ...mira, este mismo barco fue construido en Raíz Negra.  En mejor barco no he navegado nunca...}{Y tanto.  No encontraréis mejor barco que uno hecho aquí, en Raíz Negra.  ...mira, este mismo barco fue construido en Raíz Negra.  En mejor barco no he navegado nunca...}{}{}{}{}
-{589}{Parece bastante sólido.  ¿Puedo reservar pasaje a bordo?}{}{5}{}{27}{}
+{587}{SÃ­...  Â¿Yo ir en barco?}{}{-4}{}{608}{}
+{588}{Y tanto.  No encontrarÃ©is mejor barco que uno hecho aquÃ­, en RaÃ­z Negra.  ...mira, este mismo barco fue construido en RaÃ­z Negra.  En mejor barco no he navegado nunca...}{Y tanto.  No encontrarÃ©is mejor barco que uno hecho aquÃ­, en RaÃ­z Negra.  ...mira, este mismo barco fue construido en RaÃ­z Negra.  En mejor barco no he navegado nunca...}{}{}{}{}
+{589}{Parece bastante sÃ³lido.  Â¿Puedo reservar pasaje a bordo?}{}{5}{}{27}{}
 {590}{E:}{}{1}{}{0}{}
-{591}{Parece bastante nuevo. ¿Hace mucho que lo tenéis?}{}{5}{re -80}{592}{re +5}
-{592}{Lleva surcando los mares cerca ya de 8 años. Hago todo lo que puedo para que tenerlo bien cuidado. Veo que tenéis buen ojo para apreciar su calidad.}{Lleva surcando los mares cerca ya de 8 años. Hago todo lo que puedo para que tenerlo bien cuidado. Veo que tenéis buen ojo para apreciar su calidad.}{}{}{}{}
-{593}{Habéis hecho un buen trabajo con él.  ¿Puedo reservar pasaje? }{}{5}{}{27}{}
+{591}{Parece bastante nuevo. Â¿Hace mucho que lo tenÃ©is?}{}{5}{re -80}{592}{re +5}
+{592}{Lleva surcando los mares cerca ya de 8 aÃ±os. Hago todo lo que puedo para que tenerlo bien cuidado. Veo que tenÃ©is buen ojo para apreciar su calidad.}{Lleva surcando los mares cerca ya de 8 aÃ±os. Hago todo lo que puedo para que tenerlo bien cuidado. Veo que tenÃ©is buen ojo para apreciar su calidad.}{}{}{}{}
+{593}{HabÃ©is hecho un buen trabajo con Ã©l.  Â¿Puedo reservar pasaje? }{}{5}{}{27}{}
 {594}{E:}{}{1}{}{0}{}
-{595}{La mayoría viene por el templo.  La religión panarii tiene su sede aquí.}{La mayoría viene por el templo.  La religión panarii tiene su sede aquí.}{}{}{}{}
-{596}{Sí.  Sospecho que veréis a muchos peregrinos.}{}{5}{}{599}{}
-{597}{Ajá...  ¿Tú llevar muchos peregrinos allá?}{}{-4}{}{599}{}
+{595}{La mayorÃ­a viene por el templo.  La religiÃ³n panarii tiene su sede aquÃ­.}{La mayorÃ­a viene por el templo.  La religiÃ³n panarii tiene su sede aquÃ­.}{}{}{}{}
+{596}{SÃ­.  Sospecho que verÃ©is a muchos peregrinos.}{}{5}{}{599}{}
+{597}{AjÃ¡...  Â¿TÃº llevar muchos peregrinos allÃ¡?}{}{-4}{}{599}{}
 {598}{E:}{}{1}{}{0}{}
-{599}{Peregrinos... No demasiados, últimamente. Pero yo creo que son más bien un puñado de tontos con ganas de quedarse con la boca abierta ante tanto esplendor.}{Peregrinos... No demasiados, últimamente. Pero yo creo que son más bien un puñado de tontos con ganas de quedarse con la boca abierta ante tanto esplendor.}{}{}{}{}
-{600}{¿Entiendo entonces que no sois un fiel devoto?}{}{5}{}{603}{}
-{601}{Sí...  ser bonito.  ¿Tú no gustar panaderii?}{}{-4}{}{603}{}
+{599}{Peregrinos... No demasiados, Ãºltimamente. Pero yo creo que son mÃ¡s bien un puÃ±ado de tontos con ganas de quedarse con la boca abierta ante tanto esplendor.}{Peregrinos... No demasiados, Ãºltimamente. Pero yo creo que son mÃ¡s bien un puÃ±ado de tontos con ganas de quedarse con la boca abierta ante tanto esplendor.}{}{}{}{}
+{600}{Â¿Entiendo entonces que no sois un fiel devoto?}{}{5}{}{603}{}
+{601}{SÃ­...  ser bonito.  Â¿TÃº no gustar panaderii?}{}{-4}{}{603}{}
 {602}{E:}{}{1}{}{0}{}
 {603}{La mar... Ella es mi diosa.  Ella es todo lo que un hombre necesita.  Los panarii [Se para y escupe a un lado] no tienen nada que ofrecer a un hombre como yo...}{La mar... Ella es mi diosa.  Ella es todo lo que un hombre necesita.  Los panarii [Se para y escupe a un lado] no tienen nada que ofrecer a un hombre como yo...}{}{}{}{}
-{604}{Entiendo vuestro punto de vista.  ¿Puedo reservar un pasaje con vos?}{}{5}{}{27}{}
-{605}{Que pena...  ¿Puedo reservar pasaje a bordo de vuestro barco?}{}{5}{}{27}{}
-{606}{Sí...  ¿Yo ir en barco?}{}{-4}{}{608}{}
+{604}{Entiendo vuestro punto de vista.  Â¿Puedo reservar un pasaje con vos?}{}{5}{}{27}{}
+{605}{Que pena...  Â¿Puedo reservar pasaje a bordo de vuestro barco?}{}{5}{}{27}{}
+{606}{SÃ­...  Â¿Yo ir en barco?}{}{-4}{}{608}{}
 {607}{E:}{}{1}{}{0}{}
-{608}{No, no.  Me temo que no os puedo llevar conmigo.  Sólo pasajeros de pago a bordo de mi magnífico barco.}{No, no.  Me temo que no os puedo llevar conmigo.  Sólo pasajeros de pago a bordo de mi magnífico barco.}{}{}{}{}
-{609}{¡Yo pagar!}{}{-4}{ss-4}{619}{}
-{610}{¡Yo pagar!}{}{-4}{ss7, ss-11}{619}{}
-{611}{¡Yo pagar!}{1}{-4}{ss5, ss-6}{621}{}
-{612}{¡Yo pagar!}{0}{-4}{ss5, ss-6}{-37}{}
-{613}{¡Yo pagar!}{0}{-4}{ss12, lf4 0}{-37}{}
-{614}{¡Yo pagar!}{1}{-4}{ss12, ss-12, lf4 0}{621}{ss 13}
-{615}{¡Yo pagar!}{1}{-4}{ss13, lf4 0}{621}{}
-{616}{¡Yo pagar!}{}{-4}{lf 6 0, qa1143 2}{621}{}
-{617}{¡Yo pagar!}{}{-4}{ss13, lf4 1}{695}{}
+{608}{No, no.  Me temo que no os puedo llevar conmigo.  SÃ³lo pasajeros de pago a bordo de mi magnÃ­fico barco.}{No, no.  Me temo que no os puedo llevar conmigo.  SÃ³lo pasajeros de pago a bordo de mi magnÃ­fico barco.}{}{}{}{}
+{609}{Â¡Yo pagar!}{}{-4}{ss-4}{619}{}
+{610}{Â¡Yo pagar!}{}{-4}{ss7, ss-11}{619}{}
+{611}{Â¡Yo pagar!}{1}{-4}{ss5, ss-6}{621}{}
+{612}{Â¡Yo pagar!}{0}{-4}{ss5, ss-6}{-37}{}
+{613}{Â¡Yo pagar!}{0}{-4}{ss12, lf4 0}{-37}{}
+{614}{Â¡Yo pagar!}{1}{-4}{ss12, ss-12, lf4 0}{621}{ss 13}
+{615}{Â¡Yo pagar!}{1}{-4}{ss13, lf4 0}{621}{}
+{616}{Â¡Yo pagar!}{}{-4}{lf 6 0, qa1143 2}{621}{}
+{617}{Â¡Yo pagar!}{}{-4}{ss13, lf4 1}{695}{}
 {618}{E:}{}{1}{}{0}{}
-{619}{¡Oh! Ahora te entiendo... [Pobre imbécil]  Me temo que no...}{¡Oh! Ahora te entiendo... [¡Qué mujer más idiota!]  Me temo que no...}{}{}{}{}
+{619}{Â¡Oh! Ahora te entiendo... [Pobre imbÃ©cil]  Me temo que no...}{Â¡Oh! Ahora te entiendo... [Â¡QuÃ© mujer mÃ¡s idiota!]  Me temo que no...}{}{}{}{}
 {620}{E:}{}{1}{}{0}{}
-{621}{¡Oh! Ahora te entiendo... [Pobre imbécil]  ¡Quieres pagarte tu pasaje a bordo! Bueno, pareces tener unas buenas espaldas.  Supongo que podrías trabajar a cambio de tu pasaje.  Zarparé hacia Caladon con esta misma marea. Te dejaré que te pagues el pasaje hasta allí, si puedes partir ahora.}{¡Oh! Ahora te entiendo... [¡Qué mujer más idiota!]  ¡Quieres pagarte tu pasaje a bordo! Bueno, pareces tener buenas espaldas, y el cocinero necesitaba a alguien en la cocina si no recuerdo mal. Hasta una boba como tú puede fregar cazuelas y sartenes, supongo... [Dudando] Vale entonces, te puedes pagar tu pasaje.  Zarparé hacia Caladon con esta misma marea. ¿Puedes partir ahora?}{}{}{}{}
+{621}{Â¡Oh! Ahora te entiendo... [Pobre imbÃ©cil]  Â¡Quieres pagarte tu pasaje a bordo! Bueno, pareces tener unas buenas espaldas.  Supongo que podrÃ­as trabajar a cambio de tu pasaje.  ZarparÃ© hacia Caladon con esta misma marea. Te dejarÃ© que te pagues el pasaje hasta allÃ­, si puedes partir ahora.}{Â¡Oh! Ahora te entiendo... [Â¡QuÃ© mujer mÃ¡s idiota!]  Â¡Quieres pagarte tu pasaje a bordo! Bueno, pareces tener buenas espaldas, y el cocinero necesitaba a alguien en la cocina si no recuerdo mal. Hasta una boba como tÃº puede fregar cazuelas y sartenes, supongo... [Dudando] Vale entonces, te puedes pagar tu pasaje.  ZarparÃ© hacia Caladon con esta misma marea. Â¿Puedes partir ahora?}{}{}{}{}
 {622}{Uh... Vale. Yo ir barco ahora.}{1}{-4}{ss13}{-26}{}
 {623}{Uh... Vale. Yo ir barco ahora.}{0}{-4}{ss13}{-26}{}
 {624}{Uh... Yo ir barco ahora.}{0}{-4}{ss12, ss-12}{665}{ss 13}
-{625}{Uh... ¿Yo ir Media Agro isla?}{}{-4}{lf 6 0, qa1143 2}{637}{}
-{626}{Uh... ¿Yo ir isla Desaparición?}{}{-4}{ss5, ss-6, lf8 0}{640}{}
-{627}{Uh... ¿Yo ir isla Desaparición?}{}{-4}{ss5, ss-6, lf8 1}{654}{}
-{628}{Uh... ¿Yo ir nariz negra?}{}{-4}{lf3 0}{700}{}
-{629}{¡Oh! Ahora te entiendo... [Pobre imbécil]  ¡Quieres pagarte tu pasaje a bordo!  Bueno, pareces tener unas buenas espaldas.  Supongo que podrías trabajar a cambio de tu pasaje.  Saldré para Caladon con esta misma marea. Te dejaré que te pagues el pasaje hasta allí, si puedes partir ahora.}{¡Oh! Ahora te entiendo...  ¡Quieres pagarte tu pasaje a bordo! Bueno, parece que tienes un buen, er, cuerpo.  Tal vez podrías "trabajarte" el pasaje.  Ya sabes a lo que me refiero.  Zarparé hacia Caladon con esta misma marea.  Dejaré que te pagues el pasaje atendiéndonos a mí y a mis hombres.  [Parece muy ansioso por ponerse en marcha]  ¿Puedes partir ahora?}{}{}{}{}
+{625}{Uh... Â¿Yo ir Media Agro isla?}{}{-4}{lf 6 0, qa1143 2}{637}{}
+{626}{Uh... Â¿Yo ir isla DesapariciÃ³n?}{}{-4}{ss5, ss-6, lf8 0}{640}{}
+{627}{Uh... Â¿Yo ir isla DesapariciÃ³n?}{}{-4}{ss5, ss-6, lf8 1}{654}{}
+{628}{Uh... Â¿Yo ir nariz negra?}{}{-4}{lf3 0}{700}{}
+{629}{Â¡Oh! Ahora te entiendo... [Pobre imbÃ©cil]  Â¡Quieres pagarte tu pasaje a bordo!  Bueno, pareces tener unas buenas espaldas.  Supongo que podrÃ­as trabajar a cambio de tu pasaje.  SaldrÃ© para Caladon con esta misma marea. Te dejarÃ© que te pagues el pasaje hasta allÃ­, si puedes partir ahora.}{Â¡Oh! Ahora te entiendo...  Â¡Quieres pagarte tu pasaje a bordo! Bueno, parece que tienes un buen, er, cuerpo.  Tal vez podrÃ­as "trabajarte" el pasaje.  Ya sabes a lo que me refiero.  ZarparÃ© hacia Caladon con esta misma marea.  DejarÃ© que te pagues el pasaje atendiÃ©ndonos a mÃ­ y a mis hombres.  [Parece muy ansioso por ponerse en marcha]  Â¿Puedes partir ahora?}{}{}{}{}
 {630}{Uh... Vale. Yo ir barco ahora.}{1}{-4}{ss13}{-26}{}
 {631}{Uh... Vale. Yo ir barco ahora.}{0}{-4}{ss13}{-26}{re +10}
 {632}{Uh... Yo ir barco ahora.}{0}{-4}{ss12, ss-12}{665}{ss 13, re +10}
-{633}{Uh... ¿Yo ir Media Agro isla?}{}{-4}{lf 6 0, qa1143 2}{637}{}
-{634}{Uh... ¿Yo ir isla Desaparición?}{}{-4}{ss5, ss-6, lf8 0}{640}{}
-{635}{Uh... ¿Yo ir isla Desaparición?}{}{-4}{ss5, ss-6, lf8 1}{654}{}
-{636}{Uh... ¿Yo ir nariz negra?}{}{-4}{lf 3 0}{700}{}
-{637}{¡Oh! Ahora te entiendo... [Pobre imbécil]  ¡Quieres pagarte tu pasaje a bordo! Bueno, pareces tener unas buenas espaldas.  Supongo que puedes trabajar a cambio de tu pasaje.  Zarparemos hacia la Isla de los Medio-Ogros con esta misma marea.  Te dejaré que te pagues el viaje hasta allí, si puedes partir ahora.}{¡Oh! Ahora te entiendo... [¡Qué mujer más idiota!]  ¡Quieres pagarte tu pasaje a bordo!   Bueno, pareces tener buenas espaldas, y el cocinero necesitaba a alguien en la cocina si no recuerdo mal. Hasta una boba como tú puede fregar cazuelas y sartenes, supongo... [Dudando] Vale entonces, te puedes pagar tu pasaje.  Zarparemos hacia la Isla de los Medio-Ogros con esta misma marea.   ¿Puedes partir ahora?}{}{}{}{}
+{633}{Uh... Â¿Yo ir Media Agro isla?}{}{-4}{lf 6 0, qa1143 2}{637}{}
+{634}{Uh... Â¿Yo ir isla DesapariciÃ³n?}{}{-4}{ss5, ss-6, lf8 0}{640}{}
+{635}{Uh... Â¿Yo ir isla DesapariciÃ³n?}{}{-4}{ss5, ss-6, lf8 1}{654}{}
+{636}{Uh... Â¿Yo ir nariz negra?}{}{-4}{lf 3 0}{700}{}
+{637}{Â¡Oh! Ahora te entiendo... [Pobre imbÃ©cil]  Â¡Quieres pagarte tu pasaje a bordo! Bueno, pareces tener unas buenas espaldas.  Supongo que puedes trabajar a cambio de tu pasaje.  Zarparemos hacia la Isla de los Medio-Ogros con esta misma marea.  Te dejarÃ© que te pagues el viaje hasta allÃ­, si puedes partir ahora.}{Â¡Oh! Ahora te entiendo... [Â¡QuÃ© mujer mÃ¡s idiota!]  Â¡Quieres pagarte tu pasaje a bordo!   Bueno, pareces tener buenas espaldas, y el cocinero necesitaba a alguien en la cocina si no recuerdo mal. Hasta una boba como tÃº puede fregar cazuelas y sartenes, supongo... [Dudando] Vale entonces, te puedes pagar tu pasaje.  Zarparemos hacia la Isla de los Medio-Ogros con esta misma marea.   Â¿Puedes partir ahora?}{}{}{}{}
 {638}{Uh... Vale. Yo ir barco ahora.}{}{-4}{}{-30}{}
 {639}{E:}{}{1}{}{0}{}
-{640}{¿La Isla de la Desesperación?  Nadie está tan chalado como para ir a ese sitio.  ¡Nunca ha regresado nadie con vida!  Bueno, ¿quieres ir a Caladon, o no?}{¿La Isla de la Desesperación?  Nadie está tan chalado como para ir a ese sitio.  ¡Nunca ha regresado nadie con vida!  Bueno, ¿quieres ir a Caladon, o no?}{}{}{}{}
+{640}{Â¿La Isla de la DesesperaciÃ³n?  Nadie estÃ¡ tan chalado como para ir a ese sitio.  Â¡Nunca ha regresado nadie con vida!  Bueno, Â¿quieres ir a Caladon, o no?}{Â¿La Isla de la DesesperaciÃ³n?  Nadie estÃ¡ tan chalado como para ir a ese sitio.  Â¡Nunca ha regresado nadie con vida!  Bueno, Â¿quieres ir a Caladon, o no?}{}{}{}{}
 {641}{Uh... Vale. Yo ir barco ahora.}{}{-4}{ss13}{-26}{}
-{642}{¡Yo ir Isla Desaparición!}{}{-4}{ss5, ss-6}{647}{}
+{642}{Â¡Yo ir Isla DesapariciÃ³n!}{}{-4}{ss5, ss-6}{647}{}
 {643}{E:}{}{1}{}{0}{}
-{644}{Si no podéis costearos el billete, yo tampoco puedo costearme el llevaros conmigo. Volved cuando tengáis dinero... Adiós.}{Si no podéis costearos el billete, yo tampoco puedo costearme el llevaros conmigo. Volved cuando tengáis dinero... Adiós.}{}{}{}{}
-{645}{¡Yo pagar, yo pagar!}{}{-4}{}{608}{}
+{644}{Si no podÃ©is costearos el billete, yo tampoco puedo costearme el llevaros conmigo. Volved cuando tengÃ¡is dinero... AdiÃ³s.}{Si no podÃ©is costearos el billete, yo tampoco puedo costearme el llevaros conmigo. Volved cuando tengÃ¡is dinero... AdiÃ³s.}{}{}{}{}
+{645}{Â¡Yo pagar, yo pagar!}{}{-4}{}{608}{}
 {646}{E:}{}{1}{}{0}{}
-{647}{¡Debéis ser realmente tonto!  Bueno... intentad buscar en Ashbury.  Igual os encontráis a otro tan tonto como vos.  Argh... ¡Ahora dejad de hacerme perder el tiempo!}{¡Debéis ser realmente tonta!  Bueno... intentad buscar en Ashbury.  Igual os encontráis a otro tan tonto como vos.  Argh... ¡Ahora dejad de hacerme perder el tiempo!}{}{}{}{}
-{648}{¿Puedo comprar un billete para Ashbury?}{}{5}{}{520}{}
-{649}{Uh...  ¿Tú llevar yo Ashbury?}{}{-4}{}{651}{}
+{647}{Â¡DebÃ©is ser realmente tonto!  Bueno... intentad buscar en Ashbury.  Igual os encontrÃ¡is a otro tan tonto como vos.  Argh... Â¡Ahora dejad de hacerme perder el tiempo!}{Â¡DebÃ©is ser realmente tonta!  Bueno... intentad buscar en Ashbury.  Igual os encontrÃ¡is a otro tan tonto como vos.  Argh... Â¡Ahora dejad de hacerme perder el tiempo!}{}{}{}{}
+{648}{Â¿Puedo comprar un billete para Ashbury?}{}{5}{}{520}{}
+{649}{Uh...  Â¿TÃº llevar yo Ashbury?}{}{-4}{}{651}{}
 {650}{E:}{}{1}{}{0}{}
-{651}{¡Bah!  ¡El ferrocarril de Dern se aseguró de que mi barco no fuera útil para Ashbury!  ¡Ese armatoste del demonio será mi perdición!  ¡Tened presente lo que digo!}{¡Bah!  ¡El ferrocarril de Dern se aseguró de que mi barco no fuera útil para Ashbury!  ¡Ese armatoste del demonio será mi perdición!  ¡Tened presente lo que digo!}{}{}{}{}
+{651}{Â¡Bah!  Â¡El ferrocarril de Dern se asegurÃ³ de que mi barco no fuera Ãºtil para Ashbury!  Â¡Ese armatoste del demonio serÃ¡ mi perdiciÃ³n!  Â¡Tened presente lo que digo!}{Â¡Bah!  Â¡El ferrocarril de Dern se asegurÃ³ de que mi barco no fuera Ãºtil para Ashbury!  Â¡Ese armatoste del demonio serÃ¡ mi perdiciÃ³n!  Â¡Tened presente lo que digo!}{}{}{}{}
 {652}{E:}{}{1}{}{0}{}
-{653}{¿Dónde Ashbury?}{}{-4}{}{698}{}
-{654}{¿Isla de la Desesperación?  ¡Si tuvierais dos dedos de frente, evitaríais desembarcar en esa roca!}{¿Isla de la Desesperación?  ¡Si tuvierais dos dedos de frente, evitaríais desembarcar en esa roca!}{}{}{}{}
-{655}{Oh, vaya...  ¿Puedo reservar pasaje para un destino diferente, entonces?}{}{5}{}{27}{}
+{653}{Â¿DÃ³nde Ashbury?}{}{-4}{}{698}{}
+{654}{Â¿Isla de la DesesperaciÃ³n?  Â¡Si tuvierais dos dedos de frente, evitarÃ­ais desembarcar en esa roca!}{Â¿Isla de la DesesperaciÃ³n?  Â¡Si tuvierais dos dedos de frente, evitarÃ­ais desembarcar en esa roca!}{}{}{}{}
+{655}{Oh, vaya...  Â¿Puedo reservar pasaje para un destino diferente, entonces?}{}{5}{}{27}{}
 {656}{Tengo que llegar a la isla, de verdad.}{}{5}{gf2470 0}{661}{}
 {657}{Tengo que llegar a la isla, de verdad.}{}{5}{gf2470 1}{668}{}
-{658}{¡Yo ir Isla Desaparición!}{}{-4}{gf2470 0}{661}{}
-{659}{¡Yo ir Isla Desaparición!}{}{-4}{gf2470 1}{668}{}
+{658}{Â¡Yo ir Isla DesapariciÃ³n!}{}{-4}{gf2470 0}{661}{}
+{659}{Â¡Yo ir Isla DesapariciÃ³n!}{}{-4}{gf2470 1}{668}{}
 {660}{E:}{}{1}{}{0}{}
-{661}{Id a hablar con Teach. Es el capitán de otro barco amarrado aquí.  Sospecho que sería lo bastante estúpido como para arriesgar su barco...  ¡Y su pescuezo!}{Id a hablar con Teach. Es el capitán de otro barco amarrado aquí.  Sospecho que sería lo bastante estúpido como para arriesgar su barco...  ¡Y su pescuezo!}{}{}{}{}
-{662}{Gracias, lo haré.}{}{5}{}{0}{}
+{661}{Id a hablar con Teach. Es el capitÃ¡n de otro barco amarrado aquÃ­.  Sospecho que serÃ­a lo bastante estÃºpido como para arriesgar su barco...  Â¡Y su pescuezo!}{Id a hablar con Teach. Es el capitÃ¡n de otro barco amarrado aquÃ­.  Sospecho que serÃ­a lo bastante estÃºpido como para arriesgar su barco...  Â¡Y su pescuezo!}{}{}{}{}
+{662}{Gracias, lo harÃ©.}{}{5}{}{0}{}
 {663}{Uh... vale.  Gracias.}{}{-4}{}{0}{}
 {664}{E:}{}{1}{}{0}{}
-{665}{Tú me entiendes... ¿Verdad?  [Habla más alto, gesticulando con sus manos]  Te llevaré a Caladon.  Pero vas a trabajar para mí y mi tripulación.}{Tú me entiendes... ¿Verdad?  [Habla más alto, gesticulando con sus manos]  Te llevaré a Caladon.  Pero vas a trabajar para mí y mi tripulación.}{}{}{}{}
-{666}{Uh...  Sí.  Yo trabajar.  Yo ir en barco... ahora.}{}{-4}{}{-26}{}
+{665}{TÃº me entiendes... Â¿Verdad?  [Habla mÃ¡s alto, gesticulando con sus manos]  Te llevarÃ© a Caladon.  Pero vas a trabajar para mÃ­ y mi tripulaciÃ³n.}{TÃº me entiendes... Â¿Verdad?  [Habla mÃ¡s alto, gesticulando con sus manos]  Te llevarÃ© a Caladon.  Pero vas a trabajar para mÃ­ y mi tripulaciÃ³n.}{}{}{}{}
+{666}{Uh...  SÃ­.  Yo trabajar.  Yo ir en barco... ahora.}{}{-4}{}{-26}{}
 {667}{F:}{}{1}{}{0}{}
-{668}{¿Sois insistente, eh?  El Capitán Teach conocía esa ruta. Ya no.  El pobre desgraciado acabó muerto.  Qué desperdicio.}{¿Sois insistente, eh?  El Capitán Teach conocía esa ruta. Ya no.  El pobre desgraciado acabó muerto.  Qué desperdicio.}{}{}{}{}
-{669}{¿Qué ocurrió?}{}{5}{}{672}{}
-{670}{¿Qué pasar?}{}{-4}{}{672}{}
+{668}{Â¿Sois insistente, eh?  El CapitÃ¡n Teach conocÃ­a esa ruta. Ya no.  El pobre desgraciado acabÃ³ muerto.  QuÃ© desperdicio.}{Â¿Sois insistente, eh?  El CapitÃ¡n Teach conocÃ­a esa ruta. Ya no.  El pobre desgraciado acabÃ³ muerto.  QuÃ© desperdicio.}{}{}{}{}
+{669}{Â¿QuÃ© ocurriÃ³?}{}{5}{}{672}{}
+{670}{Â¿QuÃ© pasar?}{}{-4}{}{672}{}
 {671}{E:}{}{1}{}{0}{}
-{672}{Exactamente no lo sé.  Oí que se metió en líos con un forastero por un tema de dinero.  Teach era de los duros, eso sí.  Al final iba a acabar ocurriendo algún día.  Una condenada lástima, para mi gusto.}{Exactamente no lo sé.  Oí que se metió en líos con un forastero por un tema de dinero.  Teach era de los duros, eso sí.  Al final iba a acabar ocurriendo algún día.  Una condenada lástima, para mi gusto.}{}{}{}{}
-{673}{¿Hay alguien más que pueda llevarme a la isla?}{}{5}{}{677}{}
-{674}{¡Tengo que llegar a esa Isla!}{}{5}{}{677}{}
-{675}{¿Cómo llegar isla ahora?}{}{-4}{}{677}{}
+{672}{Exactamente no lo sÃ©.  OÃ­ que se metiÃ³ en lÃ­os con un forastero por un tema de dinero.  Teach era de los duros, eso sÃ­.  Al final iba a acabar ocurriendo algÃºn dÃ­a.  Una condenada lÃ¡stima, para mi gusto.}{Exactamente no lo sÃ©.  OÃ­ que se metiÃ³ en lÃ­os con un forastero por un tema de dinero.  Teach era de los duros, eso sÃ­.  Al final iba a acabar ocurriendo algÃºn dÃ­a.  Una condenada lÃ¡stima, para mi gusto.}{}{}{}{}
+{673}{Â¿Hay alguien mÃ¡s que pueda llevarme a la isla?}{}{5}{}{677}{}
+{674}{Â¡Tengo que llegar a esa Isla!}{}{5}{}{677}{}
+{675}{Â¿CÃ³mo llegar isla ahora?}{}{-4}{}{677}{}
 {676}{E:}{}{1}{}{0}{}
-{677}{Bueno... Teach y el menda solíamos charlar a veces... Con unas cuantas copas, en la taberna.  Él me dijo cómo llegar.  Igual yo podía llevaros allí.  Pero eso os iba a costar.  Definitivamente os iba a costar...}{Bueno... Teach y el menda solíamos charlar a veces... Con unas cuantas copas, en la taberna.  Él me dijo cómo llegar.  Igual yo podía llevaros allí.  Pero eso os iba a costar.  Definitivamente os iba a costar...}{}{}{}{}
-{678}{¿Cuánto?}{}{5}{}{681}{}
-{679}{¿Cuántas monedas?}{}{-4}{}{681}{}
+{677}{Bueno... Teach y el menda solÃ­amos charlar a veces... Con unas cuantas copas, en la taberna.  Ã‰l me dijo cÃ³mo llegar.  Igual yo podÃ­a llevaros allÃ­.  Pero eso os iba a costar.  Definitivamente os iba a costar...}{Bueno... Teach y el menda solÃ­amos charlar a veces... Con unas cuantas copas, en la taberna.  Ã‰l me dijo cÃ³mo llegar.  Igual yo podÃ­a llevaros allÃ­.  Pero eso os iba a costar.  Definitivamente os iba a costar...}{}{}{}{}
+{678}{Â¿CuÃ¡nto?}{}{5}{}{681}{}
+{679}{Â¿CuÃ¡ntas monedas?}{}{-4}{}{681}{}
 {680}{F:}{}{1}{}{0}{}
-{681}{[Te mira detenidamente]  Esto que me estáis pidiendo es muy peligroso, señor.  Teach fue el único canalla que conozco con las agallas de volver vivo de esa maldita Isla...}{[Te mira detenidamente]  Esto que me estáis pidiendo es muy peligroso, señora.  Teach fue el único canalla que conozco con las agallas de volver vivo de esa maldita Isla...}{}{}{}{}
-{682}{¡Cuánto!}{}{5}{}{685}{}
-{683}{¡Cuántas monedas!}{}{-4}{}{685}{}
+{681}{[Te mira detenidamente]  Esto que me estÃ¡is pidiendo es muy peligroso, seÃ±or.  Teach fue el Ãºnico canalla que conozco con las agallas de volver vivo de esa maldita Isla...}{[Te mira detenidamente]  Esto que me estÃ¡is pidiendo es muy peligroso, seÃ±ora.  Teach fue el Ãºnico canalla que conozco con las agallas de volver vivo de esa maldita Isla...}{}{}{}{}
+{682}{Â¡CuÃ¡nto!}{}{5}{}{685}{}
+{683}{Â¡CuÃ¡ntas monedas!}{}{-4}{}{685}{}
 {684}{F:}{}{1}{}{0}{}
-{685}{Para arriesgar mi barco, mi tripulación y mi vida...  Cinco mil monedas.  Ni un céntimo menos.}{Para arriesgar mi barco, mi tripulación y mi vida...  Cinco mil monedas.  Ni un céntimo menos.}{}{}{}{}
-{686}{¡Eso es ridículo!}{}{5}{}{691}{}
-{687}{¡Menudo robo!  ¡Muy bien! Tomad. ¡Pongámonos en marcha!}{}{5}{$$5000}{-32}{$$ -5000}
-{688}{¡Eso ser demasiado!}{}{-4}{}{691}{}
-{689}{¡Oh! Ser mucho... [Piensas un momento] vale.  Tomar. Ahora salir.}{}{-4}{$$5000}{-32}{$$ -5000}
+{685}{Para arriesgar mi barco, mi tripulaciÃ³n y mi vida...  Cinco mil monedas.  Ni un cÃ©ntimo menos.}{Para arriesgar mi barco, mi tripulaciÃ³n y mi vida...  Cinco mil monedas.  Ni un cÃ©ntimo menos.}{}{}{}{}
+{686}{Â¡Eso es ridÃ­culo!}{}{5}{}{691}{}
+{687}{Â¡Menudo robo!  Â¡Muy bien! Tomad. Â¡PongÃ¡monos en marcha!}{}{5}{$$5000}{-32}{$$ -5000}
+{688}{Â¡Eso ser demasiado!}{}{-4}{}{691}{}
+{689}{Â¡Oh! Ser mucho... [Piensas un momento] vale.  Tomar. Ahora salir.}{}{-4}{$$5000}{-32}{$$ -5000}
 {690}{F:}{}{1}{}{0}{}
-{691}{Esa es mi única oferta.  Dudo que vayáis a encontrar una mejor.  ¿Qué me decís?}{Esa es mi única oferta.  Dudo que vayáis a encontrar una mejor.  ¿Qué me decís?}{}{}{}{}
-{692}{¡Muy bien! Tomad. ¡Pongámonos en marcha!}{}{5}{$$5000}{-32}{$$ -5000}
+{691}{Esa es mi Ãºnica oferta.  Dudo que vayÃ¡is a encontrar una mejor.  Â¿QuÃ© me decÃ­s?}{Esa es mi Ãºnica oferta.  Dudo que vayÃ¡is a encontrar una mejor.  Â¿QuÃ© me decÃ­s?}{}{}{}{}
+{692}{Â¡Muy bien! Tomad. Â¡PongÃ¡monos en marcha!}{}{5}{$$5000}{-32}{$$ -5000}
 {693}{[Piensas un momento]  vale.  Tomar.  Ahora salir.}{}{-4}{$$5000}{-32}{$$ -5000}
 {694}{F:}{}{1}{}{0}{}
-{695}{¡Oh! Ahora te entiendo... [Pobre imbécil]  ¡Quieres negociar tu pasaje a bordo!   ...Bueno... Pareces tener unas buenas espaldas.  Supongo que podrías trabajar a cambio de tu pasaje.  Zarparemos para Tarant con esta misma marea.  Te dejaré que te pagues el viaje hasta allí, si puedes salir ahora.}{¡Oh! Ahora te entiendo...  ¡Quieres negociar tu pasaje a bordo!   ...Bueno... Parece que tienes un buen, er... Cuerpo.  Tal vez podrías "trabajarte" el pasaje.  Ya sabes a lo que me refiero.  Zarparemos para Tarant con esta misma marea.  Dejaré que te pagues el pasaje atendiéndome a mí y a mis hombres.  ¿Puedes salir ahora, muchacha?}{}{}{}{}
+{695}{Â¡Oh! Ahora te entiendo... [Pobre imbÃ©cil]  Â¡Quieres negociar tu pasaje a bordo!   ...Bueno... Pareces tener unas buenas espaldas.  Supongo que podrÃ­as trabajar a cambio de tu pasaje.  Zarparemos para Tarant con esta misma marea.  Te dejarÃ© que te pagues el viaje hasta allÃ­, si puedes salir ahora.}{Â¡Oh! Ahora te entiendo...  Â¡Quieres negociar tu pasaje a bordo!   ...Bueno... Parece que tienes un buen, er... Cuerpo.  Tal vez podrÃ­as "trabajarte" el pasaje.  Ya sabes a lo que me refiero.  Zarparemos para Tarant con esta misma marea.  DejarÃ© que te pagues el pasaje atendiÃ©ndome a mÃ­ y a mis hombres.  Â¿Puedes salir ahora, muchacha?}{}{}{}{}
 {696}{Uh... Vale. Yo ir barco ahora.}{}{-4}{}{-20}{}
 {697}{E:}{}{1}{}{0}{}
-{698}{Está justo ahí.  [Señala un punto de tu mapa.]}{Está justo ahí.  [Señala un punto de tu mapa.]}{}{}{}{mm 8}
+{698}{EstÃ¡ justo ahÃ­.  [SeÃ±ala un punto de tu mapa.]}{EstÃ¡ justo ahÃ­.  [SeÃ±ala un punto de tu mapa.]}{}{}{}{mm 8}
 {699}{E:}{}{1}{}{0}{}
-{700}{¡Augh!  ¿Eres tonto?  ¡Este barco nunca va allí!}{¡Augh!  ¿Eres tonta?  ¡Este barco nunca va allí!}{}{}{}{}
-{701}{¿Puede ser a nariz negra?}{}{-4}{}{703}{}
+{700}{Â¡Augh!  Â¿Eres tonto?  Â¡Este barco nunca va allÃ­!}{Â¡Augh!  Â¿Eres tonta?  Â¡Este barco nunca va allÃ­!}{}{}{}{}
+{701}{Â¿Puede ser a nariz negra?}{}{-4}{}{703}{}
 {702}{E:}{}{1}{}{0}{}
-{703}{Está ahí.  [Señala un lugar de tu mapa.]}{Está ahí.  [Señala un lugar de tu mapa.]}{}{}{}{mm 3}
+{703}{EstÃ¡ ahÃ­.  [SeÃ±ala un lugar de tu mapa.]}{EstÃ¡ ahÃ­.  [SeÃ±ala un lugar de tu mapa.]}{}{}{}{mm 3}
 {704}{E:}{}{1}{}{0}{}
-{705}{Argh...  La marea está alta. ¿Estáis preparado para zarpar?}{Argh...  La marea está alta. ¿Estáis preparada para zarpar?}{}{}{}{}
-{706}{Sí, estoy a punto..}{}{5}{lf6 1}{-26}{}
-{707}{Sí, estoy a punto.}{}{5}{lf15 1}{-22}{}
-{708}{Uh...  Sí.  Salir ya.}{}{-4}{lf6 1}{-26}{}
-{709}{Uh...  Sí.  Salir ya.}{}{-4}{lf15 1}{-22}{}
+{705}{Argh...  La marea estÃ¡ alta. Â¿EstÃ¡is preparado para zarpar?}{Argh...  La marea estÃ¡ alta. Â¿EstÃ¡is preparada para zarpar?}{}{}{}{}
+{706}{SÃ­, estoy a punto..}{}{5}{lf6 1}{-26}{}
+{707}{SÃ­, estoy a punto.}{}{5}{lf15 1}{-22}{}
+{708}{Uh...  SÃ­.  Salir ya.}{}{-4}{lf6 1}{-26}{}
+{709}{Uh...  SÃ­.  Salir ya.}{}{-4}{lf15 1}{-22}{}
 {710}{F:}{}{1}{}{0}{}
-{711}{Argh...  Voy de camino.  Las mismas condiciones que en el último viaje... ¿Qué decís?}{Argh...  Voy de camino.  Las mismas condiciones que en el último viaje... ¿Qué decís?}{}{}{}{}
+{711}{Argh...  Voy de camino.  Las mismas condiciones que en el Ãºltimo viaje... Â¿QuÃ© decÃ­s?}{Argh...  Voy de camino.  Las mismas condiciones que en el Ãºltimo viaje... Â¿QuÃ© decÃ­s?}{}{}{}{}
 {712}{Uh... Vale. Yo ir barco ahora.}{}{-4}{}{-20}{}
 {713}{F:}{}{1}{}{0}{}
 

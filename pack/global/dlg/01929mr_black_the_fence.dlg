@@ -1,50 +1,50 @@
 {1}{G:}{}{}{}{}{}
-{2}{Hola caballero.  øPuedo preguntaros vuestro nombre?}{}{5}{re 41, lf1 0}{20}{}
-{3}{Saludos @npcname@.  Tengo algo que est·is buscando.}{}{5}{re 41, lf1 1, rp1001}{38}{}
-{4}{Err...  Vale...  øPuedo preguntaros vuestro nombre?}{}{5}{re -40, lf1 0}{20}{}
-{5}{Uh... Tengo algo que est·is buscando, @npcname@.}{}{5}{re -40, lf1 1, rp1001}{38}{}
+{2}{Hola caballero.  ¬øPuedo preguntaros vuestro nombre?}{}{5}{re 41, lf1 0}{20}{}
+{3}{Saludos @npcname@.  Tengo algo que est√°is buscando.}{}{5}{re 41, lf1 1, rp1001}{38}{}
+{4}{Err...  Vale...  ¬øPuedo preguntaros vuestro nombre?}{}{5}{re -40, lf1 0}{20}{}
+{5}{Uh... Tengo algo que est√°is buscando, @npcname@.}{}{5}{re -40, lf1 1, rp1001}{38}{}
 {6}{Hola Sr. Black.  Tengo algunas preguntas...}{}{5}{rp-1001, lf1 1}{}{fl 240}
-{7}{øPodÈis entrenarme para ser H·bil en Carterista?}{}{5}{rp1001, tr5 -1}{30}{et5 241}
-{8}{øPodÈis entrenarme para ser H·bil en Sigilo?}{}{5}{rp1001, tr6 -1}{30}{et6 253}
-{9}{Uh... Tengo algo que vos est·is buscando, @npcname@.}{}{5}{GF2387 1}{}{co, fl 265}
-{10}{øPodÈis entrenarme para ser H·bil en PuÒalada?}{}{5}{rp1001, tr4 -1}{30}{et4 266}
-{11}{Uh... ho-hola.  øCu·l tu nombre ser?}{}{-4}{lf1 0}{20}{}
-{12}{Uh... SeÒo Black...  Yo tener algo que t˙ tal vez querer.}{}{-4}{re 41, lf1 1, rp1001}{38}{}
-{13}{°Ehh!  Eso ser mala educaciÛn SeÒo Black...  Yo tener algo que t˙ tal vez querer.}{}{-4}{re -40, lf1 1, rp1001}{38}{}
-{14}{Uh...  ho-hola SeÒo Black.  øYo preguntar algo?}{}{-4}{rp-1001, lf1 1}{}{fl 240}
-{15}{MÌ querrer entrenar pa' ser Cartirista J·bil...}{}{-4}{rp1001, tr5 -1}{30}{et5 241}
-{16}{MÌ querrer entrenar pa' ser J·bil en Silijo...}{}{-4}{rp1001, tr6 -1}{30}{et6 253}
-{17}{Uh... SeÒo Black...  Yo tener algo que t˙ tal vez querer.}{}{-4}{GF2387 1}{}{co, fl 265}
-{18}{MÌ querrer entrenar pa' ser J·bil en PuÒilada...}{}{-4}{rp1001, tr4 -1}{30}{et4 266}
+{7}{¬øPod√©is entrenarme para ser H√°bil en Carterista?}{}{5}{rp1001, tr5 -1}{30}{et5 241}
+{8}{¬øPod√©is entrenarme para ser H√°bil en Sigilo?}{}{5}{rp1001, tr6 -1}{30}{et6 253}
+{9}{Uh... Tengo algo que vos est√°is buscando, @npcname@.}{}{5}{GF2387 1}{}{co, fl 265}
+{10}{¬øPod√©is entrenarme para ser H√°bil en Pu√±alada?}{}{5}{rp1001, tr4 -1}{30}{et4 266}
+{11}{Uh... ho-hola.  ¬øCu√°l tu nombre ser?}{}{-4}{lf1 0}{20}{}
+{12}{Uh... Se√±o Black...  Yo tener algo que t√∫ tal vez querer.}{}{-4}{re 41, lf1 1, rp1001}{38}{}
+{13}{¬°Ehh!  Eso ser mala educaci√≥n Se√±o Black...  Yo tener algo que t√∫ tal vez querer.}{}{-4}{re -40, lf1 1, rp1001}{38}{}
+{14}{Uh...  ho-hola Se√±o Black.  ¬øYo preguntar algo?}{}{-4}{rp-1001, lf1 1}{}{fl 240}
+{15}{M√≠ querrer entrenar pa' ser Cartirista J√°bil...}{}{-4}{rp1001, tr5 -1}{30}{et5 241}
+{16}{M√≠ querrer entrenar pa' ser J√°bil en Silijo...}{}{-4}{rp1001, tr6 -1}{30}{et6 253}
+{17}{Uh... Se√±o Black...  Yo tener algo que t√∫ tal vez querer.}{}{-4}{GF2387 1}{}{co, fl 265}
+{18}{M√≠ querrer entrenar pa' ser J√°bil en Pu√±ilada...}{}{-4}{rp1001, tr4 -1}{30}{et4 266}
 {19}{E:}{}{1}{}{0}{}
-{20}{Yo soy el Sr. Black. ø...QuÈ querÈis?}{Yo soy el Sr. Black. ø...QuÈ querÈis?}{}{}{}{lf1 1}
-{21}{Tengo algo en lo que podrÌais estar interesado.}{}{5}{rp1001}{38}{}
-{22}{øQuÈ podÈis decirme sobre ese lugar?}{}{5}{rp-1001}{}{fl 240}
-{23}{øPodÈis entrenarme para ser H·bil en Carterista?}{}{5}{rp1001, tr5 1, tr5 -1, sk5 10}{241}{}
-{24}{øPodÈis entrenarme para ser H·bil en Sigilo?}{}{5}{rp1001, tr6 1, tr6 -1, sk6 10}{253}{}
-{25}{Yo tener algo que t˙ tal vez querer...}{}{-4}{rp1001}{38}{}
-{26}{øT˙ hablar mÌ sobre esze szitio?}{}{-4}{rp-1001}{}{fl 240}
-{27}{MÌ querrer entrenar pa' ser Cartirista J·bil...}{}{-4}{rp1001, tr5 1, tr5 -1, sk5 10}{241}{}
-{28}{MÌ querrer entrenar para ser J·bil en Silijo...}{}{-4}{rp1001, tr6 1, tr6 -1, sk6 10}{253}{}
+{20}{Yo soy el Sr. Black. ¬ø...Qu√© quer√©is?}{Yo soy el Sr. Black. ¬ø...Qu√© quer√©is?}{}{}{}{lf1 1}
+{21}{Tengo algo en lo que podr√≠ais estar interesado.}{}{5}{rp1001}{38}{}
+{22}{¬øQu√© pod√©is decirme sobre ese lugar?}{}{5}{rp-1001}{}{fl 240}
+{23}{¬øPod√©is entrenarme para ser H√°bil en Carterista?}{}{5}{rp1001, tr5 1, tr5 -1, sk5 10}{241}{}
+{24}{¬øPod√©is entrenarme para ser H√°bil en Sigilo?}{}{5}{rp1001, tr6 1, tr6 -1, sk6 10}{253}{}
+{25}{Yo tener algo que t√∫ tal vez querer...}{}{-4}{rp1001}{38}{}
+{26}{¬øT√∫ hablar m√≠ sobre esze szitio?}{}{-4}{rp-1001}{}{fl 240}
+{27}{M√≠ querrer entrenar pa' ser Cartirista J√°bil...}{}{-4}{rp1001, tr5 1, tr5 -1, sk5 10}{241}{}
+{28}{M√≠ querrer entrenar para ser J√°bil en Silijo...}{}{-4}{rp1001, tr6 1, tr6 -1, sk6 10}{253}{}
 {29}{E:}{}{1}{}{0}{}
-{30}{øHay algo m·s?}{øHay algo m·s?}{}{}{}{}
-{31}{Tengo algo en lo que podrÌais estar interesado.}{}{5}{rp1001}{38}{}
-{32}{øPodÈis entrenarme para ser H·bil en Carterista?}{}{5}{rp1001, tr5 1, tr5 -1, sk5 10}{241}{}
-{33}{øPodÈis entrenarme para ser H·bil en Sigilo?}{}{5}{rp1001, tr6 1, tr6 -1, sk6 10}{253}{}
-{34}{Yo tener algo que t˙ tal vez querer...}{}{-4}{rp1001}{38}{}
-{35}{MÌ querrer entrenar pa' ser Cartirista J·bil...}{}{-4}{rp1001, tr5 1, tr5 -1, sk5 10}{241}{}
-{36}{MÌ querrer entrenar para ser J·bil en Silijo...}{}{-4}{rp1001, tr6 1, tr6 -1, sk6 10}{253}{}
+{30}{¬øHay algo m√°s?}{¬øHay algo m√°s?}{}{}{}{}
+{31}{Tengo algo en lo que podr√≠ais estar interesado.}{}{5}{rp1001}{38}{}
+{32}{¬øPod√©is entrenarme para ser H√°bil en Carterista?}{}{5}{rp1001, tr5 1, tr5 -1, sk5 10}{241}{}
+{33}{¬øPod√©is entrenarme para ser H√°bil en Sigilo?}{}{5}{rp1001, tr6 1, tr6 -1, sk6 10}{253}{}
+{34}{Yo tener algo que t√∫ tal vez querer...}{}{-4}{rp1001}{38}{}
+{35}{M√≠ querrer entrenar pa' ser Cartirista J√°bil...}{}{-4}{rp1001, tr5 1, tr5 -1, sk5 10}{241}{}
+{36}{M√≠ querrer entrenar para ser J√°bil en Silijo...}{}{-4}{rp1001, tr6 1, tr6 -1, sk6 10}{253}{}
 {37}{E:}{}{1}{}{0}{}
-{38}{øQuÈ tenÈis?}{øQuÈ tenÈis?}{}{}{}{}
-{39}{Tengo el Artefacto TecnolÛgico de Heron.}{}{5}{ru1144, rq-1144, in5670}{90}{}
-{40}{RecuperÈ la PociÛn del M·s Oscuro Poder.}{}{5}{ru1142, rq-1142, in3604}{96}{}
+{38}{¬øQu√© ten√©is?}{¬øQu√© ten√©is?}{}{}{}{}
+{39}{Tengo el Artefacto Tecnol√≥gico de Heron.}{}{5}{ru1144, rq-1144, in5670}{90}{}
+{40}{Recuper√© la Poci√≥n del M√°s Oscuro Poder.}{}{5}{ru1142, rq-1142, in3604}{96}{}
 {41}{Tengo la Esencia del Fuego Fatuo.}{}{5}{ru1133, rq-1133, in5643}{102}{}
-{42}{Tengo los planos de la Pistola de CaÒÛn M˙ltiple de Schreck.}{}{5}{ru1135, rq-1135, in5245}{108}{}
+{42}{Tengo los planos de la Pistola de Ca√±√≥n M√∫ltiple de Schreck.}{}{5}{ru1135, rq-1135, in5245}{108}{}
 {43}{Tengo el veneno del Wyvern del Olvido.}{}{5}{ru1134, rq-1134, in3606}{114}{}
 {44}{Tengo el agua de Napha.}{}{5}{ru1132, rq-1132, in3607}{120}{}
-{45}{Tengo los rubÌes perfectos de los enanos.}{}{5}{ru1136, rq-1136, in5672}{126}{}
-{46}{Tengo el medallÛn de la suerte.}{}{5}{ru1137, rq-1137, in2828}{132}{}
-{47}{Tengo la caja de m˙sica de Madam Lil.}{}{5}{ru1139, rq-1139, in5630}{138}{}
+{45}{Tengo los rub√≠es perfectos de los enanos.}{}{5}{ru1136, rq-1136, in5672}{126}{}
+{46}{Tengo el medall√≥n de la suerte.}{}{5}{ru1137, rq-1137, in2828}{132}{}
+{47}{Tengo la caja de m√∫sica de Madam Lil.}{}{5}{ru1139, rq-1139, in5630}{138}{}
 {48}{Tengo las joyas de Cassie.}{}{5}{ru1143, rq-1143, in5673}{144}{}
 {49}{Tengo el tesoro hundido.}{}{5}{ru1130, rq-1130, in5674}{150}{}
 {50}{Tengo la espada de la Derian Ka.}{}{5}{ru1138, rq-1138, in2025}{156}{}
@@ -52,14 +52,14 @@
 {52}{Tengo el espejo encantado.}{}{5}{ru1131, rq-1131, in5675}{168}{}
 {53}{Tengo la joya de Hebe.}{}{5}{ru1140, rq-1140, in2830}{174}{}
 {64}{Yo tener Enema de la Gansa Real.}{}{-4}{ru1144, rq-1144, in5670}{90}{}
-{65}{Yo tener PoszciÛn del Os juro Poder.}{}{-4}{ru1142, rq-1142, in3604}{96}{}
+{65}{Yo tener Poszci√≥n del Os juro Poder.}{}{-4}{ru1142, rq-1142, in3604}{96}{}
 {66}{Yo tener Desensia del Juego Fatuo.}{}{-4}{ru1133, rq-1133, in5643}{102}{}
 {67}{Yo tener planos de pistola de Shrek.}{}{-4}{ru1135, rq-1135, in5245}{108}{}
 {68}{Yo tener vineno Guiver Mordido.}{}{-4}{ru1134, rq-1134, in3606}{114}{}
 {69}{Yo tener agua de Nafa.}{}{-4}{ru1132, rq-1132, in3607}{120}{}
-{70}{Yo tener prefestosz enanosz con rubÌesz.}{}{-4}{ru1136, rq-1136, in5672}{126}{}
-{71}{Yo tener medallÛn de suedte.}{}{-4}{ru1137, rq-1137, in2828}{132}{}
-{72}{Yo tener caja m˙szica de Madume Lil.}{}{-4}{ru1139, rq-1139, in5630}{138}{}
+{70}{Yo tener prefestosz enanosz con rub√≠esz.}{}{-4}{ru1136, rq-1136, in5672}{126}{}
+{71}{Yo tener medall√≥n de suedte.}{}{-4}{ru1137, rq-1137, in2828}{132}{}
+{72}{Yo tener caja m√∫szica de Madume Lil.}{}{-4}{ru1139, rq-1139, in5630}{138}{}
 {73}{Yo tener joyasz Casi.}{}{-4}{ru1143, rq-1143, in5673}{144}{}
 {74}{Yo tener tres doros fundido.}{}{-4}{ru1130, rq-1130, in5674}{150}{}
 {75}{Yo tener espada del Damian Kau.}{}{-4}{ru1138, rq-1138, in2025}{156}{}
@@ -67,132 +67,132 @@
 {77}{Yo tener el espejo.}{}{-4}{ru1131, rq-1131, in5675}{168}{}
 {78}{Yo tener la choya de Haba.}{}{-4}{ru1140, rq-1140, in2830}{174}{}
 {89}{F:}{}{1}{}{0}{}
-{90}{SÌ... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 500 monedas. AquÌ est·n @pcname@. Buen trabajo.}{SÌ... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 500 monedas. AquÌ est·n @pcname@. Buen trabajo.}{}{}{}{$$500, rq1144, in5670, xp5}
-{91}{Es un placer. AdiÛs @npcname@.}{}{5}{}{0}{}
-{92}{Gracias. Tengo algo m·s...}{}{5}{}{38}{}
-{93}{Gdacias. A-diÛs.}{}{-4}{}{0}{}
-{94}{Gdacias. MÌ tener m·sz...}{}{-4}{}{38}{}
+{90}{S√≠... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 500 monedas. Aqu√≠ est√°n @pcname@. Buen trabajo.}{S√≠... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 500 monedas. Aqu√≠ est√°n @pcname@. Buen trabajo.}{}{}{}{$$500, rq1144, in5670, xp5}
+{91}{Es un placer. Adi√≥s @npcname@.}{}{5}{}{0}{}
+{92}{Gracias. Tengo algo m√°s...}{}{5}{}{38}{}
+{93}{Gdacias. A-di√≥s.}{}{-4}{}{0}{}
+{94}{Gdacias. M√≠ tener m√°sz...}{}{-4}{}{38}{}
 {95}{E:}{}{1}{}{0}{}
-{96}{SÌ... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 500 monedas. AquÌ est·n @pcname@. Buen trabajo.}{SÌ... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 500 monedas. AquÌ est·n @pcname@. Buen trabajo.}{}{}{}{$$500, rq1142, in3604, xp5}
-{97}{Es un placer. AdiÛs @npcname@.}{}{5}{}{0}{}
-{98}{Gracias. Tengo algo m·s...}{}{5}{}{38}{}
-{99}{Gdacias. A-diÛs.}{}{-4}{}{0}{}
-{100}{Gdacias. MÌ tener m·sz...}{}{-4}{}{38}{}
+{96}{S√≠... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 500 monedas. Aqu√≠ est√°n @pcname@. Buen trabajo.}{S√≠... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 500 monedas. Aqu√≠ est√°n @pcname@. Buen trabajo.}{}{}{}{$$500, rq1142, in3604, xp5}
+{97}{Es un placer. Adi√≥s @npcname@.}{}{5}{}{0}{}
+{98}{Gracias. Tengo algo m√°s...}{}{5}{}{38}{}
+{99}{Gdacias. A-di√≥s.}{}{-4}{}{0}{}
+{100}{Gdacias. M√≠ tener m√°sz...}{}{-4}{}{38}{}
 {101}{E:}{}{1}{}{0}{}
-{102}{SÌ... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros.  Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 200 monedas.  AquÌ est·n @pcname@.  Buen trabajo.}{SÌ... Hemos estado esperando la llegada de este objeto.  Os agradecemos que lo hay·is recuperado para nosotros.  Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 200 monedas.  AquÌ est·n @pcname@.  Buen trabajo.}{}{}{}{$$200, rq1133, in5643, xp2}
-{103}{Es un placer. AdiÛs @npcname@.}{}{5}{}{0}{}
-{104}{Gracias.  Tengo algo m·s...}{}{5}{}{38}{}
-{105}{Gdacias. A-diÛs.}{}{-4}{}{0}{}
-{106}{Gdacias. MÌ tener m·sz...}{}{-4}{}{38}{}
+{102}{S√≠... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros.  Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 200 monedas.  Aqu√≠ est√°n @pcname@.  Buen trabajo.}{S√≠... Hemos estado esperando la llegada de este objeto.  Os agradecemos que lo hay√°is recuperado para nosotros.  Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 200 monedas.  Aqu√≠ est√°n @pcname@.  Buen trabajo.}{}{}{}{$$200, rq1133, in5643, xp2}
+{103}{Es un placer. Adi√≥s @npcname@.}{}{5}{}{0}{}
+{104}{Gracias.  Tengo algo m√°s...}{}{5}{}{38}{}
+{105}{Gdacias. A-di√≥s.}{}{-4}{}{0}{}
+{106}{Gdacias. M√≠ tener m√°sz...}{}{-4}{}{38}{}
 {107}{E:}{}{1}{}{0}{}
-{108}{SÌ... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros.  Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 400 monedas. AquÌ est·n @pcname@.  Buen trabajo.}{SÌ... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 400 monedas.  AquÌ est·n @pcname@.  buen trabajo.}{}{}{}{$$400, rq1135, in5245, xp4}
-{109}{Es un placer. AdiÛs @npcname@.}{}{5}{}{0}{}
-{110}{Gracias. Tengo algo m·s...}{}{5}{}{38}{}
-{111}{Gdacias. A-diÛs.}{}{-4}{}{0}{}
-{112}{Gdacias. MÌ tener m·sz...}{}{-4}{}{38}{}
+{108}{S√≠... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros.  Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 400 monedas. Aqu√≠ est√°n @pcname@.  Buen trabajo.}{S√≠... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 400 monedas.  Aqu√≠ est√°n @pcname@.  buen trabajo.}{}{}{}{$$400, rq1135, in5245, xp4}
+{109}{Es un placer. Adi√≥s @npcname@.}{}{5}{}{0}{}
+{110}{Gracias. Tengo algo m√°s...}{}{5}{}{38}{}
+{111}{Gdacias. A-di√≥s.}{}{-4}{}{0}{}
+{112}{Gdacias. M√≠ tener m√°sz...}{}{-4}{}{38}{}
 {113}{E:}{}{1}{}{0}{}
-{114}{SÌ...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros.  Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 200 monedas.  AquÌ est·n @pcname@.  Buen trabajo.}{SÌ...  Hemos estado esperando la llegada de este objeto.  Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 200 monedas. AquÌ est·n @pcname@.  Buen trabajo.}{}{}{}{$$200, rq1134, in3606, xp2}
-{115}{Es un placer. AdiÛs @npcname@.}{}{5}{}{0}{}
-{116}{Gracias. Tengo algo m·s...}{}{5}{}{38}{}
-{117}{Gdacias. A-diÛs.}{}{-4}{}{0}{}
-{118}{Gdacias. MÌ tener m·sz...}{}{-4}{}{38}{}
+{114}{S√≠...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros.  Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 200 monedas.  Aqu√≠ est√°n @pcname@.  Buen trabajo.}{S√≠...  Hemos estado esperando la llegada de este objeto.  Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 200 monedas. Aqu√≠ est√°n @pcname@.  Buen trabajo.}{}{}{}{$$200, rq1134, in3606, xp2}
+{115}{Es un placer. Adi√≥s @npcname@.}{}{5}{}{0}{}
+{116}{Gracias. Tengo algo m√°s...}{}{5}{}{38}{}
+{117}{Gdacias. A-di√≥s.}{}{-4}{}{0}{}
+{118}{Gdacias. M√≠ tener m√°sz...}{}{-4}{}{38}{}
 {119}{E:}{}{1}{}{0}{}
-{120}{SÌ...  Hemos estado esperando la llegada de este objeto.  Os agradecemos que lo hay·is recuperado para nosotros.  Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 150 monedas.  AquÌ est·n @pcname@.  Buen trabajo.}{SÌ...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros.  Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 150 monedas.  AquÌ est·n @pcname@. Buen trabajo.}{}{}{}{$$150, rq1132, in3607, xp2}
-{121}{Es un placer. AdiÛs @npcname@.}{}{5}{}{0}{}
-{122}{Gracias. Tengo algo m·s...}{}{5}{}{38}{}
-{123}{Gdacias. A-diÛs.}{}{-4}{}{0}{}
-{124}{Gdacias.  Mi tener m·s...}{}{-4}{}{38}{}
+{120}{S√≠...  Hemos estado esperando la llegada de este objeto.  Os agradecemos que lo hay√°is recuperado para nosotros.  Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 150 monedas.  Aqu√≠ est√°n @pcname@.  Buen trabajo.}{S√≠...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros.  Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 150 monedas.  Aqu√≠ est√°n @pcname@. Buen trabajo.}{}{}{}{$$150, rq1132, in3607, xp2}
+{121}{Es un placer. Adi√≥s @npcname@.}{}{5}{}{0}{}
+{122}{Gracias. Tengo algo m√°s...}{}{5}{}{38}{}
+{123}{Gdacias. A-di√≥s.}{}{-4}{}{0}{}
+{124}{Gdacias.  Mi tener m√°s...}{}{-4}{}{38}{}
 {125}{E:}{}{1}{}{0}{}
-{126}{SÌ... Hemos estado esperando la llegada de estas gemas. Os agradecemos que lo hay·is recuperado para nosotros.  Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 500 monedas. AquÌ est·n @pcname@.  Buen trabajo.}{SÌ...  Hemos estado esperando la llegada de estas gemas. Os agradecemos que lo hay·is recuperado para nosotros.  Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 500 monedas.  AquÌ est·n @pcname@.  Buen trabajo.}{}{}{}{$$500, rq1136, in5672, xp3}
-{127}{Es un placer. AdiÛs @npcname@.}{}{5}{}{0}{}
-{128}{Gracias. Tengo algo m·s...}{}{5}{}{38}{}
-{129}{Gdacias. A-diÛs.}{}{-4}{}{0}{}
-{130}{Gdacias. MÌ tener m·sz...}{}{-4}{}{38}{}
+{126}{S√≠... Hemos estado esperando la llegada de estas gemas. Os agradecemos que lo hay√°is recuperado para nosotros.  Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 500 monedas. Aqu√≠ est√°n @pcname@.  Buen trabajo.}{S√≠...  Hemos estado esperando la llegada de estas gemas. Os agradecemos que lo hay√°is recuperado para nosotros.  Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 500 monedas.  Aqu√≠ est√°n @pcname@.  Buen trabajo.}{}{}{}{$$500, rq1136, in5672, xp3}
+{127}{Es un placer. Adi√≥s @npcname@.}{}{5}{}{0}{}
+{128}{Gracias. Tengo algo m√°s...}{}{5}{}{38}{}
+{129}{Gdacias. A-di√≥s.}{}{-4}{}{0}{}
+{130}{Gdacias. M√≠ tener m√°sz...}{}{-4}{}{38}{}
 {131}{E:}{}{1}{}{0}{}
-{132}{SÌ... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros.  Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 150 monedas. AquÌ est·n @pcname@.  Buen trabajo.}{SÌ... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 150 monedas. AquÌ est·n @pcname@.  Buen trabajo.}{}{}{}{$$150, rq1137, in2828, xp2}
-{133}{Es un placer. AdiÛs @npcname@.}{}{5}{}{0}{}
-{134}{Gracias. Tengo algo m·s...}{}{5}{}{38}{}
-{135}{Gdacias. A-diÛs.}{}{-4}{}{0}{}
-{136}{Gdacias.  MÌ tener m·sz...}{}{-4}{}{38}{}
+{132}{S√≠... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros.  Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 150 monedas. Aqu√≠ est√°n @pcname@.  Buen trabajo.}{S√≠... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 150 monedas. Aqu√≠ est√°n @pcname@.  Buen trabajo.}{}{}{}{$$150, rq1137, in2828, xp2}
+{133}{Es un placer. Adi√≥s @npcname@.}{}{5}{}{0}{}
+{134}{Gracias. Tengo algo m√°s...}{}{5}{}{38}{}
+{135}{Gdacias. A-di√≥s.}{}{-4}{}{0}{}
+{136}{Gdacias.  M√≠ tener m√°sz...}{}{-4}{}{38}{}
 {137}{E:}{}{1}{}{0}{}
-{138}{SÌ... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros.  Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 150 monedas. AquÌ est·n @pcname@.  Buen trabajo.}{SÌ... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 150 monedas. AquÌ est·n @pcname@.  Buen trabajo.}{}{}{}{$$150, rq1139, in5630, xp5}
-{139}{Es un placer. AdiÛs @npcname@.}{}{5}{}{0}{}
-{140}{Gracias.  Tengo algo m·s...}{}{5}{}{38}{}
-{141}{Gdacias. A-diÛs.}{}{-4}{}{0}{}
-{142}{Gdacias.  MÌ tener m·sz...}{}{-4}{}{38}{}
+{138}{S√≠... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros.  Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 150 monedas. Aqu√≠ est√°n @pcname@.  Buen trabajo.}{S√≠... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 150 monedas. Aqu√≠ est√°n @pcname@.  Buen trabajo.}{}{}{}{$$150, rq1139, in5630, xp5}
+{139}{Es un placer. Adi√≥s @npcname@.}{}{5}{}{0}{}
+{140}{Gracias.  Tengo algo m√°s...}{}{5}{}{38}{}
+{141}{Gdacias. A-di√≥s.}{}{-4}{}{0}{}
+{142}{Gdacias.  M√≠ tener m√°sz...}{}{-4}{}{38}{}
 {143}{E:}{}{1}{}{0}{}
-{144}{SÌ...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 400 monedas. AquÌ est·n @pcname@.  Buen trabajo.}{SÌ...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 400 monedas.  AquÌ est·n @pcname@.  Buen trabajo.}{}{}{}{$$400, rq1143, in5673, xp4}
-{145}{Es un placer. AdiÛs @npcname@.}{}{5}{}{0}{}
-{146}{Gracias.  Tengo algo m·s...}{}{5}{}{38}{}
-{147}{Gdacias. A-diÛs.}{}{-4}{}{0}{}
-{148}{Gdacias.  MÌ tener m·sz...}{}{-4}{}{38}{}
+{144}{S√≠...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 400 monedas. Aqu√≠ est√°n @pcname@.  Buen trabajo.}{S√≠...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 400 monedas.  Aqu√≠ est√°n @pcname@.  Buen trabajo.}{}{}{}{$$400, rq1143, in5673, xp4}
+{145}{Es un placer. Adi√≥s @npcname@.}{}{5}{}{0}{}
+{146}{Gracias.  Tengo algo m√°s...}{}{5}{}{38}{}
+{147}{Gdacias. A-di√≥s.}{}{-4}{}{0}{}
+{148}{Gdacias.  M√≠ tener m√°sz...}{}{-4}{}{38}{}
 {149}{E:}{}{1}{}{0}{}
-{150}{SÌ...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 350 monedas. AquÌ est·n @pcname@.  Buen trabajo.}{SÌ...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 350 monedas.  AquÌ est·n @pcname@.  Buen trabajo.}{}{}{}{$$350, rq1130, in5674, xp1}
-{151}{Es un placer. AdiÛs @npcname@.}{}{5}{}{0}{}
-{152}{Gracias.  Tengo algo m·s...}{}{5}{}{38}{}
-{153}{Gdacias. A-diÛs.}{}{-4}{}{0}{}
-{154}{Gdacias.  MÌ tener m·sz...}{}{-4}{}{38}{}
+{150}{S√≠...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 350 monedas. Aqu√≠ est√°n @pcname@.  Buen trabajo.}{S√≠...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 350 monedas.  Aqu√≠ est√°n @pcname@.  Buen trabajo.}{}{}{}{$$350, rq1130, in5674, xp1}
+{151}{Es un placer. Adi√≥s @npcname@.}{}{5}{}{0}{}
+{152}{Gracias.  Tengo algo m√°s...}{}{5}{}{38}{}
+{153}{Gdacias. A-di√≥s.}{}{-4}{}{0}{}
+{154}{Gdacias.  M√≠ tener m√°sz...}{}{-4}{}{38}{}
 {155}{E:}{}{1}{}{0}{}
-{156}{SÌ...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 500 monedas. AquÌ est·n @pcname@.  Buen trabajo.}{SÌ... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros.  Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 500 monedas. AquÌ est·n @pcname@. Buen trabajo.}{}{}{}{$$500, rq1138, in2025, xp4}
-{157}{Es un placer. AdiÛs @npcname@.}{}{5}{}{0}{}
-{158}{Gracias. Tengo algo m·s...}{}{5}{}{38}{}
-{159}{Gdacias. A-diÛs.}{}{-4}{}{0}{}
-{160}{Gdacias. MÌ tener m·sz...}{}{-4}{}{38}{}
+{156}{S√≠...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 500 monedas. Aqu√≠ est√°n @pcname@.  Buen trabajo.}{S√≠... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros.  Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 500 monedas. Aqu√≠ est√°n @pcname@. Buen trabajo.}{}{}{}{$$500, rq1138, in2025, xp4}
+{157}{Es un placer. Adi√≥s @npcname@.}{}{5}{}{0}{}
+{158}{Gracias. Tengo algo m√°s...}{}{5}{}{38}{}
+{159}{Gdacias. A-di√≥s.}{}{-4}{}{0}{}
+{160}{Gdacias. M√≠ tener m√°sz...}{}{-4}{}{38}{}
 {161}{E:}{}{1}{}{0}{}
-{162}{SÌ...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 200 monedas.  AquÌ est·n @pcname@.  Buen trabajo.}{SÌ... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros.  Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 200 monedas.  AquÌ est·n @pcname@.  Buen trabajo.}{}{}{}{$$200, rq1141, in2829, xp5}
-{163}{Es un placer. AdiÛs @npcname@.}{}{5}{}{0}{}
-{164}{Gracias. Tengo algo m·s...}{}{5}{}{38}{}
-{165}{Gdacias. A-diÛs.}{}{-4}{}{0}{}
-{166}{Gdacias. MÌ tener m·sz...}{}{-4}{}{38}{}
+{162}{S√≠...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 200 monedas.  Aqu√≠ est√°n @pcname@.  Buen trabajo.}{S√≠... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros.  Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 200 monedas.  Aqu√≠ est√°n @pcname@.  Buen trabajo.}{}{}{}{$$200, rq1141, in2829, xp5}
+{163}{Es un placer. Adi√≥s @npcname@.}{}{5}{}{0}{}
+{164}{Gracias. Tengo algo m√°s...}{}{5}{}{38}{}
+{165}{Gdacias. A-di√≥s.}{}{-4}{}{0}{}
+{166}{Gdacias. M√≠ tener m√°sz...}{}{-4}{}{38}{}
 {167}{E:}{}{1}{}{0}{}
-{168}{SÌ...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 100 monedas. AquÌ est·n @pcname@.  Buen trabajo.}{SÌ... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 100 monedas.  AquÌ est·n @pcname@.  Buen trabajo.}{}{}{}{$$100, rq1131, in5675, xp2}
-{169}{Es un placer. AdiÛs @npcname@.}{}{5}{}{0}{}
-{170}{Gracias. Tengo algo m·s...}{}{5}{}{38}{}
-{171}{Gdacias. A-diÛs.}{}{-4}{}{0}{}
-{172}{Gracias. Tengo algo m·s...}{}{-4}{}{38}{}
+{168}{S√≠...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 100 monedas. Aqu√≠ est√°n @pcname@.  Buen trabajo.}{S√≠... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 100 monedas.  Aqu√≠ est√°n @pcname@.  Buen trabajo.}{}{}{}{$$100, rq1131, in5675, xp2}
+{169}{Es un placer. Adi√≥s @npcname@.}{}{5}{}{0}{}
+{170}{Gracias. Tengo algo m√°s...}{}{5}{}{38}{}
+{171}{Gdacias. A-di√≥s.}{}{-4}{}{0}{}
+{172}{Gracias. Tengo algo m√°s...}{}{-4}{}{38}{}
 {173}{E:}{}{1}{}{0}{}
-{174}{SÌ...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 500 monedas. AquÌ est·n @pcname@.  Buen trabajo.}{SÌ... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay·is recuperado para nosotros. Los Clandestinos est·n pagando unos honorarios al que lo descubra, de 500 monedas.  AquÌ est·n @pcname@.  Buen trabajo.}{}{}{}{$$500, rq1140, in2830, xp4}
-{175}{Es un placer. AdiÛs @npcname@.}{}{5}{}{0}{}
-{176}{Gracias. Tengo algo m·s...}{}{5}{}{38}{}
-{177}{Gdacias. A-diÛs.}{}{-4}{}{0}{}
-{178}{Gracias. Tengo algo m·s...}{}{-4}{}{38}{}
+{174}{S√≠...  Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 500 monedas. Aqu√≠ est√°n @pcname@.  Buen trabajo.}{S√≠... Hemos estado esperando la llegada de este objeto. Os agradecemos que lo hay√°is recuperado para nosotros. Los Clandestinos est√°n pagando unos honorarios al que lo descubra, de 500 monedas.  Aqu√≠ est√°n @pcname@.  Buen trabajo.}{}{}{}{$$500, rq1140, in2830, xp4}
+{175}{Es un placer. Adi√≥s @npcname@.}{}{5}{}{0}{}
+{176}{Gracias. Tengo algo m√°s...}{}{5}{}{38}{}
+{177}{Gdacias. A-di√≥s.}{}{-4}{}{0}{}
+{178}{Gracias. Tengo algo m√°s...}{}{-4}{}{38}{}
 {179}{E:}{}{1}{}{0}{}
-{240}{[Parece enfadado]  Escucha amigo... No tengo tiempo para tus interrupciones.  Si necesitas ayuda, habla con el tendero.  AdiÛs.}{[Parece enfadado]  Escucha mujer... No tengo tiempo para tus interrupciones.  Si necesitas ayuda, habla con el tendero.  AdiÛs.}{}{}{}{}
-{241}{SÌ. En efecto, yo puedo daros un entrenamiento para ser un Carterista H·bil. La tarifa es de 500 monedas.  øOs interesa?}{SÌ. En efecto, yo puedo daros un entrenamiento para ser una Carterista H·bil. La tarifa es de 500 monedas.  øOs interesa?}{}{}{}{}
-{242}{SÌ. AquÌ est· el dinero. [Le das el dinero]}{}{5}{$$500}{247}{}
-{243}{Primero necesito reunir algo de dinero.  VolverÈ.}{}{5}{$$-499}{0}{}
-{244}{Uh...  SÌ. AquÌ dinero. [Le das el dinero]}{}{-4}{$$500}{247}{}
-{245}{MÌ no tener dinero. MÌ volver.}{}{-4}{$$-499}{0}{}
+{240}{[Parece enfadado]  Escucha amigo... No tengo tiempo para tus interrupciones.  Si necesitas ayuda, habla con el tendero.  Adi√≥s.}{[Parece enfadado]  Escucha mujer... No tengo tiempo para tus interrupciones.  Si necesitas ayuda, habla con el tendero.  Adi√≥s.}{}{}{}{}
+{241}{S√≠. En efecto, yo puedo daros un entrenamiento para ser un Carterista H√°bil. La tarifa es de 500 monedas.  ¬øOs interesa?}{S√≠. En efecto, yo puedo daros un entrenamiento para ser una Carterista H√°bil. La tarifa es de 500 monedas.  ¬øOs interesa?}{}{}{}{}
+{242}{S√≠. Aqu√≠ est√° el dinero. [Le das el dinero]}{}{5}{$$500}{247}{}
+{243}{Primero necesito reunir algo de dinero.  Volver√©.}{}{5}{$$-499}{0}{}
+{244}{Uh...  S√≠. Aqu√≠ dinero. [Le das el dinero]}{}{-4}{$$500}{247}{}
+{245}{M√≠ no tener dinero. M√≠ volver.}{}{-4}{$$-499}{0}{}
 {246}{F:}{}{1}{}{0}{}
-{247}{Gracias @pcname@.  [Le lleva unos instantes revisar tus habilidades y enseÒarte algunas nuevas tÈcnicas]  Ahora ya sois un Carterista H·bil. Si querÈis llegar a tener la MaestrÌa en el oficio, tendrÈis que buscar a Sammie White.  …l est· aquÌ, en Tarant, y normalmente podrÈis encontrarle cerca de Kensington Park. ...Ojal· vuestras habilidades reciÈn adquiridas os aporten mucho dinero.}{Gracias @pcname@.  [Le lleva unos instantes revisar tus habilidades y enseÒarte algunas nuevas tÈcnicas]  Ahora ya sois una Carterista H·bil. Si querÈis llegar a tener la MaestrÌa en el oficio, tendrÈis que buscar a Sammie White.  …l est· aquÌ, en Tarant, y normalmente podrÈis encontrarle cerca de Kensington Park. ...Ojal· vuestras habilidades reciÈn adquiridas os aporten mucho dinero.}{}{}{}{$$-500, tr5 2, ru2160}
-{248}{Gracias. AdiÛs.}{}{5}{}{0}{}
-{249}{Gracias. Tengo algo en lo que podrÌais estar interesado.}{}{5}{}{38}{}
-{250}{Gdacias. A-diÛs.}{}{-4}{}{0}{}
-{251}{Gdacias.  Yo tener algo que t˙ tal vez querer.}{}{-4}{}{38}{}
+{247}{Gracias @pcname@.  [Le lleva unos instantes revisar tus habilidades y ense√±arte algunas nuevas t√©cnicas]  Ahora ya sois un Carterista H√°bil. Si quer√©is llegar a tener la Maestr√≠a en el oficio, tendr√©is que buscar a Sammie White.  √âl est√° aqu√≠, en Tarant, y normalmente podr√©is encontrarle cerca de Kensington Park. ...Ojal√° vuestras habilidades reci√©n adquiridas os aporten mucho dinero.}{Gracias @pcname@.  [Le lleva unos instantes revisar tus habilidades y ense√±arte algunas nuevas t√©cnicas]  Ahora ya sois una Carterista H√°bil. Si quer√©is llegar a tener la Maestr√≠a en el oficio, tendr√©is que buscar a Sammie White.  √âl est√° aqu√≠, en Tarant, y normalmente podr√©is encontrarle cerca de Kensington Park. ...Ojal√° vuestras habilidades reci√©n adquiridas os aporten mucho dinero.}{}{}{}{$$-500, tr5 2, ru2160}
+{248}{Gracias. Adi√≥s.}{}{5}{}{0}{}
+{249}{Gracias. Tengo algo en lo que podr√≠ais estar interesado.}{}{5}{}{38}{}
+{250}{Gdacias. A-di√≥s.}{}{-4}{}{0}{}
+{251}{Gdacias.  Yo tener algo que t√∫ tal vez querer.}{}{-4}{}{38}{}
 {252}{E:}{}{1}{}{0}{}
-{253}{SÌ.  Puedo daros un entrenamiento H·bil en Sigilo.  La tarifa es de 500 monedas. øOs interesa?}{SÌ.  Puedo daros un entrenamiento H·bil en Sigilo.  La tarifa es de 500 monedas. øOs interesa?}{}{}{}{}
-{254}{SÌ. AquÌ est· el dinero. [Le das el dinero]}{}{5}{$$500}{259}{}
-{255}{Necesito conseguir algunas monedas m·s. VolverÈ.}{}{5}{$$-499}{0}{}
-{256}{Uh... SÌ. AquÌ monedas.  [Le das el dinero]}{}{-4}{$$500}{259}{}
-{257}{MÌ no llevar monedas. MÌ volver.}{}{-4}{$$-499}{0}{}
+{253}{S√≠.  Puedo daros un entrenamiento H√°bil en Sigilo.  La tarifa es de 500 monedas. ¬øOs interesa?}{S√≠.  Puedo daros un entrenamiento H√°bil en Sigilo.  La tarifa es de 500 monedas. ¬øOs interesa?}{}{}{}{}
+{254}{S√≠. Aqu√≠ est√° el dinero. [Le das el dinero]}{}{5}{$$500}{259}{}
+{255}{Necesito conseguir algunas monedas m√°s. Volver√©.}{}{5}{$$-499}{0}{}
+{256}{Uh... S√≠. Aqu√≠ monedas.  [Le das el dinero]}{}{-4}{$$500}{259}{}
+{257}{M√≠ no llevar monedas. M√≠ volver.}{}{-4}{$$-499}{0}{}
 {258}{F:}{}{1}{}{0}{}
-{259}{Gracias @pcname@.  [Le lleva unos instantes revisar tus habilidades y enseÒarte algunas nuevas tÈcnicas]  Ahora sois H·bil en Sigilo.  Tomad, coged esta nota.  Si alguna vez querÈis llegar a tener la MaestrÌa en Sigilo, tendrÈis que seguir las indicaciones de la nota para localizar al Maestro instructor.  Buena suerte, @pcname@. Estoy seguro de que vuestras nuevas habilidades impresionar·n a los Clandestinos.}{Gracias @pcname@.  [Le lleva unos instantes revisar tus habilidades y enseÒarte algunas nuevas tÈcnicas]  Ahora sois H·bil en Sigilo.  Tomad, coged esta nota.  Si alguna vez querÈis llegar a tener la MaestrÌa en Sigilo, tendrÈis que seguir las indicaciones de la nota para localizar al Maestro instructor.  Buena suerte, @pcname@. Estoy seguro de que vuestras nuevas habilidades impresionar·n a los Clandestinos.}{}{}{}{$$-500, tr6 2, ru2161, in-5233, qu1110 1}
-{260}{Gracias.  AdiÛs.}{}{5}{}{0}{}
-{261}{Gracias. Tengo algo en lo que podrÌais estar interesado.}{}{5}{}{38}{}
-{262}{Gdacias.  A-diÛs.}{}{-4}{}{0}{}
-{263}{Gdacias.  Yo tener algo que t˙ tal vez querer.}{}{-4}{}{38}{}
+{259}{Gracias @pcname@.  [Le lleva unos instantes revisar tus habilidades y ense√±arte algunas nuevas t√©cnicas]  Ahora sois H√°bil en Sigilo.  Tomad, coged esta nota.  Si alguna vez quer√©is llegar a tener la Maestr√≠a en Sigilo, tendr√©is que seguir las indicaciones de la nota para localizar al Maestro instructor.  Buena suerte, @pcname@. Estoy seguro de que vuestras nuevas habilidades impresionar√°n a los Clandestinos.}{Gracias @pcname@.  [Le lleva unos instantes revisar tus habilidades y ense√±arte algunas nuevas t√©cnicas]  Ahora sois H√°bil en Sigilo.  Tomad, coged esta nota.  Si alguna vez quer√©is llegar a tener la Maestr√≠a en Sigilo, tendr√©is que seguir las indicaciones de la nota para localizar al Maestro instructor.  Buena suerte, @pcname@. Estoy seguro de que vuestras nuevas habilidades impresionar√°n a los Clandestinos.}{}{}{}{$$-500, tr6 2, ru2161, in-5233, qu1110 1}
+{260}{Gracias.  Adi√≥s.}{}{5}{}{0}{}
+{261}{Gracias. Tengo algo en lo que podr√≠ais estar interesado.}{}{5}{}{38}{}
+{262}{Gdacias.  A-di√≥s.}{}{-4}{}{0}{}
+{263}{Gdacias.  Yo tener algo que t√∫ tal vez querer.}{}{-4}{}{38}{}
 {264}{E:}{}{1}{}{0}{}
-{265}{°Asesino! °Morir·s por lo que le hiciste al Sr. Razzia!}{°Asesina! °Morir·s por lo que le hiciste al Sr. Razzia!}{}{}{}{}
-{266}{SÌ. Puedo daros un entrenamiento H·bil en PuÒalada.  La tarifa es de 500 monedas. øOs interesa?}{SÌ. Puedo daros un entrenamiento H·bil en PuÒalada.  La tarifa es de 500 monedas. øOs interesa?}{}{}{}{}
-{267}{SÌ. AquÌ est· el dinero. [Le das el dinero]}{}{5}{$$500}{272}{}
-{268}{Primero necesito conseguir algo de dinero. VolverÈ.}{}{5}{$$-499}{0}{}
-{269}{Uh...  sÌ.  Tener monedas.  [Le das el dinero]}{}{-4}{$$500}{272}{}
-{270}{MÌ no tener monedas.  MÌ volver.}{}{-4}{$$-499}{0}{}
+{265}{¬°Asesino! ¬°Morir√°s por lo que le hiciste al Sr. Razzia!}{¬°Asesina! ¬°Morir√°s por lo que le hiciste al Sr. Razzia!}{}{}{}{}
+{266}{S√≠. Puedo daros un entrenamiento H√°bil en Pu√±alada.  La tarifa es de 500 monedas. ¬øOs interesa?}{S√≠. Puedo daros un entrenamiento H√°bil en Pu√±alada.  La tarifa es de 500 monedas. ¬øOs interesa?}{}{}{}{}
+{267}{S√≠. Aqu√≠ est√° el dinero. [Le das el dinero]}{}{5}{$$500}{272}{}
+{268}{Primero necesito conseguir algo de dinero. Volver√©.}{}{5}{$$-499}{0}{}
+{269}{Uh...  s√≠.  Tener monedas.  [Le das el dinero]}{}{-4}{$$500}{272}{}
+{270}{M√≠ no tener monedas.  M√≠ volver.}{}{-4}{$$-499}{0}{}
 {271}{F:}{}{1}{}{0}{}
-{272}{Gracias @pcname@.  [Le lleva unos instantes revisar tus habilidades y enseÒarte algunas nuevas tÈcnicas]  Ahora sois H·bil en PuÒalada. Si querÈis llegar a alcanzar la MaestrÌa, tenÈis que localizar al Dr. Edmund Craig. Est· escondido en alguna parte, despuÈs de un incidente reciente aquÌ en Tarant. Pero no sÈ donde...}{Gracias @pcname@.  [Le lleva unos instantes revisar tus habilidades y enseÒarte algunas nuevas tÈcnicas]  Ahora sois H·bil en PuÒalada. Si querÈis llegar a alcanzar la MaestrÌa, tenÈis que localizar al Dr. Edmund Craig. Est· escondido en alguna parte, despuÈs de un incidente reciente aquÌ en Tarant. Pero no sÈ donde..}{}{}{}{$$-500, tr4 2, ru2166}
-{273}{Gracias.  AdiÛs.}{}{5}{}{0}{}
-{274}{Gracias. Tengo algo en lo que podrÌais estar interesado.}{}{5}{}{38}{}
-{275}{Gdacias. A-diÛs.}{}{-4}{}{0}{}
-{276}{Gdacias.  Yo tener algo que t˙ tal vez querer..}{}{-4}{}{38}{}
+{272}{Gracias @pcname@.  [Le lleva unos instantes revisar tus habilidades y ense√±arte algunas nuevas t√©cnicas]  Ahora sois H√°bil en Pu√±alada. Si quer√©is llegar a alcanzar la Maestr√≠a, ten√©is que localizar al Dr. Edmund Craig. Est√° escondido en alguna parte, despu√©s de un incidente reciente aqu√≠ en Tarant. Pero no s√© donde...}{Gracias @pcname@.  [Le lleva unos instantes revisar tus habilidades y ense√±arte algunas nuevas t√©cnicas]  Ahora sois H√°bil en Pu√±alada. Si quer√©is llegar a alcanzar la Maestr√≠a, ten√©is que localizar al Dr. Edmund Craig. Est√° escondido en alguna parte, despu√©s de un incidente reciente aqu√≠ en Tarant. Pero no s√© donde..}{}{}{}{$$-500, tr4 2, ru2166}
+{273}{Gracias.  Adi√≥s.}{}{5}{}{0}{}
+{274}{Gracias. Tengo algo en lo que podr√≠ais estar interesado.}{}{5}{}{38}{}
+{275}{Gdacias. A-di√≥s.}{}{-4}{}{0}{}
+{276}{Gdacias.  Yo tener algo que t√∫ tal vez querer..}{}{-4}{}{38}{}
 {277}{E:}{}{1}{}{0}{}
 

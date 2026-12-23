@@ -1,85 +1,85 @@
 {1}{G:}{G:}{}{}{}{ }
-{2}{¿Eres Fahrkus?}{}{5}{lf1 0, re41, lf5 0}{20}{lf1 1 }
-{3}{Creo que no te he oído bien...}{}{5}{re-40, ch10, lf5 0}{120}{re50 }
-{4}{Por favor, disculpad mi presencia, señor. No pretendía ofenderos.}{}{5}{re-40, ch-9, lf5 0}{130}{ }
-{5}{Si hablas así de nuevo, lo lamentarás seriamente.}{}{5}{re-40, sk2 4, lf5 0}{150}{re45 }
-{6}{¿Tú ser Fargus?}{}{-4}{lf1 0, lf5 0}{100}{lf1 1 }
+{2}{Â¿Eres Fahrkus?}{}{5}{lf1 0, re41, lf5 0}{20}{lf1 1 }
+{3}{Creo que no te he oÃ­do bien...}{}{5}{re-40, ch10, lf5 0}{120}{re50 }
+{4}{Por favor, disculpad mi presencia, seÃ±or. No pretendÃ­a ofenderos.}{}{5}{re-40, ch-9, lf5 0}{130}{ }
+{5}{Si hablas asÃ­ de nuevo, lo lamentarÃ¡s seriamente.}{}{5}{re-40, sk2 4, lf5 0}{150}{re45 }
+{6}{Â¿TÃº ser Fargus?}{}{-4}{lf1 0, lf5 0}{100}{lf1 1 }
 {7}{He regresado para intentar convencerte de que me entregues el artefacto.}{}{5}{lf3 1, lf5 0}{160}{ }
-{8}{¡Yo querer chisme de Arboolah!}{}{-4}{lf3 1, lf5 0}{160}{ }
-{9}{Quería que supieras que mentí sobre el hecho de que Arbalah anularía la maldición.}{}{5}{lf2 1, lf6 0}{80}{ }
-{10}{¡Yo mentir sobre que Arboodah quitar maldición!}{}{-4}{lf2 1, lf6 0}{80}{ }
-{11}{Apreciaría que os dirigieseis a mí con respeto, señor.}{}{5}{re-40, sk2 4, lf5 0}{150}{ }
+{8}{Â¡Yo querer chisme de Arboolah!}{}{-4}{lf3 1, lf5 0}{160}{ }
+{9}{QuerÃ­a que supieras que mentÃ­ sobre el hecho de que Arbalah anularÃ­a la maldiciÃ³n.}{}{5}{lf2 1, lf6 0}{80}{ }
+{10}{Â¡Yo mentir sobre que Arboodah quitar maldiciÃ³n!}{}{-4}{lf2 1, lf6 0}{80}{ }
+{11}{ApreciarÃ­a que os dirigieseis a mÃ­ con respeto, seÃ±or.}{}{5}{re-40, sk2 4, lf5 0}{150}{ }
 {19}{E:}{}{1}{}{0}{ }
-{20}{[Este hombre de aspecto hosco te evalúa, de forma sospechosa.] ¿Quién quiere saber? ¿Qué estáis haciendo en mi... [Echa un vistazo alrededor]...casa?}{[ Este hombre de aspecto hosco te evalúa, de forma sospechosa.] ¿Quién quiere saber? ¿Qué estáis haciendo en mi... [Echa un vistazo alrededor]...casa?}{}{}{}{ }
-{21}{Estoy aquí por Arbalah. Le devolverás lo que es suyo, o morirás.}{}{5}{sk2 4}{30}{ }
+{20}{[Este hombre de aspecto hosco te evalÃºa, de forma sospechosa.] Â¿QuiÃ©n quiere saber? Â¿QuÃ© estÃ¡is haciendo en mi... [Echa un vistazo alrededor]...casa?}{[ Este hombre de aspecto hosco te evalÃºa, de forma sospechosa.] Â¿QuiÃ©n quiere saber? Â¿QuÃ© estÃ¡is haciendo en mi... [Echa un vistazo alrededor]...casa?}{}{}{}{ }
+{21}{Estoy aquÃ­ por Arbalah. Le devolverÃ¡s lo que es suyo, o morirÃ¡s.}{}{5}{sk2 4}{30}{ }
 {22}{He venido a recobrar lo que has robado a Arbalah.}{}{5}{}{110}{ }
-{23}{He venido a advertirte sobre una maldición que ha caído sobre ti. }{}{5}{}{50}{ }
-{30}{[De repente parece muy inseguro de sí mismo.] ¿Q-Qué queréis decir? Yo, uh, yo no tengo ni, uh, idea de lo que estáis hablando.}{[De repente parece muy inseguro de sí mismo.] ¿Q-Qué queréis decir? Yo, uh, yo no tengo ni, uh, idea de lo que estáis hablando.}{}{}{}{ }
-{31}{[Lo agarras.] ¡Esta es tu última advertencia, gusano sin agallas!}{}{5}{}{40}{ }
-{40}{¡Aquí! ¡Aquí está! ¡Por favor, no me hagáis daño! [Te acerca rápidamente el artefacto.]}{¡Aquí! ¡Aquí está! ¡Por favor, no me hagáis daño! [Te acerca rápidamente el artefacto.]}{}{}{}{in -5697, lf5 1 }
-{41}{Gracias. Puedes seguir viviendo, por ahora. Buenos días.}{}{5}{}{0}{ }
+{23}{He venido a advertirte sobre una maldiciÃ³n que ha caÃ­do sobre ti. }{}{5}{}{50}{ }
+{30}{[De repente parece muy inseguro de sÃ­ mismo.] Â¿Q-QuÃ© querÃ©is decir? Yo, uh, yo no tengo ni, uh, idea de lo que estÃ¡is hablando.}{[De repente parece muy inseguro de sÃ­ mismo.] Â¿Q-QuÃ© querÃ©is decir? Yo, uh, yo no tengo ni, uh, idea de lo que estÃ¡is hablando.}{}{}{}{ }
+{31}{[Lo agarras.] Â¡Esta es tu Ãºltima advertencia, gusano sin agallas!}{}{5}{}{40}{ }
+{40}{Â¡AquÃ­! Â¡AquÃ­ estÃ¡! Â¡Por favor, no me hagÃ¡is daÃ±o! [Te acerca rÃ¡pidamente el artefacto.]}{Â¡AquÃ­! Â¡AquÃ­ estÃ¡! Â¡Por favor, no me hagÃ¡is daÃ±o! [Te acerca rÃ¡pidamente el artefacto.]}{}{}{}{in -5697, lf5 1 }
+{41}{Gracias. Puedes seguir viviendo, por ahora. Buenos dÃ­as.}{}{5}{}{0}{ }
 {42}{En realidad, creo que voy a matarte, simplemente por placer.}{}{5}{}{0}{fl 179 ,co}
-{43}{Vale. Yo no hacer daño a tú. Adiós.}{}{-4}{}{0}{ }
-{44}{Pero yo querer hacer tú mucho daño. ¡Será divertido!}{}{-4}{}{0}{fl 179 ,co}
-{50}{¿Eh?... ¿De qué estáis h-hablando? ¿Qué m-maldición?}{¿Eh?... ¿De qué estáis h-hablando? ¿Qué m-maldición?}{}{}{}{ }
-{51}{Arbalah os maldijo a ti y a Brehgo. Vuestro espíritu está atrapado en este lugar.}{}{5}{}{60}{ }
-{60}{¡Ese maldito clérigo! E-Eso debe ser lo que oí cuando escapaba corriendo de la caverna. ¡El f-fantasma de Brehgo!}{¡Ese maldito clérigo! E-Eso debe ser lo que oí cuando escapaba corriendo de la caverna. ¡El f-fantasma de Brehgo!}{}{}{}{ }
-{61}{Dame el artefacto y Arbalah retirará la maldición. [Mentira.]}{}{5}{ps4}{70}{ }
-{62}{Dame el artefacto y Arbalah retirará la maldición. [Mentira.]}{}{5}{ps-3}{90}{ }
-{63}{¡Tú darme cosa y Arbuuloh quitar maldición!}{}{-4}{}{90}{ }
-{64}{Dame ese artefacto y no te mataré.}{}{5}{sk2 -3}{0}{re-10, fl 209}
-{65}{Dame ese artefacto y no te mataré.}{}{5}{sk2 4}{30}{ }
+{43}{Vale. Yo no hacer daÃ±o a tÃº. AdiÃ³s.}{}{-4}{}{0}{ }
+{44}{Pero yo querer hacer tÃº mucho daÃ±o. Â¡SerÃ¡ divertido!}{}{-4}{}{0}{fl 179 ,co}
+{50}{Â¿Eh?... Â¿De quÃ© estÃ¡is h-hablando? Â¿QuÃ© m-maldiciÃ³n?}{Â¿Eh?... Â¿De quÃ© estÃ¡is h-hablando? Â¿QuÃ© m-maldiciÃ³n?}{}{}{}{ }
+{51}{Arbalah os maldijo a ti y a Brehgo. Vuestro espÃ­ritu estÃ¡ atrapado en este lugar.}{}{5}{}{60}{ }
+{60}{Â¡Ese maldito clÃ©rigo! E-Eso debe ser lo que oÃ­ cuando escapaba corriendo de la caverna. Â¡El f-fantasma de Brehgo!}{Â¡Ese maldito clÃ©rigo! E-Eso debe ser lo que oÃ­ cuando escapaba corriendo de la caverna. Â¡El f-fantasma de Brehgo!}{}{}{}{ }
+{61}{Dame el artefacto y Arbalah retirarÃ¡ la maldiciÃ³n. [Mentira.]}{}{5}{ps4}{70}{ }
+{62}{Dame el artefacto y Arbalah retirarÃ¡ la maldiciÃ³n. [Mentira.]}{}{5}{ps-3}{90}{ }
+{63}{Â¡TÃº darme cosa y Arbuuloh quitar maldiciÃ³n!}{}{-4}{}{90}{ }
+{64}{Dame ese artefacto y no te matarÃ©.}{}{5}{sk2 -3}{0}{re-10, fl 209}
+{65}{Dame ese artefacto y no te matarÃ©.}{}{5}{sk2 4}{30}{ }
 {69}{E:}{}{1}{}{0}{ }
-{70}{¡Aquí! ¡Aquí está! Por favor, devolvédselo, rápido! [Te acerca rápidamente el artefacto.]}{¡Aquí! ¡Aquí está! Por favor, devolvédselo, rápido! [Te acerca rápidamente el artefacto.]}{}{}{}{in -5697 }
-{71}{Gracias. Buenos días.}{}{5}{}{0}{lf2 1, lf3 0 }
-{72}{Oh, en realidad, mentí sobre todo ese asunto de "levantar la maldición".}{}{5}{}{80}{re-10 }
+{70}{Â¡AquÃ­! Â¡AquÃ­ estÃ¡! Por favor, devolvÃ©dselo, rÃ¡pido! [Te acerca rÃ¡pidamente el artefacto.]}{Â¡AquÃ­! Â¡AquÃ­ estÃ¡! Por favor, devolvÃ©dselo, rÃ¡pido! [Te acerca rÃ¡pidamente el artefacto.]}{}{}{}{in -5697 }
+{71}{Gracias. Buenos dÃ­as.}{}{5}{}{0}{lf2 1, lf3 0 }
+{72}{Oh, en realidad, mentÃ­ sobre todo ese asunto de "levantar la maldiciÃ³n".}{}{5}{}{80}{re-10 }
 {73}{Gracias. Ahora puedo matarte sin mancharme de sangre las manos.}{}{5}{}{0}{fl 179 ,co}
-{80}{¿Qué queréis decir? ¿Qué estáis diciendo?}{¿Qué queréis decir? ¿Qué estáis diciendo?}{}{}{}{lf6 1 }
-{81}{Escucha bien, imbécil. La maldición no va a ser anulada. Mentí.}{}{5}{}{0}{fl 179 ,co}
-{82}{¡Ja ja! ¡Tú tonto del bote! ¡Tú creer yo!}{}{-4}{}{0}{fl 179 ,co}
-{90}{¡Debéis pensar que soy realmente estúpido! ¡Él no haría nada para ayudarme después de lo que nosotros, quiero decir, err, Brehgo le hizo a él y a su familia!}{¡Debéis pensar que soy realmente estúpido! ¡Él no haría nada para ayudarme después de lo que nosotros, quiero decir, err, Brehgo le hizo a él y a su familia!}{}{}{}{ }
-{91}{¡Eso no es nada comparado con lo que te voy a hacer yo!}{}{5}{sk2 4}{40}{ }
-{92}{¡¡Yo hacer mucho daño si tú no darme cosa!!}{}{-4}{sk2 4}{40}{ }
-{93}{¡Eso no es nada comparado con lo que te voy a hacer yo!}{}{5}{sk2 -3}{0}{fl 179 ,co}
-{94}{¡¡Yo hacer tú mucho daño si tú no dar yo cosa!!}{}{-4}{sk2 -3}{0}{fl 179 ,co}
-{98}{Si eso es lo que opinas, te dejaré en paz.}{}{5}{}{0}{lf3 1 }
+{80}{Â¿QuÃ© querÃ©is decir? Â¿QuÃ© estÃ¡is diciendo?}{Â¿QuÃ© querÃ©is decir? Â¿QuÃ© estÃ¡is diciendo?}{}{}{}{lf6 1 }
+{81}{Escucha bien, imbÃ©cil. La maldiciÃ³n no va a ser anulada. MentÃ­.}{}{5}{}{0}{fl 179 ,co}
+{82}{Â¡Ja ja! Â¡TÃº tonto del bote! Â¡TÃº creer yo!}{}{-4}{}{0}{fl 179 ,co}
+{90}{Â¡DebÃ©is pensar que soy realmente estÃºpido! Â¡Ã‰l no harÃ­a nada para ayudarme despuÃ©s de lo que nosotros, quiero decir, err, Brehgo le hizo a Ã©l y a su familia!}{Â¡DebÃ©is pensar que soy realmente estÃºpido! Â¡Ã‰l no harÃ­a nada para ayudarme despuÃ©s de lo que nosotros, quiero decir, err, Brehgo le hizo a Ã©l y a su familia!}{}{}{}{ }
+{91}{Â¡Eso no es nada comparado con lo que te voy a hacer yo!}{}{5}{sk2 4}{40}{ }
+{92}{Â¡Â¡Yo hacer mucho daÃ±o si tÃº no darme cosa!!}{}{-4}{sk2 4}{40}{ }
+{93}{Â¡Eso no es nada comparado con lo que te voy a hacer yo!}{}{5}{sk2 -3}{0}{fl 179 ,co}
+{94}{Â¡Â¡Yo hacer tÃº mucho daÃ±o si tÃº no dar yo cosa!!}{}{-4}{sk2 -3}{0}{fl 179 ,co}
+{98}{Si eso es lo que opinas, te dejarÃ© en paz.}{}{5}{}{0}{lf3 1 }
 {99}{Vale. Entonces yo marchar.}{}{-4}{}{0}{lf3 1 }
-{100}{[Este hombre de aspecto hosco te evalúa, de forma sospechosa.] ¡Sal de aquí y déjame en paz, inocentón!}{[Este hombre de aspecto hosco te evalúa, de forma sospechosa.] ¡Sal de aquí y déjame en paz, inocentona!}{}{}{}{lf3 1 }
-{101}{Asbula maldecir túúú. ¡Tu espíritu atrapado aquí!}{}{-4}{}{60}{ }
-{102}{¡Tú darme la cosa de Arbadahsss o yo machacarte la cabeza!}{}{-4}{sk2 4}{40}{ }
-{110}{¡Yo... err.. Yo n-no tengo ni idea de lo que dices!}{¡Yo... err.. Yo n-no tengo ni idea de lo que dices!}{}{}{}{ }
-{111}{Debe de ser extremadamente valioso para merecer una maldición eterna.}{}{5}{}{50}{ }
-{112}{Ya me he cansado de ti y de tu tartamudeo. ¡Entrégame el artefacto!}{}{5}{sk2 4}{30}{ }
-{120}{Yo, eh, debo haber, eh, no lo sabía, eso es, yo uh, te confundí con otra persona. Estoy asustado. Perdóname por favor...}{Yo, eh, debo haber, eh, no lo sabía, eso es, yo uh, te confundí con otra persona. Estoy asustado. Perdóname por favor...}{}{}{}{ }
-{121}{Estoy aquí por Arbalah. Devolverás lo que es suyo, o morirás.}{}{5}{sk2 4}{30}{ }
+{100}{[Este hombre de aspecto hosco te evalÃºa, de forma sospechosa.] Â¡Sal de aquÃ­ y dÃ©jame en paz, inocentÃ³n!}{[Este hombre de aspecto hosco te evalÃºa, de forma sospechosa.] Â¡Sal de aquÃ­ y dÃ©jame en paz, inocentona!}{}{}{}{lf3 1 }
+{101}{Asbula maldecir tÃºÃºÃº. Â¡Tu espÃ­ritu atrapado aquÃ­!}{}{-4}{}{60}{ }
+{102}{Â¡TÃº darme la cosa de Arbadahsss o yo machacarte la cabeza!}{}{-4}{sk2 4}{40}{ }
+{110}{Â¡Yo... err.. Yo n-no tengo ni idea de lo que dices!}{Â¡Yo... err.. Yo n-no tengo ni idea de lo que dices!}{}{}{}{ }
+{111}{Debe de ser extremadamente valioso para merecer una maldiciÃ³n eterna.}{}{5}{}{50}{ }
+{112}{Ya me he cansado de ti y de tu tartamudeo. Â¡EntrÃ©game el artefacto!}{}{5}{sk2 4}{30}{ }
+{120}{Yo, eh, debo haber, eh, no lo sabÃ­a, eso es, yo uh, te confundÃ­ con otra persona. Estoy asustado. PerdÃ³name por favor...}{Yo, eh, debo haber, eh, no lo sabÃ­a, eso es, yo uh, te confundÃ­ con otra persona. Estoy asustado. PerdÃ³name por favor...}{}{}{}{ }
+{121}{Estoy aquÃ­ por Arbalah. DevolverÃ¡s lo que es suyo, o morirÃ¡s.}{}{5}{sk2 4}{30}{ }
 {122}{He venido a recuperar lo que le has robado a  Arbalah.}{}{5}{}{110}{ }
-{123}{He venido a advertirte de una maldición que ha caído sobre ti.}{}{5}{}{50}{ }
-{130}{¡No hay excusas que valgan para imbéciles inútiles como tú!}{¡No hay excusas que valgan para imbéciles inútiles como tú!}{}{}{}{ }
-{131}{[Le abofeteas.] ¡Te exijo una satisfacción, perro!}{}{5}{sk2 4}{150}{re45 }
-{132}{[Le abofeteas.] ¡Te exijo una satisfacción, perro!}{}{5}{sk2 -3}{0}{fl 179 ,co}
-{133}{Por favor, señor, sólo un momento, ya sé que no soy digno de hablaros.}{}{5}{}{140}{re41 }
-{140}{Vale, siempre y cuando sepas cual es tu lugar... ¿Qué quieres?}{Vale, siempre y cuando sepas cual es tu lugar... ¿Qué quieres?}{}{}{}{ }
-{141}{¡Mi lugar está bailando sobre vuestra tumba, imbécil!}{}{5}{sk2 -3}{0}{fl 179 ,co}
-{142}{He venido a recuperar lo que le habéis robado a  Arbalah.}{}{5}{}{110}{ }
-{143}{He venido a advertiros de una maldición que ha caído sobre vos.}{}{5}{}{50}{ }
-{144}{¡Mi lugar está bailando sobre tu tumba, imbécil!}{}{5}{sk2 4}{150}{re45 }
-{150}{[Grita y se protege la cara con las manos.] P-P-Por favor, señor, no me hagáis daño... Lamento cualquier ofensa que os haya podido causar...}{[Grita y se protege la cara con las manos.] P-P-Por favor, señora, no me hagáis daño... Lamento cualquier ofensa que os haya podido causar...}{}{}{}{ }
-{151}{Estoy aquí por Arbalah. Devolverás lo que es suyo, o morirás.}{}{5}{sk2 4}{30}{ }
-{160}{¡Os pedí que me dejaseis en paz!}{¡Os pedí que me dejaseis en paz!}{}{}{}{ }
-{161}{Arbalah ha doblado la maldición...}{}{5}{ps4}{170}{ }
-{162}{[Le agarras.] ¡Entrégame el artefacto de Arbalah o morirás, perro!}{}{5}{sk2 4}{40}{ }
-{163}{[Le agarras.] ¡Entrégame el artefacto de Arbalah o morirás, perro!}{}{5}{sk2 -3}{0}{fl 179 ,co}
-{164}{¡Tú dar la cosa de Aybala o yo machacar tu cabeza!}{}{-4}{sk2 4}{40}{ }
+{123}{He venido a advertirte de una maldiciÃ³n que ha caÃ­do sobre ti.}{}{5}{}{50}{ }
+{130}{Â¡No hay excusas que valgan para imbÃ©ciles inÃºtiles como tÃº!}{Â¡No hay excusas que valgan para imbÃ©ciles inÃºtiles como tÃº!}{}{}{}{ }
+{131}{[Le abofeteas.] Â¡Te exijo una satisfacciÃ³n, perro!}{}{5}{sk2 4}{150}{re45 }
+{132}{[Le abofeteas.] Â¡Te exijo una satisfacciÃ³n, perro!}{}{5}{sk2 -3}{0}{fl 179 ,co}
+{133}{Por favor, seÃ±or, sÃ³lo un momento, ya sÃ© que no soy digno de hablaros.}{}{5}{}{140}{re41 }
+{140}{Vale, siempre y cuando sepas cual es tu lugar... Â¿QuÃ© quieres?}{Vale, siempre y cuando sepas cual es tu lugar... Â¿QuÃ© quieres?}{}{}{}{ }
+{141}{Â¡Mi lugar estÃ¡ bailando sobre vuestra tumba, imbÃ©cil!}{}{5}{sk2 -3}{0}{fl 179 ,co}
+{142}{He venido a recuperar lo que le habÃ©is robado a  Arbalah.}{}{5}{}{110}{ }
+{143}{He venido a advertiros de una maldiciÃ³n que ha caÃ­do sobre vos.}{}{5}{}{50}{ }
+{144}{Â¡Mi lugar estÃ¡ bailando sobre tu tumba, imbÃ©cil!}{}{5}{sk2 4}{150}{re45 }
+{150}{[Grita y se protege la cara con las manos.] P-P-Por favor, seÃ±or, no me hagÃ¡is daÃ±o... Lamento cualquier ofensa que os haya podido causar...}{[Grita y se protege la cara con las manos.] P-P-Por favor, seÃ±ora, no me hagÃ¡is daÃ±o... Lamento cualquier ofensa que os haya podido causar...}{}{}{}{ }
+{151}{Estoy aquÃ­ por Arbalah. DevolverÃ¡s lo que es suyo, o morirÃ¡s.}{}{5}{sk2 4}{30}{ }
+{160}{Â¡Os pedÃ­ que me dejaseis en paz!}{Â¡Os pedÃ­ que me dejaseis en paz!}{}{}{}{ }
+{161}{Arbalah ha doblado la maldiciÃ³n...}{}{5}{ps4}{170}{ }
+{162}{[Le agarras.] Â¡EntrÃ©game el artefacto de Arbalah o morirÃ¡s, perro!}{}{5}{sk2 4}{40}{ }
+{163}{[Le agarras.] Â¡EntrÃ©game el artefacto de Arbalah o morirÃ¡s, perro!}{}{5}{sk2 -3}{0}{fl 179 ,co}
+{164}{Â¡TÃº dar la cosa de Aybala o yo machacar tu cabeza!}{}{-4}{sk2 4}{40}{ }
 {168}{E:}{}{-4}{}{0}{ }
-{169}{Si eso es lo que opinas, que así sea.}{}{5}{}{0}{ }
-{170}{¿Q-qué? ¿Qué queréis decir?}{¿Q-qué? ¿Qué queréis decir?}{}{}{}{ }
-{171}{Entrégame su artefacto, y él os liberará... [Mientes.]}{}{5}{}{70}{ }
-{180}{¿D-dónde estoy?... ¡El dolor! ¡Libérame... Por favor!}{¿D-dónde estoy?... ¡El dolor! ¡Libérame... Por favor!}{}{}{}{ }
-{181}{Estás muerto.}{}{5}{}{190}{ }
-{182}{¡Tú estar muerto!}{}{-4}{}{190}{ }
-{190}{¿Qué? ¡Nooooooo!}{¿Qué? ¡Nooooooo!}{}{}{}{ }
-{191}{Sí. Oh, y has sido condenado a estar atrapado aquí para siempre...}{}{5}{}{-6}{ }
-{192}{Jejejeje. ¡Tú tener que estar retenido siempre aquí! Jejejejeje...}{}{-4}{}{-6}{ }
-{200}{¡¡¡Aaaaaaaaagh!!! Por favor... no... Por favor...}{¡¡¡Aaaaaaaaagh!!! Por favor... no... Por favor...}{}{}{}{ }
-{209}{Déjame en paz, imbécil.}{Déjame en paz, imbécil.}{}{}{}{ }
+{169}{Si eso es lo que opinas, que asÃ­ sea.}{}{5}{}{0}{ }
+{170}{Â¿Q-quÃ©? Â¿QuÃ© querÃ©is decir?}{Â¿Q-quÃ©? Â¿QuÃ© querÃ©is decir?}{}{}{}{ }
+{171}{EntrÃ©game su artefacto, y Ã©l os liberarÃ¡... [Mientes.]}{}{5}{}{70}{ }
+{180}{Â¿D-dÃ³nde estoy?... Â¡El dolor! Â¡LibÃ©rame... Por favor!}{Â¿D-dÃ³nde estoy?... Â¡El dolor! Â¡LibÃ©rame... Por favor!}{}{}{}{ }
+{181}{EstÃ¡s muerto.}{}{5}{}{190}{ }
+{182}{Â¡TÃº estar muerto!}{}{-4}{}{190}{ }
+{190}{Â¿QuÃ©? Â¡Nooooooo!}{Â¿QuÃ©? Â¡Nooooooo!}{}{}{}{ }
+{191}{SÃ­. Oh, y has sido condenado a estar atrapado aquÃ­ para siempre...}{}{5}{}{-6}{ }
+{192}{Jejejeje. Â¡TÃº tener que estar retenido siempre aquÃ­! Jejejejeje...}{}{-4}{}{-6}{ }
+{200}{Â¡Â¡Â¡Aaaaaaaaagh!!! Por favor... no... Por favor...}{Â¡Â¡Â¡Aaaaaaaaagh!!! Por favor... no... Por favor...}{}{}{}{ }
+{209}{DÃ©jame en paz, imbÃ©cil.}{DÃ©jame en paz, imbÃ©cil.}{}{}{}{ }
 

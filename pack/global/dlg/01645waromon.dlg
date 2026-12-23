@@ -1,52 +1,52 @@
 {1}{Saludos, sangre-caliente.  Soy Waromon.}{Saludos, sangre-caliente.  Soy Waromon.}{}{}{}{}
-{2}{Estoy aquí para averiguar que le ha ocurrido al cazador elfo...}{}{5}{gf2146 0, gf2154 0}{16}{}
+{2}{Estoy aquÃ­ para averiguar que le ha ocurrido al cazador elfo...}{}{5}{gf2146 0, gf2154 0}{16}{}
 {3}{Kan Kerai me dijo que hablara contigo...}{}{5}{gf2154 1}{7}{}
-{4}{¿Estás seguro de que no quieres unirte a mí, Waromon?}{}{5}{lf1 1}{}{jo 0  13}
+{4}{Â¿EstÃ¡s seguro de que no quieres unirte a mÃ­, Waromon?}{}{5}{lf1 1}{}{jo 0  13}
 {5}{E:}{}{5}{}{0}{}
-{7}{¿Sí? Entonces hablar debemos...}{¿Sí? Entonces hablar debemos...}{}{}{}{lf1 1}
-{8}{Él ofreció tus servicios, si quieres unirte a mí...}{}{5}{}{10}{jo 0  13}
-{10}{¿Hay algo más, sangre-caliente?}{¿Hay algo más, sangre-caliente?}{}{}{}{}
+{7}{Â¿SÃ­? Entonces hablar debemos...}{Â¿SÃ­? Entonces hablar debemos...}{}{}{}{lf1 1}
+{8}{Ã‰l ofreciÃ³ tus servicios, si quieres unirte a mÃ­...}{}{5}{}{10}{jo 0  13}
+{10}{Â¿Hay algo mÃ¡s, sangre-caliente?}{Â¿Hay algo mÃ¡s, sangre-caliente?}{}{}{}{}
 {11}{E:}{}{5}{}{0}{}
-{13}{Sí... Me uniré a ti en tu búsqueda.  Que los padres-serpiente caminen con nosotros...}{Sí... Me uniré a ti en tu búsqueda.  Que los padres-serpiente caminen con nosotros...}{}{}{}{}
+{13}{SÃ­... Me unirÃ© a ti en tu bÃºsqueda.  Que los padres-serpiente caminen con nosotros...}{SÃ­... Me unirÃ© a ti en tu bÃºsqueda.  Que los padres-serpiente caminen con nosotros...}{}{}{}{}
 {14}{E:}{}{5}{}{0}{}
-{16}{Deberías hablar con Kan Kerai, nuestro jefe. [El hombre lagarto te mira con recelo.]  Sólo él sabe de esas cosas, sangre-caliente.}{Tienes que hablar con Kan Kerai, nuestro jefe. [El hombre lagarto te mira detenidamente.]  Sólo él sabe de esas cosas, sangre-caliente.}{}{}{}{}
+{16}{DeberÃ­as hablar con Kan Kerai, nuestro jefe. [El hombre lagarto te mira con recelo.]  SÃ³lo Ã©l sabe de esas cosas, sangre-caliente.}{Tienes que hablar con Kan Kerai, nuestro jefe. [El hombre lagarto te mira detenidamente.]  SÃ³lo Ã©l sabe de esas cosas, sangre-caliente.}{}{}{}{}
 {17}{E:}{}{5}{}{0}{}
-{19}{¿Cómo puedo servirte?}{¿Cómo puedo [¡HIPS!] ayudarte?}{}{}{}{}
+{19}{Â¿CÃ³mo puedo servirte?}{Â¿CÃ³mo puedo [Â¡HIPS!] ayudarte?}{}{}{}{}
 {20}{B:}{}{5}{wa 0}{}{}
 {21}{Tengo unas preguntas para ti, Waromon...}{}{5}{wa 0}{27}{}
-{22}{Me gustaría que hicieras algo por mí, Waromon...}{}{5}{wa 0}{140}{}
+{22}{Me gustarÃ­a que hicieras algo por mÃ­, Waromon...}{}{5}{wa 0}{140}{}
 {23}{Ya puedes dejar de esperar, Waromon...}{}{5}{wa 1}{162}{uw 0 148}
 {24}{E:}{}{5}{}{0}{}
 {25}{Duh...}{}{-4}{}{}{fl 180}
-{27}{¿Qué es lo que querrías saber?}{¿Qué es lo que querrías saber?}{}{}{}{}
-{28}{Me gustaría saber algunas cosas sobre ti, Waromon...}{}{1}{}{}{ce}
+{27}{Â¿QuÃ© es lo que querrÃ­as saber?}{Â¿QuÃ© es lo que querrÃ­as saber?}{}{}{}{}
+{28}{Me gustarÃ­a saber algunas cosas sobre ti, Waromon...}{}{1}{}{}{ce}
 {31}{E:}{}{1}{}{0}{}
-{140}{¿Qué quieres que haga, sangre-caliente?}{¿Qué quieres que haga, sangre-caliente?}{}{}{}{}
-{141}{Aléjate, Waromon.}{}{1}{}{0}{so}
-{142}{Acércate, Waromon.}{}{1}{}{0}{sc}
-{143}{Espera aquí, por favor...}{}{1}{wa 0}{151}{wa}
+{140}{Â¿QuÃ© quieres que haga, sangre-caliente?}{Â¿QuÃ© quieres que haga, sangre-caliente?}{}{}{}{}
+{141}{AlÃ©jate, Waromon.}{}{1}{}{0}{so}
+{142}{AcÃ©rcate, Waromon.}{}{1}{}{0}{sc}
+{143}{Espera aquÃ­, por favor...}{}{1}{wa 0}{151}{wa}
 {144}{Ya puedes dejar de esperar...}{}{1}{wa 1}{162}{uw 0 148}
 {145}{Creo que debes dejar el grupo, Waromon...}{}{1}{}{154}{lv}
 {146}{[Volver]}{}{1}{}{19}{}
-{148}{Como tú digas, sangre-caliente. Vamos...}{Como tú digas, sangre-caliente. Vamos...}{}{}{}{}
+{148}{Como tÃº digas, sangre-caliente. Vamos...}{Como tÃº digas, sangre-caliente. Vamos...}{}{}{}{}
 {149}{E:}{}{1}{}{0}{}
-{151}{Esperaré aquí hasta que no haya tiempo de esperar...}{Esperaré aquí hasta que no haya tiempo de esperar...}{}{}{}{}
+{151}{EsperarÃ© aquÃ­ hasta que no haya tiempo de esperar...}{EsperarÃ© aquÃ­ hasta que no haya tiempo de esperar...}{}{}{}{}
 {152}{E:}{}{1}{}{0}{}
-{154}{Que así sea.  Que vivas y conozcas según los principios de los sangre-fría. Adiós.}{Que así sea.  Que vivas y conozcas según los principios de los sangre-fría. Adiós.}{}{}{}{lf31 1}
+{154}{Que asÃ­ sea.  Que vivas y conozcas segÃºn los principios de los sangre-frÃ­a. AdiÃ³s.}{Que asÃ­ sea.  Que vivas y conozcas segÃºn los principios de los sangre-frÃ­a. AdiÃ³s.}{}{}{}{lf31 1}
 {155}{E:}{}{1}{}{0}{}
 {157}{Saludos, sangre-caliente. Me alegro de verte...}{Saludos, sangre-caliente. Me alegro de verte...}{}{}{}{}
-{158}{Hola, Waromon.  ¿Quieres unirte a mí de nuevo?}{}{5}{}{162}{jo 0 165}
+{158}{Hola, Waromon.  Â¿Quieres unirte a mÃ­ de nuevo?}{}{5}{}{162}{jo 0 165}
 {159}{E:}{}{5}{}{0}{}
 {160}{Duh...}{}{-4}{}{}{fl 180}
-{162}{¿Había algo más, sangre-caliente?}{¿Había algo más, sangre-caliente?}{}{}{}{}
+{162}{Â¿HabÃ­a algo mÃ¡s, sangre-caliente?}{Â¿HabÃ­a algo mÃ¡s, sangre-caliente?}{}{}{}{}
 {163}{E:}{}{1}{}{0}{}
-{165}{Sí... Me uniré a ti una vez más, y soñaré contigo el sueño de los reptiles...}{Sí... Me uniré a ti una vez más, y soñaré contigo el sueño de los reptiles...}{}{}{}{lf31 0}
+{165}{SÃ­... Me unirÃ© a ti una vez mÃ¡s, y soÃ±arÃ© contigo el sueÃ±o de los reptiles...}{SÃ­... Me unirÃ© a ti una vez mÃ¡s, y soÃ±arÃ© contigo el sueÃ±o de los reptiles...}{}{}{}{lf31 0}
 {166}{E:}{}{1}{}{0}{}
 {168}{He esperado hasta que el tiempo de esperar ha transcurrido, sangre-caliente...}{He esperado hasta que el tiempo de esperar ha transcurrido, sangre-caliente...}{}{}{}{}
-{169}{¿Me preguntaba si te gustaría estar conmigo una vez más?}{}{5}{}{162}{jo 0 173}
+{169}{Â¿Me preguntaba si te gustarÃ­a estar conmigo una vez mÃ¡s?}{}{5}{}{162}{jo 0 173}
 {170}{E:}{}{5}{}{0}{}
 {171}{Duh...}{}{-4}{}{}{fl 180}
-{173}{Sí.  Parece que la voluntad de los padres-serpiente es que yo vuelva a caminar a tu lado otra vez...}{Sí.  Parece que la voluntad de los padres-serpiente es que yo vuelva a caminar a tu lado otra vez...}{}{}{}{}
+{173}{SÃ­.  Parece que la voluntad de los padres-serpiente es que yo vuelva a caminar a tu lado otra vez...}{SÃ­.  Parece que la voluntad de los padres-serpiente es que yo vuelva a caminar a tu lado otra vez...}{}{}{}{}
 {174}{E:}{}{1}{}{0}{}
 {180}{[Waromon no dice nada.  No parece ser capaz de entenderte en tu actual estado mental.]}{[Waromon no dice nada.  No parece ser capaz de entenderte en tu actual estado mental.]}{}{}{}{}
 

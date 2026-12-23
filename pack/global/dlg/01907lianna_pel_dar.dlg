@@ -1,128 +1,128 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{Hola, señora.  ¿Puedo preguntaros quién sois...?}{}{5}{me 0, re 41}{37}{}
-{3}{¡He dicho señora!  ¡Es que no podéis hablarme!}{}{5}{me 0, re -40}{11}{}
-{4}{Saludos, Lianna.  ¿Tenéis un momento?}{}{5}{me 1, re 41}{48}{}
-{5}{¡Señora Pel Dar!  ¿Qué he hecho para ofenderos?}{}{5}{me 1, re -40}{11}{}
-{7}{Eeeh... ¿Quién tu?}{}{-4}{me 0}{37}{}
-{8}{¡Hola Lianna!  ¿Yo poder preguntarte algo?}{}{-4}{me 1}{48}{}
+{2}{Hola, seÃ±ora.  Â¿Puedo preguntaros quiÃ©n sois...?}{}{5}{me 0, re 41}{37}{}
+{3}{Â¡He dicho seÃ±ora!  Â¡Es que no podÃ©is hablarme!}{}{5}{me 0, re -40}{11}{}
+{4}{Saludos, Lianna.  Â¿TenÃ©is un momento?}{}{5}{me 1, re 41}{48}{}
+{5}{Â¡SeÃ±ora Pel Dar!  Â¿QuÃ© he hecho para ofenderos?}{}{5}{me 1, re -40}{11}{}
+{7}{Eeeh... Â¿QuiÃ©n tu?}{}{-4}{me 0}{37}{}
+{8}{Â¡Hola Lianna!  Â¿Yo poder preguntarte algo?}{}{-4}{me 1}{48}{}
 {9}{E:}{}{1}{}{0}{}
-{11}{Lo siento mucho, pero no tengo tiempo para alguien con vuestras... deficiencias.  Os recomiendo que sigáis vuestro camino, señor...}{Lo siento mucho, pero no tengo tiempo para alguien con vuestras... deficiencias.  Os recomiendo que sigáis vuestro camino, señora...}{}{}{}{}
-{15}{¿Perdón?  Quizás queráis reconsiderar vuestra postura...}{}{5}{ch 15}{32}{re +20}
-{16}{¡Señora!  ¡Por favor!  ¿No podemos actuar como seres civilizados?}{}{5}{}{27}{re +10}
-{17}{Te estás ganando una paliza, chica...}{}{5}{}{20}{re -5}
+{11}{Lo siento mucho, pero no tengo tiempo para alguien con vuestras... deficiencias.  Os recomiendo que sigÃ¡is vuestro camino, seÃ±or...}{Lo siento mucho, pero no tengo tiempo para alguien con vuestras... deficiencias.  Os recomiendo que sigÃ¡is vuestro camino, seÃ±ora...}{}{}{}{}
+{15}{Â¿PerdÃ³n?  QuizÃ¡s querÃ¡is reconsiderar vuestra postura...}{}{5}{ch 15}{32}{re +20}
+{16}{Â¡SeÃ±ora!  Â¡Por favor!  Â¿No podemos actuar como seres civilizados?}{}{5}{}{27}{re +10}
+{17}{Te estÃ¡s ganando una paliza, chica...}{}{5}{}{20}{re -5}
 {18}{E:}{}{5}{}{0}{}
-{20}{¿De verdad?  Puede que Dernholm sea un reino decadente, pero sus hijos aún son guerreros.  ¿Queréis ponerme a prueba, forastero?}{¿De verdad?  Puede que Dernholm sea un reino decadente, pero sus hijos aún son guerreros.  ¿Queréis ponerme a prueba, forastera?}{}{}{}{}
-{21}{Quizás no. Aceptad mis disculpas. ¿Pero podríamos hablar, señora?}{}{5}{}{27}{re +15}
-{22}{Este reino es patético.  Y más aún contigo dentro...}{}{5}{}{}{co, fl 25}
+{20}{Â¿De verdad?  Puede que Dernholm sea un reino decadente, pero sus hijos aÃºn son guerreros.  Â¿QuerÃ©is ponerme a prueba, forastero?}{Â¿De verdad?  Puede que Dernholm sea un reino decadente, pero sus hijos aÃºn son guerreros.  Â¿QuerÃ©is ponerme a prueba, forastera?}{}{}{}{}
+{21}{QuizÃ¡s no. Aceptad mis disculpas. Â¿Pero podrÃ­amos hablar, seÃ±ora?}{}{5}{}{27}{re +15}
+{22}{Este reino es patÃ©tico.  Y mÃ¡s aÃºn contigo dentro...}{}{5}{}{}{co, fl 25}
 {23}{E:}{}{5}{lf1 1}{0}{}
-{25}{Estúpido ignorante.  ¡Por la gloria de los Caballeros Dragón!}{Estúpida ignorante.  ¡Por la gloria de los Caballeros Dragón!}{}{}{}{}
-{27}{[Se encoge de hombros.]  Supongo que podría tolerar hablar con vos un momento...}{[Se encoge de hombros.]  Supongo que podría tolerar hablar con vos un momento...}{}{}{}{}
-{28}{Gracias.  ¿Puedo preguntar quién sois?}{}{5}{lf1 0}{37}{}
-{29}{Os lo agradezco, Lianna.  ¿Tenéis un momento?}{}{5}{lf1 1}{48}{}
+{25}{EstÃºpido ignorante.  Â¡Por la gloria de los Caballeros DragÃ³n!}{EstÃºpida ignorante.  Â¡Por la gloria de los Caballeros DragÃ³n!}{}{}{}{}
+{27}{[Se encoge de hombros.]  Supongo que podrÃ­a tolerar hablar con vos un momento...}{[Se encoge de hombros.]  Supongo que podrÃ­a tolerar hablar con vos un momento...}{}{}{}{}
+{28}{Gracias.  Â¿Puedo preguntar quiÃ©n sois?}{}{5}{lf1 0}{37}{}
+{29}{Os lo agradezco, Lianna.  Â¿TenÃ©is un momento?}{}{5}{lf1 1}{48}{}
 {30}{E:}{}{5}{lf1 1}{0}{}
-{32}{[Parece arrepentida.]  Por favor... Perdonadme, señor.  Obviamente sois alguien de buena reputación.  ¿Podríamos empezar de nuevo?}{[Parece arrepentida.]  Por favor... Perdonadme, señora.  Obviamente sois alguien de buena reputación.  ¿Podríamos empezar de nuevo?}{}{}{}{}
-{33}{Eso estaría bien.  ¿Puedo preguntaros quién sois?}{}{5}{lf1 0}{37}{}
-{34}{Por supuesto, Lianna.  ¿Podría haceros unas preguntas?}{}{5}{lf1 1}{48}{}
+{32}{[Parece arrepentida.]  Por favor... Perdonadme, seÃ±or.  Obviamente sois alguien de buena reputaciÃ³n.  Â¿PodrÃ­amos empezar de nuevo?}{[Parece arrepentida.]  Por favor... Perdonadme, seÃ±ora.  Obviamente sois alguien de buena reputaciÃ³n.  Â¿PodrÃ­amos empezar de nuevo?}{}{}{}{}
+{33}{Eso estarÃ­a bien.  Â¿Puedo preguntaros quiÃ©n sois?}{}{5}{lf1 0}{37}{}
+{34}{Por supuesto, Lianna.  Â¿PodrÃ­a haceros unas preguntas?}{}{5}{lf1 1}{48}{}
 {35}{E:}{}{5}{lf1 1}{0}{}
 {37}{Me llamo Lianna...}{Me llamo Lianna...}{}{}{}{}
-{38}{Saludos, Lianna.  ¿Tenéis un momento?}{}{5}{}{48}{}
-{39}{¡Hola Lianna!  ¿Yo poder preguntar...?}{}{-4}{}{48}{}
+{38}{Saludos, Lianna.  Â¿TenÃ©is un momento?}{}{5}{}{48}{}
+{39}{Â¡Hola Lianna!  Â¿Yo poder preguntar...?}{}{-4}{}{48}{}
 {40}{E:}{}{1}{}{0}{}
-{42}{¿Warren Pel Dar?  ¿Mi padre? [Hay cólera en su mirada.]  ¿Qué relación podríais tener vos con mi padre...?}{¿Warren Pel Dar?  ¿Mi padre? [Hay cólera en su mirada.]  ¿Qué relación podríais tener vos con mi padre...?}{}{}{}{}
+{42}{Â¿Warren Pel Dar?  Â¿Mi padre? [Hay cÃ³lera en su mirada.]  Â¿QuÃ© relaciÃ³n podrÃ­ais tener vos con mi padre...?}{Â¿Warren Pel Dar?  Â¿Mi padre? [Hay cÃ³lera en su mirada.]  Â¿QuÃ© relaciÃ³n podrÃ­ais tener vos con mi padre...?}{}{}{}{}
 {43}{Debo llevarle un mensaje.}{}{5}{}{45}{}
-{45}{[Ella se queda mirándote, frunciendo el ceño.]  Lo siento, pero mi padre lleva muerto muchos años.  ¿Qué mensaje debéis entregarle?}{[Ella se queda mirándote, frunciendo el ceño.]  Lo siento, pero mi padre lleva muerto muchos años.  ¿Qué mensaje debéis entregarle?}{}{}{}{}
+{45}{[Ella se queda mirÃ¡ndote, frunciendo el ceÃ±o.]  Lo siento, pero mi padre lleva muerto muchos aÃ±os.  Â¿QuÃ© mensaje debÃ©is entregarle?}{[Ella se queda mirÃ¡ndote, frunciendo el ceÃ±o.]  Lo siento, pero mi padre lleva muerto muchos aÃ±os.  Â¿QuÃ© mensaje debÃ©is entregarle?}{}{}{}{}
 {46}{Es un mensaje de Maximillian, Lianna...}{}{5}{}{124}{}
-{48}{¿Cómo puedo ayudaros?}{¿Cómo puedo ayudaros?}{}{}{}{}
-{49}{¿Podéis entrenarme para ser Hábil en Lanzamiento, Lianna?}{}{5}{lf8 1, tr 3 -1}{165}{et 3 132}
+{48}{Â¿CÃ³mo puedo ayudaros?}{Â¿CÃ³mo puedo ayudaros?}{}{}{}{}
+{49}{Â¿PodÃ©is entrenarme para ser HÃ¡bil en Lanzamiento, Lianna?}{}{5}{lf8 1, tr 3 -1}{165}{et 3 132}
 {50}{Habladme de vos, Lianna...}{}{5}{lf7 0}{59}{}
-{51}{Me gustaría que hablásemos sobre Cumbria...}{}{5}{lf7 0}{69}{}
+{51}{Me gustarÃ­a que hablÃ¡semos sobre Cumbria...}{}{5}{lf7 0}{69}{}
 {52}{Traigo noticias de Maximillian, Lianna...}{}{5}{qa1072 1, qb1072 3, lf6 1, lf7 0}{124}{}
 {53}{Traigo noticias de Maximillian, Lianna...}{}{5}{qa1164 1, qb1164 3, lf6 1, lf7 0}{124}{}
-{54}{¿Qué hay nuevo sobre Maximillian, Lianna?}{}{5}{gf2447 1}{141}{}
-{55}{¿Tu entrenarme para yo Lanzar cosas muy bueno?  ¿Tener más ex-x-per-cien-cia?}{}{-4}{lf8 1, tr 3 -1}{165}{et 3 132}
-{56}{Eeeeh... ¿Tú qué hacer aquí, Lianna?}{}{-4}{}{59}{}
+{54}{Â¿QuÃ© hay nuevo sobre Maximillian, Lianna?}{}{5}{gf2447 1}{141}{}
+{55}{Â¿Tu entrenarme para yo Lanzar cosas muy bueno?  Â¿Tener mÃ¡s ex-x-per-cien-cia?}{}{-4}{lf8 1, tr 3 -1}{165}{et 3 132}
+{56}{Eeeeh... Â¿TÃº quÃ© hacer aquÃ­, Lianna?}{}{-4}{}{59}{}
 {57}{E:}{}{5}{}{0}{}
-{59}{¿Qué puedo decir?  Nací en Cumbria.  Amo mi tierra.  Lucharía hasta la muerte por ella, usando todas las habilidades que mi padre me enseñó.  [Su cara se entristece.]  Sólo espero que algún día llegue a ser tan buena guerrera como él...}{¿Qué puedo decir?  Nací en Cumbria.  Amo mi tierra.  Lucharía hasta la muerte por ella, usando todas las habilidades que mi padre me enseñó.  [Su cara se entristece.]  Sólo espero que algún día llegue a ser tan buena guerrera como él...}{}{}{}{}
-{60}{¿Así que sois una guerrera?  ¿Qué habilidades tenéis?}{}{5}{}{63}{}
-{61}{¿Tú gustar pelear?  ¿Qué saber tú...?}{}{-4}{}{63}{}
-{63}{Mi padre me enseñó muchas cosas, pero siempre he sido muy buena con las armas arrojadizas... Cuchillos, hachas, o lo que tenga a mano...}{Mi padre me enseñó muchas cosas, pero siempre he sido muy buena con las armas arrojadizas... Cuchillos, hachas, o lo que tenga a mano...}{}{}{}{lf8 1}
-{64}{Ya veo.  ¿Podríais entrenarme para tener más experiencia en Lanzamiento?}{}{5}{lf8 1, tr 3 -1}{165}{et 3 132}
-{65}{¿Tu entrenarme para yo Lanzar cosas muy bueno?  ¿Tener más ex-x-per-cien-cia?}{}{-4}{lf8 1, tr 3 -1}{165}{et 3 132}
+{59}{Â¿QuÃ© puedo decir?  NacÃ­ en Cumbria.  Amo mi tierra.  LucharÃ­a hasta la muerte por ella, usando todas las habilidades que mi padre me enseÃ±Ã³.  [Su cara se entristece.]  SÃ³lo espero que algÃºn dÃ­a llegue a ser tan buena guerrera como Ã©l...}{Â¿QuÃ© puedo decir?  NacÃ­ en Cumbria.  Amo mi tierra.  LucharÃ­a hasta la muerte por ella, usando todas las habilidades que mi padre me enseÃ±Ã³.  [Su cara se entristece.]  SÃ³lo espero que algÃºn dÃ­a llegue a ser tan buena guerrera como Ã©l...}{}{}{}{}
+{60}{Â¿AsÃ­ que sois una guerrera?  Â¿QuÃ© habilidades tenÃ©is?}{}{5}{}{63}{}
+{61}{Â¿TÃº gustar pelear?  Â¿QuÃ© saber tÃº...?}{}{-4}{}{63}{}
+{63}{Mi padre me enseÃ±Ã³ muchas cosas, pero siempre he sido muy buena con las armas arrojadizas... Cuchillos, hachas, o lo que tenga a mano...}{Mi padre me enseÃ±Ã³ muchas cosas, pero siempre he sido muy buena con las armas arrojadizas... Cuchillos, hachas, o lo que tenga a mano...}{}{}{}{lf8 1}
+{64}{Ya veo.  Â¿PodrÃ­ais entrenarme para tener mÃ¡s experiencia en Lanzamiento?}{}{5}{lf8 1, tr 3 -1}{165}{et 3 132}
+{65}{Â¿Tu entrenarme para yo Lanzar cosas muy bueno?  Â¿Tener mÃ¡s ex-x-per-cien-cia?}{}{-4}{lf8 1, tr 3 -1}{165}{et 3 132}
 {66}{K:}{}{1}{}{48}{}
 {67}{E:}{}{1}{}{0}{}
-{69}{¿Qué os gustaría saber?}{¿Qué os gustaría saber?}{}{}{}{}
+{69}{Â¿QuÃ© os gustarÃ­a saber?}{Â¿QuÃ© os gustarÃ­a saber?}{}{}{}{}
 {70}{Habladme de Dernholm...}{}{5}{}{76}{}
 {71}{Habladme de la guerra con Tarant...}{}{5}{lf4 1}{93}{}
-{72}{Habladme de nuevo de los Caballeros Dragón...}{}{5}{lf5 1}{119}{}
-{73}{Algunas preguntas más generales...}{}{5}{}{48}{}
+{72}{Habladme de nuevo de los Caballeros DragÃ³n...}{}{5}{lf5 1}{119}{}
+{73}{Algunas preguntas mÃ¡s generales...}{}{5}{}{48}{}
 {74}{E:}{}{1}{}{0}{}
-{76}{¿Dernholm?  [Hay dolor en su mirada.]  En un tiempo, Dernholm fue la ciudad más importante de todo Arcanum y Cumbria su mejor reino.  Las cosas han cambiado mucho desde... bueno...}{¿Dernholm?  [Hay dolor en su mirada.]  En un tiempo, Dernholm fue la ciudad más importante de todo Arcanum y Cumbria su mejor reino.  Las cosas han cambiado mucho desde... bueno...}{}{}{}{}
-{77}{¿Qué?  ¿Desde qué?}{}{5}{}{79}{}
-{79}{[Sisea por lo bajo.]  Desde que el Rey Praetor llegó al poder.  Su padre, el Rey Torren fue un gran Rey, y trajo mucha gloria a Cumbria.  Pero murió durante la guerra contra Tarant, y nada ha vuelto a ser igual desde entonces...}{[Sisea por lo bajo.]  Desde que el Rey Praetor llegó al poder.  Su padre, el Rey Torren fue un gran Rey, y trajo mucha gloria a Cumbria.  Pero murió durante la guerra contra Tarant, y nada ha vuelto a ser igual desde entonces...}{}{}{}{}
-{80}{¿Por qué?  ¿Qué ha pasado?}{}{5}{}{82}{}
-{82}{Hace muchos años, el Rey Torren prohibió el uso de la tecnología dentro de las murallas de la ciudad.  Nuestra derrota frente a Tarant nos mostró el error que habíamos cometido... Y ello supuso la pérdida de un gran Rey.  Por desgracia, Praetor llegó al poder. Y ni siquiera era el heredero del trono...}{Hace muchos años, el Rey Torren prohibió el uso de la tecnología dentro de las murallas de la ciudad.  Nuestra derrota frente a Tarant nos mostró el error que habíamos cometido... Y ello supuso la pérdida de un gran Rey.  Por desgracia, Praetor llegó al poder. Y ni siquiera era el heredero del trono...}{}{}{}{lf3 1}
-{83}{¿Qué queréis decir?  ¿No era Praetor el hijo del Rey Torren...?}{}{5}{}{88}{}
+{76}{Â¿Dernholm?  [Hay dolor en su mirada.]  En un tiempo, Dernholm fue la ciudad mÃ¡s importante de todo Arcanum y Cumbria su mejor reino.  Las cosas han cambiado mucho desde... bueno...}{Â¿Dernholm?  [Hay dolor en su mirada.]  En un tiempo, Dernholm fue la ciudad mÃ¡s importante de todo Arcanum y Cumbria su mejor reino.  Las cosas han cambiado mucho desde... bueno...}{}{}{}{}
+{77}{Â¿QuÃ©?  Â¿Desde quÃ©?}{}{5}{}{79}{}
+{79}{[Sisea por lo bajo.]  Desde que el Rey Praetor llegÃ³ al poder.  Su padre, el Rey Torren fue un gran Rey, y trajo mucha gloria a Cumbria.  Pero muriÃ³ durante la guerra contra Tarant, y nada ha vuelto a ser igual desde entonces...}{[Sisea por lo bajo.]  Desde que el Rey Praetor llegÃ³ al poder.  Su padre, el Rey Torren fue un gran Rey, y trajo mucha gloria a Cumbria.  Pero muriÃ³ durante la guerra contra Tarant, y nada ha vuelto a ser igual desde entonces...}{}{}{}{}
+{80}{Â¿Por quÃ©?  Â¿QuÃ© ha pasado?}{}{5}{}{82}{}
+{82}{Hace muchos aÃ±os, el Rey Torren prohibiÃ³ el uso de la tecnologÃ­a dentro de las murallas de la ciudad.  Nuestra derrota frente a Tarant nos mostrÃ³ el error que habÃ­amos cometido... Y ello supuso la pÃ©rdida de un gran Rey.  Por desgracia, Praetor llegÃ³ al poder. Y ni siquiera era el heredero del trono...}{Hace muchos aÃ±os, el Rey Torren prohibiÃ³ el uso de la tecnologÃ­a dentro de las murallas de la ciudad.  Nuestra derrota frente a Tarant nos mostrÃ³ el error que habÃ­amos cometido... Y ello supuso la pÃ©rdida de un gran Rey.  Por desgracia, Praetor llegÃ³ al poder. Y ni siquiera era el heredero del trono...}{}{}{}{lf3 1}
+{83}{Â¿QuÃ© querÃ©is decir?  Â¿No era Praetor el hijo del Rey Torren...?}{}{5}{}{88}{}
 {84}{Habladme de la guerra con Tarant...}{}{5}{}{93}{}
-{85}{Algunas preguntas más generales...}{}{5}{}{48}{}
+{85}{Algunas preguntas mÃ¡s generales...}{}{5}{}{48}{}
 {86}{E:}{}{5}{}{0}{}
-{88}{Sí, pero no era el primogénito.  [Mira a su alrededor, bajando la voz.]  Lo siento, pero está prohibido hablar de estas cosas.  Ya he dicho demasiado...}{Sí, pero no era el primogénito.  [Mira a su alrededor, bajando la voz.]  Lo siento, pero está prohibido hablar de estas cosas.  Ya he dicho demasiado...}{}{}{}{}
+{88}{SÃ­, pero no era el primogÃ©nito.  [Mira a su alrededor, bajando la voz.]  Lo siento, pero estÃ¡ prohibido hablar de estas cosas.  Ya he dicho demasiado...}{SÃ­, pero no era el primogÃ©nito.  [Mira a su alrededor, bajando la voz.]  Lo siento, pero estÃ¡ prohibido hablar de estas cosas.  Ya he dicho demasiado...}{}{}{}{}
 {89}{Comprendo.  Habladme de la guerra con Tarant...}{}{5}{}{93}{}
-{90}{Algunas preguntas más generales...}{}{5}{}{48}{}
+{90}{Algunas preguntas mÃ¡s generales...}{}{5}{}{48}{}
 {91}{E:}{}{5}{}{0}{}
-{93}{¿La guerra con Tarant?  Fue hace tantos años... Por lo que mi padre me contó, fue un conflicto territorial.  ¿Por qué iban a pelear dos reinos si no?  En realidad no importaba demasiado... Cumbria era fuerte, y el Consejo Industrial acababa de llegar al poder en Tarant.  Fue solo cuestión de tiempo que estallara la guerra...}{¿La guerra con Tarant?  Fue hace tantos años... Por lo que mi padre me contó, fue un conflicto territorial.  ¿Por qué iban a pelear dos reinos si no?  En realidad no importaba demasiado... Cumbria era fuerte, y el Consejo Industrial acababa de llegar al poder en Tarant.  Fue solo cuestión de tiempo que estallara la guerra...}{}{}{}{lf4 1}
-{94}{¿Qué pasó?}{}{5}{}{98}{}
-{95}{Algunas preguntas más generales...}{}{5}{}{48}{}
+{93}{Â¿La guerra con Tarant?  Fue hace tantos aÃ±os... Por lo que mi padre me contÃ³, fue un conflicto territorial.  Â¿Por quÃ© iban a pelear dos reinos si no?  En realidad no importaba demasiado... Cumbria era fuerte, y el Consejo Industrial acababa de llegar al poder en Tarant.  Fue solo cuestiÃ³n de tiempo que estallara la guerra...}{Â¿La guerra con Tarant?  Fue hace tantos aÃ±os... Por lo que mi padre me contÃ³, fue un conflicto territorial.  Â¿Por quÃ© iban a pelear dos reinos si no?  En realidad no importaba demasiado... Cumbria era fuerte, y el Consejo Industrial acababa de llegar al poder en Tarant.  Fue solo cuestiÃ³n de tiempo que estallara la guerra...}{}{}{}{lf4 1}
+{94}{Â¿QuÃ© pasÃ³?}{}{5}{}{98}{}
+{95}{Algunas preguntas mÃ¡s generales...}{}{5}{}{48}{}
 {96}{E:}{}{5}{}{0}{}
-{98}{Fue una batalla terrible.  Se pidió ayuda a los Caballeros Dragón para defender a Cumbria... Y, como siempre, acudieron a la llamada.  Mi padre me habló de aquel día.  Los Caballeros a lomos de sus monturas de guerra, con armadura de oro y plata.  Sonaron las trompetas, y cargaron...}{Fue una batalla terrible.  Se pidió ayuda a los Caballeros Dragón para defender a Cumbria... Y, como siempre, acudieron a la llamada.  Mi padre me habló de aquel día.  Los Caballeros a lomos de sus monturas de guerra, con armadura de oro y plata.  Sonaron las trompetas, y cargaron...}{}{}{}{}
+{98}{Fue una batalla terrible.  Se pidiÃ³ ayuda a los Caballeros DragÃ³n para defender a Cumbria... Y, como siempre, acudieron a la llamada.  Mi padre me hablÃ³ de aquel dÃ­a.  Los Caballeros a lomos de sus monturas de guerra, con armadura de oro y plata.  Sonaron las trompetas, y cargaron...}{Fue una batalla terrible.  Se pidiÃ³ ayuda a los Caballeros DragÃ³n para defender a Cumbria... Y, como siempre, acudieron a la llamada.  Mi padre me hablÃ³ de aquel dÃ­a.  Los Caballeros a lomos de sus monturas de guerra, con armadura de oro y plata.  Sonaron las trompetas, y cargaron...}{}{}{}{}
 {99}{[Seguir escuchando.]}{}{5}{}{101}{}
-{101}{...Cargaron, oleada tras oleada de los mejores soldados que Arcanum ha conocido nunca.  Cargaron directamente contra las balas disparadas por los soldados de Tarant.  Los Caballeros Dragón no se detuvieron nunca.  Ni una sola vez.  [Se estremece.]  Mi padre dijo que los montones de cadáveres eran como grandes montañas de metal elevándose sobre océanos de sangre.  Fue una masacre...}{...Cargaron, oleada tras oleada de los mejores soldados que Arcanum ha conocido nunca.  Cargaron directamente contra las balas disparadas por los soldados de Tarant.  Los Caballeros Dragón no se detuvieron nunca.  Ni una sola vez.  [Se estremece.]  Mi padre dijo que los montones de cadáveres eran como grandes montañas de metal elevándose sobre océanos de sangre.  Fue una masacre...}{}{}{}{}
-{102}{¿Quién fue vuestro padre?}{}{5}{lf2 0}{107}{lf2 1}
-{103}{¿Quiénes fueron los Caballeros Dragón?}{}{5}{}{119}{}
-{104}{Algunas preguntas más generales...}{}{5}{}{48}{}
+{101}{...Cargaron, oleada tras oleada de los mejores soldados que Arcanum ha conocido nunca.  Cargaron directamente contra las balas disparadas por los soldados de Tarant.  Los Caballeros DragÃ³n no se detuvieron nunca.  Ni una sola vez.  [Se estremece.]  Mi padre dijo que los montones de cadÃ¡veres eran como grandes montaÃ±as de metal elevÃ¡ndose sobre ocÃ©anos de sangre.  Fue una masacre...}{...Cargaron, oleada tras oleada de los mejores soldados que Arcanum ha conocido nunca.  Cargaron directamente contra las balas disparadas por los soldados de Tarant.  Los Caballeros DragÃ³n no se detuvieron nunca.  Ni una sola vez.  [Se estremece.]  Mi padre dijo que los montones de cadÃ¡veres eran como grandes montaÃ±as de metal elevÃ¡ndose sobre ocÃ©anos de sangre.  Fue una masacre...}{}{}{}{}
+{102}{Â¿QuiÃ©n fue vuestro padre?}{}{5}{lf2 0}{107}{lf2 1}
+{103}{Â¿QuiÃ©nes fueron los Caballeros DragÃ³n?}{}{5}{}{119}{}
+{104}{Algunas preguntas mÃ¡s generales...}{}{5}{}{48}{}
 {105}{E:}{}{5}{}{0}{}
-{107}{Mi padre fue Warren Pel Dar.  Era Capitán de los Caballeros Dragón, y el mejor guerrero que nunca he conocido.  [Se le saltan las lágrimas.]  Desde mi más tierna infancia, me adiestró en las costumbres de los Caballeros Dragón. Y me enseñó a amar a Cumbria y a mantener el recuerdo de su antigua grandeza en mi corazón...}{Mi padre fue Warren Pel Dar.  Era Capitán de los Caballeros Dragón, y el mejor guerrero que nunca he conocido.  [Se le saltan las lágrimas.]  Desde mi más tierna infancia, me adiestró en las costumbres de los Caballeros Dragón. Y me enseñó a amar a Cumbria y a mantener el recuerdo de su antigua grandeza en mi corazón...}{}{}{}{lf6 1, lf8 1, gf2750 1}
-{108}{¿Warren Pel Dar?  Yo estoy buscando a un Warren Pel Dar...}{}{5}{qa1072 1}{42}{}
-{109}{¿Donde está?}{}{5}{}{114}{}
-{110}{¿Quiénes fueron los Caballeros Dragón?}{}{5}{}{119}{}
-{111}{Algunas preguntas más generales...}{}{5}{}{48}{}
+{107}{Mi padre fue Warren Pel Dar.  Era CapitÃ¡n de los Caballeros DragÃ³n, y el mejor guerrero que nunca he conocido.  [Se le saltan las lÃ¡grimas.]  Desde mi mÃ¡s tierna infancia, me adiestrÃ³ en las costumbres de los Caballeros DragÃ³n. Y me enseÃ±Ã³ a amar a Cumbria y a mantener el recuerdo de su antigua grandeza en mi corazÃ³n...}{Mi padre fue Warren Pel Dar.  Era CapitÃ¡n de los Caballeros DragÃ³n, y el mejor guerrero que nunca he conocido.  [Se le saltan las lÃ¡grimas.]  Desde mi mÃ¡s tierna infancia, me adiestrÃ³ en las costumbres de los Caballeros DragÃ³n. Y me enseÃ±Ã³ a amar a Cumbria y a mantener el recuerdo de su antigua grandeza en mi corazÃ³n...}{}{}{}{lf6 1, lf8 1, gf2750 1}
+{108}{Â¿Warren Pel Dar?  Yo estoy buscando a un Warren Pel Dar...}{}{5}{qa1072 1}{42}{}
+{109}{Â¿Donde estÃ¡?}{}{5}{}{114}{}
+{110}{Â¿QuiÃ©nes fueron los Caballeros DragÃ³n?}{}{5}{}{119}{}
+{111}{Algunas preguntas mÃ¡s generales...}{}{5}{}{48}{}
 {112}{E:}{}{5}{}{0}{}
-{114}{Está... está muerto.  [Se da la vuelta.]  Murió hace 10 años.  Era un hombre viejo, pero creo que su espíritu murió hace muchos años.  Mi padre amaba más a Cumbria que a cualquier otra cosa, y ver en lo que se había convertido le destrozó el corazón...}{Está... está muerto.  [Se da la vuelta.]  Murió hace 10 años.  Era un hombre viejo, pero creo que su espíritu murió hace muchos años.  Mi padre amaba más a Cumbria que a cualquier otra cosa, y ver en lo que se había convertido le destrozó el corazón...}{}{}{}{}
-{115}{¿Quiénes fueron los Caballeros Dragón?}{}{5}{}{119}{}
-{116}{Algunas preguntas más generales...}{}{5}{}{48}{}
+{114}{EstÃ¡... estÃ¡ muerto.  [Se da la vuelta.]  MuriÃ³ hace 10 aÃ±os.  Era un hombre viejo, pero creo que su espÃ­ritu muriÃ³ hace muchos aÃ±os.  Mi padre amaba mÃ¡s a Cumbria que a cualquier otra cosa, y ver en lo que se habÃ­a convertido le destrozÃ³ el corazÃ³n...}{EstÃ¡... estÃ¡ muerto.  [Se da la vuelta.]  MuriÃ³ hace 10 aÃ±os.  Era un hombre viejo, pero creo que su espÃ­ritu muriÃ³ hace muchos aÃ±os.  Mi padre amaba mÃ¡s a Cumbria que a cualquier otra cosa, y ver en lo que se habÃ­a convertido le destrozÃ³ el corazÃ³n...}{}{}{}{}
+{115}{Â¿QuiÃ©nes fueron los Caballeros DragÃ³n?}{}{5}{}{119}{}
+{116}{Algunas preguntas mÃ¡s generales...}{}{5}{}{48}{}
 {117}{E:}{}{5}{}{0}{}
-{119}{Los Caballeros Dragón eran los soldados de élite de Cumbria.  Sólo los más diestros eran llamados a sus filas, y sólo los más nobles de aquellos.  Fueron temidos a lo largo y ancho del continente, y fueron venerados en nuestro Reino.  Mi padre... Me contó muchas historias sobre ellos, sobre su fuerza y su valentía.  Y él era el mejor de todos...}{Los Caballeros Dragón eran los soldados de élite de Cumbria.  Sólo los más diestros eran llamados a sus filas, y sólo los más nobles de aquellos.  Fueron temidos a lo largo y ancho del continente, y fueron venerados en nuestro Reino.  Mi padre... Me contó muchas historias sobre ellos, sobre su fuerza y su valentía.  Y él era el mejor de todos...}{}{}{}{lf5 1}
-{120}{¿Quién fue tu padre?}{}{5}{lf2 0}{107}{lf2 1}
-{121}{Algunas preguntas más generales...}{}{5}{}{48}{}
+{119}{Los Caballeros DragÃ³n eran los soldados de Ã©lite de Cumbria.  SÃ³lo los mÃ¡s diestros eran llamados a sus filas, y sÃ³lo los mÃ¡s nobles de aquellos.  Fueron temidos a lo largo y ancho del continente, y fueron venerados en nuestro Reino.  Mi padre... Me contÃ³ muchas historias sobre ellos, sobre su fuerza y su valentÃ­a.  Y Ã©l era el mejor de todos...}{Los Caballeros DragÃ³n eran los soldados de Ã©lite de Cumbria.  SÃ³lo los mÃ¡s diestros eran llamados a sus filas, y sÃ³lo los mÃ¡s nobles de aquellos.  Fueron temidos a lo largo y ancho del continente, y fueron venerados en nuestro Reino.  Mi padre... Me contÃ³ muchas historias sobre ellos, sobre su fuerza y su valentÃ­a.  Y Ã©l era el mejor de todos...}{}{}{}{lf5 1}
+{120}{Â¿QuiÃ©n fue tu padre?}{}{5}{lf2 0}{107}{lf2 1}
+{121}{Algunas preguntas mÃ¡s generales...}{}{5}{}{48}{}
 {122}{E:}{}{5}{}{0}{}
-{124}{[Se te queda mirando con los ojos muy abiertos, con incredulidad.]  ¡Dios mío! ¿Maximillian...?  Nunca pudimos imaginar que siguiera vivo.  ¿Dónde?  ¿Dónde está...?}{[Se te queda mirando con los ojos muy abiertos, con incredulidad.]  ¡Dios mío! ¿Maximillian...?  Nunca pudimos imaginar que siguiera vivo.  ¿Dónde?  ¿Dónde está...?}{}{}{}{}
-{125}{Está en la Isla de la Desesperación... [Le cuentas la historia.]}{}{5}{qa1072 1, qb1072 3}{127}{}
-{126}{Está en la Isla de la Desesperación... [Le cuentas la historia.]}{}{5}{qa1164 1, qb1164 3}{160}{}
-{127}{Entiendo.  [Hay determinación en su mirada.  Y esperanza.]  Gracias, amigo mío.  Mi padre se habría alegrado tanto... Solía hablar de Maximillian continuamente, diciendo como Cumbria pudo haber sido aún más grande si él hubiera ocupado el trono que le pertenecía por derecho.  [Dirige su mirada hacia el este.]  Quizás esto aún podría suceder.  Iré, y volveré con el verdadero Rey...}{Entiendo.  [Hay determinación en su mirada.  Y esperanza.]  Gracias, amiga mía.  Mi padre se habría alegrado tanto... Solía hablar de Maximillian continuamente, diciendo como Cumbria pudo haber sido aún más grande si él hubiera ocupado el trono que le pertenecía por derecho.  [Dirige su mirada hacia el este.]  Quizás esto aún podría suceder.  Iré, y volveré con el verdadero Rey...}{}{}{}{qu1072 4, lf7 1}
-{128}{Espero que así sea.  Adiós, Lianna...}{}{5}{}{-2}{}
-{132}{Sí, claro.  Siempre estoy encantada de entrenar a un compañero.  Sabéis que por tradición debo cobraros 500 piezas de oro...}{Sí, claro.  Siempre estoy encantada de entrenar a una compañera.  Sabéis que por tradición debo cobraros 500 piezas de oro...}{}{}{}{}
-{133}{Por supuesto.  Aquí tenéis... [Le das el dinero.]}{}{5}{$$500}{146}{$$-500}
-{134}{Entiendo.  Quizás vuelva más tarde.  ¿Pero puedo preguntaros algo más...?}{}{5}{$$500}{48}{}
+{124}{[Se te queda mirando con los ojos muy abiertos, con incredulidad.]  Â¡Dios mÃ­o! Â¿Maximillian...?  Nunca pudimos imaginar que siguiera vivo.  Â¿DÃ³nde?  Â¿DÃ³nde estÃ¡...?}{[Se te queda mirando con los ojos muy abiertos, con incredulidad.]  Â¡Dios mÃ­o! Â¿Maximillian...?  Nunca pudimos imaginar que siguiera vivo.  Â¿DÃ³nde?  Â¿DÃ³nde estÃ¡...?}{}{}{}{}
+{125}{EstÃ¡ en la Isla de la DesesperaciÃ³n... [Le cuentas la historia.]}{}{5}{qa1072 1, qb1072 3}{127}{}
+{126}{EstÃ¡ en la Isla de la DesesperaciÃ³n... [Le cuentas la historia.]}{}{5}{qa1164 1, qb1164 3}{160}{}
+{127}{Entiendo.  [Hay determinaciÃ³n en su mirada.  Y esperanza.]  Gracias, amigo mÃ­o.  Mi padre se habrÃ­a alegrado tanto... SolÃ­a hablar de Maximillian continuamente, diciendo como Cumbria pudo haber sido aÃºn mÃ¡s grande si Ã©l hubiera ocupado el trono que le pertenecÃ­a por derecho.  [Dirige su mirada hacia el este.]  QuizÃ¡s esto aÃºn podrÃ­a suceder.  IrÃ©, y volverÃ© con el verdadero Rey...}{Entiendo.  [Hay determinaciÃ³n en su mirada.  Y esperanza.]  Gracias, amiga mÃ­a.  Mi padre se habrÃ­a alegrado tanto... SolÃ­a hablar de Maximillian continuamente, diciendo como Cumbria pudo haber sido aÃºn mÃ¡s grande si Ã©l hubiera ocupado el trono que le pertenecÃ­a por derecho.  [Dirige su mirada hacia el este.]  QuizÃ¡s esto aÃºn podrÃ­a suceder.  IrÃ©, y volverÃ© con el verdadero Rey...}{}{}{}{qu1072 4, lf7 1}
+{128}{Espero que asÃ­ sea.  AdiÃ³s, Lianna...}{}{5}{}{-2}{}
+{132}{SÃ­, claro.  Siempre estoy encantada de entrenar a un compaÃ±ero.  SabÃ©is que por tradiciÃ³n debo cobraros 500 piezas de oro...}{SÃ­, claro.  Siempre estoy encantada de entrenar a una compaÃ±era.  SabÃ©is que por tradiciÃ³n debo cobraros 500 piezas de oro...}{}{}{}{}
+{133}{Por supuesto.  AquÃ­ tenÃ©is... [Le das el dinero.]}{}{5}{$$500}{146}{$$-500}
+{134}{Entiendo.  QuizÃ¡s vuelva mÃ¡s tarde.  Â¿Pero puedo preguntaros algo mÃ¡s...?}{}{5}{$$500}{48}{}
 {135}{Ahora mismo no tengo el dinero...}{}{5}{$$-499}{155}{}
-{136}{¡Sí!  ¡Tomar dinero...! [Le das el dinero.]}{}{-4}{$$500}{146}{$$-500}
-{137}{Uh... no ahora.  ¡Yo tener más preguntas!}{}{-4}{$$500}{48}{}
+{136}{Â¡SÃ­!  Â¡Tomar dinero...! [Le das el dinero.]}{}{-4}{$$500}{146}{$$-500}
+{137}{Uh... no ahora.  Â¡Yo tener mÃ¡s preguntas!}{}{-4}{$$500}{48}{}
 {138}{No tener dinero ahora...}{}{-4}{$$-499}{155}{}
 {139}{E:}{}{1}{}{0}{}
-{141}{He mandado un destacamento de Caballeros Dragón recién reclutados para rescatar a Maximillian de la Isla de la Desesperación.  Cuando él vuelva, veremos lo que tiene que decir Praetor en su propia defensa.  [Los ojos de Lianna arden como el fuego.]}{He mandado un destacamento de Caballeros Dragón recién reclutados para rescatar a Maximillian de la Isla de la Desesperación.  Cuando él vuelva, veremos lo que tiene que decir Praetor en su propia defensa.  [Los ojos de Lianna arden como el fuego.]}{}{}{}{}
+{141}{He mandado un destacamento de Caballeros DragÃ³n reciÃ©n reclutados para rescatar a Maximillian de la Isla de la DesesperaciÃ³n.  Cuando Ã©l vuelva, veremos lo que tiene que decir Praetor en su propia defensa.  [Los ojos de Lianna arden como el fuego.]}{He mandado un destacamento de Caballeros DragÃ³n reciÃ©n reclutados para rescatar a Maximillian de la Isla de la DesesperaciÃ³n.  Cuando Ã©l vuelva, veremos lo que tiene que decir Praetor en su propia defensa.  [Los ojos de Lianna arden como el fuego.]}{}{}{}{}
 {142}{K:}{}{5}{}{48}{}
 {143}{E:}{}{5}{}{0}{}
-{146}{Entonces, tenéis que coger el objeto así  ¡Esperad!   Fijaos en el ángulo de vuestro codo... ¡Así!  ¡Ahora lo habéis captado!  Os las estáis apañando bastante bien...}{Entonces, tenéis que coger el objeto así  ¡Esperad!   Fijaos en el ángulo de vuestro codo... ¡Así!  ¡Ahora lo habéis captado!  Os las estáis apañando bastante bien...}{}{}{}{tr 3 2, rq2180}
-{147}{Decidme... ¿Quién entrena en la Maestría de Lanzamiento?}{}{5}{}{150}{}
-{148}{Eeh... ¿Quién Mastría Lanzimiento?}{}{-4}{}{150}{}
-{150}{[Sonríe con satisfacción.]  Su nombre es Clarissa Shalmo, y vive en Raíz Negra...}{[Sonríe con satisfacción.]  Su nombre es Clarissa Shalmo, y vive en Raíz Negra...}{}{}{}{ru 2165}
-{151}{Gracias, Lianna.  ¿Puedo preguntaros algo más?}{}{5}{}{48}{}
-{152}{¡Vale, Lianna!  ¿Algunas preguntas más?}{}{-4}{}{48}{}
+{146}{Entonces, tenÃ©is que coger el objeto asÃ­  Â¡Esperad!   Fijaos en el Ã¡ngulo de vuestro codo... Â¡AsÃ­!  Â¡Ahora lo habÃ©is captado!  Os las estÃ¡is apaÃ±ando bastante bien...}{Entonces, tenÃ©is que coger el objeto asÃ­  Â¡Esperad!   Fijaos en el Ã¡ngulo de vuestro codo... Â¡AsÃ­!  Â¡Ahora lo habÃ©is captado!  Os las estÃ¡is apaÃ±ando bastante bien...}{}{}{}{tr 3 2, rq2180}
+{147}{Decidme... Â¿QuiÃ©n entrena en la MaestrÃ­a de Lanzamiento?}{}{5}{}{150}{}
+{148}{Eeh... Â¿QuiÃ©n MastrÃ­a Lanzimiento?}{}{-4}{}{150}{}
+{150}{[SonrÃ­e con satisfacciÃ³n.]  Su nombre es Clarissa Shalmo, y vive en RaÃ­z Negra...}{[SonrÃ­e con satisfacciÃ³n.]  Su nombre es Clarissa Shalmo, y vive en RaÃ­z Negra...}{}{}{}{ru 2165}
+{151}{Gracias, Lianna.  Â¿Puedo preguntaros algo mÃ¡s?}{}{5}{}{48}{}
+{152}{Â¡Vale, Lianna!  Â¿Algunas preguntas mÃ¡s?}{}{-4}{}{48}{}
 {153}{E:}{}{1}{}{0}{}
-{155}{Hmmm.  Bien, podéis volver cuando tengáis el dinero...}{Hmmm.  Bien, podéis volver cuando tengáis el dinero...}{}{}{}{}
+{155}{Hmmm.  Bien, podÃ©is volver cuando tengÃ¡is el dinero...}{Hmmm.  Bien, podÃ©is volver cuando tengÃ¡is el dinero...}{}{}{}{}
 {156}{K:}{}{1}{}{48}{}
 {157}{E:}{}{1}{}{0}{}
-{160}{Entiendo.  [Hay determinación en su mirada.  Y esperanza.]  Gracias, amigo mío.  Mi padre se habría alegrado tanto... Solía hablar de Maximillian continuamente, diciendo cómo Cumbria pudo haber sido aún más grande si él hubiera ocupado el trono que le pertenecía por derecho.  [Dirige su mirada hacia el este.]  Quizás esto aún podría suceder.  Iré, y volveré con el verdadero Rey...}{Entiendo.  [Hay determinación en su mirada.  Y esperanza.]  Gracias, amiga mía.  Mi padre se habría alegrado tanto... Solía hablar de Maximillian continuamente, diciendo cómo Cumbria pudo haber sido aún más grande si él hubiera ocupado el trono que le pertenecía por derecho.  [Dirige su mirada hacia el este.]  Quizás esto aún podría suceder.  Iré, y volveré con el verdadero Rey...}{}{}{}{qu1164 4, lf7 1}
-{161}{Espero que así sea.  Adiós, Lianna...}{}{5}{}{-2}{}
-{165}{¿Hay algo más que pueda hacer por vos?}{¿Hay algo más que pueda hacer por vos?}{}{}{}{}
+{160}{Entiendo.  [Hay determinaciÃ³n en su mirada.  Y esperanza.]  Gracias, amigo mÃ­o.  Mi padre se habrÃ­a alegrado tanto... SolÃ­a hablar de Maximillian continuamente, diciendo cÃ³mo Cumbria pudo haber sido aÃºn mÃ¡s grande si Ã©l hubiera ocupado el trono que le pertenecÃ­a por derecho.  [Dirige su mirada hacia el este.]  QuizÃ¡s esto aÃºn podrÃ­a suceder.  IrÃ©, y volverÃ© con el verdadero Rey...}{Entiendo.  [Hay determinaciÃ³n en su mirada.  Y esperanza.]  Gracias, amiga mÃ­a.  Mi padre se habrÃ­a alegrado tanto... SolÃ­a hablar de Maximillian continuamente, diciendo cÃ³mo Cumbria pudo haber sido aÃºn mÃ¡s grande si Ã©l hubiera ocupado el trono que le pertenecÃ­a por derecho.  [Dirige su mirada hacia el este.]  QuizÃ¡s esto aÃºn podrÃ­a suceder.  IrÃ©, y volverÃ© con el verdadero Rey...}{}{}{}{qu1164 4, lf7 1}
+{161}{Espero que asÃ­ sea.  AdiÃ³s, Lianna...}{}{5}{}{-2}{}
+{165}{Â¿Hay algo mÃ¡s que pueda hacer por vos?}{Â¿Hay algo mÃ¡s que pueda hacer por vos?}{}{}{}{}
 {166}{K:}{}{1}{}{48}{}
 {167}{E:}{}{1}{}{0}{}
 

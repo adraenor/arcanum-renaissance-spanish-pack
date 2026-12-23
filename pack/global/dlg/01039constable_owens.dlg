@@ -1,339 +1,339 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{¡Precisamente, yo he estado en el accidente de dirigible más terrible, caballero!}{}{5}{me 0, lf3 0}{165}{gf2342 1, lf3 1}
-{3}{Uh... ¡Yo estar en gran patapúm accidente!}{}{-4}{me 0, lf3 0}{165}{gf2342 1, lf3 1}
-{4}{¡Agente! ¡Hay ladrones apostados en el puente!}{}{5}{me 1, qu1032 0, gf2363 1, gf1015 0, gf1016 0}{75}{}
-{5}{No debo haberos oído correctamente.  ¿A dónde me habéis mandado?}{}{5}{re-40, ch9}{530}{re50}
-{6}{¿Puedo preguntaros quién sois, señor?}{}{5}{me 0, re 41}{13}{}
-{7}{Hola otra vez, agente... Mucho gusto.  ¿Tenéis un momento?}{}{5}{me 1, re 41}{23}{}
-{8}{Ruego me disculpéis si mi presencia os ofende, buen señor.}{}{5}{re -40}{398}{}
-{9}{Os agradecería que os dirigierais a mí con cierto respeto, caballero.}{}{5}{re-40, sk2 4}{540}{re45}
+{2}{Â¡Precisamente, yo he estado en el accidente de dirigible mÃ¡s terrible, caballero!}{}{5}{me 0, lf3 0}{165}{gf2342 1, lf3 1}
+{3}{Uh... Â¡Yo estar en gran patapÃºm accidente!}{}{-4}{me 0, lf3 0}{165}{gf2342 1, lf3 1}
+{4}{Â¡Agente! Â¡Hay ladrones apostados en el puente!}{}{5}{me 1, qu1032 0, gf2363 1, gf1015 0, gf1016 0}{75}{}
+{5}{No debo haberos oÃ­do correctamente.  Â¿A dÃ³nde me habÃ©is mandado?}{}{5}{re-40, ch9}{530}{re50}
+{6}{Â¿Puedo preguntaros quiÃ©n sois, seÃ±or?}{}{5}{me 0, re 41}{13}{}
+{7}{Hola otra vez, agente... Mucho gusto.  Â¿TenÃ©is un momento?}{}{5}{me 1, re 41}{23}{}
+{8}{Ruego me disculpÃ©is si mi presencia os ofende, buen seÃ±or.}{}{5}{re -40}{398}{}
+{9}{Os agradecerÃ­a que os dirigierais a mÃ­ con cierto respeto, caballero.}{}{5}{re-40, sk2 4}{540}{re45}
 {10}{Pff. Yo no muy listo.}{}{-4}{me 0}{306}{}
-{11}{¡Ehh! ¡Policía!}{}{-4}{me 1}{294}{}
+{11}{Â¡Ehh! Â¡PolicÃ­a!}{}{-4}{me 1}{294}{}
 {12}{E:}{}{1}{}{0}{}
-{13}{Soy el Alguacil Owens... El agente de orden público local.  ¿Puedo ayudaros en algo?}{Soy el Alguacil Owens...el agente de orden público local.  ¿Puedo ayudaros en algo?}{}{}{}{}
-{14}{Sí... Si tenéis un momento, tengo unas cuantas preguntas.}{}{5}{}{35}{}
-{15}{Me he enterado de que tenéis un problema con vuestra máquina de vapor.}{}{5}{gf1017 1, qb1035 2}{245}{}
-{16}{He eliminado a algunos ladrones de vuestro puente, buen señor.}{}{5}{gf1016 1, gf1015 0}{125}{}
-{17}{He eliminado a algunos ladrones de vuestro puente, buen señor.}{}{5}{gf1016 1, gf1015 1}{125}{}
-{18}{He eliminado a algunos ladrones de vuestro puente, buen señor.}{}{5}{gf1016 0, gf1015 1}{125}{}
+{13}{Soy el Alguacil Owens... El agente de orden pÃºblico local.  Â¿Puedo ayudaros en algo?}{Soy el Alguacil Owens...el agente de orden pÃºblico local.  Â¿Puedo ayudaros en algo?}{}{}{}{}
+{14}{SÃ­... Si tenÃ©is un momento, tengo unas cuantas preguntas.}{}{5}{}{35}{}
+{15}{Me he enterado de que tenÃ©is un problema con vuestra mÃ¡quina de vapor.}{}{5}{gf1017 1, qb1035 2}{245}{}
+{16}{He eliminado a algunos ladrones de vuestro puente, buen seÃ±or.}{}{5}{gf1016 1, gf1015 0}{125}{}
+{17}{He eliminado a algunos ladrones de vuestro puente, buen seÃ±or.}{}{5}{gf1016 1, gf1015 1}{125}{}
+{18}{He eliminado a algunos ladrones de vuestro puente, buen seÃ±or.}{}{5}{gf1016 0, gf1015 1}{125}{}
 {19}{Tengo algo que necesito contaros.}{}{5}{}{430}{}
-{20}{¡Alguacil! ¡Hay ladrones apostados en el puente!}{}{5}{qu1032 0, gf2363 1, gf1015 0, gf1016 0}{75}{}
+{20}{Â¡Alguacil! Â¡Hay ladrones apostados en el puente!}{}{5}{qu1032 0, gf2363 1, gf1015 0, gf1016 0}{75}{}
 {21}{E:}{}{5}{}{0}{}
-{23}{Sin duda alguna.}{Ah... hola de nuevo, amiga mía. ¿Cómo puedo ayudaros?}{}{}{}{}
+{23}{Sin duda alguna.}{Ah... hola de nuevo, amiga mÃ­a. Â¿CÃ³mo puedo ayudaros?}{}{}{}{}
 {24}{Tengo algunas preguntas.}{}{5}{}{35}{}
 {25}{Tengo algo que necesito contaros.}{}{5}{}{430}{}
-{26}{Me gustaría hablar sobre vuestra oferta de eliminar a los ladrones.}{}{5}{lf1 1, lf2 0, qu1032 1,gf1016 0}{115}{}
+{26}{Me gustarÃ­a hablar sobre vuestra oferta de eliminar a los ladrones.}{}{5}{lf1 1, lf2 0, qu1032 1,gf1016 0}{115}{}
 {27}{He resuelto vuestro problema en el puente.}{}{5}{gf1016 1, gf1015 0, qb1032 2, lf30 0}{125}{}
 {28}{He resuelto vuestro problema en el puente.}{}{5}{gf1016 1, gf1015 1, qb1032 2, lf30 0}{125}{}
 {29}{He resuelto vuestro problema en el puente.}{}{5}{gf1016 0, gf1015 1, qb1032 2, lf30 0}{125}{}
-{30}{Me he enterado de que tenéis un problema con vuestra máquina de vapor.}{}{5}{lf4 0, gf1017 1, qb1035 2}{245}{}
-{31}{Estoy aquí para hablar sobre vuestra oferta para reparar vuestra máquina de vapor.}{}{5}{lf4 1, qu1035 1, ni5605}{255}{}
-{32}{He encontrado la pieza para reparar vuestra máquina de vapor.}{}{5}{lf4 1, lf5 0, in 5605, qb1035 2}{265}{}
-{33}{Me gustaría venderos la pieza para la máquina de vapor.}{}{5}{lf5 1, in 5605, qb1035 2}{287}{}
+{30}{Me he enterado de que tenÃ©is un problema con vuestra mÃ¡quina de vapor.}{}{5}{lf4 0, gf1017 1, qb1035 2}{245}{}
+{31}{Estoy aquÃ­ para hablar sobre vuestra oferta para reparar vuestra mÃ¡quina de vapor.}{}{5}{lf4 1, qu1035 1, ni5605}{255}{}
+{32}{He encontrado la pieza para reparar vuestra mÃ¡quina de vapor.}{}{5}{lf4 1, lf5 0, in 5605, qb1035 2}{265}{}
+{33}{Me gustarÃ­a venderos la pieza para la mÃ¡quina de vapor.}{}{5}{lf5 1, in 5605, qb1035 2}{287}{}
 {34}{E:}{}{5}{}{0}{}
 {35}{Por supuesto... adelante.}{Por supuesto... adelante.}{}{}{}{}
-{36}{¿Qué podéis contarme de este lugar?}{}{5}{}{45}{}
-{37}{¿Sabéis algo acerca del altar que hay en las montañas?}{}{5}{gf2128 1, lf9 0}{185}{lf 9 1}
-{38}{¿Podéis contarme algo sobre este anillo?}{}{5}{ss -1, lf8 0}{175}{lf8 1}
-{39}{¿Podríais decirme donde está Tarant?}{}{5}{gf1100 1, lf7 0}{71}{mm 21, lf7 1}
+{36}{Â¿QuÃ© podÃ©is contarme de este lugar?}{}{5}{}{45}{}
+{37}{Â¿SabÃ©is algo acerca del altar que hay en las montaÃ±as?}{}{5}{gf2128 1, lf9 0}{185}{lf 9 1}
+{38}{Â¿PodÃ©is contarme algo sobre este anillo?}{}{5}{ss -1, lf8 0}{175}{lf8 1}
+{39}{Â¿PodrÃ­ais decirme donde estÃ¡ Tarant?}{}{5}{gf1100 1, lf7 0}{71}{mm 21, lf7 1}
 {41}{E:}{}{5}{}{0}{}
-{45}{Cómo no.  Estáis en Colinas Cubiertas, un pueblo minero de principio a fin.  Es como todos los pueblos hasta cierto punto y muy antiguo, pero tenemos la mayoría de cosas que cualquiera pudiera necesitar.}{Cómo no.  Estáis en Colinas Cubiertas, un pueblo minero de principio a fin.  Es como todos los pueblos hasta cierto punto y muy antiguo, pero tenemos la mayoría de cosas que cualquiera pudiera necesitar.}{}{}{}{}
-{46}{¿Cuántos tipos de minas existen por los alrededores?}{}{5}{rp-1047}{65}{}
-{47}{¿Qué clase de negocios hay en el pueblo?}{}{5}{}{55}{}
-{48}{¿Quién está al mando aquí?}{}{5}{}{60}{}
-{49}{¿Cuál es el camino más rápido para salir del pueblo?}{}{5}{ lf2 0, gf1016 0, qu1032 0}{75}{}
+{45}{CÃ³mo no.  EstÃ¡is en Colinas Cubiertas, un pueblo minero de principio a fin.  Es como todos los pueblos hasta cierto punto y muy antiguo, pero tenemos la mayorÃ­a de cosas que cualquiera pudiera necesitar.}{CÃ³mo no.  EstÃ¡is en Colinas Cubiertas, un pueblo minero de principio a fin.  Es como todos los pueblos hasta cierto punto y muy antiguo, pero tenemos la mayorÃ­a de cosas que cualquiera pudiera necesitar.}{}{}{}{}
+{46}{Â¿CuÃ¡ntos tipos de minas existen por los alrededores?}{}{5}{rp-1047}{65}{}
+{47}{Â¿QuÃ© clase de negocios hay en el pueblo?}{}{5}{}{55}{}
+{48}{Â¿QuiÃ©n estÃ¡ al mando aquÃ­?}{}{5}{}{60}{}
+{49}{Â¿CuÃ¡l es el camino mÃ¡s rÃ¡pido para salir del pueblo?}{}{5}{ lf2 0, gf1016 0, qu1032 0}{75}{}
 {50}{E:}{}{5}{}{0}{}
-{55}{Vaya, los habituales... un herrero, un almacén general, una posada con una cantina. Si estáis buscando algún tipo de curación, Doc Roberts os puede ayudar. Se encuentra justo al norte de aquí...}{Vaya, los habituales... un herrero, un almacén general, una posada con una cantina. Si estáis buscando algún tipo de curación, Doc Roberts os puede ayudar. Se encuentra justo al norte de aquí...}{}{}{}{}
-{56}{Muy bien.  ¿Cuántos tipos de minas existen por los alrededores?}{}{5}{rp-1047}{65}{}
-{57}{¿Quién está al mando aquí?}{}{5}{}{60}{}
-{58}{¿Cuál es el camino más rápido para salir del pueblo?}{}{5}{ lf2 0, gf1016 0}{75}{}
+{55}{Vaya, los habituales... un herrero, un almacÃ©n general, una posada con una cantina. Si estÃ¡is buscando algÃºn tipo de curaciÃ³n, Doc Roberts os puede ayudar. Se encuentra justo al norte de aquÃ­...}{Vaya, los habituales... un herrero, un almacÃ©n general, una posada con una cantina. Si estÃ¡is buscando algÃºn tipo de curaciÃ³n, Doc Roberts os puede ayudar. Se encuentra justo al norte de aquÃ­...}{}{}{}{}
+{56}{Muy bien.  Â¿CuÃ¡ntos tipos de minas existen por los alrededores?}{}{5}{rp-1047}{65}{}
+{57}{Â¿QuiÃ©n estÃ¡ al mando aquÃ­?}{}{5}{}{60}{}
+{58}{Â¿CuÃ¡l es el camino mÃ¡s rÃ¡pido para salir del pueblo?}{}{5}{ lf2 0, gf1016 0}{75}{}
 {59}{E:}{}{5}{}{0}{}
-{60}{Bueno, en cierto modo hago de Alguacil y de Alcalde del pueblo... Supongo que podría decirse que soy el hombre a quién buscáis.}{Bueno, en cierto modo hago de Alguacil y de Alcalde del pueblo... Supongo que podría decirse que soy el hombre a quién buscáis.}{}{}{}{}
-{61}{¿Qué clase de negocios hay en el pueblo?}{}{5}{}{55}{}
-{62}{¿Qué clase de minas hay por aquí?}{}{5}{rp-1047}{65}{}
-{63}{¿Cuál es el camino más rápido para salir del pueblo?}{}{5}{ lf2 0, gf1016 0}{75}{}
+{60}{Bueno, en cierto modo hago de Alguacil y de Alcalde del pueblo... Supongo que podrÃ­a decirse que soy el hombre a quiÃ©n buscÃ¡is.}{Bueno, en cierto modo hago de Alguacil y de Alcalde del pueblo... Supongo que podrÃ­a decirse que soy el hombre a quiÃ©n buscÃ¡is.}{}{}{}{}
+{61}{Â¿QuÃ© clase de negocios hay en el pueblo?}{}{5}{}{55}{}
+{62}{Â¿QuÃ© clase de minas hay por aquÃ­?}{}{5}{rp-1047}{65}{}
+{63}{Â¿CuÃ¡l es el camino mÃ¡s rÃ¡pido para salir del pueblo?}{}{5}{ lf2 0, gf1016 0}{75}{}
 {64}{E:}{}{5}{}{0}{}
-{65}{Principalmente, minas de mineral, y ni siquiera de ésas quedan ya muchas.  Hace tiempo, la vieja mina de plata de Bessie Toone atrajo a bastantes negocios a Colinas Cubiertas. La veta se agotó, y con ella también cerró la mayor parte de los comercios locales... Todo lo que se puede sacar ahora de la vieja Bessie es mineral de hierro...}{Principalmente, minas de mineral, y ni siquiera de ésas quedan ya muchas.  Hace tiempo, la vieja mina de plata de Bessie Toone atrajo a bastantes negocios a Colinas Cubiertas. La veta se agotó, y con ella también cerró la mayor parte de los comercios locales... Todo lo que se puede sacar ahora de la vieja Bessie es mineral de hierro...}{}{}{}{}
-{66}{¿Dónde está la vieja mina de plata de Bessie Toone?}{}{5}{}{140}{}
-{67}{¿Quién era Bessie Toone?}{}{5}{}{150}{}
-{68}{¿A quién pertenece la mina de los alrededores?}{}{5}{}{160}{}
+{65}{Principalmente, minas de mineral, y ni siquiera de Ã©sas quedan ya muchas.  Hace tiempo, la vieja mina de plata de Bessie Toone atrajo a bastantes negocios a Colinas Cubiertas. La veta se agotÃ³, y con ella tambiÃ©n cerrÃ³ la mayor parte de los comercios locales... Todo lo que se puede sacar ahora de la vieja Bessie es mineral de hierro...}{Principalmente, minas de mineral, y ni siquiera de Ã©sas quedan ya muchas.  Hace tiempo, la vieja mina de plata de Bessie Toone atrajo a bastantes negocios a Colinas Cubiertas. La veta se agotÃ³, y con ella tambiÃ©n cerrÃ³ la mayor parte de los comercios locales... Todo lo que se puede sacar ahora de la vieja Bessie es mineral de hierro...}{}{}{}{}
+{66}{Â¿DÃ³nde estÃ¡ la vieja mina de plata de Bessie Toone?}{}{5}{}{140}{}
+{67}{Â¿QuiÃ©n era Bessie Toone?}{}{5}{}{150}{}
+{68}{Â¿A quiÃ©n pertenece la mina de los alrededores?}{}{5}{}{160}{}
 {69}{E:}{}{5}{}{0}{}
-{71}{Por supuesto... Es una de las ciudades más grandes de Arcanum. Aquí, permitidme mostrároslo... [Lo señala en tu mapa.]}{Por supuesto... Es una de las ciudades más grandes de Arcanum. Aquí, permitidme mostrároslo... [Lo señala en tu mapa.]}{}{}{}{}
-{72}{Gracias.  ¿Podría haceros unas preguntas?}{}{5}{}{23}{}
-{73}{Vali.  ¿Hacer más preguntas?}{}{-4}{}{294}{}
-{75}{Sí... bueno, hay una situación comprometida.  Veréis, hay un único puente al este del pueblo, y actualmente ese mismo puente está controlado por una pandilla de ladrones...}{Sí... bueno, hay una situación comprometida.  Veréis, hay un único puente al este del pueblo, y actualmente ese mismo puente está controlado por una pandilla de ladrones...}{}{}{}{}
+{71}{Por supuesto... Es una de las ciudades mÃ¡s grandes de Arcanum. AquÃ­, permitidme mostrÃ¡roslo... [Lo seÃ±ala en tu mapa.]}{Por supuesto... Es una de las ciudades mÃ¡s grandes de Arcanum. AquÃ­, permitidme mostrÃ¡roslo... [Lo seÃ±ala en tu mapa.]}{}{}{}{}
+{72}{Gracias.  Â¿PodrÃ­a haceros unas preguntas?}{}{5}{}{23}{}
+{73}{Vali.  Â¿Hacer mÃ¡s preguntas?}{}{-4}{}{294}{}
+{75}{SÃ­... bueno, hay una situaciÃ³n comprometida.  VerÃ©is, hay un Ãºnico puente al este del pueblo, y actualmente ese mismo puente estÃ¡ controlado por una pandilla de ladrones...}{SÃ­... bueno, hay una situaciÃ³n comprometida.  VerÃ©is, hay un Ãºnico puente al este del pueblo, y actualmente ese mismo puente estÃ¡ controlado por una pandilla de ladrones...}{}{}{}{}
 {76}{Continuad, por favor...}{}{5}{}{80}{}
-{80}{Estamos construyendo otro puente más alejado río abajo, pero esos ladrones hacen que cualquiera que quiera cruzar el puente tenga que pagar un elevado peaje. Ni que decir tiene que los lugareños no están precisamente contentos.}{Estamos construyendo otro puente más alejado río abajo, pero esos ladrones hacen que cualquiera que quiera cruzar el puente tenga que pagar un elevado peaje. Ni que decir tiene que los lugareños no están precisamente contentos.}{}{}{}{}
-{81}{¿Y por qué no hacéis algo al respecto, Alguacil?}{}{5}{}{90}{}
-{82}{¿Quiénes son esos ladrones exactamente?}{}{5}{}{95}{}
-{83}{Parece complicado. ¿Quizás podría serviros de ayuda...?}{}{5}{}{100}{}
-{84}{Parece que allí tenéis un problema.  Os dejaré con él.}{}{5}{}{0}{}
-{90}{Estoooo... bueno... Yo, humm... Yo he estado muy ocupado con otros problemas, err... Claro está que tengo en mente encargarme de ellos tan pronto como sea humanamente posible...}{Estoooo... bueno... Yo, humm... Yo he estado muy ocupado con otros problemas, err... Claro está que tengo en mente encargarme de ellos tan pronto como sea humanamente posible...}{}{}{}{}
-{91}{Seguro que estáis muy ocupado.  ¿Quizás podría serviros de ayuda?}{}{5}{}{100}{}
-{92}{¿Quiénes son esos ladrones exactamente?}{}{5}{}{95}{}
-{93}{No creo que haya visto ahora a un alguacil más cobarde.}{}{5}{}{130}{re -5}
+{80}{Estamos construyendo otro puente mÃ¡s alejado rÃ­o abajo, pero esos ladrones hacen que cualquiera que quiera cruzar el puente tenga que pagar un elevado peaje. Ni que decir tiene que los lugareÃ±os no estÃ¡n precisamente contentos.}{Estamos construyendo otro puente mÃ¡s alejado rÃ­o abajo, pero esos ladrones hacen que cualquiera que quiera cruzar el puente tenga que pagar un elevado peaje. Ni que decir tiene que los lugareÃ±os no estÃ¡n precisamente contentos.}{}{}{}{}
+{81}{Â¿Y por quÃ© no hacÃ©is algo al respecto, Alguacil?}{}{5}{}{90}{}
+{82}{Â¿QuiÃ©nes son esos ladrones exactamente?}{}{5}{}{95}{}
+{83}{Parece complicado. Â¿QuizÃ¡s podrÃ­a serviros de ayuda...?}{}{5}{}{100}{}
+{84}{Parece que allÃ­ tenÃ©is un problema.  Os dejarÃ© con Ã©l.}{}{5}{}{0}{}
+{90}{Estoooo... bueno... Yo, humm... Yo he estado muy ocupado con otros problemas, err... Claro estÃ¡ que tengo en mente encargarme de ellos tan pronto como sea humanamente posible...}{Estoooo... bueno... Yo, humm... Yo he estado muy ocupado con otros problemas, err... Claro estÃ¡ que tengo en mente encargarme de ellos tan pronto como sea humanamente posible...}{}{}{}{}
+{91}{Seguro que estÃ¡is muy ocupado.  Â¿QuizÃ¡s podrÃ­a serviros de ayuda?}{}{5}{}{100}{}
+{92}{Â¿QuiÃ©nes son esos ladrones exactamente?}{}{5}{}{95}{}
+{93}{No creo que haya visto ahora a un alguacil mÃ¡s cobarde.}{}{5}{}{130}{re -5}
 {94}{E:}{}{5}{}{0}{}
-{95}{Son solamente unos cuantos bandoleros que irrumpieron en el pueblo de repente.  Yo los, err... despacharé, errr, mañana... justo después de que me encargue de... hummm... otros problemas...}{Son solamente unos cuantos bandoleros que irrumpieron en el pueblo de repente.  Yo los, err... despacharé, errr, mañana... justo después de que me encargue de... hummm... otros problemas...}{}{}{}{}
-{96}{Seguro que estáis muy ocupado.  ¿Quizás podría serviros de ayuda?}{}{5}{}{100}{}
-{97}{Podríais tener mucho más éxito si dejarais de temblar.}{}{5}{}{130}{re -5}
+{95}{Son solamente unos cuantos bandoleros que irrumpieron en el pueblo de repente.  Yo los, err... despacharÃ©, errr, maÃ±ana... justo despuÃ©s de que me encargue de... hummm... otros problemas...}{Son solamente unos cuantos bandoleros que irrumpieron en el pueblo de repente.  Yo los, err... despacharÃ©, errr, maÃ±ana... justo despuÃ©s de que me encargue de... hummm... otros problemas...}{}{}{}{}
+{96}{Seguro que estÃ¡is muy ocupado.  Â¿QuizÃ¡s podrÃ­a serviros de ayuda?}{}{5}{}{100}{}
+{97}{PodrÃ­ais tener mucho mÃ¡s Ã©xito si dejarais de temblar.}{}{5}{}{130}{re -5}
 {98}{E:}{}{5}{}{0}{}
-{100}{¿De verdad? Oh, quiero decir... que no lo necesito... Pero, parecéis apropiado para el trabajo... Siempre había pensado en tener un comisario. ¡De acuerdo! Si estáis dispuesto, supongo que podría daros una oportunidad.}{¿De verdad? Oh, quiero decir... que no lo necesito... Pero, parecéis apropiada para el trabajo... Siempre había pensado en tener una ayudante. ¡De acuerdo! Si estáis dispuesta, supongo que podría daros una oportunidad.}{}{}{}{}
-{101}{Sería un honor eliminarlos.  ¿Cuál es la recompensa?}{}{5}{}{105}{}
-{102}{¡Espléndido! ¡Y que no tenéis agallas será nuestro secreto!}{}{5}{}{130}{re -5}
-{105}{Sois un aficionado, pero supongo que podría encontrar la manera de pagaros 50 monedas de oro por el trabajo.}{Sois un aficionado, pero supongo que podría encontrar la manera de pagaros 50 monedas de oro por el trabajo.}{}{}{}{lf1 1, qu1032 1}
+{100}{Â¿De verdad? Oh, quiero decir... que no lo necesito... Pero, parecÃ©is apropiado para el trabajo... Siempre habÃ­a pensado en tener un comisario. Â¡De acuerdo! Si estÃ¡is dispuesto, supongo que podrÃ­a daros una oportunidad.}{Â¿De verdad? Oh, quiero decir... que no lo necesito... Pero, parecÃ©is apropiada para el trabajo... Siempre habÃ­a pensado en tener una ayudante. Â¡De acuerdo! Si estÃ¡is dispuesta, supongo que podrÃ­a daros una oportunidad.}{}{}{}{}
+{101}{SerÃ­a un honor eliminarlos.  Â¿CuÃ¡l es la recompensa?}{}{5}{}{105}{}
+{102}{Â¡EsplÃ©ndido! Â¡Y que no tenÃ©is agallas serÃ¡ nuestro secreto!}{}{5}{}{130}{re -5}
+{105}{Sois un aficionado, pero supongo que podrÃ­a encontrar la manera de pagaros 50 monedas de oro por el trabajo.}{Sois un aficionado, pero supongo que podrÃ­a encontrar la manera de pagaros 50 monedas de oro por el trabajo.}{}{}{}{lf1 1, qu1032 1}
 {106}{Hecho.}{}{5}{}{120}{qu1032 2, lf2 1}
-{107}{¿Es ése vuestro salario? Quiero decir que YO ESTOY haciendo vuestro trabajo...}{}{5}{}{130}{re -5}
-{108}{Una interesante oferta.  ILa consideraré.  Una cosa más...}{}{5}{}{23}{}
-{110}{Entiendo.  La oferta se mantiene aún en 50 monedas de oro.  ¿De acuerdo?}{Entiendo.  La oferta se mantiene aún en 50 monedas de oro.  ¿De acuerdo?}{}{}{}{}
+{107}{Â¿Es Ã©se vuestro salario? Quiero decir que YO ESTOY haciendo vuestro trabajo...}{}{5}{}{130}{re -5}
+{108}{Una interesante oferta.  ILa considerarÃ©.  Una cosa mÃ¡s...}{}{5}{}{23}{}
+{110}{Entiendo.  La oferta se mantiene aÃºn en 50 monedas de oro.  Â¿De acuerdo?}{Entiendo.  La oferta se mantiene aÃºn en 50 monedas de oro.  Â¿De acuerdo?}{}{}{}{}
 {111}{Hecho.}{}{5}{}{120}{qu1032 2}
-{112}{Tal vez.  Una cosa más...}{}{5}{}{23}{}
-{115}{Ya os he hablado sobre los ladrones, y os he hecho una oferta.  ¿Queréis encargaros de ellos por 50 monedas de oro?}{Ya os he hablado sobre los ladrones, y os he hecho una oferta.  ¿Queréis encargaros de ellos por 50 monedas de oro?}{}{}{}{}
+{112}{Tal vez.  Una cosa mÃ¡s...}{}{5}{}{23}{}
+{115}{Ya os he hablado sobre los ladrones, y os he hecho una oferta.  Â¿QuerÃ©is encargaros de ellos por 50 monedas de oro?}{Ya os he hablado sobre los ladrones, y os he hecho una oferta.  Â¿QuerÃ©is encargaros de ellos por 50 monedas de oro?}{}{}{}{}
 {116}{Hecho.}{}{5}{}{120}{qu1032 2}
-{117}{Tal vez.  Una cosa más...}{}{5}{}{23}{}
-{120}{¡Estupendo!  ¡Estaré ansioso en enterarme de vuestro éxito! Regresad cuando hayáis solucionado el problema...}{¡Estupendo!  ¡Estaré ansioso en enterarme de vuestro éxito! Regresad cuando hayáis solucionado el problema...}{}{}{}{}
-{121}{Volveré cuando me haya encargado de ciertos asuntos.}{}{5}{}{0}{}
-{125}{¡Bien hecho! Había ofrecido 50 monedas de oro por el trabajo... ¡Y aquí están!}{¡Bien hecho! Había ofrecido 50 monedas de oro por el trabajo... ¡Y aquí están!}{}{}{}{$$ 50, qu1032 4, lf30 1}
-{126}{Gracias.  Una cosita más...}{}{5}{}{23}{}
-{127}{Gracias.  Me marcharé ahora.}{}{5}{}{0}{}
-{130}{¿Qué? ¿Me estáis insultando? Yo no tengo n-n-n-ecesidad de esto por parte de a-a-alguien de vuestra ralea...}{¿Qué? ¿Me estáis insultando? Yo no tengo n-n-n-ecesidad de esto por parte de a-a-alguien de vuestra ralea...}{}{}{}{}
-{131}{Sois patético, una vergüenza para vuestro cargo.}{}{5}{}{}{co, fl 135}
-{132}{Estaba bromeando, amigo mío.  Si los elimino, ¿cuál es la recompensa?}{}{5}{}{105}{}
-{133}{¡Ja!  ¡Sólo estaba jugando un poco con vos!  ¿Quiénes son esos degenerados?}{}{5}{}{95}{}
+{117}{Tal vez.  Una cosa mÃ¡s...}{}{5}{}{23}{}
+{120}{Â¡Estupendo!  Â¡EstarÃ© ansioso en enterarme de vuestro Ã©xito! Regresad cuando hayÃ¡is solucionado el problema...}{Â¡Estupendo!  Â¡EstarÃ© ansioso en enterarme de vuestro Ã©xito! Regresad cuando hayÃ¡is solucionado el problema...}{}{}{}{}
+{121}{VolverÃ© cuando me haya encargado de ciertos asuntos.}{}{5}{}{0}{}
+{125}{Â¡Bien hecho! HabÃ­a ofrecido 50 monedas de oro por el trabajo... Â¡Y aquÃ­ estÃ¡n!}{Â¡Bien hecho! HabÃ­a ofrecido 50 monedas de oro por el trabajo... Â¡Y aquÃ­ estÃ¡n!}{}{}{}{$$ 50, qu1032 4, lf30 1}
+{126}{Gracias.  Una cosita mÃ¡s...}{}{5}{}{23}{}
+{127}{Gracias.  Me marcharÃ© ahora.}{}{5}{}{0}{}
+{130}{Â¿QuÃ©? Â¿Me estÃ¡is insultando? Yo no tengo n-n-n-ecesidad de esto por parte de a-a-alguien de vuestra ralea...}{Â¿QuÃ©? Â¿Me estÃ¡is insultando? Yo no tengo n-n-n-ecesidad de esto por parte de a-a-alguien de vuestra ralea...}{}{}{}{}
+{131}{Sois patÃ©tico, una vergÃ¼enza para vuestro cargo.}{}{5}{}{}{co, fl 135}
+{132}{Estaba bromeando, amigo mÃ­o.  Si los elimino, Â¿cuÃ¡l es la recompensa?}{}{5}{}{105}{}
+{133}{Â¡Ja!  Â¡SÃ³lo estaba jugando un poco con vos!  Â¿QuiÃ©nes son esos degenerados?}{}{5}{}{95}{}
 {134}{E:}{}{5}{}{0}{}
-{135}{¡L-l-lamentaréis haberlo d-d-dicho!  ¡D-d-d-defendeos!}{¡L-l-lamentaréis haberlo d-d-dicho!  ¡D-d-d-defendeos!}{}{}{}{}
-{140}{La vieja Bessie está justo al oeste del pueblo, y luego un poco al norte. La gente ya no va mucho por allí... La gente de Colinas Cubiertas siempre fue un poco supersticiosa acerca de la vieja Bessie...}{La vieja Bessie está justo al oeste del pueblo, y luego un poco al norte. La gente ya no va mucho por allí... La gente de Colinas Cubiertas siempre fue un poco supersticiosa acerca de vieja Bessie...}{}{}{}{}
-{141}{¿Y eso por qué?  ¿Y quién fue Bessie Toone?}{}{5}{}{150}{}
-{142}{¿A quién pertenece la mina de los alrededores?}{}{5}{}{160}{}
+{135}{Â¡L-l-lamentarÃ©is haberlo d-d-dicho!  Â¡D-d-d-defendeos!}{Â¡L-l-lamentarÃ©is haberlo d-d-dicho!  Â¡D-d-d-defendeos!}{}{}{}{}
+{140}{La vieja Bessie estÃ¡ justo al oeste del pueblo, y luego un poco al norte. La gente ya no va mucho por allÃ­... La gente de Colinas Cubiertas siempre fue un poco supersticiosa acerca de la vieja Bessie...}{La vieja Bessie estÃ¡ justo al oeste del pueblo, y luego un poco al norte. La gente ya no va mucho por allÃ­... La gente de Colinas Cubiertas siempre fue un poco supersticiosa acerca de vieja Bessie...}{}{}{}{}
+{141}{Â¿Y eso por quÃ©?  Â¿Y quiÃ©n fue Bessie Toone?}{}{5}{}{150}{}
+{142}{Â¿A quiÃ©n pertenece la mina de los alrededores?}{}{5}{}{160}{}
 {143}{E:}{}{5}{}{0}{}
-{150}{¿Bessie Toone? Era una anciana que solía vivir, aquí, en el pueblo. Era la propietaria de la mina de plata. Una vieja señora realmente extraña...}{¿Bessie Toone? Era una anciana que solía vivir, aquí, en el pueblo. Era la propietaria de la mina de plata. Una vieja señora realmente extraña...}{}{}{}{}
-{151}{¿Extraña?  ¿Y eso?}{}{5}{}{153}{}
-{153}{Bueno, la gente dice que nunca dormía, y que hacía pastel de carne relleno de musarañas... Las típicas habladurías de pueblo.  Algunos dicen que el trasero del viejo Zeph Yeats se llenó de forúnculos cuando se sentó en su diván...}{Bueno, la gente dice que nunca dormía, y que hacía pastel de carne relleno de musarañas... Las típicas habladurías de pueblo.  Algunos dicen que el trasero del viejo Zeph Yeats se llenó de forúnculos cuando se sentó en su diván...}{}{}{}{}
-{154}{Ya me hago a la idea. ¿Eso es todo?}{}{5}{}{156}{}
-{156}{No. Cuando la mina comenzó a agotarse, supongo que se volvió chiflada. Fue allí un día, despidió a todos los trabajadores y se adentró en las minas. Dicen que nunca más se la volvió a ver...}{No. Cuando la mina comenzó a agotarse, supongo que se volvió chiflada. Fue allí un día, despidió a todos los trabajadores y se adentró en las minas. Dicen que nunca más se la volvió a ver...}{}{}{}{gf2574 1}
-{157}{Eso es un poco raro. ¿Y de quién es ahora la mina?}{}{5}{}{160}{}
+{150}{Â¿Bessie Toone? Era una anciana que solÃ­a vivir, aquÃ­, en el pueblo. Era la propietaria de la mina de plata. Una vieja seÃ±ora realmente extraÃ±a...}{Â¿Bessie Toone? Era una anciana que solÃ­a vivir, aquÃ­, en el pueblo. Era la propietaria de la mina de plata. Una vieja seÃ±ora realmente extraÃ±a...}{}{}{}{}
+{151}{Â¿ExtraÃ±a?  Â¿Y eso?}{}{5}{}{153}{}
+{153}{Bueno, la gente dice que nunca dormÃ­a, y que hacÃ­a pastel de carne relleno de musaraÃ±as... Las tÃ­picas habladurÃ­as de pueblo.  Algunos dicen que el trasero del viejo Zeph Yeats se llenÃ³ de forÃºnculos cuando se sentÃ³ en su divÃ¡n...}{Bueno, la gente dice que nunca dormÃ­a, y que hacÃ­a pastel de carne relleno de musaraÃ±as... Las tÃ­picas habladurÃ­as de pueblo.  Algunos dicen que el trasero del viejo Zeph Yeats se llenÃ³ de forÃºnculos cuando se sentÃ³ en su divÃ¡n...}{}{}{}{}
+{154}{Ya me hago a la idea. Â¿Eso es todo?}{}{5}{}{156}{}
+{156}{No. Cuando la mina comenzÃ³ a agotarse, supongo que se volviÃ³ chiflada. Fue allÃ­ un dÃ­a, despidiÃ³ a todos los trabajadores y se adentrÃ³ en las minas. Dicen que nunca mÃ¡s se la volviÃ³ a ver...}{No. Cuando la mina comenzÃ³ a agotarse, supongo que se volviÃ³ chiflada. Fue allÃ­ un dÃ­a, despidiÃ³ a todos los trabajadores y se adentrÃ³ en las minas. Dicen que nunca mÃ¡s se la volviÃ³ a ver...}{}{}{}{gf2574 1}
+{157}{Eso es un poco raro. Â¿Y de quiÃ©n es ahora la mina?}{}{5}{}{160}{}
 {158}{E:}{}{5}{}{0}{}
-{160}{No estoy seguro... Supongo que ahora pertenecerá a su hijo, Percival Toone.}{No estoy seguro... Supongo que ahora pertenecerá a su hijo, Percival Toone.}{}{}{}{}
-{161}{Gracias.  ¿Puedo preguntaros unas cuantas cosas más?}{}{5}{}{35}{}
-{162}{¿Dónde vive ese tal Percival Toone?}{}{5}{}{520}{}
+{160}{No estoy seguro... Supongo que ahora pertenecerÃ¡ a su hijo, Percival Toone.}{No estoy seguro... Supongo que ahora pertenecerÃ¡ a su hijo, Percival Toone.}{}{}{}{}
+{161}{Gracias.  Â¿Puedo preguntaros unas cuantas cosas mÃ¡s?}{}{5}{}{35}{}
+{162}{Â¿DÃ³nde vive ese tal Percival Toone?}{}{5}{}{520}{}
 {164}{E:}{}{5}{}{0}{}
-{165}{¡Dios Santo! ¿Queréis decir el IFS Céfiro? Me pareció haber oído algo durante la noche... ¿Dónde pasó?}{¡Dios Santo! ¿Queréis decir el IFS Céfiro? Me pareció haber oído algo durante la noche... ¿Dónde pasó?}{}{}{}{}
-{166}{Justo en la cima de la colina. Os recomendaría que traigáis al forense.}{}{5}{}{225}{}
-{167}{Uh... Por ahí... [Señalas por donde.]}{}{-4}{}{225}{}
-{175}{Hummm.  A mí me parece algo lujoso.  Yo no sería el más adecuado para responder.  Podríais intentarlo con Ristezze el Importador... Posee una tienda en el pueblo.}{Hmmm.  A mí me parece algo lujoso.  Yo no sería el más adecuado para responder.  Podríais intentarlo con Ristezze el Importador... Posee una tienda en el pueblo.}{}{}{}{ru 2030}
-{176}{Gracias.  ¿Podría haceros unas cuantas preguntas más?}{}{5}{}{35}{}
+{165}{Â¡Dios Santo! Â¿QuerÃ©is decir el IFS CÃ©firo? Me pareciÃ³ haber oÃ­do algo durante la noche... Â¿DÃ³nde pasÃ³?}{Â¡Dios Santo! Â¿QuerÃ©is decir el IFS CÃ©firo? Me pareciÃ³ haber oÃ­do algo durante la noche... Â¿DÃ³nde pasÃ³?}{}{}{}{}
+{166}{Justo en la cima de la colina. Os recomendarÃ­a que traigÃ¡is al forense.}{}{5}{}{225}{}
+{167}{Uh... Por ahÃ­... [SeÃ±alas por donde.]}{}{-4}{}{225}{}
+{175}{Hummm.  A mÃ­ me parece algo lujoso.  Yo no serÃ­a el mÃ¡s adecuado para responder.  PodrÃ­ais intentarlo con Ristezze el Importador... Posee una tienda en el pueblo.}{Hmmm.  A mÃ­ me parece algo lujoso.  Yo no serÃ­a el mÃ¡s adecuado para responder.  PodrÃ­ais intentarlo con Ristezze el Importador... Posee una tienda en el pueblo.}{}{}{}{ru 2030}
+{176}{Gracias.  Â¿PodrÃ­a haceros unas cuantas preguntas mÃ¡s?}{}{5}{}{35}{}
 {177}{E:}{}{5}{}{0}{}
-{185}{Un extraño asunto éste.  Pertenece a los religiosos locales... a un grupo al que llaman los Panarii.  Ellos creen que algo extraño va a ocurrir por aquí, así que siempre rondan por los alrededores esperando que ocurra.}{Un extraño asunto éste.  Pertenece a los religiosos locales... a un grupo al que llaman los Panarii.  Ellos creen que algo extraño va a ocurrir por aquí, así que siempre rondan por los alrededores esperando que ocurra.}{}{}{}{}
-{186}{¿Valdría un dirigible que se estrella envuelto en llamas?}{}{5}{lf3 0}{165}{gf2342 1, lf3 1}
-{187}{¿En qué creen exactamente esos Panarii?}{}{5}{pa 6409}{190}{}
-{188}{¿En qué creen exactamente esos Panarii?}{}{5}{pa -6409}{195}{}
+{185}{Un extraÃ±o asunto Ã©ste.  Pertenece a los religiosos locales... a un grupo al que llaman los Panarii.  Ellos creen que algo extraÃ±o va a ocurrir por aquÃ­, asÃ­ que siempre rondan por los alrededores esperando que ocurra.}{Un extraÃ±o asunto Ã©ste.  Pertenece a los religiosos locales... a un grupo al que llaman los Panarii.  Ellos creen que algo extraÃ±o va a ocurrir por aquÃ­, asÃ­ que siempre rondan por los alrededores esperando que ocurra.}{}{}{}{}
+{186}{Â¿ValdrÃ­a un dirigible que se estrella envuelto en llamas?}{}{5}{lf3 0}{165}{gf2342 1, lf3 1}
+{187}{Â¿En quÃ© creen exactamente esos Panarii?}{}{5}{pa 6409}{190}{}
+{188}{Â¿En quÃ© creen exactamente esos Panarii?}{}{5}{pa -6409}{195}{}
 {189}{E:}{}{1}{}{0}{}
-{190}{[Mira a Virgil, dando la impresión de que se fija en él por primera vez.]  Creo que ese Panarii compañero vuestro de ahí, podría saber algo más acerca de eso. ¿Por qué no se lo preguntáis a él?}{[Mira a Virgil, dando la impresión de que se fija en él por primera vez.]  Creo que ese Panarii compañero vuestro de ahí, podría saber algo más acerca de eso. ¿Por qué no se lo preguntáis a él?}{}{}{}{}
-{191}{Gracias.  ¿Podría haceros unas cuantas preguntas más?}{}{5}{}{35}{}
-{192}{Lo haré.  Buenos días.}{}{5}{}{0}{}
-{195}{Un grupo raro, esos Panarii.  Creen en toda clase de cosas... Dioses elfos y similares. No sé mucho de ellos. }{Un grupo raro, esos Panarii.  Creen en toda clase de cosas... Dioses elfos y similares. No sé mucho de ellos. }{}{}{}{}
-{197}{¿Tienen un templo por aquí, por casualidad?}{}{5}{}{215}{}
+{190}{[Mira a Virgil, dando la impresiÃ³n de que se fija en Ã©l por primera vez.]  Creo que ese Panarii compaÃ±ero vuestro de ahÃ­, podrÃ­a saber algo mÃ¡s acerca de eso. Â¿Por quÃ© no se lo preguntÃ¡is a Ã©l?}{[Mira a Virgil, dando la impresiÃ³n de que se fija en Ã©l por primera vez.]  Creo que ese Panarii compaÃ±ero vuestro de ahÃ­, podrÃ­a saber algo mÃ¡s acerca de eso. Â¿Por quÃ© no se lo preguntÃ¡is a Ã©l?}{}{}{}{}
+{191}{Gracias.  Â¿PodrÃ­a haceros unas cuantas preguntas mÃ¡s?}{}{5}{}{35}{}
+{192}{Lo harÃ©.  Buenos dÃ­as.}{}{5}{}{0}{}
+{195}{Un grupo raro, esos Panarii.  Creen en toda clase de cosas... Dioses elfos y similares. No sÃ© mucho de ellos. }{Un grupo raro, esos Panarii.  Creen en toda clase de cosas... Dioses elfos y similares. No sÃ© mucho de ellos. }{}{}{}{}
+{197}{Â¿Tienen un templo por aquÃ­, por casualidad?}{}{5}{}{215}{}
 {198}{E:}{}{5}{}{}{}
-{215}{Uno oficial ya no.  Puede que os hayáis fijado en un gran templo cuando entrasteis, pero éste nos sirve de Ayuntamiento aquí, en Colinas Cubiertas. Quizás fue una vez un templo Panarii, pero nadie de por estos alrededores puede recordar ya cuando fue eso...}{Uno oficial ya no.  Puede que os hayáis fijado en un gran templo cuando entrasteis, pero éste nos sirve de Ayuntamiento aquí, en Colinas Cubiertas. Quizás fue una vez un templo Panarii, pero nadie de por estos alrededores puede recordar ya cuando fue eso...}{}{}{}{}
-{216}{Interesante.  Sólo unas pocas preguntas más...}{}{5}{}{35}{}
+{215}{Uno oficial ya no.  Puede que os hayÃ¡is fijado en un gran templo cuando entrasteis, pero Ã©ste nos sirve de Ayuntamiento aquÃ­, en Colinas Cubiertas. QuizÃ¡s fue una vez un templo Panarii, pero nadie de por estos alrededores puede recordar ya cuando fue eso...}{Uno oficial ya no.  Puede que os hayÃ¡is fijado en un gran templo cuando entrasteis, pero Ã©ste nos sirve de Ayuntamiento aquÃ­, en Colinas Cubiertas. QuizÃ¡s fue una vez un templo Panarii, pero nadie de por estos alrededores puede recordar ya cuando fue eso...}{}{}{}{}
+{216}{Interesante.  SÃ³lo unas pocas preguntas mÃ¡s...}{}{5}{}{35}{}
 {217}{E:}{}{5}{}{0}{}
-{225}{¡Oh, no!  ¿Y el cirujano local? ¿Hay algún otro superviviente?}{¡Oh, no!  ¿Y el cirujano local? ¿Hay algún otro superviviente?}{}{}{}{}
-{226}{No.  Parece que la suerte sólo me ha favorecido a mí.}{}{5}{}{230}{gf1005 1}
-{227}{Uhh... tal vez.  Tendréis que revisar el lugar vos mismo.}{}{5}{}{235}{}
-{228}{Sí... Sólo yo con vida...}{}{-4}{}{230}{gf1005 1}
-{229}{No saber... puede que TÚ tener que revisar...}{}{-4}{}{235}{}
-{230}{Sois alguien con suerte.  ¡Y habéis venido al hombre adecuado! Siendo el alguacil del lugar, a mí me corresponde tomar cartas en el asunto. ¡Tendremos que enviar un grupo hasta el lugar tan pronto como sea posible!}{Sois alguien con suerte.  ¡Y habéis venido al hombre adecuado! Siendo el alguacil del lugar, a mí me corresponde tomar cartas en el asunto. ¡Tendremos que enviar un grupo hasta el lugar tan pronto como sea posible!}{}{}{}{}
-{231}{Sí, sí... aunque tengo unas cuantas preguntas más...}{}{5}{}{35}{}
+{225}{Â¡Oh, no!  Â¿Y el cirujano local? Â¿Hay algÃºn otro superviviente?}{Â¡Oh, no!  Â¿Y el cirujano local? Â¿Hay algÃºn otro superviviente?}{}{}{}{}
+{226}{No.  Parece que la suerte sÃ³lo me ha favorecido a mÃ­.}{}{5}{}{230}{gf1005 1}
+{227}{Uhh... tal vez.  TendrÃ©is que revisar el lugar vos mismo.}{}{5}{}{235}{}
+{228}{SÃ­... SÃ³lo yo con vida...}{}{-4}{}{230}{gf1005 1}
+{229}{No saber... puede que TÃš tener que revisar...}{}{-4}{}{235}{}
+{230}{Sois alguien con suerte.  Â¡Y habÃ©is venido al hombre adecuado! Siendo el alguacil del lugar, a mÃ­ me corresponde tomar cartas en el asunto. Â¡Tendremos que enviar un grupo hasta el lugar tan pronto como sea posible!}{Sois alguien con suerte.  Â¡Y habÃ©is venido al hombre adecuado! Siendo el alguacil del lugar, a mÃ­ me corresponde tomar cartas en el asunto. Â¡Tendremos que enviar un grupo hasta el lugar tan pronto como sea posible!}{}{}{}{}
+{231}{SÃ­, sÃ­... aunque tengo unas cuantas preguntas mÃ¡s...}{}{5}{}{35}{}
 {233}{Uh... vale.  Yo no muy listo... Yo necesitar ayuda...}{}{-4}{}{306}{}
 {234}{E:}{}{-4}{}{0}{}
-{235}{Claro, claro... ¡Enseguida!  ¡Y habéis venido al hombre adecuado! Siendo el alguacil del lugar, a mí me corresponde tomar cartas en el asunto.  ¡Llamaré a los voluntarios inmediatamente!}{Claro, claro... ¡Enseguida!  ¡Y habéis venido al hombre adecuado! Siendo el alguacil del lugar, a mí me corresponde tomar cartas en el asunto.  ¡Llamaré a los voluntarios inmediatamente!}{}{}{}{}
-{236}{Buena idea.  Una o dos preguntas más...}{}{5}{}{35}{}
+{235}{Claro, claro... Â¡Enseguida!  Â¡Y habÃ©is venido al hombre adecuado! Siendo el alguacil del lugar, a mÃ­ me corresponde tomar cartas en el asunto.  Â¡LlamarÃ© a los voluntarios inmediatamente!}{Claro, claro... Â¡Enseguida!  Â¡Y habÃ©is venido al hombre adecuado! Siendo el alguacil del lugar, a mÃ­ me corresponde tomar cartas en el asunto.  Â¡LlamarÃ© a los voluntarios inmediatamente!}{}{}{}{}
+{236}{Buena idea.  Una o dos preguntas mÃ¡s...}{}{5}{}{35}{}
 {238}{Uh... vale.  Yo no muy listo... Yo necesitar ayuda...}{}{-4}{}{306}{}
 {239}{E:}{}{-4}{}{0}{}
-{240}{¡Sangre y cenizas!  Claro.  ¡Enviaremos allí algunos voluntarios cuánto antes! }{¡Sangre y cenizas!  Claro.  ¡Enviaremos allí algunos voluntarios cuánto antes! }{}{}{}{}
-{241}{Sí, sí... aunque tengo unas cuantas preguntas más...}{}{5}{}{35}{}
+{240}{Â¡Sangre y cenizas!  Claro.  Â¡Enviaremos allÃ­ algunos voluntarios cuÃ¡nto antes! }{Â¡Sangre y cenizas!  Claro.  Â¡Enviaremos allÃ­ algunos voluntarios cuÃ¡nto antes! }{}{}{}{}
+{241}{SÃ­, sÃ­... aunque tengo unas cuantas preguntas mÃ¡s...}{}{5}{}{35}{}
 {242}{E:}{}{5}{}{0}{}
-{245}{Sí, de hecho estamos teniendo un ligero problema con esa vieja máquina.  Parece que alguien la ha inutilizado, destruyendo uno de sus componentes principales. Una rueda dentada, exactamente. Si alguien localizara una de recambio...}{Sí, de hecho estamos teniendo un ligero problema con esa vieja máquina.  Parece que alguien la ha inutilizado, destruyendo uno de sus componentes principales. Una rueda dentada, exactamente. Si alguien localizara una de recambio...}{}{}{}{qu1035 1}
-{246}{Yo podría ser capaz de encargarme de eso de vuestra parte.}{}{5}{ni 5605}{250}{}
-{247}{¿Podría ser ésta la pieza? [Le enseñas la Vieja Rueda Dentada.]}{}{5}{in 5605}{265}{}
-{248}{Eso es de lo más lamentable.  ¡Os deseo buena suerte!}{}{5}{}{0}{}
-{250}{¡Espléndido!  Os estaría muy agradecido... El pueblo entero sufre si la máquina no está en marcha. Si lo conseguís, os daré 100 monedas de oro del tesoro del pueblo.}{¡Espléndido!  Os estaría muy agradecido... El pueblo entero sufre si la máquina no está en marcha. Si lo conseguís, os daré 100 monedas de oro del tesoro del pueblo.}{}{}{}{lf4 1}
-{251}{¡Hecho!}{}{5}{}{260}{qu1035 2}
+{245}{SÃ­, de hecho estamos teniendo un ligero problema con esa vieja mÃ¡quina.  Parece que alguien la ha inutilizado, destruyendo uno de sus componentes principales. Una rueda dentada, exactamente. Si alguien localizara una de recambio...}{SÃ­, de hecho estamos teniendo un ligero problema con esa vieja mÃ¡quina.  Parece que alguien la ha inutilizado, destruyendo uno de sus componentes principales. Una rueda dentada, exactamente. Si alguien localizara una de recambio...}{}{}{}{qu1035 1}
+{246}{Yo podrÃ­a ser capaz de encargarme de eso de vuestra parte.}{}{5}{ni 5605}{250}{}
+{247}{Â¿PodrÃ­a ser Ã©sta la pieza? [Le enseÃ±as la Vieja Rueda Dentada.]}{}{5}{in 5605}{265}{}
+{248}{Eso es de lo mÃ¡s lamentable.  Â¡Os deseo buena suerte!}{}{5}{}{0}{}
+{250}{Â¡EsplÃ©ndido!  Os estarÃ­a muy agradecido... El pueblo entero sufre si la mÃ¡quina no estÃ¡ en marcha. Si lo conseguÃ­s, os darÃ© 100 monedas de oro del tesoro del pueblo.}{Â¡EsplÃ©ndido!  Os estarÃ­a muy agradecido... El pueblo entero sufre si la mÃ¡quina no estÃ¡ en marcha. Si lo conseguÃ­s, os darÃ© 100 monedas de oro del tesoro del pueblo.}{}{}{}{lf4 1}
+{251}{Â¡Hecho!}{}{5}{}{260}{qu1035 2}
 {252}{Hmmm. Una clara posibilidad. Ah... otra cosa...}{}{5}{}{23}{}
 {253}{E:}{}{1}{}{0}{}
-{255}{Me alegro mucho.. La oferta se mantiene aún en 100 monedas de oro. ¿Queréis el trabajo?}{Me alegro mucho.. La oferta se mantiene aún en 100 monedas de oro. ¿Queréis el trabajo?}{}{}{}{}
-{256}{Sí, yo resolveré el asunto.}{}{5}{}{260}{qu1035 2}
-{257}{Tendré que volver a hablar con vos sobre eso.  Una cosa más...}{}{5}{}{23}{}
+{255}{Me alegro mucho.. La oferta se mantiene aÃºn en 100 monedas de oro. Â¿QuerÃ©is el trabajo?}{Me alegro mucho.. La oferta se mantiene aÃºn en 100 monedas de oro. Â¿QuerÃ©is el trabajo?}{}{}{}{}
+{256}{SÃ­, yo resolverÃ© el asunto.}{}{5}{}{260}{qu1035 2}
+{257}{TendrÃ© que volver a hablar con vos sobre eso.  Una cosa mÃ¡s...}{}{5}{}{23}{}
 {258}{E:}{}{1}{}{0}{}
-{260}{Estaré esperando noticias vuestras sobre esto.  Gracias...}{Estaré esperando noticias vuestras sobre esto.  Gracias...}{}{}{}{}
-{261}{Sin duda alguna.  Una cosilla más...}{}{5}{}{23}{}
+{260}{EstarÃ© esperando noticias vuestras sobre esto.  Gracias...}{EstarÃ© esperando noticias vuestras sobre esto.  Gracias...}{}{}{}{}
+{261}{Sin duda alguna.  Una cosilla mÃ¡s...}{}{5}{}{23}{}
 {262}{E:}{}{1}{}{0}{}
-{265}{¡Por Dios! ¡Es la pieza que hemos estado buscando!  Os había ofrecido 100 monedas de oro por ella... ¿Os interesa?}{¡Por Dios! ¡Es la pieza que hemos estado buscando!  Os había ofrecido 100 monedas de oro por ella... ¿Os interesa?}{}{}{}{}
-{266}{¡Por supuesto!}{}{5}{}{290}{}
-{267}{Creo que vale un poco más...}{}{5}{}{270}{}
-{270}{Entiendo.  ¿En qué estabais pensando?}{Entiendo.  ¿En qué estabais pensando?}{}{}{}{}
+{265}{Â¡Por Dios! Â¡Es la pieza que hemos estado buscando!  Os habÃ­a ofrecido 100 monedas de oro por ella... Â¿Os interesa?}{Â¡Por Dios! Â¡Es la pieza que hemos estado buscando!  Os habÃ­a ofrecido 100 monedas de oro por ella... Â¿Os interesa?}{}{}{}{}
+{266}{Â¡Por supuesto!}{}{5}{}{290}{}
+{267}{Creo que vale un poco mÃ¡s...}{}{5}{}{270}{}
+{270}{Entiendo.  Â¿En quÃ© estabais pensando?}{Entiendo.  Â¿En quÃ© estabais pensando?}{}{}{}{}
 {271}{Creo que por lo menos vale 110.}{}{5}{ha 5}{278}{}
 {272}{Creo que por lo menos vale 110.}{}{5}{ha -4}{287}{}
 {273}{No puedo desprenderme de ella por menos de 120.}{}{5}{ha 6}{281}{}
 {274}{No puedo desprenderme de ella por menos de 120.}{}{5}{ha -5}{287}{}
-{275}{Sin ella, TODO EL MUNDO SUFRE. Al menos 130 y ni un céntimo menos.}{}{5}{ha 7}{284}{}
-{276}{Sin ella, TODO EL MUNDO SUFRE. Al menos 130 y ni un céntimo menos.}{}{5}{ha -6}{287}{}
-{278}{Hmmm. Es un producto efímero.  ¡Hecho!}{Hmmm. Es un producto efímero.  ¡Hecho!}{}{}{}{in 5605, $$ 110, qu1035 4}
-{279}{Gracias.  Sólo una cosa más...}{}{5}{}{23}{}
+{275}{Sin ella, TODO EL MUNDO SUFRE. Al menos 130 y ni un cÃ©ntimo menos.}{}{5}{ha 7}{284}{}
+{276}{Sin ella, TODO EL MUNDO SUFRE. Al menos 130 y ni un cÃ©ntimo menos.}{}{5}{ha -6}{287}{}
+{278}{Hmmm. Es un producto efÃ­mero.  Â¡Hecho!}{Hmmm. Es un producto efÃ­mero.  Â¡Hecho!}{}{}{}{in 5605, $$ 110, qu1035 4}
+{279}{Gracias.  SÃ³lo una cosa mÃ¡s...}{}{5}{}{23}{}
 {280}{E:}{}{5}{}{0}{}
-{281}{¡Sois un gran negociante!  ¡Hecho!}{¡Sois una gran negociante!  ¡Hecho!}{}{}{}{in 5605, $$ 120, qu1035 4}
-{282}{Gracias.  Sólo una cosa más...}{}{5}{}{23}{}
+{281}{Â¡Sois un gran negociante!  Â¡Hecho!}{Â¡Sois una gran negociante!  Â¡Hecho!}{}{}{}{in 5605, $$ 120, qu1035 4}
+{282}{Gracias.  SÃ³lo una cosa mÃ¡s...}{}{5}{}{23}{}
 {283}{E:}{}{5}{}{0}{}
-{284}{Eso es una barbaridad... Pero... habéis regateado bien el precio.  ¡Hecho!}{Eso es una barbaridad... Pero... habéis regateado bien el precio. ¡Hecho!}{}{}{}{in 5605, $$ 130, qu1035 4}
-{285}{Gracias.  Sólo una cosa más...}{}{5}{}{23}{}
+{284}{Eso es una barbaridad... Pero... habÃ©is regateado bien el precio.  Â¡Hecho!}{Eso es una barbaridad... Pero... habÃ©is regateado bien el precio. Â¡Hecho!}{}{}{}{in 5605, $$ 130, qu1035 4}
+{285}{Gracias.  SÃ³lo una cosa mÃ¡s...}{}{5}{}{23}{}
 {286}{E:}{}{5}{}{0}{}
 {287}{Me mantengo en el precio.  100 monedas de oro.}{Me mantengo en el precio.  100 monedas de oro.}{}{}{}{lf5 1}
 {288}{De acuerdo.}{}{5}{}{290}{}
-{289}{Creo que no.  Buenos días, caballero..}{}{5}{}{0}{}
-{290}{¡Son 100 monedas de oro!  Aquí tenéis el dinero.}{¡Son 100 monedas de oro!  Aquí tenéis el dinero.}{}{}{}{in 5605, $$ 100, qu1035 4}
+{289}{Creo que no.  Buenos dÃ­as, caballero..}{}{5}{}{0}{}
+{290}{Â¡Son 100 monedas de oro!  AquÃ­ tenÃ©is el dinero.}{Â¡Son 100 monedas de oro!  AquÃ­ tenÃ©is el dinero.}{}{}{}{in 5605, $$ 100, qu1035 4}
 {291}{Gracias.  Tengo unas cuantas preguntas, si no os importa...}{}{5}{}{23}{}
 {292}{E:}{}{5}{}{0}{}
-{294}{Ah... Claro.  ¿QUÉ NECESITÁIS?}{Ah... Claro.  ¿QUÉ NECESITÁIS?}{}{}{}{}
-{295}{¡Yo despejar puente de hombres!  ¡Querer dinero!}{}{-4}{gf1016 1, qb1032 2}{350}{}
-{296}{¡Yo encontrar una cosa bonita! (Vieja Rueda Dentada)}{}{-4}{in 5605, qu1035 0, gf1017 1}{373}{}
-{297}{Yo encontrar r-u-e-d-a metálica...}{}{-4}{qu1035 2, in 5605, gf1017 1}{373}{}
-{298}{¡Yo necesitar dinero!}{}{-4}{qu1032 0, qu1035 0}{321}{}
-{299}{Yo necesitar mucho más dinero.}{}{-4}{qa1032 4, qu1035 0, ni 5605, lf6 0, gf1017 1}{359}{}
-{300}{¡Ehh!  ¡Policía! ¡Hombres malos en el puente!}{}{-4}{me 1, qu1032 0, gf2363 1, gf1015 0, gf1016 0}{321}{}
-{301}{Ta-r-ran-t. ¿Saber dónde?}{}{-4}{gf1100 1, lf7 0}{420}{lf7 1, mm 21}
-{302}{¡Dos personas tontas muertas en posada!}{}{-4}{gf2524 1, lf25 0}{490}{lf25 1}
-{303}{¡Tipo apestoso querer que yo robe el banco para él!}{}{-4}{qa1059 1, qb1059 2}{500}{}
-{304}{Jungo Dun querer que yo romper máquina.}{}{-4}{qa1034 1, qb1034 2, lf27 0}{460}{gf2525 1, lf27 1}
-{305}{Yo querer ir a jugar.  A-diós.}{}{-4}{}{0}{}
-{306}{Entiendo.  Trataré de continuar con palabras más cortas...}{Entiendo.  Trataré de continuar con palabras más cortas...}{}{}{}{}
-{307}{¿Cocinas Abiertas?}{}{-4}{}{311}{}
-{308}{Yo no como tú.  Tú aspecto gracioso.}{}{-4}{}{330}{re -10}
+{294}{Ah... Claro.  Â¿QUÃ‰ NECESITÃIS?}{Ah... Claro.  Â¿QUÃ‰ NECESITÃIS?}{}{}{}{}
+{295}{Â¡Yo despejar puente de hombres!  Â¡Querer dinero!}{}{-4}{gf1016 1, qb1032 2}{350}{}
+{296}{Â¡Yo encontrar una cosa bonita! (Vieja Rueda Dentada)}{}{-4}{in 5605, qu1035 0, gf1017 1}{373}{}
+{297}{Yo encontrar r-u-e-d-a metÃ¡lica...}{}{-4}{qu1035 2, in 5605, gf1017 1}{373}{}
+{298}{Â¡Yo necesitar dinero!}{}{-4}{qu1032 0, qu1035 0}{321}{}
+{299}{Yo necesitar mucho mÃ¡s dinero.}{}{-4}{qa1032 4, qu1035 0, ni 5605, lf6 0, gf1017 1}{359}{}
+{300}{Â¡Ehh!  Â¡PolicÃ­a! Â¡Hombres malos en el puente!}{}{-4}{me 1, qu1032 0, gf2363 1, gf1015 0, gf1016 0}{321}{}
+{301}{Ta-r-ran-t. Â¿Saber dÃ³nde?}{}{-4}{gf1100 1, lf7 0}{420}{lf7 1, mm 21}
+{302}{Â¡Dos personas tontas muertas en posada!}{}{-4}{gf2524 1, lf25 0}{490}{lf25 1}
+{303}{Â¡Tipo apestoso querer que yo robe el banco para Ã©l!}{}{-4}{qa1059 1, qb1059 2}{500}{}
+{304}{Jungo Dun querer que yo romper mÃ¡quina.}{}{-4}{qa1034 1, qb1034 2, lf27 0}{460}{gf2525 1, lf27 1}
+{305}{Yo querer ir a jugar.  A-diÃ³s.}{}{-4}{}{0}{}
+{306}{Entiendo.  TratarÃ© de continuar con palabras mÃ¡s cortas...}{Entiendo.  TratarÃ© de continuar con palabras mÃ¡s cortas...}{}{}{}{}
+{307}{Â¿Cocinas Abiertas?}{}{-4}{}{311}{}
+{308}{Yo no como tÃº.  TÃº aspecto gracioso.}{}{-4}{}{330}{re -10}
 {309}{Hora de irse.}{}{-4}{}{0}{}
-{311}{Qué lástima.  ¿Cómo decir esto de la manera más simple?   ESTO ES COLINAS CUBIERTAS...}{Qué lástima.  ¿Cómo decir esto de la manera más simple?   ESTO ES COLINAS CUBIERTAS...}{}{}{}{}
+{311}{QuÃ© lÃ¡stima.  Â¿CÃ³mo decir esto de la manera mÃ¡s simple?   ESTO ES COLINAS CUBIERTAS...}{QuÃ© lÃ¡stima.  Â¿CÃ³mo decir esto de la manera mÃ¡s simple?   ESTO ES COLINAS CUBIERTAS...}{}{}{}{}
 {312}{Ahhh... vale...}{}{-4}{}{316}{}
-{313}{Tú apestar.}{}{-4}{}{334}{re -10}
+{313}{TÃº apestar.}{}{-4}{}{334}{re -10}
 {314}{Tener que marchar.}{}{-4}{}{0}{}
 {316}{TENEMOS VARIOS ALMACENES PARA COMPRAR COSAS. UN DOCTOR PARA CURARTE...}{TENEMOS VARIOS ALMACENES PARA COMPRAR COSAS. UN DOCTOR PARA CURARTE...}{}{}{}{}
 {317}{Vale.}{}{-4}{}{321}{}
-{318}{Policía feo.}{}{-4}{}{338}{re -10}
-{319}{A-diós.}{}{-4}{}{0}{}
-{321}{Hmmm. Este tipo no es muy listo... quizás pueda ayudarnos. Estoo... verás. HOMBRES MALOS EN PUENTE. TÚ LIBRARTE DE ELLOS, Y YO DARTE DINERO. ¿Vale?}{Hmmm. Esta chica no es muy lista... quizás pueda ayudarnos. Estoo... verás. HOMBRES MALOS EN PUENTE. TÚ LIBRARTE DE ELLOS, Y YO DARTE DINERO. ¿Vale?}{}{}{}{}
-{322}{¡Dinero!  ¡Montones, montones!  ¿Cuánto?}{}{-4}{}{326}{}
-{323}{Tú aburrido.  Yo marchar.}{}{-4}{}{0}{}
-{326}{¡Sí, sí...  mucho!  ¡Te daré 25 piezas enteras de oro!}{¡Sí, sí...  mucho!  ¡Te daré 25 piezas enteras de oro!}{}{}{}{}
-{327}{¡Hurra!  ¡Yo librarme de ellos!}{}{-4}{}{347}{qu1032 2}
-{328}{No. Mí parecer no gustarme.  Yo querer marcharme.}{}{-4}{}{0}{}
-{330}{¿Qué? ¿Un idiota insultandome?  Esto es más de lo que puedo soportar...}{¿Qué? ¿Un idiota insultandome?  Esto es más de lo que puedo soportar...}{}{}{}{}
+{318}{PolicÃ­a feo.}{}{-4}{}{338}{re -10}
+{319}{A-diÃ³s.}{}{-4}{}{0}{}
+{321}{Hmmm. Este tipo no es muy listo... quizÃ¡s pueda ayudarnos. Estoo... verÃ¡s. HOMBRES MALOS EN PUENTE. TÃš LIBRARTE DE ELLOS, Y YO DARTE DINERO. Â¿Vale?}{Hmmm. Esta chica no es muy lista... quizÃ¡s pueda ayudarnos. Estoo... verÃ¡s. HOMBRES MALOS EN PUENTE. TÃš LIBRARTE DE ELLOS, Y YO DARTE DINERO. Â¿Vale?}{}{}{}{}
+{322}{Â¡Dinero!  Â¡Montones, montones!  Â¿CuÃ¡nto?}{}{-4}{}{326}{}
+{323}{TÃº aburrido.  Yo marchar.}{}{-4}{}{0}{}
+{326}{Â¡SÃ­, sÃ­...  mucho!  Â¡Te darÃ© 25 piezas enteras de oro!}{Â¡SÃ­, sÃ­...  mucho!  Â¡Te darÃ© 25 piezas enteras de oro!}{}{}{}{}
+{327}{Â¡Hurra!  Â¡Yo librarme de ellos!}{}{-4}{}{347}{qu1032 2}
+{328}{No. MÃ­ parecer no gustarme.  Yo querer marcharme.}{}{-4}{}{0}{}
+{330}{Â¿QuÃ©? Â¿Un idiota insultandome?  Esto es mÃ¡s de lo que puedo soportar...}{Â¿QuÃ©? Â¿Un idiota insultandome?  Esto es mÃ¡s de lo que puedo soportar...}{}{}{}{}
 {331}{Yo disculpar.  Yo ahora escuchar...}{}{-4}{}{311}{}
-{332}{¡Tú igual que mono de cara roja!  ¡Ja ja!}{}{-4}{}{}{co, fl 345}
-{334}{¿Estáis loco?  ¡Apenas puedes pronunciar una frase completa!  ¡Controla tu lengua...!}{¿Estáis loca?  ¡Apenas puedes pronunciar una frase completa!  ¡Controla tu lengua...!}{}{}{}{}
+{332}{Â¡TÃº igual que mono de cara roja!  Â¡Ja ja!}{}{-4}{}{}{co, fl 345}
+{334}{Â¿EstÃ¡is loco?  Â¡Apenas puedes pronunciar una frase completa!  Â¡Controla tu lengua...!}{Â¿EstÃ¡is loca?  Â¡Apenas puedes pronunciar una frase completa!  Â¡Controla tu lengua...!}{}{}{}{}
 {335}{Yo disculpar.  Yo ahora escuchar...}{}{-4}{}{316}{}
-{336}{Yo enterar que tu mujer también apestar...}{}{-4}{}{}{co, fl 345}
-{338}{¡Mentecato!  ¿Tienes el descaro de lanzar insultos en TU estado mental? ¡Te recomiendo que no digas nada más!}{¡Mentecata!  ¿Tienes el descaro de lanzar insultos en TU estado mental? ¡Te recomiendo que no digas nada más!}{}{}{}{}
+{336}{Yo enterar que tu mujer tambiÃ©n apestar...}{}{-4}{}{}{co, fl 345}
+{338}{Â¡Mentecato!  Â¿Tienes el descaro de lanzar insultos en TU estado mental? Â¡Te recomiendo que no digas nada mÃ¡s!}{Â¡Mentecata!  Â¿Tienes el descaro de lanzar insultos en TU estado mental? Â¡Te recomiendo que no digas nada mÃ¡s!}{}{}{}{}
 {339}{Yo disculpar.  Yo ahora escuchar...}{}{-4}{}{321}{}
-{340}{¡JA JA!  ¡Hombre gracioso hacer sonidos graciosos!   ¡Sonidos estúpidos!}{}{-4}{}{}{co, fl 345}
-{345}{¡Basta ya de farfullar!  ¡Hasta aquí ha llegado mi paciencia!  ¡Defiéndete, payaso!}{¡Basta ya de farfullar!  ¡Hasta aquí ha llegado mi paciencia!  ¡Defiéndete, payasa!}{}{}{}{}
-{347}{¡BIEN!  ¡TÚ BUSCARME CUANDO ACABAR!  (¡Este tipo no tiene precio...!)}{¡BIEN!  ¡TÚ BUSCARME CUANDO ACABAR!  (¡Este tipo no tiene precio...!)}{}{}{}{}
-{348}{¡Ahí voy, policía!}{}{-4}{}{0}{}
-{350}{¡BUEN TRABAJO! AQUÍ TIENES...}{¡BUEN TRABAJO! AQUÍ TIENES...}{}{}{}{$$ 25, qu1032 4}
-{351}{¡Ya!}{}{-4}{}{354}{}
+{340}{Â¡JA JA!  Â¡Hombre gracioso hacer sonidos graciosos!   Â¡Sonidos estÃºpidos!}{}{-4}{}{}{co, fl 345}
+{345}{Â¡Basta ya de farfullar!  Â¡Hasta aquÃ­ ha llegado mi paciencia!  Â¡DefiÃ©ndete, payaso!}{Â¡Basta ya de farfullar!  Â¡Hasta aquÃ­ ha llegado mi paciencia!  Â¡DefiÃ©ndete, payasa!}{}{}{}{}
+{347}{Â¡BIEN!  Â¡TÃš BUSCARME CUANDO ACABAR!  (Â¡Este tipo no tiene precio...!)}{Â¡BIEN!  Â¡TÃš BUSCARME CUANDO ACABAR!  (Â¡Este tipo no tiene precio...!)}{}{}{}{}
+{348}{Â¡AhÃ­ voy, policÃ­a!}{}{-4}{}{0}{}
+{350}{Â¡BUEN TRABAJO! AQUÃ TIENES...}{Â¡BUEN TRABAJO! AQUÃ TIENES...}{}{}{}{$$ 25, qu1032 4}
+{351}{Â¡Ya!}{}{-4}{}{354}{}
 {352}{Yo cansado.  Igual vuelvo luego.}{}{-4}{}{0}{}
-{354}{¡TÚ BUEN CHICO! ¡HABLA CONMIGO MÁS TARDE... ¡PUEDE QUE HAYAN MÁS COSAS POR HACER POR DINERO! (A éste lo estrujaremos bien en lo que vale...)}{¡TÚ BUENA CHICA! ¡HABLA CONMIGO MÁS TARDE... ¡PUEDE QUE HAYAN MÁS COSAS POR HACER POR DINERO! (A éste lo estrujaremos bien en lo que vale...)}{}{}{}{}
+{354}{Â¡TÃš BUEN CHICO! Â¡HABLA CONMIGO MÃS TARDE... Â¡PUEDE QUE HAYAN MÃS COSAS POR HACER POR DINERO! (A Ã©ste lo estrujaremos bien en lo que vale...)}{Â¡TÃš BUENA CHICA! Â¡HABLA CONMIGO MÃS TARDE... Â¡PUEDE QUE HAYAN MÃS COSAS POR HACER POR DINERO! (A Ã©ste lo estrujaremos bien en lo que vale...)}{}{}{}{}
 {355}{Vale.}{}{-4}{}{0}{}
-{356}{¡Esperar! ¡Yo encontrar cosa bonita! (Vieja Rueda Dentada)}{}{-4}{in 5605, qu1035 0, gf1017 1}{373}{}
-{359}{¡DE ACUERDO! ¡NECESITAMOS QUE ENCUENTRES UNA RUEDA DENTADA METÁLICA! (Esto nunca lo entenderá...)}{  ¡DE ACUERDO! ¡NECESITAMOS QUE ENCUENTRES UNA RUEDA DENTADA METÁLICA! (Esto nunca lo entenderá...)}{}{}{}{}
-{360}{¿Rod-d-da Dent-ad-d-d-a?}{}{-4}{}{363}{}
+{356}{Â¡Esperar! Â¡Yo encontrar cosa bonita! (Vieja Rueda Dentada)}{}{-4}{in 5605, qu1035 0, gf1017 1}{373}{}
+{359}{Â¡DE ACUERDO! Â¡NECESITAMOS QUE ENCUENTRES UNA RUEDA DENTADA METÃLICA! (Esto nunca lo entenderÃ¡...)}{  Â¡DE ACUERDO! Â¡NECESITAMOS QUE ENCUENTRES UNA RUEDA DENTADA METÃLICA! (Esto nunca lo entenderÃ¡...)}{}{}{}{}
+{360}{Â¿Rod-d-da Dent-ad-d-d-a?}{}{-4}{}{363}{}
 {361}{Bah. Yo marchar.}{}{-4}{}{0}{}
-{363}{(Lo sabía... hummm... Le enseñaré la que se ha roto...) MIRA, QUEREMOS ESTO... ¿VALE?}{(Lo sabía... hummm... Le enseñaré la que se ha roto...) MIRA, QUEREMOS ESTO... ¿VALE?}{}{}{}{}
-{364}{¿Cuánto dinero?}{}{-4}{}{366}{}
+{363}{(Lo sabÃ­a... hummm... Le enseÃ±arÃ© la que se ha roto...) MIRA, QUEREMOS ESTO... Â¿VALE?}{(Lo sabÃ­a... hummm... Le enseÃ±arÃ© la que se ha roto...) MIRA, QUEREMOS ESTO... Â¿VALE?}{}{}{}{}
+{364}{Â¿CuÃ¡nto dinero?}{}{-4}{}{366}{}
 {365}{Yo marchar.}{}{-4}{}{}{}
-{366}{¡MUCHO DINERO! ¡50 MONEDAS DE ORO! ¡MONTAÑAS DE DINERO!}{¡MUCHO DINERO! ¡50 MONEDAS DE ORO! ¡MONTAÑAS DE DINERO!}{}{}{}{}
-{367}{¡Sí!  ¡SÍ!  ¡Dinero, dinero, DINEROOO!}{}{-4}{}{369}{qu1035 2, lf6 1}
-{368}{Estooo... A mí no gustar. Yo marchar.}{}{-4}{}{0}{}
-{369}{¡SÍ!  ¡TRÁELA CUANDO LA ENCUENTRES...! ¿VALE?}{¡SÍ!  ¡TRÁELA CUANDO LA ENCUENTRES...! ¿VALE?}{}{}{}{}
+{366}{Â¡MUCHO DINERO! Â¡50 MONEDAS DE ORO! Â¡MONTAÃ‘AS DE DINERO!}{Â¡MUCHO DINERO! Â¡50 MONEDAS DE ORO! Â¡MONTAÃ‘AS DE DINERO!}{}{}{}{}
+{367}{Â¡SÃ­!  Â¡SÃ!  Â¡Dinero, dinero, DINEROOO!}{}{-4}{}{369}{qu1035 2, lf6 1}
+{368}{Estooo... A mÃ­ no gustar. Yo marchar.}{}{-4}{}{0}{}
+{369}{Â¡SÃ!  Â¡TRÃELA CUANDO LA ENCUENTRES...! Â¿VALE?}{Â¡SÃ!  Â¡TRÃELA CUANDO LA ENCUENTRES...! Â¿VALE?}{}{}{}{}
 {370}{Vale.}{}{-4}{}{0}{}
-{373}{¡SÍ!  ¡LA ESTÁBAMOS BUSCANDO! ¡AQUÍ ESTÁN TUS 50 MONEDAS!}{¡SÍ!  ¡LA ESTÁBAMOS BUSCANDO! ¡AQUÍ ESTÁN TUS 50 MONEDAS!}{}{}{}{in 5605, $$ 50, qu1035 4}
-{374}{¡Dinero! ¡Dinero!  ¡SÍ!}{}{-4}{}{378}{}
-{375}{No.  A mí gustar Rued-d-da Dent-ad-d-d-a.  Yo quedar.  A-diós.}{}{-4}{}{0}{}
-{378}{¡TÚ MUY BUEN CHICO! ¡TENGO QUE MARCHARME! ¡ADIÓS! (Increíble...)}{¡TÚ MUY BUENA CHICA! ¡TENGO QUE MARCHARME! ¡ADIÓS! (Increíble...))}{}{}{}{}
-{379}{A-diós.  ¡Policía!}{}{-4}{}{0}{}
-{383}{Ah, sois vos. Alguien ha saboteado el puente inferior, y vos sois el único forastero que hay por aquí. Os recomiendo que os mantengáis alejado.}{Ah, sois vos. Alguien ha saboteado el puente inferior, y vos sois la única forastera que hay por aquí. Os recomiendo que os mantengáis alejada, amiga mía.}{}{}{}{}
-{384}{¿Qué os hace pensar que fui yo?}{}{5}{}{389}{}
+{373}{Â¡SÃ!  Â¡LA ESTÃBAMOS BUSCANDO! Â¡AQUÃ ESTÃN TUS 50 MONEDAS!}{Â¡SÃ!  Â¡LA ESTÃBAMOS BUSCANDO! Â¡AQUÃ ESTÃN TUS 50 MONEDAS!}{}{}{}{in 5605, $$ 50, qu1035 4}
+{374}{Â¡Dinero! Â¡Dinero!  Â¡SÃ!}{}{-4}{}{378}{}
+{375}{No.  A mÃ­ gustar Rued-d-da Dent-ad-d-d-a.  Yo quedar.  A-diÃ³s.}{}{-4}{}{0}{}
+{378}{Â¡TÃš MUY BUEN CHICO! Â¡TENGO QUE MARCHARME! Â¡ADIÃ“S! (IncreÃ­ble...)}{Â¡TÃš MUY BUENA CHICA! Â¡TENGO QUE MARCHARME! Â¡ADIÃ“S! (IncreÃ­ble...))}{}{}{}{}
+{379}{A-diÃ³s.  Â¡PolicÃ­a!}{}{-4}{}{0}{}
+{383}{Ah, sois vos. Alguien ha saboteado el puente inferior, y vos sois el Ãºnico forastero que hay por aquÃ­. Os recomiendo que os mantengÃ¡is alejado.}{Ah, sois vos. Alguien ha saboteado el puente inferior, y vos sois la Ãºnica forastera que hay por aquÃ­. Os recomiendo que os mantengÃ¡is alejada, amiga mÃ­a.}{}{}{}{}
+{384}{Â¿QuÃ© os hace pensar que fui yo?}{}{5}{}{389}{}
 {385}{Me parece que no me gusta vuestro tono, alguacil.}{}{5}{}{394}{re -5}
-{386}{Lamento que os lo toméis así. Me marcharé ahora mismo.}{}{5}{}{0}{}
-{387}{¿Ehhh?  ¿Pue-n-n-n-te?  Supongo que yo marcharme.}{}{-4}{}{0}{}
-{389}{Apostamos guardias para vigilar a los ladrones, y todos estaban en el puente superior cuando los materiales fueron destruidos. Todavía no tengo ninguna prueba, pero vos parecéis la opción más evidente.}{Apostamos guardias para vigilar a los ladrones, y todos estaban en el puente superior cuando los materiales fueron destruidos. Todavía no tengo ninguna prueba, pero vos parecéis la opción más evidente.}{}{}{}{}
-{390}{¡Vuelve a señalarme con el dedo otra vez, y dalo por perdido!}{}{5}{}{394}{re -5}
-{391}{Es vergonzoso que penséis eso. Adiós.}{}{5}{}{0}{}
-{394}{¿P-p-p-pensáis que podéis a-a-as-sssustarme? Yo s-s-s-soy un-ag-g-gente de la l-l-ley...}{¿P-p-p-pensáis que podéis a-a-as-sssustarme? Yo s-s-s-soy un-ag-g-gente de la l-l-ley...}{}{}{}{}
-{395}{Sois una babosa tartamudeante. Vuestra mujer me atemorizó más.}{}{5}{}{}{co, fl 135}
+{386}{Lamento que os lo tomÃ©is asÃ­. Me marcharÃ© ahora mismo.}{}{5}{}{0}{}
+{387}{Â¿Ehhh?  Â¿Pue-n-n-n-te?  Supongo que yo marcharme.}{}{-4}{}{0}{}
+{389}{Apostamos guardias para vigilar a los ladrones, y todos estaban en el puente superior cuando los materiales fueron destruidos. TodavÃ­a no tengo ninguna prueba, pero vos parecÃ©is la opciÃ³n mÃ¡s evidente.}{Apostamos guardias para vigilar a los ladrones, y todos estaban en el puente superior cuando los materiales fueron destruidos. TodavÃ­a no tengo ninguna prueba, pero vos parecÃ©is la opciÃ³n mÃ¡s evidente.}{}{}{}{}
+{390}{Â¡Vuelve a seÃ±alarme con el dedo otra vez, y dalo por perdido!}{}{5}{}{394}{re -5}
+{391}{Es vergonzoso que pensÃ©is eso. AdiÃ³s.}{}{5}{}{0}{}
+{394}{Â¿P-p-p-pensÃ¡is que podÃ©is a-a-as-sssustarme? Yo s-s-s-soy un-ag-g-gente de la l-l-ley...}{Â¿P-p-p-pensÃ¡is que podÃ©is a-a-as-sssustarme? Yo s-s-s-soy un-ag-g-gente de la l-l-ley...}{}{}{}{}
+{395}{Sois una babosa tartamudeante. Vuestra mujer me atemorizÃ³ mÃ¡s.}{}{5}{}{}{co, fl 135}
 {396}{E:}{}{5}{}{0}{}
-{398}{Como alguacil del pueblo tengo mucha paciencia... Pero francamente, no me gustáis...}{Como alguacil del pueblo tengo mucha paciencia... Pero francamente, no me gustáis...}{}{}{}{}
-{399}{¿Si sólo pudiera robaros un poco de vuestro tiempo, buen señor?}{}{5}{}{407}{re +10}
-{400}{Ya basta de balbuceos.  ¡Preparad los puños!}{}{5}{}{}{co, fl 135}
-{403}{Ya veo que no vais a cambiar de opinión.  Adiós.}{}{5}{}{0}{}
-{407}{No sé... Sois algo molesto. Hmmm. [Te mira de arriba a abajo.] Bien, parece que sabéis cual es vuestro lugar, y eso es una buena señal. Puede que aún haya esperanza para vos, incluso siendo alguien tan inferior y degenerado como parecéis...}{No sé... Sois algo molesta. Hmmm. [Te mira de arriba a abajo.] Bien, parece que sabéis cual es vuestro lugar, y eso es una buena señal. Puede que aún haya esperanza para vos, incluso siendo alguien tan inferior y degenerada como parecéis...}{}{}{}{}
-{408}{Gracias, señor. Aprecio vuestra paciencia conmigo.}{}{5}{}{412}{re +10}
-{409}{Yo diría que VOS sois un fastidio y ya no puedo aguantarlo por más tiempo.}{}{5}{}{}{co, fl 135}
-{410}{Lamento que veáis las cosas de esta forma. Me marcharé.}{}{5}{}{0}{}
-{412}{¿Qué es lo que queréis de mí?}{¿Qué es lo que queréis de mí?}{}{}{}{}
-{413}{¿Puedo preguntaros algo?}{}{5}{}{23}{}
-{420}{Por supuesto... Es una de las ciudades más grandes de Arcanum. Aquí, permitidme mostrároslo... [Lo señala en tu mapa.]}{Por supuesto... Es una de las ciudades más grandes de Arcanum. Aquí, permitidme mostrároslo... [Lo señala en tu mapa.]}{}{}{}{}
-{421}{Gracias.  ¿Podría haceros unas preguntas?}{}{5}{}{23}{}
-{422}{Vale.  ¿Hacer más preguntas?}{}{-4}{}{294}{}
-{430}{¿Cuál?}{¿Cuál?}{}{}{}{}
+{398}{Como alguacil del pueblo tengo mucha paciencia... Pero francamente, no me gustÃ¡is...}{Como alguacil del pueblo tengo mucha paciencia... Pero francamente, no me gustÃ¡is...}{}{}{}{}
+{399}{Â¿Si sÃ³lo pudiera robaros un poco de vuestro tiempo, buen seÃ±or?}{}{5}{}{407}{re +10}
+{400}{Ya basta de balbuceos.  Â¡Preparad los puÃ±os!}{}{5}{}{}{co, fl 135}
+{403}{Ya veo que no vais a cambiar de opiniÃ³n.  AdiÃ³s.}{}{5}{}{0}{}
+{407}{No sÃ©... Sois algo molesto. Hmmm. [Te mira de arriba a abajo.] Bien, parece que sabÃ©is cual es vuestro lugar, y eso es una buena seÃ±al. Puede que aÃºn haya esperanza para vos, incluso siendo alguien tan inferior y degenerado como parecÃ©is...}{No sÃ©... Sois algo molesta. Hmmm. [Te mira de arriba a abajo.] Bien, parece que sabÃ©is cual es vuestro lugar, y eso es una buena seÃ±al. Puede que aÃºn haya esperanza para vos, incluso siendo alguien tan inferior y degenerada como parecÃ©is...}{}{}{}{}
+{408}{Gracias, seÃ±or. Aprecio vuestra paciencia conmigo.}{}{5}{}{412}{re +10}
+{409}{Yo dirÃ­a que VOS sois un fastidio y ya no puedo aguantarlo por mÃ¡s tiempo.}{}{5}{}{}{co, fl 135}
+{410}{Lamento que veÃ¡is las cosas de esta forma. Me marcharÃ©.}{}{5}{}{0}{}
+{412}{Â¿QuÃ© es lo que querÃ©is de mÃ­?}{Â¿QuÃ© es lo que querÃ©is de mÃ­?}{}{}{}{}
+{413}{Â¿Puedo preguntaros algo?}{}{5}{}{23}{}
+{420}{Por supuesto... Es una de las ciudades mÃ¡s grandes de Arcanum. AquÃ­, permitidme mostrÃ¡roslo... [Lo seÃ±ala en tu mapa.]}{Por supuesto... Es una de las ciudades mÃ¡s grandes de Arcanum. AquÃ­, permitidme mostrÃ¡roslo... [Lo seÃ±ala en tu mapa.]}{}{}{}{}
+{421}{Gracias.  Â¿PodrÃ­a haceros unas preguntas?}{}{5}{}{23}{}
+{422}{Vale.  Â¿Hacer mÃ¡s preguntas?}{}{-4}{}{294}{}
+{430}{Â¿CuÃ¡l?}{Â¿CuÃ¡l?}{}{}{}{}
 {431}{Acabo de sobrevivir a un accidente de dirigible. Un espantoso incidente, la verdad.}{}{5}{lf3 0}{165}{gf2342 1, lf3 1}
-{432}{¡Hay dos cadáveres en la posada!}{}{5}{gf2524 1, lf25 0}{440}{lf25 1}
-{433}{¡Jacob Bens pidió que robara el banco para él!}{}{5}{qa1059 1, qb1059 2, lf26 0}{450}{lf26 1}
-{434}{Jongle Dunne quiere que destruya vuestra máquina de vapor.}{}{5}{qa1034 1, qb1034 2, lf27 0}{460}{gf2525 1, lf27 1}
-{439}{En realidad, nada.. Adiós.}{}{5}{}{0}{}
-{440}{[Parece un poco afectado.] B-b-b-b-ien, err, hay bastantes vagabundos por aquí, humm, yo, estooo, intento no involucrarme en asuntos de esta clase, lo entendéis...}{[Parece un poco afectado.] B-b-b-b-ien, err, hay bastantes vagabundos por aquí, humm, yo, estooo, intento no involucrarme en asuntos de esta clase, lo entendéis...}{}{}{}{}
-{441}{Entiendo... todavía hay algo que necesito comentar con vos.}{}{5}{}{430}{}
-{442}{¿Sois un tanto cobarde para ser alguacil, no?}{}{5}{}{470}{re-10}
+{432}{Â¡Hay dos cadÃ¡veres en la posada!}{}{5}{gf2524 1, lf25 0}{440}{lf25 1}
+{433}{Â¡Jacob Bens pidiÃ³ que robara el banco para Ã©l!}{}{5}{qa1059 1, qb1059 2, lf26 0}{450}{lf26 1}
+{434}{Jongle Dunne quiere que destruya vuestra mÃ¡quina de vapor.}{}{5}{qa1034 1, qb1034 2, lf27 0}{460}{gf2525 1, lf27 1}
+{439}{En realidad, nada.. AdiÃ³s.}{}{5}{}{0}{}
+{440}{[Parece un poco afectado.] B-b-b-b-ien, err, hay bastantes vagabundos por aquÃ­, humm, yo, estooo, intento no involucrarme en asuntos de esta clase, lo entendÃ©is...}{[Parece un poco afectado.] B-b-b-b-ien, err, hay bastantes vagabundos por aquÃ­, humm, yo, estooo, intento no involucrarme en asuntos de esta clase, lo entendÃ©is...}{}{}{}{}
+{441}{Entiendo... todavÃ­a hay algo que necesito comentar con vos.}{}{5}{}{430}{}
+{442}{Â¿Sois un tanto cobarde para ser alguacil, no?}{}{5}{}{470}{re-10}
 {443}{K:}{}{1}{}{35}{}
 {449}{E:}{}{1}{}{0}{}
-{450}{Es que, err, en r-r-r-realidad n-n-no soy experto en este tema... tal vez deberíais preguntar a Doc Roberts sobre eso. Él podría saber qué hacer... S-s-s-sí, eso es, deberíais hablar con Doc Roberts.}{Es que, err, en r-r-r-realidad n-n-no soy experto en este tema... tal vez deberíais preguntar a Doc Roberts sobre eso. Él podría saber qué hacer... S-s-s-sí, eso es, deberíais hablar con Doc Roberts.}{}{}{}{}
-{451}{Entiendo... todavía hay algo que necesito comentar con vos.}{}{5}{}{430}{}
-{452}{Es increíble lo patético que llegáis a ser.}{}{5}{}{470}{re-10}
+{450}{Es que, err, en r-r-r-realidad n-n-no soy experto en este tema... tal vez deberÃ­ais preguntar a Doc Roberts sobre eso. Ã‰l podrÃ­a saber quÃ© hacer... S-s-s-sÃ­, eso es, deberÃ­ais hablar con Doc Roberts.}{Es que, err, en r-r-r-realidad n-n-no soy experto en este tema... tal vez deberÃ­ais preguntar a Doc Roberts sobre eso. Ã‰l podrÃ­a saber quÃ© hacer... S-s-s-sÃ­, eso es, deberÃ­ais hablar con Doc Roberts.}{}{}{}{}
+{451}{Entiendo... todavÃ­a hay algo que necesito comentar con vos.}{}{5}{}{430}{}
+{452}{Es increÃ­ble lo patÃ©tico que llegÃ¡is a ser.}{}{5}{}{470}{re-10}
 {453}{K:}{}{1}{}{35}{}
 {459}{E:}{}{1}{}{0}{}
-{460}{¡Bien, eso es algo de lo que puedo ocuparme! Mandaré a algunos hombres de los alrededores para hablar con ese mago chiflado... tal vez ponga además a algunos guardias dentro del viejo templo...}{Bien, eso es algo de lo que puedo ocuparme! Mandaré a algunos hombres de los alrededores para hablar con ese mago chiflado... tal vez ponga además a algunos guardias dentro del viejo templo...}{}{}{}{al+15}
-{461}{Todavía hay algo que necesito comentar con vos.}{}{5}{}{430}{}
+{460}{Â¡Bien, eso es algo de lo que puedo ocuparme! MandarÃ© a algunos hombres de los alrededores para hablar con ese mago chiflado... tal vez ponga ademÃ¡s a algunos guardias dentro del viejo templo...}{Bien, eso es algo de lo que puedo ocuparme! MandarÃ© a algunos hombres de los alrededores para hablar con ese mago chiflado... tal vez ponga ademÃ¡s a algunos guardias dentro del viejo templo...}{}{}{}{al+15}
+{461}{TodavÃ­a hay algo que necesito comentar con vos.}{}{5}{}{430}{}
 {462}{K:}{}{5}{}{35}{}
-{463}{Ajá. ¿Poder decir otra cosa?}{}{-4}{}{294}{}
+{463}{AjÃ¡. Â¿Poder decir otra cosa?}{}{-4}{}{294}{}
 {469}{E:}{}{1}{}{0}{}
-{470}{¿Qué? ¿Me estáis insultando? Yo no tengo n-n-n-ecesidad de esto por parte de a-a-alguien de vuestra ralea...}{¿Qué? ¿Me estáis insultando? Yo no tengo n-n-n-ecesidad de esto por parte de a-a-alguien de vuestra ralea...}{}{}{}{}
-{471}{Sí, claro, disculpad mi grosería, por favor.}{}{5}{}{480}{re+5}
-{472}{No, vos tenéis necesidad de una buena paliza por parte de alguien como yo.}{}{5}{}{0}{co, fl 135}
+{470}{Â¿QuÃ©? Â¿Me estÃ¡is insultando? Yo no tengo n-n-n-ecesidad de esto por parte de a-a-alguien de vuestra ralea...}{Â¿QuÃ©? Â¿Me estÃ¡is insultando? Yo no tengo n-n-n-ecesidad de esto por parte de a-a-alguien de vuestra ralea...}{}{}{}{}
+{471}{SÃ­, claro, disculpad mi groserÃ­a, por favor.}{}{5}{}{480}{re+5}
+{472}{No, vos tenÃ©is necesidad de una buena paliza por parte de alguien como yo.}{}{5}{}{0}{co, fl 135}
 {479}{E:}{}{1}{}{0}{}
 {480}{V-v-v-vale, supongo...}{V-v-v-vale, supongo...}{}{}{}{}
-{481}{Todavía hay algo que necesito comentar con vos.}{}{5}{}{430}{}
+{481}{TodavÃ­a hay algo que necesito comentar con vos.}{}{5}{}{430}{}
 {482}{K:}{}{1}{}{35}{}
 {489}{E:}{}{1}{}{0}{}
-{490}{[Parece un poco afectado.] B-b-b-b-ien, err, hay bastantes vagabundos por aquí, humm, yo, estooo, intento no involucrarme en asuntos de esta clase, lo entiendes... no, supongo que no... YO SOY UN HOMBRE IMPORTANTE. YO NO TENGO TIEMPO PARA SOLUCIONAR TUS PROBLEMAS.}{[Parece un poco afectado.] B-b-b-b-ien, err, hay bastantes vagabundos por aquí, humm, yo, estooo, intento no involucrarme en asuntos de esta clase, lo entiendes... no, supongo que no... YO SOY UN HOMBRE IMPORTANTE. YO NO TENGO TIEMPO PARA SOLUCIONAR TUS PROBLEMAS.}{}{}{}{}
-{491}{Ajá. ¿Poder decir otra cosa?}{}{-4}{}{294}{}
+{490}{[Parece un poco afectado.] B-b-b-b-ien, err, hay bastantes vagabundos por aquÃ­, humm, yo, estooo, intento no involucrarme en asuntos de esta clase, lo entiendes... no, supongo que no... YO SOY UN HOMBRE IMPORTANTE. YO NO TENGO TIEMPO PARA SOLUCIONAR TUS PROBLEMAS.}{[Parece un poco afectado.] B-b-b-b-ien, err, hay bastantes vagabundos por aquÃ­, humm, yo, estooo, intento no involucrarme en asuntos de esta clase, lo entiendes... no, supongo que no... YO SOY UN HOMBRE IMPORTANTE. YO NO TENGO TIEMPO PARA SOLUCIONAR TUS PROBLEMAS.}{}{}{}{}
+{491}{AjÃ¡. Â¿Poder decir otra cosa?}{}{-4}{}{294}{}
 {499}{E:}{}{1}{}{0}{}
-{500}{Es que, err, en r-r-r-realidad n-n-no soy experto en este tema... tal vez deberíais preguntarle a Doc Roberts sobre ello.. Él podría saber qué hacer... S-s-s-sí, eso es, deberíais hablar con Doc Roberts.}{Es que, err, en r-r-r-realidad n-n-no soy experto en este tema... tal vez deberíais preguntarle a Doc Roberts sobre ello.. Él podría saber qué hacer... S-s-s-sí, eso es, deberíais hablar con Doc Roberts.}{}{}{}{}
-{503}{De acuerdo. ¿Puedo deciros otra cosa?}{}{1}{}{294}{}
+{500}{Es que, err, en r-r-r-realidad n-n-no soy experto en este tema... tal vez deberÃ­ais preguntarle a Doc Roberts sobre ello.. Ã‰l podrÃ­a saber quÃ© hacer... S-s-s-sÃ­, eso es, deberÃ­ais hablar con Doc Roberts.}{Es que, err, en r-r-r-realidad n-n-no soy experto en este tema... tal vez deberÃ­ais preguntarle a Doc Roberts sobre ello.. Ã‰l podrÃ­a saber quÃ© hacer... S-s-s-sÃ­, eso es, deberÃ­ais hablar con Doc Roberts.}{}{}{}{}
+{503}{De acuerdo. Â¿Puedo deciros otra cosa?}{}{1}{}{294}{}
 {509}{E:}{}{1}{}{0}{}
-{515}{[Te mira con el rencor reflejado en sus ojos.] Hervor me ha dicho lo que hicisteis. Si tuviera un testigo competente, os mandaría a una celda ahora mismo por destruir nuestra máquina de vapor. Tenéis suerte de que Hervor no sea competente. Os sugiero que me dejéis en paz, perro, antes de que encuentre una razón para arrestaros.}{[Te mira con el rencor reflejado en sus ojos.] Hervor me ha dicho lo que hicisteis. Si tuviera un testigo competente, os mandaría a una celda ahora mismo por destruir nuestra máquina de vapor. Tenéis suerte de que Hervor no sea competente. Os sugiero que me dejéis en paz, perra, antes de que encuentre una razón para arrestaros.}{}{}{}{al-10}
-{516}{Mas vale que controléis vuestra lengua o de lo contrario os la arrancaré a trozos.}{}{5}{sk2 10}{394}{re-5}
-{517}{Si tú seguir siendo malo conmigo, yo darte mamporros.}{}{-4}{sk2 10}{394}{re-5}
-{518}{Si es así como lo veis, entonces creo que seguiré mi camino.}{}{5}{}{0}{}
+{515}{[Te mira con el rencor reflejado en sus ojos.] Hervor me ha dicho lo que hicisteis. Si tuviera un testigo competente, os mandarÃ­a a una celda ahora mismo por destruir nuestra mÃ¡quina de vapor. TenÃ©is suerte de que Hervor no sea competente. Os sugiero que me dejÃ©is en paz, perro, antes de que encuentre una razÃ³n para arrestaros.}{[Te mira con el rencor reflejado en sus ojos.] Hervor me ha dicho lo que hicisteis. Si tuviera un testigo competente, os mandarÃ­a a una celda ahora mismo por destruir nuestra mÃ¡quina de vapor. TenÃ©is suerte de que Hervor no sea competente. Os sugiero que me dejÃ©is en paz, perra, antes de que encuentre una razÃ³n para arrestaros.}{}{}{}{al-10}
+{516}{Mas vale que controlÃ©is vuestra lengua o de lo contrario os la arrancarÃ© a trozos.}{}{5}{sk2 10}{394}{re-5}
+{517}{Si tÃº seguir siendo malo conmigo, yo darte mamporros.}{}{-4}{sk2 10}{394}{re-5}
+{518}{Si es asÃ­ como lo veis, entonces creo que seguirÃ© mi camino.}{}{5}{}{0}{}
 {519}{Yo irme ya.}{}{-4}{}{0}{}
-{520}{Oh, vive cerca de la mina. No tiene pérdida.}{Oh, vive cerca de la mina. No tiene pérdida.}{}{}{}{}
-{521}{Gracias.  ¿Puedo preguntaros unas cuantas cosas más?}{}{5}{}{35}{}
+{520}{Oh, vive cerca de la mina. No tiene pÃ©rdida.}{Oh, vive cerca de la mina. No tiene pÃ©rdida.}{}{}{}{}
+{521}{Gracias.  Â¿Puedo preguntaros unas cuantas cosas mÃ¡s?}{}{5}{}{35}{}
 {529}{E:}{}{1}{}{0}{}
-{530}{Oh... no, yo, err, pensé que, bueno, es que simplemente pensaba que... Ejemmm. Humm...  ¿qué puedo hacer por vos, buen señor?}{Oh... no, yo, err, pensé que, bueno, es que simplemente pensaba que... Ejemmm. Humm...  ¿qué puedo hacer por vos, distinguida dama?}{}{}{}{}
-{531}{¡Precisamente, yo he estado en el accidente de dirigible más terrible, caballero!}{}{5}{me 0, lf3 0}{165}{gf2342 1, lf3 1}
-{532}{¡Hay ladrones apostados en el puente!}{}{5}{me 1, qu1032 0, gf2363 1, gf1015 0, gf1016 0}{75}{}
-{533}{¿Puedo preguntaros quién sois, señor?}{}{5}{me 0, re 41}{13}{}
+{530}{Oh... no, yo, err, pensÃ© que, bueno, es que simplemente pensaba que... Ejemmm. Humm...  Â¿quÃ© puedo hacer por vos, buen seÃ±or?}{Oh... no, yo, err, pensÃ© que, bueno, es que simplemente pensaba que... Ejemmm. Humm...  Â¿quÃ© puedo hacer por vos, distinguida dama?}{}{}{}{}
+{531}{Â¡Precisamente, yo he estado en el accidente de dirigible mÃ¡s terrible, caballero!}{}{5}{me 0, lf3 0}{165}{gf2342 1, lf3 1}
+{532}{Â¡Hay ladrones apostados en el puente!}{}{5}{me 1, qu1032 0, gf2363 1, gf1015 0, gf1016 0}{75}{}
+{533}{Â¿Puedo preguntaros quiÃ©n sois, seÃ±or?}{}{5}{me 0, re 41}{13}{}
 {534}{Tengo algunas preguntas...}{}{5}{}{35}{}
 {539}{E:}{}{1}{}{0}{}
-{540}{[Comienza a sudar un poco.] Sí, claro, ¡mis disculpas, caballero! No hay necesidad de ser groseros, ¿verdad? No quiero problemas...}{[Comienza a sudar un poco.] Sí, claro, ¡mis disculpas, señora! No hay necesidad de ser groseros, ¿verdad? No quiero problemas...}{}{}{}{}
-{541}{¡Precisamente, yo he estado en el accidente de dirigible más terrible, caballero!}{}{5}{me 0, lf3 0}{165}{gf2342 1, lf3 1}
-{542}{¡Hay ladrones apostados en el puente!}{}{5}{me 1, qu1032 0, gf2363 1, gf1015 0, gf1016 0}{75}{}
-{543}{¿Puedo preguntaros quién sois, señor?}{}{5}{me 0, re 41}{13}{}
+{540}{[Comienza a sudar un poco.] SÃ­, claro, Â¡mis disculpas, caballero! No hay necesidad de ser groseros, Â¿verdad? No quiero problemas...}{[Comienza a sudar un poco.] SÃ­, claro, Â¡mis disculpas, seÃ±ora! No hay necesidad de ser groseros, Â¿verdad? No quiero problemas...}{}{}{}{}
+{541}{Â¡Precisamente, yo he estado en el accidente de dirigible mÃ¡s terrible, caballero!}{}{5}{me 0, lf3 0}{165}{gf2342 1, lf3 1}
+{542}{Â¡Hay ladrones apostados en el puente!}{}{5}{me 1, qu1032 0, gf2363 1, gf1015 0, gf1016 0}{75}{}
+{543}{Â¿Puedo preguntaros quiÃ©n sois, seÃ±or?}{}{5}{me 0, re 41}{13}{}
 {544}{Tengo algunas preguntas...}{}{5}{}{35}{}
-{545}{¡Es demasiado tarde para eso, perro! ¡Os exijo una satisfacción! [Le abofeteas.]}{}{5}{}{0}{co, fl 135}
+{545}{Â¡Es demasiado tarde para eso, perro! Â¡Os exijo una satisfacciÃ³n! [Le abofeteas.]}{}{5}{}{0}{co, fl 135}
 {549}{E:}{}{1}{}{0}{}
 

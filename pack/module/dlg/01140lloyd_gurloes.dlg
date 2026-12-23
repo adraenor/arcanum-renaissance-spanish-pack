@@ -1,113 +1,113 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{¿Podría preguntar quién sois, señor?}{}{5}{re 36, me 0,  lf2 0}{33}{}
-{3}{Perdonadme, ¿buen señor? ¿Hay alguna forma para que dos personas razonables puedan conversar?}{1}{5}{re -35, me 0, lf2 0}{17}{re +10}
-{4}{Perdonadme, ¿buen señor? ¿Podríamos hablar como iguales?}{0}{5}{re -35, me 0, lf2 0}{17}{re +10}
-{5}{¿Existe algún problema, Lloyd? ¿No podemos ser más razonables?}{}{5}{re -35, me 1, lf2 0}{17}{re +10}
-{6}{Tenéis un tono que pide una paliza, herrero.}{}{5}{re -35, lf2 0}{24}{re -10}
-{7}{Hola, Lloyd.  ¿Tenéis un momento?}{}{5}{me 1, lf2 0}{38}{}
+{2}{Â¿PodrÃ­a preguntar quiÃ©n sois, seÃ±or?}{}{5}{re 36, me 0,  lf2 0}{33}{}
+{3}{Perdonadme, Â¿buen seÃ±or? Â¿Hay alguna forma para que dos personas razonables puedan conversar?}{1}{5}{re -35, me 0, lf2 0}{17}{re +10}
+{4}{Perdonadme, Â¿buen seÃ±or? Â¿PodrÃ­amos hablar como iguales?}{0}{5}{re -35, me 0, lf2 0}{17}{re +10}
+{5}{Â¿Existe algÃºn problema, Lloyd? Â¿No podemos ser mÃ¡s razonables?}{}{5}{re -35, me 1, lf2 0}{17}{re +10}
+{6}{TenÃ©is un tono que pide una paliza, herrero.}{}{5}{re -35, lf2 0}{24}{re -10}
+{7}{Hola, Lloyd.  Â¿TenÃ©is un momento?}{}{5}{me 1, lf2 0}{38}{}
 {8}{Hola, Lloyd... He vuelto para recuperar mi daga...}{}{5}{lf2 1, gf2069 0, lf3 0}{92}{}
 {9}{Hola, Lloyd... He vuelto para recuperar mi daga...}{}{5}{lf2 1, gf2069 1, lf3 0}{-5}{}
 {10}{K:}{}{5}{lf3 1}{38}{}
-{12}{¡Hola! Yo tonto. ¿Quién tú?}{}{-4}{me 0}{33}{}
-{13}{¡Hola Gustoes! ¡Yo tener preguntas!}{}{-4}{me 1}{38}{}
-{14}{¡Hola, Gustoes! ¿Tú tener mi daga?}{}{-4}{lf2 1, gf2069 0, lf3 0}{92}{}
-{15}{¡Hola, Gustoes! ¿Tú tener mi daga?}{}{-4}{lf2 1, gf2069 1, lf3 0}{-5}{}
+{12}{Â¡Hola! Yo tonto. Â¿QuiÃ©n tÃº?}{}{-4}{me 0}{33}{}
+{13}{Â¡Hola Gustoes! Â¡Yo tener preguntas!}{}{-4}{me 1}{38}{}
+{14}{Â¡Hola, Gustoes! Â¿TÃº tener mi daga?}{}{-4}{lf2 1, gf2069 0, lf3 0}{92}{}
+{15}{Â¡Hola, Gustoes! Â¿TÃº tener mi daga?}{}{-4}{lf2 1, gf2069 1, lf3 0}{-5}{}
 {16}{E:}{}{1}{}{0}{}
 {17}{[Parece que reconsidera sus palabras.]  Por favor olvidad el arrebato. Algunas veces mi boca se adelanta a mi cerebro...}{[Parece que reconsidera sus palabras.]  Por favor olvidad el arrebato. Algunas veces mi boca se adelanta a mi cerebro...}{}{}{}{}
-{18}{Ya está olvidado... ¿Y vos quién demonios sois?}{}{5}{me 0}{33}{}
-{19}{Muy bien, Lloyd. ¿Tenéis un momento?}{}{5}{me 1}{38}{}
+{18}{Ya estÃ¡ olvidado... Â¿Y vos quiÃ©n demonios sois?}{}{5}{me 0}{33}{}
+{19}{Muy bien, Lloyd. Â¿TenÃ©is un momento?}{}{5}{me 1}{38}{}
 {20}{E:}{}{5}{}{0}{}
-{24}{[El herrero junta sus manos, flexionando los músculos de sus brazos.]  Buscas pelea, ¿no es así?  Has venido al lugar correcto, chico.}{[El herrero junta sus manos, flexionando los músculos de sus brazos.]  Yo no soy de los que golpean a una mujer, pero no hay muchos que conozca que les importe...}{}{}{}{}
-{25}{Tu presunción es patética, obrero.}{}{5}{}{}{co, fl 29}
-{26}{Lo siento muchísimo. ¿Quizás podríamos comenzar de nuevo?}{}{5}{}{17}{re +15}
+{24}{[El herrero junta sus manos, flexionando los mÃºsculos de sus brazos.]  Buscas pelea, Â¿no es asÃ­?  Has venido al lugar correcto, chico.}{[El herrero junta sus manos, flexionando los mÃºsculos de sus brazos.]  Yo no soy de los que golpean a una mujer, pero no hay muchos que conozca que les importe...}{}{}{}{}
+{25}{Tu presunciÃ³n es patÃ©tica, obrero.}{}{5}{}{}{co, fl 29}
+{26}{Lo siento muchÃ­simo. Â¿QuizÃ¡s podrÃ­amos comenzar de nuevo?}{}{5}{}{17}{re +15}
 {27}{E:}{}{5}{}{0}{}
-{29}{Tú te lo has buscado, chico...}{Tú te lo has buscado, chica...}{}{}{}{}
-{33}{Saludos. Soy Lloyd Gurloes, el herrero local.  ¿En qué podría ayudaros en este día?}{Saludos. Soy Lloyd Gurloes, el herrero local.  ¿En qué podría ayudaros en este día?}{}{}{}{}
-{34}{Es un placer, Lloyd. ¿Podría haceros algunas preguntas...?}{}{5}{}{38}{}
-{36}{¡Hula Gustoes! ¡Preguntas!}{}{-4}{}{38}{}
+{29}{TÃº te lo has buscado, chico...}{TÃº te lo has buscado, chica...}{}{}{}{}
+{33}{Saludos. Soy Lloyd Gurloes, el herrero local.  Â¿En quÃ© podrÃ­a ayudaros en este dÃ­a?}{Saludos. Soy Lloyd Gurloes, el herrero local.  Â¿En quÃ© podrÃ­a ayudaros en este dÃ­a?}{}{}{}{}
+{34}{Es un placer, Lloyd. Â¿PodrÃ­a haceros algunas preguntas...?}{}{5}{}{38}{}
+{36}{Â¡Hula Gustoes! Â¡Preguntas!}{}{-4}{}{38}{}
 {37}{E:}{}{1}{}{0}{}
-{38}{¿Cómo puedo ayudaros?}{¿Cómo puedo ayudaros?}{}{}{}{}
-{39}{¿Qué servicios podéis proporcionarme, Lloyd?}{}{5}{}{107}{}
-{40}{¿Cómo han ido los negocios últimamente?}{}{5}{qu1036 0, rp-1047}{62}{}
-{41}{Quería hablar sobre vuestra oferta...}{}{5}{qu1036 1}{73}{}
-{42}{Todavía estoy buscando algo de mineral...}{}{5}{qu1036 2, ni 5622}{84}{}
-{43}{Traje de vuelta vuestro mineral... aquí lo Tenéis...}{}{5}{qu1036 2, in 5622}{89}{in 5622}
+{38}{Â¿CÃ³mo puedo ayudaros?}{Â¿CÃ³mo puedo ayudaros?}{}{}{}{}
+{39}{Â¿QuÃ© servicios podÃ©is proporcionarme, Lloyd?}{}{5}{}{107}{}
+{40}{Â¿CÃ³mo han ido los negocios Ãºltimamente?}{}{5}{qu1036 0, rp-1047}{62}{}
+{41}{QuerÃ­a hablar sobre vuestra oferta...}{}{5}{qu1036 1}{73}{}
+{42}{TodavÃ­a estoy buscando algo de mineral...}{}{5}{qu1036 2, ni 5622}{84}{}
+{43}{Traje de vuelta vuestro mineral... aquÃ­ lo TenÃ©is...}{}{5}{qu1036 2, in 5622}{89}{in 5622}
 {45}{Necesitar algunos ser-v-icio-s-s...}{}{-4}{}{107}{}
-{46}{¿Tú tener algún trab-bajo, Gustoes?}{}{-4}{qu1036 0}{125}{}
-{47}{¡Yo querer encont-trar mineral, Gustoes!}{}{-4}{qu1036 1}{125}{}
-{48}{Yo todavía buscar mineral, ¡Gustoes!...}{}{-4}{qu1036 2, ni 5622}{84}{}
-{49}{¡Traer mineral! ¡Aquí estar!}{}{-4}{qu1036 2, in 5622}{89}{in 5622}
+{46}{Â¿TÃº tener algÃºn trab-bajo, Gustoes?}{}{-4}{qu1036 0}{125}{}
+{47}{Â¡Yo querer encont-trar mineral, Gustoes!}{}{-4}{qu1036 1}{125}{}
+{48}{Yo todavÃ­a buscar mineral, Â¡Gustoes!...}{}{-4}{qu1036 2, ni 5622}{84}{}
+{49}{Â¡Traer mineral! Â¡AquÃ­ estar!}{}{-4}{qu1036 2, in 5622}{89}{in 5622}
 {50}{E:}{}{1}{}{0}{}
-{51}{¿Hay alguna otra cosa que pueda hacer por vos?}{¿Hay alguna otra cosa que pueda hacer por vos?}{}{}{}{}
+{51}{Â¿Hay alguna otra cosa que pueda hacer por vos?}{Â¿Hay alguna otra cosa que pueda hacer por vos?}{}{}{}{}
 {52}{K:}{}{1}{}{38}{}
-{53}{Todavía necesito vuestros servicios...}{}{5}{}{107}{}
-{54}{Yo todavía neces-sitar ser-v-v-icio-s-s...}{}{-4}{}{107}{}
-{55}{¿Dónde puedo hallar a un entrenador Hábil en Reparar, Lloyd?}{}{5}{tr 12 1, tr 12 -1}{130}{}
-{56}{¿Dónde puedo hallar a un entrenador Hábil en Abrir Cerraduras, Lloyd?}{}{5}{tr 14 1, tr 14 -1}{135}{}
-{57}{¿Dónde puedo hallar a un entrenador Hábil en Desarmar Trampas, Lloyd?}{}{5}{tr 15 1, tr 15 -1}{140}{}
-{58}{¿Dónde yo hallar entrenador Jábil en Reis-pe-rar, Gustoes?}{}{-4}{tr 12 1, tr 12 -1}{130}{}
-{59}{¿Dónde yo hallar entrenador Jábil en Ar-bir Cera-du-ras, Gustoes?}{}{-4}{tr 14 1, tr 14 -1}{135}{}
-{60}{¿Dónde yo hallar entrenador Jábil en Des-irmar Tamp-pas y seb-bos, Gustoes?}{}{-4}{tr 15 1, tr 15 -1}{140}{}
+{53}{TodavÃ­a necesito vuestros servicios...}{}{5}{}{107}{}
+{54}{Yo todavÃ­a neces-sitar ser-v-v-icio-s-s...}{}{-4}{}{107}{}
+{55}{Â¿DÃ³nde puedo hallar a un entrenador HÃ¡bil en Reparar, Lloyd?}{}{5}{tr 12 1, tr 12 -1}{130}{}
+{56}{Â¿DÃ³nde puedo hallar a un entrenador HÃ¡bil en Abrir Cerraduras, Lloyd?}{}{5}{tr 14 1, tr 14 -1}{135}{}
+{57}{Â¿DÃ³nde puedo hallar a un entrenador HÃ¡bil en Desarmar Trampas, Lloyd?}{}{5}{tr 15 1, tr 15 -1}{140}{}
+{58}{Â¿DÃ³nde yo hallar entrenador JÃ¡bil en Reis-pe-rar, Gustoes?}{}{-4}{tr 12 1, tr 12 -1}{130}{}
+{59}{Â¿DÃ³nde yo hallar entrenador JÃ¡bil en Ar-bir Cera-du-ras, Gustoes?}{}{-4}{tr 14 1, tr 14 -1}{135}{}
+{60}{Â¿DÃ³nde yo hallar entrenador JÃ¡bil en Des-irmar Tamp-pas y seb-bos, Gustoes?}{}{-4}{tr 15 1, tr 15 -1}{140}{}
 {61}{E:}{}{1}{}{0}{}
-{62}{¿Negocios?  Oh, supongo que eso aquí, en Colinas Cubiertas, nunca es nada extraordinario... Somos una población pequeña, de gente sencilla. Pero, para seros honesto, he estado teniendo problemas para conseguir mineral de buena calidad últimamente... Es difícil conseguirlo de la vieja Bessie Toone...}{¿Negocios?  Oh, supongo que eso aquí, en Colinas Cubiertas, nunca es nada extraordinario... Somos una población pequeña, de gente sencilla. Pero, para seros honesto, he estado teniendo problemas para conseguir mineral de buena calidad últimamente... Es difícil conseguirlo de la vieja Bessie Toone...}{}{}{}{}
-{63}{¿Qué es la vieja Bessie Toone?}{}{5}{}{66}{}
-{64}{¿Qué clase de mineral necesitáis?}{}{5}{}{73}{}
+{62}{Â¿Negocios?  Oh, supongo que eso aquÃ­, en Colinas Cubiertas, nunca es nada extraordinario... Somos una poblaciÃ³n pequeÃ±a, de gente sencilla. Pero, para seros honesto, he estado teniendo problemas para conseguir mineral de buena calidad Ãºltimamente... Es difÃ­cil conseguirlo de la vieja Bessie Toone...}{Â¿Negocios?  Oh, supongo que eso aquÃ­, en Colinas Cubiertas, nunca es nada extraordinario... Somos una poblaciÃ³n pequeÃ±a, de gente sencilla. Pero, para seros honesto, he estado teniendo problemas para conseguir mineral de buena calidad Ãºltimamente... Es difÃ­cil conseguirlo de la vieja Bessie Toone...}{}{}{}{}
+{63}{Â¿QuÃ© es la vieja Bessie Toone?}{}{5}{}{66}{}
+{64}{Â¿QuÃ© clase de mineral necesitÃ¡is?}{}{5}{}{73}{}
 {65}{E:}{}{5}{}{0}{}
-{66}{Bessie Toone es una vieja mina de plata, que se encuentra al norte y un poco al oeste de la ciudad. Hace ya mucho tiempo que no se ha sacado plata de allí, pero todavía se puede extraer algo de mineral de hierro de tanto en tanto. Algo despreciable, sin embargo, mientras Bessie vaya deambulando por su mina.}{Bessie Toone es una vieja mina de plata, que se encuentra al norte y un poco al oeste de la ciudad. Hace ya mucho tiempo que no se ha sacado plata de allí, pero todavía se puede extraer algo de mineral de hierro de tanto en tanto. Algo despreciable, sin embargo, mientras Bessie vaya deambulando por su mina.}{}{}{}{}
-{67}{¿Qué? ¿Quién es Bessie Toone?}{}{5}{}{70}{}
-{68}{¿Qué clase de mineral necesitáis?}{}{5}{}{73}{}
+{66}{Bessie Toone es una vieja mina de plata, que se encuentra al norte y un poco al oeste de la ciudad. Hace ya mucho tiempo que no se ha sacado plata de allÃ­, pero todavÃ­a se puede extraer algo de mineral de hierro de tanto en tanto. Algo despreciable, sin embargo, mientras Bessie vaya deambulando por su mina.}{Bessie Toone es una vieja mina de plata, que se encuentra al norte y un poco al oeste de la ciudad. Hace ya mucho tiempo que no se ha sacado plata de allÃ­, pero todavÃ­a se puede extraer algo de mineral de hierro de tanto en tanto. Algo despreciable, sin embargo, mientras Bessie vaya deambulando por su mina.}{}{}{}{}
+{67}{Â¿QuÃ©? Â¿QuiÃ©n es Bessie Toone?}{}{5}{}{70}{}
+{68}{Â¿QuÃ© clase de mineral necesitÃ¡is?}{}{5}{}{73}{}
 {69}{E:}{}{5}{}{0}{}
-{70}{[Lloyd te guiña el ojo.] Bien... Os diré quién ERA, pero no soy bueno contando historias. Si realmente queréis saber cosas sobre la vieja Bessie, deberíais hablar con su hijo, Percival. Vive allí arriba, cerca de la mina.}{[Lloyd te guiña el ojo.] Bien... Os diré quién ERA, pero no soy bueno contando historias. Si realmente queréis saber cosas sobre la vieja Bessie, deberíais hablar con su hijo, Percival. Vive allí arriba, cerca de la mina.}{}{}{}{gf2574 1}
-{71}{Ya veo. ¿Qué clase de mineral necesitáis, Lloyd?}{}{5}{}{73}{}
+{70}{[Lloyd te guiÃ±a el ojo.] Bien... Os dirÃ© quiÃ©n ERA, pero no soy bueno contando historias. Si realmente querÃ©is saber cosas sobre la vieja Bessie, deberÃ­ais hablar con su hijo, Percival. Vive allÃ­ arriba, cerca de la mina.}{[Lloyd te guiÃ±a el ojo.] Bien... Os dirÃ© quiÃ©n ERA, pero no soy bueno contando historias. Si realmente querÃ©is saber cosas sobre la vieja Bessie, deberÃ­ais hablar con su hijo, Percival. Vive allÃ­ arriba, cerca de la mina.}{}{}{}{gf2574 1}
+{71}{Ya veo. Â¿QuÃ© clase de mineral necesitÃ¡is, Lloyd?}{}{5}{}{73}{}
 {72}{E:}{}{5}{}{0}{}
-{73}{Bien señor, estoy terriblemente necesitado de algo de mineral puro... No fabricaré ninguna espada sin él. Si pudierais encontrar un poco, será un placer haceros una daga con lo que sobre...}{Bien señora, estoy terriblemente necesitado de algo de mineral puro... No fabricaré ninguna espada sin él. Si pudierais encontrar un poco, será un placer haceros una daga con lo que sobre...}{}{}{}{qu1036 1}
-{74}{Parece un buen trato... Lo haré.}{}{5}{ni 5622}{78}{qu1036 2}
-{75}{Lo pensaré. Unas pocas preguntas más...}{}{5}{}{38}{}
-{76}{Justo tengo un poco aquí conmigo... aquí tenéis...}{}{5}{in 5622}{89}{in 5622}
+{73}{Bien seÃ±or, estoy terriblemente necesitado de algo de mineral puro... No fabricarÃ© ninguna espada sin Ã©l. Si pudierais encontrar un poco, serÃ¡ un placer haceros una daga con lo que sobre...}{Bien seÃ±ora, estoy terriblemente necesitado de algo de mineral puro... No fabricarÃ© ninguna espada sin Ã©l. Si pudierais encontrar un poco, serÃ¡ un placer haceros una daga con lo que sobre...}{}{}{}{qu1036 1}
+{74}{Parece un buen trato... Lo harÃ©.}{}{5}{ni 5622}{78}{qu1036 2}
+{75}{Lo pensarÃ©. Unas pocas preguntas mÃ¡s...}{}{5}{}{38}{}
+{76}{Justo tengo un poco aquÃ­ conmigo... aquÃ­ tenÃ©is...}{}{5}{in 5622}{89}{in 5622}
 {77}{E:}{}{5}{}{0}{}
-{78}{Gracias a vos, desconocido. Estaré aquí cuando lo encontréis...}{Gracias a vos, desconocida. Estaré aquí cuando lo encontréis...}{}{}{}{}
+{78}{Gracias a vos, desconocido. EstarÃ© aquÃ­ cuando lo encontrÃ©is...}{Gracias a vos, desconocida. EstarÃ© aquÃ­ cuando lo encontrÃ©is...}{}{}{}{}
 {79}{K:}{}{1}{}{38}{}
 {80}{E:}{}{1}{}{0}{}
-{84}{Ya veo.  Espero que encontréis algo pronto...}{Ya veo.  Espero que encontréis algo pronto...}{}{}{}{}
+{84}{Ya veo.  Espero que encontrÃ©is algo pronto...}{Ya veo.  Espero que encontrÃ©is algo pronto...}{}{}{}{}
 {85}{K:}{}{1}{}{38}{}
 {86}{E:}{}{1}{}{0}{}
-{89}{¡Eso es magnífico! Estoy verdaderamente agradecido. Regresad dentro de un rato y ya tendré vuestra daga...}{¡Eso es magnífico! Estoy verdaderamente agradecido. Regresad dentro de un rato y ya tendré vuestra daga...}{}{}{}{lf2 1, qu1036 4}
+{89}{Â¡Eso es magnÃ­fico! Estoy verdaderamente agradecido. Regresad dentro de un rato y ya tendrÃ© vuestra daga...}{Â¡Eso es magnÃ­fico! Estoy verdaderamente agradecido. Regresad dentro de un rato y ya tendrÃ© vuestra daga...}{}{}{}{lf2 1, qu1036 4}
 {90}{De acuerdo Lloyd...}{}{5}{}{-2}{}
-{91}{¡Vale, Gustoes!}{}{-4}{}{-2}{}
-{92}{Todavía la estoy fabricando. Volved dentro de un rato...}{Todavía la estoy fabricando. Volved dentro de un rato...}{}{}{}{}
+{91}{Â¡Vale, Gustoes!}{}{-4}{}{-2}{}
+{92}{TodavÃ­a la estoy fabricando. Volved dentro de un rato...}{TodavÃ­a la estoy fabricando. Volved dentro de un rato...}{}{}{}{}
 {93}{De acuerdo Lloyd...}{}{5}{}{96}{}
-{94}{¡Vale, Gustoes!}{}{-4}{}{96}{}
-{96}{¿Alguna cosa más?}{¿Alguna cosa más?}{}{}{}{}
+{94}{Â¡Vale, Gustoes!}{}{-4}{}{96}{}
+{96}{Â¿Alguna cosa mÃ¡s?}{Â¿Alguna cosa mÃ¡s?}{}{}{}{}
 {97}{K:}{}{1}{}{38}{}
 {98}{E:}{}{1}{}{0}{}
-{101}{¡La he terminado! Aquí tenéis, y gracias una vez más por vuestra ayuda...}{0}{}{}{}{lf3 1}
+{101}{Â¡La he terminado! AquÃ­ tenÃ©is, y gracias una vez mÃ¡s por vuestra ayuda...}{0}{}{}{}{lf3 1}
 {102}{K:}{}{1}{}{38}{}
 {103}{E:}{}{1}{}{0}{}
-{107}{¿Qué servicios necesitáis?}{¿Qué servicios necesitáis?}{}{}{}{}
+{107}{Â¿QuÃ© servicios necesitÃ¡is?}{Â¿QuÃ© servicios necesitÃ¡is?}{}{}{}{}
 {108}{T: 12, 14, 15}{}{5}{}{51}{}
 {109}{B:}{}{5}{}{51}{}
 {110}{R: $10, 1020-1023}{}{5}{}{51}{}
 {112}{T: 12, 14, 15}{}{-4}{}{51}{}
 {113}{B:}{}{-4}{}{51}{}
 {114}{R: $10, 1020-1023}{}{-4}{}{51}{}
-{115}{¿Dónde puedo hallar a un entrenador Hábil en Reparar, Lloyd?}{}{5}{tr 12 1, tr 12 -1}{130}{}
-{116}{¿Dónde puedo hallar a un entrenador Hábil en Abrir Cerraduras, Lloyd?}{}{5}{tr 14 1, tr 14 -1}{135}{}
-{117}{¿Dónde puedo hallar a un entrenador Hábil en Desarmar Trampas, Lloyd?}{}{5}{tr 15 1, tr 15 -1}{140}{}
-{118}{¿Dónde yo hallar entrenador esparto en Reis-pe-rar, Gustoes?}{}{-4}{tr 12 1, tr 12 -1}{130}{}
-{119}{¿Dónde yo hallar entrenador esparto en Ar-bir Cera-du-ras, Gustoes?}{}{-4}{tr 14 1, tr 14 -1}{135}{}
-{120}{¿Dónde yo hallar entrenador esparto en Des-irmar Tamp-pas y seb-bos, Gustoes?}{}{-4}{tr 15 1, tr 15 -1}{140}{}
+{115}{Â¿DÃ³nde puedo hallar a un entrenador HÃ¡bil en Reparar, Lloyd?}{}{5}{tr 12 1, tr 12 -1}{130}{}
+{116}{Â¿DÃ³nde puedo hallar a un entrenador HÃ¡bil en Abrir Cerraduras, Lloyd?}{}{5}{tr 14 1, tr 14 -1}{135}{}
+{117}{Â¿DÃ³nde puedo hallar a un entrenador HÃ¡bil en Desarmar Trampas, Lloyd?}{}{5}{tr 15 1, tr 15 -1}{140}{}
+{118}{Â¿DÃ³nde yo hallar entrenador esparto en Reis-pe-rar, Gustoes?}{}{-4}{tr 12 1, tr 12 -1}{130}{}
+{119}{Â¿DÃ³nde yo hallar entrenador esparto en Ar-bir Cera-du-ras, Gustoes?}{}{-4}{tr 14 1, tr 14 -1}{135}{}
+{120}{Â¿DÃ³nde yo hallar entrenador esparto en Des-irmar Tamp-pas y seb-bos, Gustoes?}{}{-4}{tr 15 1, tr 15 -1}{140}{}
 {121}{E:}{}{1}{}{0}{}
-{125}{Bien señor, parecéis ser un tipo simplón, pero quizás podáis ayudarme. Estoy terriblemente necesitado de algo de mineral puro... No fabricaré ni una espada sin él. Si pudierais encontrar un poco, será un placer haceros una daga con lo que sobre...}{Bien señora, parecéis ser una persona sencilla, pero quizás podáis ayudarme. Estoy terriblemente necesitado de algo de mineral puro... No fabricaré ni una espada sin él. Si pudierais encontrar algo, será un placer haceros una daga con lo que sobre...}{}{}{}{qu1036 1}
-{126}{¡Bien! ¡Yo traer! }{}{-4}{ni 5622}{78}{qu1036 2}
-{127}{Yo pensarlo, Gustoes... venir más tarde...}{}{-4}{}{0}{}
-{128}{¡Yo tener! Yo dar...}{}{-4}{in 5622}{89}{in 5622}
-{130}{Hmmm... No estoy del todo seguro... intentad en Raíz Negra o en Dernholm... Creo que por allí encontraréis lo que buscáis...}{Hmmm... No estoy del todo seguro... intentad en Raíz Negra o en Dernholm... Creo que por allí encontraréis lo que buscáis...}{}{}{}{}
+{125}{Bien seÃ±or, parecÃ©is ser un tipo simplÃ³n, pero quizÃ¡s podÃ¡is ayudarme. Estoy terriblemente necesitado de algo de mineral puro... No fabricarÃ© ni una espada sin Ã©l. Si pudierais encontrar un poco, serÃ¡ un placer haceros una daga con lo que sobre...}{Bien seÃ±ora, parecÃ©is ser una persona sencilla, pero quizÃ¡s podÃ¡is ayudarme. Estoy terriblemente necesitado de algo de mineral puro... No fabricarÃ© ni una espada sin Ã©l. Si pudierais encontrar algo, serÃ¡ un placer haceros una daga con lo que sobre...}{}{}{}{qu1036 1}
+{126}{Â¡Bien! Â¡Yo traer! }{}{-4}{ni 5622}{78}{qu1036 2}
+{127}{Yo pensarlo, Gustoes... venir mÃ¡s tarde...}{}{-4}{}{0}{}
+{128}{Â¡Yo tener! Yo dar...}{}{-4}{in 5622}{89}{in 5622}
+{130}{Hmmm... No estoy del todo seguro... intentad en RaÃ­z Negra o en Dernholm... Creo que por allÃ­ encontrarÃ©is lo que buscÃ¡is...}{Hmmm... No estoy del todo seguro... intentad en RaÃ­z Negra o en Dernholm... Creo que por allÃ­ encontrarÃ©is lo que buscÃ¡is...}{}{}{}{}
 {131}{K:}{}{1}{}{38}{}
 {132}{E:}{}{1}{}{0}{}
-{135}{Buscad en los alrededores de Raíz Negra o de Caladon... Allí habrá alguien que pueda ayudaros...}{Buscad en los alrededores de Raíz Negra o de Caladon... Allí habrá alguien que pueda ayudaros...}{}{}{}{ru 2183}
+{135}{Buscad en los alrededores de RaÃ­z Negra o de Caladon... AllÃ­ habrÃ¡ alguien que pueda ayudaros...}{Buscad en los alrededores de RaÃ­z Negra o de Caladon... AllÃ­ habrÃ¡ alguien que pueda ayudaros...}{}{}{}{ru 2183}
 {136}{K:}{}{1}{}{38}{}
 {137}{E:}{}{1}{}{0}{}
-{140}{Según recuerdo, debéis buscar en los alrededores de Roseborough o Caladon, o a lo mejor en el Clan Rueda de los enanos. Creo que por allí encontrareis lo que buscáis...}{Según recuerdo, debéis buscar en los alrededores de Roseborough o Caladon, o a lo mejor en el Clan Rueda de los enanos. Creo que por allí encontrareis lo que buscáis...}{}{}{}{}
+{140}{SegÃºn recuerdo, debÃ©is buscar en los alrededores de Roseborough o Caladon, o a lo mejor en el Clan Rueda de los enanos. Creo que por allÃ­ encontrareis lo que buscÃ¡is...}{SegÃºn recuerdo, debÃ©is buscar en los alrededores de Roseborough o Caladon, o a lo mejor en el Clan Rueda de los enanos. Creo que por allÃ­ encontrareis lo que buscÃ¡is...}{}{}{}{}
 {141}{K:}{}{1}{}{38}{}
 {142}{E:}{}{1}{}{0}{}
 

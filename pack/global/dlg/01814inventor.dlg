@@ -1,58 +1,58 @@
 {1}{G:}{}{}{}{}{}
 {2}{B:}{}{1}{}{29}{}
 {3}{T:12, 15, 13}{}{1}{}{29}{}
-{4}{¿Qué clase de mercancías lleváis aquí?}{}{5}{}{41}{}
-{5}{Uh...  ¿Qué tener tú aquí?}{}{-4}{}{41}{}
+{4}{Â¿QuÃ© clase de mercancÃ­as llevÃ¡is aquÃ­?}{}{5}{}{41}{}
+{5}{Uh...  Â¿QuÃ© tener tÃº aquÃ­?}{}{-4}{}{41}{}
 {6}{E:}{}{1}{}{0}{}
-{9}{[De pronto, el inventor se da cuenta de algo sobre ti.] ¡Vaya!  Tú no puedes entrar en mi tienda, mago...  Sin duda debes conocer el efecto que tendría tu aura sobre mis delicados instrumentos, ¿verdad? ¡Debes marcharte enseguida!}{[De pronto, el inventor se da cuenta de algo sobre ti.] ¡Vaya!  Tú no puedes entrar en mi tienda, maga...  Sin duda debes conocer el efecto que tendría tu aura sobre mis delicados instrumentos, ¿verdad? ¡Debes marcharte enseguida!}{}{}{}{lf1 1}
+{9}{[De pronto, el inventor se da cuenta de algo sobre ti.] Â¡Vaya!  TÃº no puedes entrar en mi tienda, mago...  Sin duda debes conocer el efecto que tendrÃ­a tu aura sobre mis delicados instrumentos, Â¿verdad? Â¡Debes marcharte enseguida!}{[De pronto, el inventor se da cuenta de algo sobre ti.] Â¡Vaya!  TÃº no puedes entrar en mi tienda, maga...  Sin duda debes conocer el efecto que tendrÃ­a tu aura sobre mis delicados instrumentos, Â¿verdad? Â¡Debes marcharte enseguida!}{}{}{}{lf1 1}
 {10}{I:}{}{1}{}{0}{re -3}
 {11}{F:}{}{1}{}{0}{re -1}
 {12}{E:}{}{1}{}{0}{}
-{15}{¡Habéis vuelto a mi humilde tienda!  Es un placer veros de nuevo, @pcname@.  ¿Qué puedo hacer por vos?}{¡Habéis vuelto a mi humilde tienda!  Es un placer veros de nuevo, @pcname@.  ¿Qué puedo hacer por vos?}{}{}{}{}
+{15}{Â¡HabÃ©is vuelto a mi humilde tienda!  Es un placer veros de nuevo, @pcname@.  Â¿QuÃ© puedo hacer por vos?}{Â¡HabÃ©is vuelto a mi humilde tienda!  Es un placer veros de nuevo, @pcname@.  Â¿QuÃ© puedo hacer por vos?}{}{}{}{}
 {16}{T:12, 15, 13}{}{1}{}{29}{}
 {17}{B:}{}{1}{}{29}{}
 {18}{E:}{}{1}{}{0}{}
-{21}{¡Caramba!  Caramba... Es un honor estar en presencia de un tecnólogo de tan gran valía como vos.  A lo mejor algún día yo también seré capaz de un genio similar.  Por favor... ¿En qué puedo ayudaros, señor?}{¡Caramba!  Caramba... Es un honor estar en presencia de una tecnóloga de tan gran valía como vos.  A lo mejor algún día yo también seré capaz de un genio similar.  Por favor... ¿En qué puedo ayudaros, señora?}{}{}{}{}
+{21}{Â¡Caramba!  Caramba... Es un honor estar en presencia de un tecnÃ³logo de tan gran valÃ­a como vos.  A lo mejor algÃºn dÃ­a yo tambiÃ©n serÃ© capaz de un genio similar.  Por favor... Â¿En quÃ© puedo ayudaros, seÃ±or?}{Â¡Caramba!  Caramba... Es un honor estar en presencia de una tecnÃ³loga de tan gran valÃ­a como vos.  A lo mejor algÃºn dÃ­a yo tambiÃ©n serÃ© capaz de un genio similar.  Por favor... Â¿En quÃ© puedo ayudaros, seÃ±ora?}{}{}{}{}
 {22}{T:12, 15, 13}{}{1}{}{29}{}
-{23}{¿Qué clase de mercancías lleváis aquí?}{}{5}{}{41}{}
-{24}{Uh...  ¿Qué tener tú aquí?}{}{-4}{}{41}{}
+{23}{Â¿QuÃ© clase de mercancÃ­as llevÃ¡is aquÃ­?}{}{5}{}{41}{}
+{24}{Uh...  Â¿QuÃ© tener tÃº aquÃ­?}{}{-4}{}{41}{}
 {25}{B:}{}{1}{}{29}{}
 {26}{E:}{}{1}{}{0}{}
-{29}{¿Queréis alguna cosa más?}{¿Queréis alguna cosa más?}{}{}{}{}
+{29}{Â¿QuerÃ©is alguna cosa mÃ¡s?}{Â¿QuerÃ©is alguna cosa mÃ¡s?}{}{}{}{}
 {30}{T:12, 15, 13}{}{1}{}{29}{}
 {33}{B:}{}{1}{}{29}{}
-{34}{¿Dónde puedo encontrar a alguien Hábil en Desarmar Trampas?}{}{5}{tr15 1, tr15 -1}{61}{}
-{35}{¿Quién intrinar en Jábil para Disasmar Trompas?}{}{-4}{tr15 1, tr15 -1}{61}{}
-{36}{¿Dónde puedo encontrar a alguien Hábil en adiestramiento con Armas de Fuego?}{}{5}{tr13 1, tr13 -1}{65}{}
-{37}{¿Quién intrinar en Jábil para Armis?}{}{-4}{tr13 1, tr13 -1}{65}{}
-{38}{¿Dónde puedo encontrar a alguien Hábil en Abrir Cerraduras?}{}{5}{tr12 1, tr12 -1}{69}{}
-{39}{¿Quién intrinar en Jábil para Arbir Cierreduras?}{}{-4}{tr12 1, tr12 -1}{69}{}
+{34}{Â¿DÃ³nde puedo encontrar a alguien HÃ¡bil en Desarmar Trampas?}{}{5}{tr15 1, tr15 -1}{61}{}
+{35}{Â¿QuiÃ©n intrinar en JÃ¡bil para Disasmar Trompas?}{}{-4}{tr15 1, tr15 -1}{61}{}
+{36}{Â¿DÃ³nde puedo encontrar a alguien HÃ¡bil en adiestramiento con Armas de Fuego?}{}{5}{tr13 1, tr13 -1}{65}{}
+{37}{Â¿QuiÃ©n intrinar en JÃ¡bil para Armis?}{}{-4}{tr13 1, tr13 -1}{65}{}
+{38}{Â¿DÃ³nde puedo encontrar a alguien HÃ¡bil en Abrir Cerraduras?}{}{5}{tr12 1, tr12 -1}{69}{}
+{39}{Â¿QuiÃ©n intrinar en JÃ¡bil para Arbir Cierreduras?}{}{-4}{tr12 1, tr12 -1}{69}{}
 {40}{E:}{}{1}{}{0}{}
-{41}{Bueno, siendo un inventor, tengo un extenso surtido de piezas tecnológicas a mano. Tengo muchos componentes eléctricos, algunos elementos mecánicos y explosivos, y también almaceno una reserva de combustible y baterías.  ¿Os podría interesar alguna cosa?}{Bueno, siendo un inventor, tengo un extenso surtido de piezas tecnológicas a mano. Tengo muchos componentes eléctricos, algunos elementos mecánicos y explosivos, y también almaceno una reserva de combustible y baterías.  ¿Os podría interesar alguna cosa?}{}{}{}{}
+{41}{Bueno, siendo un inventor, tengo un extenso surtido de piezas tecnolÃ³gicas a mano. Tengo muchos componentes elÃ©ctricos, algunos elementos mecÃ¡nicos y explosivos, y tambiÃ©n almaceno una reserva de combustible y baterÃ­as.  Â¿Os podrÃ­a interesar alguna cosa?}{Bueno, siendo un inventor, tengo un extenso surtido de piezas tecnolÃ³gicas a mano. Tengo muchos componentes elÃ©ctricos, algunos elementos mecÃ¡nicos y explosivos, y tambiÃ©n almaceno una reserva de combustible y baterÃ­as.  Â¿Os podrÃ­a interesar alguna cosa?}{}{}{}{}
 {42}{T:12, 15, 13}{}{1}{}{29}{}
 {45}{B:}{}{1}{}{29}{}
 {46}{E:}{}{1}{}{0}{}
-{47}{¿Qué queréis, @pcname@?}{¿Qué queréis, @pcname@?}{}{}{}{}
+{47}{Â¿QuÃ© querÃ©is, @pcname@?}{Â¿QuÃ© querÃ©is, @pcname@?}{}{}{}{}
 {48}{T:12, 15, 13}{}{1}{}{29}{}
 {49}{B:}{}{1}{}{29}{}
 {52}{E:}{}{1}{}{0}{}
-{53}{No puedo tener a un mago de vuestro calibre dentro de mi tienda.  ¡Aquí hay muchos dispositivos delicados!}{No puedo tener a una maga de vuestro calibre dentro de mi tienda.  ¡Aquí hay muchos dispositivos delicados!}{}{}{}{}
+{53}{No puedo tener a un mago de vuestro calibre dentro de mi tienda.  Â¡AquÃ­ hay muchos dispositivos delicados!}{No puedo tener a una maga de vuestro calibre dentro de mi tienda.  Â¡AquÃ­ hay muchos dispositivos delicados!}{}{}{}{}
 {54}{I:}{}{1}{}{0}{re -3}
 {55}{F:}{}{1}{}{0}{re -1}
 {56}{E:}{}{1}{}{0}{}
-{57}{¿Quieres destruir mis delicadas mercancías?  ¡Sal de mi tienda, mago!}{¿Quieres destruir mis delicadas mercancías?  ¡Sal de mi tienda, maga!}{}{}{}{}
+{57}{Â¿Quieres destruir mis delicadas mercancÃ­as?  Â¡Sal de mi tienda, mago!}{Â¿Quieres destruir mis delicadas mercancÃ­as?  Â¡Sal de mi tienda, maga!}{}{}{}{}
 {58}{I:}{}{1}{}{0}{re -3}
 {59}{F:}{}{1}{}{0}{re -1}
 {60}{E:}{}{1}{}{0}{}
-{61}{Para que alguien os proporcione adiestramiento Hábil en Desarmar Trampas podéis intentar buscar por Caladon o Roseborough, o quizás en el Clan Rueda de los enanos.}{Para que alguien os proporcione adiestramiento Hábil en Desarmar Trampas podéis intentar buscar por Caladon o Roseborough, o quizás en el Clan Rueda de los enanos.}{}{}{}{ru 2184}
+{61}{Para que alguien os proporcione adiestramiento HÃ¡bil en Desarmar Trampas podÃ©is intentar buscar por Caladon o Roseborough, o quizÃ¡s en el Clan Rueda de los enanos.}{Para que alguien os proporcione adiestramiento HÃ¡bil en Desarmar Trampas podÃ©is intentar buscar por Caladon o Roseborough, o quizÃ¡s en el Clan Rueda de los enanos.}{}{}{}{ru 2184}
 {62}{Gracias.}{}{5}{}{29}{}
 {63}{Graszcias.}{}{-4}{}{29}{}
 {64}{E:}{}{1}{}{0}{}
-{65}{Podéis encontrar un adiestramiento más avanzado en Armas de Fuego tanto en Colinas Cubiertas como en Raíz Negra.}{Podéis encontrar un adiestramiento más avanzado en Armas de Fuego tanto en Colinas Cubiertas como en Raíz Negra.}{}{}{}{ru 2182}
+{65}{PodÃ©is encontrar un adiestramiento mÃ¡s avanzado en Armas de Fuego tanto en Colinas Cubiertas como en RaÃ­z Negra.}{PodÃ©is encontrar un adiestramiento mÃ¡s avanzado en Armas de Fuego tanto en Colinas Cubiertas como en RaÃ­z Negra.}{}{}{}{ru 2182}
 {66}{Gracias.}{}{5}{}{29}{}
 {67}{Graszcias.}{}{-4}{}{29}{}
 {68}{E:}{}{1}{}{0}{}
-{69}{Conozco a un tipo en Raíz Negra, pero la mayoría de los mercaderes no civilizados que se especializan en comerciar con chatarra, piezas de maquinaria y otros cachivaches también podría ayudaros.}{Conozco a un tipo en Raíz Negra, pero la mayoría de los mercaderes no civilizados que se especializan en comerciar con chatarra, piezas de maquinaria y otros cachivaches también podría ayudaros.}{}{}{}{}
+{69}{Conozco a un tipo en RaÃ­z Negra, pero la mayorÃ­a de los mercaderes no civilizados que se especializan en comerciar con chatarra, piezas de maquinaria y otros cachivaches tambiÃ©n podrÃ­a ayudaros.}{Conozco a un tipo en RaÃ­z Negra, pero la mayorÃ­a de los mercaderes no civilizados que se especializan en comerciar con chatarra, piezas de maquinaria y otros cachivaches tambiÃ©n podrÃ­a ayudaros.}{}{}{}{}
 {70}{Gracias.}{}{5}{}{29}{}
 {71}{Graszcias.}{}{-4}{}{29}{}
 {72}{E:}{}{1}{}{0}{}

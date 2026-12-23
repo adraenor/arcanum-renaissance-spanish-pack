@@ -1,124 +1,124 @@
 {1}{G:}{}{}{}{}{re 50}
-{2}{¿Me das un trago amigo?}{}{5}{me 0, re 41, lc 0 0}{-14}{lc 0 1}
+{2}{Â¿Me das un trago amigo?}{}{5}{me 0, re 41, lc 0 0}{-14}{lc 0 1}
 {3}{Dame un trago, perro...}{}{5}{lc 0 0}{-14}{lc 0 1}
 {4}{Quisiera tomar algo, Nicholas...}{}{5}{me 1, re 41, lc 0 0}{-11}{lc 0 1}
-{5}{Bastante franco para un esclavo... ¡Dame un trago, perro!}{}{5}{me 0, re -40, lc 0 0}{-11}{lc 0 1}
+{5}{Bastante franco para un esclavo... Â¡Dame un trago, perro!}{}{5}{me 0, re -40, lc 0 0}{-11}{lc 0 1}
 {6}{Dame un trago, perro...}{}{5}{gf2338 0, lc 0 1}{72}{}
 {7}{Quisiera tomar algo, Nicholas...}{}{5}{re 41, gf2338 0, lc 0 1}{72}{}
 {8}{Dame un trago, perro...}{}{5}{gf2338 1, lc 0 1}{-17}{lc 0 2}
 {9}{Quisiera tomar algo, Nicholas...}{}{5}{gf2338 1, lc 0 1}{-17}{lc 0 2}
 {10}{Dame otro trago.}{}{5}{gf2338 1, lc 0 2}{-20}{lc 0 3}
 {11}{Quisiera tomar otro, Nicholas. Gracias...}{}{5}{gf2338 1, lc 0 2}{-20}{lc 0 3}
-{12}{¡Otro más! Es un buen material, Nicholas.}{}{5}{gf2338 1, lc 0 3}{-23}{lc 0 4}
+{12}{Â¡Otro mÃ¡s! Es un buen material, Nicholas.}{}{5}{gf2338 1, lc 0 3}{-23}{lc 0 4}
 {13}{Venga, otro lingotazo...}{}{5}{gf2338 1, lc 0 3}{-23}{lc 0 4}
 {14}{Dame otro trago.}{}{5}{gf2338 1, lc 0 4}{-26}{lc 0 5}
-{15}{Llénamelo otra vez, ¿vale?}{}{5}{gf2338 1, lc 0 4}{-26}{ lc 0 5}
-{16}{¡Eh! ¡Tú! Dame otro trago...}{}{5}{gf2338 1, lc 0 5}{-29}{ lc 0 6}
-{17}{Venga Nicholas... Sólo quiero otro trago...}{}{5}{gf2338 1, lc 0 5}{-29}{ lc 0 6}
+{15}{LlÃ©namelo otra vez, Â¿vale?}{}{5}{gf2338 1, lc 0 4}{-26}{ lc 0 5}
+{16}{Â¡Eh! Â¡TÃº! Dame otro trago...}{}{5}{gf2338 1, lc 0 5}{-29}{ lc 0 6}
+{17}{Venga Nicholas... SÃ³lo quiero otro trago...}{}{5}{gf2338 1, lc 0 5}{-29}{ lc 0 6}
 {18}{[Hipo] Esas chicas me reclaman ahora... te lo aseguro.  [belch]}{}{5}{gf2338 1, lc 0 5}{-29}{ lc 0 6}
-{19}{¿Yo tener bebida, pofi?}{}{-4}{me 0, re 41, lc 0 0}{-14}{lc 0 1}
-{20}{Tú darme bebida.}{}{-4}{lc 0 0}{-14}{lc 0 1}
-{21}{¿Yo tener bebida, Ni-koless?}{}{-4}{me 1, re 41, lc 0 0}{-11}{lc 0 1}
-{22}{Tú darme bebida, feo.}{}{-4}{me 0, re -40, lc 0 0}{-11}{lc 0 1}
-{23}{Tú darme bebida, feo.}{}{-4}{gf2338 0, lc 0 1}{72}{}
-{24}{¿Yo tener bebida, Ni-koless?}{}{-4}{re 41, gf2338 0, lc 0 1}{72}{}
-{25}{Tú darme bebida, feo.}{}{-4}{gf2338 1, lc 0 1}{-17}{lc 0 2}
-{26}{¿Yo tener bebida, Ni-koless?}{}{-4}{gf2338 1, lc 0 1}{-17}{lc 0 2}
-{27}{Más bebida.}{}{-4}{gf2338 1, lc 0 2}{-20}{lc 0 3}
-{28}{¿Tú dar más bebida Ni-koless?}{}{-4}{gf2338 1, lc 0 2}{-20}{lc 0 3}
-{29}{¡Querer más!... ¡Buena bebida!}{}{-4}{gf2338 1, lc 0 3}{-23}{lc 0 4}
-{30}{Más [hipo] bebida...}{}{-4}{gf2338 1, lc 0 3}{-23}{lc 0 4}
+{19}{Â¿Yo tener bebida, pofi?}{}{-4}{me 0, re 41, lc 0 0}{-14}{lc 0 1}
+{20}{TÃº darme bebida.}{}{-4}{lc 0 0}{-14}{lc 0 1}
+{21}{Â¿Yo tener bebida, Ni-koless?}{}{-4}{me 1, re 41, lc 0 0}{-11}{lc 0 1}
+{22}{TÃº darme bebida, feo.}{}{-4}{me 0, re -40, lc 0 0}{-11}{lc 0 1}
+{23}{TÃº darme bebida, feo.}{}{-4}{gf2338 0, lc 0 1}{72}{}
+{24}{Â¿Yo tener bebida, Ni-koless?}{}{-4}{re 41, gf2338 0, lc 0 1}{72}{}
+{25}{TÃº darme bebida, feo.}{}{-4}{gf2338 1, lc 0 1}{-17}{lc 0 2}
+{26}{Â¿Yo tener bebida, Ni-koless?}{}{-4}{gf2338 1, lc 0 1}{-17}{lc 0 2}
+{27}{MÃ¡s bebida.}{}{-4}{gf2338 1, lc 0 2}{-20}{lc 0 3}
+{28}{Â¿TÃº dar mÃ¡s bebida Ni-koless?}{}{-4}{gf2338 1, lc 0 2}{-20}{lc 0 3}
+{29}{Â¡Querer mÃ¡s!... Â¡Buena bebida!}{}{-4}{gf2338 1, lc 0 3}{-23}{lc 0 4}
+{30}{MÃ¡s [hipo] bebida...}{}{-4}{gf2338 1, lc 0 3}{-23}{lc 0 4}
 {31}{Otro de essssos porrrfi...}{}{-4}{gf2338 1, lc 0 4}{-26}{lc 0 5}
-{32}{¡Bebida! [Hip] ¡Yo más bebida!}{}{-4}{gf2338 1, lc 0 4}{-26}{ lc 0 5}
-{33}{Venga... ¡Darme otra!}{}{-4}{gf2338 1, lc 0 5}{-29}{ lc 0 6}
-{34}{Ni-koless... ¡Yo querer otra más!}{}{-4}{gf2338 1, lc 0 5}{-29}{ lc 0 6}
+{32}{Â¡Bebida! [Hip] Â¡Yo mÃ¡s bebida!}{}{-4}{gf2338 1, lc 0 4}{-26}{ lc 0 5}
+{33}{Venga... Â¡Darme otra!}{}{-4}{gf2338 1, lc 0 5}{-29}{ lc 0 6}
+{34}{Ni-koless... Â¡Yo querer otra mÃ¡s!}{}{-4}{gf2338 1, lc 0 5}{-29}{ lc 0 6}
 {35}{[Hipo] Guapas, chicas guapas... [Eructa]}{}{-4}{gf2338 1, lc 0 5}{-29}{ lc 0 6}
 {36}{E:}{}{1}{}{0}{}
-{47}{¡No gamberros aquí! ¡Fuera!}{¡No gamberros aquí! ¡Fuera!}{}{}{}{}
-{48}{Yo Nikoless. Yo dar tú un trago ahora. Ten.}{Yo Nikoless. Yo dar tú un trago ahora. Ten.}{}{}{}{}
+{47}{Â¡No gamberros aquÃ­! Â¡Fuera!}{Â¡No gamberros aquÃ­! Â¡Fuera!}{}{}{}{}
+{48}{Yo Nikoless. Yo dar tÃº un trago ahora. Ten.}{Yo Nikoless. Yo dar tÃº un trago ahora. Ten.}{}{}{}{}
 {49}{Ahh... Que bien sienta. Gracias amigo.}{}{5}{}{-2}{}
 {50}{Quisiera tomar otro, Nicholas.}{}{5}{gf2338 0}{72}{}
 {51}{Dame otro trago.}{}{5}{gf2338 0}{72}{}
 {52}{Quisiera tomar otro, Nicholas.}{}{5}{gf2338 1}{-17}{}
 {53}{Dame otro trago.}{}{5}{gf2338 1}{-17}{}
 {54}{Estar bueno. Grasciasz.}{}{-4}{}{-2}{}
-{55}{¿Tú dar mí más bebida, Ni-koless?}{}{-4}{gf2338 0}{72}{}
-{56}{Yo querer más bebida.}{}{-4}{gf2338 0}{72}{}
-{57}{¿Tú dar mí más bebida, Ni-koless?}{}{-4}{gf2338 1}{-17}{}
-{58}{Yo querer más bebida.}{}{-4}{gf2338 1}{-17}{}
+{55}{Â¿TÃº dar mÃ­ mÃ¡s bebida, Ni-koless?}{}{-4}{gf2338 0}{72}{}
+{56}{Yo querer mÃ¡s bebida.}{}{-4}{gf2338 0}{72}{}
+{57}{Â¿TÃº dar mÃ­ mÃ¡s bebida, Ni-koless?}{}{-4}{gf2338 1}{-17}{}
+{58}{Yo querer mÃ¡s bebida.}{}{-4}{gf2338 1}{-17}{}
 {59}{E:}{}{1}{}{0}{}
-{60}{Tomar tu bebida. Disfrutar.}{Yo Nikoless. Yo dar tú un trago ahora. Ten.}{}{}{}{}
+{60}{Tomar tu bebida. Disfrutar.}{Yo Nikoless. Yo dar tÃº un trago ahora. Ten.}{}{}{}{}
 {61}{Ahh... Que bien sienta. Gracias amigo.}{}{5}{}{0}{}
 {62}{Quisiera tomar otro, Nicholas.}{}{5}{gf2338 0}{72}{}
 {63}{Dame otro trago.}{}{5}{gf2338 0}{72}{}
 {64}{Quisiera tomar otro, Nicholas.}{}{5}{gf2338 1}{-17}{}
 {65}{Dame otro trago.}{}{5}{gf2338 1}{-17}{}
 {66}{Estar bueno. Grasciasz.}{}{-4}{}{0}{}
-{67}{¿Tú dar mí más bebida, Ni-koless?}{}{-4}{gf2338 0}{72}{}
-{68}{Yo querer más bebida.}{}{-4}{gf2338 0}{72}{}
-{69}{¿Das a mí más bebida Ni-koless?}{}{-4}{gf2338 1}{-17}{}
-{70}{Yo querer más bebida.}{}{-4}{gf2338 1}{-17}{}
+{67}{Â¿TÃº dar mÃ­ mÃ¡s bebida, Ni-koless?}{}{-4}{gf2338 0}{72}{}
+{68}{Yo querer mÃ¡s bebida.}{}{-4}{gf2338 0}{72}{}
+{69}{Â¿Das a mÃ­ mÃ¡s bebida Ni-koless?}{}{-4}{gf2338 1}{-17}{}
+{70}{Yo querer mÃ¡s bebida.}{}{-4}{gf2338 1}{-17}{}
 {71}{E:}{}{1}{}{0}{}
-{72}{No más. Tú primero conseguir chica. Tonces beber más. Tú ir a hablar con Madume.}{No más. Tú, err... Chica primero. Tonces beber más. Uh... tú ir a hablar con Madume.}{}{}{}{}
-{73}{Gracias Nicholas, así lo haré.}{}{5}{}{0}{}
-{74}{¿Sólo un trago en la casa? ¡De acuerdo, iré a hablar con ella!}{}{5}{}{0}{}
+{72}{No mÃ¡s. TÃº primero conseguir chica. Tonces beber mÃ¡s. TÃº ir a hablar con Madume.}{No mÃ¡s. TÃº, err... Chica primero. Tonces beber mÃ¡s. Uh... tÃº ir a hablar con Madume.}{}{}{}{}
+{73}{Gracias Nicholas, asÃ­ lo harÃ©.}{}{5}{}{0}{}
+{74}{Â¿SÃ³lo un trago en la casa? Â¡De acuerdo, irÃ© a hablar con ella!}{}{5}{}{0}{}
 {75}{Grasciasz. Yo ir a hablar con Madume.}{}{-4}{}{0}{}
-{76}{¡Una bebida! ¿Y ya estar? Puff... ¡Valen, yo ir hablar con Madume!}{}{-4}{}{0}{}
+{76}{Â¡Una bebida! Â¿Y ya estar? Puff... Â¡Valen, yo ir hablar con Madume!}{}{-4}{}{0}{}
 {77}{F:}{}{1}{}{0}{}
 {78}{E:}{}{1}{}{0}{}
 {79}{Ten.}{Ten.}{}{}{}{}
 {80}{Ahh... Que bien sienta. Gracias amigo.}{}{5}{}{0}{}
 {81}{Quisiera tomar otro, Nicholas.}{}{5}{}{-20}{}
 {82}{Dame otro trago.}{}{5}{}{-20}{}
-{83}{¿Tú dar mí más bebida, Ni-koless?}{}{-4}{}{-20}{}
-{84}{Yo querer más bebida.}{}{-4}{}{-20}{}
+{83}{Â¿TÃº dar mÃ­ mÃ¡s bebida, Ni-koless?}{}{-4}{}{-20}{}
+{84}{Yo querer mÃ¡s bebida.}{}{-4}{}{-20}{}
 {85}{E:}{}{1}{}{0}{}
-{86}{Aquí tener otra.}{Aquí tener otra.}{}{}{}{}
+{86}{AquÃ­ tener otra.}{AquÃ­ tener otra.}{}{}{}{}
 {87}{Ahh... Buen material.}{}{5}{}{0}{}
 {88}{Quisiera tomar otro, Nicholas.}{}{5}{}{-23}{}
 {89}{Dame otro trago.}{}{5}{}{-23}{}
-{90}{¿Tú dar mí más bebida, Ni-koless?}{}{-4}{}{-23}{}
-{91}{Yo querer más.}{}{-4}{}{-23}{}
+{90}{Â¿TÃº dar mÃ­ mÃ¡s bebida, Ni-koless?}{}{-4}{}{-23}{}
+{91}{Yo querer mÃ¡s.}{}{-4}{}{-23}{}
 {92}{E:}{}{1}{}{0}{}
-{93}{Aquí tener otra... Tú beber mucho. Mejor tú parar ya.}{Aquí tener otra... Tú beber mucho. Mejor tú parar ya.}{}{}{}{}
-{94}{Síh [hipo] Quizá tengaz zarrón...}{}{5}{}{0}{}
-{95}{Cállate y dahme [hipo] odra maz...}{}{5}{}{-26}{}
-{96}{¡Yo querer [hipo] odra maz!}{}{-4}{}{-26}{}
+{93}{AquÃ­ tener otra... TÃº beber mucho. Mejor tÃº parar ya.}{AquÃ­ tener otra... TÃº beber mucho. Mejor tÃº parar ya.}{}{}{}{}
+{94}{SÃ­h [hipo] QuizÃ¡ tengaz zarrÃ³n...}{}{5}{}{0}{}
+{95}{CÃ¡llate y dahme [hipo] odra maz...}{}{5}{}{-26}{}
+{96}{Â¡Yo querer [hipo] odra maz!}{}{-4}{}{-26}{}
 {97}{E:}{}{1}{}{0}{}
-{98}{Última. No más... Tú dormir la mona... Luego igual yo dar más.}{Última. No más... Tú dormir la mona... Luego igual yo dar más.}{}{}{}{}
-{99}{Síh [hipo] Quizá tengaz zarrón...}{}{1}{}{0}{}
-{100}{¡Venga, dame otrra! [Eructa]}{}{1}{}{-29}{}
-{101}{Cállate y dame [hipo] odrra maz...}{}{5}{}{-29}{}
-{102}{No. Tú haber bebido demasiado. Tener que irte. Volver después de dormir.}{No. Tú haber bebido demasiado. Tener que irte. Volver después de dormir.}{}{}{}{}
-{103}{Venga... [Tambaleándose] ¡Dame otra! [Amenazante] Será mejor que...}{}{5}{}{110}{}
-{104}{Sí [hipo] tú razón... A-dioz.}{}{1}{}{0}{}
-{105}{Venga Ni-koless... Tú no querer [hipo] yo pegar,¿verdaz?}{}{-4}{}{110}{}
-{106}{Einnhh... ¿Vienesss a la cama conmigo? Yo [hip] amo a Nikkolasss...}{}{1}{ra-1, ra-3, ra-4, ra-7, ra-8}{-32}{}
-{107}{Einnhh... ¿Vienesss a la cama conmigo? Yo [hip] amo a Nikkolasss...}{}{1}{ra 1}{-35}{}
-{108}{Einnhh... ¿Vienesss a la cama conmigo? Yo [hip] amo a Nikkolasss...}{}{1}{ra-1, ra-2, ra-5, ra-6, ra-7, ra-8}{-38}{}
-{109}{Einnhh... ¿Vienesss a la cama conmigo? Yo [hip] amo a Nikkolasss...}{}{1}{ra-1, ra-2, ra-3, ra-4, ra-5, ra-6}{-41}{}
-{110}{Tú pelear conmigo... tú nunca más conseguir chicas. Tú recordar esto.}{Tú pelear conmigo... tú nunca más conseguir, eh... Chicas. ... tú recordar esto.}{}{}{}{}
-{111}{Me voy. ¡Apuesto a que esas chicas me quieren ahora! [Eructas]}{}{5}{}{0}{}
-{112}{¡Ey! ¡Dame odrra! o [hipo] ¡Muere!}{}{5}{}{}{co, fl 47}
+{98}{Ãšltima. No mÃ¡s... TÃº dormir la mona... Luego igual yo dar mÃ¡s.}{Ãšltima. No mÃ¡s... TÃº dormir la mona... Luego igual yo dar mÃ¡s.}{}{}{}{}
+{99}{SÃ­h [hipo] QuizÃ¡ tengaz zarrÃ³n...}{}{1}{}{0}{}
+{100}{Â¡Venga, dame otrra! [Eructa]}{}{1}{}{-29}{}
+{101}{CÃ¡llate y dame [hipo] odrra maz...}{}{5}{}{-29}{}
+{102}{No. TÃº haber bebido demasiado. Tener que irte. Volver despuÃ©s de dormir.}{No. TÃº haber bebido demasiado. Tener que irte. Volver despuÃ©s de dormir.}{}{}{}{}
+{103}{Venga... [TambaleÃ¡ndose] Â¡Dame otra! [Amenazante] SerÃ¡ mejor que...}{}{5}{}{110}{}
+{104}{SÃ­ [hipo] tÃº razÃ³n... A-dioz.}{}{1}{}{0}{}
+{105}{Venga Ni-koless... TÃº no querer [hipo] yo pegar,Â¿verdaz?}{}{-4}{}{110}{}
+{106}{Einnhh... Â¿Vienesss a la cama conmigo? Yo [hip] amo a Nikkolasss...}{}{1}{ra-1, ra-3, ra-4, ra-7, ra-8}{-32}{}
+{107}{Einnhh... Â¿Vienesss a la cama conmigo? Yo [hip] amo a Nikkolasss...}{}{1}{ra 1}{-35}{}
+{108}{Einnhh... Â¿Vienesss a la cama conmigo? Yo [hip] amo a Nikkolasss...}{}{1}{ra-1, ra-2, ra-5, ra-6, ra-7, ra-8}{-38}{}
+{109}{Einnhh... Â¿Vienesss a la cama conmigo? Yo [hip] amo a Nikkolasss...}{}{1}{ra-1, ra-2, ra-3, ra-4, ra-5, ra-6}{-41}{}
+{110}{TÃº pelear conmigo... tÃº nunca mÃ¡s conseguir chicas. TÃº recordar esto.}{TÃº pelear conmigo... tÃº nunca mÃ¡s conseguir, eh... Chicas. ... tÃº recordar esto.}{}{}{}{}
+{111}{Me voy. Â¡Apuesto a que esas chicas me quieren ahora! [Eructas]}{}{5}{}{0}{}
+{112}{Â¡Ey! Â¡Dame odrra! o [hipo] Â¡Muere!}{}{5}{}{}{co, fl 47}
 {113}{Yo querer chicas guapas... [Eructas]}{}{-4}{}{0}{}
-{114}{¡Yo querer bebida! Yo [hip] pegarz... Euh, tú. ¡Querer bebida ya!}{}{-4}{}{}{co, fl 47}
-{115}{Tú no poder, pequeñajo. Ellos no llamarme Nickolas TRANCOLARGO por nada, tú me entender... [risas]}{Yo no ver es-cote. No es-cote, yo no querer.}{}{}{}{}
-{116}{¿Tú? Falen, Dejar yo ver... No-no. Yo sentir, tú demasiado pequeño para lo que yo querer...}{Yo no ver es-cote. No es-cote, yo no querer.}{}{}{}{}
-{117}{Yo DIOS tranco. Tú no tocarz Dios. Dios demasiado grande para ti, pequeñajo.}{Yo no ver es-cote. No es-cote, yo no querer.}{}{}{}{}
-{118}{Puede que yo largo, pero mango acortar cuando yo verte, diminuto...}{Hmm... Yo no ver protuberancias. ¿Seguro que tú mu-jerr?}{}{}{}{}
-{119}{Puede que tranco largo de Nickolass volver pequeño si tu intentar otravess...}{Hmm... Yo no ver protuberancias. ¿Seguro que tú mu-jerr?}{}{}{}{}
-{120}{Ojj, ser TÚ. Tú hablar más alto. Yo no poder oír pequeño chillido de @pcname@. ¿Puede que resto de ti ser también pequeño, hmm?}{Hmm... Yo no ver protuberancias. ¿Seguro que tú mu-jerr?}{}{}{}{}
-{121}{Que, tú intentar usar tu pequeña... ¿Porque tú tener una, @pcname@?}{Hmm... Yo no ver protuberancias. ¿Seguro que tú mu-jerr?}{}{}{}{}
-{122}{Tú no aguantar... hu-manos malos siempre dormir antes yo acabar.}{Tú no aguantar... hu-manas malas siempre dormir antes yo acabar.}{}{}{}{}
-{123}{Vosotros hu-manos no tener res-sis-tú-en-cia. ¿Qué conseguir yo de ver tú dormir?}{Vosotras hu-manas no tener res-sis-tú-en-cia. ¿Qué conseguir yo de ver tú dormir?}{}{}{}{}
-{124}{Sólo porque esto ser burdehl no significar tú mojar algo, tont-elfo...}{Sólo porque esto ser burdehl no significar tú mojar algo, tont-elfa...}{}{}{}{}
-{125}{Yo no quere elf-eñique. Elf-eñique no saber como pasarlo BIEN.}{Yo no quere elfa-ñique. Elfa-ñique no saber como pasarlo BIEN.}{}{}{}{}
-{126}{¿Qué saber tú sobre eso, elfi?}{¿Qué saber tú sobre eso, elfi?}{}{}{}{}
-{127}{Yo no creer elfo saber como HACER eso. ¿Tú encontrar revizzta en calle o algo?}{Yo no creer elfa saber como HACER eso. ¿Tú encontrar revizzta en calle o algo?}{}{}{}{}
-{128}{Yo trabajar ahora. ¿Tú querer beber o sólo estar pasmarote?}{Yo trabajar ahora. ¿Tú querer beber o sólo estar pasmarote?}{}{}{}{}
-{129}{Tú pensar yo ser como tú, asquerozo @pcname@. Yo no querer vosotros, piojosos.}{Tú pensar yo ser como tú, asqueroza @pcname@. Yo no querer vosotros, piojosos.}{}{}{}{}
-{130}{Qué pensar tú, ¿que yo tonto o asín?}{Qué pensar tú, ¿que yo tonto o asín?}{}{}{}{}
-{131}{Yo tener chicasz. ¿Qué querer tú?}{Yo tener chicasz. ¿Qué querer tú?}{}{}{}{}
-{132}{Nickolas creer tal vesz tú tener ya bebida suficiente.}{Nickolas creer tal vesz tú tener ya bebida suficiente.}{}{}{}{}
-{133}{Nickolas creer tú haber bebido mucho ya.  Tú marchar.  Ser bi-rria.}{¡Huh!  ¿Por qué yo querer "tú"?  Yo tener todas chicas que yo querer aquí.}{}{}{}{}
+{114}{Â¡Yo querer bebida! Yo [hip] pegarz... Euh, tÃº. Â¡Querer bebida ya!}{}{-4}{}{}{co, fl 47}
+{115}{TÃº no poder, pequeÃ±ajo. Ellos no llamarme Nickolas TRANCOLARGO por nada, tÃº me entender... [risas]}{Yo no ver es-cote. No es-cote, yo no querer.}{}{}{}{}
+{116}{Â¿TÃº? Falen, Dejar yo ver... No-no. Yo sentir, tÃº demasiado pequeÃ±o para lo que yo querer...}{Yo no ver es-cote. No es-cote, yo no querer.}{}{}{}{}
+{117}{Yo DIOS tranco. TÃº no tocarz Dios. Dios demasiado grande para ti, pequeÃ±ajo.}{Yo no ver es-cote. No es-cote, yo no querer.}{}{}{}{}
+{118}{Puede que yo largo, pero mango acortar cuando yo verte, diminuto...}{Hmm... Yo no ver protuberancias. Â¿Seguro que tÃº mu-jerr?}{}{}{}{}
+{119}{Puede que tranco largo de Nickolass volver pequeÃ±o si tu intentar otravess...}{Hmm... Yo no ver protuberancias. Â¿Seguro que tÃº mu-jerr?}{}{}{}{}
+{120}{Ojj, ser TÃš. TÃº hablar mÃ¡s alto. Yo no poder oÃ­r pequeÃ±o chillido de @pcname@. Â¿Puede que resto de ti ser tambiÃ©n pequeÃ±o, hmm?}{Hmm... Yo no ver protuberancias. Â¿Seguro que tÃº mu-jerr?}{}{}{}{}
+{121}{Que, tÃº intentar usar tu pequeÃ±a... Â¿Porque tÃº tener una, @pcname@?}{Hmm... Yo no ver protuberancias. Â¿Seguro que tÃº mu-jerr?}{}{}{}{}
+{122}{TÃº no aguantar... hu-manos malos siempre dormir antes yo acabar.}{TÃº no aguantar... hu-manas malas siempre dormir antes yo acabar.}{}{}{}{}
+{123}{Vosotros hu-manos no tener res-sis-tÃº-en-cia. Â¿QuÃ© conseguir yo de ver tÃº dormir?}{Vosotras hu-manas no tener res-sis-tÃº-en-cia. Â¿QuÃ© conseguir yo de ver tÃº dormir?}{}{}{}{}
+{124}{SÃ³lo porque esto ser burdehl no significar tÃº mojar algo, tont-elfo...}{SÃ³lo porque esto ser burdehl no significar tÃº mojar algo, tont-elfa...}{}{}{}{}
+{125}{Yo no quere elf-eÃ±ique. Elf-eÃ±ique no saber como pasarlo BIEN.}{Yo no quere elfa-Ã±ique. Elfa-Ã±ique no saber como pasarlo BIEN.}{}{}{}{}
+{126}{Â¿QuÃ© saber tÃº sobre eso, elfi?}{Â¿QuÃ© saber tÃº sobre eso, elfi?}{}{}{}{}
+{127}{Yo no creer elfo saber como HACER eso. Â¿TÃº encontrar revizzta en calle o algo?}{Yo no creer elfa saber como HACER eso. Â¿TÃº encontrar revizzta en calle o algo?}{}{}{}{}
+{128}{Yo trabajar ahora. Â¿TÃº querer beber o sÃ³lo estar pasmarote?}{Yo trabajar ahora. Â¿TÃº querer beber o sÃ³lo estar pasmarote?}{}{}{}{}
+{129}{TÃº pensar yo ser como tÃº, asquerozo @pcname@. Yo no querer vosotros, piojosos.}{TÃº pensar yo ser como tÃº, asqueroza @pcname@. Yo no querer vosotros, piojosos.}{}{}{}{}
+{130}{QuÃ© pensar tÃº, Â¿que yo tonto o asÃ­n?}{QuÃ© pensar tÃº, Â¿que yo tonto o asÃ­n?}{}{}{}{}
+{131}{Yo tener chicasz. Â¿QuÃ© querer tÃº?}{Yo tener chicasz. Â¿QuÃ© querer tÃº?}{}{}{}{}
+{132}{Nickolas creer tal vesz tÃº tener ya bebida suficiente.}{Nickolas creer tal vesz tÃº tener ya bebida suficiente.}{}{}{}{}
+{133}{Nickolas creer tÃº haber bebido mucho ya.  TÃº marchar.  Ser bi-rria.}{Â¡Huh!  Â¿Por quÃ© yo querer "tÃº"?  Yo tener todas chicas que yo querer aquÃ­.}{}{}{}{}
 

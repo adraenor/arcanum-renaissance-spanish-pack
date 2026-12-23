@@ -1,77 +1,77 @@
 {1}{Esperad un momento, por favor, mientras compruebo vuestras reservas.}{Esperad un momento, por favor, mientras compruebo vuestras reservas.}{}{}{}{lf 10 0, lf 11 0, lf 12 0, lf 13 0 , lf 14 0}
-{2}{[Interrumpiendo] ¿Recibís a muchos extraños aquí? }{}{12}{lf 2 0}{38}{}
-{3}{Sí.}{}{5}{}{-12}{}
+{2}{[Interrumpiendo] Â¿RecibÃ­s a muchos extraÃ±os aquÃ­? }{}{12}{lf 2 0}{38}{}
+{3}{SÃ­.}{}{5}{}{-12}{}
 {4}{Va-le.}{}{-4}{}{-12}{}
 {5}{E:}{}{1}{}{-1}{}
 {6}{}{}{}{}{}{}
 {7}{}{}{}{}{}{}
 {8}{}{}{}{}{}{}
-{9}{Je je... ¡Eso ya lo veremos!  ¿Qué puedo hacer por vos?}{Je je... ¡Eso ya lo veremos!  ¿Qué puedo hacer por vos?}{}{}{}{}
-{10}{Me gustaría subir al tren.}{}{5}{}{-12}{}
-{11}{Yo ir en chúú chúúúú.}{}{-4}{}{-12}{}
+{9}{Je je... Â¡Eso ya lo veremos!  Â¿QuÃ© puedo hacer por vos?}{Je je... Â¡Eso ya lo veremos!  Â¿QuÃ© puedo hacer por vos?}{}{}{}{}
+{10}{Me gustarÃ­a subir al tren.}{}{5}{}{-12}{}
+{11}{Yo ir en chÃºÃº chÃºÃºÃºÃº.}{}{-4}{}{-12}{}
 {12}{E:}{}{1}{}{-1}{}
-{13}{De acuerdo, estáis en el sitio correcto. Podéis subir al tren, pero permaneced en el furgón de cola.}{De acuerdo, estáis en el sitio correcto. Podéis subir al tren, pero permaneced en el furgón de cola.}{}{}{}{}
+{13}{De acuerdo, estÃ¡is en el sitio correcto. PodÃ©is subir al tren, pero permaneced en el furgÃ³n de cola.}{De acuerdo, estÃ¡is en el sitio correcto. PodÃ©is subir al tren, pero permaneced en el furgÃ³n de cola.}{}{}{}{}
 {14}{[Subes al tren]}{}{1}{}{-10}{gf2487 0, gv 1066 0}
-{15}{Podéis subir al tren.}{Podéis subir al tren.}{}{}{}{}
+{15}{PodÃ©is subir al tren.}{PodÃ©is subir al tren.}{}{}{}{}
 {16}{[Subes al tren]}{}{1}{}{-10}{gf2487 0, gv 1066 0}
 {17}{}{}{}{}{}{}
 {18}{}{}{}{}{}{}
 {19}{}{}{}{}{}{}
-{20}{[Comprobando tu reserva] Sí, vuestras reservas están en orden. }{[Comprobando tu reserva] Sí, vuestras reservas están en orden. }{}{}{}{}
-{21}{¿Entonces ya podemos subir?}{}{5}{}{-16}{}
-{22}{¿Yo ir en chúú chúúúú, ahora?}{}{-4}{}{-16}{}
-{23}{¿Tenéis clientes 'exclusivos' en este extremo del tren?}{}{5}{lf2 0}{38}{}
+{20}{[Comprobando tu reserva] SÃ­, vuestras reservas estÃ¡n en orden. }{[Comprobando tu reserva] SÃ­, vuestras reservas estÃ¡n en orden. }{}{}{}{}
+{21}{Â¿Entonces ya podemos subir?}{}{5}{}{-16}{}
+{22}{Â¿Yo ir en chÃºÃº chÃºÃºÃºÃº, ahora?}{}{-4}{}{-16}{}
+{23}{Â¿TenÃ©is clientes 'exclusivos' en este extremo del tren?}{}{5}{lf2 0}{38}{}
 {24}{E:}{}{1}{}{-1}{}
-{25}{[Apreciando una inexactitud] Al parecer no hay constancia de vuestra reserva. ¿Estáis seguro de haber realizado la reserva? Id a arreglar esto en las taquillas. ¡Yo no tengo tiempo para este tipo de problemas!}{[Apreciando una inexactitud] Al parecer no hay constancia de vuestra reserva. ¿Estáis seguro de haber realizado la reserva? Id a arreglar esto en las taquillas. ¡Yo no tengo tiempo para este tipo de problemas!}{}{}{}{}
+{25}{[Apreciando una inexactitud] Al parecer no hay constancia de vuestra reserva. Â¿EstÃ¡is seguro de haber realizado la reserva? Id a arreglar esto en las taquillas. Â¡Yo no tengo tiempo para este tipo de problemas!}{[Apreciando una inexactitud] Al parecer no hay constancia de vuestra reserva. Â¿EstÃ¡is seguro de haber realizado la reserva? Id a arreglar esto en las taquillas. Â¡Yo no tengo tiempo para este tipo de problemas!}{}{}{}{}
 {26}{E:}{}{1}{}{-1}{}
 {27}{}{}{}{}{}{}
 {28}{}{}{}{}{}{}
-{29}{[Apreciando una inexactitud] Parece que sois muchos más de los que figuran aquí, en vuestra reserva. Os sugiero que aclaréis esto con el despacho de delante. Reembolsad primero el importe y después volved a comprar vuestro billete.}{[Apreciando una inexactitud] Parece que sois muchos más de los que figuran aquí, en vuestra reserva. Os sugiero que aclaréis esto con el despacho de delante. Reembolsad primero el importe y después volved a comprar vuestro billete.}{}{}{}{}
-{30}{Uh, perdonad, no sé como pudo haber sucedido esto.}{}{5}{}{-1}{}
+{29}{[Apreciando una inexactitud] Parece que sois muchos mÃ¡s de los que figuran aquÃ­, en vuestra reserva. Os sugiero que aclarÃ©is esto con el despacho de delante. Reembolsad primero el importe y despuÃ©s volved a comprar vuestro billete.}{[Apreciando una inexactitud] Parece que sois muchos mÃ¡s de los que figuran aquÃ­, en vuestra reserva. Os sugiero que aclarÃ©is esto con el despacho de delante. Reembolsad primero el importe y despuÃ©s volved a comprar vuestro billete.}{}{}{}{}
+{30}{Uh, perdonad, no sÃ© como pudo haber sucedido esto.}{}{5}{}{-1}{}
 {31}{Vuestro personal debe haberse equivocado al hacer las reservas.}{}{5}{}{-1}{}
-{32}{Aclararé todo esto y luego volveré.}{}{5}{}{-1}{}
-{33}{Yo no saber qué ocurrir, yo volver.}{}{-4}{}{-1}{}
+{32}{AclararÃ© todo esto y luego volverÃ©.}{}{5}{}{-1}{}
+{33}{Yo no saber quÃ© ocurrir, yo volver.}{}{-4}{}{-1}{}
 {34}{Yo marchar ahora.}{}{-4}{}{-1}{}
 {35}{}{}{}{}{}{}
 {36}{}{}{}{}{}{}
 {37}{}{}{}{}{}{}
-{38}{Je je... En eso tenéis razón. Tengo a toda clase de tipos raros tratando de subir al tren. Es mi responsabilidad resolver quienes pueden subir al tren sin riesgos. Este pequeño reloj que tengo aquí, me dice quien es mágico y quien no. El reloj se vuelve loco cuando hay alguna influencia mágica cerca.}{Je je... En eso tenéis razón. Tengo a toda clase de tipos raros tratando de subir al tren. Es mi responsabilidad resolver quienes pueden subir al tren sin riesgos. Este pequeño reloj que tengo aquí, me dice quien es mágico y quien no. El reloj se vuelve loco cuando hay alguna influencia mágica cerca.}{}{}{}{lf2 1}
-{39}{Bien, espero que me permitáis subir al tren.}{}{5}{}{9}{}
-{40}{Uh... Y que dice vuestro reloj sobre mí.}{}{5}{ma 50}{-12}{}
-{41}{Me gustaría subir al tren.}{}{5}{}{-12}{}
+{38}{Je je... En eso tenÃ©is razÃ³n. Tengo a toda clase de tipos raros tratando de subir al tren. Es mi responsabilidad resolver quienes pueden subir al tren sin riesgos. Este pequeÃ±o reloj que tengo aquÃ­, me dice quien es mÃ¡gico y quien no. El reloj se vuelve loco cuando hay alguna influencia mÃ¡gica cerca.}{Je je... En eso tenÃ©is razÃ³n. Tengo a toda clase de tipos raros tratando de subir al tren. Es mi responsabilidad resolver quienes pueden subir al tren sin riesgos. Este pequeÃ±o reloj que tengo aquÃ­, me dice quien es mÃ¡gico y quien no. El reloj se vuelve loco cuando hay alguna influencia mÃ¡gica cerca.}{}{}{}{lf2 1}
+{39}{Bien, espero que me permitÃ¡is subir al tren.}{}{5}{}{9}{}
+{40}{Uh... Y que dice vuestro reloj sobre mÃ­.}{}{5}{ma 50}{-12}{}
+{41}{Me gustarÃ­a subir al tren.}{}{5}{}{-12}{}
 {42}{E:}{}{1}{}{-1}{}
 {43}{}{}{}{}{}{}
 {44}{}{}{}{}{}{}
-{45}{El tren está a punto de partir.  Daos prisa en subir, por favor.  Confío en que tengáis una agradable experiencia a bordo.}{El tren está a punto de partir.  Daos prisa en subir, por favor.  Confío en que tengáis una agradable experiencia a bordo.}{}{}{}{}
-{46}{[Examinando su reloj de bolsillo] Estoy detectando una poderosa presencia MÁGICA en vuestro grupo.  ¡Necios! ¡No tenéis ni idea de lo que puede ocurrir si os acercáis alguna vez a una potente máquina de vapor como esta locomotora. ¡Id y hablad con el Revisor del Furgón de Cola de Magos! ¡Y ahora salid de aquí!}{Estoy detectando una poderosa presencia MÁGICA en vuestro grupo.  ¡Necios! ¡No tenéis ni idea de lo que puede ocurrir si os acercáis alguna vez a una potente máquina de vapor como esta locomotora. ¡Id y hablad con el Revisor del Furgón de Cola de Magos! ¡Y ahora salid de aquí!}{}{}{}{}
+{45}{El tren estÃ¡ a punto de partir.  Daos prisa en subir, por favor.  ConfÃ­o en que tengÃ¡is una agradable experiencia a bordo.}{El tren estÃ¡ a punto de partir.  Daos prisa en subir, por favor.  ConfÃ­o en que tengÃ¡is una agradable experiencia a bordo.}{}{}{}{}
+{46}{[Examinando su reloj de bolsillo] Estoy detectando una poderosa presencia MÃGICA en vuestro grupo.  Â¡Necios! Â¡No tenÃ©is ni idea de lo que puede ocurrir si os acercÃ¡is alguna vez a una potente mÃ¡quina de vapor como esta locomotora. Â¡Id y hablad con el Revisor del FurgÃ³n de Cola de Magos! Â¡Y ahora salid de aquÃ­!}{Estoy detectando una poderosa presencia MÃGICA en vuestro grupo.  Â¡Necios! Â¡No tenÃ©is ni idea de lo que puede ocurrir si os acercÃ¡is alguna vez a una potente mÃ¡quina de vapor como esta locomotora. Â¡Id y hablad con el Revisor del FurgÃ³n de Cola de Magos! Â¡Y ahora salid de aquÃ­!}{}{}{}{}
 {47}{Mi habilidad no es tanta como para interferir con los mecanismos.}{}{5}{ma-40, ps 8}{54}{}
 {48}{Mi habilidad no es tanta como para interferir con los mecanismos.}{}{5}{ma41}{58}{re -5}
-{49}{Iré a hablar con él. Muchas gracias.}{}{5}{}{-1}{}
+{49}{IrÃ© a hablar con Ã©l. Muchas gracias.}{}{5}{}{-1}{}
 {50}{Yo montar, yo decir estar bien, yo saber, yo hacer.}{}{-4}{ma-40, ps 8}{54}{}
 {51}{Yo montar, yo decir estar bien, yo saber, yo hacer.}{}{-4}{ma41}{58}{re -5}
-{52}{Yo ir. Hacer lo que tú decir.}{}{-4}{}{-1}{}
+{52}{Yo ir. Hacer lo que tÃº decir.}{}{-4}{}{-1}{}
 {53}{E:}{}{1}{}{-1}{}
-{54}{[Te examina concienzudamente]  Hmm...  Sí.  Creo que estáis en orden.  Os permitiré subir.}{[Te examina concienzudamente]  Hmm...  Sí.  Creo que estáis en orden.  Os permitiré subir.}{}{}{}{}
+{54}{[Te examina concienzudamente]  Hmm...  SÃ­.  Creo que estÃ¡is en orden.  Os permitirÃ© subir.}{[Te examina concienzudamente]  Hmm...  SÃ­.  Creo que estÃ¡is en orden.  Os permitirÃ© subir.}{}{}{}{}
 {55}{[Subes al tren]}{}{1}{}{-10}{gf2487 0, gv 1066 0}
 {56}{E:}{}{1}{}{-1}{}
 {57}{}{}{}{}{}{}
-{58}{¡No Señor! No pondré vidas en peligro por vuestras insignificantes conveniencias. ¡Y AHORA MARCHAOS!  O tendré que llamar a los guardias. Podéis obtener un reembolso en las taquillas.}{¡No Señora! No pondré vidas en peligro por vuestras insignificantes conveniencias. ¡Y AHORA MARCHAOS!  O tendré que llamar a los guardias. Podéis obtener un reembolso en las taquillas.}{}{}{}{}
+{58}{Â¡No SeÃ±or! No pondrÃ© vidas en peligro por vuestras insignificantes conveniencias. Â¡Y AHORA MARCHAOS!  O tendrÃ© que llamar a los guardias. PodÃ©is obtener un reembolso en las taquillas.}{Â¡No SeÃ±ora! No pondrÃ© vidas en peligro por vuestras insignificantes conveniencias. Â¡Y AHORA MARCHAOS!  O tendrÃ© que llamar a los guardias. PodÃ©is obtener un reembolso en las taquillas.}{}{}{}{}
 {59}{E:}{}{1}{}{-1}{}
-{60}{Gracias por viajar en tren.  Esperamos que disfrutéis de vuestra estancia en Tarant.}{Gracias por viajar en tren.  Esperamos que disfrutéis de vuestra estancia en Tarant.}{}{}{}{}
-{61}{Gracias por viajar en tren.  Esperamos que disfrutéis de vuestra estancia en Ashbury.}{Gracias por viajar en tren.  Esperamos que disfrutéis de vuestra estancia en Ashbury.}{}{}{}{}
-{62}{[Observando con nerviosismo su reloj de bolsillo.] ¡Señor, la magia que estoy detectando es tan poderosa que posiblemente no pueda permitiros subir al tren! ¡El riesgo es, sencillamente, demasiado grande! ¡Lo siento pero tendréis que obtener un reembolso de vuestro billete y abandonar la estación inmediatamente!}{[Observando con nerviosismo su reloj de bolsillo.] ¡Señora, la magia que estoy detectando es tan poderosa que posiblemente no pueda permitiros subir al tren! ¡El riesgo es, sencillamente, demasiado grande! ¡Lo siento pero tendréis que obtener un reembolso de vuestro billete y abandonar la estación inmediatamente!}{}{}{}{}
-{63}{Podéis hacer una excepción.  Necesito realmente llegar a Ashbury.}{}{5}{ps 18}{54}{}
-{64}{Podéis hacer una excepción.  Necesito realmente llegar a Ashbury.}{}{5}{ps -14}{58}{}
-{65}{Obtendré un reembolso.}{}{5}{}{-1}{}
+{60}{Gracias por viajar en tren.  Esperamos que disfrutÃ©is de vuestra estancia en Tarant.}{Gracias por viajar en tren.  Esperamos que disfrutÃ©is de vuestra estancia en Tarant.}{}{}{}{}
+{61}{Gracias por viajar en tren.  Esperamos que disfrutÃ©is de vuestra estancia en Ashbury.}{Gracias por viajar en tren.  Esperamos que disfrutÃ©is de vuestra estancia en Ashbury.}{}{}{}{}
+{62}{[Observando con nerviosismo su reloj de bolsillo.] Â¡SeÃ±or, la magia que estoy detectando es tan poderosa que posiblemente no pueda permitiros subir al tren! Â¡El riesgo es, sencillamente, demasiado grande! Â¡Lo siento pero tendrÃ©is que obtener un reembolso de vuestro billete y abandonar la estaciÃ³n inmediatamente!}{[Observando con nerviosismo su reloj de bolsillo.] Â¡SeÃ±ora, la magia que estoy detectando es tan poderosa que posiblemente no pueda permitiros subir al tren! Â¡El riesgo es, sencillamente, demasiado grande! Â¡Lo siento pero tendrÃ©is que obtener un reembolso de vuestro billete y abandonar la estaciÃ³n inmediatamente!}{}{}{}{}
+{63}{PodÃ©is hacer una excepciÃ³n.  Necesito realmente llegar a Ashbury.}{}{5}{ps 18}{54}{}
+{64}{PodÃ©is hacer una excepciÃ³n.  Necesito realmente llegar a Ashbury.}{}{5}{ps -14}{58}{}
+{65}{ObtendrÃ© un reembolso.}{}{5}{}{-1}{}
 {66}{Yo marchar ahora.}{}{-4}{}{-1}{}
 {67}{}{}{}{}{}{}
 {68}{}{}{}{}{}{}
-{69}{[Apreciando una inexactitud] Parece que sois muchos más de los que figuran aquí, en vuestra reserva. Os sugiero que aclaréis esto con el despacho de delante. Reembolsad primero el importe y después volved a comprar vuestro billete.}{[Apreciando una inexactitud] Parece que sois muchos más de los que figuran aquí, en vuestra reserva. Os sugiero que aclaréis esto con el despacho de delante. Reembolsad primero el importe y después volved a comprar vuestro billete.}{}{}{}{}
+{69}{[Apreciando una inexactitud] Parece que sois muchos mÃ¡s de los que figuran aquÃ­, en vuestra reserva. Os sugiero que aclarÃ©is esto con el despacho de delante. Reembolsad primero el importe y despuÃ©s volved a comprar vuestro billete.}{[Apreciando una inexactitud] Parece que sois muchos mÃ¡s de los que figuran aquÃ­, en vuestra reserva. Os sugiero que aclarÃ©is esto con el despacho de delante. Reembolsad primero el importe y despuÃ©s volved a comprar vuestro billete.}{}{}{}{}
 {70}{I:}{}{5}{}{-1}{}
 {71}{E:}{}{5}{}{-1}{}
 {72}{I:}{}{-4}{}{-1}{}
 {73}{E:}{}{-4}{}{-1}{}
-{74}{¡Cielo santo! ¡No se permiten no muertos en el tren! ¡Sacad a esa cosa de aquí!}{¡Cielo santo! ¡No se permiten no muertos en el tren! ¡Sacad a esa cosa de aquí!}{}{}{}{}
+{74}{Â¡Cielo santo! Â¡No se permiten no muertos en el tren! Â¡Sacad a esa cosa de aquÃ­!}{Â¡Cielo santo! Â¡No se permiten no muertos en el tren! Â¡Sacad a esa cosa de aquÃ­!}{}{}{}{}
 {75}{E:}{}{5}{}{-1}{}
 {76}{E:}{}{-4}{}{-1}{}
 {77}{}{}{}{}{}{}
@@ -83,23 +83,23 @@
 {83}{}{}{}{}{}{}
 {84}{}{}{}{}{}{}
 {85}{}{}{}{}{}{}
-{86}{[Examinando su reloj de bolsillo] Estoy percibiendo una presencia mágica en vuestro grupo.}{[Examinando su reloj de bolsillo] Estoy percibiendo una presencia mágica en vuestro grupo.}{}{}{}{}
-{87}{Bien, ya estoy en el Furgón de Cola de Magos. ¿Puedo subir al tren?}{}{5}{}{13}{}
-{88}{Yo en sitio correcto, yo subir en chúú chúúúú.}{}{-4}{}{13}{}
+{86}{[Examinando su reloj de bolsillo] Estoy percibiendo una presencia mÃ¡gica en vuestro grupo.}{[Examinando su reloj de bolsillo] Estoy percibiendo una presencia mÃ¡gica en vuestro grupo.}{}{}{}{}
+{87}{Bien, ya estoy en el FurgÃ³n de Cola de Magos. Â¿Puedo subir al tren?}{}{5}{}{13}{}
+{88}{Yo en sitio correcto, yo subir en chÃºÃº chÃºÃºÃºÃº.}{}{-4}{}{13}{}
 {89}{E:}{}{1}{}{-1}{}
-{90}{[Examinando su reloj de bolsillo] Estoy percibiendo una presencia mágica en vuestro grupo.}{[Examinando su reloj de bolsillo] Estoy percibiendo una presencia mágica en vuestro grupo.}{}{}{}{}
-{91}{Bien, ya estoy en el Furgón de Cola de Magos. ¿Puedo subir al tren?}{}{5}{}{95}{}
-{92}{Yo en sitio correcto, yo subir en chúú chúúúú.}{}{-4}{}{95}{}
+{90}{[Examinando su reloj de bolsillo] Estoy percibiendo una presencia mÃ¡gica en vuestro grupo.}{[Examinando su reloj de bolsillo] Estoy percibiendo una presencia mÃ¡gica en vuestro grupo.}{}{}{}{}
+{91}{Bien, ya estoy en el FurgÃ³n de Cola de Magos. Â¿Puedo subir al tren?}{}{5}{}{95}{}
+{92}{Yo en sitio correcto, yo subir en chÃºÃº chÃºÃºÃºÃº.}{}{-4}{}{95}{}
 {93}{E:}{}{1}{}{-1}{}
 {94}{}{}{}{}{}{}
-{95}{De acuerdo, estáis en el sitio correcto. Podéis subir al tren, pero permaneced en el furgón de cola. Y NO VAYAIS A LA PARTE DELANTERA DEL TREN BAJO NINGUNA CIRCUNSTANCIA. Estamos a punto de partir. ¡¡Todos al tren!!}{De acuerdo, estáis en el sitio correcto. Podéis subir al tren, pero permaneced en el furgón de cola. Y NO VAYAIS A LA PARTE DELANTERA DEL TREN BAJO NINGUNA CIRCUNSTANCIA. Estamos a punto de partir. ¡¡Todos al tren!!}{}{}{}{}
+{95}{De acuerdo, estÃ¡is en el sitio correcto. PodÃ©is subir al tren, pero permaneced en el furgÃ³n de cola. Y NO VAYAIS A LA PARTE DELANTERA DEL TREN BAJO NINGUNA CIRCUNSTANCIA. Estamos a punto de partir. Â¡Â¡Todos al tren!!}{De acuerdo, estÃ¡is en el sitio correcto. PodÃ©is subir al tren, pero permaneced en el furgÃ³n de cola. Y NO VAYAIS A LA PARTE DELANTERA DEL TREN BAJO NINGUNA CIRCUNSTANCIA. Estamos a punto de partir. Â¡Â¡Todos al tren!!}{}{}{}{}
 {96}{[Subes al tren]}{}{1}{}{-10}{gf2487 0, gv 1066 0}
 {97}{E:}{}{1}{}{-1}{}
 {98}{}{}{}{}{}{}
 {99}{}{}{}{}{}{}
-{100}{[Examinando su reloj de bolsillo] Estoy percibiendo una presencia mágica en vuestro grupo.}{[Examinando su reloj de bolsillo] Estoy percibiendo una presencia mágica en vuestro grupo.}{}{}{}{}
-{101}{Bien, ya estoy en el Furgón de Cola de Magos. ¿Puedo subir al tren?}{}{5}{}{62}{}
-{102}{Yo en sitio correcto, yo subir en chúú chúúúú.}{}{-4}{}{62}{}
+{100}{[Examinando su reloj de bolsillo] Estoy percibiendo una presencia mÃ¡gica en vuestro grupo.}{[Examinando su reloj de bolsillo] Estoy percibiendo una presencia mÃ¡gica en vuestro grupo.}{}{}{}{}
+{101}{Bien, ya estoy en el FurgÃ³n de Cola de Magos. Â¿Puedo subir al tren?}{}{5}{}{62}{}
+{102}{Yo en sitio correcto, yo subir en chÃºÃº chÃºÃºÃºÃº.}{}{-4}{}{62}{}
 {103}{E:}{}{1}{}{-1}{}
 {104}{}{}{}{}{}{}
 

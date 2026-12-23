@@ -1,78 +1,78 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{Saludos, señor.  ¿Puedo preguntaros quién sois?}{}{5}{me 0, re 41}{36}{lf1 1}
-{3}{Hola, Kendrick.  ¿Puedo abusar de vos un momento?}{}{5}{me 1, re 41}{41}{}
-{4}{¡Señor!  ¡Nos acabamos de conocer!  ¿Dónde están vuestros modales?}{}{5}{me 0, re -40}{12}{}
-{5}{¡Sr. Wales!  ¿Por qué me tratáis así?}{}{5}{me 1, re -40}{12}{}
-{7}{¡Hola!  ¿Yo preguntar quién ser tú?}{}{-4}{me 0}{36}{}
-{8}{¡Hola Kennick!  ¿Yo preguntar tú algunas preguntas?}{}{-4}{me 1}{41}{}
+{2}{Saludos, seÃ±or.  Â¿Puedo preguntaros quiÃ©n sois?}{}{5}{me 0, re 41}{36}{lf1 1}
+{3}{Hola, Kendrick.  Â¿Puedo abusar de vos un momento?}{}{5}{me 1, re 41}{41}{}
+{4}{Â¡SeÃ±or!  Â¡Nos acabamos de conocer!  Â¿DÃ³nde estÃ¡n vuestros modales?}{}{5}{me 0, re -40}{12}{}
+{5}{Â¡Sr. Wales!  Â¿Por quÃ© me tratÃ¡is asÃ­?}{}{5}{me 1, re -40}{12}{}
+{7}{Â¡Hola!  Â¿Yo preguntar quiÃ©n ser tÃº?}{}{-4}{me 0}{36}{}
+{8}{Â¡Hola Kennick!  Â¿Yo preguntar tÃº algunas preguntas?}{}{-4}{me 1}{41}{}
 {9}{E:}{}{1}{}{0}{}
-{12}{Parece simplemente que no puedo soportar ni veros, señor.  ¡Abandonad esta casa inmediatamente, por favor!}{Parece simplemente que no puedo soportar ni veros, señora.  ¡Abandonad esta casa inmediatamente, por favor!}{}{}{}{}
-{13}{¿Perdón?  ¿Estáis absolutamente seguro de esa opinión, señor...?}{}{5}{ch 15}{31}{}
-{14}{¡Señor!  Siento incomodaros.  ¿No podríamos hablar un momento...?}{}{5}{me 0}{26}{re +15}
-{15}{¡Sr. Wales!  ¡Pensaba que vos y yo éramos amigos!}{}{5}{me 1}{26}{re +15}
-{16}{Yo, de ser tú, no hablaría conmigo de ese modo, amigo...}{}{5}{}{19}{re -5}
+{12}{Parece simplemente que no puedo soportar ni veros, seÃ±or.  Â¡Abandonad esta casa inmediatamente, por favor!}{Parece simplemente que no puedo soportar ni veros, seÃ±ora.  Â¡Abandonad esta casa inmediatamente, por favor!}{}{}{}{}
+{13}{Â¿PerdÃ³n?  Â¿EstÃ¡is absolutamente seguro de esa opiniÃ³n, seÃ±or...?}{}{5}{ch 15}{31}{}
+{14}{Â¡SeÃ±or!  Siento incomodaros.  Â¿No podrÃ­amos hablar un momento...?}{}{5}{me 0}{26}{re +15}
+{15}{Â¡Sr. Wales!  Â¡Pensaba que vos y yo Ã©ramos amigos!}{}{5}{me 1}{26}{re +15}
+{16}{Yo, de ser tÃº, no hablarÃ­a conmigo de ese modo, amigo...}{}{5}{}{19}{re -5}
 {17}{E:}{}{5}{}{0}{}
-{19}{¿Ah, sí?  ¡Como si me importase un pimiento vuestra opinión, señor!  ¡Eres un desperdicio de mi saliva!}{¿Ah, sí?  ¡Como si me importase un pimiento vuestra opinión, señor!  ¡Eres un desperdicio de mi saliva!}{}{}{}{}
-{20}{Tenéis razón.  Tened piedad de mí, por favor...}{}{5}{}{26}{re +15}
-{21}{Entiendo.  Tus entrañas van a ser un desperdicio incluso mayor, gnomo...}{}{5}{}{}{co, fl 24}
+{19}{Â¿Ah, sÃ­?  Â¡Como si me importase un pimiento vuestra opiniÃ³n, seÃ±or!  Â¡Eres un desperdicio de mi saliva!}{Â¿Ah, sÃ­?  Â¡Como si me importase un pimiento vuestra opiniÃ³n, seÃ±or!  Â¡Eres un desperdicio de mi saliva!}{}{}{}{}
+{20}{TenÃ©is razÃ³n.  Tened piedad de mÃ­, por favor...}{}{5}{}{26}{re +15}
+{21}{Entiendo.  Tus entraÃ±as van a ser un desperdicio incluso mayor, gnomo...}{}{5}{}{}{co, fl 24}
 {22}{E:}{}{5}{}{0}{}
-{24}{¡Ja!  ¡Atácame entonces, cretino!}{¡Ja!  ¡Atácame entonces, fulana traicionera!}{}{}{}{}
-{26}{[Te mira con los ojos entornados, y una expresión sagaz.]  Supongo que se me podría convencer para toleraros un minuto o dos.  Sólo mientras sepáis cual es vuestro lugar...}{[Te mira con los ojos entornados, y una expresión sagaz.]  Supongo que se me podría convencer para toleraros un minuto o dos.  Sólo mientras sepáis cual es vuestro lugar...}{}{}{}{}
-{27}{Muchísimas gracias.  ¿Puedo preguntar quién sois?}{}{5}{me 0}{36}{re +5}
-{28}{Sois tan comprensivo, Kendrick.  ¿Tenéis un momento?}{}{5}{me 1}{41}{}
+{24}{Â¡Ja!  Â¡AtÃ¡came entonces, cretino!}{Â¡Ja!  Â¡AtÃ¡came entonces, fulana traicionera!}{}{}{}{}
+{26}{[Te mira con los ojos entornados, y una expresiÃ³n sagaz.]  Supongo que se me podrÃ­a convencer para toleraros un minuto o dos.  SÃ³lo mientras sepÃ¡is cual es vuestro lugar...}{[Te mira con los ojos entornados, y una expresiÃ³n sagaz.]  Supongo que se me podrÃ­a convencer para toleraros un minuto o dos.  SÃ³lo mientras sepÃ¡is cual es vuestro lugar...}{}{}{}{}
+{27}{MuchÃ­simas gracias.  Â¿Puedo preguntar quiÃ©n sois?}{}{5}{me 0}{36}{re +5}
+{28}{Sois tan comprensivo, Kendrick.  Â¿TenÃ©is un momento?}{}{5}{me 1}{41}{}
 {29}{E:}{}{1}{}{0}{}
-{31}{[El caballero parece verte con otros ojos.]  ¡Ah!  ¡Mis disculpas de todo corazón, buen señor!  ¡No tenía ni idea de que fueseis alguien que se presenta en sociedad!  ¡Perdonadme, por favor!}{[El caballero parece verte con otros ojos.]  ¡Ah!  ¡Mis disculpas de todo corazón, señora!  ¡No tenía ni idea de que fueseis una mujer de una buena cuna tan evidente!  ¡Perdonadme, por favor!}{}{}{}{}
-{32}{Lo entiendo perfectamente.  ¿Puedo preguntaros quién sois?}{}{5}{me 0}{36}{}
-{33}{Olvidemos que ha pasado, Kendrick.  ¿Podría hablar con vos un momento?}{}{5}{me 1}{41}{}
+{31}{[El caballero parece verte con otros ojos.]  Â¡Ah!  Â¡Mis disculpas de todo corazÃ³n, buen seÃ±or!  Â¡No tenÃ­a ni idea de que fueseis alguien que se presenta en sociedad!  Â¡Perdonadme, por favor!}{[El caballero parece verte con otros ojos.]  Â¡Ah!  Â¡Mis disculpas de todo corazÃ³n, seÃ±ora!  Â¡No tenÃ­a ni idea de que fueseis una mujer de una buena cuna tan evidente!  Â¡Perdonadme, por favor!}{}{}{}{}
+{32}{Lo entiendo perfectamente.  Â¿Puedo preguntaros quiÃ©n sois?}{}{5}{me 0}{36}{}
+{33}{Olvidemos que ha pasado, Kendrick.  Â¿PodrÃ­a hablar con vos un momento?}{}{5}{me 1}{41}{}
 {34}{E:}{}{1}{}{0}{}
-{36}{Mi nombre es, eh... Kendrick Wales, versado erudito y autor.  ¿Y vos sois?}{Mi nombre es, eh... Kendrick Wales, versado erudito y autor.  ¿Y vos sois?}{}{}{}{}
-{37}{Soy @PCNAME@.  ¿Puedo haceros unas preguntas?}{}{5}{}{41}{}
-{38}{¡Hola!  Yo @PCNAME@!  ¿Yo preguntar algunas preguntas?}{}{-4}{}{41}{}
+{36}{Mi nombre es, eh... Kendrick Wales, versado erudito y autor.  Â¿Y vos sois?}{Mi nombre es, eh... Kendrick Wales, versado erudito y autor.  Â¿Y vos sois?}{}{}{}{}
+{37}{Soy @PCNAME@.  Â¿Puedo haceros unas preguntas?}{}{5}{}{41}{}
+{38}{Â¡Hola!  Yo @PCNAME@!  Â¿Yo preguntar algunas preguntas?}{}{-4}{}{41}{}
 {39}{E:}{}{1}{}{0}{}
 {41}{Desde luego...}{Desde luego...}{}{}{}{}
-{42}{¿Dijisteis que sois un erudito?  ¿Qué estudiáis, señor?}{}{5}{lf1 0}{50}{}
-{43}{¿De qué decíais que iba vuestro libro, Kendrick?}{}{5}{lf1 1}{55}{}
+{42}{Â¿Dijisteis que sois un erudito?  Â¿QuÃ© estudiÃ¡is, seÃ±or?}{}{5}{lf1 0}{50}{}
+{43}{Â¿De quÃ© decÃ­ais que iba vuestro libro, Kendrick?}{}{5}{lf1 1}{55}{}
 {44}{Kendrick, tengo que hablar con vos sobre T'sen-Ang...}{}{5}{ss 12}{70}{}
-{45}{¿Quién os dijo que Victor Misk tenía una copia de ese libro, Kendrick?}{}{5}{qa1052 1}{79}{}
-{46}{Eh... ¿Qué hacer tú, Kennick?}{}{-4}{}{50}{}
-{47}{¡Kennick!  Yo necesitar ayuda encontrar Tenang!}{}{-4}{ss 12}{70}{}
+{45}{Â¿QuiÃ©n os dijo que Victor Misk tenÃ­a una copia de ese libro, Kendrick?}{}{5}{qa1052 1}{79}{}
+{46}{Eh... Â¿QuÃ© hacer tÃº, Kennick?}{}{-4}{}{50}{}
+{47}{Â¡Kennick!  Yo necesitar ayuda encontrar Tenang!}{}{-4}{ss 12}{70}{}
 {48}{E:}{}{1}{}{0}{}
-{50}{¿Yo?  Oh, yo había hecho mis pinitos aquí y allá en historia élfica.  Cuando era más joven enseñaba en varias universidades, pero en los últimos 5 años no he trabajado en otra cosa más que en mi primer libro.  ¡Acaba de publicarse!}{¿Yo?  Oh, yo había hecho mis pinitos aquí y allá en historia élfica.  Cuando era más joven enseñaba en varias universidades, pero en los últimos 5 años no he trabajado en otra cosa más que en mi primer libro.  ¡Acaba de publicarse!}{}{}{}{}
-{51}{¿Ah, sí?  ¿De qué trata?}{}{5}{}{55}{lf1 1}
-{52}{¿Eh?  ¿Tú escribir libro?}{}{-4}{}{55}{lf1 1}
+{50}{Â¿Yo?  Oh, yo habÃ­a hecho mis pinitos aquÃ­ y allÃ¡ en historia Ã©lfica.  Cuando era mÃ¡s joven enseÃ±aba en varias universidades, pero en los Ãºltimos 5 aÃ±os no he trabajado en otra cosa mÃ¡s que en mi primer libro.  Â¡Acaba de publicarse!}{Â¿Yo?  Oh, yo habÃ­a hecho mis pinitos aquÃ­ y allÃ¡ en historia Ã©lfica.  Cuando era mÃ¡s joven enseÃ±aba en varias universidades, pero en los Ãºltimos 5 aÃ±os no he trabajado en otra cosa mÃ¡s que en mi primer libro.  Â¡Acaba de publicarse!}{}{}{}{}
+{51}{Â¿Ah, sÃ­?  Â¿De quÃ© trata?}{}{5}{}{55}{lf1 1}
+{52}{Â¿Eh?  Â¿TÃº escribir libro?}{}{-4}{}{55}{lf1 1}
 {53}{E:}{}{1}{}{0}{}
-{55}{Bueno, en realidad se supone que no tengo que hablar de él.  Pero puedo deciros que se titula "La Maldición de T'sen-Ang". ¡Y debería estar a la venta cualquier día de estos!  Yo no soy quién para destacar mis propias virtudes, ¡pero debo admitir que es una obra maestra!  ¡Un verdadero ejemplo de la vocación estudiosa!}{Bueno, en realidad se supone que no tengo que hablar de él.  Pero puedo deciros que se titula "La Maldición de T'sen-Ang". ¡Y debería estar a la venta cualquier día de estos!  Yo no soy quién para destacar mis propias virtudes, ¡pero debo admitir que es una obra maestra!  ¡Un verdadero ejemplo de la vocación estudiosa!}{}{}{}{}
-{56}{¿Podéis contarme algo sobre él, Kendrick?}{}{5}{ss -11}{62}{}
+{55}{Bueno, en realidad se supone que no tengo que hablar de Ã©l.  Pero puedo deciros que se titula "La MaldiciÃ³n de T'sen-Ang". Â¡Y deberÃ­a estar a la venta cualquier dÃ­a de estos!  Yo no soy quiÃ©n para destacar mis propias virtudes, Â¡pero debo admitir que es una obra maestra!  Â¡Un verdadero ejemplo de la vocaciÃ³n estudiosa!}{Bueno, en realidad se supone que no tengo que hablar de Ã©l.  Pero puedo deciros que se titula "La MaldiciÃ³n de T'sen-Ang". Â¡Y deberÃ­a estar a la venta cualquier dÃ­a de estos!  Yo no soy quiÃ©n para destacar mis propias virtudes, Â¡pero debo admitir que es una obra maestra!  Â¡Un verdadero ejemplo de la vocaciÃ³n estudiosa!}{}{}{}{}
+{56}{Â¿PodÃ©is contarme algo sobre Ã©l, Kendrick?}{}{5}{ss -11}{62}{}
 {57}{Eso es muy interesante... Yo estoy buscando T'sen-Ang...}{}{5}{ss 12}{70}{}
-{58}{Eh... ¿Uh?}{}{-4}{ss -11}{66}{}
-{59}{¡Ehh!  ¡Yo necesitar encontrar Tenang!}{}{-4}{ss 12}{70}{}
+{58}{Eh... Â¿Uh?}{}{-4}{ss -11}{66}{}
+{59}{Â¡Ehh!  Â¡Yo necesitar encontrar Tenang!}{}{-4}{ss 12}{70}{}
 {60}{E:}{}{1}{}{0}{}
 {61}{}{}{}{}{}{}
-{62}{Lo siento, amigo.  Estoy bajo contrato, y no puedo revelar nada sobre él.  Estoy seguro de que lo veréis en todas las buenas librerías cualquier día de estos.  Sólo tendréis que esperar hasta entonces...}{Lo siento, señora.  Estoy bajo contrato, y no puedo revelar nada sobre él.  Estoy seguro de que lo veréis en todas las buenas librerías cualquier día de estos.  Sólo tendréis que esperar hasta entonces...}{}{}{}{}
-{63}{Entiendo.  ¿Podría haceros unas preguntas más?}{}{5}{}{41}{}
+{62}{Lo siento, amigo.  Estoy bajo contrato, y no puedo revelar nada sobre Ã©l.  Estoy seguro de que lo verÃ©is en todas las buenas librerÃ­as cualquier dÃ­a de estos.  SÃ³lo tendrÃ©is que esperar hasta entonces...}{Lo siento, seÃ±ora.  Estoy bajo contrato, y no puedo revelar nada sobre Ã©l.  Estoy seguro de que lo verÃ©is en todas las buenas librerÃ­as cualquier dÃ­a de estos.  SÃ³lo tendrÃ©is que esperar hasta entonces...}{}{}{}{}
+{63}{Entiendo.  Â¿PodrÃ­a haceros unas preguntas mÃ¡s?}{}{5}{}{41}{}
 {64}{E:}{}{1}{}{0}{}
-{66}{[Se ríe.]  No eres demasiado listo, ¿verdad amigo mío?  Está bien... El libro probablemente sea un poco demasiado excitante para ti, de todas maneras.  Quizás deberías preocuparte de cosas más simples.}{[Se ríe.]  No eres demasiado lista, ¿verdad amiga mía?  Está bien... El libro probablemente sea un poco demasiado excitante para ti, de todas maneras.  Quizás deberías preocuparte de cosas más simples.}{}{}{}{}
-{67}{Uh... ¿Más preguntas?}{}{-4}{}{41}{}
+{66}{[Se rÃ­e.]  No eres demasiado listo, Â¿verdad amigo mÃ­o?  EstÃ¡ bien... El libro probablemente sea un poco demasiado excitante para ti, de todas maneras.  QuizÃ¡s deberÃ­as preocuparte de cosas mÃ¡s simples.}{[Se rÃ­e.]  No eres demasiado lista, Â¿verdad amiga mÃ­a?  EstÃ¡ bien... El libro probablemente sea un poco demasiado excitante para ti, de todas maneras.  QuizÃ¡s deberÃ­as preocuparte de cosas mÃ¡s simples.}{}{}{}{}
+{67}{Uh... Â¿MÃ¡s preguntas?}{}{-4}{}{41}{}
 {68}{E:}{}{1}{}{0}{}
-{70}{¿Qué podríais querer vos de ese espantoso lugar?  Os recomiendo que no hagáis demasiadas preguntas sobre eso... Parece que a la gente que las hace le ocurre algo malo.}{¿Qué podríais querer vos de ese espantoso lugar?  Os recomiendo que no hagáis demasiadas preguntas sobre eso... Parece que a la gente que las hace le ocurre algo malo.}{}{}{}{}
-{71}{Realmente necesito encontrarlo.  ¿Sabéis dónde está?}{}{5}{}{74}{}
-{72}{¡Yo todavía necesitar ir allí!  ¿Tú ayudar yo?}{}{-4}{}{74}{}
-{74}{¿No habéis leído mi libro?  ¡El hecho es que NADIE sabe dónde está!  Se supone que hay un mapa del lugar en "Horror Entre los Elfos Oscuros", pero la única copia que queda está en posesión de Victor Misk, ¡el coleccionista de libros de Caladon!  Si queréis encontrar T'sen-Ang, entonces mejor id a hablar con él...}{¿No habéis leído mi libro?  ¡El hecho es que NADIE sabe dónde está!  Se supone que hay un mapa del lugar en "Horror Entre los Elfos Oscuros", pero la única copia que queda está en posesión de Victor Misk, ¡el coleccionista de libros de Caladon!  Si queréis encontrar T'sen-Ang, entonces mejor id a hablar con él...}{}{}{}{}
-{75}{Entiendo.  ¿Podría haceros unas preguntas más?}{}{5}{}{41}{}
-{76}{Uh... ¡Vale!  ¿Más preguntas?}{}{-4}{}{41}{}
+{70}{Â¿QuÃ© podrÃ­ais querer vos de ese espantoso lugar?  Os recomiendo que no hagÃ¡is demasiadas preguntas sobre eso... Parece que a la gente que las hace le ocurre algo malo.}{Â¿QuÃ© podrÃ­ais querer vos de ese espantoso lugar?  Os recomiendo que no hagÃ¡is demasiadas preguntas sobre eso... Parece que a la gente que las hace le ocurre algo malo.}{}{}{}{}
+{71}{Realmente necesito encontrarlo.  Â¿SabÃ©is dÃ³nde estÃ¡?}{}{5}{}{74}{}
+{72}{Â¡Yo todavÃ­a necesitar ir allÃ­!  Â¿TÃº ayudar yo?}{}{-4}{}{74}{}
+{74}{Â¿No habÃ©is leÃ­do mi libro?  Â¡El hecho es que NADIE sabe dÃ³nde estÃ¡!  Se supone que hay un mapa del lugar en "Horror Entre los Elfos Oscuros", pero la Ãºnica copia que queda estÃ¡ en posesiÃ³n de Victor Misk, Â¡el coleccionista de libros de Caladon!  Si querÃ©is encontrar T'sen-Ang, entonces mejor id a hablar con Ã©l...}{Â¿No habÃ©is leÃ­do mi libro?  Â¡El hecho es que NADIE sabe dÃ³nde estÃ¡!  Se supone que hay un mapa del lugar en "Horror Entre los Elfos Oscuros", pero la Ãºnica copia que queda estÃ¡ en posesiÃ³n de Victor Misk, Â¡el coleccionista de libros de Caladon!  Si querÃ©is encontrar T'sen-Ang, entonces mejor id a hablar con Ã©l...}{}{}{}{}
+{75}{Entiendo.  Â¿PodrÃ­a haceros unas preguntas mÃ¡s?}{}{5}{}{41}{}
+{76}{Uh... Â¡Vale!  Â¿MÃ¡s preguntas?}{}{-4}{}{41}{}
 {77}{E:}{}{1}{}{0}{}
-{79}{[Te mira, con recelo.]  ¿Qué queréis saber?}{[Te mira, con recelo.]  ¿Qué queréis saber?}{}{}{}{}
-{80}{Tengo mis razones.  Ahora, ¿quién fue?}{}{5}{}{82}{}
-{82}{[Su expresión se endurece.]  ¿No esperaréis que revele mis fuentes, ¿no?  ¿Creéis que violaría mi propia integridad periodística?  Eso es cosa mía, y no hablaré más de ello...}{[Su expresión se endurece.]  ¿No esperaréis que revele mis fuentes, ¿no?  ¿Creéis que violaría mi propia integridad periodística?  Eso es cosa mía, y no hablaré más de ello...}{}{}{}{}
-{83}{Entiendo.  Unas preguntas más...}{}{5}{}{41}{}
-{84}{Quizás no lo entendáis.  No os lo estoy pidiendo, Kendrick...}{}{5}{}{87}{re -5}
+{79}{[Te mira, con recelo.]  Â¿QuÃ© querÃ©is saber?}{[Te mira, con recelo.]  Â¿QuÃ© querÃ©is saber?}{}{}{}{}
+{80}{Tengo mis razones.  Ahora, Â¿quiÃ©n fue?}{}{5}{}{82}{}
+{82}{[Su expresiÃ³n se endurece.]  Â¿No esperarÃ©is que revele mis fuentes, Â¿no?  Â¿CreÃ©is que violarÃ­a mi propia integridad periodÃ­stica?  Eso es cosa mÃ­a, y no hablarÃ© mÃ¡s de ello...}{[Su expresiÃ³n se endurece.]  Â¿No esperarÃ©is que revele mis fuentes, Â¿no?  Â¿CreÃ©is que violarÃ­a mi propia integridad periodÃ­stica?  Eso es cosa mÃ­a, y no hablarÃ© mÃ¡s de ello...}{}{}{}{}
+{83}{Entiendo.  Unas preguntas mÃ¡s...}{}{5}{}{41}{}
+{84}{QuizÃ¡s no lo entendÃ¡is.  No os lo estoy pidiendo, Kendrick...}{}{5}{}{87}{re -5}
 {85}{E:}{}{1}{}{0}{}
-{87}{¡No me amenacéis, señor!  ¡Llamaré a las autoridades en un santiamén!  No lo repetiré... nada en este mundo podría hacer que traicionase esa confianza.  ¿Lo he dicho con bastante claridad, señor?}{¡No me amenacéis, señora!  ¡Llamaré a las autoridades en un santiamén!  No lo repetiré... nada en este mundo podría hacer que traicionase esa confianza.  ¿Lo he dicho con bastante claridad, señora?}{}{}{}{}
-{88}{Entiendo.  Entonces tengo unas preguntas más...}{}{5}{}{41}{}
-{89}{Yo diré con mucha claridad lo siguiente... o me lo decís, o moriréis deseando haberlo hecho.}{}{5}{}{92}{re -10}
+{87}{Â¡No me amenacÃ©is, seÃ±or!  Â¡LlamarÃ© a las autoridades en un santiamÃ©n!  No lo repetirÃ©... nada en este mundo podrÃ­a hacer que traicionase esa confianza.  Â¿Lo he dicho con bastante claridad, seÃ±or?}{Â¡No me amenacÃ©is, seÃ±ora!  Â¡LlamarÃ© a las autoridades en un santiamÃ©n!  No lo repetirÃ©... nada en este mundo podrÃ­a hacer que traicionase esa confianza.  Â¿Lo he dicho con bastante claridad, seÃ±ora?}{}{}{}{}
+{88}{Entiendo.  Entonces tengo unas preguntas mÃ¡s...}{}{5}{}{41}{}
+{89}{Yo dirÃ© con mucha claridad lo siguiente... o me lo decÃ­s, o morirÃ©is deseando haberlo hecho.}{}{5}{}{92}{re -10}
 {90}{E:}{}{1}{}{0}{}
-{92}{[Aguanta, resolutivo.]  No lo haré, señor.  ¡Haced lo que queráis!}{[Aguanta, resolutivo.]  No lo haré, señora.  ¡Haced lo que queráis!}{}{}{}{}
-{93}{Bien.  Unas preguntas más...}{}{5}{}{41}{}
-{94}{Entonces será la muerte, viejo.}{}{5}{}{}{co, fl 24}
+{92}{[Aguanta, resolutivo.]  No lo harÃ©, seÃ±or.  Â¡Haced lo que querÃ¡is!}{[Aguanta, resolutivo.]  No lo harÃ©, seÃ±ora.  Â¡Haced lo que querÃ¡is!}{}{}{}{}
+{93}{Bien.  Unas preguntas mÃ¡s...}{}{5}{}{41}{}
+{94}{Entonces serÃ¡ la muerte, viejo.}{}{5}{}{}{co, fl 24}
 {95}{E:}{}{5}{}{0}{}
 

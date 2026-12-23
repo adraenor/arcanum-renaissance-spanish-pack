@@ -1,172 +1,172 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{Saludos.  ¿Quién eres?}{}{5}{re 41, lf11 0}{23}{}
-{3}{Saludos, Laura.  ¿Puedes ayudarme?}{}{5}{re 41, lf11 1, qb1125 2}{33}{}
-{4}{No es posible que tú vivas aquí, sirvienta.  ¿Quién eres?}{}{5}{re -40, lf11 0}{23}{}
-{5}{¿Sigues con malos modos? ...no importa.  Necesito tu ayuda.}{}{5}{re -40, lf11 1, qb1125 2}{33}{}
-{6}{¿Tú nombre cuálo?}{}{-4}{re 41, lf11 0}{23}{}
-{7}{Hey Laura...  ¿Yo preguntar cosa?}{}{-4}{re 41, lf11 1, qb1125 2}{33}{}
-{8}{¿Cuálo tu nombre, antipática?}{}{-4}{re -40, lf11 0}{23}{}
-{9}{Tú ser maladucada, Lara...  ¿Yo preguntar cosa?}{}{-4}{re -40, lf11 1, qb1125 2}{33}{}
+{2}{Saludos.  Â¿QuiÃ©n eres?}{}{5}{re 41, lf11 0}{23}{}
+{3}{Saludos, Laura.  Â¿Puedes ayudarme?}{}{5}{re 41, lf11 1, qb1125 2}{33}{}
+{4}{No es posible que tÃº vivas aquÃ­, sirvienta.  Â¿QuiÃ©n eres?}{}{5}{re -40, lf11 0}{23}{}
+{5}{Â¿Sigues con malos modos? ...no importa.  Necesito tu ayuda.}{}{5}{re -40, lf11 1, qb1125 2}{33}{}
+{6}{Â¿TÃº nombre cuÃ¡lo?}{}{-4}{re 41, lf11 0}{23}{}
+{7}{Hey Laura...  Â¿Yo preguntar cosa?}{}{-4}{re 41, lf11 1, qb1125 2}{33}{}
+{8}{Â¿CuÃ¡lo tu nombre, antipÃ¡tica?}{}{-4}{re -40, lf11 0}{23}{}
+{9}{TÃº ser maladucada, Lara...  Â¿Yo preguntar cosa?}{}{-4}{re -40, lf11 1, qb1125 2}{33}{}
 {10}{I:}{}{1}{re -40}{0}{re -2}
-{11}{¡Necesito ese collar, Laura!}{}{5}{lf12 1, lf13 0, lf 15 0, qb1125 2}{69}{}
-{12}{¡Darme coyar, Lara!}{}{-4}{lf12 1, lf13 0, lf 15 0, qb1125 2}{69}{}
+{11}{Â¡Necesito ese collar, Laura!}{}{5}{lf12 1, lf13 0, lf 15 0, qb1125 2}{69}{}
+{12}{Â¡Darme coyar, Lara!}{}{-4}{lf12 1, lf13 0, lf 15 0, qb1125 2}{69}{}
 {13}{Tengo las 50 monedas...}{}{5}{lf13 1, $$50, lf 15 0, qb1125 2}{109}{}
 {14}{Yo tener 50 monedas...}{}{-4}{lf13 1, $$50, lf 15 0, qb1125 2}{109}{}
-{15}{¿Eh, Laura?  ... ¿Puedo preguntarte algo más?}{}{5}{QU1125 3}{33}{}
-{16}{¿Uh...  Lara?  ¿Yo preguntar más?}{}{-4}{QU1125 3}{33}{}
+{15}{Â¿Eh, Laura?  ... Â¿Puedo preguntarte algo mÃ¡s?}{}{5}{QU1125 3}{33}{}
+{16}{Â¿Uh...  Lara?  Â¿Yo preguntar mÃ¡s?}{}{-4}{QU1125 3}{33}{}
 {17}{E:}{}{1}{}{}{}
-{22}{¡Nooo!  ¡Socorro!  ¡Ayuda!}{¡Nooo!  ¡Socorro!  ¡Ayuda!}{}{}{}{}
+{22}{Â¡Nooo!  Â¡Socorro!  Â¡Ayuda!}{Â¡Nooo!  Â¡Socorro!  Â¡Ayuda!}{}{}{}{}
 {23}{Soy Laura, el ama de llaves.}{Soy Laura, el ama de llaves.}{}{}{}{lf11 1}
-{24}{¿No es ésta la residencia de los Mooreland?}{}{5}{QU1125 2, lf 16 0}{29}{lf 16 1}
-{25}{¿Esto ser casa Señor Moro Land?}{}{-4}{QU1125 2, lf 16 0}{29}{lf 16 1}
-{26}{¿Podrías ayudarme?}{}{5}{}{33}{}
-{27}{¿Yo preguntar cosa?}{}{-4}{}{33}{}
+{24}{Â¿No es Ã©sta la residencia de los Mooreland?}{}{5}{QU1125 2, lf 16 0}{29}{lf 16 1}
+{25}{Â¿Esto ser casa SeÃ±or Moro Land?}{}{-4}{QU1125 2, lf 16 0}{29}{lf 16 1}
+{26}{Â¿PodrÃ­as ayudarme?}{}{5}{}{33}{}
+{27}{Â¿Yo preguntar cosa?}{}{-4}{}{33}{}
 {28}{E:}{}{1}{}{0}{}
 {29}{El Sr. y la Sra. Mooreland se han ido de vacaciones.}{El Sr. y la Sra. Mooreland se han ido de vacaciones.}{}{}{}{}
-{30}{Ah, excelente.  ¿Podrías ayudarme?}{}{5}{}{33}{}
-{31}{Oh bien.  ¿Tú traer cosa?}{}{-4}{}{33}{}
+{30}{Ah, excelente.  Â¿PodrÃ­as ayudarme?}{}{5}{}{33}{}
+{31}{Oh bien.  Â¿TÃº traer cosa?}{}{-4}{}{33}{}
 {32}{E:}{}{1}{}{0}{}
-{33}{Igual.  Depende de lo que pidáis.}{Igual.  Depende de lo que pidáis.}{}{}{}{}
+{33}{Igual.  Depende de lo que pidÃ¡is.}{Igual.  Depende de lo que pidÃ¡is.}{}{}{}{}
 {34}{T:9}{}{1}{}{45}{}
 {35}{R:$0,1040-1049}{}{1}{}{45}{}
 {36}{Vengo de donde Madam Lil...}{}{5}{QU1125 2}{59}{}
 {37}{Madume Lil enviar yo...}{}{-4}{QU1125 2}{59}{}
-{38}{Oh, sólo quería agradecerte otra vez lo del collar. Adiós.}{}{5}{QU1125 3}{0}{}
-{39}{Graszcias utra vez por coyar.  A-diós.}{}{-4}{QU1125 3}{0}{}
+{38}{Oh, sÃ³lo querÃ­a agradecerte otra vez lo del collar. AdiÃ³s.}{}{5}{QU1125 3}{0}{}
+{39}{Graszcias utra vez por coyar.  A-diÃ³s.}{}{-4}{QU1125 3}{0}{}
 {40}{E:}{}{1}{}{}{}
 {41}{}{}{}{}{}{}
 {42}{}{}{}{}{}{}
 {43}{}{}{}{}{}{}
 {44}{}{}{}{}{}{}
-{45}{¿Queréis algo más?}{Queréis algo más?}{}{}{}{}
+{45}{Â¿QuerÃ©is algo mÃ¡s?}{QuerÃ©is algo mÃ¡s?}{}{}{}{}
 {46}{T:9}{}{1}{}{45}{}
 {47}{R:$0,1040-1049}{}{1}{}{45}{}
 {48}{Vengo de donde Madam Lil...}{}{5}{QU1125 2}{59}{}
 {49}{Madume Lil enviar yo...}{}{-4}{QU1125 2}{59}{}
 {50}{E:}{}{1}{}{0}{}
-{59}{Ah, o sea que de ahí venían las baratijas finas...}{Ah, o sea que de ahí venían las baratijas finas...}{}{}{}{}
+{59}{Ah, o sea que de ahÃ­ venÃ­an las baratijas finas...}{Ah, o sea que de ahÃ­ venÃ­an las baratijas finas...}{}{}{}{}
 {60}{Ah, bien.  Encontraste el collar.}{}{5}{}{63}{}
-{61}{¿Tú tener coyar?}{}{-4}{}{63}{}
+{61}{Â¿TÃº tener coyar?}{}{-4}{}{63}{}
 {62}{E:}{}{1}{}{0}{}
-{63}{Oh sí.  Lo encontré justo después de que se fuera esa puta de Cassie...  Y menos mal...  La Sra. Mooreland llegó a casa y le dio por "inspeccionar la limpieza" ni una hora después de que se fuera.  ¡Ella lo hubiera encontrado seguro!}{Oh sí.  Lo encontré justo después de que se fuera esa puta de Cassie...  Y menos mal...  La Sra. Mooreland llegó a casa y le dio por "inspeccionar la limpieza" ni una hora después de que se fuera.  ¡Ella lo hubiera encontrado seguro!}{}{}{}{}
-{64}{No hay duda de que Madam Lil se alegrará de que tú lo encontraras primero.  ¿Dónde está?}{}{5}{}{69}{}
-{65}{Eso está bien.  Déjamelo.}{}{5}{}{69}{}
-{66}{¡Oh!  Madume Lil estar contenta que tú tener.  A ber.  Dar...  Yo devolver.}{}{-4}{}{69}{}
-{67}{Uh...  Sí.  Dámelo.}{}{-4}{}{69}{}
+{63}{Oh sÃ­.  Lo encontrÃ© justo despuÃ©s de que se fuera esa puta de Cassie...  Y menos mal...  La Sra. Mooreland llegÃ³ a casa y le dio por "inspeccionar la limpieza" ni una hora despuÃ©s de que se fuera.  Â¡Ella lo hubiera encontrado seguro!}{Oh sÃ­.  Lo encontrÃ© justo despuÃ©s de que se fuera esa puta de Cassie...  Y menos mal...  La Sra. Mooreland llegÃ³ a casa y le dio por "inspeccionar la limpieza" ni una hora despuÃ©s de que se fuera.  Â¡Ella lo hubiera encontrado seguro!}{}{}{}{}
+{64}{No hay duda de que Madam Lil se alegrarÃ¡ de que tÃº lo encontraras primero.  Â¿DÃ³nde estÃ¡?}{}{5}{}{69}{}
+{65}{Eso estÃ¡ bien.  DÃ©jamelo.}{}{5}{}{69}{}
+{66}{Â¡Oh!  Madume Lil estar contenta que tÃº tener.  A ber.  Dar...  Yo devolver.}{}{-4}{}{69}{}
+{67}{Uh...  SÃ­.  DÃ¡melo.}{}{-4}{}{69}{}
 {68}{E:}{}{1}{}{0}{}
-{69}{Un momento, señor...  yo lo escondí de la Sra. Mooreland.  No dije nada a nadie...  lo tuve a buen recaudo todo este tiempo...  ¿Qué me vais a dar de recompensa?}{Un momento, señorita...  yo lo escondí de la Sra. Mooreland.  No dije nada a nadie...  lo tuve a buen recaudo todo este tiempo...  ¿Qué me vais a dar de recompensa?}{}{}{}{lf12 1}
-{70}{¡Recompensa!  ¿No te paga para eso el Sr. Moorland, muchacha?}{}{5}{}{77}{}
-{71}{Err...  Sí...  Me parece que quizás te merezcas algo por la molestia.}{}{5}{}{123}{}
-{72}{Bueno, Madam Lil no mencionó nada sobre recompensas...}{}{5}{ps 6}{161}{}
-{73}{¡Qué!  ¡Señor Moro Land pagar tú por eso!  ¡Yo no dar recompensa!}{}{-4}{}{77}{}
-{74}{Uh...  Sí...  Yo entender que tú decir.  Tú trabajar duro...}{}{-4}{}{123}{}
+{69}{Un momento, seÃ±or...  yo lo escondÃ­ de la Sra. Mooreland.  No dije nada a nadie...  lo tuve a buen recaudo todo este tiempo...  Â¿QuÃ© me vais a dar de recompensa?}{Un momento, seÃ±orita...  yo lo escondÃ­ de la Sra. Mooreland.  No dije nada a nadie...  lo tuve a buen recaudo todo este tiempo...  Â¿QuÃ© me vais a dar de recompensa?}{}{}{}{lf12 1}
+{70}{Â¡Recompensa!  Â¿No te paga para eso el Sr. Moorland, muchacha?}{}{5}{}{77}{}
+{71}{Err...  SÃ­...  Me parece que quizÃ¡s te merezcas algo por la molestia.}{}{5}{}{123}{}
+{72}{Bueno, Madam Lil no mencionÃ³ nada sobre recompensas...}{}{5}{ps 6}{161}{}
+{73}{Â¡QuÃ©!  Â¡SeÃ±or Moro Land pagar tÃº por eso!  Â¡Yo no dar recompensa!}{}{-4}{}{77}{}
+{74}{Uh...  SÃ­...  Yo entender que tÃº decir.  TÃº trabajar duro...}{}{-4}{}{123}{}
 {75}{Uh...  Madume Lil no decir nada de red con pensas...}{}{-4}{ps 6}{161}{}
 {76}{E:}{}{1}{}{0}{}
-{77}{¡Me pagan una miseria!  Me despellejo las manos por esos dos, y lo normal sería que se lo agradecieran a una, ¿no?  ¡Pues no!  Siempre llamándome vaga y inútil.  ¡Gente rica de pacotilla!  Si no estuviera tan necesitada de dinero...  ¡Me iría ahora mismo!}{¡Me pagan una miseria!  Me despellejo las manos por esos dos, y lo normal sería que se lo agradecieran a una, ¿no?  ¡Pues no!  Siempre llamándome vaga y inútil.  ¡Gente rica de pacotilla!  Si no estuviera tan necesitada de dinero...  ¡Me iría ahora mismo!}{}{}{}{}
-{78}{Las relaciones con tus patrones no son asunto mío.  Dame el collar.}{}{5}{}{83}{}
-{79}{Lamento que no estés contenta, pero tengo que llevarme ese collar.}{}{5}{}{83}{}
-{80}{Yo sentir tú triste...  Pero yo tener que llevar.}{}{-4}{}{83}{}
-{81}{¡Yo no importar tu trabajo!  ¡Tú dar el coyar!}{}{-4}{}{83}{}
+{77}{Â¡Me pagan una miseria!  Me despellejo las manos por esos dos, y lo normal serÃ­a que se lo agradecieran a una, Â¿no?  Â¡Pues no!  Siempre llamÃ¡ndome vaga y inÃºtil.  Â¡Gente rica de pacotilla!  Si no estuviera tan necesitada de dinero...  Â¡Me irÃ­a ahora mismo!}{Â¡Me pagan una miseria!  Me despellejo las manos por esos dos, y lo normal serÃ­a que se lo agradecieran a una, Â¿no?  Â¡Pues no!  Siempre llamÃ¡ndome vaga y inÃºtil.  Â¡Gente rica de pacotilla!  Si no estuviera tan necesitada de dinero...  Â¡Me irÃ­a ahora mismo!}{}{}{}{}
+{78}{Las relaciones con tus patrones no son asunto mÃ­o.  Dame el collar.}{}{5}{}{83}{}
+{79}{Lamento que no estÃ©s contenta, pero tengo que llevarme ese collar.}{}{5}{}{83}{}
+{80}{Yo sentir tÃº triste...  Pero yo tener que llevar.}{}{-4}{}{83}{}
+{81}{Â¡Yo no importar tu trabajo!  Â¡TÃº dar el coyar!}{}{-4}{}{83}{}
 {82}{E:}{}{1}{}{0}{}
-{83}{[Haciendo pucheros]  ¡Creo que me merezco alguna cosita por mis esfuerzos!}{[Haciendo pucheros]  ¡Creo que me merezco alguna cosita por mis esfuerzos!}{}{}{}{}
-{84}{No es mucho, pero, ¿te conformarías con 25 monedas?}{}{5}{$$25}{98}{}
+{83}{[Haciendo pucheros]  Â¡Creo que me merezco alguna cosita por mis esfuerzos!}{[Haciendo pucheros]  Â¡Creo que me merezco alguna cosita por mis esfuerzos!}{}{}{}{}
+{84}{No es mucho, pero, Â¿te conformarÃ­as con 25 monedas?}{}{5}{$$25}{98}{}
 {85}{Lo que vas a merecer es una paliza si no me lo das...}{}{5}{}{91}{}
-{86}{[Amenazante] ¡Dámelo...  ahora!}{}{5}{}{91}{}
-{87}{¿Tú contenta yo dar 25 monedas por coyar?}{}{-4}{$$25}{98}{}
-{88}{Tú doler mucho si tú no dar a yo...}{}{-4}{}{91}{}
-{89}{[Amenazante] ¡Dámelo...  ahora!}{}{-4}{}{91}{}
+{86}{[Amenazante] Â¡DÃ¡melo...  ahora!}{}{5}{}{91}{}
+{87}{Â¿TÃº contenta yo dar 25 monedas por coyar?}{}{-4}{$$25}{98}{}
+{88}{TÃº doler mucho si tÃº no dar a yo...}{}{-4}{}{91}{}
+{89}{[Amenazante] Â¡DÃ¡melo...  ahora!}{}{-4}{}{91}{}
 {90}{E:}{}{1}{}{0}{}
-{91}{[Poniéndose pálida de miedo]  ¡Tomad!  ¡Cogedlo!  ¡Ahora iros de aquí, antes de que llame a los guardias!}{[Poniéndose pálida de miedo]  ¡Tomad!  ¡Cogedlo!  ¡Ahora iros de aquí, antes de que llame a los guardias!}{}{}{}{re -10, in -2826, QU1125 3, lf 15 1}
+{91}{[PoniÃ©ndose pÃ¡lida de miedo]  Â¡Tomad!  Â¡Cogedlo!  Â¡Ahora iros de aquÃ­, antes de que llame a los guardias!}{[PoniÃ©ndose pÃ¡lida de miedo]  Â¡Tomad!  Â¡Cogedlo!  Â¡Ahora iros de aquÃ­, antes de que llame a los guardias!}{}{}{}{re -10, in -2826, QU1125 3, lf 15 1}
 {92}{Chica lista...  No ha sido un placer precisamente...}{}{5}{}{0}{}
-{93}{Huh... Ser más lista que parecer.  Adiós.}{}{5}{}{0}{}
+{93}{Huh... Ser mÃ¡s lista que parecer.  AdiÃ³s.}{}{5}{}{0}{}
 {94}{Ya es tarde para eso...  me has hecho enfadar.  [Se le ponen los ojos como platos]}{}{5}{}{}{co, fl 22}
-{95}{Ser mejor.  A-diós, antipática.}{}{-4}{}{0}{}
-{96}{Hmm...  No tan boba como parecer. A-diós...}{}{-4}{}{0}{}
-{97}{No bastar...  ¡Tú hacer yo enfadar!  [Ella empieza a chillar]}{}{-4}{}{}{co, fl 22}
-{98}{¡25 monedas!  ¡Pero bueno, eso es un insulto!  ¡Con todo lo que he hecho!}{¡25 monedas!  ¡Pero bueno, eso es un insulto!  ¡Con todo lo que he hecho!}{}{}{}{}
+{95}{Ser mejor.  A-diÃ³s, antipÃ¡tica.}{}{-4}{}{0}{}
+{96}{Hmm...  No tan boba como parecer. A-diÃ³s...}{}{-4}{}{0}{}
+{97}{No bastar...  Â¡TÃº hacer yo enfadar!  [Ella empieza a chillar]}{}{-4}{}{}{co, fl 22}
+{98}{Â¡25 monedas!  Â¡Pero bueno, eso es un insulto!  Â¡Con todo lo que he hecho!}{Â¡25 monedas!  Â¡Pero bueno, eso es un insulto!  Â¡Con todo lo que he hecho!}{}{}{}{}
 {99}{Lo siento, Laura, pero es todo lo que puedo ofrecer...}{}{5}{sk9 6}{106}{}
 {100}{Lo siento, Laura, pero es todo lo que puedo ofrecer...}{}{5}{sk9 -5}{115}{}
-{101}{Creo que es una oferta generosa, acéptala... [amenazante] o si no...}{}{5}{}{91}{}
-{102}{Yo sentir Lara...  yo no tener más...}{}{-4}{sk9 6}{106}{}
-{103}{Yo sentir Lara...  yo no tener más...}{}{-4}{sk9 -5}{115}{}
-{104}{¡Yo dar bien!  Tú coger monedas...  [amenazante] o yo dar otra cosa...}{}{-4}{}{91}{}
+{101}{Creo que es una oferta generosa, acÃ©ptala... [amenazante] o si no...}{}{5}{}{91}{}
+{102}{Yo sentir Lara...  yo no tener mÃ¡s...}{}{-4}{sk9 6}{106}{}
+{103}{Yo sentir Lara...  yo no tener mÃ¡s...}{}{-4}{sk9 -5}{115}{}
+{104}{Â¡Yo dar bien!  TÃº coger monedas...  [amenazante] o yo dar otra cosa...}{}{-4}{}{91}{}
 {105}{E:}{}{1}{}{0}{}
-{106}{Oh...  Bueno...  Supongo que tendrá que valer, entonces, verdad.  Aquí está el collar. [alarga el brazo para dártelo] Dadme las monedas.}{Oh...  Bueno...  Supongo que tendrá que valer, entonces, verdad.  Aquí está el collar. [alarga el brazo para dártelo] Dadme las monedas.}{}{}{}{$$-25, in -2826, QU1125 3, lf 15 1}
-{107}{Aquí tienes.  Gracias, Laura.  Adiós.}{}{5}{}{0}{}
-{108}{Tomar.  Gacias Lara.  A-diós.}{}{-4}{}{0}{}
-{109}{Eso me gusta más.  Aquí tenéis.  Un placer hacer tratos con vos.}{Eso me gusta más.  Aquí tenéis.  Un placer hacer tratos con vos.}{}{}{}{$$-50, in -2826, QU1125 3, lf 15 1}
-{110}{¡Adiós!}{}{5}{}{0}{}
-{111}{¡A-diós!}{}{-4}{}{0}{}
-{112}{¡Gracias...! [Amenazante] Y ahora, esas monedas...}{}{5}{}{}{co, fl 22}
-{113}{¡Bien!   [Amenazante] Hora de devolver monedas...}{}{-4}{}{}{co, fl 22}
+{106}{Oh...  Bueno...  Supongo que tendrÃ¡ que valer, entonces, verdad.  AquÃ­ estÃ¡ el collar. [alarga el brazo para dÃ¡rtelo] Dadme las monedas.}{Oh...  Bueno...  Supongo que tendrÃ¡ que valer, entonces, verdad.  AquÃ­ estÃ¡ el collar. [alarga el brazo para dÃ¡rtelo] Dadme las monedas.}{}{}{}{$$-25, in -2826, QU1125 3, lf 15 1}
+{107}{AquÃ­ tienes.  Gracias, Laura.  AdiÃ³s.}{}{5}{}{0}{}
+{108}{Tomar.  Gacias Lara.  A-diÃ³s.}{}{-4}{}{0}{}
+{109}{Eso me gusta mÃ¡s.  AquÃ­ tenÃ©is.  Un placer hacer tratos con vos.}{Eso me gusta mÃ¡s.  AquÃ­ tenÃ©is.  Un placer hacer tratos con vos.}{}{}{}{$$-50, in -2826, QU1125 3, lf 15 1}
+{110}{Â¡AdiÃ³s!}{}{5}{}{0}{}
+{111}{Â¡A-diÃ³s!}{}{-4}{}{0}{}
+{112}{Â¡Gracias...! [Amenazante] Y ahora, esas monedas...}{}{5}{}{}{co, fl 22}
+{113}{Â¡Bien!   [Amenazante] Hora de devolver monedas...}{}{-4}{}{}{co, fl 22}
 {114}{E:}{}{1}{}{0}{}
-{115}{¡Ja!  ¡No intentéis mentirme!  Sé que os envía Madam Lil...  y esa "señora" está forrada!  ¡Quiero 50, y ni un céntimo de menos!}{¡Ja!  ¡No intentéis mentirme!  Sé que os envía Madam Lil...  y esa "señora" está forrada!  ¡Quiero 50, y ni un céntimo de menos!}{}{}{}{lf13 1}
-{116}{[Gruñendo]  ¡Bueno!  Toma.  ¡Dame el collar!}{}{5}{$$50}{109}{}
-{117}{Creo que es una oferta generosa, acéptala... [amenazante] o si no...}{}{5}{}{91}{}
-{118}{[Gruñendo]  ¡Tomar!  ¡Coger monedas!  ¡Ahora dar coyar!}{}{-4}{$$50}{109}{}
-{119}{¡Yo dar bien!  Tú coger monedas...  [amenazante] o yo dar otra cosa...}{}{-4}{}{91}{}
-{120}{¡Volveré cuando las tenga!}{}{5}{$$-49}{0}{}
-{121}{¡Yo ir traer más monedas!}{}{-4}{$$-49}{0}{}
+{115}{Â¡Ja!  Â¡No intentÃ©is mentirme!  SÃ© que os envÃ­a Madam Lil...  y esa "seÃ±ora" estÃ¡ forrada!  Â¡Quiero 50, y ni un cÃ©ntimo de menos!}{Â¡Ja!  Â¡No intentÃ©is mentirme!  SÃ© que os envÃ­a Madam Lil...  y esa "seÃ±ora" estÃ¡ forrada!  Â¡Quiero 50, y ni un cÃ©ntimo de menos!}{}{}{}{lf13 1}
+{116}{[GruÃ±endo]  Â¡Bueno!  Toma.  Â¡Dame el collar!}{}{5}{$$50}{109}{}
+{117}{Creo que es una oferta generosa, acÃ©ptala... [amenazante] o si no...}{}{5}{}{91}{}
+{118}{[GruÃ±endo]  Â¡Tomar!  Â¡Coger monedas!  Â¡Ahora dar coyar!}{}{-4}{$$50}{109}{}
+{119}{Â¡Yo dar bien!  TÃº coger monedas...  [amenazante] o yo dar otra cosa...}{}{-4}{}{91}{}
+{120}{Â¡VolverÃ© cuando las tenga!}{}{5}{$$-49}{0}{}
+{121}{Â¡Yo ir traer mÃ¡s monedas!}{}{-4}{$$-49}{0}{}
 {122}{E:}{}{1}{}{0}{}
-{123}{¡Sí!  Me mato a trabajar.  Esclavizada todo el día.  Teniéndolo todo bien limpio y ordenado para los Moorelands... [Solloza]  ¿Creéis que ellos me aprecian?  ¡No!  ¡Ni una pizca!  Siempre llamándome vaga y inútil.  ¡Gente rica de pacotilla!  Si no estuviera tan necesitada de dinero...  ¡Me iría ahora mismo!}{¡Sí!  Me mato a trabajar.  Esclavizada todo el día.  Teniéndolo todo bien limpio y ordenado para los Moorelands... [Solloza]  ¿Creéis que ellos me aprecian?  ¡No!  ¡Ni una pizca!  Siempre llamándome vaga y inútil.  ¡Gente rica de pacotilla!  Si no estuviera tan necesitada de dinero...  ¡Me iría ahora mismo!}{}{}{}{}
-{124}{Las relaciones con tus patrones no son asunto mío.  Dame el collar.}{}{5}{}{83}{}
-{125}{Lamento que no estés contenta, pero tengo que llevarme ese collar.}{}{5}{}{83}{}
-{126}{Pobre chica.  Podrías buscarte algo mejor que esto.}{}{5}{}{131}{}
-{127}{Yo sentir tú triste...  Pero yo tener que llevar.}{}{-4}{}{83}{}
-{128}{¡Yo no importar tu trabajo!  ¡Tú dar el coyar!}{}{-4}{}{83}{}
-{129}{¿Por qué tú aquí?  Tú buscar mejor...}{}{-4}{}{131}{}
+{123}{Â¡SÃ­!  Me mato a trabajar.  Esclavizada todo el dÃ­a.  TeniÃ©ndolo todo bien limpio y ordenado para los Moorelands... [Solloza]  Â¿CreÃ©is que ellos me aprecian?  Â¡No!  Â¡Ni una pizca!  Siempre llamÃ¡ndome vaga y inÃºtil.  Â¡Gente rica de pacotilla!  Si no estuviera tan necesitada de dinero...  Â¡Me irÃ­a ahora mismo!}{Â¡SÃ­!  Me mato a trabajar.  Esclavizada todo el dÃ­a.  TeniÃ©ndolo todo bien limpio y ordenado para los Moorelands... [Solloza]  Â¿CreÃ©is que ellos me aprecian?  Â¡No!  Â¡Ni una pizca!  Siempre llamÃ¡ndome vaga y inÃºtil.  Â¡Gente rica de pacotilla!  Si no estuviera tan necesitada de dinero...  Â¡Me irÃ­a ahora mismo!}{}{}{}{}
+{124}{Las relaciones con tus patrones no son asunto mÃ­o.  Dame el collar.}{}{5}{}{83}{}
+{125}{Lamento que no estÃ©s contenta, pero tengo que llevarme ese collar.}{}{5}{}{83}{}
+{126}{Pobre chica.  PodrÃ­as buscarte algo mejor que esto.}{}{5}{}{131}{}
+{127}{Yo sentir tÃº triste...  Pero yo tener que llevar.}{}{-4}{}{83}{}
+{128}{Â¡Yo no importar tu trabajo!  Â¡TÃº dar el coyar!}{}{-4}{}{83}{}
+{129}{Â¿Por quÃ© tÃº aquÃ­?  TÃº buscar mejor...}{}{-4}{}{131}{}
 {130}{E:}{}{1}{}{0}{}
-{131}{[Mirándote con ojos brillantes de lágrimas]  ¿Qué queréis decir?}{[mirándote con ojos brillantes de lágrimas]  ¿Qué queréis decir?}{}{}{}{}
-{132}{Eres muy mona...  Deberías sacar provecho de eso...}{}{5}{}{137}{}
-{133}{Por qué no sacar provecho de tu juventud y belleza...}{}{5}{}{137}{}
-{134}{Tú bonita.  Tú provechar eso...}{}{-4}{}{137}{}
-{135}{Por qué no provechar de ser joben y bonita...}{}{-4}{}{137}{}
+{131}{[MirÃ¡ndote con ojos brillantes de lÃ¡grimas]  Â¿QuÃ© querÃ©is decir?}{[mirÃ¡ndote con ojos brillantes de lÃ¡grimas]  Â¿QuÃ© querÃ©is decir?}{}{}{}{}
+{132}{Eres muy mona...  DeberÃ­as sacar provecho de eso...}{}{5}{}{137}{}
+{133}{Por quÃ© no sacar provecho de tu juventud y belleza...}{}{5}{}{137}{}
+{134}{TÃº bonita.  TÃº provechar eso...}{}{-4}{}{137}{}
+{135}{Por quÃ© no provechar de ser joben y bonita...}{}{-4}{}{137}{}
 {136}{E:}{}{1}{}{0}{}
-{137}{¿Provecho?  ¿De qué estáis hablando?}{¿Provecho?  ¿De qué estáis hablando?}{}{}{}{}
-{138}{Bueno...  ¿Has visto alguna vez a las chicas de Madam Lil?}{}{5}{}{140}{}
-{139}{Uh...  ¿Tú ver chicas Madume Lil?}{}{-4}{}{140}{}
-{140}{¡Las de Madam Lil!  Esas chicas deben ser las más ricas de todo el mundo... Siempre vestidas con las sedas más finas, los vestidos más bonitos...  Y no es que su trabajo sea "difícil".  [Suspira]  Deben llevar unas vidas maravillosas...}{¡Las de Madam Lil!  Esas chicas deben ser las más ricas de todo el mundo... Siempre vestidas con las sedas más finas, los vestidos más bonitos...  Y no es que su trabajo sea "difícil".  [Suspira]  Deben llevar unas vidas maravillosas...}{}{}{}{}
-{141}{Una damisela como tú podría trabajar allí fácilmente...}{}{5}{ch 9}{150}{}
-{142}{Una damisela como tú podría trabajar allí fácilmente...}{}{5}{ch -8}{173}{}
-{143}{Con lo guapa que eres, podrías ser una de ellas...}{}{5}{ps 4}{150}{}
-{144}{Con lo guapa que eres, podrías ser una de ellas...}{}{5}{ps -3}{173}{}
-{145}{Yo apostar tú poder ser chica Madum...}{}{-4}{ch 9}{150}{}
-{146}{Yo apostar tú poder ser chica Madum...}{}{-4}{ch -8}{173}{}
-{147}{Tú bonita...}{}{-4}{ps 4}{150}{}
-{148}{Tú bonita...}{}{-4}{ps -3}{173}{}
+{137}{Â¿Provecho?  Â¿De quÃ© estÃ¡is hablando?}{Â¿Provecho?  Â¿De quÃ© estÃ¡is hablando?}{}{}{}{}
+{138}{Bueno...  Â¿Has visto alguna vez a las chicas de Madam Lil?}{}{5}{}{140}{}
+{139}{Uh...  Â¿TÃº ver chicas Madume Lil?}{}{-4}{}{140}{}
+{140}{Â¡Las de Madam Lil!  Esas chicas deben ser las mÃ¡s ricas de todo el mundo... Siempre vestidas con las sedas mÃ¡s finas, los vestidos mÃ¡s bonitos...  Y no es que su trabajo sea "difÃ­cil".  [Suspira]  Deben llevar unas vidas maravillosas...}{Â¡Las de Madam Lil!  Esas chicas deben ser las mÃ¡s ricas de todo el mundo... Siempre vestidas con las sedas mÃ¡s finas, los vestidos mÃ¡s bonitos...  Y no es que su trabajo sea "difÃ­cil".  [Suspira]  Deben llevar unas vidas maravillosas...}{}{}{}{}
+{141}{Una damisela como tÃº podrÃ­a trabajar allÃ­ fÃ¡cilmente...}{}{5}{ch 9}{150}{}
+{142}{Una damisela como tÃº podrÃ­a trabajar allÃ­ fÃ¡cilmente...}{}{5}{ch -8}{173}{}
+{143}{Con lo guapa que eres, podrÃ­as ser una de ellas...}{}{5}{ps 4}{150}{}
+{144}{Con lo guapa que eres, podrÃ­as ser una de ellas...}{}{5}{ps -3}{173}{}
+{145}{Yo apostar tÃº poder ser chica Madum...}{}{-4}{ch 9}{150}{}
+{146}{Yo apostar tÃº poder ser chica Madum...}{}{-4}{ch -8}{173}{}
+{147}{TÃº bonita...}{}{-4}{ps 4}{150}{}
+{148}{TÃº bonita...}{}{-4}{ps -3}{173}{}
 {149}{E:}{}{1}{}{0}{}
-{150}{¿Vos... Lo creéis de veras?}{¿Vos... Lo creéis de veras?}{}{}{}{}
-{151}{Oh, sí.  A ver.  Dame el collar, y luego ve a hablar con ella.}{}{5}{}{154}{}
-{152}{Sí.  Dar coyar... Luego hablar con Madum.}{}{-4}{}{154}{}
+{150}{Â¿Vos... Lo creÃ©is de veras?}{Â¿Vos... Lo creÃ©is de veras?}{}{}{}{}
+{151}{Oh, sÃ­.  A ver.  Dame el collar, y luego ve a hablar con ella.}{}{5}{}{154}{}
+{152}{SÃ­.  Dar coyar... Luego hablar con Madum.}{}{-4}{}{154}{}
 {153}{E:}{}{1}{}{0}{}
-{154}{¿Estáis seguro?... Esas chicas... ¡Son preciosas!  ¡Y refinadas!  ¿Cómo voy yo a ser refinada?}{¿Estáis segura?... Esas chicas... ¡Son preciosas!  ¡Y refinadas!  ¿Cómo voy yo a ser refinada?}{}{}{}{}
-{155}{Un poquito de práctica, y serás una debutante espectacular. Ahora, ve a verla.}{}{5}{}{158}{}
-{156}{Tú sólo necesitar alguna prázstica. Tú ver.  Tú la mejor.  Ahora ir hablar.}{}{-4}{}{158}{}
+{154}{Â¿EstÃ¡is seguro?... Esas chicas... Â¡Son preciosas!  Â¡Y refinadas!  Â¿CÃ³mo voy yo a ser refinada?}{Â¿EstÃ¡is segura?... Esas chicas... Â¡Son preciosas!  Â¡Y refinadas!  Â¿CÃ³mo voy yo a ser refinada?}{}{}{}{}
+{155}{Un poquito de prÃ¡ctica, y serÃ¡s una debutante espectacular. Ahora, ve a verla.}{}{5}{}{158}{}
+{156}{TÃº sÃ³lo necesitar alguna prÃ¡zstica. TÃº ver.  TÃº la mejor.  Ahora ir hablar.}{}{-4}{}{158}{}
 {157}{E:}{}{1}{}{0}{}
-{158}{Eh...  Vale.  Me arreglaré un poquito...  Y luego iré a verla.  [De repente, te sonríe y te da un beso]... Pues mira.  Puede que seáis lo mejor que me ha pasado nunca. Tomad. Coged el collar [Te lo da]  ¡Muchísimas gracias!}{Eh...  Vale.  Me arreglaré un poquito...  y luego iré a verla.  [De repente, te sonríe y te da un beso]... Pues mira.  Puede que seáis lo mejor que me ha pasado nunca. Tomad. Coged el collar [Te lo da]  ¡Muchísimas gracias!}{}{}{}{in -2826, QU1125 3, GF2337 1 , lf 15 1}
-{159}{De nada.  A lo mejor te veo por allí.  Adiós.}{}{5}{}{0}{}
-{160}{Graszcias.  ¡Tú ser mejor chica de allí!  ¡A-diós!}{}{-4}{}{0}{}
-{161}{¡Madam Lil!  ¡Claro que no se le ocurriría ofrecer una recompensa!  ¡El dinero no significa nada para ella!  Ella y sus chicas, tienen tanto, que ya ni piensan en ello...}{¡Madam Lil!  ¡Claro que no se le ocurriría ofrecer una recompensa!  ¡El dinero no significa nada para ella!  Ella y sus chicas, tienen tanto, que ya ni piensan en ello...}{}{}{}{}
-{162}{Vamos, Laura, seguro que eso no es así...}{}{5}{}{165}{}
+{158}{Eh...  Vale.  Me arreglarÃ© un poquito...  Y luego irÃ© a verla.  [De repente, te sonrÃ­e y te da un beso]... Pues mira.  Puede que seÃ¡is lo mejor que me ha pasado nunca. Tomad. Coged el collar [Te lo da]  Â¡MuchÃ­simas gracias!}{Eh...  Vale.  Me arreglarÃ© un poquito...  y luego irÃ© a verla.  [De repente, te sonrÃ­e y te da un beso]... Pues mira.  Puede que seÃ¡is lo mejor que me ha pasado nunca. Tomad. Coged el collar [Te lo da]  Â¡MuchÃ­simas gracias!}{}{}{}{in -2826, QU1125 3, GF2337 1 , lf 15 1}
+{159}{De nada.  A lo mejor te veo por allÃ­.  AdiÃ³s.}{}{5}{}{0}{}
+{160}{Graszcias.  Â¡TÃº ser mejor chica de allÃ­!  Â¡A-diÃ³s!}{}{-4}{}{0}{}
+{161}{Â¡Madam Lil!  Â¡Claro que no se le ocurrirÃ­a ofrecer una recompensa!  Â¡El dinero no significa nada para ella!  Ella y sus chicas, tienen tanto, que ya ni piensan en ello...}{Â¡Madam Lil!  Â¡Claro que no se le ocurrirÃ­a ofrecer una recompensa!  Â¡El dinero no significa nada para ella!  Ella y sus chicas, tienen tanto, que ya ni piensan en ello...}{}{}{}{}
+{162}{Vamos, Laura, seguro que eso no es asÃ­...}{}{5}{}{165}{}
 {163}{Eso no verdad...}{}{-4}{}{165}{}
 {164}{E:}{}{1}{}{0}{}
-{165}{¡Vos no lo sabéis! ¡No estáis aquí cuando vienen las chicas!... Siempre vestidas con las sedas más finas, los vestidos más bonitos... [Suspira]}{¡Vos no lo sabéis! ¡No estáis aquí cuando vienen las chicas...! Siempre vestidas con las sedas más finas, los vestidos más bonitos... [Suspira]}{}{}{}{}
+{165}{Â¡Vos no lo sabÃ©is! Â¡No estÃ¡is aquÃ­ cuando vienen las chicas!... Siempre vestidas con las sedas mÃ¡s finas, los vestidos mÃ¡s bonitos... [Suspira]}{Â¡Vos no lo sabÃ©is! Â¡No estÃ¡is aquÃ­ cuando vienen las chicas...! Siempre vestidas con las sedas mÃ¡s finas, los vestidos mÃ¡s bonitos... [Suspira]}{}{}{}{}
 {166}{Hmm...  sabes...  Eres una mujer bastante hermosa...}{}{5}{}{169}{}
-{167}{Uh...  Tú saber...  Tú dama bonita...}{}{-4}{}{169}{}
+{167}{Uh...  TÃº saber...  TÃº dama bonita...}{}{-4}{}{169}{}
 {168}{E:}{}{1}{}{0}{}
-{169}{¡Y qué tiene eso que ver con nada!}{¡Y qué tiene eso que ver con nada!}{}{}{}{}
-{170}{Pareces deslumbrada por las chicas de Madam Lil.  ¿Por qué no trabajas allí?}{}{5}{}{140}{}
-{171}{Yo creer tú gustar chicas Madum...  ¿Por qué no trabajar allí?}{}{-4}{}{140}{}
+{169}{Â¡Y quÃ© tiene eso que ver con nada!}{Â¡Y quÃ© tiene eso que ver con nada!}{}{}{}{}
+{170}{Pareces deslumbrada por las chicas de Madam Lil.  Â¿Por quÃ© no trabajas allÃ­?}{}{5}{}{140}{}
+{171}{Yo creer tÃº gustar chicas Madum...  Â¿Por quÃ© no trabajar allÃ­?}{}{-4}{}{140}{}
 {172}{E:}{}{1}{}{0}{}
-{173}{¡Ja!  ¡Sí, ya!  ¡No sé qué clase de sandeces queréis que me trague, amiguito, pero no vais a conseguir el collar con eso!}{¡Ja!  ¡Sí, ya!  ¡No sé qué tipo de sandeces queréis que me trague, señora, pero no vais a conseguir el collar con eso!}{}{}{}{}
-{174}{No, de verdad...  Creo que te iría bien donde Madam Lil...}{}{5}{}{176}{}
-{175}{¡No!  Yo pensar de verdad tú hacer bien en Madume Lil...}{}{-4}{}{176}{}
-{176}{¡Ja!  ¡No intentéis mentirme!  Sé que os envía Madam Lil...  ¡Quiero 50, y ni un céntimo de menos!}{¡Ja!  ¡No intentéis mentirme!  Sé que os envía Madam Lil...  ¡Quiero 50, y ni un céntimo de menos!}{}{}{}{lf13 1}
-{177}{[Gruñendo]  ¡Bueno!  Toma.  ¡Dame el collar!}{}{5}{$$50}{109}{}
-{178}{Creo que es una oferta generosa, acéptala... [amenazante] o si no...}{}{5}{}{91}{}
-{179}{[Gruñendo]  ¡Tomar!  ¡Coger monedas!  ¡Ahora dar coyar!}{}{-4}{$$50}{109}{}
-{180}{¡Yo dar bien!  Tú coger monedas...  [amenazante] o yo dar otra cosa...}{}{-4}{}{91}{}
-{181}{¡Volveré cuando las tenga!}{}{5}{$$-49}{0}{}
-{182}{¡Yo ir traer más monedas!}{}{-4}{$$-49}{0}{}
+{173}{Â¡Ja!  Â¡SÃ­, ya!  Â¡No sÃ© quÃ© clase de sandeces querÃ©is que me trague, amiguito, pero no vais a conseguir el collar con eso!}{Â¡Ja!  Â¡SÃ­, ya!  Â¡No sÃ© quÃ© tipo de sandeces querÃ©is que me trague, seÃ±ora, pero no vais a conseguir el collar con eso!}{}{}{}{}
+{174}{No, de verdad...  Creo que te irÃ­a bien donde Madam Lil...}{}{5}{}{176}{}
+{175}{Â¡No!  Yo pensar de verdad tÃº hacer bien en Madume Lil...}{}{-4}{}{176}{}
+{176}{Â¡Ja!  Â¡No intentÃ©is mentirme!  SÃ© que os envÃ­a Madam Lil...  Â¡Quiero 50, y ni un cÃ©ntimo de menos!}{Â¡Ja!  Â¡No intentÃ©is mentirme!  SÃ© que os envÃ­a Madam Lil...  Â¡Quiero 50, y ni un cÃ©ntimo de menos!}{}{}{}{lf13 1}
+{177}{[GruÃ±endo]  Â¡Bueno!  Toma.  Â¡Dame el collar!}{}{5}{$$50}{109}{}
+{178}{Creo que es una oferta generosa, acÃ©ptala... [amenazante] o si no...}{}{5}{}{91}{}
+{179}{[GruÃ±endo]  Â¡Tomar!  Â¡Coger monedas!  Â¡Ahora dar coyar!}{}{-4}{$$50}{109}{}
+{180}{Â¡Yo dar bien!  TÃº coger monedas...  [amenazante] o yo dar otra cosa...}{}{-4}{}{91}{}
+{181}{Â¡VolverÃ© cuando las tenga!}{}{5}{$$-49}{0}{}
+{182}{Â¡Yo ir traer mÃ¡s monedas!}{}{-4}{$$-49}{0}{}
 {183}{E:}{}{1}{}{0}{}
 

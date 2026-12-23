@@ -1,119 +1,119 @@
 {1}{G:}{}{}{}{}{}
-{2}{Saludos, Maestra.  ¿Puedo preguntar en qué escuela de magia tenéis Maestría?}{}{5}{lf1 0, re 41}{28}{}
-{3}{¿De qué escuela sois Maestra, gran maga?}{}{5}{lf1 0, re 41}{28}{}
-{4}{¿Y de qué sois Maestra, maga?}{}{5}{lf1 0, re 41}{28}{}
-{5}{Perdonadme por cualquier ofensa gran maga.  ¿Puedo preguntaros vuestro nombre?}{}{5}{lf1 0, re -40}{28}{re+5}
-{6}{Eh...  ¿Puedo preguntaros vuestro nombre, señora?}{}{5}{lf1 0, re -40}{28}{re+2}
-{7}{Bastante descortés para una "Maestra".  De todos modos, ¿quién sois?}{}{5}{lf1 0, re -40}{28}{}
+{2}{Saludos, Maestra.  Â¿Puedo preguntar en quÃ© escuela de magia tenÃ©is MaestrÃ­a?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Â¿De quÃ© escuela sois Maestra, gran maga?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Â¿Y de quÃ© sois Maestra, maga?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonadme por cualquier ofensa gran maga.  Â¿Puedo preguntaros vuestro nombre?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Eh...  Â¿Puedo preguntaros vuestro nombre, seÃ±ora?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Bastante descortÃ©s para una "Maestra".  De todos modos, Â¿quiÃ©n sois?}{}{5}{lf1 0, re -40}{28}{}
 {8}{Tengo una pregunta.}{}{5}{lf1 1, re 41}{36}{}
-{9}{¿S'yala?  ¿Puedo haceros una pregunta?}{}{5}{lf1 1, re 41}{36}{}
-{10}{¿Puedo robaros un poco de vuestro tiempo, S'yala?}{}{5}{lf1 1, re 41}{36}{}
-{11}{¡Ejem!  ... Tengo una pregunta... "Maestra".}{}{5}{lf1 1, re -40}{36}{}
-{12}{Por favor, perdonad mi intromisión S'yala.  ¿Puedo haceros una pregunta?}{}{5}{lf1 1, re -40}{36}{re+2}
-{13}{Por favor, ¿podría robaros un poco de vuestro tiempo, S'yala?}{}{5}{lf1 1, re -40}{36}{re+1}
-{14}{Eh...  ¿Cómo tú llamar?}{}{-4}{lf1 0, re 41}{28}{}
-{15}{Eh...  ¿Cómo tú llamar, antipática?}{}{-4}{lf1 0, re -40}{28}{}
-{16}{Eh...  ¿Cómo tú llamar?}{}{-4}{lf1 1, re 41}{36}{}
-{17}{Eh...  ¿Cómo tú llamar, antipática?}{}{-4}{lf1 1, re -40}{36}{}
+{9}{Â¿S'yala?  Â¿Puedo haceros una pregunta?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Â¿Puedo robaros un poco de vuestro tiempo, S'yala?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Â¡Ejem!  ... Tengo una pregunta... "Maestra".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Por favor, perdonad mi intromisiÃ³n S'yala.  Â¿Puedo haceros una pregunta?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Por favor, Â¿podrÃ­a robaros un poco de vuestro tiempo, S'yala?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Eh...  Â¿CÃ³mo tÃº llamar?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Eh...  Â¿CÃ³mo tÃº llamar, antipÃ¡tica?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Eh...  Â¿CÃ³mo tÃº llamar?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Eh...  Â¿CÃ³mo tÃº llamar, antipÃ¡tica?}{}{-4}{lf1 1, re -40}{36}{}
 {18}{He mejorado mis habilidades Temporales, S'yala.}{}{5}{lf4 1, sc15 5, lf5 0}{78}{}
-{19}{He aumentado mi aura mágica, S'yala.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
-{20}{Me interesaría alcanzar la Maestría en magia Temporal.}{}{5}{gf2411 0, ma30, lf1 1, sc15 5}{101}{}
-{21}{Todavía no he completado la prueba para la Maestría, S'yala.}{}{5}{LF7 1, gf2427 0}{115}{}
-{22}{¡He completado la prueba de Maestría Temporal!}{}{5}{gf2427 1, lf9 0}{119}{}
+{19}{He aumentado mi aura mÃ¡gica, S'yala.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Me interesarÃ­a alcanzar la MaestrÃ­a en magia Temporal.}{}{5}{gf2411 0, ma30, lf1 1, sc15 5}{101}{}
+{21}{TodavÃ­a no he completado la prueba para la MaestrÃ­a, S'yala.}{}{5}{LF7 1, gf2427 0}{115}{}
+{22}{Â¡He completado la prueba de MaestrÃ­a Temporal!}{}{5}{gf2427 1, lf9 0}{119}{}
 {27}{E:}{}{1}{}{0}{}
 {28}{Soy S'yala, Maestra de la Magia Temporal.}{Soy S'yala, Maestra de la Magia Temporal.}{}{}{}{lf1 1}
-{29}{Me honra conoceros, señora.}{}{5}{sc15 1, sc15 -4, lf4 0}{73}{}
-{30}{Me honra conoceros, señora.}{}{5}{sc15 5, lf5 0}{78}{}
-{31}{¿Qué opináis de la tecnología, señora?}{}{5}{sc15 0, lf3 0}{65}{}
+{29}{Me honra conoceros, seÃ±ora.}{}{5}{sc15 1, sc15 -4, lf4 0}{73}{}
+{30}{Me honra conoceros, seÃ±ora.}{}{5}{sc15 5, lf5 0}{78}{}
+{31}{Â¿QuÃ© opinÃ¡is de la tecnologÃ­a, seÃ±ora?}{}{5}{sc15 0, lf3 0}{65}{}
 {32}{Por favor explicadme la magia Temporal.}{}{5}{sc15 0, lf2 0}{57}{}
-{33}{¿Qué tiemporal?}{}{-4}{sc15 0, lf2 0}{57}{}
-{34}{¿Qué opinar tú tecnoulogía?}{}{-4}{sc15 0, lf3 0}{65}{}
+{33}{Â¿QuÃ© tiemporal?}{}{-4}{sc15 0, lf2 0}{57}{}
+{34}{Â¿QuÃ© opinar tÃº tecnoulogÃ­a?}{}{-4}{sc15 0, lf3 0}{65}{}
 {35}{E:}{}{1}{sc15 0}{0}{}
-{36}{¿Qué necesitáis, @pcname@?}{¿Qué necesitáis, @pcname@?}{}{}{}{}
+{36}{Â¿QuÃ© necesitÃ¡is, @pcname@?}{Â¿QuÃ© necesitÃ¡is, @pcname@?}{}{}{}{}
 {37}{He mejorado mis habilidades Temporales, S'yala.}{}{5}{lf4 1, sc15 5, lf5 0}{78}{}
-{38}{He aumentado mi aura mágica, S'yala.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
-{39}{Me interesaría alcanzar la Maestría en magia Temporal.}{}{5}{gf2411 0, ma30, sc15 5}{101}{}
-{40}{¿Qué opináis de la tecnología, señora?}{}{5}{lf3 0}{65}{}
+{38}{He aumentado mi aura mÃ¡gica, S'yala.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Me interesarÃ­a alcanzar la MaestrÃ­a en magia Temporal.}{}{5}{gf2411 0, ma30, sc15 5}{101}{}
+{40}{Â¿QuÃ© opinÃ¡is de la tecnologÃ­a, seÃ±ora?}{}{5}{lf3 0}{65}{}
 {41}{Por favor explicadme la magia Temporal.}{}{5}{lf2 0}{57}{}
-{42}{¿Qué tiemporal?}{}{-4}{lf2 0}{57}{}
-{43}{¿Qué opinar tú tecnoulogía?}{}{-4}{lf3 0}{65}{}
+{42}{Â¿QuÃ© tiemporal?}{}{-4}{lf2 0}{57}{}
+{43}{Â¿QuÃ© opinar tÃº tecnoulogÃ­a?}{}{-4}{lf3 0}{65}{}
 {44}{F:}{}{1}{}{0}{}
 {45}{E:}{}{1}{}{0}{}
-{46}{¿Requerís algo más?}{¿Requerís algo más?}{}{}{}{}
+{46}{Â¿RequerÃ­s algo mÃ¡s?}{Â¿RequerÃ­s algo mÃ¡s?}{}{}{}{}
 {47}{He mejorado mis habilidades Temporales, S'yala.}{}{5}{lf4 1, sc15 5, lf5 0}{78}{}
-{48}{He aumentado mi aura mágica, S'yala.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
-{49}{Me interesaría alcanzar la Maestría en magia Temporal.}{}{5}{gf2411 0, ma30, sc15 5}{101}{}
-{50}{¿Qué opináis de la tecnología, señora?}{}{5}{lf3 0}{65}{}
+{48}{He aumentado mi aura mÃ¡gica, S'yala.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Me interesarÃ­a alcanzar la MaestrÃ­a en magia Temporal.}{}{5}{gf2411 0, ma30, sc15 5}{101}{}
+{50}{Â¿QuÃ© opinÃ¡is de la tecnologÃ­a, seÃ±ora?}{}{5}{lf3 0}{65}{}
 {51}{Por favor explicadme la magia Temporal.}{}{5}{lf2 0}{57}{}
 {52}{No.  Gracias por vuestro tiempo.}{}{5}{}{0}{}
-{53}{¿Qué tiemporal?}{}{-4}{lf2 0}{57}{}
-{54}{¿Qué opinar tú tecnoulogía?}{}{-4}{lf3 0}{65}{}
+{53}{Â¿QuÃ© tiemporal?}{}{-4}{lf2 0}{57}{}
+{54}{Â¿QuÃ© opinar tÃº tecnoulogÃ­a?}{}{-4}{lf3 0}{65}{}
 {55}{No.  Graszcias.}{}{-4}{}{0}{}
 {56}{E:}{}{1}{}{0}{}
-{57}{La magia Temporal consiste en aquellos hechizos que distorsionan el tiempo y los efectos que el tiempo tiene sobre las criaturas.  Es una magia que es extremadamente difícil hacer funcionar correctamente, ya que requiere una inmensa concentración y fuerza de voluntad.  Solo los estudiantes más dedicados tienen éxito en lo Temporal.}{La magia Temporal consiste en aquellos hechizos que distorsionan el tiempo y los efectos que el tiempo tiene sobre las criaturas.  Es una magia que es extremadamente difícil hacer funcionar correctamente, ya que requiere una inmensa concentración y fuerza de voluntad.  Solo los estudiantes más dedicados tienen éxito en lo Temporal.}{}{}{}{lf2 1}
-{58}{Sois claramente una maga de inmenso poder, señora.}{}{5}{}{46}{re+3}
+{57}{La magia Temporal consiste en aquellos hechizos que distorsionan el tiempo y los efectos que el tiempo tiene sobre las criaturas.  Es una magia que es extremadamente difÃ­cil hacer funcionar correctamente, ya que requiere una inmensa concentraciÃ³n y fuerza de voluntad.  Solo los estudiantes mÃ¡s dedicados tienen Ã©xito en lo Temporal.}{La magia Temporal consiste en aquellos hechizos que distorsionan el tiempo y los efectos que el tiempo tiene sobre las criaturas.  Es una magia que es extremadamente difÃ­cil hacer funcionar correctamente, ya que requiere una inmensa concentraciÃ³n y fuerza de voluntad.  Solo los estudiantes mÃ¡s dedicados tienen Ã©xito en lo Temporal.}{}{}{}{lf2 1}
+{58}{Sois claramente una maga de inmenso poder, seÃ±ora.}{}{5}{}{46}{re+3}
 {59}{A:}{}{5}{}{46}{re+2}
-{60}{Mmm...  Dadme una o dos botellas de vino y...  ¡yo también puedo distorsionar el tiempo!}{}{5}{ma-29}{}{re-3, fl 123}
-{61}{¿Qué opináis de la tecnología, señora?}{}{5}{lf3 0}{65}{}
-{62}{¿Qué opinar tú tecnoulogía?}{}{-4}{lf3 0}{65}{}
+{60}{Mmm...  Dadme una o dos botellas de vino y...  Â¡yo tambiÃ©n puedo distorsionar el tiempo!}{}{5}{ma-29}{}{re-3, fl 123}
+{61}{Â¿QuÃ© opinÃ¡is de la tecnologÃ­a, seÃ±ora?}{}{5}{lf3 0}{65}{}
+{62}{Â¿QuÃ© opinar tÃº tecnoulogÃ­a?}{}{-4}{lf3 0}{65}{}
 {63}{Eh...  vale.  Graszcias.}{}{-4}{}{0}{}
 {64}{E:}{}{1}{}{0}{}
-{65}{¿Tecnología?  Es un movimiento insignificante entre las razas menores.  No he visto nada que provenga de esos tecnólogos que ni siquiera pueda "empezar" a competir con mis habilidades.  No es más que un capricho pasajero.}{¿Tecnología?  Es un movimiento insignificante entre las razas menores.  No he visto nada que provenga de esos tecnólogos que ni siquiera pueda "empezar" a competir con mis habilidades.  No es más que un capricho pasajero.}{}{}{}{lf3 1}
-{66}{No podría estar más de acuerdo con vos, S'yala.}{}{5}{}{46}{re+3}
-{67}{Sois increíblemente simplista, si "eso" es lo que creéis, maga.}{}{5}{ma-29}{}{re-3, fl 123}
-{68}{Mmm...  Una opinión interesante.  Gracias por compartirla conmigo.}{}{5}{}{46}{}
+{65}{Â¿TecnologÃ­a?  Es un movimiento insignificante entre las razas menores.  No he visto nada que provenga de esos tecnÃ³logos que ni siquiera pueda "empezar" a competir con mis habilidades.  No es mÃ¡s que un capricho pasajero.}{Â¿TecnologÃ­a?  Es un movimiento insignificante entre las razas menores.  No he visto nada que provenga de esos tecnÃ³logos que ni siquiera pueda "empezar" a competir con mis habilidades.  No es mÃ¡s que un capricho pasajero.}{}{}{}{lf3 1}
+{66}{No podrÃ­a estar mÃ¡s de acuerdo con vos, S'yala.}{}{5}{}{46}{re+3}
+{67}{Sois increÃ­blemente simplista, si "eso" es lo que creÃ©is, maga.}{}{5}{ma-29}{}{re-3, fl 123}
+{68}{Mmm...  Una opiniÃ³n interesante.  Gracias por compartirla conmigo.}{}{5}{}{46}{}
 {69}{Por favor explicadme la magia Temporal.}{}{5}{lf2 0}{57}{}
-{70}{¿Qué Tiemporal?}{}{-4}{lf2 0}{57}{}
+{70}{Â¿QuÃ© Tiemporal?}{}{-4}{lf2 0}{57}{}
 {71}{Eh...  vale.  Graszcias.}{}{-4}{}{0}{}
 {72}{E:}{}{1}{}{0}{}
-{73}{[Inspeccionándote minuciosamente]  Siento poder en ti...  Sí...  Sois un estudiante de la magia Temporal.  [Parece contenta]  Una elección de estudios excelente para un mago muy prometedor.  A mí también, me honra conoceros @pcname@.}{[Inspeccionándote minuciosamente]  Siento poder en ti...  Sí...  Sois una estudiante de la magia Temporal.  [Parece contenta]  Una elección de estudios excelente para una maga muy prometedora.  A mí también, me honra conoceros @pcname@.}{}{}{}{lf4 1}
-{74}{Gracias.  Decidme, ¿qué opináis de la tecnología, señora?}{}{5}{lf3 0}{65}{}
-{75}{Gracias, señora.  ¿Podéis explicarme la magia Temporal más a fondo?}{}{5}{lf2 0}{57}{}
+{73}{[InspeccionÃ¡ndote minuciosamente]  Siento poder en ti...  SÃ­...  Sois un estudiante de la magia Temporal.  [Parece contenta]  Una elecciÃ³n de estudios excelente para un mago muy prometedor.  A mÃ­ tambiÃ©n, me honra conoceros @pcname@.}{[InspeccionÃ¡ndote minuciosamente]  Siento poder en ti...  SÃ­...  Sois una estudiante de la magia Temporal.  [Parece contenta]  Una elecciÃ³n de estudios excelente para una maga muy prometedora.  A mÃ­ tambiÃ©n, me honra conoceros @pcname@.}{}{}{}{lf4 1}
+{74}{Gracias.  Decidme, Â¿quÃ© opinÃ¡is de la tecnologÃ­a, seÃ±ora?}{}{5}{lf3 0}{65}{}
+{75}{Gracias, seÃ±ora.  Â¿PodÃ©is explicarme la magia Temporal mÃ¡s a fondo?}{}{5}{lf2 0}{57}{}
 {76}{Gracias, Maestra.}{}{5}{}{0}{}
 {77}{E:}{}{1}{}{0}{}
-{78}{[Inspeccionándote minuciosamente]  Habéis ganado conocimiento en los cinco hechizos Temporales.  Estoy impresionada.  No conozco a estudiantes de vuestro nivel a menudo.  Decidme, @pcname@, ¿encontrasteis difícil alcanzar la Maestría del hechizo Tempus Fugit?}{[Inspeccionándote minuciosamente]  Habéis ganado conocimiento en los cinco hechizos Temporales.  Estoy impresionada.  No conozco a estudiantes de vuestro nivel a menudo.  Decidme, @pcname@, ¿encontrasteis difícil alcanzar la Maestría del hechizo Tempus Fugit?}{}{}{}{lf5 1}
-{79}{Fue algo innato, señora.}{}{5}{gf2411 0, ma 30}{95}{}
-{80}{Llevó algo de tiempo, pero mereció el esfuerzo.}{}{5}{gf2411 0, ma 30}{95}{}
-{81}{Muchísimo, señora.  Sin embargo mi resistencia ha merecido la pena.}{}{5}{gf2411 0, ma 30}{95}{}
-{82}{Fue algo innato, señora.}{}{5}{gf2411 0, ma -29}{89}{}
-{83}{Llevó algo de tiempo, pero mereció el esfuerzo.}{}{5}{gf2411 0, ma -29}{89}{}
-{84}{Muchísimo, señora.  Sin embargo mi resistencia ha merecido la pena.}{}{5}{gf2411 0, ma -29}{89}{}
-{85}{Tengo talento natural, señora.}{}{5}{gf2411 1}{46}{}
-{86}{Llevó algo de tiempo, pero mereció el esfuerzo.}{}{5}{gf2411 1}{46}{}
-{87}{Muchísimo, señora.  Sin embargo mi resistencia ha merecido la pena.}{}{5}{gf2411 1}{46}{}
+{78}{[InspeccionÃ¡ndote minuciosamente]  HabÃ©is ganado conocimiento en los cinco hechizos Temporales.  Estoy impresionada.  No conozco a estudiantes de vuestro nivel a menudo.  Decidme, @pcname@, Â¿encontrasteis difÃ­cil alcanzar la MaestrÃ­a del hechizo Tempus Fugit?}{[InspeccionÃ¡ndote minuciosamente]  HabÃ©is ganado conocimiento en los cinco hechizos Temporales.  Estoy impresionada.  No conozco a estudiantes de vuestro nivel a menudo.  Decidme, @pcname@, Â¿encontrasteis difÃ­cil alcanzar la MaestrÃ­a del hechizo Tempus Fugit?}{}{}{}{lf5 1}
+{79}{Fue algo innato, seÃ±ora.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{LlevÃ³ algo de tiempo, pero mereciÃ³ el esfuerzo.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{MuchÃ­simo, seÃ±ora.  Sin embargo mi resistencia ha merecido la pena.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Fue algo innato, seÃ±ora.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{LlevÃ³ algo de tiempo, pero mereciÃ³ el esfuerzo.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{MuchÃ­simo, seÃ±ora.  Sin embargo mi resistencia ha merecido la pena.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Tengo talento natural, seÃ±ora.}{}{5}{gf2411 1}{46}{}
+{86}{LlevÃ³ algo de tiempo, pero mereciÃ³ el esfuerzo.}{}{5}{gf2411 1}{46}{}
+{87}{MuchÃ­simo, seÃ±ora.  Sin embargo mi resistencia ha merecido la pena.}{}{5}{gf2411 1}{46}{}
 {88}{E:}{}{1}{}{0}{}
-{89}{[Inspeccionándote minuciosamente]  Tenéis conocimiento de los cinco hechizos...  Sin embargo el poder que emana de vuestro ser no encaja con vuestro nivel de éxito.  Temo que hayáis estado demasiado tiempo en presencia de la tecnología.  Puedo enseñaros más, si alguna vez optáis por aumentar vuestro aura mágica, @pcname@.}{[Inspeccionándote minuciosamente]  Tenéis conocimiento de los cinco hechizos...  Sin embargo el poder que emana de vuestro ser no encaja con vuestro nivel de éxito.  Temo que hayáis estado demasiado tiempo en presencia de la tecnología.  Puedo enseñaros más, si alguna vez optáis por aumentar vuestro aura mágica, @pcname@.}{}{}{}{lf8 1}
-{90}{¿Qué opináis de la tecnología, señora?}{}{5}{lf3 0}{65}{}
+{89}{[InspeccionÃ¡ndote minuciosamente]  TenÃ©is conocimiento de los cinco hechizos...  Sin embargo el poder que emana de vuestro ser no encaja con vuestro nivel de Ã©xito.  Temo que hayÃ¡is estado demasiado tiempo en presencia de la tecnologÃ­a.  Puedo enseÃ±aros mÃ¡s, si alguna vez optÃ¡is por aumentar vuestro aura mÃ¡gica, @pcname@.}{[InspeccionÃ¡ndote minuciosamente]  TenÃ©is conocimiento de los cinco hechizos...  Sin embargo el poder que emana de vuestro ser no encaja con vuestro nivel de Ã©xito.  Temo que hayÃ¡is estado demasiado tiempo en presencia de la tecnologÃ­a.  Puedo enseÃ±aros mÃ¡s, si alguna vez optÃ¡is por aumentar vuestro aura mÃ¡gica, @pcname@.}{}{}{}{lf8 1}
+{90}{Â¿QuÃ© opinÃ¡is de la tecnologÃ­a, seÃ±ora?}{}{5}{lf3 0}{65}{}
 {91}{Mi deseo es permanecer en equilibrio entre las dos fuerzas.}{}{5}{}{46}{re-2}
-{92}{Creo que el futuro reside en la tecnología, no en la magia, señora.}{}{5}{}{46}{re-5}
-{93}{Estoy trabajando en mejorar mis habilidades mágicas, señora.}{}{5}{}{46}{re+5}
+{92}{Creo que el futuro reside en la tecnologÃ­a, no en la magia, seÃ±ora.}{}{5}{}{46}{re-5}
+{93}{Estoy trabajando en mejorar mis habilidades mÃ¡gicas, seÃ±ora.}{}{5}{}{46}{re+5}
 {94}{E:}{}{1}{}{0}{}
-{95}{Mmm...  Tenéis una fuerte aura mágica a vuestro alrededor...  Me pregunto...  ¿Os interesaría llegar a alcanzar la Maestría en la Magia Temporal?}{Mmm...  Tenéis una fuerte aura mágica a vuestro alrededor...  Me pregunto...  ¿Os interesaría llegar a alcanzar la Maestría en la Magia Temporal?}{}{}{}{lf6 1}
-{96}{¿Maestría?  ¿Qué implica alcanzar tal grado?}{}{5}{}{101}{}
-{97}{¿Qué tengo que hacer?}{}{5}{}{101}{}
+{95}{Mmm...  TenÃ©is una fuerte aura mÃ¡gica a vuestro alrededor...  Me pregunto...  Â¿Os interesarÃ­a llegar a alcanzar la MaestrÃ­a en la Magia Temporal?}{Mmm...  TenÃ©is una fuerte aura mÃ¡gica a vuestro alrededor...  Me pregunto...  Â¿Os interesarÃ­a llegar a alcanzar la MaestrÃ­a en la Magia Temporal?}{}{}{}{lf6 1}
+{96}{Â¿MaestrÃ­a?  Â¿QuÃ© implica alcanzar tal grado?}{}{5}{}{101}{}
+{97}{Â¿QuÃ© tengo que hacer?}{}{5}{}{101}{}
 {98}{En este momento no, gracias.}{}{5}{}{46}{}
 {100}{E:}{}{1}{}{0}{}
-{101}{El título de Maestro se concede una vez que el estudiante supera la prueba final.  Es a la vez difícil y peligrosa.  Con el título de Maestro viene la habilidad de lanzar cualquier hechizo de lo Temporal haciendo sólo la mitad del esfuerzo que realizáis ahora.  ¿Os gustaría intentar la prueba, @pcname@?}{El título de Maestra se concede una vez que el estudiante supera la prueba final.  Es a la vez difícil y peligrosa.  Con el título de Maestra viene la habilidad de lanzar cualquier hechizo de lo Temporal haciendo sólo la mitad del esfuerzo que realizáis ahora.  ¿Os gustaría intentar la prueba, @pcname@?}{}{}{}{}
-{102}{Sí, me gustaría, señora.}{}{5}{}{106}{}
-{103}{Sí.}{}{5}{}{106}{}
+{101}{El tÃ­tulo de Maestro se concede una vez que el estudiante supera la prueba final.  Es a la vez difÃ­cil y peligrosa.  Con el tÃ­tulo de Maestro viene la habilidad de lanzar cualquier hechizo de lo Temporal haciendo sÃ³lo la mitad del esfuerzo que realizÃ¡is ahora.  Â¿Os gustarÃ­a intentar la prueba, @pcname@?}{El tÃ­tulo de Maestra se concede una vez que el estudiante supera la prueba final.  Es a la vez difÃ­cil y peligrosa.  Con el tÃ­tulo de Maestra viene la habilidad de lanzar cualquier hechizo de lo Temporal haciendo sÃ³lo la mitad del esfuerzo que realizÃ¡is ahora.  Â¿Os gustarÃ­a intentar la prueba, @pcname@?}{}{}{}{}
+{102}{SÃ­, me gustarÃ­a, seÃ±ora.}{}{5}{}{106}{}
+{103}{SÃ­.}{}{5}{}{106}{}
 {104}{Ahora mismo no, gracias.}{}{5}{}{46}{}
 {105}{E:}{}{1}{}{0}{}
-{106}{Debo informaros sin embargo...  pues sólo podéis alcanzar la Maestría en una escuela de magia.  ¿Deseáis alcanzar la Maestría en la escuela de lo Temporal, por encima de las otras?}{Debo informaros sin embargo...  pues sólo podéis alcanzar la Maestría en una escuela de magia.  ¿Deseáis alcanzar la Maestría en la escuela de lo Temporal, por encima de las otras?}{}{}{}{}
-{107}{Sí, me gustaría.}{}{5}{}{111}{}
-{108}{Me lo pensaré.}{}{5}{}{46}{}
+{106}{Debo informaros sin embargo...  pues sÃ³lo podÃ©is alcanzar la MaestrÃ­a en una escuela de magia.  Â¿DeseÃ¡is alcanzar la MaestrÃ­a en la escuela de lo Temporal, por encima de las otras?}{Debo informaros sin embargo...  pues sÃ³lo podÃ©is alcanzar la MaestrÃ­a en una escuela de magia.  Â¿DeseÃ¡is alcanzar la MaestrÃ­a en la escuela de lo Temporal, por encima de las otras?}{}{}{}{}
+{107}{SÃ­, me gustarÃ­a.}{}{5}{}{111}{}
+{108}{Me lo pensarÃ©.}{}{5}{}{46}{}
 {109}{No en este momento, gracias.}{}{5}{}{46}{}
 {110}{E:}{}{1}{}{0}{}
-{111}{Una decisión excelente.  Tomad.  [Se quita el medallón de su cuello.]  Coged este medallón.  Cuando estéis preparado para enfrentaros a la prueba, ponéroslo y avanzad por el portal que hay en el centro de esta sala.  Esto dará comienzo a vuestra prueba.  Os deseo lo mejor, @pcname@.}{Una decisión excelente.  Tomad.  [Se quita el medallón de su cuello.]  Coged este medallón.  Cuando estéis preparada para enfrentaros a la prueba, ponéroslo y avanzad por el portal que hay en el centro de esta sala.  Esto dará comienzo a vuestra prueba.  Os deseo lo mejor, @pcname@.}{}{}{}{in-2847, lf7 1, gf2411 1}
+{111}{Una decisiÃ³n excelente.  Tomad.  [Se quita el medallÃ³n de su cuello.]  Coged este medallÃ³n.  Cuando estÃ©is preparado para enfrentaros a la prueba, ponÃ©roslo y avanzad por el portal que hay en el centro de esta sala.  Esto darÃ¡ comienzo a vuestra prueba.  Os deseo lo mejor, @pcname@.}{Una decisiÃ³n excelente.  Tomad.  [Se quita el medallÃ³n de su cuello.]  Coged este medallÃ³n.  Cuando estÃ©is preparada para enfrentaros a la prueba, ponÃ©roslo y avanzad por el portal que hay en el centro de esta sala.  Esto darÃ¡ comienzo a vuestra prueba.  Os deseo lo mejor, @pcname@.}{}{}{}{in-2847, lf7 1, gf2411 1}
 {112}{Gracias.}{}{5}{}{0}{}
 {113}{A:}{}{5}{}{0}{}
 {114}{E:}{}{5}{}{0}{}
-{115}{Sí...  A veces es difícil prepararse uno mismo para una prueba así.  Cuando os sintáis preparado, pasad a través de los arcos que hay en el centro de Tulla.  Recordad, para que la prueba dé comienzo, debéis llevar puesto el medallón que creé para vos. }{Sí...  A veces es difícil prepararse uno mismo para una prueba así.  Cuando os sintáis preparado, pasad a través de los arcos que hay en el centro de Tulla.  Recordad, para que la prueba dé comienzo, debéis llevar puesto el medallón que creé para vos. }{}{}{}{}
-{116}{Completaré mis preparativos y llevaré a cabo la prueba.  Adiós.}{}{5}{}{0}{}
-{117}{¡Voy a alcanzar la Maestría!  Adiós.}{}{5}{}{0}{}
+{115}{SÃ­...  A veces es difÃ­cil prepararse uno mismo para una prueba asÃ­.  Cuando os sintÃ¡is preparado, pasad a travÃ©s de los arcos que hay en el centro de Tulla.  Recordad, para que la prueba dÃ© comienzo, debÃ©is llevar puesto el medallÃ³n que creÃ© para vos. }{SÃ­...  A veces es difÃ­cil prepararse uno mismo para una prueba asÃ­.  Cuando os sintÃ¡is preparado, pasad a travÃ©s de los arcos que hay en el centro de Tulla.  Recordad, para que la prueba dÃ© comienzo, debÃ©is llevar puesto el medallÃ³n que creÃ© para vos. }{}{}{}{}
+{116}{CompletarÃ© mis preparativos y llevarÃ© a cabo la prueba.  AdiÃ³s.}{}{5}{}{0}{}
+{117}{Â¡Voy a alcanzar la MaestrÃ­a!  AdiÃ³s.}{}{5}{}{0}{}
 {118}{E:}{}{5}{}{0}{}
-{119}{¡Impresionante @pcname@!  ¡Sabía que erais un estudiante excepcional!  Que sea la primera en felicitaros por vuestro recién adquirido título y las recompensas que lo acompañan.  Vuestro poder en la magia Temporal se ha duplicado.  Usad vuestras nuevas habilidades sabiamente, @pcname@.}{¡Impresionante @pcname@!  ¡Sabía que erais una estudiante excepcional!  Que sea la primera en felicitaros por vuestro recién adquirido título y las recompensas que lo acompañan.   Vuestro poder en la magia Temporal se ha duplicado.  Usad vuestras nuevas habilidades sabiamente, @pcname@.}{}{}{}{lf9 1}
+{119}{Â¡Impresionante @pcname@!  Â¡SabÃ­a que erais un estudiante excepcional!  Que sea la primera en felicitaros por vuestro reciÃ©n adquirido tÃ­tulo y las recompensas que lo acompaÃ±an.  Vuestro poder en la magia Temporal se ha duplicado.  Usad vuestras nuevas habilidades sabiamente, @pcname@.}{Â¡Impresionante @pcname@!  Â¡SabÃ­a que erais una estudiante excepcional!  Que sea la primera en felicitaros por vuestro reciÃ©n adquirido tÃ­tulo y las recompensas que lo acompaÃ±an.   Vuestro poder en la magia Temporal se ha duplicado.  Usad vuestras nuevas habilidades sabiamente, @pcname@.}{}{}{}{lf9 1}
 {120}{Gracias Maestra.}{}{5}{}{0}{}
-{121}{Gracias S'yala.  ¿Puedo preguntaros algo más?}{}{5}{}{46}{}
+{121}{Gracias S'yala.  Â¿Puedo preguntaros algo mÃ¡s?}{}{5}{}{46}{}
 {122}{E:}{}{5}{}{0}{}
-{123}{No tengo tiempo para tontos ignorantes.  ¡Adiós!}{No tengo tiempo para tontas ignorantes.  ¡Adiós!}{}{}{}{}
+{123}{No tengo tiempo para tontos ignorantes.  Â¡AdiÃ³s!}{No tengo tiempo para tontas ignorantes.  Â¡AdiÃ³s!}{}{}{}{}
 

@@ -1,171 +1,171 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{Hola de nuevo, Sra. Cameron. ¿Podría haceros unas preguntas?}{}{5}{lf1 1, re 41}{24}{}
-{3}{Lamento ofenderos. Por favor, perdonadme. ¿Puedo saber vuestro nombre?}{}{5}{lf1 0, re -40}{19}{}
-{4}{Un placer conoceros, señora mía. ¿Podría saber vuestro nombre?}{}{5}{lf1 0, re 41}{19}{}
-{5}{Perdón por ofenderos, Sra. Cameron. Tengo algunas preguntas...}{}{5}{lf1 1, re -40}{35}{}
-{6}{Intentaré encontrar a vuestro hijo, Sra. Cameron.}{}{5}{qu1119 1}{85}{}
-{7}{Todavía no he localizado a Liam, Sra. Cameron.}{}{5}{qu1119 2}{93}{}
+{2}{Hola de nuevo, Sra. Cameron. Â¿PodrÃ­a haceros unas preguntas?}{}{5}{lf1 1, re 41}{24}{}
+{3}{Lamento ofenderos. Por favor, perdonadme. Â¿Puedo saber vuestro nombre?}{}{5}{lf1 0, re -40}{19}{}
+{4}{Un placer conoceros, seÃ±ora mÃ­a. Â¿PodrÃ­a saber vuestro nombre?}{}{5}{lf1 0, re 41}{19}{}
+{5}{PerdÃ³n por ofenderos, Sra. Cameron. Tengo algunas preguntas...}{}{5}{lf1 1, re -40}{35}{}
+{6}{IntentarÃ© encontrar a vuestro hijo, Sra. Cameron.}{}{5}{qu1119 1}{85}{}
+{7}{TodavÃ­a no he localizado a Liam, Sra. Cameron.}{}{5}{qu1119 2}{93}{}
 {8}{Tengo noticias sobre Liam, Sra. Cameron.}{}{5}{qu1119 3}{97}{}
 {9}{He destruido el portal.}{}{5}{qu1119 4, qu1120 4, lf5 0}{169}{}
-{10}{Hola doña Cameron. ¿Yo preguntar algo a tú?}{}{-4}{lf1 1, re 41}{24}{}
-{11}{Yo sentir tú no gustar yo... ¿Tú decir nombre a yo?}{}{-4}{lf1 0, re -40}{19}{}
-{12}{¡Hola señora! ¿Cuál ser tu nombre?}{}{-4}{lf1 0, re 41}{19}{}
-{13}{Yo sentir tú enfadar, señora. ¿Yo preguntar algo a tú?}{}{-4}{lf1 1, re -40}{35}{}
+{10}{Hola doÃ±a Cameron. Â¿Yo preguntar algo a tÃº?}{}{-4}{lf1 1, re 41}{24}{}
+{11}{Yo sentir tÃº no gustar yo... Â¿TÃº decir nombre a yo?}{}{-4}{lf1 0, re -40}{19}{}
+{12}{Â¡Hola seÃ±ora! Â¿CuÃ¡l ser tu nombre?}{}{-4}{lf1 0, re 41}{19}{}
+{13}{Yo sentir tÃº enfadar, seÃ±ora. Â¿Yo preguntar algo a tÃº?}{}{-4}{lf1 1, re -40}{35}{}
 {14}{Yo ir buscar Liam.}{}{-4}{qu1119 1}{85}{}
-{15}{Yo no encontrar a Lian todavía, doña Cameron.}{}{-4}{qu1119 2}{93}{}
-{16}{¿Yo hablar a tú de Liam?}{}{-4}{qu1119 3}{97}{}
+{15}{Yo no encontrar a Lian todavÃ­a, doÃ±a Cameron.}{}{-4}{qu1119 2}{93}{}
+{16}{Â¿Yo hablar a tÃº de Liam?}{}{-4}{qu1119 3}{97}{}
 {17}{Yo ya destruir portal.}{}{-4}{qu1119 4, qu1120 4, lf5 0}{169}{}
 {18}{E:}{}{1}{}{0}{}
-{19}{Soy la Sra. Cameron, desconocido. Tenéis aspecto de haber viajado mucho. Decidme... ¿Habéis visto a mi hijo?}{Soy la Sra. Cameron, desconocida. Tenéis aspecto de haber viajado mucho. Decidme... ¿Habéis visto a mi hijo?}{}{}{}{lf1 1}
-{20}{¿Vuestro hijo? ¿Quién es vuestro hijo?}{}{5}{}{60}{}
-{21}{¿Hijo de tú? Yo no saber quién ser hijo de tú...}{}{-4}{}{60}{}
+{19}{Soy la Sra. Cameron, desconocido. TenÃ©is aspecto de haber viajado mucho. Decidme... Â¿HabÃ©is visto a mi hijo?}{Soy la Sra. Cameron, desconocida. TenÃ©is aspecto de haber viajado mucho. Decidme... Â¿HabÃ©is visto a mi hijo?}{}{}{}{lf1 1}
+{20}{Â¿Vuestro hijo? Â¿QuiÃ©n es vuestro hijo?}{}{5}{}{60}{}
+{21}{Â¿Hijo de tÃº? Yo no saber quiÃ©n ser hijo de tÃº...}{}{-4}{}{60}{}
 {22}{E:}{}{1}{}{0}{}
-{23}{¡Ayuda! ¡Guardias! ¡Ayuda! ¡Ayuda!}{¡Ayuda! ¡Guardias! ¡Ayuda! ¡Ayuda!}{}{}{}{}
-{24}{¿En qué puedo ayudaros?}{¿En qué puedo ayudaros?}{}{}{}{}
+{23}{Â¡Ayuda! Â¡Guardias! Â¡Ayuda! Â¡Ayuda!}{Â¡Ayuda! Â¡Guardias! Â¡Ayuda! Â¡Ayuda!}{}{}{}{}
+{24}{Â¿En quÃ© puedo ayudaros?}{Â¿En quÃ© puedo ayudaros?}{}{}{}{}
 {25}{Habladme de vuestro hijo...}{}{5}{qu1119 0}{60}{}
-{26}{¿Podéis entrenarme para ser Hábil en Reparar?}{}{5}{tr12 1, tr12 -1, sk12 10}{46}{}
-{27}{¿Cómo habéis llegado a ser tan habilidosa reparando cosas?}{}{5}{qu1119 1, lf2 0}{56}{}
-{28}{Yo querer saber de hijo de tú...}{}{-4}{qu1119 0}{60}{}
-{29}{¿Tú entrenar yo para Jábil Reparar?}{}{-4}{tr12 1, tr12 -1, sk12 10}{46}{}
-{30}{¿Cómo tú saber tanto de reparar cosas?}{}{-4}{qu1119 1, lf2 0}{56}{}
-{31}{¿Podéis repararme una cosa?}{}{5}{}{0}{ri}
-{32}{¿Tú arreglar cosa de yo?}{}{-4}{}{0}{ri}
+{26}{Â¿PodÃ©is entrenarme para ser HÃ¡bil en Reparar?}{}{5}{tr12 1, tr12 -1, sk12 10}{46}{}
+{27}{Â¿CÃ³mo habÃ©is llegado a ser tan habilidosa reparando cosas?}{}{5}{qu1119 1, lf2 0}{56}{}
+{28}{Yo querer saber de hijo de tÃº...}{}{-4}{qu1119 0}{60}{}
+{29}{Â¿TÃº entrenar yo para JÃ¡bil Reparar?}{}{-4}{tr12 1, tr12 -1, sk12 10}{46}{}
+{30}{Â¿CÃ³mo tÃº saber tanto de reparar cosas?}{}{-4}{qu1119 1, lf2 0}{56}{}
+{31}{Â¿PodÃ©is repararme una cosa?}{}{5}{}{0}{ri}
+{32}{Â¿TÃº arreglar cosa de yo?}{}{-4}{}{0}{ri}
 {33}{C:}{}{1}{}{35}{}
 {34}{E:}{}{1}{}{0}{}
-{35}{Por supuesto. ¿En qué más os puedo ayudar?}{Por supuesto. ¿En qué más os puedo ayudar?}{}{}{}{}
+{35}{Por supuesto. Â¿En quÃ© mÃ¡s os puedo ayudar?}{Por supuesto. Â¿En quÃ© mÃ¡s os puedo ayudar?}{}{}{}{}
 {36}{Habladme de vuestro hijo...}{}{5}{qu1119 0}{60}{}
-{37}{¿Podéis entrenarme para ser Hábil en Reparar?}{}{5}{tr12 1, tr12 -1, sk12 10}{46}{}
-{38}{¿Cómo habéis llegado a tener esa destreza reparando cosas?}{}{5}{qu1119 1, lf2 0}{56}{}
-{39}{Yo querer saber de hijo de tú...}{}{-4}{qu1119 0}{60}{}
-{40}{¿Tú entrenar yo para Jábil Reparar?}{}{-4}{tr12 1, tr12 -1, sk12 10}{46}{}
-{41}{¿Cómo tú saber tanto de reparar cosas?}{}{-4}{qu1119 1, lf2 0}{56}{}
-{42}{¿Podéis repararme una cosa?}{}{5}{}{0}{ri}
-{43}{¿Tú arreglar cosa de yo?}{}{-4}{}{0}{ri}
+{37}{Â¿PodÃ©is entrenarme para ser HÃ¡bil en Reparar?}{}{5}{tr12 1, tr12 -1, sk12 10}{46}{}
+{38}{Â¿CÃ³mo habÃ©is llegado a tener esa destreza reparando cosas?}{}{5}{qu1119 1, lf2 0}{56}{}
+{39}{Yo querer saber de hijo de tÃº...}{}{-4}{qu1119 0}{60}{}
+{40}{Â¿TÃº entrenar yo para JÃ¡bil Reparar?}{}{-4}{tr12 1, tr12 -1, sk12 10}{46}{}
+{41}{Â¿CÃ³mo tÃº saber tanto de reparar cosas?}{}{-4}{qu1119 1, lf2 0}{56}{}
+{42}{Â¿PodÃ©is repararme una cosa?}{}{5}{}{0}{ri}
+{43}{Â¿TÃº arreglar cosa de yo?}{}{-4}{}{0}{ri}
 {44}{C:}{}{1}{}{35}{}
 {45}{E:}{}{1}{}{0}{}
-{46}{Pues sí, sí que puedo. Cobro 500 monedas.}{Pues sí, sí que puedo. Cobro 500 monedas.}{}{}{}{}
-{47}{Aquí tenéis.}{}{5}{$$ 500}{52}{$$ -500}
-{48}{Es un poco más de lo que puedo permitirme. Tendré que volver más tarde.}{}{5}{$$ -500}{35}{}
-{49}{Aquí. Tomar.}{}{-4}{$$ 500}{52}{$$ -500}
-{50}{Oh. Eso ser muchas monedas. Yo ir conseguir más...}{}{-4}{$$ -500}{35}{}
+{46}{Pues sÃ­, sÃ­ que puedo. Cobro 500 monedas.}{Pues sÃ­, sÃ­ que puedo. Cobro 500 monedas.}{}{}{}{}
+{47}{AquÃ­ tenÃ©is.}{}{5}{$$ 500}{52}{$$ -500}
+{48}{Es un poco mÃ¡s de lo que puedo permitirme. TendrÃ© que volver mÃ¡s tarde.}{}{5}{$$ -500}{35}{}
+{49}{AquÃ­. Tomar.}{}{-4}{$$ 500}{52}{$$ -500}
+{50}{Oh. Eso ser muchas monedas. Yo ir conseguir mÃ¡s...}{}{-4}{$$ -500}{35}{}
 {51}{E:}{}{1}{}{0}{}
-{52}{Gracias, señor. Ahora sois Hábil en Reparar. Si alguna vez queréis alcanzar la Maestría, tendréis que ir a ver a Hieronymous Maxim. Vive en Caladon. Su fábrica está justo antes de entrar a la ciudad.}{Gracias, señorita. Ahora sois Hábil en Reparar. Si alguna vez queréis alcanzar la Maestría, tendréis que ir a ver a Hieronymous Maxim. Vive en Caladon. Su fábrica está justo antes de entrar a la ciudad.}{}{}{}{tr12 2, ru 2171}
-{53}{Gracias, Sra. Cameron. ¿Puedo preguntaros algo más?}{}{5}{}{35}{}
-{54}{Gra-cias, doña Cameron. ¿Yo preguntar más cosas?}{}{-4}{}{35}{}
+{52}{Gracias, seÃ±or. Ahora sois HÃ¡bil en Reparar. Si alguna vez querÃ©is alcanzar la MaestrÃ­a, tendrÃ©is que ir a ver a Hieronymous Maxim. Vive en Caladon. Su fÃ¡brica estÃ¡ justo antes de entrar a la ciudad.}{Gracias, seÃ±orita. Ahora sois HÃ¡bil en Reparar. Si alguna vez querÃ©is alcanzar la MaestrÃ­a, tendrÃ©is que ir a ver a Hieronymous Maxim. Vive en Caladon. Su fÃ¡brica estÃ¡ justo antes de entrar a la ciudad.}{}{}{}{tr12 2, ru 2171}
+{53}{Gracias, Sra. Cameron. Â¿Puedo preguntaros algo mÃ¡s?}{}{5}{}{35}{}
+{54}{Gra-cias, doÃ±a Cameron. Â¿Yo preguntar mÃ¡s cosas?}{}{-4}{}{35}{}
 {55}{E:}{}{1}{}{0}{}
-{56}{Mi difunto marido, que en paz descanse, estaba constantemente haciendo apaños con una cosa o con otra. Era propietario de un pequeño negocio de reparación y, después de que muriera, yo lo llevé durante un tiempo. Parece que se me quedaron muchas cosas observándolo tantos años.}{Mi difunto marido, que en paz descanse, estaba constantemente haciendo apaños con una cosa o con otra. Era propietario de un pequeño negocio de reparación y, después de que muriera, yo lo llevé durante un tiempo. Parece que se me quedaron muchas cosas observándolo tantos años.}{}{}{}{lf2 1}
-{57}{Sí. Sabéis bastante de reparar cosas. ¿Puedo seguir preguntando?}{}{5}{}{35}{}
-{58}{Sí. Tú saber mucho. ¿Yo preguntar más cosas?}{}{-4}{}{35}{}
+{56}{Mi difunto marido, que en paz descanse, estaba constantemente haciendo apaÃ±os con una cosa o con otra. Era propietario de un pequeÃ±o negocio de reparaciÃ³n y, despuÃ©s de que muriera, yo lo llevÃ© durante un tiempo. Parece que se me quedaron muchas cosas observÃ¡ndolo tantos aÃ±os.}{Mi difunto marido, que en paz descanse, estaba constantemente haciendo apaÃ±os con una cosa o con otra. Era propietario de un pequeÃ±o negocio de reparaciÃ³n y, despuÃ©s de que muriera, yo lo llevÃ© durante un tiempo. Parece que se me quedaron muchas cosas observÃ¡ndolo tantos aÃ±os.}{}{}{}{lf2 1}
+{57}{SÃ­. SabÃ©is bastante de reparar cosas. Â¿Puedo seguir preguntando?}{}{5}{}{35}{}
+{58}{SÃ­. TÃº saber mucho. Â¿Yo preguntar mÃ¡s cosas?}{}{-4}{}{35}{}
 {59}{E:}{}{1}{}{0}{}
-{60}{Liam. Mi hijo es Liam Cameron, el inventor. No lo he visto desde hace casi 2 meses... Y eso es raro en él... ¿Me preguntaba si habríais pasado por su taller durante vuestros viajes?}{Liam. Mi hijo es Liam Cameron, el inventor. No lo he visto desde hace casi 2 meses... Y eso es raro en él... ¿Me preguntaba si habríais pasado por su taller durante vuestros viajes?}{}{}{}{}
-{61}{¿Su taller? Me temo que he debido venir por una ruta distinta.}{}{5}{ni5240}{68}{}
-{62}{¡Oh! Entonces vos sois la madre de Liam... Tengo su diario...}{}{5}{in5240, gf2316 0}{155}{qu1119 1}
-{63}{¡Oh! Lamento vuestra pérdida, señora... Tengo su diario...}{}{5}{in5240, gf2316 1}{159}{qu1119 1}
-{64}{¿Taller? No. Yo no ver nada de taller...}{}{-4}{ni5240}{68}{}
-{65}{¡Oh! Tu ser su mamá. Yo tener libro que él escribir...}{}{-4}{in5240, gf2316 0}{155}{qu1119 1}
-{66}{¡Oh! Yo sentir. Tu ahora poner triste... Yo tener su libro...}{}{-4}{in5240, gf2316 1}{159}{qu1119 1}
+{60}{Liam. Mi hijo es Liam Cameron, el inventor. No lo he visto desde hace casi 2 meses... Y eso es raro en Ã©l... Â¿Me preguntaba si habrÃ­ais pasado por su taller durante vuestros viajes?}{Liam. Mi hijo es Liam Cameron, el inventor. No lo he visto desde hace casi 2 meses... Y eso es raro en Ã©l... Â¿Me preguntaba si habrÃ­ais pasado por su taller durante vuestros viajes?}{}{}{}{}
+{61}{Â¿Su taller? Me temo que he debido venir por una ruta distinta.}{}{5}{ni5240}{68}{}
+{62}{Â¡Oh! Entonces vos sois la madre de Liam... Tengo su diario...}{}{5}{in5240, gf2316 0}{155}{qu1119 1}
+{63}{Â¡Oh! Lamento vuestra pÃ©rdida, seÃ±ora... Tengo su diario...}{}{5}{in5240, gf2316 1}{159}{qu1119 1}
+{64}{Â¿Taller? No. Yo no ver nada de taller...}{}{-4}{ni5240}{68}{}
+{65}{Â¡Oh! Tu ser su mamÃ¡. Yo tener libro que Ã©l escribir...}{}{-4}{in5240, gf2316 0}{155}{qu1119 1}
+{66}{Â¡Oh! Yo sentir. Tu ahora poner triste... Yo tener su libro...}{}{-4}{in5240, gf2316 1}{159}{qu1119 1}
 {67}{E:}{}{1}{}{0}{}
-{68}{Él es un manitas, como lo fue su padre. Siempre trabajando en algún artilugio nuevo. Se construyó un taller en el bosque, a unos tres días de aquí, para que no le molestaran.}{Él es un manitas, como lo fue su padre. Siempre trabajando en algún artilugio nuevo. Se construyó un taller en el bosque, a unos tres días de aquí, para que no le molestaran.}{}{}{}{}
-{69}{¿Y ha desaparecido?}{}{5}{}{73}{}
-{70}{¿Y no le habéis visto desde hace un tiempo?}{}{5}{}{73}{}
-{71}{¿Por que tú buscar?}{}{-4}{}{73}{}
+{68}{Ã‰l es un manitas, como lo fue su padre. Siempre trabajando en algÃºn artilugio nuevo. Se construyÃ³ un taller en el bosque, a unos tres dÃ­as de aquÃ­, para que no le molestaran.}{Ã‰l es un manitas, como lo fue su padre. Siempre trabajando en algÃºn artilugio nuevo. Se construyÃ³ un taller en el bosque, a unos tres dÃ­as de aquÃ­, para que no le molestaran.}{}{}{}{}
+{69}{Â¿Y ha desaparecido?}{}{5}{}{73}{}
+{70}{Â¿Y no le habÃ©is visto desde hace un tiempo?}{}{5}{}{73}{}
+{71}{Â¿Por que tÃº buscar?}{}{-4}{}{73}{}
 {72}{E:}{}{1}{}{0}{}
-{73}{Su rutina habitual era venir andando hasta aquí una vez al mes, para visitarme y llevarse provisiones. Ya han pasado dos meses, y no he tenido noticias de él. Con todos esos sucesos extraños que están ocurriendo en los bosques, estoy muy preocupada.}{Su rutina habitual era venir andando hasta aquí una vez al mes, para visitarme y llevarse provisiones. Ya han pasado dos meses, y no he tenido noticias de él. Con todos esos sucesos extraños que están ocurriendo en los bosques, estoy muy preocupada.}{}{}{}{}
-{74}{¿Sucesos extraños?}{}{5}{}{79}{}
-{75}{Entiendo que estéis preocupada. ¿Os gustaría que lo buscara?}{}{5}{}{85}{qu1119 1}
-{76}{¿Sucesos extraños?}{}{-4}{}{79}{}
-{77}{Yo ver por que tú preocupar. ¿Tú querer que yo buscar?}{}{-4}{}{85}{qu1119 1}
+{73}{Su rutina habitual era venir andando hasta aquÃ­ una vez al mes, para visitarme y llevarse provisiones. Ya han pasado dos meses, y no he tenido noticias de Ã©l. Con todos esos sucesos extraÃ±os que estÃ¡n ocurriendo en los bosques, estoy muy preocupada.}{Su rutina habitual era venir andando hasta aquÃ­ una vez al mes, para visitarme y llevarse provisiones. Ya han pasado dos meses, y no he tenido noticias de Ã©l. Con todos esos sucesos extraÃ±os que estÃ¡n ocurriendo en los bosques, estoy muy preocupada.}{}{}{}{}
+{74}{Â¿Sucesos extraÃ±os?}{}{5}{}{79}{}
+{75}{Entiendo que estÃ©is preocupada. Â¿Os gustarÃ­a que lo buscara?}{}{5}{}{85}{qu1119 1}
+{76}{Â¿Sucesos extraÃ±os?}{}{-4}{}{79}{}
+{77}{Yo ver por que tÃº preocupar. Â¿TÃº querer que yo buscar?}{}{-4}{}{85}{qu1119 1}
 {78}{E:}{}{1}{}{0}{}
-{79}{¡Oh, sí! Se han estado viendo bestias extrañas por los bosques. De todas clases, y no simplemente avistamientos casuales. De hecho, un par de ciudadanos han sido asesinados. Es bastante alarmante. ¡Tenía la esperanza de que tuvieseis noticias de Liam!}{¡Oh, sí! Se han estado viendo bestias extrañas por los bosques. De todas clases, y no simplemente avistamientos casuales. De hecho, un par de ciudadanos han sido asesinados. Es bastante alarmante. ¡Tenía la esperanza de que tuvieseis noticias de Liam!}{}{}{}{qu1119 1}
-{80}{¿Os gustaría que intentase encontrarle?}{}{5}{}{85}{}
-{81}{No. Lo siento. No le he visto. ¿Puedo preguntaros algo?}{}{5}{}{35}{}
-{82}{¿Tú querer yo buscar él?}{}{-4}{}{85}{}
-{83}{No. Yo no ver él. Perdón. ¿Yo preguntar algo?}{}{-4}{}{35}{}
+{79}{Â¡Oh, sÃ­! Se han estado viendo bestias extraÃ±as por los bosques. De todas clases, y no simplemente avistamientos casuales. De hecho, un par de ciudadanos han sido asesinados. Es bastante alarmante. Â¡TenÃ­a la esperanza de que tuvieseis noticias de Liam!}{Â¡Oh, sÃ­! Se han estado viendo bestias extraÃ±as por los bosques. De todas clases, y no simplemente avistamientos casuales. De hecho, un par de ciudadanos han sido asesinados. Es bastante alarmante. Â¡TenÃ­a la esperanza de que tuvieseis noticias de Liam!}{}{}{}{qu1119 1}
+{80}{Â¿Os gustarÃ­a que intentase encontrarle?}{}{5}{}{85}{}
+{81}{No. Lo siento. No le he visto. Â¿Puedo preguntaros algo?}{}{5}{}{35}{}
+{82}{Â¿TÃº querer yo buscar Ã©l?}{}{-4}{}{85}{}
+{83}{No. Yo no ver Ã©l. PerdÃ³n. Â¿Yo preguntar algo?}{}{-4}{}{35}{}
 {84}{E:}{}{1}{}{0}{}
-{85}{¡¿¡Lo haríais!?! ¡Os estaría tan agradecida! Soy consciente de que las madres nos preocupamos mucho. Pero esto es tan raro en Liam. Agradecería cualquier intento que podáis hacer para encontrarle.}{¡¿¡Lo harías!?! ¡Os estaría tan agradecida! Soy consciente de que las madres nos preocupamos mucho. Pero esto es tan raro en Liam. Agradecería cualquier intento que podáis hacer para encontrarle.}{}{}{}{}
-{86}{Tomad, mostradme en mi mapa dónde está su taller.}{}{5}{}{89}{}
-{87}{Aquí mi mapa. ¿Tú enseñar dónde estar taller? }{}{-4}{}{89}{}
+{85}{Â¡Â¿Â¡Lo harÃ­ais!?! Â¡Os estarÃ­a tan agradecida! Soy consciente de que las madres nos preocupamos mucho. Pero esto es tan raro en Liam. AgradecerÃ­a cualquier intento que podÃ¡is hacer para encontrarle.}{Â¡Â¿Â¡Lo harÃ­as!?! Â¡Os estarÃ­a tan agradecida! Soy consciente de que las madres nos preocupamos mucho. Pero esto es tan raro en Liam. AgradecerÃ­a cualquier intento que podÃ¡is hacer para encontrarle.}{}{}{}{}
+{86}{Tomad, mostradme en mi mapa dÃ³nde estÃ¡ su taller.}{}{5}{}{89}{}
+{87}{AquÃ­ mi mapa. Â¿TÃº enseÃ±ar dÃ³nde estar taller? }{}{-4}{}{89}{}
 {88}{E:}{}{1}{}{0}{}
-{89}{Oh. Aquí. Está justo aquí. [Señala un punto en tu mapa.]}{Oh. Aquí. Está justo aquí. [Señala un punto en tu mapa.]}{}{}{}{MM 42, qu1119 2}
-{90}{Os traeré noticias.}{}{5}{}{0}{}
-{91}{Yo descubrir qué pasar a él...}{}{-4}{}{0}{}
+{89}{Oh. AquÃ­. EstÃ¡ justo aquÃ­. [SeÃ±ala un punto en tu mapa.]}{Oh. AquÃ­. EstÃ¡ justo aquÃ­. [SeÃ±ala un punto en tu mapa.]}{}{}{}{MM 42, qu1119 2}
+{90}{Os traerÃ© noticias.}{}{5}{}{0}{}
+{91}{Yo descubrir quÃ© pasar a Ã©l...}{}{-4}{}{0}{}
 {92}{E:}{}{1}{}{0}{}
-{93}{¡Oh, estoy tan preocupada! Por favor, encontradle, @pcname@. Rezo para que esté bien.}{¡Oh, estoy tan preocupada! Por favor, encontradle, @pcname@. Rezo para que esté bien.}{}{}{}{}
-{94}{Seguiré con mi búsqueda.}{}{5}{}{0}{}
-{95}{Yo ir buscar más.}{}{-4}{}{0}{}
+{93}{Â¡Oh, estoy tan preocupada! Por favor, encontradle, @pcname@. Rezo para que estÃ© bien.}{Â¡Oh, estoy tan preocupada! Por favor, encontradle, @pcname@. Rezo para que estÃ© bien.}{}{}{}{}
+{94}{SeguirÃ© con mi bÃºsqueda.}{}{5}{}{0}{}
+{95}{Yo ir buscar mÃ¡s.}{}{-4}{}{0}{}
 {96}{E:}{}{1}{}{0}{}
-{97}{¿Qué noticias? ¿Dónde está?}{¿Qué noticias? ¿Dónde está?}{}{}{}{}
+{97}{Â¿QuÃ© noticias? Â¿DÃ³nde estÃ¡?}{Â¿QuÃ© noticias? Â¿DÃ³nde estÃ¡?}{}{}{}{}
 {98}{Lo siento. Fue asesinado por una de las bestias que merodean por el bosque.}{}{5}{gf 2316 1}{103}{qu1119 4}
-{99}{Sigue desaparecido. Encontré este diario. No tiene buena pinta...}{}{5}{gf 2316 0}{145}{}
-{100}{Yo sentir. Liam muerto. Una bestia extraña matar él.}{}{-4}{gf 2316 1}{103}{qu1119 4}
-{101}{Yo no encontrar él. Pero yo encontrar libro. Yo no creer que él vivo...}{}{-4}{gf 2316 0}{145}{}
+{99}{Sigue desaparecido. EncontrÃ© este diario. No tiene buena pinta...}{}{5}{gf 2316 0}{145}{}
+{100}{Yo sentir. Liam muerto. Una bestia extraÃ±a matar Ã©l.}{}{-4}{gf 2316 1}{103}{qu1119 4}
+{101}{Yo no encontrar Ã©l. Pero yo encontrar libro. Yo no creer que Ã©l vivo...}{}{-4}{gf 2316 0}{145}{}
 {102}{E:}{}{1}{}{0}{}
-{103}{¡¡¡NO!!! [Lanza un grito desgarrador] ¡Mi niño! ¡Mi pobre niño! [Solloza con la cara en el delantal.] ... Estoy completamente sola. No me queda nadie más... Nadie...}{¡¡¡NO!!! [Lanza un grito desgarrador] ¡Mi niño! ¡Mi pobre niño! [Solloza con la cara en el delantal.] ... Estoy completamente sola. No me queda nadie más... Nadie...}{}{}{}{}
-{104}{Murió tratando de detener a las criaturas. Es un héroe.}{}{5}{gf2316 1}{109}{}
-{105}{Ya sé que suena poco probable... Pero puede que siga vivo... }{}{5}{gf2316 0}{149}{}
-{106}{Él morir en lucha con monstruos malos. Él ser héroe.}{}{-4}{gf2316 1}{109}{}
-{107}{Yo saber tú estar triste... Pero igual él seguir vivo... igual...}{}{-4}{gf2316 0}{149}{}
+{103}{Â¡Â¡Â¡NO!!! [Lanza un grito desgarrador] Â¡Mi niÃ±o! Â¡Mi pobre niÃ±o! [Solloza con la cara en el delantal.] ... Estoy completamente sola. No me queda nadie mÃ¡s... Nadie...}{Â¡Â¡Â¡NO!!! [Lanza un grito desgarrador] Â¡Mi niÃ±o! Â¡Mi pobre niÃ±o! [Solloza con la cara en el delantal.] ... Estoy completamente sola. No me queda nadie mÃ¡s... Nadie...}{}{}{}{}
+{104}{MuriÃ³ tratando de detener a las criaturas. Es un hÃ©roe.}{}{5}{gf2316 1}{109}{}
+{105}{Ya sÃ© que suena poco probable... Pero puede que siga vivo... }{}{5}{gf2316 0}{149}{}
+{106}{Ã‰l morir en lucha con monstruos malos. Ã‰l ser hÃ©roe.}{}{-4}{gf2316 1}{109}{}
+{107}{Yo saber tÃº estar triste... Pero igual Ã©l seguir vivo... igual...}{}{-4}{gf2316 0}{149}{}
 {108}{E:}{}{1}{}{0}{}
-{109}{¡Pero le mataron, y ellas siguen por ahí! [Solloza.] Su muerte fue en vano...}{¡Pero le mataron, y ellas siguen por ahí! [Solloza.] Su muerte fue en vano...}{}{}{}{}
+{109}{Â¡Pero le mataron, y ellas siguen por ahÃ­! [Solloza.] Su muerte fue en vano...}{Â¡Pero le mataron, y ellas siguen por ahÃ­! [Solloza.] Su muerte fue en vano...}{}{}{}{}
 {110}{No. No en vano. Gracias a su invento pude destruirlas.}{}{5}{qu1120 4}{115}{}
-{111}{No. No vano... Él tener cosa que ayudar yo a parar bestias del todo...}{}{-4}{qu1120 4}{115}{}
-{112}{Pero murió valientemente. Intentando detener a las bestias.}{}{5}{qa1120 1, qb1120 2}{163}{}
-{113}{Pero él morir héroe...  él intentar parar a bestias malas...}{}{-4}{qa1120 1, qb1120 2}{163}{}
+{111}{No. No vano... Ã‰l tener cosa que ayudar yo a parar bestias del todo...}{}{-4}{qu1120 4}{115}{}
+{112}{Pero muriÃ³ valientemente. Intentando detener a las bestias.}{}{5}{qa1120 1, qb1120 2}{163}{}
+{113}{Pero Ã©l morir hÃ©roe...  Ã©l intentar parar a bestias malas...}{}{-4}{qa1120 1, qb1120 2}{163}{}
 {114}{E:}{}{1}{}{0}{}
-{115}{¿De verdad? [Solloza.] ¿...Su muerte no fue en vano?}{¿De verdad? [Solloza.] ¿...Su muerte no fue en vano?}{}{}{}{re +15}
-{116}{¡De no ser por vuestro hijo, esta ciudad habría sido invadida por las bestias!}{}{5}{in 5240}{123}{}
-{117}{¡De no ser por vuestro hijo, esta ciudad habría sido invadida por las bestias!}{}{5}{ni 5240, ta-1}{137}{}
-{118}{¡De no ser por vuestro hijo, esta ciudad habría sido invadida por las bestias!}{}{5}{ni 5240, ta 2}{141}{}
-{119}{¡Aquí ciudad ser invadida por bestias si no ser por él!}{}{-4}{ni 5240, ta-1}{137}{}
-{120}{¡Aquí ciudad ser invadida por bestias si no ser por él!}{}{-4}{ni 5240, ta 2}{141}{}
-{121}{¡Aquí ciudad ser invadida por bestias si no ser por él!}{}{-4}{in 5240}{123}{}
+{115}{Â¿De verdad? [Solloza.] Â¿...Su muerte no fue en vano?}{Â¿De verdad? [Solloza.] Â¿...Su muerte no fue en vano?}{}{}{}{re +15}
+{116}{Â¡De no ser por vuestro hijo, esta ciudad habrÃ­a sido invadida por las bestias!}{}{5}{in 5240}{123}{}
+{117}{Â¡De no ser por vuestro hijo, esta ciudad habrÃ­a sido invadida por las bestias!}{}{5}{ni 5240, ta-1}{137}{}
+{118}{Â¡De no ser por vuestro hijo, esta ciudad habrÃ­a sido invadida por las bestias!}{}{5}{ni 5240, ta 2}{141}{}
+{119}{Â¡AquÃ­ ciudad ser invadida por bestias si no ser por Ã©l!}{}{-4}{ni 5240, ta-1}{137}{}
+{120}{Â¡AquÃ­ ciudad ser invadida por bestias si no ser por Ã©l!}{}{-4}{ni 5240, ta 2}{141}{}
+{121}{Â¡AquÃ­ ciudad ser invadida por bestias si no ser por Ã©l!}{}{-4}{in 5240}{123}{}
 {122}{E:}{}{1}{}{0}{}
 {123}{Le voy a echar tanto de menos. Por lo menos su muerte no fue en vano.}{Le voy a echar tanto de menos. Por lo menos su muerte no fue en vano.}{}{}{}{}
-{124}{Tomad. Encontré su diario en el taller. Él quería que lo tuvieseis.}{}{5}{in 5240, ta-1}{129}{in 5240, qu1119 4}
-{125}{Tomad. Encontré su diario en el taller. Él quería que lo tuvieseis.}{}{5}{in 5240, ta 2}{133}{in 5240, qu1119 4}
-{126}{Yo encontrar este diario en taller. Aquí decir él querer tú tener.}{}{-4}{in 5240, ta-1}{129}{in 5240, qu1119 4}
-{127}{Yo encontrar este diario en taller. Aquí decir él querer tú tener.}{}{-4}{in 5240, ta 2}{133}{in 5240, qu1119 4}
+{124}{Tomad. EncontrÃ© su diario en el taller. Ã‰l querÃ­a que lo tuvieseis.}{}{5}{in 5240, ta-1}{129}{in 5240, qu1119 4}
+{125}{Tomad. EncontrÃ© su diario en el taller. Ã‰l querÃ­a que lo tuvieseis.}{}{5}{in 5240, ta 2}{133}{in 5240, qu1119 4}
+{126}{Yo encontrar este diario en taller. AquÃ­ decir Ã©l querer tÃº tener.}{}{-4}{in 5240, ta-1}{129}{in 5240, qu1119 4}
+{127}{Yo encontrar este diario en taller. AquÃ­ decir Ã©l querer tÃº tener.}{}{-4}{in 5240, ta 2}{133}{in 5240, qu1119 4}
 {128}{E:}{}{1}{}{0}{}
-{129}{[Apretándolo con fuerza contra ella.] Gracias. Gracias por correr tantos riesgos para traérmelo. Tomad. Coged esta daga, una pequeña muestra de mi gratitud.}{[Apretándolo con fuerza contra ella.] Gracias. Gracias por correr tantos riesgos para traérmelo. Tomad. Coged esta daga, una pequeña muestra de mi gratitud.}{}{}{}{in -2023}
-{130}{Gracias. Lamento vuestra pérdida. Adiós.}{}{5}{}{0}{}
-{131}{Gra-cias. Yo sentir él morir. A-diós.}{}{-4}{}{0}{}
+{129}{[ApretÃ¡ndolo con fuerza contra ella.] Gracias. Gracias por correr tantos riesgos para traÃ©rmelo. Tomad. Coged esta daga, una pequeÃ±a muestra de mi gratitud.}{[ApretÃ¡ndolo con fuerza contra ella.] Gracias. Gracias por correr tantos riesgos para traÃ©rmelo. Tomad. Coged esta daga, una pequeÃ±a muestra de mi gratitud.}{}{}{}{in -2023}
+{130}{Gracias. Lamento vuestra pÃ©rdida. AdiÃ³s.}{}{5}{}{0}{}
+{131}{Gra-cias. Yo sentir Ã©l morir. A-diÃ³s.}{}{-4}{}{0}{}
 {132}{E:}{}{1}{}{0}{}
-{133}{[Apretándolo con fuerza contra ella.] Gracias. Gracias por correr tantos riesgos para traérmelo. Tomad. Coged este sombrero, como una pequeña muestra de mi gratitud. Es uno de los primeros inventos de Liam.}{[Apretándolo con fuerza contra ella.] Gracias. Gracias por correr tantos riesgos para traérmelo. Tomad. Coged este sombrero, como una pequeña muestra de mi gratitud. Es uno de los primeros inventos de Liam.}{}{}{}{in -2856}
-{134}{Gracias. Lamento vuestra pérdida. Adiós.}{}{5}{}{0}{}
-{135}{Gra-cias. Yo sentir él morir. A-diós.}{}{-4}{}{0}{}
+{133}{[ApretÃ¡ndolo con fuerza contra ella.] Gracias. Gracias por correr tantos riesgos para traÃ©rmelo. Tomad. Coged este sombrero, como una pequeÃ±a muestra de mi gratitud. Es uno de los primeros inventos de Liam.}{[ApretÃ¡ndolo con fuerza contra ella.] Gracias. Gracias por correr tantos riesgos para traÃ©rmelo. Tomad. Coged este sombrero, como una pequeÃ±a muestra de mi gratitud. Es uno de los primeros inventos de Liam.}{}{}{}{in -2856}
+{134}{Gracias. Lamento vuestra pÃ©rdida. AdiÃ³s.}{}{5}{}{0}{}
+{135}{Gra-cias. Yo sentir Ã©l morir. A-diÃ³s.}{}{-4}{}{0}{}
 {136}{E:}{}{1}{}{0}{}
-{137}{Gracias. Gracias por correr tantos riesgos para traérmelo. Tomad. Coged esta daga, una pequeña muestra de mi gratitud.}{Gracias. Gracias por correr tantos riesgos para traérmelo. Tomad. Coged esta daga, una pequeña muestra de mi gratitud.}{}{}{}{in -2023}
-{138}{Gracias. Lamento vuestra pérdida. Adiós.}{}{5}{}{0}{}
-{139}{Gra-cias. Yo sentir él morir. A-diós.}{}{-4}{}{0}{}
+{137}{Gracias. Gracias por correr tantos riesgos para traÃ©rmelo. Tomad. Coged esta daga, una pequeÃ±a muestra de mi gratitud.}{Gracias. Gracias por correr tantos riesgos para traÃ©rmelo. Tomad. Coged esta daga, una pequeÃ±a muestra de mi gratitud.}{}{}{}{in -2023}
+{138}{Gracias. Lamento vuestra pÃ©rdida. AdiÃ³s.}{}{5}{}{0}{}
+{139}{Gra-cias. Yo sentir Ã©l morir. A-diÃ³s.}{}{-4}{}{0}{}
 {140}{E:}{}{1}{}{0}{}
-{141}{Gracias. Gracias por correr tantos riesgos para traérmelo. Tomad. Coged este sombrero, como una pequeña muestra de mi gratitud. Es uno de los primeros inventos de Liam.}{Gracias. Gracias por correr tantos riesgos para traérmelo. Tomad. Coged este sombrero, como una pequeña muestra de mi gratitud. Es uno de los primeros inventos de Liam.}{}{}{}{in -2856}
-{142}{Gracias. Lamento vuestra pérdida. Adiós.}{}{5}{}{0}{}
-{143}{Gra-cias. Yo sentir él morir. A-diós.}{}{-4}{}{0}{}
+{141}{Gracias. Gracias por correr tantos riesgos para traÃ©rmelo. Tomad. Coged este sombrero, como una pequeÃ±a muestra de mi gratitud. Es uno de los primeros inventos de Liam.}{Gracias. Gracias por correr tantos riesgos para traÃ©rmelo. Tomad. Coged este sombrero, como una pequeÃ±a muestra de mi gratitud. Es uno de los primeros inventos de Liam.}{}{}{}{in -2856}
+{142}{Gracias. Lamento vuestra pÃ©rdida. AdiÃ³s.}{}{5}{}{0}{}
+{143}{Gra-cias. Yo sentir Ã©l morir. A-diÃ³s.}{}{-4}{}{0}{}
 {144}{E:}{}{1}{}{0}{}
-{145}{¡¡¡NO!!! No puede estar muerto... ¡No puede ser! ¡Dadme ese diario! [Lo toma, hojeándolo rápidamente] ¡Oh...! ¡Mi pobre niño! ¡¿¡Qué has hecho!?! ¡Siempre intentando salvar al mundo! [Levanta la mirada hacia ti] ¿No encontrasteis rastro de él?}{¡¡¡NO!!! No puede estar muerto... ¡No puede ser! ¡Dadme ese diario! [Lo toma, hojeándolo rápidamente] ¡Oh...! ¡Mi pobre niño! ¡¿¡Qué has hecho!?! ¡Siempre intentando salvar al mundo! [Levanta la mirada hacia ti] ¿No encontrasteis rastro de él?}{}{}{}{}
+{145}{Â¡Â¡Â¡NO!!! No puede estar muerto... Â¡No puede ser! Â¡Dadme ese diario! [Lo toma, hojeÃ¡ndolo rÃ¡pidamente] Â¡Oh...! Â¡Mi pobre niÃ±o! Â¡Â¿Â¡QuÃ© has hecho!?! Â¡Siempre intentando salvar al mundo! [Levanta la mirada hacia ti] Â¿No encontrasteis rastro de Ã©l?}{Â¡Â¡Â¡NO!!! No puede estar muerto... Â¡No puede ser! Â¡Dadme ese diario! [Lo toma, hojeÃ¡ndolo rÃ¡pidamente] Â¡Oh...! Â¡Mi pobre niÃ±o! Â¡Â¿Â¡QuÃ© has hecho!?! Â¡Siempre intentando salvar al mundo! [Levanta la mirada hacia ti] Â¿No encontrasteis rastro de Ã©l?}{}{}{}{}
 {146}{No. No le vi. Pero hay muchas criaturas peligrosas...}{}{5}{}{149}{}
-{147}{Yo no ver a él. Pero yo ver muchas bestias mortiferias... }{}{-4}{}{149}{}
+{147}{Yo no ver a Ã©l. Pero yo ver muchas bestias mortiferias... }{}{-4}{}{149}{}
 {148}{E:}{}{1}{}{0}{}
-{149}{Tengo esperanzas de que todavía esté vivo. ¿Continuareis buscándole? Su diario menciona un portal... ¿Estaríais dispuesto a buscarle allí, y a intentar destruirlo?}{Tengo esperanzas de que todavía esté vivo. ¿Continuareis buscándole? Su diario menciona un portal... ¿Estaríais dispuesta a buscarle allí, y a intentar destruirlo?}{}{}{}{}
-{150}{Sí. Continuaré mi búsqueda. Regresaré.}{}{5}{}{0}{qu1120 2}
-{151}{No me siento con ánimos para esa tarea. Lo siento. Adiós.}{}{5}{}{0}{}
-{152}{Sí-í. Yo ir buscar más. Yo volver.}{}{-4}{}{0}{qu1120 2}
-{153}{Yo no estar para eso. Yo sentir. A-diós.}{}{-4}{}{0}{}
+{149}{Tengo esperanzas de que todavÃ­a estÃ© vivo. Â¿Continuareis buscÃ¡ndole? Su diario menciona un portal... Â¿EstarÃ­ais dispuesto a buscarle allÃ­, y a intentar destruirlo?}{Tengo esperanzas de que todavÃ­a estÃ© vivo. Â¿Continuareis buscÃ¡ndole? Su diario menciona un portal... Â¿EstarÃ­ais dispuesta a buscarle allÃ­, y a intentar destruirlo?}{}{}{}{}
+{150}{SÃ­. ContinuarÃ© mi bÃºsqueda. RegresarÃ©.}{}{5}{}{0}{qu1120 2}
+{151}{No me siento con Ã¡nimos para esa tarea. Lo siento. AdiÃ³s.}{}{5}{}{0}{}
+{152}{SÃ­-Ã­. Yo ir buscar mÃ¡s. Yo volver.}{}{-4}{}{0}{qu1120 2}
+{153}{Yo no estar para eso. Yo sentir. A-diÃ³s.}{}{-4}{}{0}{}
 {154}{E:}{}{1}{}{0}{}
-{155}{¿Su diario? Entonces habéis estado en su taller. Traed, dejadme verlo... [Toma el libro, empezando a pasar las páginas. Su cara palidece al llegar a la última entrada.] ¡Oh, no! ¡Mi pobre niño! ¡¿¡Qué has hecho!?! [Levanta la mirada hacia ti] ¿No encontrasteis rastro de él?}{¿Su diario? Entonces habéis estado en su taller. Traed, dejadme verlo... [Toma el libro, empezando a pasar las páginas. Su cara palidece al llegar a la última entrada.] ¡Oh, no! ¡Mi pobre niño! ¡¿¡Qué has hecho!?! [Levanta la mirada hacia ti] ¿No encontrasteis rastro de él?}{}{}{}{in 5240, qu1119 4}
+{155}{Â¿Su diario? Entonces habÃ©is estado en su taller. Traed, dejadme verlo... [Toma el libro, empezando a pasar las pÃ¡ginas. Su cara palidece al llegar a la Ãºltima entrada.] Â¡Oh, no! Â¡Mi pobre niÃ±o! Â¡Â¿Â¡QuÃ© has hecho!?! [Levanta la mirada hacia ti] Â¿No encontrasteis rastro de Ã©l?}{Â¿Su diario? Entonces habÃ©is estado en su taller. Traed, dejadme verlo... [Toma el libro, empezando a pasar las pÃ¡ginas. Su cara palidece al llegar a la Ãºltima entrada.] Â¡Oh, no! Â¡Mi pobre niÃ±o! Â¡Â¿Â¡QuÃ© has hecho!?! [Levanta la mirada hacia ti] Â¿No encontrasteis rastro de Ã©l?}{}{}{}{in 5240, qu1119 4}
 {156}{No. Lo siento. El taller llevaba desierto un tiempo.}{}{5}{}{149}{}
-{157}{No. Yo sentir. Taller llevar vacío mucho tiempo...}{}{-4}{}{149}{}
+{157}{No. Yo sentir. Taller llevar vacÃ­o mucho tiempo...}{}{-4}{}{149}{}
 {158}{E:}{}{1}{}{0}{}
-{159}{¡Oh no! ¡¿¡Qué ha ocurrido!?! Dejadme ver su diario... [Toma el libro, empezando a pasar las páginas. Su cara palidece al llegar a la última entrada.] ¡Oh, no! ¡Mi pobre niño! ¡¿¡Qué has hecho!?! [Levanta la mirada hacia ti] ¿No encontrasteis rastro de él?}{¡Oh no! ¡¿¡Qué ha ocurrido!?! Dejadme ver su diario... [Toma el libro, empezando a pasar las páginas. Su cara palidece al llegar a la última entrada.] ¡Oh, no! ¡Mi pobre niño! ¡¿¡Qué has hecho!?! [Levanta la mirada hacia ti] ¿No encontrasteis rastro de él?}{}{}{}{in 5240, qu1119 4}
-{160}{Lamento decir que encontré su cuerpo... Estaba al lado del portal.}{}{5}{}{103}{}
-{161}{Yo sentir. Yo ver él muerto. Él muerto cerca de portal.}{}{-4}{}{103}{}
+{159}{Â¡Oh no! Â¡Â¿Â¡QuÃ© ha ocurrido!?! Dejadme ver su diario... [Toma el libro, empezando a pasar las pÃ¡ginas. Su cara palidece al llegar a la Ãºltima entrada.] Â¡Oh, no! Â¡Mi pobre niÃ±o! Â¡Â¿Â¡QuÃ© has hecho!?! [Levanta la mirada hacia ti] Â¿No encontrasteis rastro de Ã©l?}{Â¡Oh no! Â¡Â¿Â¡QuÃ© ha ocurrido!?! Dejadme ver su diario... [Toma el libro, empezando a pasar las pÃ¡ginas. Su cara palidece al llegar a la Ãºltima entrada.] Â¡Oh, no! Â¡Mi pobre niÃ±o! Â¡Â¿Â¡QuÃ© has hecho!?! [Levanta la mirada hacia ti] Â¿No encontrasteis rastro de Ã©l?}{}{}{}{in 5240, qu1119 4}
+{160}{Lamento decir que encontrÃ© su cuerpo... Estaba al lado del portal.}{}{5}{}{103}{}
+{161}{Yo sentir. Yo ver Ã©l muerto. Ã‰l muerto cerca de portal.}{}{-4}{}{103}{}
 {162}{E:}{}{1}{}{0}{}
-{163}{¿Pero las bestias siguen vagando por el bosque? ¿Qué vamos a hacer? [Solloza.] Mi niño se ha ido... Él era nuestra mayor esperanza contra estos extraños enemigos. ¿Quién nos salvará ahora? ¿Quién cerrará ese portal y detendrá a las bestias?}{¿Pero las bestias siguen vagando por el bosque? ¿Qué vamos a hacer? [Solloza.] Mi niño se ha ido... Él era nuestra mayor esperanza contra estos extraños enemigos. ¿Quién nos salvará ahora? ¿Quién cerrará ese portal y detendrá a las bestias?}{}{}{}{}
-{164}{Yo lo haré. Iré a cerrar el portal y volveré pronto.}{}{5}{}{0}{qu1120 2}
-{165}{Rezo para que encontréis a alguien pronto. Las bestias se están haciendo más fuertes.}{}{5}{}{0}{}
-{166}{¡Yo hacer! Yo ir cerrar... ¡Yo salvar todos!}{}{-4}{}{0}{qu1120 2}
-{167}{Yo esperar vosotros encontrar alguien bueno. ¡Cosas hacerse más grandes!}{}{-4}{}{0}{}
+{163}{Â¿Pero las bestias siguen vagando por el bosque? Â¿QuÃ© vamos a hacer? [Solloza.] Mi niÃ±o se ha ido... Ã‰l era nuestra mayor esperanza contra estos extraÃ±os enemigos. Â¿QuiÃ©n nos salvarÃ¡ ahora? Â¿QuiÃ©n cerrarÃ¡ ese portal y detendrÃ¡ a las bestias?}{Â¿Pero las bestias siguen vagando por el bosque? Â¿QuÃ© vamos a hacer? [Solloza.] Mi niÃ±o se ha ido... Ã‰l era nuestra mayor esperanza contra estos extraÃ±os enemigos. Â¿QuiÃ©n nos salvarÃ¡ ahora? Â¿QuiÃ©n cerrarÃ¡ ese portal y detendrÃ¡ a las bestias?}{}{}{}{}
+{164}{Yo lo harÃ©. IrÃ© a cerrar el portal y volverÃ© pronto.}{}{5}{}{0}{qu1120 2}
+{165}{Rezo para que encontrÃ©is a alguien pronto. Las bestias se estÃ¡n haciendo mÃ¡s fuertes.}{}{5}{}{0}{}
+{166}{Â¡Yo hacer! Yo ir cerrar... Â¡Yo salvar todos!}{}{-4}{}{0}{qu1120 2}
+{167}{Yo esperar vosotros encontrar alguien bueno. Â¡Cosas hacerse mÃ¡s grandes!}{}{-4}{}{0}{}
 {168}{E:}{}{1}{}{0}{}
-{169}{Gracias, @pcname@. Os estaré eternamente agradecida.}{Gracias, @pcname@. Os estaré eternamente agradecida.}{}{re -80}{}{re +5, lf5 1}
+{169}{Gracias, @pcname@. Os estarÃ© eternamente agradecida.}{Gracias, @pcname@. Os estarÃ© eternamente agradecida.}{}{re -80}{}{re +5, lf5 1}
 {170}{E:}{}{1}{}{0}{}
 

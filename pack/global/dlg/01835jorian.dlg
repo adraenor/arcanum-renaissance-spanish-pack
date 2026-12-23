@@ -1,55 +1,55 @@
-{1}{[Esta anciana y marchita figura no reacciona ante tu llegada. Ni siquiera estás seguro de que te haya visto.]}{[Esta anciana y marchita figura no reacciona ante tu llegada. Ni siquiera estás segura de que te haya visto.]}{}{}{}{ }
-{2}{Eh, ¿disculpad?}{}{5}{}{10}{lf1 1 }
-{3}{¿Uhghuh?}{}{-4}{}{10}{lf1 1 }
-{10}{Ah, sois el viajero. Habéis venido a hablar con Simeon Tor.}{Ah, sois la viajera. Habéis venido a hablar con Simeon Tor.}{}{}{}{ }
-{11}{¿Ah, sí?}{}{5}{}{20}{ }
-{12}{¿Huh?}{}{-4}{}{90}{ }
-{20}{[Una irónica sonrisa cruza su rostro. Continúa hablando como si no hubieras dicho nada.] Antes de que podáis verle, debéis hacer algo por mí, primero.}{[Una irónica sonrisa cruza su rostro. Continúa hablando como si no hubieras dicho nada.] Antes de que podáis verle, debéis hacer algo por mí, primero.}{}{}{}{ }
-{21}{¡Necesito información vital! ¡Está en juego el destino de Arcanum!}{}{5}{}{30}{ }
-{22}{Por favor, señor, estoy buscando una información de extrema importancia.}{}{5}{}{30}{ }
+{1}{[Esta anciana y marchita figura no reacciona ante tu llegada. Ni siquiera estÃ¡s seguro de que te haya visto.]}{[Esta anciana y marchita figura no reacciona ante tu llegada. Ni siquiera estÃ¡s segura de que te haya visto.]}{}{}{}{ }
+{2}{Eh, Â¿disculpad?}{}{5}{}{10}{lf1 1 }
+{3}{Â¿Uhghuh?}{}{-4}{}{10}{lf1 1 }
+{10}{Ah, sois el viajero. HabÃ©is venido a hablar con Simeon Tor.}{Ah, sois la viajera. HabÃ©is venido a hablar con Simeon Tor.}{}{}{}{ }
+{11}{Â¿Ah, sÃ­?}{}{5}{}{20}{ }
+{12}{Â¿Huh?}{}{-4}{}{90}{ }
+{20}{[Una irÃ³nica sonrisa cruza su rostro. ContinÃºa hablando como si no hubieras dicho nada.] Antes de que podÃ¡is verle, debÃ©is hacer algo por mÃ­, primero.}{[Una irÃ³nica sonrisa cruza su rostro. ContinÃºa hablando como si no hubieras dicho nada.] Antes de que podÃ¡is verle, debÃ©is hacer algo por mÃ­, primero.}{}{}{}{ }
+{21}{Â¡Necesito informaciÃ³n vital! Â¡EstÃ¡ en juego el destino de Arcanum!}{}{5}{}{30}{ }
+{22}{Por favor, seÃ±or, estoy buscando una informaciÃ³n de extrema importancia.}{}{5}{}{30}{ }
 {30}{Puede ser.}{Puede ser.}{}{}{}{ }
-{31}{¡Pero si me ha enviado Nasrudin! ¡No tengo mucho tiempo!}{}{5}{}{40}{ }
+{31}{Â¡Pero si me ha enviado Nasrudin! Â¡No tengo mucho tiempo!}{}{5}{}{40}{ }
 {32}{Vale, decidme lo que tengo que hacer.}{}{5}{}{70}{ }
-{40}{Yo no lo veo así.}{Yo no lo veo así.}{}{}{}{ }
-{41}{Entonces, ¿sabéis lo que estoy haciendo?}{}{5}{}{50}{ }
+{40}{Yo no lo veo asÃ­.}{Yo no lo veo asÃ­.}{}{}{}{ }
+{41}{Entonces, Â¿sabÃ©is lo que estoy haciendo?}{}{5}{}{50}{ }
 {50}{Tal vez.}{Tal vez.}{}{}{}{ }
-{51}{¡Pues dejadme entrar, y dejaos ya de juegos!}{}{5}{}{60}{ }
+{51}{Â¡Pues dejadme entrar, y dejaos ya de juegos!}{}{5}{}{60}{ }
 {52}{En ese caso, por favor dejadme entrar, os lo ruego.}{}{5}{}{60}{ }
-{60}{Esto no funciona así.}{Esto no funciona así.}{}{}{}{ }
+{60}{Esto no funciona asÃ­.}{Esto no funciona asÃ­.}{}{}{}{ }
 {61}{Vale, decidme lo que tengo que hacer.}{}{5}{}{70}{ }
 {62}{Esto funciona como que te sacudo hasta que me dejes pasar.}{}{5}{}{100}{ }
-{70}{Id y contemplad el mural de la entrada principal. Está cerca de un círculo luminoso en el suelo, estoy seguro de que habéis pasado por allí al venir. Y luego podéis entrar a ver a Simeon Tor.}{Id y contemplad el mural de la entrada principal. Está cerca de un círculo luminoso en el suelo, estoy seguro de que habéis pasado por allí al venir. Y luego podéis entrar a ver a Simeon Tor.}{}{}{}{ru2155 }
-{71}{¿Eso es todo? ¿Ir a mirar un mural? Pero, ¿por qué?}{}{5}{}{80}{ }
-{72}{Vale. Iré a mirarlo.}{}{5}{}{0}{ }
+{70}{Id y contemplad el mural de la entrada principal. EstÃ¡ cerca de un cÃ­rculo luminoso en el suelo, estoy seguro de que habÃ©is pasado por allÃ­ al venir. Y luego podÃ©is entrar a ver a Simeon Tor.}{Id y contemplad el mural de la entrada principal. EstÃ¡ cerca de un cÃ­rculo luminoso en el suelo, estoy seguro de que habÃ©is pasado por allÃ­ al venir. Y luego podÃ©is entrar a ver a Simeon Tor.}{}{}{}{ru2155 }
+{71}{Â¿Eso es todo? Â¿Ir a mirar un mural? Pero, Â¿por quÃ©?}{}{5}{}{80}{ }
+{72}{Vale. IrÃ© a mirarlo.}{}{5}{}{0}{ }
 {73}{Fale.}{}{-4}{}{0}{ }
 {74}{Ya he mirado el mural.}{}{5}{gf2375 1}{0}{gf2375 0, fl 170}
 {75}{Yo ya mirado dibujos.}{}{-4}{gf2375 1}{0}{gf2375 0, fl 170}
-{80}{Porque eso es lo que tenéis que hacer.}{Porque eso es lo que tenéis que hacer.}{}{}{}{ }
-{81}{Vale. Iré a mirarlo.}{}{5}{}{0}{ }
-{82}{¡Ya me he cansado de estas tonterías místicas! ¡Déjame pasar o morirás!}{}{5}{}{110}{ }
+{80}{Porque eso es lo que tenÃ©is que hacer.}{Porque eso es lo que tenÃ©is que hacer.}{}{}{}{ }
+{81}{Vale. IrÃ© a mirarlo.}{}{5}{}{0}{ }
+{82}{Â¡Ya me he cansado de estas tonterÃ­as mÃ­sticas! Â¡DÃ©jame pasar o morirÃ¡s!}{}{5}{}{110}{ }
 {88}{Pero si ya he contemplado el mural.}{}{5}{gf2375 1}{0}{gf2375 0, fl 170}
 {89}{Yo ya mirado dibujos.}{}{-4}{gf2375 1}{0}{gf2375 0, fl 170}
-{90}{[La anciana y marchita figura parece sobresaltarse.] ¡Eres un imbécil! ¡Esto no estaba previsto!}{[La anciana, marchita figura parece sobresaltarse.] ¡Eres una imbécil! ¡Esto no estaba previsto!}{}{}{}{ }
+{90}{[La anciana y marchita figura parece sobresaltarse.] Â¡Eres un imbÃ©cil! Â¡Esto no estaba previsto!}{[La anciana, marchita figura parece sobresaltarse.] Â¡Eres una imbÃ©cil! Â¡Esto no estaba previsto!}{}{}{}{ }
 {92}{Yo no imbiecil.}{}{-4}{}{70}{ }
-{100}{Me hacéis gracia. [No parece que le haga ninguna gracia.] Debéis ir y contemplar el mural de la entrada principal. Está cerca de un círculo luminoso en el suelo, estoy seguro de que habéis pasado por allí al venir. Y luego podéis entrar a ver a Simeon Tor.}{Me hacéis gracia. [No parece que le haga ninguna gracia.] Debéis ir y contemplar el mural de la entrada principal. Está cerca de un círculo luminoso en el suelo, estoy seguro de que habéis pasado por allí al venir. Y luego podéis entrar a ver a Simeon Tor.}{}{}{}{ru2155 }
-{101}{¿Eso es todo? ¿Ir a mirar un mural? Pero, ¿por qué?}{}{5}{}{80}{ }
-{102}{Vale. Iré a mirarlo.}{}{5}{}{0}{ }
+{100}{Me hacÃ©is gracia. [No parece que le haga ninguna gracia.] DebÃ©is ir y contemplar el mural de la entrada principal. EstÃ¡ cerca de un cÃ­rculo luminoso en el suelo, estoy seguro de que habÃ©is pasado por allÃ­ al venir. Y luego podÃ©is entrar a ver a Simeon Tor.}{Me hacÃ©is gracia. [No parece que le haga ninguna gracia.] DebÃ©is ir y contemplar el mural de la entrada principal. EstÃ¡ cerca de un cÃ­rculo luminoso en el suelo, estoy seguro de que habÃ©is pasado por allÃ­ al venir. Y luego podÃ©is entrar a ver a Simeon Tor.}{}{}{}{ru2155 }
+{101}{Â¿Eso es todo? Â¿Ir a mirar un mural? Pero, Â¿por quÃ©?}{}{5}{}{80}{ }
+{102}{Vale. IrÃ© a mirarlo.}{}{5}{}{0}{ }
 {103}{Lo de darte una paliza sonada lo digo en serio, idiota.}{}{5}{}{110}{ }
-{110}{[Ahora, parece que le hace gracia.] Entonces, Arcanum perderá a su salvador en un horrible y violento final.}{[Ahora, parece que le hace gracia.] Entonces, Arcanum perderá a su salvadora en un horrible y violento final.}{}{}{}{ }
-{111}{A lo mejor tenéis razón. Iré a ver el mural.}{}{5}{lf2 0}{0}{ }
-{112}{¡Empecemos a luchar, viejo!}{}{5}{}{0}{co }
-{113}{A lo mejor tenéis razón. Buenos días.}{}{5}{lf2 1}{0}{ }
-{120}{No habéis contemplado el mural.}{No habéis contemplado el mural.}{}{}{}{ }
-{130}{Habéis visto el mural. Ahora podéis entrar a hablar con Simeon Tor.}{Habéis visto el mural. Ahora podéis entrar a hablar con Simeon Tor.}{}{}{}{gf2376 1, lf3 1 }
-{131}{Pero, ¿por qué me habéis hecho mirar el mural?}{}{5}{}{140}{ }
-{132}{Gracias. Buenos días.}{}{5}{}{0}{ }
+{110}{[Ahora, parece que le hace gracia.] Entonces, Arcanum perderÃ¡ a su salvador en un horrible y violento final.}{[Ahora, parece que le hace gracia.] Entonces, Arcanum perderÃ¡ a su salvadora en un horrible y violento final.}{}{}{}{ }
+{111}{A lo mejor tenÃ©is razÃ³n. IrÃ© a ver el mural.}{}{5}{lf2 0}{0}{ }
+{112}{Â¡Empecemos a luchar, viejo!}{}{5}{}{0}{co }
+{113}{A lo mejor tenÃ©is razÃ³n. Buenos dÃ­as.}{}{5}{lf2 1}{0}{ }
+{120}{No habÃ©is contemplado el mural.}{No habÃ©is contemplado el mural.}{}{}{}{ }
+{130}{HabÃ©is visto el mural. Ahora podÃ©is entrar a hablar con Simeon Tor.}{HabÃ©is visto el mural. Ahora podÃ©is entrar a hablar con Simeon Tor.}{}{}{}{gf2376 1, lf3 1 }
+{131}{Pero, Â¿por quÃ© me habÃ©is hecho mirar el mural?}{}{5}{}{140}{ }
+{132}{Gracias. Buenos dÃ­as.}{}{5}{}{0}{ }
 {133}{E:}{}{-4}{}{0}{ }
-{140}{Porque eso es lo que teníais que hacer.}{Porque eso es lo que teníais que hacer.}{}{}{}{ }
-{141}{¡Eso no es una respuesta!}{}{5}{}{150}{ }
-{142}{Ya veo que esto no lleva a ninguna parte. Buenos días.}{}{5}{}{0}{ }
-{150}{Es la única respuesta que hay.}{Es la única respuesta que hay.}{}{}{}{ }
-{151}{Ya veo que esto no lleva a ninguna parte. Buenos días.}{}{5}{}{0}{ }
-{152}{Ya estoy harto de esto. Prepárate a morir, idiota.}{}{5}{}{110}{lf2 1 }
-{160}{[Jorian asiente en tu dirección, de forma casi imperceptible.] Viajero.}{[Jorian asiente en tu dirección, de forma casi imperceptible.] Viajera.}{}{}{}{ }
-{170}{Pero no habéis entendido. Debéis contemplarlo de nuevo, y entonces podréis entrar.}{Pero no habéis entendido. Debéis contemplarlo de nuevo, y entonces podréis entrar.}{}{}{}{ }
+{140}{Porque eso es lo que tenÃ­ais que hacer.}{Porque eso es lo que tenÃ­ais que hacer.}{}{}{}{ }
+{141}{Â¡Eso no es una respuesta!}{}{5}{}{150}{ }
+{142}{Ya veo que esto no lleva a ninguna parte. Buenos dÃ­as.}{}{5}{}{0}{ }
+{150}{Es la Ãºnica respuesta que hay.}{Es la Ãºnica respuesta que hay.}{}{}{}{ }
+{151}{Ya veo que esto no lleva a ninguna parte. Buenos dÃ­as.}{}{5}{}{0}{ }
+{152}{Ya estoy harto de esto. PrepÃ¡rate a morir, idiota.}{}{5}{}{110}{lf2 1 }
+{160}{[Jorian asiente en tu direcciÃ³n, de forma casi imperceptible.] Viajero.}{[Jorian asiente en tu direcciÃ³n, de forma casi imperceptible.] Viajera.}{}{}{}{ }
+{170}{Pero no habÃ©is entendido. DebÃ©is contemplarlo de nuevo, y entonces podrÃ©is entrar.}{Pero no habÃ©is entendido. DebÃ©is contemplarlo de nuevo, y entonces podrÃ©is entrar.}{}{}{}{ }
 

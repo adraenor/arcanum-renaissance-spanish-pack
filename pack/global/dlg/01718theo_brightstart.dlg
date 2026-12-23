@@ -1,187 +1,187 @@
 {1}{G:}{}{}{}{}{}
-{2}{Saludos, mediano. ¿Podría saber vuestro nombre?}{}{5}{lf1 0, re 41}{32}{}
-{3}{Eso me ha parecido muy descortés.}{}{5}{lf1 0, re -40}{45}{}
-{4}{¿Os he ofendido de algún modo, Theo?}{}{5}{lf1 1, lf2 0}{56}{}
-{5}{Hola de nuevo, Theo. ¿Podríais concederme un poco más de vuestro tiempo?}{}{5}{lf1 1, lf2 1, lf5 0, re 41}{62}{}
-{6}{¿Os he ofendido de algún modo, Theo?}{}{5}{lf1 1, lf2 1, re -40}{52}{}
-{7}{Creo que me ocuparé de esos cerdos por vos. ¿Cuál es la paga?}{}{5}{qu1117 1}{97}{}
-{8}{Todavía no me he ocupado de esos cerdos...}{}{5}{qu1117 2}{113}{}
-{9}{Me he ocupado de esos cerdos, tal como queríais.}{}{5}{lf3 0, qu1117 3}{116}{re +10}
-{10}{Me he ocupado de esos cerdos, tal como queríais.}{}{5}{lf3 1, qu1117 3}{121}{re +10}
-{11}{Quizás pueda mover esas piedras. ¿Cuánto me pagaréis?}{}{5}{qu1118 1}{135}{}
-{12}{Estoy teniendo algún pequeño problema con esas piedras...}{}{5}{qu1118 2, gf2321 0}{143}{}
+{2}{Saludos, mediano. Â¿PodrÃ­a saber vuestro nombre?}{}{5}{lf1 0, re 41}{32}{}
+{3}{Eso me ha parecido muy descortÃ©s.}{}{5}{lf1 0, re -40}{45}{}
+{4}{Â¿Os he ofendido de algÃºn modo, Theo?}{}{5}{lf1 1, lf2 0}{56}{}
+{5}{Hola de nuevo, Theo. Â¿PodrÃ­ais concederme un poco mÃ¡s de vuestro tiempo?}{}{5}{lf1 1, lf2 1, lf5 0, re 41}{62}{}
+{6}{Â¿Os he ofendido de algÃºn modo, Theo?}{}{5}{lf1 1, lf2 1, re -40}{52}{}
+{7}{Creo que me ocuparÃ© de esos cerdos por vos. Â¿CuÃ¡l es la paga?}{}{5}{qu1117 1}{97}{}
+{8}{TodavÃ­a no me he ocupado de esos cerdos...}{}{5}{qu1117 2}{113}{}
+{9}{Me he ocupado de esos cerdos, tal como querÃ­ais.}{}{5}{lf3 0, qu1117 3}{116}{re +10}
+{10}{Me he ocupado de esos cerdos, tal como querÃ­ais.}{}{5}{lf3 1, qu1117 3}{121}{re +10}
+{11}{QuizÃ¡s pueda mover esas piedras. Â¿CuÃ¡nto me pagarÃ©is?}{}{5}{qu1118 1}{135}{}
+{12}{Estoy teniendo algÃºn pequeÃ±o problema con esas piedras...}{}{5}{qu1118 2, gf2321 0}{143}{}
 {13}{He movido las piedras.}{}{5}{lf4 0, gf 2321 1, qb1118 3}{159}{re +10}
 {14}{He movido las piedras.}{}{5}{lf4 1, gf 2321 1, qb1118 3}{164}{re +10}
-{15}{Ya sé que me habéis dicho que me vaya... pero es que tengo otra pregunta... }{}{5}{lf5 1}{}{co, fl 51}
+{15}{Ya sÃ© que me habÃ©is dicho que me vaya... pero es que tengo otra pregunta... }{}{5}{lf5 1}{}{co, fl 51}
 {16}{He movido las piedras.}{}{5}{lf5 0, qu1118 6}{169}{re -15}
-{17}{Eh, señor. ¿Cómo llamar tú?}{}{-4}{lf1 0, re 41}{32}{}
+{17}{Eh, seÃ±or. Â¿CÃ³mo llamar tÃº?}{}{-4}{lf1 0, re 41}{32}{}
 {18}{Eso no estar bien...}{}{-4}{lf1 0, re -40}{45}{}
-{19}{Hola, Theo. ¿Yo preguntar algo?}{}{-4}{lf1 1, lf2 0}{56}{}
-{20}{Hola, Theo. ¿Yo preguntar algo?}{}{-4}{lf1 1, lf2 1, lf5 0}{62}{}
-{21}{Yo librar a tú de cerdos. ¿Cuánto pagar?}{}{-4}{qu1117 1}{97}{}
-{22}{Yo no ocupar de cerdos todavía..}{}{-4}{qu1117 2}{113}{}
-{23}{Yo librar de cerdos... ¡Yo librar de cerdos!}{}{-4}{lf3 0, qu1117 3}{116}{re +10}
-{24}{Yo librar de cerdos... ¡Yo librar de cerdos!}{}{-4}{lf3 1, qu1117 3}{121}{re +10}
-{25}{Igual yo mover rocas. ¿Cuánto pagar tú?}{}{-4}{qu1118 1}{135}{}
+{19}{Hola, Theo. Â¿Yo preguntar algo?}{}{-4}{lf1 1, lf2 0}{56}{}
+{20}{Hola, Theo. Â¿Yo preguntar algo?}{}{-4}{lf1 1, lf2 1, lf5 0}{62}{}
+{21}{Yo librar a tÃº de cerdos. Â¿CuÃ¡nto pagar?}{}{-4}{qu1117 1}{97}{}
+{22}{Yo no ocupar de cerdos todavÃ­a..}{}{-4}{qu1117 2}{113}{}
+{23}{Yo librar de cerdos... Â¡Yo librar de cerdos!}{}{-4}{lf3 0, qu1117 3}{116}{re +10}
+{24}{Yo librar de cerdos... Â¡Yo librar de cerdos!}{}{-4}{lf3 1, qu1117 3}{121}{re +10}
+{25}{Igual yo mover rocas. Â¿CuÃ¡nto pagar tÃº?}{}{-4}{qu1118 1}{135}{}
 {26}{Rocas pesadas para mover...}{}{-4}{qu1118 2, gf2321 0}{143}{}
-{27}{¡Yo mover las rocas!}{}{-4}{lf4 0, gf 2321 1, qb1118 3}{159}{re +10}
-{28}{¡Yo mover las rocas!}{}{-4}{lf4 1, gf 2321 1, qb1118 3}{164}{re +10}
-{29}{Yo saber que tú decir yo marchar... pero querer preguntar más...}{}{-4}{lf5 1}{}{co, fl 51}
-{30}{¡Yo mover rocas!}{}{-4}{lf5 0, qu1118 6}{169}{re -15}
+{27}{Â¡Yo mover las rocas!}{}{-4}{lf4 0, gf 2321 1, qb1118 3}{159}{re +10}
+{28}{Â¡Yo mover las rocas!}{}{-4}{lf4 1, gf 2321 1, qb1118 3}{164}{re +10}
+{29}{Yo saber que tÃº decir yo marchar... pero querer preguntar mÃ¡s...}{}{-4}{lf5 1}{}{co, fl 51}
+{30}{Â¡Yo mover rocas!}{}{-4}{lf5 0, qu1118 6}{169}{re -15}
 {31}{E:}{}{1}{}{0}{}
-{32}{Me llamo Theo Brightstart. ¿Quién sois vos?}{Me llamo Theo Brightstart. ¿Quién sois vos?}{}{}{}{lf1 1}
+{32}{Me llamo Theo Brightstart. Â¿QuiÃ©n sois vos?}{Me llamo Theo Brightstart. Â¿QuiÃ©n sois vos?}{}{}{}{lf1 1}
 {33}{Me llamo @pcname@.}{}{5}{}{62}{lf2 1}
 {34}{Eso no es de vuestra incumbencia.}{}{5}{}{39}{re-10}
 {35}{No me apetece mucho conversar con razas inferiores...}{}{5}{ra-6}{39}{re-15}
 {36}{Yo llamar @pcname@.}{}{-4}{}{62}{lf2 1}
 {37}{No.}{}{-4}{ra-4}{39}{re-10}
-{38}{Yo no gustar tú, hombre deminuto.}{}{-4}{ra 4}{39}{re-15}
-{39}{Entonces... ¡No quiero hablar con vos!}{Entonces... ¡No quiero hablar con vos!}{}{}{}{}
-{40}{Ha sido una grosería. Os pido perdón. Me llamo @pcname@.}{}{5}{}{62}{re+5, lf2 1}
-{41}{No hay por qué hablar... ¡Puesto que estaréis muerto en un momento!}{}{5}{}{}{co, fl 51}
-{42}{Perdón. Yo portar mal. Yo llamar @pcname@.}{}{-4}{}{62}{re+5, lf2 1}
-{43}{No hacer falta hablar... Tú morir...}{}{-4}{}{}{co, fl 51}
+{38}{Yo no gustar tÃº, hombre deminuto.}{}{-4}{ra 4}{39}{re-15}
+{39}{Entonces... Â¡No quiero hablar con vos!}{Entonces... Â¡No quiero hablar con vos!}{}{}{}{}
+{40}{Ha sido una groserÃ­a. Os pido perdÃ³n. Me llamo @pcname@.}{}{5}{}{62}{re+5, lf2 1}
+{41}{No hay por quÃ© hablar... Â¡Puesto que estarÃ©is muerto en un momento!}{}{5}{}{}{co, fl 51}
+{42}{PerdÃ³n. Yo portar mal. Yo llamar @pcname@.}{}{-4}{}{62}{re+5, lf2 1}
+{43}{No hacer falta hablar... TÃº morir...}{}{-4}{}{}{co, fl 51}
 {44}{E:}{}{1}{}{0}{}
 {45}{I:}{I:}{}{}{}{}
-{46}{Muy bien... Yo me comportaré civilizadamente. ¿Puedo saber vuestro nombre, señor?}{}{5}{}{32}{}
-{47}{¡Se acabó! ¡Ya me has insultado bastante! ¡Defiéndete!}{}{5}{}{}{co, fl 51}
-{48}{Uh, claro.  Uh... ¿Cómo llamar tú?}{}{-4}{}{32}{}
-{49}{Tu no ser bueno... ¡Tú muy malo! ¡Tener que morir!}{}{-4}{}{}{co, fl 51}
+{46}{Muy bien... Yo me comportarÃ© civilizadamente. Â¿Puedo saber vuestro nombre, seÃ±or?}{}{5}{}{32}{}
+{47}{Â¡Se acabÃ³! Â¡Ya me has insultado bastante! Â¡DefiÃ©ndete!}{}{5}{}{}{co, fl 51}
+{48}{Uh, claro.  Uh... Â¿CÃ³mo llamar tÃº?}{}{-4}{}{32}{}
+{49}{Tu no ser bueno... Â¡TÃº muy malo! Â¡Tener que morir!}{}{-4}{}{}{co, fl 51}
 {50}{E:}{}{1}{}{0}{}
-{51}{¡Agh! ¡Te vas a enterar!}{¡Agh! ¡Te vas a enterar!}{}{}{}{}
-{52}{Desde luego, os ofendéis rápido.}{Desde luego, os ofendéis rápido. Típico de una dama...}{}{}{}{}
+{51}{Â¡Agh! Â¡Te vas a enterar!}{Â¡Agh! Â¡Te vas a enterar!}{}{}{}{}
+{52}{Desde luego, os ofendÃ©is rÃ¡pido.}{Desde luego, os ofendÃ©is rÃ¡pido. TÃ­pico de una dama...}{}{}{}{}
 {53}{Ehhh... Tengo una pregunta.}{}{5}{}{62}{}
-{54}{Veo que seguís necesitando aprender modales. Tengo una pregunta.}{}{5}{}{62}{}
+{54}{Veo que seguÃ­s necesitando aprender modales. Tengo una pregunta.}{}{5}{}{62}{}
 {55}{E:}{}{5}{}{0}{}
-{56}{Vos no queréis darme vuestro nombre... Y a mí no me gusta hablar con gente que no conozco...}{Vos no queréis darme vuestro nombre... Y a mí no me gusta hablar con gente que no conozco...}{}{}{}{}
+{56}{Vos no querÃ©is darme vuestro nombre... Y a mÃ­ no me gusta hablar con gente que no conozco...}{Vos no querÃ©is darme vuestro nombre... Y a mÃ­ no me gusta hablar con gente que no conozco...}{}{}{}{}
 {57}{Oh, por favor, perdonadme. Me llamo @pcname@.}{}{5}{}{62}{lf2 1}
-{58}{¿Y te gusta ser abierto en canal por gente que no conoces?}{}{5}{}{}{co, fl 51}
+{58}{Â¿Y te gusta ser abierto en canal por gente que no conoces?}{}{5}{}{}{co, fl 51}
 {59}{Yo sentir. Yo llamar @pcname@.}{}{-4}{}{62}{lf2 1}
-{60}{¿Igual tú gustar que gente no conocida matar tú?}{}{-4}{}{}{co, fl 51}
+{60}{Â¿Igual tÃº gustar que gente no conocida matar tÃº?}{}{-4}{}{}{co, fl 51}
 {61}{E:}{}{1}{}{0}{}
-{62}{Bueno... ¿Qué es lo que queréis, @pcname@?}{Bueno... ¿Qué es lo que queréis, @pcname@?}{}{}{}{}
+{62}{Bueno... Â¿QuÃ© es lo que querÃ©is, @pcname@?}{Bueno... Â¿QuÃ© es lo que querÃ©is, @pcname@?}{}{}{}{}
 {63}{C:}{}{1}{}{72}{}
 {64}{T:6, 3}{}{1}{}{72}{}
-{65}{¿Podéis entrenarme para ser Hábil en Lanzamiento?}{}{5}{tr3 -1}{72}{et3 177}
-{66}{Yo querer ser Jábil de Tirar Cosas...}{}{-4}{tr3 -1}{72}{et3 177}
-{67}{¿Tenéis algún trabajo para mí?}{}{5}{qu1117 0}{82}{}
-{68}{¿Tú tener algo trabajo para yo?}{}{-4}{qu1117 0}{82}{}
-{69}{¿Hay algo más en lo que pueda ayudaros?}{}{5}{qu1117 4, qu1118 0}{126}{}
-{70}{¿Trabajo para yo?}{}{-4}{qu1117 4, qu1118 0}{126}{}
+{65}{Â¿PodÃ©is entrenarme para ser HÃ¡bil en Lanzamiento?}{}{5}{tr3 -1}{72}{et3 177}
+{66}{Yo querer ser JÃ¡bil de Tirar Cosas...}{}{-4}{tr3 -1}{72}{et3 177}
+{67}{Â¿TenÃ©is algÃºn trabajo para mÃ­?}{}{5}{qu1117 0}{82}{}
+{68}{Â¿TÃº tener algo trabajo para yo?}{}{-4}{qu1117 0}{82}{}
+{69}{Â¿Hay algo mÃ¡s en lo que pueda ayudaros?}{}{5}{qu1117 4, qu1118 0}{126}{}
+{70}{Â¿Trabajo para yo?}{}{-4}{qu1117 4, qu1118 0}{126}{}
 {71}{E:}{}{1}{}{0}{}
-{72}{¿Qué más necesitáis, @pcname@?}{¿Qué más necesitáis, @pcname@?}{}{}{}{}
+{72}{Â¿QuÃ© mÃ¡s necesitÃ¡is, @pcname@?}{Â¿QuÃ© mÃ¡s necesitÃ¡is, @pcname@?}{}{}{}{}
 {73}{C:}{}{1}{}{72}{}
 {74}{T:6, 3}{}{1}{}{72}{}
-{75}{¿Podéis entrenarme para ser Hábil en Lanzamiento?}{}{5}{tr3 -1}{72}{et3 177}
-{76}{Yo querer ser Jábil de Tirar Cosas...}{}{-4}{tr3 -1}{72}{et3 177}
-{77}{¿Tenéis algún trabajo que yo pueda hacer?}{}{5}{qu1117 0}{82}{}
-{78}{¿Tú tener trabajo yo hacer?}{}{-4}{qu1117 0}{82}{}
-{79}{¿Hay algo más en lo que pueda ayudaros?}{}{5}{qu1117 4, qu1118 0}{126}{}
-{80}{¿Más trabajo para yo?}{}{-4}{qu1117 4, qu1118 0}{126}{}
+{75}{Â¿PodÃ©is entrenarme para ser HÃ¡bil en Lanzamiento?}{}{5}{tr3 -1}{72}{et3 177}
+{76}{Yo querer ser JÃ¡bil de Tirar Cosas...}{}{-4}{tr3 -1}{72}{et3 177}
+{77}{Â¿TenÃ©is algÃºn trabajo que yo pueda hacer?}{}{5}{qu1117 0}{82}{}
+{78}{Â¿TÃº tener trabajo yo hacer?}{}{-4}{qu1117 0}{82}{}
+{79}{Â¿Hay algo mÃ¡s en lo que pueda ayudaros?}{}{5}{qu1117 4, qu1118 0}{126}{}
+{80}{Â¿MÃ¡s trabajo para yo?}{}{-4}{qu1117 4, qu1118 0}{126}{}
 {81}{E:}{}{1}{}{0}{}
-{82}{Sí que tengo un pequeño problema. Y parece que no puedo solucionarlo. ¿Tal vez vos podríais?}{Sí que tengo un pequeño problema. Y parece que no puedo solucionarlo. ¿Tal vez vos podríais?}{}{}{}{}
-{83}{¿Qué necesitáis?}{}{5}{}{86}{}
-{84}{¿Qué querer yo hacer?}{}{-4}{}{86}{}
+{82}{SÃ­ que tengo un pequeÃ±o problema. Y parece que no puedo solucionarlo. Â¿Tal vez vos podrÃ­ais?}{SÃ­ que tengo un pequeÃ±o problema. Y parece que no puedo solucionarlo. Â¿Tal vez vos podrÃ­ais?}{}{}{}{}
+{83}{Â¿QuÃ© necesitÃ¡is?}{}{5}{}{86}{}
+{84}{Â¿QuÃ© querer yo hacer?}{}{-4}{}{86}{}
 {85}{E:}{}{1}{}{0}{}
-{86}{Me paso todos los días aquí, arando, plantando, cosechando... trabajando la tierra que amo. Hace un tiempo llegaron unos cerdos salvajes a esta zona. Haga lo que haga, no encuentro la forma de deshacerme de ellos, y esos bichos están empezando a dañar seriamente mis cultivos. ¡Esos cerdos son demasiado astutos para mí! ¿Creéis que podríais deshaceros de unos cuantos cerdos? Os pagaré.}{Me paso todo el día aquí, arando, plantando, cosechando... trabajando la tierra que amo. Hace un tiempo llegaron unos cerdos salvajes a esta zona. Haga lo que haga, no encuentro la forma de deshacerme de ellos, y esos bichos están empezando a dañar seriamente mis cultivos. ¡Esos cerdos son demasiado astutos para mí! ¿Creéis que podríais deshaceros de unos cuantos cerdos? Os pagaré.}{}{}{}{qu1117 1}
-{87}{Oh, seguro que me las arreglaré. ¿Cuál es la paga?}{}{5}{}{97}{}
-{88}{No sé si podría. No me gusta la violencia sin sentido...}{}{5}{}{92}{}
-{89}{No saber. ¿Eso querer decir yo tener que zurrar ellos?}{}{-4}{}{92}{}
-{90}{¡Sí! ¡Yo matar cerdos! ¡Eso fácil! ¿Cuánto pagar tú?}{}{-4}{}{97}{}
+{86}{Me paso todos los dÃ­as aquÃ­, arando, plantando, cosechando... trabajando la tierra que amo. Hace un tiempo llegaron unos cerdos salvajes a esta zona. Haga lo que haga, no encuentro la forma de deshacerme de ellos, y esos bichos estÃ¡n empezando a daÃ±ar seriamente mis cultivos. Â¡Esos cerdos son demasiado astutos para mÃ­! Â¿CreÃ©is que podrÃ­ais deshaceros de unos cuantos cerdos? Os pagarÃ©.}{Me paso todo el dÃ­a aquÃ­, arando, plantando, cosechando... trabajando la tierra que amo. Hace un tiempo llegaron unos cerdos salvajes a esta zona. Haga lo que haga, no encuentro la forma de deshacerme de ellos, y esos bichos estÃ¡n empezando a daÃ±ar seriamente mis cultivos. Â¡Esos cerdos son demasiado astutos para mÃ­! Â¿CreÃ©is que podrÃ­ais deshaceros de unos cuantos cerdos? Os pagarÃ©.}{}{}{}{qu1117 1}
+{87}{Oh, seguro que me las arreglarÃ©. Â¿CuÃ¡l es la paga?}{}{5}{}{97}{}
+{88}{No sÃ© si podrÃ­a. No me gusta la violencia sin sentido...}{}{5}{}{92}{}
+{89}{No saber. Â¿Eso querer decir yo tener que zurrar ellos?}{}{-4}{}{92}{}
+{90}{Â¡SÃ­! Â¡Yo matar cerdos! Â¡Eso fÃ¡cil! Â¿CuÃ¡nto pagar tÃº?}{}{-4}{}{97}{}
 {91}{E:}{}{1}{}{0}{}
-{92}{Bueno... Pensaba que no seríais tan escrupuloso. Supongo que tendré que ocuparme de ellos yo mismo...}{Bueno... Pensaba que no seríais tan escrupulosa. Supongo que tendré que ocuparme de ellos yo mismo...}{}{}{}{}
-{93}{Sí, tal vez sea lo mejor. No es algo que yo querría hacer.}{}{5}{}{72}{}
-{94}{Pensándolo dos veces...  Lo haré. ¿Cuál es la paga?}{}{5}{}{97}{}
-{95}{A-já...}{}{-4}{}{72}{}
-{96}{Mmmhh... ¡Yo zurrar! ¿Cuánto pagar?}{}{-4}{}{97}{}
-{97}{No hay que hacer gran cosa. No creo que valga más de 50 monedas. ¿Qué decís?}{No hay que hacer gran cosa. No creo que valga más de 50 monedas. ¿Qué decís?}{}{}{}{}
-{98}{Parece justo. No tardaré en volver.}{}{5}{}{0}{qu1117 2}
-{99}{Mi tiempo vale por lo menos 75 monedas. ¿Estamos de acuerdo?}{}{5}{ch -7}{105}{re -5}
-{100}{Mi tiempo vale por lo menos 75 monedas. ¿Estamos de acuerdo?}{}{5}{ch 8}{109}{re +5}
+{92}{Bueno... Pensaba que no serÃ­ais tan escrupuloso. Supongo que tendrÃ© que ocuparme de ellos yo mismo...}{Bueno... Pensaba que no serÃ­ais tan escrupulosa. Supongo que tendrÃ© que ocuparme de ellos yo mismo...}{}{}{}{}
+{93}{SÃ­, tal vez sea lo mejor. No es algo que yo querrÃ­a hacer.}{}{5}{}{72}{}
+{94}{PensÃ¡ndolo dos veces...  Lo harÃ©. Â¿CuÃ¡l es la paga?}{}{5}{}{97}{}
+{95}{A-jÃ¡...}{}{-4}{}{72}{}
+{96}{Mmmhh... Â¡Yo zurrar! Â¿CuÃ¡nto pagar?}{}{-4}{}{97}{}
+{97}{No hay que hacer gran cosa. No creo que valga mÃ¡s de 50 monedas. Â¿QuÃ© decÃ­s?}{No hay que hacer gran cosa. No creo que valga mÃ¡s de 50 monedas. Â¿QuÃ© decÃ­s?}{}{}{}{}
+{98}{Parece justo. No tardarÃ© en volver.}{}{5}{}{0}{qu1117 2}
+{99}{Mi tiempo vale por lo menos 75 monedas. Â¿Estamos de acuerdo?}{}{5}{ch -7}{105}{re -5}
+{100}{Mi tiempo vale por lo menos 75 monedas. Â¿Estamos de acuerdo?}{}{5}{ch 8}{109}{re +5}
 {101}{Vale. Yo zurrar a ellos. Volver pronto.}{}{-4}{}{0}{qu1117 2}
-{102}{Yo fuerte. Querer 75 monedas. ¿Vale?}{}{-4}{ch -7}{105}{re -5}
-{103}{Yo fuerte. Querer 75 monedas. ¿Vale?}{}{-4}{ch 8}{109}{re +5}
+{102}{Yo fuerte. Querer 75 monedas. Â¿Vale?}{}{-4}{ch -7}{105}{re -5}
+{103}{Yo fuerte. Querer 75 monedas. Â¿Vale?}{}{-4}{ch 8}{109}{re +5}
 {104}{E:}{}{1}{}{0}{}
-{105}{¡Ja! ¿Por quién me tomáis... Por un rey? 50 es mi oferta final... tomadlo o dejadlo.}{¡Ja! ¿Por quién me tomáis... Por un rey? 50 es mi oferta final... tomadlo o dejadlo.}{}{}{}{}
-{106}{De acuerdo. No tardaré en volver.}{}{5}{}{0}{qu1117 2}
+{105}{Â¡Ja! Â¿Por quiÃ©n me tomÃ¡is... Por un rey? 50 es mi oferta final... tomadlo o dejadlo.}{Â¡Ja! Â¿Por quiÃ©n me tomÃ¡is... Por un rey? 50 es mi oferta final... tomadlo o dejadlo.}{}{}{}{}
+{106}{De acuerdo. No tardarÃ© en volver.}{}{5}{}{0}{qu1117 2}
 {107}{Vale. Yo zurrar ellos. Volver pronto.}{}{-4}{}{0}{qu1117 2}
 {108}{E:}{}{1}{}{0}{}
-{109}{Sois duro negociando. Que sean 75. ¿Estamos de acuerdo?}{Sois dura negociando. Que sean 75. ¿Estamos de acuerdo?}{}{}{}{lf3 1}
-{110}{De acuerdo. No tardaré en volver.}{}{5}{}{0}{qu1117 2}
+{109}{Sois duro negociando. Que sean 75. Â¿Estamos de acuerdo?}{Sois dura negociando. Que sean 75. Â¿Estamos de acuerdo?}{}{}{}{lf3 1}
+{110}{De acuerdo. No tardarÃ© en volver.}{}{5}{}{0}{qu1117 2}
 {111}{Vale. Yo zurrar ellos. Volver pronto.}{}{-4}{}{0}{qu1117 2}
 {112}{E:}{}{1}{}{0}{}
-{113}{¡Por favor, ocupaos de ellos pronto! Dependo de mis cultivos. ¡No puedo permitir que sean devorados por bestias salvajes!}{¡Por favor, ocupaos de ellos pronto! Dependo de mis cultivos. ¡No puedo permitir que sean devorados por bestias salvajes!}{}{}{}{}
+{113}{Â¡Por favor, ocupaos de ellos pronto! Dependo de mis cultivos. Â¡No puedo permitir que sean devorados por bestias salvajes!}{Â¡Por favor, ocupaos de ellos pronto! Dependo de mis cultivos. Â¡No puedo permitir que sean devorados por bestias salvajes!}{}{}{}{}
 {114}{K:}{}{1}{}{72}{}
 {115}{E:}{}{1}{}{0}{}
-{116}{¡Bien hecho! Aquí están las 50 monedas que acordamos. Gracias por vuestra ayuda.}{¡Bien hecho! Aquí están las 50 monedas que acordamos. Gracias por vuestra ayuda.}{}{}{}{$$ 50,  qu1117 4}
-{117}{Gracias, @npcname@. Adiós.}{}{5}{}{0}{}
-{118}{Gracias, @npcname@. ¿Puedo preguntaros una cosa?}{}{5}{}{72}{}
-{119}{Gra-cias, @npcname@. A-diós.}{}{-4}{}{0}{}
-{120}{Gra-cias, @npcname@. ¿Yo preguntar algo?}{}{-4}{}{72}{}
-{121}{¡Bien hecho! Aquí están las 75 monedas que acordamos. Gracias por vuestra ayuda.}{¡Bien hecho! Aquí están las 75 monedas que acordamos. Gracias por vuestra ayuda.}{}{}{}{$$ 75, qu1117 4}
-{122}{Gracias, @npcname@. Adiós.}{}{5}{}{0}{}
-{123}{Gracias, @npcname@. ¿Puedo preguntaros una cosa?}{}{5}{}{72}{}
-{124}{Gra-cias, @npcname@. A-diós.}{}{-4}{}{0}{}
-{125}{Gra-cias, @npcname@. ¿Yo preguntar algo?}{}{-4}{}{72}{}
-{126}{Sí que tenéis ganas de trabajar, ¿eh, amigo?  Hay otra cosilla... ¿Veis esas enormes piedras alrededor de mi terreno? Me estorban para labrar... las tengo que rodear. ¿Creéis que seríais lo bastante fuerte como para cargarlas todas en aquel carromato de allí?}{Sí que tenéis ganas de trabajar, ¿eh, señora?  Hay otra cosilla... ¿Veis esas enormes piedras alrededor de mi terreno? Me estorban para labrar... las tengo que rodear. ¿Creéis que seríais lo bastante fuerte como para cargarlas todas en aquel carromato de allí?}{}{}{}{qu1118 1}
-{127}{Creo que podría arreglármelas. ¿Cuál es la paga?}{}{5}{}{135}{}
-{128}{No podría asegurarlo. Tienen pinta de pesar mucho...}{}{5}{}{143}{}
-{129}{¡Nunca podría levantar una de ésas!}{}{5}{}{143}{}
-{130}{¿Qué tal si las hago añicos?}{}{5}{}{147}{}
-{131}{¡Yo fuerte! ¡Yo hacer eso! ¿Qué pagar tú?}{}{-4}{}{135}{}
+{116}{Â¡Bien hecho! AquÃ­ estÃ¡n las 50 monedas que acordamos. Gracias por vuestra ayuda.}{Â¡Bien hecho! AquÃ­ estÃ¡n las 50 monedas que acordamos. Gracias por vuestra ayuda.}{}{}{}{$$ 50,  qu1117 4}
+{117}{Gracias, @npcname@. AdiÃ³s.}{}{5}{}{0}{}
+{118}{Gracias, @npcname@. Â¿Puedo preguntaros una cosa?}{}{5}{}{72}{}
+{119}{Gra-cias, @npcname@. A-diÃ³s.}{}{-4}{}{0}{}
+{120}{Gra-cias, @npcname@. Â¿Yo preguntar algo?}{}{-4}{}{72}{}
+{121}{Â¡Bien hecho! AquÃ­ estÃ¡n las 75 monedas que acordamos. Gracias por vuestra ayuda.}{Â¡Bien hecho! AquÃ­ estÃ¡n las 75 monedas que acordamos. Gracias por vuestra ayuda.}{}{}{}{$$ 75, qu1117 4}
+{122}{Gracias, @npcname@. AdiÃ³s.}{}{5}{}{0}{}
+{123}{Gracias, @npcname@. Â¿Puedo preguntaros una cosa?}{}{5}{}{72}{}
+{124}{Gra-cias, @npcname@. A-diÃ³s.}{}{-4}{}{0}{}
+{125}{Gra-cias, @npcname@. Â¿Yo preguntar algo?}{}{-4}{}{72}{}
+{126}{SÃ­ que tenÃ©is ganas de trabajar, Â¿eh, amigo?  Hay otra cosilla... Â¿Veis esas enormes piedras alrededor de mi terreno? Me estorban para labrar... las tengo que rodear. Â¿CreÃ©is que serÃ­ais lo bastante fuerte como para cargarlas todas en aquel carromato de allÃ­?}{SÃ­ que tenÃ©is ganas de trabajar, Â¿eh, seÃ±ora?  Hay otra cosilla... Â¿Veis esas enormes piedras alrededor de mi terreno? Me estorban para labrar... las tengo que rodear. Â¿CreÃ©is que serÃ­ais lo bastante fuerte como para cargarlas todas en aquel carromato de allÃ­?}{}{}{}{qu1118 1}
+{127}{Creo que podrÃ­a arreglÃ¡rmelas. Â¿CuÃ¡l es la paga?}{}{5}{}{135}{}
+{128}{No podrÃ­a asegurarlo. Tienen pinta de pesar mucho...}{}{5}{}{143}{}
+{129}{Â¡Nunca podrÃ­a levantar una de Ã©sas!}{}{5}{}{143}{}
+{130}{Â¿QuÃ© tal si las hago aÃ±icos?}{}{5}{}{147}{}
+{131}{Â¡Yo fuerte! Â¡Yo hacer eso! Â¿QuÃ© pagar tÃº?}{}{-4}{}{135}{}
 {132}{No saber. Parecer pesadas...}{}{-4}{}{143}{}
-{133}{¡Yo no levantar! Pesar mucho.}{}{-4}{}{143}{}
-{134}{Ésas pesar muy mucho... ¿Y si yo hacer papilla?}{}{-4}{}{147}{}
-{135}{Llevan molestándome bastante tiempo. Y puedo aseguraros que yo nunca podría levantarlas... ¿Qué os parecen 50 monedas?}{Llevan molestándome bastante tiempo. Y puedo aseguraros que yo nunca podría levantarlas... ¿Qué os parecen 50 monedas?}{}{}{}{}
-{136}{Trato hecho. Las moveré por 50 monedas. Estará hecho en menos que canta un gallo.}{}{5}{}{0}{qu1118 2}
-{137}{¡¿¡50!?! ¡Por mover esas cosas! ¡Lo haré por 100, y ni una moneda menos!}{}{5}{ch -7}{154}{re -5}
-{138}{¡¿¡50!?! ¡Por mover esas cosas! ¡Lo haré por 100, y ni una moneda menos!}{}{5}{ch 8}{151}{}
+{133}{Â¡Yo no levantar! Pesar mucho.}{}{-4}{}{143}{}
+{134}{Ã‰sas pesar muy mucho... Â¿Y si yo hacer papilla?}{}{-4}{}{147}{}
+{135}{Llevan molestÃ¡ndome bastante tiempo. Y puedo aseguraros que yo nunca podrÃ­a levantarlas... Â¿QuÃ© os parecen 50 monedas?}{Llevan molestÃ¡ndome bastante tiempo. Y puedo aseguraros que yo nunca podrÃ­a levantarlas... Â¿QuÃ© os parecen 50 monedas?}{}{}{}{}
+{136}{Trato hecho. Las moverÃ© por 50 monedas. EstarÃ¡ hecho en menos que canta un gallo.}{}{5}{}{0}{qu1118 2}
+{137}{Â¡Â¿Â¡50!?! Â¡Por mover esas cosas! Â¡Lo harÃ© por 100, y ni una moneda menos!}{}{5}{ch -7}{154}{re -5}
+{138}{Â¡Â¿Â¡50!?! Â¡Por mover esas cosas! Â¡Lo harÃ© por 100, y ni una moneda menos!}{}{5}{ch 8}{151}{}
 {139}{Vale. Yo hacer. Luego volver.}{}{-4}{}{0}{qu1118 2}
-{140}{¡¿¡50!?! ¡Ser enormes! ¡Yo hacer por 100, no menos!}{}{-4}{ch -7}{154}{re -5}
-{141}{¡¿¡50!?! ¡Ser enormes! ¡Yo hacer por 100, no menos!}{}{-4}{ch 8}{151}{}
+{140}{Â¡Â¿Â¡50!?! Â¡Ser enormes! Â¡Yo hacer por 100, no menos!}{}{-4}{ch -7}{154}{re -5}
+{141}{Â¡Â¿Â¡50!?! Â¡Ser enormes! Â¡Yo hacer por 100, no menos!}{}{-4}{ch 8}{151}{}
 {142}{E:}{}{1}{}{0}{}
-{143}{Claro. Ya me suponía que serían demasiado para vos. Bueno, gracias por el ofrecimiento, de todas formas. Mejor será que vuelva a mis cultivos. Adiós.}{Claro. Ya me suponía que serían demasiado para vos. Bueno, gracias por el ofrecimiento, de todas formas. Mejor será que vuelva a mis cultivos. Adiós.}{}{}{}{}
-{144}{¡Esperad! Intentaré moverlas. ¿Cuánto me pagaréis?}{}{5}{}{135}{}
-{145}{¡Esperar! Yo intentar mover. ¿Cuánto pagar?}{}{-4}{}{135}{}
+{143}{Claro. Ya me suponÃ­a que serÃ­an demasiado para vos. Bueno, gracias por el ofrecimiento, de todas formas. Mejor serÃ¡ que vuelva a mis cultivos. AdiÃ³s.}{Claro. Ya me suponÃ­a que serÃ­an demasiado para vos. Bueno, gracias por el ofrecimiento, de todas formas. Mejor serÃ¡ que vuelva a mis cultivos. AdiÃ³s.}{}{}{}{}
+{144}{Â¡Esperad! IntentarÃ© moverlas. Â¿CuÃ¡nto me pagarÃ©is?}{}{5}{}{135}{}
+{145}{Â¡Esperar! Yo intentar mover. Â¿CuÃ¡nto pagar?}{}{-4}{}{135}{}
 {146}{E:}{}{1}{}{0}{}
-{147}{¡No! ¡No hagáis eso! ¡Esparciríais escombros por todo mi terreno! Si creéis que no podéis moverlas, entonces olvidadlo. No tengo nada más para vos.}{¡No! ¡No hagáis eso! ¡Esparciríais escombros por todo mi terreno! Si creéis que no podéis moverlas, entonces olvidadlo. No tengo nada más para vos.}{}{}{}{}
-{148}{¡Esperad! Intentaré moverlas. ¿Cuánto me pagaréis?}{}{5}{}{135}{}
-{149}{¡Esperar! Yo intentar mover. ¿Cuánto pagar?}{}{-4}{}{135}{}
+{147}{Â¡No! Â¡No hagÃ¡is eso! Â¡EsparcirÃ­ais escombros por todo mi terreno! Si creÃ©is que no podÃ©is moverlas, entonces olvidadlo. No tengo nada mÃ¡s para vos.}{Â¡No! Â¡No hagÃ¡is eso! Â¡EsparcirÃ­ais escombros por todo mi terreno! Si creÃ©is que no podÃ©is moverlas, entonces olvidadlo. No tengo nada mÃ¡s para vos.}{}{}{}{}
+{148}{Â¡Esperad! IntentarÃ© moverlas. Â¿CuÃ¡nto me pagarÃ©is?}{}{5}{}{135}{}
+{149}{Â¡Esperar! Yo intentar mover. Â¿CuÃ¡nto pagar?}{}{-4}{}{135}{}
 {150}{E:}{}{1}{}{0}{}
-{151}{Claro. Vale. Ya os entiendo. Seguro que valéis las 100 monedas. Trato hecho.}{Claro. Vale. Ya os entiendo. Seguro que valéis las 100 monedas. Trato hecho.}{}{}{}{lf4 1}
-{152}{¡Las moveré en menos que canta un gallo!}{}{5}{}{0}{qu1118 2}
+{151}{Claro. Vale. Ya os entiendo. Seguro que valÃ©is las 100 monedas. Trato hecho.}{Claro. Vale. Ya os entiendo. Seguro que valÃ©is las 100 monedas. Trato hecho.}{}{}{}{lf4 1}
+{152}{Â¡Las moverÃ© en menos que canta un gallo!}{}{5}{}{0}{qu1118 2}
 {153}{Vale. Yo hacer. Luego volver.}{}{-4}{}{0}{qu1118 2}
-{154}{¡Ni en sueños os pagaría 100 monedas por mover esas rocas! O aceptáis las 50 monedas, o no hay trato.}{¡Ni en sueños os pagaría 100 monedas por mover esas rocas! O aceptáis las 50 monedas, o no hay trato.}{}{}{}{}
-{155}{De acuerdo. Las moveré por 50. Enseguida acabo.}{}{5}{}{0}{qu1118 2}
-{156}{Entonces olvidadlo. Adiós.}{}{5}{}{0}{}
+{154}{Â¡Ni en sueÃ±os os pagarÃ­a 100 monedas por mover esas rocas! O aceptÃ¡is las 50 monedas, o no hay trato.}{Â¡Ni en sueÃ±os os pagarÃ­a 100 monedas por mover esas rocas! O aceptÃ¡is las 50 monedas, o no hay trato.}{}{}{}{}
+{155}{De acuerdo. Las moverÃ© por 50. Enseguida acabo.}{}{5}{}{0}{qu1118 2}
+{156}{Entonces olvidadlo. AdiÃ³s.}{}{5}{}{0}{}
 {157}{Vale. Yo mover por 50. Luego volver.}{}{-4}{}{0}{qu1118 2}
-{158}{No y no. A-diós.}{}{-4}{}{0}{}
-{159}{Buen trabajo. Aquí están las 50 monedas que os prometí. Gracias. Mejor será que vuelva a mis cultivos. Adiós.}{Buen trabajo. Aquí están las 50 monedas que os prometí. Gracias. Mejor será que vuelva a mis cultivos. Adiós.}{}{}{}{$$ 50, qu1118 4}
-{160}{Gracias, @npcname@. Adiós.}{}{5}{}{0}{}
-{161}{Gracias, @npcname@. ¿Puedo preguntaros algo?}{}{5}{}{72}{}
-{162}{Gra-cias, @npcname@. A-diós.}{}{-4}{}{0}{}
-{163}{Gra-cias, @npcname@. ¿Yo preguntar algo?}{}{-4}{}{72}{}
-{164}{Buen trabajo. Aquí están las 100 monedas que os prometí. Gracias. Mejor será que vuelva a mis cultivos. Adiós.}{Buen trabajo. Aquí están las 100 monedas que os prometí. Gracias. Mejor será que vuelva a mis cultivos. Adiós.}{}{}{}{$$ 100, qu1118 4}
-{165}{Gracias, @npcname@. Adiós.}{}{5}{}{0}{}
-{166}{Gracias, @npcname@. ¿Puedo preguntaros algo?}{}{5}{}{72}{}
-{167}{Gra-cias, @npcname@. A-diós.}{}{-4}{}{0}{}
-{168}{Gra-cias, @npcname@. ¿Yo preguntar algo?}{}{-4}{}{72}{}
-{169}{¡No puedo creer lo que habéis hecho! ¡Mirad cómo habéis dejado mi terreno! Me va a llevar una eternidad limpiar esos escombros... Creo que es hora de que os vayáis. ¡No volváis a poner los pies en mi propiedad!}{¡No puedo creer lo que habéis hecho! ¡Mirad cómo habéis dejado mi terreno! Me va a llevar una eternidad limpiar esos escombros... Creo que es hora de que os vayáis. ¡No volváis a poner los pies en mi propiedad!}{}{}{}{lf5 1}
-{170}{¡Oh! Lo siento, @npcname@. Ha sido un error...}{}{5}{}{173}{}
+{158}{No y no. A-diÃ³s.}{}{-4}{}{0}{}
+{159}{Buen trabajo. AquÃ­ estÃ¡n las 50 monedas que os prometÃ­. Gracias. Mejor serÃ¡ que vuelva a mis cultivos. AdiÃ³s.}{Buen trabajo. AquÃ­ estÃ¡n las 50 monedas que os prometÃ­. Gracias. Mejor serÃ¡ que vuelva a mis cultivos. AdiÃ³s.}{}{}{}{$$ 50, qu1118 4}
+{160}{Gracias, @npcname@. AdiÃ³s.}{}{5}{}{0}{}
+{161}{Gracias, @npcname@. Â¿Puedo preguntaros algo?}{}{5}{}{72}{}
+{162}{Gra-cias, @npcname@. A-diÃ³s.}{}{-4}{}{0}{}
+{163}{Gra-cias, @npcname@. Â¿Yo preguntar algo?}{}{-4}{}{72}{}
+{164}{Buen trabajo. AquÃ­ estÃ¡n las 100 monedas que os prometÃ­. Gracias. Mejor serÃ¡ que vuelva a mis cultivos. AdiÃ³s.}{Buen trabajo. AquÃ­ estÃ¡n las 100 monedas que os prometÃ­. Gracias. Mejor serÃ¡ que vuelva a mis cultivos. AdiÃ³s.}{}{}{}{$$ 100, qu1118 4}
+{165}{Gracias, @npcname@. AdiÃ³s.}{}{5}{}{0}{}
+{166}{Gracias, @npcname@. Â¿Puedo preguntaros algo?}{}{5}{}{72}{}
+{167}{Gra-cias, @npcname@. A-diÃ³s.}{}{-4}{}{0}{}
+{168}{Gra-cias, @npcname@. Â¿Yo preguntar algo?}{}{-4}{}{72}{}
+{169}{Â¡No puedo creer lo que habÃ©is hecho! Â¡Mirad cÃ³mo habÃ©is dejado mi terreno! Me va a llevar una eternidad limpiar esos escombros... Creo que es hora de que os vayÃ¡is. Â¡No volvÃ¡is a poner los pies en mi propiedad!}{Â¡No puedo creer lo que habÃ©is hecho! Â¡Mirad cÃ³mo habÃ©is dejado mi terreno! Me va a llevar una eternidad limpiar esos escombros... Creo que es hora de que os vayÃ¡is. Â¡No volvÃ¡is a poner los pies en mi propiedad!}{}{}{}{lf5 1}
+{170}{Â¡Oh! Lo siento, @npcname@. Ha sido un error...}{}{5}{}{173}{}
 {171}{Yo sentir. No querer hacer basura...}{}{-4}{}{173}{}
 {172}{E:}{}{1}{}{0}{}
-{173}{¡He dicho que fuera! ¡Salid de mi propiedad!}{¡He dicho que fuera! ¡Salid de mi propiedad!}{}{}{}{lf5 1}
-{174}{¡Ya he dicho que fue un accidente! ¡Me quedaré aquí!}{}{5}{}{}{co, fl 51}
-{175}{Yo pedir perdón. ¡Yo no marchar a otro sitio!}{}{-4}{}{}{co, fl 51}
+{173}{Â¡He dicho que fuera! Â¡Salid de mi propiedad!}{Â¡He dicho que fuera! Â¡Salid de mi propiedad!}{}{}{}{lf5 1}
+{174}{Â¡Ya he dicho que fue un accidente! Â¡Me quedarÃ© aquÃ­!}{}{5}{}{}{co, fl 51}
+{175}{Yo pedir perdÃ³n. Â¡Yo no marchar a otro sitio!}{}{-4}{}{}{co, fl 51}
 {176}{E:}{}{1}{}{0}{}
-{177}{Claro. Soy bastante bueno lanzando cosas. He practicado mucho tirándoles piedras a los cuervos de por aquí. Pero cobro 500 monedas por el entrenamiento. No puedo ir regalando mis secretos por ahí, ¿no?}{Claro. Soy bastante bueno lanzando cosas. He practicado mucho tirándoles piedras a los cuervos de por aquí. Pero cobro 500 monedas por el entrenamiento. No puedo ir regalando mis secretos por ahí, ¿no?}{}{}{}{}
-{178}{Puedo pagaros. Aquí tenéis.}{}{5}{$$500}{183}{}
-{179}{Tendré que conseguir algo de dinero y volver más tarde.}{}{5}{$$-499}{0}{}
-{180}{Sí. Yo tener. Tomar.}{}{-4}{$$500}{183}{}
-{181}{Uh...  Yo marchar. Buscar más monedas.}{}{-4}{$$-499}{0}{}
+{177}{Claro. Soy bastante bueno lanzando cosas. He practicado mucho tirÃ¡ndoles piedras a los cuervos de por aquÃ­. Pero cobro 500 monedas por el entrenamiento. No puedo ir regalando mis secretos por ahÃ­, Â¿no?}{Claro. Soy bastante bueno lanzando cosas. He practicado mucho tirÃ¡ndoles piedras a los cuervos de por aquÃ­. Pero cobro 500 monedas por el entrenamiento. No puedo ir regalando mis secretos por ahÃ­, Â¿no?}{}{}{}{}
+{178}{Puedo pagaros. AquÃ­ tenÃ©is.}{}{5}{$$500}{183}{}
+{179}{TendrÃ© que conseguir algo de dinero y volver mÃ¡s tarde.}{}{5}{$$-499}{0}{}
+{180}{SÃ­. Yo tener. Tomar.}{}{-4}{$$500}{183}{}
+{181}{Uh...  Yo marchar. Buscar mÃ¡s monedas.}{}{-4}{$$-499}{0}{}
 {182}{F:}{}{1}{}{0}{}
-{183}{Mis más sinceras gracias, @pcname@. [Procede a explicarte los aspectos más complejos sobre el cálculo de la puntería y la distancia, ajustando tu postura y comentando tu talento, mientras le demuestras tus habilidades en lanzamiento.] Eso es todo cuanto hay. Ahora sois Hábil en Lanzamiento. Si queréis alcanzar la Maestría, id a buscar a Clarissa Shalmo. Creo que en este momento se encuentra en Raíz Negra.}{Mis más sinceras gracias, @pcname@. [Procede a explicarte los aspectos más complejos sobre el cálculo de la puntería y la distancia, ajustando tu postura y comentando tu talento, mientras le demuestras tus habilidades en lanzamientos.] Eso es todo cuanto hay. Ahora sois Hábil en Lanzamientos. Si queréis alcanzar la Maestría, id a buscar a Clarissa Shalmo. Creo que en este momento se encuentra en Raíz Negra.}{}{}{}{$$-500, rq2180, tr3 2, ru2165}
-{184}{Gracias. Adiós.}{}{5}{}{0}{}
-{185}{Gra-cias. A-diós.}{}{-4}{}{0}{}
+{183}{Mis mÃ¡s sinceras gracias, @pcname@. [Procede a explicarte los aspectos mÃ¡s complejos sobre el cÃ¡lculo de la punterÃ­a y la distancia, ajustando tu postura y comentando tu talento, mientras le demuestras tus habilidades en lanzamiento.] Eso es todo cuanto hay. Ahora sois HÃ¡bil en Lanzamiento. Si querÃ©is alcanzar la MaestrÃ­a, id a buscar a Clarissa Shalmo. Creo que en este momento se encuentra en RaÃ­z Negra.}{Mis mÃ¡s sinceras gracias, @pcname@. [Procede a explicarte los aspectos mÃ¡s complejos sobre el cÃ¡lculo de la punterÃ­a y la distancia, ajustando tu postura y comentando tu talento, mientras le demuestras tus habilidades en lanzamientos.] Eso es todo cuanto hay. Ahora sois HÃ¡bil en Lanzamientos. Si querÃ©is alcanzar la MaestrÃ­a, id a buscar a Clarissa Shalmo. Creo que en este momento se encuentra en RaÃ­z Negra.}{}{}{}{$$-500, rq2180, tr3 2, ru2165}
+{184}{Gracias. AdiÃ³s.}{}{5}{}{0}{}
+{185}{Gra-cias. A-diÃ³s.}{}{-4}{}{0}{}
 {186}{K:}{}{1}{}{72}{}
 

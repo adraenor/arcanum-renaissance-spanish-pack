@@ -2,9 +2,9 @@
 
 // Offer directions messages start at 100 and end at 199
 
-{100}{¿Qué dirección queréis que os indique?}
-{101}{¿A dónde deseáis dirigiros?}
-{102}{¿Qué lugar estáis buscando?}
+{100}{Â¿QuÃ© direcciÃ³n querÃ©is que os indique?}
+{101}{Â¿A dÃ³nde deseÃ¡is dirigiros?}
+{102}{Â¿QuÃ© lugar estÃ¡is buscando?}
 
 
 
@@ -12,53 +12,53 @@
 // is north, 1 is north-east, clockwise to 7 which is north-west. Each
 // rotation starts at a multiple of 10.
 
-{200}{Está justo a un tiro de piedra de aquí, hacia el norte.}
-{201}{No está muy lejos de aquí. Id hacia el norte.}
-{202}{Estáis muy cerca. Id un poco más hacia el norte.}
-{203}{Está razonablemente cerca, id hacia el norte.}
+{200}{EstÃ¡ justo a un tiro de piedra de aquÃ­, hacia el norte.}
+{201}{No estÃ¡ muy lejos de aquÃ­. Id hacia el norte.}
+{202}{EstÃ¡is muy cerca. Id un poco mÃ¡s hacia el norte.}
+{203}{EstÃ¡ razonablemente cerca, id hacia el norte.}
 
 
-{210}{Está justo al noreste de aquí. Casi habéis llegado.}
-{211}{No está muy lejos de aquí. Id hacia el noreste.}
-{212}{Id un poco más al noreste. Estáis muy cerca.}
-{213}{Está realmente cerca. Allí, hacia el noreste.}
+{210}{EstÃ¡ justo al noreste de aquÃ­. Casi habÃ©is llegado.}
+{211}{No estÃ¡ muy lejos de aquÃ­. Id hacia el noreste.}
+{212}{Id un poco mÃ¡s al noreste. EstÃ¡is muy cerca.}
+{213}{EstÃ¡ realmente cerca. AllÃ­, hacia el noreste.}
 
 
-{220}{Está justo a un tiro de piedra de aquí, hacia el este.}
-{221}{Dirigiros hacia el este. No está muy lejos de aquí.}
-{222}{Estáis muy cerca. Id un poco más al este.}
-{223}{Allí, hacia el este. Está realmente cerca.}
+{220}{EstÃ¡ justo a un tiro de piedra de aquÃ­, hacia el este.}
+{221}{Dirigiros hacia el este. No estÃ¡ muy lejos de aquÃ­.}
+{222}{EstÃ¡is muy cerca. Id un poco mÃ¡s al este.}
+{223}{AllÃ­, hacia el este. EstÃ¡ realmente cerca.}
 
 
-{230}{Está justo a un tiro de piedra de aquí, hacia el sudeste.}
-{231}{No está muy lejos de aquí. Id hacia el sudeste.}
-{232}{Id un poco más al sudeste. Estáis muy cerca.}
-{233}{Está realmente cerca. Allí, hacia el sudeste.}
+{230}{EstÃ¡ justo a un tiro de piedra de aquÃ­, hacia el sudeste.}
+{231}{No estÃ¡ muy lejos de aquÃ­. Id hacia el sudeste.}
+{232}{Id un poco mÃ¡s al sudeste. EstÃ¡is muy cerca.}
+{233}{EstÃ¡ realmente cerca. AllÃ­, hacia el sudeste.}
 
 
-{240}{Dirigiros hacia el sudeste. Está muy, muy cerca.}
-{241}{Dirigiros hacia el sudeste. No está muy lejos de aquí.}
-{242}{Estáis muy cerca. Id un poco más al sudeste.}
-{243}{Está realmente cerca. Allí, hacia el sudeste.}
+{240}{Dirigiros hacia el sudeste. EstÃ¡ muy, muy cerca.}
+{241}{Dirigiros hacia el sudeste. No estÃ¡ muy lejos de aquÃ­.}
+{242}{EstÃ¡is muy cerca. Id un poco mÃ¡s al sudeste.}
+{243}{EstÃ¡ realmente cerca. AllÃ­, hacia el sudeste.}
 
 
-{250}{Está muy, muy cerca, id hacia el sudeste.}
-{251}{No está muy lejos de aquí. Id hacia el sudeste.}
-{252}{Estáis muy cerca. Id un poco más al sudeste.}
-{253}{Está realmente cerca. Allí, hacia el sudeste.}
-{254}{Está a unos cuantos pasos hacia el sudeste. Estáis casi llegando a sus límites.}
+{250}{EstÃ¡ muy, muy cerca, id hacia el sudeste.}
+{251}{No estÃ¡ muy lejos de aquÃ­. Id hacia el sudeste.}
+{252}{EstÃ¡is muy cerca. Id un poco mÃ¡s al sudeste.}
+{253}{EstÃ¡ realmente cerca. AllÃ­, hacia el sudeste.}
+{254}{EstÃ¡ a unos cuantos pasos hacia el sudeste. EstÃ¡is casi llegando a sus lÃ­mites.}
 
 
-{260}{Está justo a un tiro de piedra de aquí, hacia el oeste.}
-{261}{Dirigiros hacia el oeste. No está muy lejos de aquí.}
-{262}{Estáis muy cerca. Id un poco más al oeste.}
-{263}{Está realmente cerca. Allí, hacia el oeste.}
+{260}{EstÃ¡ justo a un tiro de piedra de aquÃ­, hacia el oeste.}
+{261}{Dirigiros hacia el oeste. No estÃ¡ muy lejos de aquÃ­.}
+{262}{EstÃ¡is muy cerca. Id un poco mÃ¡s al oeste.}
+{263}{EstÃ¡ realmente cerca. AllÃ­, hacia el oeste.}
 
 
-{270}{Está muy cerca. Un poco más hacia el noroeste.}
-{271}{No está muy lejos de aquí. Id hacia el noroeste.}
-{272}{Estáis muy cerca. Id un poco más al noroeste.}
-{273}{Está un poco más allá, hacia el noroeste.}
+{270}{EstÃ¡ muy cerca. Un poco mÃ¡s hacia el noroeste.}
+{271}{No estÃ¡ muy lejos de aquÃ­. Id hacia el noroeste.}
+{272}{EstÃ¡is muy cerca. Id un poco mÃ¡s al noroeste.}
+{273}{EstÃ¡ un poco mÃ¡s allÃ¡, hacia el noroeste.}
 
 
 
@@ -66,51 +66,51 @@
 // is north, 1 is north-east, clockwise to 7 which is north-west. Each
 // rotation starts at a multiple of 10.
 
-{300}{Está un poco más adelante, hacia el norte.}
-{301}{Humm. Todavía está a unas cuantas jornadas de viaje hacia el norte.}
-{302}{Queda todavía un buen trecho hacia el norte.}
+{300}{EstÃ¡ un poco mÃ¡s adelante, hacia el norte.}
+{301}{Humm. TodavÃ­a estÃ¡ a unas cuantas jornadas de viaje hacia el norte.}
+{302}{Queda todavÃ­a un buen trecho hacia el norte.}
 {303}{Humm. Queda bastante por recorrer hacia el norte.}
 
 
-{310}{Está bastante lejos, hacia el noreste.}
-{311}{Id al noreste. Queda a unos cuantos días de viaje, me parece.}
-{312}{Queda todavía un buen trecho hacia el noreste.}
+{310}{EstÃ¡ bastante lejos, hacia el noreste.}
+{311}{Id al noreste. Queda a unos cuantos dÃ­as de viaje, me parece.}
+{312}{Queda todavÃ­a un buen trecho hacia el noreste.}
 {313}{Humm. Queda bastante por recorrer hacia el noreste.}
 
 
-{320}{Está bastante lejos, hacia el este.}
-{321}{Id al este. Queda a unos cuantos días de viaje, creo yo.}
-{322}{Queda todavía un buen trecho hacia el este.}
-{323}{Humm. Está allá a lo lejos, hacia el este.}
+{320}{EstÃ¡ bastante lejos, hacia el este.}
+{321}{Id al este. Queda a unos cuantos dÃ­as de viaje, creo yo.}
+{322}{Queda todavÃ­a un buen trecho hacia el este.}
+{323}{Humm. EstÃ¡ allÃ¡ a lo lejos, hacia el este.}
 
 
-{330}{Está bastante lejos, hacia el sudeste.}
-{331}{Id hacia el sudeste. Queda a unos cuantos días de viaje, bien bien.}
-{332}{Queda todavía un buen trecho hacia el sudeste.}
+{330}{EstÃ¡ bastante lejos, hacia el sudeste.}
+{331}{Id hacia el sudeste. Queda a unos cuantos dÃ­as de viaje, bien bien.}
+{332}{Queda todavÃ­a un buen trecho hacia el sudeste.}
 {333}{Humm. Queda bastante por recorrer hacia el sudeste.}
 
 
-{340}{Está muy lejos hacia el sur.}
-{341}{Está a varios días de viaje de aquí. Id al sur.}
-{342}{Queda todavía un buen trecho hacia el sur.}
+{340}{EstÃ¡ muy lejos hacia el sur.}
+{341}{EstÃ¡ a varios dÃ­as de viaje de aquÃ­. Id al sur.}
+{342}{Queda todavÃ­a un buen trecho hacia el sur.}
 {343}{Humm. Queda bastante por recorrer hacia el sur.}
 
 
-{350}{Está hacia el sudoeste. Ni muy lejos, ni muy cerca.}
-{351}{Id al sudoeste. Queda a varias jornadas de aquí.}
-{352}{Queda todavía un buen trecho hacia el sudoeste.}
-{353}{Yo tengo familia allí. Está bastante más hacia el sudoeste.}
+{350}{EstÃ¡ hacia el sudoeste. Ni muy lejos, ni muy cerca.}
+{351}{Id al sudoeste. Queda a varias jornadas de aquÃ­.}
+{352}{Queda todavÃ­a un buen trecho hacia el sudoeste.}
+{353}{Yo tengo familia allÃ­. EstÃ¡ bastante mÃ¡s hacia el sudoeste.}
 
 
-{360}{Está muy lejos, hacia el oeste.}
-{361}{Id hacia el oeste. Queda a varias jornadas de aquí.}
-{362}{Queda todavía un buen trecho hacia el oeste.}
+{360}{EstÃ¡ muy lejos, hacia el oeste.}
+{361}{Id hacia el oeste. Queda a varias jornadas de aquÃ­.}
+{362}{Queda todavÃ­a un buen trecho hacia el oeste.}
 {363}{Humm. Queda bastante por recorrer hacia el oeste.}
 
 
-{370}{Está muy lejos, hacia el noroeste.}
-{371}{Todo recto hacia el noroeste, me parece. A varios días de viaje, bien bien.}
-{372}{Queda todavía un buen trecho hacia el noroeste.}
+{370}{EstÃ¡ muy lejos, hacia el noroeste.}
+{371}{Todo recto hacia el noroeste, me parece. A varios dÃ­as de viaje, bien bien.}
+{372}{Queda todavÃ­a un buen trecho hacia el noroeste.}
 {373}{Humm. Queda bastante por recorrer hacia el noroeste.}
 
 
@@ -120,112 +120,112 @@
 // rotation starts at a multiple of 10.
 
 {400}{Hay un largo viaje hacia el norte. Un largo viaje.}
-{401}{Estáis muy lejos, pero que muy lejos. Id al norte.}
+{401}{EstÃ¡is muy lejos, pero que muy lejos. Id al norte.}
 {402}{Eso es un muy, muy largo viaje hacia el norte.}
-{403}{Efectivamente, eso queda al otro lado de las colinas y un poco más allá, hacia el norte.}
+{403}{Efectivamente, eso queda al otro lado de las colinas y un poco mÃ¡s allÃ¡, hacia el norte.}
 
 
 {410}{Hay un largo viaje hacia el noreste. Un largo viaje.}
-{411}{Está a muchas, muchas leguas de distancia, hacia el noreste.}
+{411}{EstÃ¡ a muchas, muchas leguas de distancia, hacia el noreste.}
 {412}{Eso es un muy, muy largo viaje hacia el noreste.}
-{413}{Efectivamente, eso queda al otro lado de las colinas y un poco más allá, hacia el noreste.}
+{413}{Efectivamente, eso queda al otro lado de las colinas y un poco mÃ¡s allÃ¡, hacia el noreste.}
 
 
-{420}{Estáis realmente muy lejos. Id al este. Está terriblemente lejos, me temo.}
-{421}{Está a muchas, muchas leguas de distancia, hacia el este.}
+{420}{EstÃ¡is realmente muy lejos. Id al este. EstÃ¡ terriblemente lejos, me temo.}
+{421}{EstÃ¡ a muchas, muchas leguas de distancia, hacia el este.}
 {422}{Eso es un muy, muy largo viaje hacia el este.}
-{423}{Efectivamente, eso queda al otro lado de las colinas y un poco más allá, hacia el este.}
+{423}{Efectivamente, eso queda al otro lado de las colinas y un poco mÃ¡s allÃ¡, hacia el este.}
 
 
-{430}{Id hacia el sudeste. Estáis realmente muy lejos. Está terriblemente lejos, me temo.}
-{431}{Está a muchas, muchas leguas de distancia, hacia el sudeste.}
+{430}{Id hacia el sudeste. EstÃ¡is realmente muy lejos. EstÃ¡ terriblemente lejos, me temo.}
+{431}{EstÃ¡ a muchas, muchas leguas de distancia, hacia el sudeste.}
 {432}{Eso es un muy, muy largo viaje hacia el sudeste.}
-{433}{Efectivamente, eso queda al otro lado de las colinas y un poco más allá, hacia el sudeste.}
+{433}{Efectivamente, eso queda al otro lado de las colinas y un poco mÃ¡s allÃ¡, hacia el sudeste.}
 
 
-{440}{Marchad al sur. Está realmente lejos de aquí.}
-{441}{Está a muchas, muchas leguas de distancia, hacia el sur.}
+{440}{Marchad al sur. EstÃ¡ realmente lejos de aquÃ­.}
+{441}{EstÃ¡ a muchas, muchas leguas de distancia, hacia el sur.}
 {442}{Eso es un muy, muy largo viaje hacia el sur.}
-{443}{Efectivamente, eso queda al otro lado de las colinas y un poco más allá, hacia el sur.}
+{443}{Efectivamente, eso queda al otro lado de las colinas y un poco mÃ¡s allÃ¡, hacia el sur.}
 
 
-{450}{Está a miles de leguas hacia el sudoeste.}
-{451}{Está a muchas, muchas leguas de distancia, hacia el sudoeste.}
+{450}{EstÃ¡ a miles de leguas hacia el sudoeste.}
+{451}{EstÃ¡ a muchas, muchas leguas de distancia, hacia el sudoeste.}
 {452}{Eso es un muy, muy largo viaje hacia el sudoeste.}
-{453}{Efectivamente, eso queda al otro lado de las colinas y un poco más allá, hacia el sudoeste.}
+{453}{Efectivamente, eso queda al otro lado de las colinas y un poco mÃ¡s allÃ¡, hacia el sudoeste.}
 
 
-{460}{Está a miles de leguas hacia el oeste.}
-{461}{Está a muchas, muchas leguas de distancia, hacia el oeste.}
+{460}{EstÃ¡ a miles de leguas hacia el oeste.}
+{461}{EstÃ¡ a muchas, muchas leguas de distancia, hacia el oeste.}
 {462}{Eso es un muy, muy largo viaje hacia el oeste.}
-{463}{Efectivamente, eso queda al otro lado de las colinas y un poco más allá, hacia el oeste.}
+{463}{Efectivamente, eso queda al otro lado de las colinas y un poco mÃ¡s allÃ¡, hacia el oeste.}
 
 
-{470}{Está a miles de leguas hacia el noroeste.}
-{471}{Está a muchas, muchas leguas de distancia, hacia el noroeste.}
-{472}{¡Me alegro de no ser yo quien tenga que viajar tan lejos! Id hacia el noroeste.}
-{473}{Efectivamente, eso queda al otro lado de las colinas y un poco más allá, hacia el noroeste.}
+{470}{EstÃ¡ a miles de leguas hacia el noroeste.}
+{471}{EstÃ¡ a muchas, muchas leguas de distancia, hacia el noroeste.}
+{472}{Â¡Me alegro de no ser yo quien tenga que viajar tan lejos! Id hacia el noroeste.}
+{473}{Efectivamente, eso queda al otro lado de las colinas y un poco mÃ¡s allÃ¡, hacia el noroeste.}
 
 
 
 // Offer to mark map messages start at 500 and end at 599
 
-{500}{¿Qué lugar queréis que indique en vuestro mapa?}
-{501}{¿Qué sitio queréis que inscriba en vuestra carta geográfica?}
-{502}{¿Qué sitio debería marcar en vuestro mapa?}
-{503}{¿Qué sitio querríais que marque en vuestro mapa?}
-{504}{Yo puedo señalarlo en vuestro mapa.}
+{500}{Â¿QuÃ© lugar querÃ©is que indique en vuestro mapa?}
+{501}{Â¿QuÃ© sitio querÃ©is que inscriba en vuestra carta geogrÃ¡fica?}
+{502}{Â¿QuÃ© sitio deberÃ­a marcar en vuestro mapa?}
+{503}{Â¿QuÃ© sitio querrÃ­ais que marque en vuestro mapa?}
+{504}{Yo puedo seÃ±alarlo en vuestro mapa.}
 
 
 // Nearby map marking messages start at 600. There are 8 rotations,
 // rotation 0 is north, 1 is north-east, clockwise to 7 which is
 // north-west. Each rotation starts at a multiple of 10.
 
-{600}{Está muy cerca. Ya lo he señalado, queda justo hacia el norte.}
-{601}{Estáis cerca. Dirigíos al norte. Está marcado en vuestro mapa.}
-{602}{Estáis muy cerca. Id un poco más al norte de esta señal.}
-{603}{Está justo a un tiro de piedra de aquí, hacia el norte, como está indicado.}
+{600}{EstÃ¡ muy cerca. Ya lo he seÃ±alado, queda justo hacia el norte.}
+{601}{EstÃ¡is cerca. DirigÃ­os al norte. EstÃ¡ marcado en vuestro mapa.}
+{602}{EstÃ¡is muy cerca. Id un poco mÃ¡s al norte de esta seÃ±al.}
+{603}{EstÃ¡ justo a un tiro de piedra de aquÃ­, hacia el norte, como estÃ¡ indicado.}
 
-{610}{Está muy, muy cerca. Ya lo he señalado, queda justo hacia el noreste.}
-{611}{Estáis cerca. Dirigíos al noreste. Está indicado.}
-{612}{Estáis muy cerca. Id un poco más al noreste. Hacia este punto.}
-{613}{Está realmente cerca. Allí, hacia el noreste. ¿Veis la señal?}
-
-
-{620}{Está casi aquí mismo. Ya lo he señalado, queda justo hacia el este.}
-{621}{Estáis cerca. Dirigíos al este. Está indicado.}
-{622}{Estáis muy cerca. Id un poco más al este de esta señal.}
-{623}{No está muy lejos de aquí. Id hacia el este. Ya lo he marcado.}
+{610}{EstÃ¡ muy, muy cerca. Ya lo he seÃ±alado, queda justo hacia el noreste.}
+{611}{EstÃ¡is cerca. DirigÃ­os al noreste. EstÃ¡ indicado.}
+{612}{EstÃ¡is muy cerca. Id un poco mÃ¡s al noreste. Hacia este punto.}
+{613}{EstÃ¡ realmente cerca. AllÃ­, hacia el noreste. Â¿Veis la seÃ±al?}
 
 
-{630}{Está justo al lado. Ya lo he señalado, queda justo hacia el sudeste.}
-{631}{Estáis cerca. Dirigíos al sudeste. Está indicado.}
-{632}{Estáis muy cerca. Ya lo he marcado para vos. Id un poco más al sudeste.}
-{633}{Está realmente cerca. ¿Veis mi señal? Allí, hacia el sudeste.}
+{620}{EstÃ¡ casi aquÃ­ mismo. Ya lo he seÃ±alado, queda justo hacia el este.}
+{621}{EstÃ¡is cerca. DirigÃ­os al este. EstÃ¡ indicado.}
+{622}{EstÃ¡is muy cerca. Id un poco mÃ¡s al este de esta seÃ±al.}
+{623}{No estÃ¡ muy lejos de aquÃ­. Id hacia el este. Ya lo he marcado.}
 
 
-{640}{Está realmente cerca. Ya lo he señalado, queda justo hacia el sur.}
-{641}{Estáis cerca. Dirigíos al sur. Está indicado.}
-{642}{No está muy lejos de aquí. Seguid hacia el sudeste hacia la marca que he indicado.}
-{643}{Está realmente cerca. Lo he indicado con una marca. Allí, hacia el sudeste.}
-{644}{Casi estáis ya en sus límites. Está a un salto de pulga hacia el sudeste. ¿Veis la señal?}
+{630}{EstÃ¡ justo al lado. Ya lo he seÃ±alado, queda justo hacia el sudeste.}
+{631}{EstÃ¡is cerca. DirigÃ­os al sudeste. EstÃ¡ indicado.}
+{632}{EstÃ¡is muy cerca. Ya lo he marcado para vos. Id un poco mÃ¡s al sudeste.}
+{633}{EstÃ¡ realmente cerca. Â¿Veis mi seÃ±al? AllÃ­, hacia el sudeste.}
 
 
-{650}{Está muy, muy cerca, id hacia el sudeste. Ya lo he marcado.}
-{651}{No está muy lejos de aquí. Id hacia sudeste hacia donde indica esta señal.}
-{652}{Estáis muy cerca. He puesto una señal en vuestro mapa. Id un poco más al sudeste.}
-{653}{Está realmente cerca. Allí, hacia el sudeste. ¿Veis la señal en vuestro mapa?}
+{640}{EstÃ¡ realmente cerca. Ya lo he seÃ±alado, queda justo hacia el sur.}
+{641}{EstÃ¡is cerca. DirigÃ­os al sur. EstÃ¡ indicado.}
+{642}{No estÃ¡ muy lejos de aquÃ­. Seguid hacia el sudeste hacia la marca que he indicado.}
+{643}{EstÃ¡ realmente cerca. Lo he indicado con una marca. AllÃ­, hacia el sudeste.}
+{644}{Casi estÃ¡is ya en sus lÃ­mites. EstÃ¡ a un salto de pulga hacia el sudeste. Â¿Veis la seÃ±al?}
 
 
-{660}{Está razonablemente cerca. Ya lo he señalado, queda justo hacia el oeste.}
-{661}{Estáis cerca. Dirigíos al oeste. Está indicado.}
-{662}{Estáis muy cerca. Id un poco más al oeste, tal como he indicado.}
-{663}{Está realmente cerca. Allí, hacia el este. ¿Veis la señal?}
+{650}{EstÃ¡ muy, muy cerca, id hacia el sudeste. Ya lo he marcado.}
+{651}{No estÃ¡ muy lejos de aquÃ­. Id hacia sudeste hacia donde indica esta seÃ±al.}
+{652}{EstÃ¡is muy cerca. He puesto una seÃ±al en vuestro mapa. Id un poco mÃ¡s al sudeste.}
+{653}{EstÃ¡ realmente cerca. AllÃ­, hacia el sudeste. Â¿Veis la seÃ±al en vuestro mapa?}
 
-{670}{Está muy cerca. Ya lo he marcado un poco hacia el noroeste, allí.}
-{671}{Ya lo he marcado para vos. No queda muy lejos de aquí. Dirigiros hacia el noroeste.}
-{672}{Casi habéis llegado. ¿Veis esta señal? Id un poco más al noroeste.}
-{673}{Está realmente cerca. Allí, hacia el noroeste. He puesto una señal en el mapa.}
+
+{660}{EstÃ¡ razonablemente cerca. Ya lo he seÃ±alado, queda justo hacia el oeste.}
+{661}{EstÃ¡is cerca. DirigÃ­os al oeste. EstÃ¡ indicado.}
+{662}{EstÃ¡is muy cerca. Id un poco mÃ¡s al oeste, tal como he indicado.}
+{663}{EstÃ¡ realmente cerca. AllÃ­, hacia el este. Â¿Veis la seÃ±al?}
+
+{670}{EstÃ¡ muy cerca. Ya lo he marcado un poco hacia el noroeste, allÃ­.}
+{671}{Ya lo he marcado para vos. No queda muy lejos de aquÃ­. Dirigiros hacia el noroeste.}
+{672}{Casi habÃ©is llegado. Â¿Veis esta seÃ±al? Id un poco mÃ¡s al noroeste.}
+{673}{EstÃ¡ realmente cerca. AllÃ­, hacia el noroeste. He puesto una seÃ±al en el mapa.}
 
 
 
@@ -234,74 +234,74 @@
 // north-west. Each rotation starts at a multiple of 10 and includes
 // a distance %d which will be replaced with the number 2 or higher.
 
-{700}{Está marcado en vuestro mapa. A no más de %d leguas hacia el norte.}
-{701}{Está justo a &d leguas en esa dirección, hacia el norte. Ya lo he marcado en vuestro mapa.}
-{702}{¡Oh! Queda a unas %d leguas hacia el norte. ¿Veis dónde he marcado vuestro mapa?}
+{700}{EstÃ¡ marcado en vuestro mapa. A no mÃ¡s de %d leguas hacia el norte.}
+{701}{EstÃ¡ justo a &d leguas en esa direcciÃ³n, hacia el norte. Ya lo he marcado en vuestro mapa.}
+{702}{Â¡Oh! Queda a unas %d leguas hacia el norte. Â¿Veis dÃ³nde he marcado vuestro mapa?}
 {703}{Efectivamente, queda a unas %d leguas de distancia hacia el norte. Lo he puesto en vuestro mapa.}
 
 
-{710}{Queda a unas %d leguas hacia el noreste. Está marcado en vuestro mapa.}
-{711}{Está justo a &d leguas en esa dirección, hacia el noreste. Ya lo he marcado en vuestro mapa.}
-{712}{¡Oh! Queda a unas %d leguas hacia el noreste, ahí está. ¿Veis dónde he marcado vuestro mapa?}
+{710}{Queda a unas %d leguas hacia el noreste. EstÃ¡ marcado en vuestro mapa.}
+{711}{EstÃ¡ justo a &d leguas en esa direcciÃ³n, hacia el noreste. Ya lo he marcado en vuestro mapa.}
+{712}{Â¡Oh! Queda a unas %d leguas hacia el noreste, ahÃ­ estÃ¡. Â¿Veis dÃ³nde he marcado vuestro mapa?}
 
 
 
-{720}{Queda a unas %d leguas hacia el este. Está marcado en vuestro mapa.}
-{721}{Está muy cerca, a unas &d leguas en esa dirección, hacia el este. Ya lo he marcado en vuestro mapa.}
-{722}{¡Oh! Queda a unas %d leguas hacia el este. ¿Veis dónde he marcado vuestro mapa?}
-{723}{¡Claro! Queda a unas %d leguas de distancia hacia el este. Lo he puesto en vuestro mapa.}
+{720}{Queda a unas %d leguas hacia el este. EstÃ¡ marcado en vuestro mapa.}
+{721}{EstÃ¡ muy cerca, a unas &d leguas en esa direcciÃ³n, hacia el este. Ya lo he marcado en vuestro mapa.}
+{722}{Â¡Oh! Queda a unas %d leguas hacia el este. Â¿Veis dÃ³nde he marcado vuestro mapa?}
+{723}{Â¡Claro! Queda a unas %d leguas de distancia hacia el este. Lo he puesto en vuestro mapa.}
 
 
-{730}{Humm. A unas %d leguas hacia el sudeste, diría yo. Ya os lo he marcado en vuestro mapa.}
-{731}{Está muy cerca, a unas &d leguas de distancia hacia el sudeste. Ya lo he marcado en vuestro mapa.}
-{732}{¿Veis dónde he marcado vuestro mapa? Queda a unas  %d leguas hacia el sudeste.}
+{730}{Humm. A unas %d leguas hacia el sudeste, dirÃ­a yo. Ya os lo he marcado en vuestro mapa.}
+{731}{EstÃ¡ muy cerca, a unas &d leguas de distancia hacia el sudeste. Ya lo he marcado en vuestro mapa.}
+{732}{Â¿Veis dÃ³nde he marcado vuestro mapa? Queda a unas  %d leguas hacia el sudeste.}
 {733}{Queda a unas %d leguas hacia el sudeste, muchacha. Lo he puesto en vuestro mapa.}
-{734}{Queda a unas  %d leguas hacia el sudeste, diría yo. He puesto una señal en vuestro mapa.}
+{734}{Queda a unas  %d leguas hacia el sudeste, dirÃ­a yo. He puesto una seÃ±al en vuestro mapa.}
 
 
-{740}{Humm. A unas %d leguas hacia el sur, diría yo. Ya os lo he marcado en vuestro mapa.}
-{741}{Yo diría que está a unas &d leguas hacia el sur. Ya lo he marcado en vuestro mapa.}
-{742}{Sí, a unas %d leguas dirección sur, ahí está. ¿Veis dónde he marcado vuestro mapa?}
+{740}{Humm. A unas %d leguas hacia el sur, dirÃ­a yo. Ya os lo he marcado en vuestro mapa.}
+{741}{Yo dirÃ­a que estÃ¡ a unas &d leguas hacia el sur. Ya lo he marcado en vuestro mapa.}
+{742}{SÃ­, a unas %d leguas direcciÃ³n sur, ahÃ­ estÃ¡. Â¿Veis dÃ³nde he marcado vuestro mapa?}
 {743}{Queda a unas %d leguas hacia el sur. Lo he puesto en vuestro mapa.}
 
 
-{750}{Lo he indicado en vuestro mapa para vos. A unas %d leguas hacia el sudoeste, diría yo.}
-{751}{Ya lo he marcado en vuestro mapa. Yo diría que está a unas &d leguas hacia el sudoeste.}
-{752}{Queda a unas  %d leguas hacia el sudoeste, ahí está. ¿Veis dónde he marcado vuestro mapa?}
+{750}{Lo he indicado en vuestro mapa para vos. A unas %d leguas hacia el sudoeste, dirÃ­a yo.}
+{751}{Ya lo he marcado en vuestro mapa. Yo dirÃ­a que estÃ¡ a unas &d leguas hacia el sudoeste.}
+{752}{Queda a unas  %d leguas hacia el sudoeste, ahÃ­ estÃ¡. Â¿Veis dÃ³nde he marcado vuestro mapa?}
 {753}{Queda a unas %d leguas hacia el sudoeste. Lo he puesto en vuestro mapa.}
 
 
-{760}{Lo he indicado en vuestro mapa para vos. A unas %d leguas hacia el oeste, diría yo.}
-{761}{Ya lo he marcado en vuestro mapa. Yo diría que está a unas &d leguas hacia el oeste.}
-{762}{Queda a unas  %d leguas hacia el oeste, ahí está. ¿Veis dónde he marcado vuestro mapa?}
-{763}{Lo he puesto en vuestro mapa. Seguid en esa dirección, muchacha, unas %d leguas hacia el oeste.}
-{764}{He puesto una señal en vuestro mapa. A unas %d leguas hacia el oeste, diría yo.}
+{760}{Lo he indicado en vuestro mapa para vos. A unas %d leguas hacia el oeste, dirÃ­a yo.}
+{761}{Ya lo he marcado en vuestro mapa. Yo dirÃ­a que estÃ¡ a unas &d leguas hacia el oeste.}
+{762}{Queda a unas  %d leguas hacia el oeste, ahÃ­ estÃ¡. Â¿Veis dÃ³nde he marcado vuestro mapa?}
+{763}{Lo he puesto en vuestro mapa. Seguid en esa direcciÃ³n, muchacha, unas %d leguas hacia el oeste.}
+{764}{He puesto una seÃ±al en vuestro mapa. A unas %d leguas hacia el oeste, dirÃ­a yo.}
 
 
-{770}{Lo he indicado en vuestro mapa para vos. A unas %d leguas hacia el noroeste, diría yo.}
-{771}{Ya lo he marcado en vuestro mapa. Yo diría que está a unas &d leguas hacia el noroeste.}
-{772}{¿Veis dónde he marcado vuestro mapa? Queda a unas  %d leguas hacia el noroeste, ahí está.}
-{773}{Lo he puesto en vuestro mapa. Seguid hacia allí en esa dirección, unas %d leguas hacia el noroeste.}
-{774}{He puesto una señal en vuestro mapa. A unas  %d leguas noroeste, diría yo.}
+{770}{Lo he indicado en vuestro mapa para vos. A unas %d leguas hacia el noroeste, dirÃ­a yo.}
+{771}{Ya lo he marcado en vuestro mapa. Yo dirÃ­a que estÃ¡ a unas &d leguas hacia el noroeste.}
+{772}{Â¿Veis dÃ³nde he marcado vuestro mapa? Queda a unas  %d leguas hacia el noroeste, ahÃ­ estÃ¡.}
+{773}{Lo he puesto en vuestro mapa. Seguid hacia allÃ­ en esa direcciÃ³n, unas %d leguas hacia el noroeste.}
+{774}{He puesto una seÃ±al en vuestro mapa. A unas  %d leguas noroeste, dirÃ­a yo.}
 
 
 // Sell messages start at 800 and end at 899
 
-{800}{Os lo venderé por %d monedas.}
-{801}{Os venderé eso por %d monedas.}
+{800}{Os lo venderÃ© por %d monedas.}
+{801}{Os venderÃ© eso por %d monedas.}
 {802}{El precio de venta es %d monedas.}
-{803}{Os lo dejaré por %d monedas.}
-{804}{¡Es vuestro por %d monedas!}
-{805}{Considerad eso vuestro por sólo  %d monedas.}
-{806}{No pido más que una módica suma de %d monedas por eso.}
-{807}{Por la minúscula cantidad de %d monedas, será vuestro.}
+{803}{Os lo dejarÃ© por %d monedas.}
+{804}{Â¡Es vuestro por %d monedas!}
+{805}{Considerad eso vuestro por sÃ³lo  %d monedas.}
+{806}{No pido mÃ¡s que una mÃ³dica suma de %d monedas por eso.}
+{807}{Por la minÃºscula cantidad de %d monedas, serÃ¡ vuestro.}
 {808}{Por ser vos, %d monedas es todo lo que pido.}
 {809}{Por %d monedas, una minucia, puedes decir que es tuyo.}
-{810}{¿Por esto? Sólo os cobraría %d monedas.}
-{811}{Esto os costará solamente %d monedas.}
+{810}{Â¿Por esto? SÃ³lo os cobrarÃ­a %d monedas.}
+{811}{Esto os costarÃ¡ solamente %d monedas.}
 {812}{Por la insignificante suma de %d monedas, es vuestro.}
-{813}{No pido más de %d monedas, una miseria.}
-{814}{Podría dejároslo por %d monedas.}
+{813}{No pido mÃ¡s de %d monedas, una miseria.}
+{814}{PodrÃ­a dejÃ¡roslo por %d monedas.}
 
 
 
@@ -309,104 +309,104 @@
 
 {900}{Eso no quiero venderlo.}
 {901}{Lo siento. Eso no quiero venderlo.}
-{902}{Eso no está a la venta.}
-{903}{Eso no está a la venta, señora.}
+{902}{Eso no estÃ¡ a la venta.}
+{903}{Eso no estÃ¡ a la venta, seÃ±ora.}
 {904}{Eso no lo vendo.}
-{905}{Eso no lo vendo, señora.}
-{906}{Eso no lo venderé.}
-{907}{Eso no lo venderé, señora.}
+{905}{Eso no lo vendo, seÃ±ora.}
+{906}{Eso no lo venderÃ©.}
+{907}{Eso no lo venderÃ©, seÃ±ora.}
 {908}{No. Eso quiero conservarlo.}
-{909}{No, señora. Eso quiero conservarlo.}
+{909}{No, seÃ±ora. Eso quiero conservarlo.}
 {910}{No. Lo valoro demasiado para venderlo.}
 {911}{Lo valoro demasiado para venderlo.}
-{912}{Eso no está a la venta.}
+{912}{Eso no estÃ¡ a la venta.}
 
 
 
 // Normally will not sell messages start at 1000 and end at 1099
 
-{1000}{Normalmente eso no lo vendería.}
-{1001}{En general eso no está a la venta.}
-{1002}{Normalmente no lo vendería, pero para vos, lo haré.}
-{1003}{Lo venderé, pero sólo porque sois vos.}
-{1004}{La mayoría de las veces diría  "No." Pero por vos lo venderé.}
-{1005}{Normalmente, no lo vendería. Pero me caéis bien.}
-{1006}{Humm. Porque sois vos, sí. Lo venderé.}
-{1007}{Para otro, no. ¿Pero por vos? Será un placer.}
-{1008}{Nadie más sino vos podría convencerme para que lo vendiera.}
-{1009}{Para otros, no. Pero para vos, sí.}
-{1010}{Esto no se lo vendería a nadie... A nadie que no fuerais vos, claro.}
-{1011}{Esto no estaría a la venta para nadie más que vos.}
-{1012}{Normalmente no lo vendería. Pero...}
-{1013}{Eso no está a la venta... normalmente. Pero os lo venderé a vos.}
-{1014}{En condiciones normales no lo vendería. Pero por vos haré una excepción.}
-{1015}{Tengo una cierta debilidad por vos, de lo contrario, no os lo vendería.}
-{1016}{Nadie más podría convencerme de que me desprendiera de ello.}
+{1000}{Normalmente eso no lo venderÃ­a.}
+{1001}{En general eso no estÃ¡ a la venta.}
+{1002}{Normalmente no lo venderÃ­a, pero para vos, lo harÃ©.}
+{1003}{Lo venderÃ©, pero sÃ³lo porque sois vos.}
+{1004}{La mayorÃ­a de las veces dirÃ­a  "No." Pero por vos lo venderÃ©.}
+{1005}{Normalmente, no lo venderÃ­a. Pero me caÃ©is bien.}
+{1006}{Humm. Porque sois vos, sÃ­. Lo venderÃ©.}
+{1007}{Para otro, no. Â¿Pero por vos? SerÃ¡ un placer.}
+{1008}{Nadie mÃ¡s sino vos podrÃ­a convencerme para que lo vendiera.}
+{1009}{Para otros, no. Pero para vos, sÃ­.}
+{1010}{Esto no se lo venderÃ­a a nadie... A nadie que no fuerais vos, claro.}
+{1011}{Esto no estarÃ­a a la venta para nadie mÃ¡s que vos.}
+{1012}{Normalmente no lo venderÃ­a. Pero...}
+{1013}{Eso no estÃ¡ a la venta... normalmente. Pero os lo venderÃ© a vos.}
+{1014}{En condiciones normales no lo venderÃ­a. Pero por vos harÃ© una excepciÃ³n.}
+{1015}{Tengo una cierta debilidad por vos, de lo contrario, no os lo venderÃ­a.}
+{1016}{Nadie mÃ¡s podrÃ­a convencerme de que me desprendiera de ello.}
 
 
 // Buy messages start at 1100 and end at 1199
 
-{1100}{Os lo compraré por %d monedas.}
-{1101}{Os daré %d monedas.}
-{1102}{¿Aceptaríais %d monedas por ello?}
-{1103}{¿Aceptaríais %d monedas por ello?}
-{1104}{¿Qué os parecería si os diera %d monedas por ello?}
+{1100}{Os lo comprarÃ© por %d monedas.}
+{1101}{Os darÃ© %d monedas.}
+{1102}{Â¿AceptarÃ­ais %d monedas por ello?}
+{1103}{Â¿AceptarÃ­ais %d monedas por ello?}
+{1104}{Â¿QuÃ© os parecerÃ­a si os diera %d monedas por ello?}
 {1105}{%d monedas, y trato hecho.}
-{1106}{Para mí vale %d monedas, ni una más.}
-{1107}{¡Oh! Éso para mí no vale más de %d monedas.}
-{1108}{Me quedaré con eso por %d monedas.}
+{1106}{Para mÃ­ vale %d monedas, ni una mÃ¡s.}
+{1107}{Â¡Oh! Ã‰so para mÃ­ no vale mÃ¡s de %d monedas.}
+{1108}{Me quedarÃ© con eso por %d monedas.}
 {1109}{Mi oferta es de %d monedas.}
 {1110}{Os puedo ofrecer %d monedas por ello.}
-{1111}{Supongo que... %d monedas. Ésa es mi oferta.}
-{1112}{%d monedas, y ni una moneda más.}
+{1111}{Supongo que... %d monedas. Ã‰sa es mi oferta.}
+{1112}{%d monedas, y ni una moneda mÃ¡s.}
 {1113}{Puedo permitirme daros %d monedas por ello.}
-{1114}{Sí, vale %d monedas. ¿Trato hecho?}
-{1115}{Os daré %d monedas por eso.}
-{1116}{Os lo compraré por %d monedas.}
-{1117}{Os lo compraré por %d monedas.}
+{1114}{SÃ­, vale %d monedas. Â¿Trato hecho?}
+{1115}{Os darÃ© %d monedas por eso.}
+{1116}{Os lo comprarÃ© por %d monedas.}
+{1117}{Os lo comprarÃ© por %d monedas.}
 
 
 
 // Will not buy messages start at 1200 and end at 1299
 
 {1200}{No quiero eso.}
-{1201}{No compraré eso.}
-{1202}{No os compraré eso.}
+{1201}{No comprarÃ© eso.}
+{1202}{No os comprarÃ© eso.}
 {1203}{No me interesa.}
 {1204}{No. No me interesa.}
-{1205}{No tengo ningún interés en eso.}
+{1205}{No tengo ningÃºn interÃ©s en eso.}
 {1206}{No. No lo necesito.}
 {1207}{No. No lo necesito.}
 {1208}{No tengo ninguna necesidad de ello.}
-{1209}{No compraré eso.}
+{1209}{No comprarÃ© eso.}
 {1210}{Lo siento. No tengo ninguna necesidad de ello.}
-{1211}{Lo siento. No veo para qué necesito eso.}
-{1212}{Un artículo elegante, no cabe duda, pero no lo quiero.}
-{1213}{Un artículo muy bonito, ya lo creo. Pero no tengo ninguna necesidad de ello.}
-{1214}{Es probable que valga algo para alguien. Pero no para mí.}
+{1211}{Lo siento. No veo para quÃ© necesito eso.}
+{1212}{Un artÃ­culo elegante, no cabe duda, pero no lo quiero.}
+{1213}{Un artÃ­culo muy bonito, ya lo creo. Pero no tengo ninguna necesidad de ello.}
+{1214}{Es probable que valga algo para alguien. Pero no para mÃ­.}
 
 
 
 // Normally will not buy messages start at 1300 and end at 1399
 
-{1300}{Yo normalmente no compraría eso, pero por vos...}
-{1301}{Normalmente no lo compraría. Sin embargo, sois muy convincente.}
-{1302}{Yo no compro normalmente cosas como ésas.}
-{1303}{Estas cosas no suelen subírseme a la cabeza, pero...}
+{1300}{Yo normalmente no comprarÃ­a eso, pero por vos...}
+{1301}{Normalmente no lo comprarÃ­a. Sin embargo, sois muy convincente.}
+{1302}{Yo no compro normalmente cosas como Ã©sas.}
+{1303}{Estas cosas no suelen subÃ­rseme a la cabeza, pero...}
 {1304}{Que raro. Estas cosas no suelen importarme. Pero esto lo quiero.}
 {1305}{No tengo por costumbre comprar tales cosas. No por lo general, al menos.}
-{1306}{No suelo comprar cosas como ésas, pero esta vez...}
-{1307}{No acostumbro a comprarme esa clase de cosas, comprendéis. Pero…}
-{1308}{Sé que puedo confiar en vos, de lo contrario no os hubiera comprado esto.}
-{1309}{No necesito esa clase de cosas, pero por ayudaros lo compraré.}
-{1310}{Me atrevería a decir que no tengo ninguna necesidad de ello, pero por vos, lo compraré.}
-{1311}{No sé porqué voy a comprar esto. Pero lo compraré.}
-{1312}{No suelo comprar cosas  como ésas, pero esta vez...}
-{1313}{Sí, lo compraré. Pero solamente por ayudaros, comprendéis.}
-{1314}{Lo compraré, pero para haceros un favor.}
-{1315}{Lo compraré, pero solamente para haceros un favor.} 
-{1316}{Normalmente, no. Pero por vos, lo compraré.}
-{1317}{Generalmente no compraría esto, pero lo haré por vos.}
+{1306}{No suelo comprar cosas como Ã©sas, pero esta vez...}
+{1307}{No acostumbro a comprarme esa clase de cosas, comprendÃ©is. Peroâ€¦}
+{1308}{SÃ© que puedo confiar en vos, de lo contrario no os hubiera comprado esto.}
+{1309}{No necesito esa clase de cosas, pero por ayudaros lo comprarÃ©.}
+{1310}{Me atreverÃ­a a decir que no tengo ninguna necesidad de ello, pero por vos, lo comprarÃ©.}
+{1311}{No sÃ© porquÃ© voy a comprar esto. Pero lo comprarÃ©.}
+{1312}{No suelo comprar cosas  como Ã©sas, pero esta vez...}
+{1313}{SÃ­, lo comprarÃ©. Pero solamente por ayudaros, comprendÃ©is.}
+{1314}{Lo comprarÃ©, pero para haceros un favor.}
+{1315}{Lo comprarÃ©, pero solamente para haceros un favor.} 
+{1316}{Normalmente, no. Pero por vos, lo comprarÃ©.}
+{1317}{Generalmente no comprarÃ­a esto, pero lo harÃ© por vos.}
 
 
 
@@ -415,305 +415,305 @@
 
 {1400}{Esto vale %d monedas, pero yo solamente puedo ofreceros %d monedas.}
 {1401}{Puede que esto valga %d monedas, pero yo solamente puedo ofreceros %d monedas.}
-{1402}{Para mí vale %d monedas. ¿Aceptaríais %d?}
-{1403}{Para mí vale %d monedas. Pero yo solamente puedo ofreceros %d monedas.}
-{1404}{Sí, vale %d monedas. Yo os ofrezco %d.}
-{1405}{Sí, ya veo que vale unas %d monedas. Solamente tengo %d.}
+{1402}{Para mÃ­ vale %d monedas. Â¿AceptarÃ­ais %d?}
+{1403}{Para mÃ­ vale %d monedas. Pero yo solamente puedo ofreceros %d monedas.}
+{1404}{SÃ­, vale %d monedas. Yo os ofrezco %d.}
+{1405}{SÃ­, ya veo que vale unas %d monedas. Solamente tengo %d.}
 {1406}{Vale realmente %d monedas. Pero solamente tengo %d.}
 {1407}{Probablemente valga %d monedas. Pero yo solamente puedo ofreceros %d.}
-{1408}{¡Oh sí! No hay duda de que vale %d monedas. Pero yo solamente tengo %d.}
-{1409}{Algunos podrían pagaros más de %d monedas. Pero yo solamente puedo ofreceros %d.}
-{1410}{Podríais conseguir %d en cualquier parte. Pero no puedo pagar más de %d monedas.}
-{1411}{Podríais conseguir %d si buscáis por ahí. Pero yo os pagaré %d ahora mismo.}
-{1412}{Podéis conseguir %d en cualquier parte, a lo mejor. Yo os daré %d monedas.}
-{1413}{Podéis conseguir %d de otros, a lo mejor. Yo os puedo pagar %d.}
-{1414}{Tal vez encontraríais a alguien que os pague %d monedas. Yo os doy %d por ello, ahora.}
-{1415}{Tal vez eso valga %d monedas para algunos, pero mis necesidades no son tan grandes. ¿Y %d monedas?}
-{1416}{Podéis conseguir %d si buscáis por ahí. ¿Aceptaríais %d?}
-{1417}{Podéis obtener probablemente %d monedas, si buscáis por ahí. ¿Aceptaríais %d?}
-{1418}{Podríais conseguir %d de algunos, si tenéis suerte. ¿Aceptaríais %d?}
+{1408}{Â¡Oh sÃ­! No hay duda de que vale %d monedas. Pero yo solamente tengo %d.}
+{1409}{Algunos podrÃ­an pagaros mÃ¡s de %d monedas. Pero yo solamente puedo ofreceros %d.}
+{1410}{PodrÃ­ais conseguir %d en cualquier parte. Pero no puedo pagar mÃ¡s de %d monedas.}
+{1411}{PodrÃ­ais conseguir %d si buscÃ¡is por ahÃ­. Pero yo os pagarÃ© %d ahora mismo.}
+{1412}{PodÃ©is conseguir %d en cualquier parte, a lo mejor. Yo os darÃ© %d monedas.}
+{1413}{PodÃ©is conseguir %d de otros, a lo mejor. Yo os puedo pagar %d.}
+{1414}{Tal vez encontrarÃ­ais a alguien que os pague %d monedas. Yo os doy %d por ello, ahora.}
+{1415}{Tal vez eso valga %d monedas para algunos, pero mis necesidades no son tan grandes. Â¿Y %d monedas?}
+{1416}{PodÃ©is conseguir %d si buscÃ¡is por ahÃ­. Â¿AceptarÃ­ais %d?}
+{1417}{PodÃ©is obtener probablemente %d monedas, si buscÃ¡is por ahÃ­. Â¿AceptarÃ­ais %d?}
+{1418}{PodrÃ­ais conseguir %d de algunos, si tenÃ©is suerte. Â¿AceptarÃ­ais %d?}
 
 
 // The NPC is dead and has Speak With Dead cast upon it. These messages
 // start at 1500 and end at 1599
 
-{1500}{¡Por la gran diosa! ¡Todo acabó para mí!}
-{1501}{Pobre de mí.}
-{1502}{¿Por qué perturbas mi eterno descanso?}
-{1503}{Esto no está bien.}
-{1504}{¿Dónde estoy?}
-{1505}{¿Qué me ha pasado?}
-{1506}{¿Esto es... la muerte?}
-{1507}{¡No me dejes aquí!}
-{1508}{¡No! ¡No! ¡No!}
-{1509}{¡Aieee!}
-{1510}{¡Arrrgggh!}
-{1511}{¡Uaaaaaaaah!}
+{1500}{Â¡Por la gran diosa! Â¡Todo acabÃ³ para mÃ­!}
+{1501}{Pobre de mÃ­.}
+{1502}{Â¿Por quÃ© perturbas mi eterno descanso?}
+{1503}{Esto no estÃ¡ bien.}
+{1504}{Â¿DÃ³nde estoy?}
+{1505}{Â¿QuÃ© me ha pasado?}
+{1506}{Â¿Esto es... la muerte?}
+{1507}{Â¡No me dejes aquÃ­!}
+{1508}{Â¡No! Â¡No! Â¡No!}
+{1509}{Â¡Aieee!}
+{1510}{Â¡Arrrgggh!}
+{1511}{Â¡Uaaaaaaaah!}
 {1512}{Entonces. Esto es la Muerte.}
-{1513}{¡El dolor! ¡Libérame, por favor!}
-{1514}{Ayúdame.}
-{1515}{Ayúdame, por favor.}
-{1516}{Por favor, ayúdame.}
-{1517}{¿Qué pasa?}
+{1513}{Â¡El dolor! Â¡LibÃ©rame, por favor!}
+{1514}{AyÃºdame.}
+{1515}{AyÃºdame, por favor.}
+{1516}{Por favor, ayÃºdame.}
+{1517}{Â¿QuÃ© pasa?}
 {1518}{No puedo ver nada.}
-{1519}{¡Lo veo todo!}
-{1520}{¡Es horrible!}
+{1519}{Â¡Lo veo todo!}
+{1520}{Â¡Es horrible!}
 {1521}{Marchaos.}
 {1522}{Dejadme en paz.}
 {1523}{Veo... nada.}
 {1524}{Veo... muerte.}
 {1525}{Por favor.}
-{1526}{¿Por qué?}
-{1527}{¿Por qué yo?}
-{1528}{¡No!}
-{1529}{¡Dejadme!}
+{1526}{Â¿Por quÃ©?}
+{1527}{Â¿Por quÃ© yo?}
+{1528}{Â¡No!}
+{1529}{Â¡Dejadme!}
 {1530}{Lo siento.}
-{1531}{¡Yo no lo sabía!}
-{1532}{¡Por favor perdonadme!}
+{1531}{Â¡Yo no lo sabÃ­a!}
+{1532}{Â¡Por favor perdonadme!}
 {1533}{Perdonadme.}
 {1534}{Creedme, por favor. Lo siento.}
-{1535}{No os haré daño.}
-{1536}{¡No! ¡Demonios!}
-{1537}{¡Aaaagh! ¡El dolor! ¡Libérame, por favor!}
-{1538}{¿Por qué me molestáis?}
+{1535}{No os harÃ© daÃ±o.}
+{1536}{Â¡No! Â¡Demonios!}
+{1537}{Â¡Aaaagh! Â¡El dolor! Â¡LibÃ©rame, por favor!}
+{1538}{Â¿Por quÃ© me molestÃ¡is?}
 
 
 
 // The NPC will not follow the PC because the PC is too good
 
 {1600}{Vuestra rectitud me resulta demasiado perturbadora para que os siga.}
-{1601}{¿Es que acaso tengo aires de santidad? Sois demasiado blandengue para mi gusto.}
-{1602}{No tenéis lo que hay que tener para mandar. Demasiada educación y maneras para mí.}
-{1603}{No tenemos nada en común. Me gusta tener algo de diversión, ¿sabéis a lo que me refiero?}
-{1604}{¿Yo? ¿Seguir a  su santidad @pcname@? ¡Menudo chiste!}
-{1605}{Yo no soy de esas personas que se precipitan a salvar a  doncellas en apuros y cosas así.}
-{1606}{¿Cambiar mi antro de perdición por vuestro templo de santidad? Nunca jamás.}
-{1607}{¿Qué haríamos? ¿Arriesgar nuestras vidas por salvar gente? Sin mí, digo yo.}
-{1608}{Eso es una broma, eso digo. ¿Seguir yo al ángel @pcname@?}
+{1601}{Â¿Es que acaso tengo aires de santidad? Sois demasiado blandengue para mi gusto.}
+{1602}{No tenÃ©is lo que hay que tener para mandar. Demasiada educaciÃ³n y maneras para mÃ­.}
+{1603}{No tenemos nada en comÃºn. Me gusta tener algo de diversiÃ³n, Â¿sabÃ©is a lo que me refiero?}
+{1604}{Â¿Yo? Â¿Seguir a  su santidad @pcname@? Â¡Menudo chiste!}
+{1605}{Yo no soy de esas personas que se precipitan a salvar a  doncellas en apuros y cosas asÃ­.}
+{1606}{Â¿Cambiar mi antro de perdiciÃ³n por vuestro templo de santidad? Nunca jamÃ¡s.}
+{1607}{Â¿QuÃ© harÃ­amos? Â¿Arriesgar nuestras vidas por salvar gente? Sin mÃ­, digo yo.}
+{1608}{Eso es una broma, eso digo. Â¿Seguir yo al Ã¡ngel @pcname@?}
 {1609}{Mira muchacha. No tengo nada contra ti, pero no eres, uh, suficientemente atractiva.}
-{1610}{¿Y qué haríamos? ¿Ser todo bondad y santidad? No, gracias.}
-{1611}{¿Estáis de broma, verdad? ¿Alguien que ha vivido siempre en la maldad como yo? ¿Con alguien joven, todo pureza y ángel como tú?}
-{1612}{¿Qué? ¿Y abandonar mi vida criminal? Nunca jamás.}
-{1613}{Oídme. Mis cosillas no van demasiado mal en este momento. Llevar una aureola como la vuestra llamaría demasiado la atención.}
+{1610}{Â¿Y quÃ© harÃ­amos? Â¿Ser todo bondad y santidad? No, gracias.}
+{1611}{Â¿EstÃ¡is de broma, verdad? Â¿Alguien que ha vivido siempre en la maldad como yo? Â¿Con alguien joven, todo pureza y Ã¡ngel como tÃº?}
+{1612}{Â¿QuÃ©? Â¿Y abandonar mi vida criminal? Nunca jamÃ¡s.}
+{1613}{OÃ­dme. Mis cosillas no van demasiado mal en este momento. Llevar una aureola como la vuestra llamarÃ­a demasiado la atenciÃ³n.}
 {1614}{No podemos tener confianza mutua.}
-{1615}{No. Vos y yo somos polos opuestos. Los de vuestra clase a mí me persiguen.}
-{1616}{No. Yo necesito más libertad de la que podríais darme. Yo no sigo esos elevados conceptos morales vuestros.}
-{1617}{¡Ja! Lo más gracioso que he oído hoy. ¿Yo, la escoria, con vos, la santidad en persona?}
-{1618}{Dejadme con los de mi propia especie. Y os dejaré para vos vuestra virtud y vuestras leyes.}
+{1615}{No. Vos y yo somos polos opuestos. Los de vuestra clase a mÃ­ me persiguen.}
+{1616}{No. Yo necesito mÃ¡s libertad de la que podrÃ­ais darme. Yo no sigo esos elevados conceptos morales vuestros.}
+{1617}{Â¡Ja! Lo mÃ¡s gracioso que he oÃ­do hoy. Â¿Yo, la escoria, con vos, la santidad en persona?}
+{1618}{Dejadme con los de mi propia especie. Y os dejarÃ© para vos vuestra virtud y vuestras leyes.}
 {1619}{No tengo ninguna necesidad ni de vuestra moral ni de vuestra virtud.}
 
 
 // The NPC will not follow the PC because the PC is too evil
 
-{1700}{Sois la maldad en persona. No formaré parte de eso.}
+{1700}{Sois la maldad en persona. No formarÃ© parte de eso.}
 {1701}{Escupo en tu cara y en todos los de tu clase.}
-{1702}{No me injuriéis preguntándolo otra vez.}
-{1703}{Mancilláis mi honor asumiendo que os seguiría.}
-{1704}{Tenéis suerte de que no tenga pruebas de vuestra malvada conducta para que os condenen.}
-{1705}{¿Qué os hace pensar que quiero seguir a alguien con tanta maldad como vos?}
-{1706}{No. Yo creo en la Ley y la Virtud... algo de lo que vos huís.}
+{1702}{No me injuriÃ©is preguntÃ¡ndolo otra vez.}
+{1703}{MancillÃ¡is mi honor asumiendo que os seguirÃ­a.}
+{1704}{TenÃ©is suerte de que no tenga pruebas de vuestra malvada conducta para que os condenen.}
+{1705}{Â¿QuÃ© os hace pensar que quiero seguir a alguien con tanta maldad como vos?}
+{1706}{No. Yo creo en la Ley y la Virtud... algo de lo que vos huÃ­s.}
 {1707}{No. Yo ayudo a la gente. Yo no sirvo al mal como vos.}
-{1708}{No. ¡La podredumbre os invade hasta la médula! No puedo tolerarlo.}
-{1709}{No. Os gusta la villanía y la maldad. No os seguiré.}
-{1710}{No. ¡Sois salvaje! No me uniré a vos.}
-{1711}{No. Os encanta sembrar el terror. Yo no formaré parte de eso.}
-{1712}{No. No sois más que una mala persona. No me asociaré con vos.}
-{1713}{No. ¡Sois el vicio en persona! No os seguiré.}
-{1714}{No. ¡No tenéis fe ni moral! No me iré con vos.}
-{1715}{No. Vos robáis o hacéis algo peor. No os seguiré a ninguna parte.}
-{1716}{No. ¡Os gustan las orgías y el libertinaje! No compartiré eso con vos.}
-{1717}{No. ¡Servís a la anarquía! No participaré en eso.}
-{1718}{No. ¡No vivís más que para la opresión! No tomaré parte en eso con vos.}
-{1719}{No. ¡Sois una granuja insignificante y una bruja del montón!}
-{1720}{No. ¡Lleváis la marca de la perfidia! No confío en vos.}
-{1721}{No. No me rebajaré a vuestro nivel.}
-{1722}{No. ¡Sois alguien patético, miserable y estúpido!}
-{1723}{No. ¡Sois tan soez que me dais pena!}
-{1724}{No. ¡Basura innombrable! }
-{1725}{No. ¡Vuestra vía es la de la delincuencia!}
-{1726}{No. ¡Sois la maldad personificada hasta tal punto que no merecéis redención!}
-{1727}{No. Todos los que están a vuestro lado están malditos.}
-{1728}{No. Grosería, negligencia e inconsecuencia, ¡eso es lo que vos encarnáis!}
-{1729}{No. ¡No ofrecéis más que ingratitud, perfidia y cobardía!}
+{1708}{No. Â¡La podredumbre os invade hasta la mÃ©dula! No puedo tolerarlo.}
+{1709}{No. Os gusta la villanÃ­a y la maldad. No os seguirÃ©.}
+{1710}{No. Â¡Sois salvaje! No me unirÃ© a vos.}
+{1711}{No. Os encanta sembrar el terror. Yo no formarÃ© parte de eso.}
+{1712}{No. No sois mÃ¡s que una mala persona. No me asociarÃ© con vos.}
+{1713}{No. Â¡Sois el vicio en persona! No os seguirÃ©.}
+{1714}{No. Â¡No tenÃ©is fe ni moral! No me irÃ© con vos.}
+{1715}{No. Vos robÃ¡is o hacÃ©is algo peor. No os seguirÃ© a ninguna parte.}
+{1716}{No. Â¡Os gustan las orgÃ­as y el libertinaje! No compartirÃ© eso con vos.}
+{1717}{No. Â¡ServÃ­s a la anarquÃ­a! No participarÃ© en eso.}
+{1718}{No. Â¡No vivÃ­s mÃ¡s que para la opresiÃ³n! No tomarÃ© parte en eso con vos.}
+{1719}{No. Â¡Sois una granuja insignificante y una bruja del montÃ³n!}
+{1720}{No. Â¡LlevÃ¡is la marca de la perfidia! No confÃ­o en vos.}
+{1721}{No. No me rebajarÃ© a vuestro nivel.}
+{1722}{No. Â¡Sois alguien patÃ©tico, miserable y estÃºpido!}
+{1723}{No. Â¡Sois tan soez que me dais pena!}
+{1724}{No. Â¡Basura innombrable! }
+{1725}{No. Â¡Vuestra vÃ­a es la de la delincuencia!}
+{1726}{No. Â¡Sois la maldad personificada hasta tal punto que no merecÃ©is redenciÃ³n!}
+{1727}{No. Todos los que estÃ¡n a vuestro lado estÃ¡n malditos.}
+{1728}{No. GroserÃ­a, negligencia e inconsecuencia, Â¡eso es lo que vos encarnÃ¡is!}
+{1729}{No. Â¡No ofrecÃ©is mÃ¡s que ingratitud, perfidia y cobardÃ­a!}
 
 
 
 // The NPC will not follow the PC because the NPC dislikes the PC
 
-{1800}{No me gustáis.}
-{1801}{Creo que en realidad podría odiaros.}
-{1802}{Vuestros métodos me disgustan.}
+{1800}{No me gustÃ¡is.}
+{1801}{Creo que en realidad podrÃ­a odiaros.}
+{1802}{Vuestros mÃ©todos me disgustan.}
 {1803}{No me interesa asociarme con vos.}
-{1804}{No tengo ningún interés en asociarme con vos.}
-{1805}{No me impresionáis en lo más mínimo.}
-{1806}{¡Por favor! ¿Qué os hace pensar que podría unirme a vos?}
-{1807}{No. No tengo el más mínimo interés en trabajar con vos.}
-{1808}{No tengo ningún deseo de entablar amistad con vos.}
-{1809}{No. No tenemos nada en común.}
-{1810}{Digamos simplemente que yo no os gusto y dejémoslo ahí.}
-{1811}{No. Vuestros métodos no me gustan.}
-{1812}{¡Desde luego que no! Vuestra reputación sería una mancha en mi honor.}
-{1813}{No tengo ningún deseo de estar a vuestro lado ni por un instante.}
-{1814}{Yo no dejaría mi vida en vuestras manos.}
-{1815}{No creo que podáis mantener vuestro juramento de camaradería hacia mí.}
-{1816}{¿Qué os hace pensar que os aprecio tanto como para querer unirme a vos?}
+{1804}{No tengo ningÃºn interÃ©s en asociarme con vos.}
+{1805}{No me impresionÃ¡is en lo mÃ¡s mÃ­nimo.}
+{1806}{Â¡Por favor! Â¿QuÃ© os hace pensar que podrÃ­a unirme a vos?}
+{1807}{No. No tengo el mÃ¡s mÃ­nimo interÃ©s en trabajar con vos.}
+{1808}{No tengo ningÃºn deseo de entablar amistad con vos.}
+{1809}{No. No tenemos nada en comÃºn.}
+{1810}{Digamos simplemente que yo no os gusto y dejÃ©moslo ahÃ­.}
+{1811}{No. Vuestros mÃ©todos no me gustan.}
+{1812}{Â¡Desde luego que no! Vuestra reputaciÃ³n serÃ­a una mancha en mi honor.}
+{1813}{No tengo ningÃºn deseo de estar a vuestro lado ni por un instante.}
+{1814}{Yo no dejarÃ­a mi vida en vuestras manos.}
+{1815}{No creo que podÃ¡is mantener vuestro juramento de camaraderÃ­a hacia mÃ­.}
+{1816}{Â¿QuÃ© os hace pensar que os aprecio tanto como para querer unirme a vos?}
 
 
 // Good farewells (the NPC is neutral or happy with the PC)
 
-{1900}{Adiós.}
+{1900}{AdiÃ³s.}
 {1901}{Espero que volvamos a vernos.}
-{1902}{No dudéis en llamarme.}
-{1903}{Si me necesitáis, ya sabéis donde encontrarme.}
-{1904}{Recordad donde podéis encontrarme.}
+{1902}{No dudÃ©is en llamarme.}
+{1903}{Si me necesitÃ¡is, ya sabÃ©is donde encontrarme.}
+{1904}{Recordad donde podÃ©is encontrarme.}
 {1905}{Ahora, vigilad a vuestra espalda.}
 {1906}{Abrid bien los ojos.}
-{1907}{Ahora me marcharé.}
-{1908}{Pensad en @npcname@ cuando necesitéis ayuda.}
-{1909}{Me acordaré de vos, @pcname@.}
-{1910}{Si puedo ayudaros en algo más adelante, ya sabéis donde encontrarme.}
-{1911}{Sería verdaderamente un placer continuar a tu lado, pero el Destino ha decidido otra cosa.}
-{1912}{¡Sois realmente inigualable! Os echaré de menos.}
-{1913}{Echaré de menos ese chispeante ingenio, camarada.}
-{1914}{Sed un alma bondadosa, y no toméis ningún riesgo innecesario.}
+{1907}{Ahora me marcharÃ©.}
+{1908}{Pensad en @npcname@ cuando necesitÃ©is ayuda.}
+{1909}{Me acordarÃ© de vos, @pcname@.}
+{1910}{Si puedo ayudaros en algo mÃ¡s adelante, ya sabÃ©is donde encontrarme.}
+{1911}{SerÃ­a verdaderamente un placer continuar a tu lado, pero el Destino ha decidido otra cosa.}
+{1912}{Â¡Sois realmente inigualable! Os echarÃ© de menos.}
+{1913}{EcharÃ© de menos ese chispeante ingenio, camarada.}
+{1914}{Sed un alma bondadosa, y no tomÃ©is ningÃºn riesgo innecesario.}
 {1915}{Cuidaos mucho.}
-{1916}{Os recordaré con cariño.}
+{1916}{Os recordarÃ© con cariÃ±o.}
 
 
 // Bad farewells (the NPC is suspicious or worse of the NPC)
 
-{2000}{¡Así te pudras!}
+{2000}{Â¡AsÃ­ te pudras!}
 {2001}{Espero no volver a veros nunca.}
-{2002}{Cuando me uní a ti que poco pensaba lo feliz que estaría al abandonarte.}
-{2003}{¡Al fin! Me he librado de ti.}
+{2002}{Cuando me unÃ­ a ti que poco pensaba lo feliz que estarÃ­a al abandonarte.}
+{2003}{Â¡Al fin! Me he librado de ti.}
 {2004}{Te lo crees un poco demasiado, creo yo.}
 {2005}{Todo este tiempo pasado contigo ha sido un calvario.}
 {2006}{Esto ha sido algo espantoso. Me alegro de que se haya acabado.}
 {2007}{No es demasiado pronto para librarme de ti.}
-{2008}{Tus actos son despreciables y tu moral abominable. Ahí te pudras.}
+{2008}{Tus actos son despreciables y tu moral abominable. AhÃ­ te pudras.}
 {2009}{Deseo que el peor de los destinos te sea eterno.}
 {2010}{Me alegra librarme de ti.}
 {2011}{Hasta nunca, @pcname@. Hasta nunca.}
-{2012}{Será mejor que me vaya antes de que lleguemos a las manos.}
+{2012}{SerÃ¡ mejor que me vaya antes de que lleguemos a las manos.}
 {2013}{Voy a marcharme antes de que pasemos a las armas.}
-{2014}{No sé como he podido estar tanto tiempo contigo. Me alegro de que se haya acabado.}
+{2014}{No sÃ© como he podido estar tanto tiempo contigo. Me alegro de que se haya acabado.}
 {2015}{Mi desgracia fue enamorarme de ti a las primeras de cambio.}
 {2016}{Siempre has sido como una piedra en el zapato. Me alegra librarme de ti.}
 {2017}{Te maldigo a ti y a los tuyos por todo el mal que me has causado.}
-{2018}{La próxima vez que necesites ayuda, pregunta a otros. No te soportaré dos veces.}
-{2019}{Estoy alegre de haber salido de esto con vida. Mantente bien lejos de mí de ahora en adelante.}
-{2020}{¡Bah! ¡Márchate!}
-{2021}{Sí, bueno, yo también me he hartado de ti.}
-{2022}{He pasado muy malos momentos estando a tu lado. Creía que nunca se acabaría.}
-{2023}{Sería mejor que te fueras enseguida antes de que irrumpa la bestia que hay en mí y te de una buena lección.}
-{2024}{Si yo fuera vos, señora, me marcharía mientras siga estando de buen humor.}
+{2018}{La prÃ³xima vez que necesites ayuda, pregunta a otros. No te soportarÃ© dos veces.}
+{2019}{Estoy alegre de haber salido de esto con vida. Mantente bien lejos de mÃ­ de ahora en adelante.}
+{2020}{Â¡Bah! Â¡MÃ¡rchate!}
+{2021}{SÃ­, bueno, yo tambiÃ©n me he hartado de ti.}
+{2022}{He pasado muy malos momentos estando a tu lado. CreÃ­a que nunca se acabarÃ­a.}
+{2023}{SerÃ­a mejor que te fueras enseguida antes de que irrumpa la bestia que hay en mÃ­ y te de una buena lecciÃ³n.}
+{2024}{Si yo fuera vos, seÃ±ora, me marcharÃ­a mientras siga estando de buen humor.}
 {2025}{Ha sido una verdadera delicia abandonarte de una vez por todas.}
 {2026}{Por fin he acabado contigo y me alegro de ello.}
-{2027}{Eres una mujer extraña, y me alegra librarme de ti.}
-{2028}{¡Éste es el más extraordinario de los comportamientos! ¿Así es como me lo recompensas? ¡Bah!}
-{2029}{¿Después de haber arriesgado tantas veces mi vida por ti, así es como me tratas? ¡Bah!}
+{2027}{Eres una mujer extraÃ±a, y me alegra librarme de ti.}
+{2028}{Â¡Ã‰ste es el mÃ¡s extraordinario de los comportamientos! Â¿AsÃ­ es como me lo recompensas? Â¡Bah!}
+{2029}{Â¿DespuÃ©s de haber arriesgado tantas veces mi vida por ti, asÃ­ es como me tratas? Â¡Bah!}
 
 
 // NPC is acknowledging an order from the PC
 
 {2100}{De acuerdo.}
 {2101}{De acuerdo, @pcname@.}
-{2102}{Lo haré.}
-{2103}{Lo haré, @pcname@.}
+{2102}{Lo harÃ©.}
+{2103}{Lo harÃ©, @pcname@.}
 {2104}{Dalo por hecho.}
 {2105}{Dalo por hecho, @pcname@.}
 {2106}{Muy bien.}
 {2107}{Muy bien, @pcname@.}
 {2108}{Naturalmente.}
 {2109}{Naturalmente, @pcname@.}
-{2110}{Sí.}
+{2110}{SÃ­.}
 {2111}{Ya hecho.}
-{2112}{¿Algo más?}
-{2113}{¿Es todo?}
+{2112}{Â¿Algo mÃ¡s?}
+{2113}{Â¿Es todo?}
 
 
 // NPC cannot acknowledge an order from the PC
 
 {2200}{No puedo hacerlo.}
-{2201}{Estás de broma, no lo haré.}
+{2201}{EstÃ¡s de broma, no lo harÃ©.}
 {2202}{Creo que no.}
 {2203}{Por supuesto que no.}
 {2204}{Me temo que no.}
-{2205}{Bajo ningún pretexto.}
+{2205}{Bajo ningÃºn pretexto.}
 {2206}{Creo que no.}
 {2207}{No voy a hacerlo.}
-{2208}{Hazlo tú si quieres.}
+{2208}{Hazlo tÃº si quieres.}
 {2209}{No quiero hacerlo.}
 {2210}{No.}
 {2211}{Tengo un mal presentimiento al respecto.}
-{2212}{Hay ciertas cosas que simplemente no haré.}
-{2213}{No es para eso por lo que firmé.}
-{2214}{Ése no es mi cometido.}
+{2212}{Hay ciertas cosas que simplemente no harÃ©.}
+{2213}{No es para eso por lo que firmÃ©.}
+{2214}{Ã‰se no es mi cometido.}
 {2215}{Debo decir que no.}
 {2216}{No puedes ordenarme que haga eso.}
-{2217}{Búscate a otro para que te haga el trabajo sucio.}
+{2217}{BÃºscate a otro para que te haga el trabajo sucio.}
 {2218}{No puedes obligarme a hacer eso.}
 
 
 
 // NPC was accidentally hit by the PC
 
-{2300}{¡Ehhh! ¡Ten cuidado!}
-{2301}{¡Me has dado!}
-{2302}{¡Mira a dónde apuntas!}
-{2303}{¡Será mejor que no vuelva a ocurrir!}
-{2304}{¡Ehh! ¿Quién está luchando aquí?}
-{2305}{¡Disculpad, señora, pero el enemigo está ALLÍ!}
-{2306}{¿TENÍAS que hacerlo así?}
+{2300}{Â¡Ehhh! Â¡Ten cuidado!}
+{2301}{Â¡Me has dado!}
+{2302}{Â¡Mira a dÃ³nde apuntas!}
+{2303}{Â¡SerÃ¡ mejor que no vuelva a ocurrir!}
+{2304}{Â¡Ehh! Â¿QuiÃ©n estÃ¡ luchando aquÃ­?}
+{2305}{Â¡Disculpad, seÃ±ora, pero el enemigo estÃ¡ ALLÃ!}
+{2306}{Â¿TENÃAS que hacerlo asÃ­?}
 {2307}{Si eso es todo lo que sabes hacer, me temo lo PEOR.}
 {2308}{Tienes suerte de que te quiera mucho, camarada.}
-{2309}{¡Ayyy!}
-{2310}{¡Vaya! ¡Para! Yo soy de los tuyos. ¿Recuerdas?}
-{2311}{¡¡¡Ehh!!! ¡Vigila a donde apuntas!}
-{2312}{¿Seguro que sabes lo que haces?}
+{2309}{Â¡Ayyy!}
+{2310}{Â¡Vaya! Â¡Para! Yo soy de los tuyos. Â¿Recuerdas?}
+{2311}{Â¡Â¡Â¡Ehh!!! Â¡Vigila a donde apuntas!}
+{2312}{Â¿Seguro que sabes lo que haces?}
 
 
 
 // NPC witnesses PC critical hit
 
-{2400}{¡Fantástico ataque!}
-{2401}{¡Eso les dará que pensar!}
-{2402}{¡Impresionante!}
-{2403}{¡Gran golpe!}
-{2404}{¡Tú no estás a su altura, idiota!}
-{2405}{¡Ha llegado tu hora!}
-{2406}{¡Eso les enseñará algunos modales, @pcname@!}
-{2407}{¡Tienes un cierto talento para hacer daño, @pcname@!}
+{2400}{Â¡FantÃ¡stico ataque!}
+{2401}{Â¡Eso les darÃ¡ que pensar!}
+{2402}{Â¡Impresionante!}
+{2403}{Â¡Gran golpe!}
+{2404}{Â¡TÃº no estÃ¡s a su altura, idiota!}
+{2405}{Â¡Ha llegado tu hora!}
+{2406}{Â¡Eso les enseÃ±arÃ¡ algunos modales, @pcname@!}
+{2407}{Â¡Tienes un cierto talento para hacer daÃ±o, @pcname@!}
 {2408}{Eso es lo que hace falta para hacerlos sufrir.}
-{2409}{Ése fue un golpe muy doloroso, @pcname@. ¡Verdaderamente impresionante!}
-{2410}{¡Realmente impresionante, señora!}
-{2411}{Vuestra destreza en el combate es muy efectiva, señora.}
+{2409}{Ã‰se fue un golpe muy doloroso, @pcname@. Â¡Verdaderamente impresionante!}
+{2410}{Â¡Realmente impresionante, seÃ±ora!}
+{2411}{Vuestra destreza en el combate es muy efectiva, seÃ±ora.}
 
 
 // NPC witnesses PC critical miss
-{2500}{¿Seguro que sabes lo que haces?}
+{2500}{Â¿Seguro que sabes lo que haces?}
 {2501}{Eso fue decididamente penoso, si se me permite decirlo.}
-{2502}{Bueno, ¿vas a empezar a hacer las cosas en serio de una vez, @pcname@?}
-{2503}{Estamos ante una situación muy grave, señora, no es momento para bromas.}
-{2504}{No creo que las cosas vayan a funcionar así, eminencia.}
-{2505}{No es así como se hacen las cosas, @pcname@.}
+{2502}{Bueno, Â¿vas a empezar a hacer las cosas en serio de una vez, @pcname@?}
+{2503}{Estamos ante una situaciÃ³n muy grave, seÃ±ora, no es momento para bromas.}
+{2504}{No creo que las cosas vayan a funcionar asÃ­, eminencia.}
+{2505}{No es asÃ­ como se hacen las cosas, @pcname@.}
 {2506}{Espero encarecidamente que seas capaz de hacerlo mucho mejor.}
 
 
 // The NPC will not follow the PC because the NPC is already grouped
 // with another PC who is at least as charismatic
 {2600}{Efectivamente, prefiero quedarme en el grupo en el que estoy.}
-{2601}{Me quedaré con mi grupo actual.}
+{2601}{Me quedarÃ© con mi grupo actual.}
 {2602}{He dado mi palabra y no soy libre de marcharme.}
-{2603}{No es nada personal, pero estoy muy a gusto con mi situación actual.}
+{2603}{No es nada personal, pero estoy muy a gusto con mi situaciÃ³n actual.}
 {2604}{No puedo abandonar a mi grupo por vos.}
 {2605}{Humm. Creo que no. Me siento a gusto en este grupo.}
-{2606}{Estoy muy bien donde estoy, señora.}
+{2606}{Estoy muy bien donde estoy, seÃ±ora.}
 {2607}{Prefiero quedarme donde estoy ahora, camarada.}
-{2608}{Me acordaré de esto, pero no tengo ninguna razón para cambiar por el momento.}
+{2608}{Me acordarÃ© de esto, pero no tengo ninguna razÃ³n para cambiar por el momento.}
 {2609}{Es realmente una oferta muy tentadora. Pero ya he dado mi palabra a mi grupo actual.}
-{2610}{Ahora no puedo abandonar a mis compañeros.}
-{2611}{Es bueno saber que apreciáis mis cualidades, pero no soy libre para marcharme ahora mismo.}
+{2610}{Ahora no puedo abandonar a mis compaÃ±eros.}
+{2611}{Es bueno saber que apreciÃ¡is mis cualidades, pero no soy libre para marcharme ahora mismo.}
 
 
 // The NPC will not follow the PC because the PC is at his charisma
@@ -721,86 +721,86 @@
 {2700}{Hay demasiada gente en vuestro grupo para mi gusto.}
 {2701}{Prefiero ir de aventuras con menos gente.}
 {2702}{Me parece que no me gusta el aspecto de la gente de vuestro grupo.}
-{2703}{Parece que ya tenéis un montón de gente.}
-{2704}{Creo que ya estáis bastante bien provistos con los que tenéis.}
+{2703}{Parece que ya tenÃ©is un montÃ³n de gente.}
+{2704}{Creo que ya estÃ¡is bastante bien provistos con los que tenÃ©is.}
 {2705}{No. Ya hay demasiada gente a vuestro alrededor.}
-{2706}{Me caéis bien. Pero quiero estar en un grupo más pequeño que el vuestro.}
-{2707}{Hay demasiada gente a vuestro alrededor. Si perdéis a alguien, venidme a ver.}
-{2708}{Me parece que ya tenéis ayuda suficiente. Si alguien se va, volved a buscarme.}
-{2709}{No. Creo que ya no podéis mandar a más gente.}
-{2710}{Me gustaría, pero hay demasiada gente en este momento.}
-{2711}{Me encantaría si tuvierais menos gente con vos.}
-{2712}{Si os, uh, desprendéis de alguna de las personas que hay con vos, venidme a ver.}
+{2706}{Me caÃ©is bien. Pero quiero estar en un grupo mÃ¡s pequeÃ±o que el vuestro.}
+{2707}{Hay demasiada gente a vuestro alrededor. Si perdÃ©is a alguien, venidme a ver.}
+{2708}{Me parece que ya tenÃ©is ayuda suficiente. Si alguien se va, volved a buscarme.}
+{2709}{No. Creo que ya no podÃ©is mandar a mÃ¡s gente.}
+{2710}{Me gustarÃ­a, pero hay demasiada gente en este momento.}
+{2711}{Me encantarÃ­a si tuvierais menos gente con vos.}
+{2712}{Si os, uh, desprendÃ©is de alguna de las personas que hay con vos, venidme a ver.}
 
 
 // The NPC will not follow the PC because the PC's charisma does not
 // allow for followers
-{2800}{Preferiría que no.}
-{2801}{¡Nadie en su sano juicio os seguiría!}
-{2802}{Yo no confiaría mi vida a alguien como vos.}
-{2803}{¡Por favor! Me partiría de risa si eso no fuera tan inverosímil.}
-{2804}{Realmente no puedo pensar en ninguna razón para decir "Sí".}
-{2805}{No tenéis lo que hay que tener para ser líder, señora.}
-{2806}{¿No os han rechazado ya demasiadas veces por lo mismo?}
-{2807}{No creo que vos tengáis madera de líder.}
-{2808}{Sencillamente es que no me gustáis lo suficiente para que os siga a ningún sitio.}
-{2809}{Realmente no veo ninguna razón por la que quisiera unirme a vos.}
+{2800}{PreferirÃ­a que no.}
+{2801}{Â¡Nadie en su sano juicio os seguirÃ­a!}
+{2802}{Yo no confiarÃ­a mi vida a alguien como vos.}
+{2803}{Â¡Por favor! Me partirÃ­a de risa si eso no fuera tan inverosÃ­mil.}
+{2804}{Realmente no puedo pensar en ninguna razÃ³n para decir "SÃ­".}
+{2805}{No tenÃ©is lo que hay que tener para ser lÃ­der, seÃ±ora.}
+{2806}{Â¿No os han rechazado ya demasiadas veces por lo mismo?}
+{2807}{No creo que vos tengÃ¡is madera de lÃ­der.}
+{2808}{Sencillamente es que no me gustÃ¡is lo suficiente para que os siga a ningÃºn sitio.}
+{2809}{Realmente no veo ninguna razÃ³n por la que quisiera unirme a vos.}
 
 
 
 
 // The NPC is too high level for the PC to be a follower
-{2900}{No tenéis suficiente experiencia para mí.}
-{2901}{Volved cuando tengáis más experiencia.}
-{2902}{Sois demasiado joven para mí.}
-{2903}{Sois un peligro. Tenéis que madurar bastante más primero.}
-{2904}{Quizás más adelante, cuando os hagáis puesto a prueba.}
+{2900}{No tenÃ©is suficiente experiencia para mÃ­.}
+{2901}{Volved cuando tengÃ¡is mÃ¡s experiencia.}
+{2902}{Sois demasiado joven para mÃ­.}
+{2903}{Sois un peligro. TenÃ©is que madurar bastante mÃ¡s primero.}
+{2904}{QuizÃ¡s mÃ¡s adelante, cuando os hagÃ¡is puesto a prueba.}
 {2905}{Os falta ese punto indispensable que requiero de alguien con quien quiero viajar.}
-{2906}{Lo siento. Sólo haríais que entorpecerme.}
-{2907}{Volvedlo a preguntar cuando os hayáis hecho un nombre.}
-{2908}{Puedo hacerlo mucho mejor sin vos. Quizás más adelante.}
-{2909}{Bien al contrario, soy yo quién debería plantear la cuestión.}
-{2910}{Deberéis perdonadme señorita, pero vuestra inexperiencia es probable que me resulte fatal.}
-{2911}{Vos no me llegáis ni a la suela del zapato.}
+{2906}{Lo siento. SÃ³lo harÃ­ais que entorpecerme.}
+{2907}{Volvedlo a preguntar cuando os hayÃ¡is hecho un nombre.}
+{2908}{Puedo hacerlo mucho mejor sin vos. QuizÃ¡s mÃ¡s adelante.}
+{2909}{Bien al contrario, soy yo quiÃ©n deberÃ­a plantear la cuestiÃ³n.}
+{2910}{DeberÃ©is perdonadme seÃ±orita, pero vuestra inexperiencia es probable que me resulte fatal.}
+{2911}{Vos no me llegÃ¡is ni a la suela del zapato.}
 
 
 // The NPC is fleeing from a combatant
-{3000}{¡Socorro!}
-{3001}{¡Socorro! ¡Auxilio! ¡Socorro!}
-{3002}{¡Tengo que huir!}
-{3003}{¡Oh! ¡no!}
-{3004}{¡Guardias! ¡Guardias!}
-{3005}{¡Por favor, el dolor! ¡Tened piedad!}
-{3006}{¡Me rindo!}
-{3007}{¡AAAAARGH!}
+{3000}{Â¡Socorro!}
+{3001}{Â¡Socorro! Â¡Auxilio! Â¡Socorro!}
+{3002}{Â¡Tengo que huir!}
+{3003}{Â¡Oh! Â¡no!}
+{3004}{Â¡Guardias! Â¡Guardias!}
+{3005}{Â¡Por favor, el dolor! Â¡Tened piedad!}
+{3006}{Â¡Me rindo!}
+{3007}{Â¡AAAAARGH!}
 {3008}{Ya he tenido bastante.}
-{3009}{¡Por favor no me mates!}
-{3010}{¡Aaaaay!}
-{3011}{¡Tú ganas!}
-{3012}{¡Por los dioses, piedad!}
-{3013}{¡Por favor, tened piedad!}
-{3014}{¡Retirada! ¡Retirada!}
-{3015}{¡Soltadme! ¡Por favor!}
-{3016}{¡Por favor no me hagáis más daño!}
-{3017}{¡Dejadme en paz!}
-{3018}{¡Dejadme vivir!}
-{3019}{¡No os molestaré nunca más! ¡Dejadme marchar!}
+{3009}{Â¡Por favor no me mates!}
+{3010}{Â¡Aaaaay!}
+{3011}{Â¡TÃº ganas!}
+{3012}{Â¡Por los dioses, piedad!}
+{3013}{Â¡Por favor, tened piedad!}
+{3014}{Â¡Retirada! Â¡Retirada!}
+{3015}{Â¡Soltadme! Â¡Por favor!}
+{3016}{Â¡Por favor no me hagÃ¡is mÃ¡s daÃ±o!}
+{3017}{Â¡Dejadme en paz!}
+{3018}{Â¡Dejadme vivir!}
+{3019}{Â¡No os molestarÃ© nunca mÃ¡s! Â¡Dejadme marchar!}
 
 
  // gamble win messages
-{3100}{Habéis ganado. Tomad lo que os corresponde.}
-{3101}{¡Habéis ganado!}
-{3102}{¡Caray! ¡He perdido! Vamos tomad lo que os corresponde.}
-{3103}{¡No! Hoy no es mi día de suerte. Habéis ganado.}
-{3104}{Tenéis mucha suerte. Vamos, habéis ganado.}
-{3105}{Habéis ganado. ¡Debería saber mucho más para poder jugar con vos!}
-{3106}{¡Argh! Habéis ganado. Al parecer la Diosa Fortuna es amiga vuestra.}
-{3107}{<Refunfuñando> Habéis ganado, he perdido.}
-{3108}{Habéis ganado.}
-{3109}{Habéis ganado.}
-{3110}{Habéis ganado.}
-{3111}{Habéis ganado.}
-{3112}{Habéis ganado.}
+{3100}{HabÃ©is ganado. Tomad lo que os corresponde.}
+{3101}{Â¡HabÃ©is ganado!}
+{3102}{Â¡Caray! Â¡He perdido! Vamos tomad lo que os corresponde.}
+{3103}{Â¡No! Hoy no es mi dÃ­a de suerte. HabÃ©is ganado.}
+{3104}{TenÃ©is mucha suerte. Vamos, habÃ©is ganado.}
+{3105}{HabÃ©is ganado. Â¡DeberÃ­a saber mucho mÃ¡s para poder jugar con vos!}
+{3106}{Â¡Argh! HabÃ©is ganado. Al parecer la Diosa Fortuna es amiga vuestra.}
+{3107}{<RefunfuÃ±ando> HabÃ©is ganado, he perdido.}
+{3108}{HabÃ©is ganado.}
+{3109}{HabÃ©is ganado.}
+{3110}{HabÃ©is ganado.}
+{3111}{HabÃ©is ganado.}
+{3112}{HabÃ©is ganado.}
 {3113}{He perdido.}
 {3114}{He perdido.} 
 {3115}{He perdido.} 
@@ -809,191 +809,191 @@
 
 
 // gamble lose messages
-{3200}{¡Habéis perdido! He ganado %d monedas.}
-{3201}{Habéis perdido. He ganado %d monedas.}
-{3202}{¡He ganado! Me llevo %d monedas.}
+{3200}{Â¡HabÃ©is perdido! He ganado %d monedas.}
+{3201}{HabÃ©is perdido. He ganado %d monedas.}
+{3202}{Â¡He ganado! Me llevo %d monedas.}
 {3203}{He ganado. Me llevo %d monedas.}
-{3204}{Mi suerte está cambiando, ¿eh? He ganado %d monedas.}
-{3205}{¡La Diosa Fortuna me sonríe, por una vez! He ganado %d monedas.}
-{3206}{Muy bien, he ganado. Muchas gracias. Me llevaré %d monedas.}
-{3207}{Muy bien, habéis perdido. He ganado %d monedas.}
+{3204}{Mi suerte estÃ¡ cambiando, Â¿eh? He ganado %d monedas.}
+{3205}{Â¡La Diosa Fortuna me sonrÃ­e, por una vez! He ganado %d monedas.}
+{3206}{Muy bien, he ganado. Muchas gracias. Me llevarÃ© %d monedas.}
+{3207}{Muy bien, habÃ©is perdido. He ganado %d monedas.}
 {3208}{He ganado. %d monedas.}
-{3209}{¿Que sabéis qué? ¡He ganado yo! %d monedas, por favor.}
+{3209}{Â¿Que sabÃ©is quÃ©? Â¡He ganado yo! %d monedas, por favor.}
 {3210}{He ganado %d monedas.}
 {3211}{He ganado %d monedas.}
 {3212}{He ganado %d monedas.}
 {3213}{He ganado %d monedas.}
 {3214}{He ganado %d monedas.}
-{3215}{Habéis perdido %d monedas.}
-{3216}{Habéis perdido %d monedas.}
-{3217}{Habéis perdido %d monedas.}
-{3218}{Habéis perdido %d monedas.}
-{3219}{Habéis perdido %d monedas.}
+{3215}{HabÃ©is perdido %d monedas.}
+{3216}{HabÃ©is perdido %d monedas.}
+{3217}{HabÃ©is perdido %d monedas.}
+{3218}{HabÃ©is perdido %d monedas.}
+{3219}{HabÃ©is perdido %d monedas.}
 
 
 // gambling pc things
-{3300}{No quiero que os juguéis vuestras cosas.}
-{3301}{Preferiría no jugar por vuestras cosas.}
+{3300}{No quiero que os juguÃ©is vuestras cosas.}
+{3301}{PreferirÃ­a no jugar por vuestras cosas.}
 {3302}{No creo que tenga necesidad de jugar por vuestras cosas.}
-{3303}{No creo sea muy aconsejable para mí jugar por vuestras cosas.}
+{3303}{No creo sea muy aconsejable para mÃ­ jugar por vuestras cosas.}
 {3304}{No quiero jugar por vuestras pertenencias.}
-{3305}{Preferiría no jugar por vuestras pertenencias.}
+{3305}{PreferirÃ­a no jugar por vuestras pertenencias.}
 {3306}{No. No quiero jugar por vuestras cosas.}
 {3307}{Humm. No. No quiero jugar por ninguna de vuestras pertenencias.}
-{3308}{No hay nada que vos tengáis que me interese lo bastante para jugar por ello.}
-{3309}{Una elección bastante pobre. No tenéis nada por lo que yo quiera jugar.}
-{3310}{No. No tenéis nada por lo que valga la pena jugar.}
-{3311}{No. No tenéis nada que apostar que me interese en lo más mínimo.}
-{3312}{No. No quiero nada que vos tengáis. Encontrad a otro con quien jugar.}
+{3308}{No hay nada que vos tengÃ¡is que me interese lo bastante para jugar por ello.}
+{3309}{Una elecciÃ³n bastante pobre. No tenÃ©is nada por lo que yo quiera jugar.}
+{3310}{No. No tenÃ©is nada por lo que valga la pena jugar.}
+{3311}{No. No tenÃ©is nada que apostar que me interese en lo mÃ¡s mÃ­nimo.}
+{3312}{No. No quiero nada que vos tengÃ¡is. Encontrad a otro con quien jugar.}
 
 
 // gambling with low rank or training
-{3400}{No creo que tengáis la suficiente experiencia en el juego.}
+{3400}{No creo que tengÃ¡is la suficiente experiencia en el juego.}
 {3401}{Humm. Creo que las apuestas son demasiado elevadas para vos.}
 {3402}{Vais demasiado lejos para vuestro propio bien.}
 {3403}{Son apuestas demasiado elevadas para vos.}
-{3404}{Tenéis agallas, diría yo, pero no tenéis el nivel suficiente para esto.}
+{3404}{TenÃ©is agallas, dirÃ­a yo, pero no tenÃ©is el nivel suficiente para esto.}
 {3405}{Esto es demasiado para vos.}
-{3406}{No tenéis el talento suficiente para estas apuestas.}
-{3407}{No tenéis la experiencia suficiente para que sea un juego equilibrado.}
-{3408}{Sería como quitarle un caramelo a un niño. ¡No estáis a la altura!}
-{3409}{Volved cuando sepáis jugar mejor.}
+{3406}{No tenÃ©is el talento suficiente para estas apuestas.}
+{3407}{No tenÃ©is la experiencia suficiente para que sea un juego equilibrado.}
+{3408}{SerÃ­a como quitarle un caramelo a un niÃ±o. Â¡No estÃ¡is a la altura!}
+{3409}{Volved cuando sepÃ¡is jugar mejor.}
 
 
 // gambling without enough money
-{3500}{No tenéis suficiente dinero. Quiero %d monedas si perdéis.}
-{3501}{No tenéis bastantes monedas. Quiero %d monedas si perdéis.}
-{3502}{Vais mal de fondos. Os costaría %d monedas si perdéis.}
-{3503}{Os falta dinero contante y sonante. Quiero %d monedas si perdéis.}
-{3504}{No tenéis bastantes monedas. Quiero %d si perdéis.}
-{3505}{Vuestra bolsa pesa demasiado poco. Quiero %d monedas si perdéis.}
-{3506}{No tenéis bastante para apostar. Quiero %d monedas si perdéis.}
+{3500}{No tenÃ©is suficiente dinero. Quiero %d monedas si perdÃ©is.}
+{3501}{No tenÃ©is bastantes monedas. Quiero %d monedas si perdÃ©is.}
+{3502}{Vais mal de fondos. Os costarÃ­a %d monedas si perdÃ©is.}
+{3503}{Os falta dinero contante y sonante. Quiero %d monedas si perdÃ©is.}
+{3504}{No tenÃ©is bastantes monedas. Quiero %d si perdÃ©is.}
+{3505}{Vuestra bolsa pesa demasiado poco. Quiero %d monedas si perdÃ©is.}
+{3506}{No tenÃ©is bastante para apostar. Quiero %d monedas si perdÃ©is.}
 
 
 // gambling for what NPC is wearing
-{3600}{Lo llevo puesto. No me lo jugaré.}
-{3601}{Si pierdo, ¿qué me pondré encima? No, señora. Eso no me lo jugaré.}
-{3602}{Os gusta eso, ¿eh? A mí también. No me lo jugaré}
-{3603}{Creo que mantendré esto a salvo de vuestros métodos de juego.}
-{3604}{Eso sería una apuesta increíble. Por eso quiero quedármelo yo.}
+{3600}{Lo llevo puesto. No me lo jugarÃ©.}
+{3601}{Si pierdo, Â¿quÃ© me pondrÃ© encima? No, seÃ±ora. Eso no me lo jugarÃ©.}
+{3602}{Os gusta eso, Â¿eh? A mÃ­ tambiÃ©n. No me lo jugarÃ©}
+{3603}{Creo que mantendrÃ© esto a salvo de vuestros mÃ©todos de juego.}
+{3604}{Eso serÃ­a una apuesta increÃ­ble. Por eso quiero quedÃ¡rmelo yo.}
 {3605}{No voy a jugar con vos por mi ropa.}
 {3606}{No voy a jugar con vos por mi ropa.}
-{3607}{¿Es que me tomáis por idiota? No voy a jugar con vos por mi ropa.}
+{3607}{Â¿Es que me tomÃ¡is por idiota? No voy a jugar con vos por mi ropa.}
 {3608}{No voy a jugar con vos por mi ropa.}
-{3609}{¿Estáis mal del oído? No me voy a jugar la ropa que estoy llevando, muchas gracias.}
+{3609}{Â¿EstÃ¡is mal del oÃ­do? No me voy a jugar la ropa que estoy llevando, muchas gracias.}
 
 // gambling for something the NPC really wants to keep
 {3700}{No quiero jugarme eso.}
-{3701}{Tengo intención de seguir conservando esto, si no os importa.}
+{3701}{Tengo intenciÃ³n de seguir conservando esto, si no os importa.}
 {3702}{No quiero arriesgarme a perder esto.}
 {3703}{He trabajado muy duro por ello y no quiero perderlo.}
-{3704}{No. Eso es algo especial para mí. No me gustaría perderlo.}
-{3705}{Si perdiera esto sería un día muy triste para mí.}
-{3706}{Sería algo bastante estúpido por mi parte perder algo así en un juego de azar.}
+{3704}{No. Eso es algo especial para mÃ­. No me gustarÃ­a perderlo.}
+{3705}{Si perdiera esto serÃ­a un dÃ­a muy triste para mÃ­.}
+{3706}{SerÃ­a algo bastante estÃºpido por mi parte perder algo asÃ­ en un juego de azar.}
 {3707}{Decididamente quiero quedarme con eso, gracias.}
-{3708}{No creo que fuera demasiado inteligente para mí apostar esto en un juego de azar.}
-{3709}{No me jugaré eso.}
-{3710}{Preferiría no jugarme eso, por favor.}
-{3711}{Mejor no. Esto es importante para mí.}
-{3712}{Mi decisión está tomada. Me lo quedo. No apuesto.}
+{3708}{No creo que fuera demasiado inteligente para mÃ­ apostar esto en un juego de azar.}
+{3709}{No me jugarÃ© eso.}
+{3710}{PreferirÃ­a no jugarme eso, por favor.}
+{3711}{Mejor no. Esto es importante para mÃ­.}
+{3712}{Mi decisiÃ³n estÃ¡ tomada. Me lo quedo. No apuesto.}
 
 
 // the NPC will not normally gamble, but is making an exception
 {3800}{Normalmente no me juego esto.}
-{3801}{Humm. Odiaría perder esta apuesta, pero... De acuerdo.}
-{3802}{Generalmente no haría algo así, ¿comprendéis? Pero, en este caso en particular, lo haré.}
-{3803}{¡Me habéis convencido de que tiente a la suerte!}
+{3801}{Humm. OdiarÃ­a perder esta apuesta, pero... De acuerdo.}
+{3802}{Generalmente no harÃ­a algo asÃ­, Â¿comprendÃ©is? Pero, en este caso en particular, lo harÃ©.}
+{3803}{Â¡Me habÃ©is convencido de que tiente a la suerte!}
 {3804}{No suelo tomar riesgos con mis pertenencias... pero me siento con suerte.}
-{3805}{Haré una excepción en este caso, y jugaré con vos.}
-{3806}{Haré una excepción por esta vez, y jugaré con vos.}
-{3807}{Haré una excepción por esta vez, y jugaré con vos.}
-{3808}{Haré una excepción con vos, y por esta vez jugaré.}
-{3809}{Haré una excepción en esta ocasión, y jugaré con vos.}
+{3805}{HarÃ© una excepciÃ³n en este caso, y jugarÃ© con vos.}
+{3806}{HarÃ© una excepciÃ³n por esta vez, y jugarÃ© con vos.}
+{3807}{HarÃ© una excepciÃ³n por esta vez, y jugarÃ© con vos.}
+{3808}{HarÃ© una excepciÃ³n con vos, y por esta vez jugarÃ©.}
+{3809}{HarÃ© una excepciÃ³n en esta ocasiÃ³n, y jugarÃ© con vos.}
 
 
 // the NPC makes a gamble offer
-{3900}{Me jugaré esto por %d monedas.}
-{3901}{De acuerdo. Me jugaré esto por %d monedas.}
-{3902}{Por %d monedas, me lo jugaré.}
+{3900}{Me jugarÃ© esto por %d monedas.}
+{3901}{De acuerdo. Me jugarÃ© esto por %d monedas.}
+{3902}{Por %d monedas, me lo jugarÃ©.}
 {3903}{Poned %d monedas, y hagamos la apuesta.}
-{3904}{Nos lo jugaríamos por digamos... ¿ %d monedas?}
-{3905}{¿Queréis arriesgar %d monedas? Si estáis de acuerdo, ponedlas y hagamos la apuesta.}
+{3904}{Nos lo jugarÃ­amos por digamos... Â¿ %d monedas?}
+{3905}{Â¿QuerÃ©is arriesgar %d monedas? Si estÃ¡is de acuerdo, ponedlas y hagamos la apuesta.}
 {3906}{Poned %d monedas y haced la apuesta.}
 {3907}{Basta de tergiversar.  %d monedas y estamos de acuerdo.}
-{3908}{Seguramente, %d monedas por vuestra parte igualarían la apuesta.}
-{3909}{Yo pondría esto en juego si ponéis %d monedas.}
+{3908}{Seguramente, %d monedas por vuestra parte igualarÃ­an la apuesta.}
+{3909}{Yo pondrÃ­a esto en juego si ponÃ©is %d monedas.}
 
 // the NPC is warning the listener to stop what they are doing
-{4000}{¡Ya está bien!}
-{4001}{¡Dejad eso en paz!}
-{4002}{¡Marchaos de aquí!}
-{4003}{¡Parad, os lo advierto!}
+{4000}{Â¡Ya estÃ¡ bien!}
+{4001}{Â¡Dejad eso en paz!}
+{4002}{Â¡Marchaos de aquÃ­!}
+{4003}{Â¡Parad, os lo advierto!}
 
 // the NPC is shouting about a newspaper he is selling
-{4100}{¡Leed todo el asunto!}
-{4101}{¡Leedlo aquí!}
-{4102}{¡Periódicooo! ¡Compradlo aquí!}
+{4100}{Â¡Leed todo el asunto!}
+{4101}{Â¡Leedlo aquÃ­!}
+{4102}{Â¡PeriÃ³dicooo! Â¡Compradlo aquÃ­!}
 
 // the NPC is asking the PC about buying newspapers
-{4200}{¿Qué periódico estáis buscando?}
-{4201}{¿Qué estáis buscando exactamente?}
+{4200}{Â¿QuÃ© periÃ³dico estÃ¡is buscando?}
+{4201}{Â¿QuÃ© estÃ¡is buscando exactamente?}
 
 // the NPC wants to sell a particular newspaper
-{4300}{¿Queréis comprar este periódico?}
-{4301}{¿Queréis comprarlo?}
+{4300}{Â¿QuerÃ©is comprar este periÃ³dico?}
+{4301}{Â¿QuerÃ©is comprarlo?}
 
 // the NPC has no older newspapers for sale
-{4400}{Lo siento. No me quedan periódicos atrasados.}
-{4401}{No tengo periódicos atrasados en existencias ahora mismo.}
+{4400}{Lo siento. No me quedan periÃ³dicos atrasados.}
+{4401}{No tengo periÃ³dicos atrasados en existencias ahora mismo.}
 
 // the NPC is offer older newspapers for sale
-{4500}{Tengo estos periódicos atrasados a la venta.}
-{4501}{Estos son los periódicos atrasados que tengo en existencias.}
+{4500}{Tengo estos periÃ³dicos atrasados a la venta.}
+{4501}{Estos son los periÃ³dicos atrasados que tengo en existencias.}
 
 // the NPC is refusing to buy stolen goods
-{4600}{¡No compraré eso! ¡Es evidente que es mercancía robada!}
-{4601}{Yo no compro mercancía robada, señora.}
-{4602}{¿Tengo cara de granuja? ¡No compraré eso!}
+{4600}{Â¡No comprarÃ© eso! Â¡Es evidente que es mercancÃ­a robada!}
+{4601}{Yo no compro mercancÃ­a robada, seÃ±ora.}
+{4602}{Â¿Tengo cara de granuja? Â¡No comprarÃ© eso!}
 
 // the NPC is offering to use his skill and do the task for the PC leader
-{4700}{Yo me encargaré.}
+{4700}{Yo me encargarÃ©.}
 {4701}{Espera, deja que lo haga yo.}
 
 // the NPC is upset that the PC is attacking party members
-{4800}{¡Deja de atacar a los miembros del grupo!}
-{4801}{¡Detén tus ataques! ¡Es de los nuestros!}
+{4800}{Â¡Deja de atacar a los miembros del grupo!}
+{4801}{Â¡DetÃ©n tus ataques! Â¡Es de los nuestros!}
 
 // the NPC is upset the PC is attacking good creatures
-{4900}{¡Deja de atacar a criaturas bien intencionadas!}
-{4901}{Me disgusta que ataques a almas de buen corazón.}
+{4900}{Â¡Deja de atacar a criaturas bien intencionadas!}
+{4901}{Me disgusta que ataques a almas de buen corazÃ³n.}
 
 // the NPC is upset the PC is attacking townspeople from NPC's origin
-{5000}{¡Deja de atacar a esta gente! ¡Crecí con ellos!}
-{5001}{¡Detén tus ataques! ¡Esto es mi hogar!}
+{5000}{Â¡Deja de atacar a esta gente! Â¡CrecÃ­ con ellos!}
+{5001}{Â¡DetÃ©n tus ataques! Â¡Esto es mi hogar!}
 
 // the NPC is upset the PC is attacking faction buddies
-{5100}{¡Deja de atacar a mis viejos camaradas!}
-{5101}{¡No ataques a mis amigos!}
+{5100}{Â¡Deja de atacar a mis viejos camaradas!}
+{5101}{Â¡No ataques a mis amigos!}
 
 // the NPC is warning the PC he is becoming too good
-{5200}{Creo que te estás volviendo demasiado bienpensante.}
+{5200}{Creo que te estÃ¡s volviendo demasiado bienpensante.}
 {5201}{Demuestras demasiada bondad. Detesto eso.}
 
 // the NPC is warning the PC he is becoming too evil
-{5300}{Tus actos se están haciendo cada vez más cuestionable.}
+{5300}{Tus actos se estÃ¡n haciendo cada vez mÃ¡s cuestionable.}
 {5301}{Tu moral se erosiona.}
 
 // the NPC is warning the PC of low reaction to him
 {5400}{Estoy empezando a despreciarte.}
-{5401}{Tus actos están haciéndome cuestionar esta aventura.}
+{5401}{Tus actos estÃ¡n haciÃ©ndome cuestionar esta aventura.}
 
 // the NPC follower is nearing death
 {5500}{Esto tiene mala pinta.}
-{5501}{¡Deberíamos huir!}
-{5502}{¡Estoy a punto de morir!}
-{5503}{¡Tengo graves heridas!}
-{5504}{¡Ayúdame!}
-{5505}{¡Yo me largo de aquí!}
+{5501}{Â¡DeberÃ­amos huir!}
+{5502}{Â¡Estoy a punto de morir!}
+{5503}{Â¡Tengo graves heridas!}
+{5504}{Â¡AyÃºdame!}
+{5505}{Â¡Yo me largo de aquÃ­!}
 
 // the NPC is not skilled in gambling
 {5600}{Yo no soy un jugador.}
@@ -1001,22 +1001,22 @@
 {5602}{No, no quiero jugar.}
 
 // the NPC does not need to identify an item (as it is already identified)
-{5700}{Ese objeto ya está identificado.}
+{5700}{Ese objeto ya estÃ¡ identificado.}
 
 // the NPC wants money for identifying an item
-{5800}{Identificaré ese objeto por %d monedas.}
+{5800}{IdentificarÃ© ese objeto por %d monedas.}
 
 // the NPC cannot repair broken items
-{5900}{No puedo reparar objetos que están rotos.}
+{5900}{No puedo reparar objetos que estÃ¡n rotos.}
 
 // the NPC does not need to repair the item (it is not damaged)
-{6000}{Ese objeto no está dañado y no hace falta repararlo.}
+{6000}{Ese objeto no estÃ¡ daÃ±ado y no hace falta repararlo.}
 
 // the NPC wants money for repairing the item
-{6100}{Repararé ese objeto por %d monedas.}
+{6100}{RepararÃ© ese objeto por %d monedas.}
 
 // PC doesn't have enough skill points to be trained as expert
-{6200}{No tienes la habilidad necesaria para recibir entrenamiento en Hábil.}
+{6200}{No tienes la habilidad necesaria para recibir entrenamiento en HÃ¡bil.}
 
 // PC doesn't have beginner training
-{6300}{Tienes que alcanzar el rango de Aprendiz antes de poder recibir entrenamiento en Hábil.}
+{6300}{Tienes que alcanzar el rango de Aprendiz antes de poder recibir entrenamiento en HÃ¡bil.}

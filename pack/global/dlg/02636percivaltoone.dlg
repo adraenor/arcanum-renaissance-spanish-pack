@@ -1,109 +1,109 @@
 {1}{G:}{G:}{}{}{}{ }
 {2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
 {3}{No he debido entenderos bien...}{}{5}{re-40, ch10}{260}{re50 }
-{4}{Por favor, señor, disculpad mi presencia. No quería molestaros.}{}{5}{re-40, ch-9}{270}{re41 }
-{5}{Volved a hablarme de ese modo y lo lamentaréis seriamente.}{}{5}{re-40, sk2 8}{260}{re45 }
+{4}{Por favor, seÃ±or, disculpad mi presencia. No querÃ­a molestaros.}{}{5}{re-40, ch-9}{270}{re41 }
+{5}{Volved a hablarme de ese modo y lo lamentarÃ©is seriamente.}{}{5}{re-40, sk2 8}{260}{re45 }
 {6}{He decidido que voy a ayudaros con vuestro "problema".}{}{5}{qu1152 1, gf2577 0}{60}{qu1152 2 }
 {7}{He "hablado" con el fantasma de vuestra madre.}{}{5}{gf2577 1, qa1152 1, qb1152 2, lf3 0}{80}{lf3 1 }
 {8}{He hablado con vuestra hermana.}{}{5}{gf2584 1}{180}{re-5 }
 {9}{He recuperado la mina para vos [Le entregas las escrituras.]}{}{5}{in6698}{215}{in6698, gf2585 1, qu1152 4, rp1047, re+15 }
 {10}{He decidido que voy a ayudaros con vuestro "problema".}{}{5}{lf3 1, qu1152 1}{60}{qu1152 2 }
-{11}{¿Por qué se fue vuestra hermana a Dernholm?}{}{5}{ru2210, lf6 0}{140}{ }
-{12}{Os agradecería que os dirigieseis a mí con un mínimo de respeto, señor.}{}{5}{re-40, sk2 4, sk13 -3, ch-9}{260}{re45 }
-{13}{Os agradecería que os dirigieseis a mí con un mínimo de respeto, señor.}{}{5}{re-40, sk13 4, ch-9}{260}{re45 }
-{14}{Quería informarte de que voy a entregarle la mina a tu hermana, imbécil.}{}{5}{in6698}{0}{lf4 1, re-15, fl 200}
-{15}{Tal vez debería hablar con vuestra hermana.}{}{5}{lf6 1, lf10 0}{120}{ }
-{16}{¿Podéis decirme cómo llegar a Dernholm?}{}{5}{ar-5, lf6 1, lf10 0}{100}{ }
+{11}{Â¿Por quÃ© se fue vuestra hermana a Dernholm?}{}{5}{ru2210, lf6 0}{140}{ }
+{12}{Os agradecerÃ­a que os dirigieseis a mÃ­ con un mÃ­nimo de respeto, seÃ±or.}{}{5}{re-40, sk2 4, sk13 -3, ch-9}{260}{re45 }
+{13}{Os agradecerÃ­a que os dirigieseis a mÃ­ con un mÃ­nimo de respeto, seÃ±or.}{}{5}{re-40, sk13 4, ch-9}{260}{re45 }
+{14}{QuerÃ­a informarte de que voy a entregarle la mina a tu hermana, imbÃ©cil.}{}{5}{in6698}{0}{lf4 1, re-15, fl 200}
+{15}{Tal vez deberÃ­a hablar con vuestra hermana.}{}{5}{lf6 1, lf10 0}{120}{ }
+{16}{Â¿PodÃ©is decirme cÃ³mo llegar a Dernholm?}{}{5}{ar-5, lf6 1, lf10 0}{100}{ }
 {18}{W:}{}{-4}{}{0}{fl 150}
 {19}{E:}{}{1}{}{0}{ }
-{20}{[Este tipo raro te mira con recelo, y comienza a sudar.] Soy... Soy Percival Toone. ¿Por qué lo preguntáis?}{[Este tipo raro te mira con recelo, y comienza a sudar.] Soy... Soy Percival Toone. ¿Por qué lo preguntáis?}{}{}{}{ }
-{21}{Quería preguntaros sobre vuestra madre.}{}{5}{gf2574 1}{30}{ }
-{22}{¿Por qué estáis tan nervioso?}{}{5}{}{50}{ }
-{30}{¿Mi madre? No habréis venido para... ¡Eh!  ¿Qué queréis saber sobre mi querida madre?}{¿Mi madre? No habréis venido para... ¡Eh!  ¿Qué queréis saber sobre mi querida madre?}{}{}{}{ }
-{31}{¿Venido para qué? ¿Quién creíais que era?}{}{5}{}{50}{ }
-{32}{He oído algunas... "cosas" sobre vuestra madre...}{}{5}{}{40}{ }
-{40}{[Sacude la cabeza con pesar.] Mi pobre madre... Se suicidó, sabéis. Cuando se agotó la plata, nos vimos forzados a vender la mina. Poco después, ella enloqueció. Se fue hasta la mina, despidió a todos los empleados y se suicidó.}{[Sacude la cabeza con pesar.] Mi pobre madre... Se suicidó, sabéis. Cuando se agotó la plata, nos vimos forzados a vender la mina. Poco después, ella enloqueció. Se fue hasta la mina, despidió a todos los empleados y se suicidó.}{}{}{}{lf2 1 }
-{41}{¿Por qué os habéis puesto tan nervioso al preguntaros quién sois?}{}{5}{qu1152 0}{50}{ }
+{20}{[Este tipo raro te mira con recelo, y comienza a sudar.] Soy... Soy Percival Toone. Â¿Por quÃ© lo preguntÃ¡is?}{[Este tipo raro te mira con recelo, y comienza a sudar.] Soy... Soy Percival Toone. Â¿Por quÃ© lo preguntÃ¡is?}{}{}{}{ }
+{21}{QuerÃ­a preguntaros sobre vuestra madre.}{}{5}{gf2574 1}{30}{ }
+{22}{Â¿Por quÃ© estÃ¡is tan nervioso?}{}{5}{}{50}{ }
+{30}{Â¿Mi madre? No habrÃ©is venido para... Â¡Eh!  Â¿QuÃ© querÃ©is saber sobre mi querida madre?}{Â¿Mi madre? No habrÃ©is venido para... Â¡Eh!  Â¿QuÃ© querÃ©is saber sobre mi querida madre?}{}{}{}{ }
+{31}{Â¿Venido para quÃ©? Â¿QuiÃ©n creÃ­ais que era?}{}{5}{}{50}{ }
+{32}{He oÃ­do algunas... "cosas" sobre vuestra madre...}{}{5}{}{40}{ }
+{40}{[Sacude la cabeza con pesar.] Mi pobre madre... Se suicidÃ³, sabÃ©is. Cuando se agotÃ³ la plata, nos vimos forzados a vender la mina. Poco despuÃ©s, ella enloqueciÃ³. Se fue hasta la mina, despidiÃ³ a todos los empleados y se suicidÃ³.}{[Sacude la cabeza con pesar.] Mi pobre madre... Se suicidÃ³, sabÃ©is. Cuando se agotÃ³ la plata, nos vimos forzados a vender la mina. Poco despuÃ©s, ella enloqueciÃ³. Se fue hasta la mina, despidiÃ³ a todos los empleados y se suicidÃ³.}{}{}{}{lf2 1 }
+{41}{Â¿Por quÃ© os habÃ©is puesto tan nervioso al preguntaros quiÃ©n sois?}{}{5}{qu1152 0}{50}{ }
 {42}{Tal vez pueda ayudaros a liberar al fantasma de vuestra madre.}{}{5}{qu1152 1}{60}{qu1152 2 }
 {43}{He "hablado" con el fantasma de vuestra madre.}{}{5}{gf2577 1, qa1152 1, qb1152 2, lf3 0}{80}{lf3 1 }
-{49}{Lo siento por vos. Buenos días.}{}{5}{qu1152 1}{0}{ }
-{50}{¿Qué? Uhh... Uh, yo... [Se relaja visiblemente.] Pensé que habíais venido para matarme. El... "hombre de negocios" al que tuve que venderle la mina es bastante desaprensivo. Está muy molesto por el hecho de que el mineral de la mina se haya "echado a perder". [Se estruja las manos con desesperación.] Necesito encontrar una manera de liberar a mi madre, es su fantasma lo que de alguna forma está corrompiendo el mineral. [Te mira de forma suplicante.]}{¿Qué? Uhh... Uh, yo... [Se relaja visiblemente.] Pensé que habíais venido para matarme. El... "hombre de negocios" al que tuve que venderle la mina es bastante desaprensivo. Está muy molesto por el hecho de que el mineral de la mina se haya "echado a perder". [Se estruja las manos con desesperación.] Necesito encontrar una manera de liberar a mi madre, es su fantasma lo que de alguna forma está corrompiendo el mineral. [Te mira de forma suplicante.]}{}{}{}{qu1152 1 }
+{49}{Lo siento por vos. Buenos dÃ­as.}{}{5}{qu1152 1}{0}{ }
+{50}{Â¿QuÃ©? Uhh... Uh, yo... [Se relaja visiblemente.] PensÃ© que habÃ­ais venido para matarme. El... "hombre de negocios" al que tuve que venderle la mina es bastante desaprensivo. EstÃ¡ muy molesto por el hecho de que el mineral de la mina se haya "echado a perder". [Se estruja las manos con desesperaciÃ³n.] Necesito encontrar una manera de liberar a mi madre, es su fantasma lo que de alguna forma estÃ¡ corrompiendo el mineral. [Te mira de forma suplicante.]}{Â¿QuÃ©? Uhh... Uh, yo... [Se relaja visiblemente.] PensÃ© que habÃ­ais venido para matarme. El... "hombre de negocios" al que tuve que venderle la mina es bastante desaprensivo. EstÃ¡ muy molesto por el hecho de que el mineral de la mina se haya "echado a perder". [Se estruja las manos con desesperaciÃ³n.] Necesito encontrar una manera de liberar a mi madre, es su fantasma lo que de alguna forma estÃ¡ corrompiendo el mineral. [Te mira de forma suplicante.]}{}{}{}{qu1152 1 }
 {51}{Tal vez pueda ayudaros.}{}{5}{}{60}{qu1152 2 }
-{52}{¿Mataros? Los gnomos no tenemos fama de ser criminales temibles, normalmente.}{}{5}{ra5}{70}{ }
-{53}{¿Mataros? Los medianos no tenemos fama de ser criminales temibles, normalmente.}{}{5}{ra6}{70}{ }
-{54}{¿El fantasma de vuestra madre?}{}{5}{lf2 0}{40}{ }
+{52}{Â¿Mataros? Los gnomos no tenemos fama de ser criminales temibles, normalmente.}{}{5}{ra5}{70}{ }
+{53}{Â¿Mataros? Los medianos no tenemos fama de ser criminales temibles, normalmente.}{}{5}{ra6}{70}{ }
+{54}{Â¿El fantasma de vuestra madre?}{}{5}{lf2 0}{40}{ }
 {55}{He "hablado" con el fantasma de vuestra madre.}{}{5}{gf2577 1, qa1152 1, qb1152 2, lf3 0}{80}{lf3 1 }
-{59}{Lo siento por vos. Buenos días.}{}{5}{}{0}{ }
-{60}{Oh... ¡Eso sería maravilloso! [Da una palmada.] Si pudieseis hacerlo, os estaría eternamente agradecido. También supondría una recompensa de 500 monedas.}{Oh... ¡Eso sería maravilloso! [Da una palmada.] Si pudieseis hacerlo, os estaría eternamente agradecido. También supondría una recompensa de 500 monedas.}{}{}{}{ }
-{61}{Volveré cuándo haya investigado este asunto.}{}{5}{}{0}{ }
-{70}{[Se ríe.] Sí... bueno, ya veis lo intranquilo que he estado últimamente. Es que soy un desastre. [Menea la cabeza.]}{[Se ríe.] Sí... bueno, ya veis lo intranquilo que he estado últimamente. Es que soy un desastre. [Menea la cabeza.]}{}{}{}{ }
+{59}{Lo siento por vos. Buenos dÃ­as.}{}{5}{}{0}{ }
+{60}{Oh... Â¡Eso serÃ­a maravilloso! [Da una palmada.] Si pudieseis hacerlo, os estarÃ­a eternamente agradecido. TambiÃ©n supondrÃ­a una recompensa de 500 monedas.}{Oh... Â¡Eso serÃ­a maravilloso! [Da una palmada.] Si pudieseis hacerlo, os estarÃ­a eternamente agradecido. TambiÃ©n supondrÃ­a una recompensa de 500 monedas.}{}{}{}{ }
+{61}{VolverÃ© cuÃ¡ndo haya investigado este asunto.}{}{5}{}{0}{ }
+{70}{[Se rÃ­e.] SÃ­... bueno, ya veis lo intranquilo que he estado Ãºltimamente. Es que soy un desastre. [Menea la cabeza.]}{[Se rÃ­e.] SÃ­... bueno, ya veis lo intranquilo que he estado Ãºltimamente. Es que soy un desastre. [Menea la cabeza.]}{}{}{}{ }
 {71}{Tal vez pueda ayudaros con vuestro problema.}{}{5}{}{60}{qu1152 2 }
-{79}{Lo siento por vos. Buenos días.}{}{5}{}{0}{ }
-{80}{¿D...de verdad? ¿Qué os dijo?}{¿D...de verdad? ¿Qué os dijo?}{}{}{}{lf3 1 }
-{81}{Dijo, "Sara, mi querida Sara". ¿Quién es Sara?}{}{5}{}{90}{ }
-{90}{[Parece asqueado.] Sara. [Escupe el nombre.] Sara. Ésa es mi hermana. Una persona realmente odiosa. ¡Nos abandonó... Se marchó de aquí para ir a ese reino desvencijado, Dernholm! ¡Menuda afrenta para nuestra familia!}{[Parece asqueado.] Sara. [Escupe el nombre.] Sara. Ésa es mi hermana. Una persona realmente odiosa. ¡Nos abandonó... Se marchó de aquí para ir a ese reino desvencijado, Dernholm! ¡Menuda afrenta para nuestra familia!}{}{}{}{gf2578 1, ru2210 }
-{91}{Ya veo. ¿Podríais decirme dónde está Dernholm?}{}{5}{ar-5}{100}{ }
-{92}{Tal vez debería hablar con ella.}{}{5}{ar5}{120}{ }
-{93}{¿Por qué lo hizo?}{}{5}{}{140}{ }
-{100}{¿Por qué? ¿Por qué lo preguntáis?  Queréis ir a hablar con ella, ¿verdad? No creo que sea una buena idea... quiero decir, no os contará nada útil.}{¿Por qué? ¿Por qué lo preguntáis?  Queréis ir a hablar con ella, ¿verdad? No creo que sea una buena idea... quiero decir, no os contará nada útil.}{}{}{}{ }
-{101}{Puede que me ayude, aun así. Necesito encontrar algo con qué seguir adelante...}{}{5}{}{110}{ }
-{102}{¿Tal vez debería hablar con el individuo que posee ahora la mina?}{}{5}{}{160}{ }
-{103}{¿Por qué se fue a Dernholm?}{}{5}{}{140}{ }
-{109}{Como deseéis. Seguiré mi camino, entonces.}{}{5}{}{0}{ }
-{110}{¡NO!  Yo, uh, quiero decir, no sé exactamente cómo llegar allí... Supongo que tendréis que buscar respuestas en algún otro sitio...}{¡NO!  Yo, uh, quiero decir, no sé exactamente cómo llegar allí... Supongo que tendréis que buscar respuestas en algún otro sitio...}{}{}{}{ }
-{111}{¿Tal vez debería hablar con el tipo que posee ahora la mina?}{}{5}{}{160}{ }
+{79}{Lo siento por vos. Buenos dÃ­as.}{}{5}{}{0}{ }
+{80}{Â¿D...de verdad? Â¿QuÃ© os dijo?}{Â¿D...de verdad? Â¿QuÃ© os dijo?}{}{}{}{lf3 1 }
+{81}{Dijo, "Sara, mi querida Sara". Â¿QuiÃ©n es Sara?}{}{5}{}{90}{ }
+{90}{[Parece asqueado.] Sara. [Escupe el nombre.] Sara. Ã‰sa es mi hermana. Una persona realmente odiosa. Â¡Nos abandonÃ³... Se marchÃ³ de aquÃ­ para ir a ese reino desvencijado, Dernholm! Â¡Menuda afrenta para nuestra familia!}{[Parece asqueado.] Sara. [Escupe el nombre.] Sara. Ã‰sa es mi hermana. Una persona realmente odiosa. Â¡Nos abandonÃ³... Se marchÃ³ de aquÃ­ para ir a ese reino desvencijado, Dernholm! Â¡Menuda afrenta para nuestra familia!}{}{}{}{gf2578 1, ru2210 }
+{91}{Ya veo. Â¿PodrÃ­ais decirme dÃ³nde estÃ¡ Dernholm?}{}{5}{ar-5}{100}{ }
+{92}{Tal vez deberÃ­a hablar con ella.}{}{5}{ar5}{120}{ }
+{93}{Â¿Por quÃ© lo hizo?}{}{5}{}{140}{ }
+{100}{Â¿Por quÃ©? Â¿Por quÃ© lo preguntÃ¡is?  QuerÃ©is ir a hablar con ella, Â¿verdad? No creo que sea una buena idea... quiero decir, no os contarÃ¡ nada Ãºtil.}{Â¿Por quÃ©? Â¿Por quÃ© lo preguntÃ¡is?  QuerÃ©is ir a hablar con ella, Â¿verdad? No creo que sea una buena idea... quiero decir, no os contarÃ¡ nada Ãºtil.}{}{}{}{ }
+{101}{Puede que me ayude, aun asÃ­. Necesito encontrar algo con quÃ© seguir adelante...}{}{5}{}{110}{ }
+{102}{Â¿Tal vez deberÃ­a hablar con el individuo que posee ahora la mina?}{}{5}{}{160}{ }
+{103}{Â¿Por quÃ© se fue a Dernholm?}{}{5}{}{140}{ }
+{109}{Como deseÃ©is. SeguirÃ© mi camino, entonces.}{}{5}{}{0}{ }
+{110}{Â¡NO!  Yo, uh, quiero decir, no sÃ© exactamente cÃ³mo llegar allÃ­... Supongo que tendrÃ©is que buscar respuestas en algÃºn otro sitio...}{Â¡NO!  Yo, uh, quiero decir, no sÃ© exactamente cÃ³mo llegar allÃ­... Supongo que tendrÃ©is que buscar respuestas en algÃºn otro sitio...}{}{}{}{ }
+{111}{Â¿Tal vez deberÃ­a hablar con el tipo que posee ahora la mina?}{}{5}{}{160}{ }
 {119}{Lamento haberlo mencionado. Ya me voy.}{}{5}{}{0}{ }
-{120}{¿Por qué? ¿Por qué queréis hacerlo? Ella no puede ayudarnos, eso os lo puedo asegurar. No es una buena idea... quiero decir que nada de lo que os diga podría sernos de ayuda.}{¿Por qué? ¿Por qué queréis hacerlo? Ella no puede ayudarnos, eso os lo puedo asegurar. No es una buena idea... quiero decir que nada de lo que os diga podría sernos de ayuda.}{}{}{}{ }
-{121}{Aun así, no hay nada de malo, y el hecho es que necesito algo para seguir adelante...}{}{5}{}{130}{ }
-{130}{¡No! Yo, uh, quiero decir, no sé exactamente si ella sigue, uh, viviendo en Dernholm. En verdad, ahora que lo pienso, creo que ya no vive allí... Supongo que tendréis que buscar respuestas en otro lugar...}{¡No! Yo, uh, quiero decir, no sé exactamente si ella sigue, uh, viviendo en Dernholm. En verdad, ahora que lo pienso, creo que ya no vive allí... Supongo que tendréis que buscar respuestas en otro lugar...}{}{}{}{lf10 1 }
+{120}{Â¿Por quÃ©? Â¿Por quÃ© querÃ©is hacerlo? Ella no puede ayudarnos, eso os lo puedo asegurar. No es una buena idea... quiero decir que nada de lo que os diga podrÃ­a sernos de ayuda.}{Â¿Por quÃ©? Â¿Por quÃ© querÃ©is hacerlo? Ella no puede ayudarnos, eso os lo puedo asegurar. No es una buena idea... quiero decir que nada de lo que os diga podrÃ­a sernos de ayuda.}{}{}{}{ }
+{121}{Aun asÃ­, no hay nada de malo, y el hecho es que necesito algo para seguir adelante...}{}{5}{}{130}{ }
+{130}{Â¡No! Yo, uh, quiero decir, no sÃ© exactamente si ella sigue, uh, viviendo en Dernholm. En verdad, ahora que lo pienso, creo que ya no vive allÃ­... Supongo que tendrÃ©is que buscar respuestas en otro lugar...}{Â¡No! Yo, uh, quiero decir, no sÃ© exactamente si ella sigue, uh, viviendo en Dernholm. En verdad, ahora que lo pienso, creo que ya no vive allÃ­... Supongo que tendrÃ©is que buscar respuestas en otro lugar...}{}{}{}{lf10 1 }
 {131}{Lamento haberlo mencionado. Me voy ya.}{}{5}{}{0}{ }
-{140}{¿Quién lo sabe? Siempre estaba de mal humor y era cruel conmigo. Le rompió el corazón a mi madre cuando se fue.}{¿Quién lo sabe? Siempre estaba de mal humor y era cruel conmigo. Le rompió el corazón a mi madre cuando se fue.}{}{}{}{lf6 1 }
+{140}{Â¿QuiÃ©n lo sabe? Siempre estaba de mal humor y era cruel conmigo. Le rompiÃ³ el corazÃ³n a mi madre cuando se fue.}{Â¿QuiÃ©n lo sabe? Siempre estaba de mal humor y era cruel conmigo. Le rompiÃ³ el corazÃ³n a mi madre cuando se fue.}{}{}{}{lf6 1 }
 {141}{Tal vez si pudiese ir y hablar con ella...}{}{5}{ar-5}{120}{ }
-{148}{Hmmm. Supongo que podría ofreceros mi ayuda...}{}{5}{qu1152 1}{60}{qu1152 2 }
+{148}{Hmmm. Supongo que podrÃ­a ofreceros mi ayuda...}{}{5}{qu1152 1}{60}{qu1152 2 }
 {149}{Ya veo. Ahora me tengo que ir.}{}{5}{ar5}{0}{ }
-{150}{Oh, qué pintoresco, un imbécil. Déjame en paz, idiota. No tengo tiempo que perder con gente como tú.}{Oh, qué pintoresco, una imbécil. Déjame en paz, idiota. No tengo tiempo que perder con gente como tú.}{}{}{}{ }
-{160}{¿Con él? Uh, bueno, no vive por aquí, está en Tarant. Creo que él tampoco sería de mucha ayuda, de hecho, sería peligroso que fueseis a hablar con él. Es un tipo bastante indeseable, ya me entendéis.}{¿Con él? Uh, bueno, no vive por aquí, está en Tarant. Creo que él tampoco sería de mucha ayuda, de hecho, sería peligroso que fueseis a hablar con él. Es un tipo bastante indeseable, ya me entendéis.}{}{}{}{ }
-{161}{De todas formas, si pudierais decirme dónde puedo encontrarle en Tarant...}{}{5}{}{170}{ }
+{150}{Oh, quÃ© pintoresco, un imbÃ©cil. DÃ©jame en paz, idiota. No tengo tiempo que perder con gente como tÃº.}{Oh, quÃ© pintoresco, una imbÃ©cil. DÃ©jame en paz, idiota. No tengo tiempo que perder con gente como tÃº.}{}{}{}{ }
+{160}{Â¿Con Ã©l? Uh, bueno, no vive por aquÃ­, estÃ¡ en Tarant. Creo que Ã©l tampoco serÃ­a de mucha ayuda, de hecho, serÃ­a peligroso que fueseis a hablar con Ã©l. Es un tipo bastante indeseable, ya me entendÃ©is.}{Â¿Con Ã©l? Uh, bueno, no vive por aquÃ­, estÃ¡ en Tarant. Creo que Ã©l tampoco serÃ­a de mucha ayuda, de hecho, serÃ­a peligroso que fueseis a hablar con Ã©l. Es un tipo bastante indeseable, ya me entendÃ©is.}{}{}{}{ }
+{161}{De todas formas, si pudierais decirme dÃ³nde puedo encontrarle en Tarant...}{}{5}{}{170}{ }
 {169}{Ya veo. Me marcho ahora mismo.}{}{5}{}{0}{ }
-{170}{Tarant... bueno, entendedme, en realidad yo, uh, nunca he estado allí, y, tal como he dicho, es mejor que no tratéis con este individuo de todas formas.}{Tarant... bueno, entendedme, en realidad yo, uh, nunca he estado allí, y, tal como he dicho, es mejor que no tratéis con este individuo de todas formas.}{}{}{}{ }
+{170}{Tarant... bueno, entendedme, en realidad yo, uh, nunca he estado allÃ­, y, tal como he dicho, es mejor que no tratÃ©is con este individuo de todas formas.}{Tarant... bueno, entendedme, en realidad yo, uh, nunca he estado allÃ­, y, tal como he dicho, es mejor que no tratÃ©is con este individuo de todas formas.}{}{}{}{ }
 {178}{A pesar de todo, tal vez os ayude.}{}{5}{qu1152 1}{60}{qu1152 2 }
-{179}{Buenos días, entonces.}{}{5}{}{0}{ }
-{180}{¿Qué has hecho qué? ¡Serás cerdo! ¡Ella no es de fiar! ¡Me odia!}{¿Qué has hecho qué? ¡Serás zorra! ¡Ella no es de fiar! ¡Me odia!}{}{}{}{ }
-{181}{Me contó cómo vendisteis la mina, a pesar de los deseos de vuestra madre.}{}{5}{}{190}{ }
-{190}{¡Ella no sabe nada! ¡Mi vida estaba en peligro! ¡Stanton me hubiese matado! Tuve que vender... Le debía dinero. ¡La plata se había agotado, y el hierro no daba dinero lo bastante rápido!}{¡Ella no sabe nada! ¡Mi vida estaba en peligro! ¡Stanton me hubiese matado! Tuve que vender... Le debía dinero. ¡La plata se había agotado, y el hierro no daba dinero lo bastante rápido!}{}{}{}{ }
-{191}{Oh, y también le he dado las escrituras.}{}{5}{gf2586 1}{0}{lf4 1, re-15, fl 200}
-{192}{Calmaos, sólo estoy intentando descubrir cómo ayudaros.}{}{5}{gf2586 0}{205}{ }
-{199}{¡Sal de aquí y déjame en paz!}{¡Sal de aquí y déjame en paz!}{}{}{}{ }
-{200}{¡Por los dioses! ¡Eres malvado! ¡Intentas arruinarme! ¡Vete! ¡Vete!}{¡Por los dioses! ¡Eres malvada! ¡Intentas arruinarme! ¡Vete! ¡Vete!}{}{}{}{ }
-{205}{[Se tranquiliza, ligeramente.] Yo, uh, lo lamento. Estoy nervioso, como podéis comprender. Debéis hacer lo que creáis que es correcto, por supuesto.}{[Se tranquiliza, ligeramente.] Yo, uh, lo lamento. Estoy nervioso, como podéis comprender. Debéis hacer lo que creáis que es correcto, por supuesto.}{}{}{}{ }
-{206}{Volveré cuándo tenga más información.}{}{5}{}{0}{ }
-{215}{¡Oh gracias, gracias, gracias! Ahora que la mina ha vuelto a la familia, tal vez el fantasma de mi madre pueda descansar en paz... Y yo podré volver a vender la mina. Debería darme un buen pellizco, ahora que ella ya se ha marchado. Me pregunto si...}{¡Oh gracias, gracias, gracias! Ahora que la mina ha vuelto a la familia, tal vez el fantasma de mi madre pueda descansar en paz... Y yo podré volver a vender la mina. Debería darme un buen pellizco, ahora que ella ya se ha marchado. Me pregunto si...}{}{}{}{ }
-{216}{Disculpadme, me debíais algún dinero, ¿no?}{}{5}{}{225}{ }
-{225}{Oh, sí, ¿cuánto era, 300 monedas?}{Oh, sí, ¿cuánto era, 300 monedas?}{}{}{}{ }
+{179}{Buenos dÃ­as, entonces.}{}{5}{}{0}{ }
+{180}{Â¿QuÃ© has hecho quÃ©? Â¡SerÃ¡s cerdo! Â¡Ella no es de fiar! Â¡Me odia!}{Â¿QuÃ© has hecho quÃ©? Â¡SerÃ¡s zorra! Â¡Ella no es de fiar! Â¡Me odia!}{}{}{}{ }
+{181}{Me contÃ³ cÃ³mo vendisteis la mina, a pesar de los deseos de vuestra madre.}{}{5}{}{190}{ }
+{190}{Â¡Ella no sabe nada! Â¡Mi vida estaba en peligro! Â¡Stanton me hubiese matado! Tuve que vender... Le debÃ­a dinero. Â¡La plata se habÃ­a agotado, y el hierro no daba dinero lo bastante rÃ¡pido!}{Â¡Ella no sabe nada! Â¡Mi vida estaba en peligro! Â¡Stanton me hubiese matado! Tuve que vender... Le debÃ­a dinero. Â¡La plata se habÃ­a agotado, y el hierro no daba dinero lo bastante rÃ¡pido!}{}{}{}{ }
+{191}{Oh, y tambiÃ©n le he dado las escrituras.}{}{5}{gf2586 1}{0}{lf4 1, re-15, fl 200}
+{192}{Calmaos, sÃ³lo estoy intentando descubrir cÃ³mo ayudaros.}{}{5}{gf2586 0}{205}{ }
+{199}{Â¡Sal de aquÃ­ y dÃ©jame en paz!}{Â¡Sal de aquÃ­ y dÃ©jame en paz!}{}{}{}{ }
+{200}{Â¡Por los dioses! Â¡Eres malvado! Â¡Intentas arruinarme! Â¡Vete! Â¡Vete!}{Â¡Por los dioses! Â¡Eres malvada! Â¡Intentas arruinarme! Â¡Vete! Â¡Vete!}{}{}{}{ }
+{205}{[Se tranquiliza, ligeramente.] Yo, uh, lo lamento. Estoy nervioso, como podÃ©is comprender. DebÃ©is hacer lo que creÃ¡is que es correcto, por supuesto.}{[Se tranquiliza, ligeramente.] Yo, uh, lo lamento. Estoy nervioso, como podÃ©is comprender. DebÃ©is hacer lo que creÃ¡is que es correcto, por supuesto.}{}{}{}{ }
+{206}{VolverÃ© cuÃ¡ndo tenga mÃ¡s informaciÃ³n.}{}{5}{}{0}{ }
+{215}{Â¡Oh gracias, gracias, gracias! Ahora que la mina ha vuelto a la familia, tal vez el fantasma de mi madre pueda descansar en paz... Y yo podrÃ© volver a vender la mina. DeberÃ­a darme un buen pellizco, ahora que ella ya se ha marchado. Me pregunto si...}{Â¡Oh gracias, gracias, gracias! Ahora que la mina ha vuelto a la familia, tal vez el fantasma de mi madre pueda descansar en paz... Y yo podrÃ© volver a vender la mina. DeberÃ­a darme un buen pellizco, ahora que ella ya se ha marchado. Me pregunto si...}{}{}{}{ }
+{216}{Disculpadme, me debÃ­ais algÃºn dinero, Â¿no?}{}{5}{}{225}{ }
+{225}{Oh, sÃ­, Â¿cuÃ¡nto era, 300 monedas?}{Oh, sÃ­, Â¿cuÃ¡nto era, 300 monedas?}{}{}{}{ }
 {226}{No, eran 500.}{}{5}{}{235}{ }
-{235}{[Parece molesto.] Vale. Si no hay más remedio. Aquí tenéis.}{[Parece molesto.] Vale. Si no hay más remedio. Aquí tenéis.}{}{}{}{$$500, lf5 1 }
+{235}{[Parece molesto.] Vale. Si no hay mÃ¡s remedio. AquÃ­ tenÃ©is.}{[Parece molesto.] Vale. Si no hay mÃ¡s remedio. AquÃ­ tenÃ©is.}{}{}{}{$$500, lf5 1 }
 {236}{Gracias. Ha sido un placer hacer negocios.}{}{5}{}{0}{ }
-{240}{Sí, ¿qué pasa? ¿Qué pasa?}{Sí, ¿qué pasa? ¿Qué pasa?}{}{}{}{ }
+{240}{SÃ­, Â¿quÃ© pasa? Â¿QuÃ© pasa?}{SÃ­, Â¿quÃ© pasa? Â¿QuÃ© pasa?}{}{}{}{ }
 {241}{He hablado con vuestra hermana.}{}{5}{}{180}{re-5 }
 {242}{Le he devuelto la mina a vuestra hermana.}{}{5}{}{0}{lf4 1, re-15, fl 200}
 {249}{E:}{}{1}{}{0}{ }
-{250}{¡Es maravilloso! ¡Mi madre y mi hermana se han marchado, ya puedo vender la mina y conseguir un beneficio fantástico... ahhh! ¡Qué día tan glorioso!}{¡Es maravilloso! ¡Mi madre y mi hermana se han marchado, ya puedo vender la mina y conseguir un beneficio fantástico... ahhh! ¡Qué día tan glorioso!}{}{}{}{ }
-{260}{[Se acobarda.] Oh, por favor, señor, disculpadme, os aseguro que no quería ofenderos. ¿Qué... qué es lo que puedo hacer por vos?}{[Se acobarda.] Oh, por favor, señora, disculpadme, os aseguro que no quería ofenderos. ¿Qué... qué es lo que puedo hacer por vos?}{}{}{}{ }
+{250}{Â¡Es maravilloso! Â¡Mi madre y mi hermana se han marchado, ya puedo vender la mina y conseguir un beneficio fantÃ¡stico... ahhh! Â¡QuÃ© dÃ­a tan glorioso!}{Â¡Es maravilloso! Â¡Mi madre y mi hermana se han marchado, ya puedo vender la mina y conseguir un beneficio fantÃ¡stico... ahhh! Â¡QuÃ© dÃ­a tan glorioso!}{}{}{}{ }
+{260}{[Se acobarda.] Oh, por favor, seÃ±or, disculpadme, os aseguro que no querÃ­a ofenderos. Â¿QuÃ©... quÃ© es lo que puedo hacer por vos?}{[Se acobarda.] Oh, por favor, seÃ±ora, disculpadme, os aseguro que no querÃ­a ofenderos. Â¿QuÃ©... quÃ© es lo que puedo hacer por vos?}{}{}{}{ }
 {261}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
 {262}{He decidido ayudaros con vuestro "problema".}{}{5}{qu1152 1, gf2577 0}{60}{qu1152 2 }
 {263}{He "hablado" con el fantasma de vuestra madre.}{}{5}{gf2577 1, qa1152 1, qb1152 2, lf3 0}{80}{lf3 1 }
 {264}{He hablado con vuestra hermana.}{}{5}{gf2584 1}{180}{re-5 }
 {265}{He recuperado la mina para vos. [Le entregas las escrituras.]}{}{5}{in6698}{215}{in6698, gf2585 1, qu1152 4, rp1047, re+15 }
 {266}{He decidido ayudaros con vuestro "problema".}{}{5}{lf3 1, qu1152 1}{60}{ }
-{267}{¿Por qué se fue vuestra hermana a Dernholm?}{}{5}{ru2210, lf6 0}{140}{ }
+{267}{Â¿Por quÃ© se fue vuestra hermana a Dernholm?}{}{5}{ru2210, lf6 0}{140}{ }
 {269}{E:}{}{1}{}{0}{ }
-{270}{[Te mira con suspicacia] No... No es ninguna molestia... Yo, uh, no quería decir... Uh, ¿qué puedo hacer por vos?}{[Te mira con suspicacia] No... No es ninguna molestia... Yo, uh, no quería decir... Uh, ¿qué puedo hacer por vos?}{}{}{}{ }
+{270}{[Te mira con suspicacia] No... No es ninguna molestia... Yo, uh, no querÃ­a decir... Uh, Â¿quÃ© puedo hacer por vos?}{[Te mira con suspicacia] No... No es ninguna molestia... Yo, uh, no querÃ­a decir... Uh, Â¿quÃ© puedo hacer por vos?}{}{}{}{ }
 {271}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
 {272}{He decidido que voy a ayudaros con vuestro "problema".}{}{5}{qu1152 1, gf2577 0}{60}{qu1152 2 }
 {273}{He "hablado" con el fantasma de vuestra madre.}{}{5}{gf2577 1, qa1152 1, qb1152 2, lf3 0}{80}{lf3 1 }
 {274}{He hablado con vuestra hermana.}{}{5}{gf2584 1}{180}{re-5 }
 {275}{He recuperado la mina para vos. [Le entregas las escrituras.]}{}{5}{in6698}{215}{in6698, gf2585 1, qu1152 4, rp1047, re+15 }
 {276}{He decidido que voy a ayudaros con vuestro "problema".}{}{5}{lf3 1, qu1152 1}{60}{qu1152 2 }
-{277}{¿Por qué se fue vuestra hermana a Dernholm?}{}{5}{ru2210, lf6 0}{140}{ }
+{277}{Â¿Por quÃ© se fue vuestra hermana a Dernholm?}{}{5}{ru2210, lf6 0}{140}{ }
 {279}{E:}{}{1}{}{0}{ }
 

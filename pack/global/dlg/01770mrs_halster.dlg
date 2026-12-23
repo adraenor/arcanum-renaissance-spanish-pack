@@ -1,40 +1,40 @@
 {1}{G:}{}{}{}{}{}
-{2}{Hola.  ¿Vos sois la Sra. Halster?}{}{5}{qu1127 2}{7}{}
-{3}{Uh... Ho-la.  ¿Tú Siñora Halster?}{}{-4}{qu1127 2}{7}{}
-{4}{¿Srta. Halster?}{}{5}{qu1134 2, in5243}{30}{}
-{5}{Uh...  ¿Siñora Halster?}{}{-4}{qu1134 2, in5243}{30}{}
+{2}{Hola.  Â¿Vos sois la Sra. Halster?}{}{5}{qu1127 2}{7}{}
+{3}{Uh... Ho-la.  Â¿TÃº SiÃ±ora Halster?}{}{-4}{qu1127 2}{7}{}
+{4}{Â¿Srta. Halster?}{}{5}{qu1134 2, in5243}{30}{}
+{5}{Uh...  Â¿SiÃ±ora Halster?}{}{-4}{qu1134 2, in5243}{30}{}
 {6}{E:}{}{1}{}{0}{}
-{7}{Sí... Sí, soy yo.}{Sí... Sí, soy yo.}{}{}{}{}
+{7}{SÃ­... SÃ­, soy yo.}{SÃ­... SÃ­, soy yo.}{}{}{}{}
 {8}{Oh bien. Tengo algo para vos.}{}{5}{}{27}{}
-{9}{Os he traído un regalo.}{}{5}{}{24}{}
-{10}{Hola Señora. Os hago entrega de un regalo. Aquí tenéis.}{}{5}{}{15}{in 5667}
+{9}{Os he traÃ­do un regalo.}{}{5}{}{24}{}
+{10}{Hola SeÃ±ora. Os hago entrega de un regalo. AquÃ­ tenÃ©is.}{}{5}{}{15}{in 5667}
 {11}{Vale...  Yo tener algo para vos...}{}{-4}{}{27}{}
-{12}{Yo tener regalo para tú.}{}{-4}{}{24}{}
-{13}{Uh... Ho-la.  Yo entregar regalo a tú.  Tener.}{}{-4}{}{15}{in 5667}
+{12}{Yo tener regalo para tÃº.}{}{-4}{}{24}{}
+{13}{Uh... Ho-la.  Yo entregar regalo a tÃº.  Tener.}{}{-4}{}{15}{in 5667}
 {14}{E:}{}{1}{}{0}{}
-{15}{¡Oh! ¡Qué bien! ¿Un regalo? ¿...Para mí? ¿De quién?}{¡Oh! ¡Qué bien! ¿Un regalo? ¿...Para mí? ¿De quién?}{}{}{}{}
+{15}{Â¡Oh! Â¡QuÃ© bien! Â¿Un regalo? Â¿...Para mÃ­? Â¿De quiÃ©n?}{Â¡Oh! Â¡QuÃ© bien! Â¿Un regalo? Â¿...Para mÃ­? Â¿De quiÃ©n?}{}{}{}{}
 {16}{[Simulas registrar algunos papeles en tu mano]}{}{1}{}{17}{}
-{17}{¿Y bien?}{¿Y bien?}{}{}{}{}
-{18}{¡Ah! Aquí está. Del Sr. Halster.}{}{5}{}{20}{}
-{19}{¡Oh!  Aquí estar.  Del Sr. Halster.  Con todo su emor.}{}{-4}{}{20}{}
-{20}{¡Oh! ¡Eso ha sido todo un detalle por su parte!  ¡Y tan fuera de lo normal!  Debe desear darme realmente una satisfacción.  [Sonríe llena de felicidad]  Gracias señor.  Aquí tenéis algo por vuestras molestias.  Adiós.}{¡Oh! ¡Eso ha sido todo un detalle por su parte!  ¡Y tan fuera de lo normal!  Debe desear darme realmente una satisfacción.  [Sonríe llena de felicidad]  Gracias señora.  Aquí tenéis algo por vuestras molestias.  Adiós.}{}{}{}{qu1127 3, $$20}
-{21}{Gracias señora.  Adiós.}{}{5}{}{0}{}
-{22}{Graszcias. A-diós.}{}{-4}{}{0}{}
+{17}{Â¿Y bien?}{Â¿Y bien?}{}{}{}{}
+{18}{Â¡Ah! AquÃ­ estÃ¡. Del Sr. Halster.}{}{5}{}{20}{}
+{19}{Â¡Oh!  AquÃ­ estar.  Del Sr. Halster.  Con todo su emor.}{}{-4}{}{20}{}
+{20}{Â¡Oh! Â¡Eso ha sido todo un detalle por su parte!  Â¡Y tan fuera de lo normal!  Debe desear darme realmente una satisfacciÃ³n.  [SonrÃ­e llena de felicidad]  Gracias seÃ±or.  AquÃ­ tenÃ©is algo por vuestras molestias.  AdiÃ³s.}{Â¡Oh! Â¡Eso ha sido todo un detalle por su parte!  Â¡Y tan fuera de lo normal!  Debe desear darme realmente una satisfacciÃ³n.  [SonrÃ­e llena de felicidad]  Gracias seÃ±ora.  AquÃ­ tenÃ©is algo por vuestras molestias.  AdiÃ³s.}{}{}{}{qu1127 3, $$20}
+{21}{Gracias seÃ±ora.  AdiÃ³s.}{}{5}{}{0}{}
+{22}{Graszcias. A-diÃ³s.}{}{-4}{}{0}{}
 {23}{E:}{}{1}{}{0}{}
-{24}{¿Vos? ¿Por qué me hacéis entrega de un regalo? Yo no os conozco.}{¿Vos? ¿Por qué me hacéis entrega de un regalo? Yo no os conozco.}{}{}{}{}
-{25}{Uh...  No, Señora.  Os pido disculpas...  Os estoy haciendo entrega de un regalo.  Tomad.}{}{5}{}{15}{in 5667}
-{26}{Uh...  No, Siñora.  Yo pedir diszculpas...  Yo entregar regalo.  Tomar.}{}{-4}{}{15}{in 5667}
-{27}{¿Qué tenéis algo para mí?  ¿Qué queréis decir?  ¡Estáis tratando de robarme, joven!}{¿Qué tenéis algo para mí?  ¿Qué queréis decir?  ¡Estáis tratando de robarme, joven!}{}{}{}{}
-{28}{¡Oh no! ...no.  Err...  Lo que quería decir era que os traía un regalo.}{}{5}{}{24}{}
-{29}{Uh... ¡No!  ¡No! ...uh  ...yo querer decir que tener regalo para vos.}{}{-4}{}{24}{}
-{30}{¿Sí?}{¿Sí?}{}{}{}{}
+{24}{Â¿Vos? Â¿Por quÃ© me hacÃ©is entrega de un regalo? Yo no os conozco.}{Â¿Vos? Â¿Por quÃ© me hacÃ©is entrega de un regalo? Yo no os conozco.}{}{}{}{}
+{25}{Uh...  No, SeÃ±ora.  Os pido disculpas...  Os estoy haciendo entrega de un regalo.  Tomad.}{}{5}{}{15}{in 5667}
+{26}{Uh...  No, SiÃ±ora.  Yo pedir diszculpas...  Yo entregar regalo.  Tomar.}{}{-4}{}{15}{in 5667}
+{27}{Â¿QuÃ© tenÃ©is algo para mÃ­?  Â¿QuÃ© querÃ©is decir?  Â¡EstÃ¡is tratando de robarme, joven!}{Â¿QuÃ© tenÃ©is algo para mÃ­?  Â¿QuÃ© querÃ©is decir?  Â¡EstÃ¡is tratando de robarme, joven!}{}{}{}{}
+{28}{Â¡Oh no! ...no.  Err...  Lo que querÃ­a decir era que os traÃ­a un regalo.}{}{5}{}{24}{}
+{29}{Uh... Â¡No!  Â¡No! ...uh  ...yo querer decir que tener regalo para vos.}{}{-4}{}{24}{}
+{30}{Â¿SÃ­?}{Â¿SÃ­?}{}{}{}{}
 {31}{Me ha enviado el Sr. Wright...}{}{5}{}{33}{}
-{32}{Siñor Rait enviar yo...}{}{-4}{}{33}{}
-{33}{¿El Sr. Wright?  Ah sí...  El pago.  ¿Tenéis la factura?}{¿El Sr. Wright?  Ah sí...  El pago.  ¿Tenéis la factura?}{}{}{}{}
-{34}{Sí.  Aquí está.}{}{5}{}{36}{in 5243}
+{32}{SiÃ±or Rait enviar yo...}{}{-4}{}{33}{}
+{33}{Â¿El Sr. Wright?  Ah sÃ­...  El pago.  Â¿TenÃ©is la factura?}{Â¿El Sr. Wright?  Ah sÃ­...  El pago.  Â¿TenÃ©is la factura?}{}{}{}{}
+{34}{SÃ­.  AquÃ­ estÃ¡.}{}{5}{}{36}{in 5243}
 {35}{Sip.  Tomar.}{}{-4}{}{36}{in 5243}
-{36}{[Examina la factura]  Sí. Todo parece estar en orden. Aquí tenéis algo por vuestras molestias.  Adiós.}{[Examina la factura]  Sí. Todo parece estar en orden. Aquí tenéis algo por vuestras molestias señorita.  Adiós.}{}{}{}{$$ 5, qu1134 3}
-{37}{Gracias señora.  Adiós.}{}{5}{}{0}{}
-{38}{Graszcias. A-diós.}{}{-4}{}{0}{}
+{36}{[Examina la factura]  SÃ­. Todo parece estar en orden. AquÃ­ tenÃ©is algo por vuestras molestias.  AdiÃ³s.}{[Examina la factura]  SÃ­. Todo parece estar en orden. AquÃ­ tenÃ©is algo por vuestras molestias seÃ±orita.  AdiÃ³s.}{}{}{}{$$ 5, qu1134 3}
+{37}{Gracias seÃ±ora.  AdiÃ³s.}{}{5}{}{0}{}
+{38}{Graszcias. A-diÃ³s.}{}{-4}{}{0}{}
 {39}{}{}{}{}{}{}
 
