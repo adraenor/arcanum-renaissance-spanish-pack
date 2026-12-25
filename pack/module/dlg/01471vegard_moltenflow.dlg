@@ -1,163 +1,163 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{Hola, buen enano. ¿Podría saber cuál es vuestro nombre?}{}{5}{me 0, re 41}{28}{}
-{3}{Hola, Vegard. ¿Tienes un momento?}{}{5}{me 1, re 41}{91}{}
-{4}{¡Señor! ¡Si ni siquiera me conocéis!}{}{5}{me 0, re -40}{11}{}
-{5}{¡Vegard! ¿Cuál es el problema?}{}{5}{me 1, re -40}{11}{}
-{7}{¡Hola! ¿Quién tú?}{}{-4}{me 0}{28}{}
-{8}{¡Oye, Vergas!  ¿Tú hablar con yo...?}{}{-4}{me 1}{91}{}
+{2}{Hola, buen enano. Â¿PodrÃ­a saber cuÃ¡l es vuestro nombre?}{}{5}{me 0, re 41}{28}{}
+{3}{Hola, Vegard. Â¿Tienes un momento?}{}{5}{me 1, re 41}{91}{}
+{4}{Â¡SeÃ±or! Â¡Si ni siquiera me conocÃ©is!}{}{5}{me 0, re -40}{11}{}
+{5}{Â¡Vegard! Â¿CuÃ¡l es el problema?}{}{5}{me 1, re -40}{11}{}
+{7}{Â¡Hola! Â¿QuiÃ©n tÃº?}{}{-4}{me 0}{28}{}
+{8}{Â¡Oye, Vergas!  Â¿TÃº hablar con yo...?}{}{-4}{me 1}{91}{}
 {9}{E:}{}{1}{}{0}{}
-{11}{Hmmmph. Maldito forastero. No sé por qué me molesto. Aléjate de mí...}{Hmmmph.  Maldita forastera.  No sé por qué me molesto.  Aléjate de mí...}{}{}{}{}
-{12}{Sé que los enanos son estoicos, pero, ¿son también intransigentes?}{}{5}{me 0}{24}{re +10}
+{11}{Hmmmph. Maldito forastero. No sÃ© por quÃ© me molesto. AlÃ©jate de mÃ­...}{Hmmmph.  Maldita forastera.  No sÃ© por quÃ© me molesto.  AlÃ©jate de mÃ­...}{}{}{}{}
+{12}{SÃ© que los enanos son estoicos, pero, Â¿son tambiÃ©n intransigentes?}{}{5}{me 0}{24}{re +10}
 {13}{Vegard... tiene que haber alguna forma de resolver esto...}{}{5}{me 1}{24}{re +10}
-{14}{Estás a punto de recibir una dura lección, enano...}{}{5}{}{17}{re -5}
+{14}{EstÃ¡s a punto de recibir una dura lecciÃ³n, enano...}{}{5}{}{17}{re -5}
 {15}{E:}{}{5}{}{0}{}
-{17}{[El enano te mira con firmeza.] Más vale que estés bromeando, muchacho. No se habla de esa forma en las cavernas del Clan Rueda, a no ser que tengas ganas de pelea. ¿Qué dices?}{[El enano te mira con firmeza.] Más vale que estés bromeando, muchacha. No soy un enano que disfrute pegando a mujeres, pero no se habla de esa forma en las cavernas del Clan Rueda a no ser que tengas ganas de pelea. ¿Qué dices?}{}{}{}{}
-{18}{No creo que sea necesario llegar a eso. ¿Podemos empezar de nuevo?}{}{5}{}{24}{re +10}
-{19}{No estoy bromeando. Y tu cráneo partido atestiguará lo que digo.}{}{5}{}{}{co, fl 22}
+{17}{[El enano te mira con firmeza.] MÃ¡s vale que estÃ©s bromeando, muchacho. No se habla de esa forma en las cavernas del Clan Rueda, a no ser que tengas ganas de pelea. Â¿QuÃ© dices?}{[El enano te mira con firmeza.] MÃ¡s vale que estÃ©s bromeando, muchacha. No soy un enano que disfrute pegando a mujeres, pero no se habla de esa forma en las cavernas del Clan Rueda a no ser que tengas ganas de pelea. Â¿QuÃ© dices?}{}{}{}{}
+{18}{No creo que sea necesario llegar a eso. Â¿Podemos empezar de nuevo?}{}{5}{}{24}{re +10}
+{19}{No estoy bromeando. Y tu crÃ¡neo partido atestiguarÃ¡ lo que digo.}{}{5}{}{}{co, fl 22}
 {20}{E:}{}{5}{}{0}{}
 {22}{Eso ha sido un error, muchacho. Casi siento tener que hacer esto...}{Eso ha sido un error, muchacha. Casi siento tener que hacer esto...}{}{}{}{}
-{24}{[Su pétrea expresión parece querer dar paso a una sonrisa.] Puede que haya sido un poco brusco contigo, muchacho. Olvidemos lo sucedido hasta ahora...}{[Su pétrea expresión parece querer dar paso a una sonrisa.] Puede que haya sido un poco brusco contigo, muchacha.  Olvidemos lo sucedido hasta ahora...}{}{}{}{}
-{25}{Por mí perfecto. ¿Y vuestro nombre, señor, es...?}{}{5}{me 0}{28}{re +5}
-{26}{Ya está olvidado, Vegard. ¿Tienes un momento?}{}{5}{me 1}{91}{}
+{24}{[Su pÃ©trea expresiÃ³n parece querer dar paso a una sonrisa.] Puede que haya sido un poco brusco contigo, muchacho. Olvidemos lo sucedido hasta ahora...}{[Su pÃ©trea expresiÃ³n parece querer dar paso a una sonrisa.] Puede que haya sido un poco brusco contigo, muchacha.  Olvidemos lo sucedido hasta ahora...}{}{}{}{}
+{25}{Por mÃ­ perfecto. Â¿Y vuestro nombre, seÃ±or, es...?}{}{5}{me 0}{28}{re +5}
+{26}{Ya estÃ¡ olvidado, Vegard. Â¿Tienes un momento?}{}{5}{me 1}{91}{}
 {27}{E:}{}{5}{}{0}{}
 {28}{[El enano que se encuentra ante ti es viejo, con grandes mechones grises en su barba y cabello. Es ancho, incluso para un enano, con antebrazos y manos grandes.] Me llamo Vegard.  Vegard LavaArdiente. Me alegro de conocerte, muchacho.}{[El enano que se encuentra ante ti es viejo, con grandes mechones grises en su barba y cabello. Es ancho, incluso para un enano, con antebrazos y manos grandes.] Me llamo Vegard. Vegard LavaArdiente. Me alegro de conocerte, muchacha.}{}{}{}{}
 {29}{Hola, Vegard. Yo soy @PCNAME@...}{}{5}{}{34}{}
-{31}{¡Yo llamar @PCNAME@!}{}{-4}{}{34}{}
+{31}{Â¡Yo llamar @PCNAME@!}{}{-4}{}{34}{}
 {32}{E:}{}{-4}{}{0}{}
-{34}{Encantado, @PCNAME@. Bienvenido al Clan Rueda. ¿Hay algo en lo que pueda ayudarte?}{Encantado, @PCNAME@. Bienvenida al Clan Rueda. ¿Hay algo en lo que pueda ayudarte?}{}{}{}{}
+{34}{Encantado, @PCNAME@. Bienvenido al Clan Rueda. Â¿Hay algo en lo que pueda ayudarte?}{Encantado, @PCNAME@. Bienvenida al Clan Rueda. Â¿Hay algo en lo que pueda ayudarte?}{}{}{}{}
 {35}{Pues, la verdad, tengo algunas preguntas...}{}{5}{}{91}{}
 {36}{En realidad, no. Ya me marchaba...}{}{5}{}{0}{}
-{37}{Uh... ¡Tener preguntas!}{}{-4}{}{91}{}
+{37}{Uh... Â¡Tener preguntas!}{}{-4}{}{91}{}
 {38}{E:}{}{-4}{}{0}{}
-{47}{¿Yo? Sólo soy un viejo enano que intenta no molestar a nadie. Solía trabajar de minero, hace tiempo, cuando la Draga estaba en funcionamiento...}{¿Yo? Sólo soy un viejo enano que intenta no molestar a nadie. Solía trabajar de minero, hace tiempo, cuando la Draga estaba en funcionamiento...}{}{}{}{}
-{48}{¿La Draga? ¿Qué es la Draga?}{}{5}{}{53}{}
-{49}{¿Cuálo Draga?}{}{-4}{}{53}{}
-{53}{¿La Draga?  Es un complejo de cavernas que antes era una mina de hierro. La entrada no está lejos de aquí... justo al lado del palacio real...}{¿La Draga?  Es un complejo de cavernas que antes era una mina de hierro. La entrada no está lejos de aquí... justo al lado del palacio real...}{}{}{}{}
-{54}{¿Es que ya no se excava allí?}{}{5}{}{61}{}
-{55}{¿No más mina en Draga?}{}{-4}{}{61}{}
-{61}{No... Ya no queda hierro en esas cavernas, muchacho. Yo mismo saqué una buena parte. Lo único que queda en la Draga es oscuridad, y monstruos. No es un sitio para dar un paseo. Una pena, de todas formas... Perdí algo allí abajo hace mucho tiempo, pero ya nadie va por allí. Órdenes del Rey, y todo eso...}{No... Ya no queda hierro en esas cavernas, muchacha. Yo mismo saqué una buena parte. Lo único que queda en la Draga es oscuridad, y monstruos. No es un sitio para dar un paseo. Una pena, de todas formas... Perdí algo allí abajo hace mucho tiempo, pero ya nadie va por allí. Órdenes del Rey, y todo eso...}{}{}{}{lf3 1}
-{62}{¿Qué perdiste, Vegard?}{}{5}{}{125}{}
-{63}{¿El Rey? ¿Quién es el Rey?}{}{5}{}{71}{}
-{66}{¿Qué tú perder?}{}{-4}{}{125}{}
-{67}{Uh... ¿Rey? ¿Cuál Rey?}{}{-4}{}{71}{}
+{47}{Â¿Yo? SÃ³lo soy un viejo enano que intenta no molestar a nadie. SolÃ­a trabajar de minero, hace tiempo, cuando la Draga estaba en funcionamiento...}{Â¿Yo? SÃ³lo soy un viejo enano que intenta no molestar a nadie. SolÃ­a trabajar de minero, hace tiempo, cuando la Draga estaba en funcionamiento...}{}{}{}{}
+{48}{Â¿La Draga? Â¿QuÃ© es la Draga?}{}{5}{}{53}{}
+{49}{Â¿CuÃ¡lo Draga?}{}{-4}{}{53}{}
+{53}{Â¿La Draga?  Es un complejo de cavernas que antes era una mina de hierro. La entrada no estÃ¡ lejos de aquÃ­... justo al lado del palacio real...}{Â¿La Draga?  Es un complejo de cavernas que antes era una mina de hierro. La entrada no estÃ¡ lejos de aquÃ­... justo al lado del palacio real...}{}{}{}{}
+{54}{Â¿Es que ya no se excava allÃ­?}{}{5}{}{61}{}
+{55}{Â¿No mÃ¡s mina en Draga?}{}{-4}{}{61}{}
+{61}{No... Ya no queda hierro en esas cavernas, muchacho. Yo mismo saquÃ© una buena parte. Lo Ãºnico que queda en la Draga es oscuridad, y monstruos. No es un sitio para dar un paseo. Una pena, de todas formas... PerdÃ­ algo allÃ­ abajo hace mucho tiempo, pero ya nadie va por allÃ­. Ã“rdenes del Rey, y todo eso...}{No... Ya no queda hierro en esas cavernas, muchacha. Yo mismo saquÃ© una buena parte. Lo Ãºnico que queda en la Draga es oscuridad, y monstruos. No es un sitio para dar un paseo. Una pena, de todas formas... PerdÃ­ algo allÃ­ abajo hace mucho tiempo, pero ya nadie va por allÃ­. Ã“rdenes del Rey, y todo eso...}{}{}{}{lf3 1}
+{62}{Â¿QuÃ© perdiste, Vegard?}{}{5}{}{125}{}
+{63}{Â¿El Rey? Â¿QuiÃ©n es el Rey?}{}{5}{}{71}{}
+{66}{Â¿QuÃ© tÃº perder?}{}{-4}{}{125}{}
+{67}{Uh... Â¿Rey? Â¿CuÃ¡l Rey?}{}{-4}{}{71}{}
 {69}{E:}{}{1}{}{0}{}
-{71}{¿El Rey? Bueno... ésa es una larga historia, muchacho. ¿Sabes algo sobre el Clan Rueda?}{¿El Rey? Bueno... ésa es una larga historia, muchacha. ¿Sabes algo sobre el Clan Rueda?}{}{}{}{}
-{72}{¿Qué fue lo que perdiste en la Draga, Vegard?}{}{5}{}{125}{}
-{73}{Háblame del Clan Rueda...}{}{5}{}{148}{}
+{71}{Â¿El Rey? Bueno... Ã©sa es una larga historia, muchacho. Â¿Sabes algo sobre el Clan Rueda?}{Â¿El Rey? Bueno... Ã©sa es una larga historia, muchacha. Â¿Sabes algo sobre el Clan Rueda?}{}{}{}{}
+{72}{Â¿QuÃ© fue lo que perdiste en la Draga, Vegard?}{}{5}{}{125}{}
+{73}{HÃ¡blame del Clan Rueda...}{}{5}{}{148}{}
 {74}{Tengo otras preguntas...}{}{5}{}{91}{}
-{76}{¿Qué tú perder en Draga, Vegard?}{}{-4}{}{125}{}
+{76}{Â¿QuÃ© tÃº perder en Draga, Vegard?}{}{-4}{}{125}{}
 {77}{Contar de Clan Rueda...}{}{-4}{}{148}{}
 {78}{Yo tener otras preguntas...}{}{-4}{}{91}{}
 {79}{E:}{}{1}{}{0}{}
-{81}{Hmmm. No sé... Siempre hay guardias a la entrada de la Draga, y no quiero causarte ningún problema. ¡PERO! Si lograras conseguir permiso para entrar en esas viejas cavernas, y vuelves con mi reliquia, estaría dispuesto a darte un robusto casco de minero enano... es bueno para ver en la oscuridad...}{Hmmm. No sé... Siempre hay guardias a la entrada de la Draga, y no quiero causarte ningún problema. ¡PERO! Si lograras conseguir permiso para entrar en esas viejas cavernas, y vuelves con mi reliquia, estaría dispuesto a darte un robusto casco de minero enano... es bueno para ver en la oscuridad...}{}{}{}{qu1092 1}
-{82}{Hecho. Volveré con ella en breve.}{}{5}{}{0}{qu1092 2}
-{83}{Uh... ¡Vale! ¡Yo volver con ella...!}{}{-4}{}{0}{qu1092 2}
-{84}{Así lo haré. ¿Podemos repasarlo otra vez?}{}{5}{}{87}{qu1092 2}
-{85}{¡Vale! Pero yo no saber... ¿Qué tener que hacer?}{}{-4}{}{87}{qu1092 2}
+{81}{Hmmm. No sÃ©... Siempre hay guardias a la entrada de la Draga, y no quiero causarte ningÃºn problema. Â¡PERO! Si lograras conseguir permiso para entrar en esas viejas cavernas, y vuelves con mi reliquia, estarÃ­a dispuesto a darte un robusto casco de minero enano... es bueno para ver en la oscuridad...}{Hmmm. No sÃ©... Siempre hay guardias a la entrada de la Draga, y no quiero causarte ningÃºn problema. Â¡PERO! Si lograras conseguir permiso para entrar en esas viejas cavernas, y vuelves con mi reliquia, estarÃ­a dispuesto a darte un robusto casco de minero enano... es bueno para ver en la oscuridad...}{}{}{}{qu1092 1}
+{82}{Hecho. VolverÃ© con ella en breve.}{}{5}{}{0}{qu1092 2}
+{83}{Uh... Â¡Vale! Â¡Yo volver con ella...!}{}{-4}{}{0}{qu1092 2}
+{84}{AsÃ­ lo harÃ©. Â¿Podemos repasarlo otra vez?}{}{5}{}{87}{qu1092 2}
+{85}{Â¡Vale! Pero yo no saber... Â¿QuÃ© tener que hacer?}{}{-4}{}{87}{qu1092 2}
 {86}{E:}{}{1}{}{0}{}
-{87}{Tienes que hacer dos cosas. En primer lugar, hay una vieja llave que perdí en alguna parte de las cuevas. Una vez la encuentres, tienes que buscar una puerta en una de las paredes de la caverna... fue excavada en la roca, y sólo esa llave podrá abrirla. Tras esa puerta hay una caja de madera negra. En esa caja se encuentra la reliquia familiar. Que tengas suerte, muchacho...}{Tienes que hacer dos cosas. En primer lugar, hay una vieja llave que perdí en alguna parte de las cuevas. Una vez la encuentres, tienes que buscar una puerta en una de las paredes de la caverna... fue excavada en la roca, y sólo esa llave podrá abrirla. Tras esa puerta hay una caja de madera negra. En esa caja se encuentra la reliquia familiar. Que tengas suerte...}{}{}{}{}
+{87}{Tienes que hacer dos cosas. En primer lugar, hay una vieja llave que perdÃ­ en alguna parte de las cuevas. Una vez la encuentres, tienes que buscar una puerta en una de las paredes de la caverna... fue excavada en la roca, y sÃ³lo esa llave podrÃ¡ abrirla. Tras esa puerta hay una caja de madera negra. En esa caja se encuentra la reliquia familiar. Que tengas suerte, muchacho...}{Tienes que hacer dos cosas. En primer lugar, hay una vieja llave que perdÃ­ en alguna parte de las cuevas. Una vez la encuentres, tienes que buscar una puerta en una de las paredes de la caverna... fue excavada en la roca, y sÃ³lo esa llave podrÃ¡ abrirla. Tras esa puerta hay una caja de madera negra. En esa caja se encuentra la reliquia familiar. Que tengas suerte...}{}{}{}{}
 {88}{E:}{}{1}{}{0}{}
-{91}{¿Qué es lo que necesitas saber?}{¿Qué es lo que necesitas saber?}{}{}{}{}
-{92}{¿Puedes entrenarme para ser Hábil en Detectar Trampas, Vegard?}{}{5}{tr 7 -1}{107}{et 7 201}
-{93}{Cuéntame algo sobre el Clan Rueda...}{}{5}{ni 5648, lf2 0}{148}{}
-{94}{Háblame de lo que haces aquí, Vegard...}{}{5}{qu1092 0, lf3 0, lf2 0}{47}{}
-{95}{¿Qué perdiste en la Draga, Vegard?}{}{5}{lf3 1, qu1092 0, lf2 0}{125}{}
-{96}{Podría traerte tu reliquia familiar...}{}{5}{qu1092 1, ni 5648, lf2 0}{81}{}
-{97}{Todavía estoy buscando tu reliquia familiar...}{}{5}{qu1092 2, ni 5648, lf2 0}{111}{}
-{98}{He encontrado tu... uh... 'reliquia familiar'. Aquí está...}{}{5}{qa1092 1, qb1092 3,  in 5648, lf2 0}{116}{in 5648}
-{99}{Uh... ¿Tú entrenar yo para ver trampas, Vergas?}{}{-4}{tr 7 -1}{107}{et 7 201}
-{100}{Uh... tú contar de Clan Rueda...}{}{-4}{ni 5648, lf2 0}{148}{}
-{101}{¿Cuál ser tu trabajo, Vergas?}{}{-4}{qu1092 0, lf3 0, lf2 0}{47}{}
-{102}{¿Qué perder tú en Draga, Vergas?}{}{-4}{lf3 1, qu1092 0, lf2 0}{125}{}
-{103}{¡Igual yo buscar relíquida!}{}{-4}{qu1092 1, ni 5648, lf2 0}{81}{}
-{104}{Uh... todavía no encontrar relíquida...}{}{-4}{qu1092 2, ni 5648, lf2 0}{111}{}
-{105}{¡Yo encontrar relíquida!  ¡Yo encontrar relíquida!}{}{-4}{qa1092 1, qb1092 3,  in 5648, lf2 0}{116}{in 5648}
+{91}{Â¿QuÃ© es lo que necesitas saber?}{Â¿QuÃ© es lo que necesitas saber?}{}{}{}{}
+{92}{Â¿Puedes entrenarme para ser HÃ¡bil en Detectar Trampas, Vegard?}{}{5}{tr 7 -1}{107}{et 7 201}
+{93}{CuÃ©ntame algo sobre el Clan Rueda...}{}{5}{ni 5648, lf2 0}{148}{}
+{94}{HÃ¡blame de lo que haces aquÃ­, Vegard...}{}{5}{qu1092 0, lf3 0, lf2 0}{47}{}
+{95}{Â¿QuÃ© perdiste en la Draga, Vegard?}{}{5}{lf3 1, qu1092 0, lf2 0}{125}{}
+{96}{PodrÃ­a traerte tu reliquia familiar...}{}{5}{qu1092 1, ni 5648, lf2 0}{81}{}
+{97}{TodavÃ­a estoy buscando tu reliquia familiar...}{}{5}{qu1092 2, ni 5648, lf2 0}{111}{}
+{98}{He encontrado tu... uh... 'reliquia familiar'. AquÃ­ estÃ¡...}{}{5}{qa1092 1, qb1092 3,  in 5648, lf2 0}{116}{in 5648}
+{99}{Uh... Â¿TÃº entrenar yo para ver trampas, Vergas?}{}{-4}{tr 7 -1}{107}{et 7 201}
+{100}{Uh... tÃº contar de Clan Rueda...}{}{-4}{ni 5648, lf2 0}{148}{}
+{101}{Â¿CuÃ¡l ser tu trabajo, Vergas?}{}{-4}{qu1092 0, lf3 0, lf2 0}{47}{}
+{102}{Â¿QuÃ© perder tÃº en Draga, Vergas?}{}{-4}{lf3 1, qu1092 0, lf2 0}{125}{}
+{103}{Â¡Igual yo buscar relÃ­quida!}{}{-4}{qu1092 1, ni 5648, lf2 0}{81}{}
+{104}{Uh... todavÃ­a no encontrar relÃ­quida...}{}{-4}{qu1092 2, ni 5648, lf2 0}{111}{}
+{105}{Â¡Yo encontrar relÃ­quida!  Â¡Yo encontrar relÃ­quida!}{}{-4}{qa1092 1, qb1092 3,  in 5648, lf2 0}{116}{in 5648}
 {106}{E:}{}{1}{}{0}{}
-{107}{¿Alguna cosa más, amigo?}{¿Alguna cosa más, amiga?}{}{}{}{}
+{107}{Â¿Alguna cosa mÃ¡s, amigo?}{Â¿Alguna cosa mÃ¡s, amiga?}{}{}{}{}
 {108}{K:}{}{1}{}{91}{}
 {109}{E:}{}{1}{}{0}{}
 {111}{Espero que te permitan ir a explorar, muchacho. Que tengas suerte...}{Espero que te permitan ir a explorar, muchacha. Que tengas suerte...}{}{}{}{}
-{112}{Espera un momento... ¿Puedes repetirme lo que tengo que hacer?}{}{5}{}{87}{}
-{113}{¡Espera! Yo olvidar... ¿Cuálo yo tener que hacer?}{}{-4}{}{87}{}
+{112}{Espera un momento... Â¿Puedes repetirme lo que tengo que hacer?}{}{5}{}{87}{}
+{113}{Â¡Espera! Yo olvidar... Â¿CuÃ¡lo yo tener que hacer?}{}{-4}{}{87}{}
 {114}{K:}{}{1}{}{91}{}
 {115}{E:}{}{1}{}{0}{}
-{116}{¿De veras? Todo un elogio para ti, y para tu coraje... La Draga no es lugar para pusilánimes. Muchas gracias por devolverme esto... aquí tienes el casco que te prometí...}{¿De veras? Todo un elogio para ti, y para tu coraje... La Draga no es lugar para pusilánimes. Muchas gracias por devolverme esto... aquí tienes el casco que te prometí...}{}{}{}{qu1092 4}
-{117}{Sin ánimo de ofender, pero este asunto me desconcierta. ¿Por qué el vagón de juguete?}{}{5}{}{-2}{}
-{119}{Uh... ¿Por qué tú gustar juguete tanto, Vergas?}{}{-4}{}{-2}{}
-{125}{Hace tiempo, perdí una llave. Esa llave abre la puerta de una habitación secreta en las profundidades de las cavernas de la Draga, una habitación que excavé con mis propias manos. En esa habitación se encuentra una vieja reliquia familiar, y me encantaría verla de nuevo antes de morir. Yo solía ir a buscar la llave, pero cuando clausuraron la Draga ya no pude seguir haciéndolo...}{Hace tiempo, perdí una llave. Esa llave abre la puerta de una habitación secreta en las profundidades de las cavernas de la Draga, una habitación que excavé con mis propias manos. En esa habitación se encuentra una vieja reliquia familiar, y me encantaría verla de nuevo antes de morir. Yo solía ir a buscar la llave, pero cuando clausuraron la Draga ya no pude seguir haciéndolo...}{}{}{}{lf4 1}
-{126}{¿Quizás yo podría recuperar esa reliquia?}{}{5}{}{81}{re +5}
-{127}{¿Qué es la Draga, y cómo puedo llegar allí?}{}{5}{}{133}{}
-{129}{Uh... ¿Igual yo traer relíquida para tú?}{}{-4}{}{81}{re +5}
-{130}{¿Cuál Draga? ¿Dónde Draga?}{}{-4}{}{133}{}
+{116}{Â¿De veras? Todo un elogio para ti, y para tu coraje... La Draga no es lugar para pusilÃ¡nimes. Muchas gracias por devolverme esto... aquÃ­ tienes el casco que te prometÃ­...}{Â¿De veras? Todo un elogio para ti, y para tu coraje... La Draga no es lugar para pusilÃ¡nimes. Muchas gracias por devolverme esto... aquÃ­ tienes el casco que te prometÃ­...}{}{}{}{qu1092 4}
+{117}{Sin Ã¡nimo de ofender, pero este asunto me desconcierta. Â¿Por quÃ© el vagÃ³n de juguete?}{}{5}{}{-2}{}
+{119}{Uh... Â¿Por quÃ© tÃº gustar juguete tanto, Vergas?}{}{-4}{}{-2}{}
+{125}{Hace tiempo, perdÃ­ una llave. Esa llave abre la puerta de una habitaciÃ³n secreta en las profundidades de las cavernas de la Draga, una habitaciÃ³n que excavÃ© con mis propias manos. En esa habitaciÃ³n se encuentra una vieja reliquia familiar, y me encantarÃ­a verla de nuevo antes de morir. Yo solÃ­a ir a buscar la llave, pero cuando clausuraron la Draga ya no pude seguir haciÃ©ndolo...}{Hace tiempo, perdÃ­ una llave. Esa llave abre la puerta de una habitaciÃ³n secreta en las profundidades de las cavernas de la Draga, una habitaciÃ³n que excavÃ© con mis propias manos. En esa habitaciÃ³n se encuentra una vieja reliquia familiar, y me encantarÃ­a verla de nuevo antes de morir. Yo solÃ­a ir a buscar la llave, pero cuando clausuraron la Draga ya no pude seguir haciÃ©ndolo...}{}{}{}{lf4 1}
+{126}{Â¿QuizÃ¡s yo podrÃ­a recuperar esa reliquia?}{}{5}{}{81}{re +5}
+{127}{Â¿QuÃ© es la Draga, y cÃ³mo puedo llegar allÃ­?}{}{5}{}{133}{}
+{129}{Uh... Â¿Igual yo traer relÃ­quida para tÃº?}{}{-4}{}{81}{re +5}
+{130}{Â¿CuÃ¡l Draga? Â¿DÃ³nde Draga?}{}{-4}{}{133}{}
 {131}{E:}{}{1}{}{0}{}
-{133}{¿La Draga?  Es un complejo de cavernas que antes era una mina de hierro. La entrada no está lejos de aquí... justo al lado del palacio real. Un lugar espantoso, lleno de monstruos y maldad...}{¿La Draga?  Es un complejo de cavernas que antes era una mina de hierro. La entrada no está lejos de aquí... justo al lado del palacio real. Un lugar espantoso, lleno de monstruos y maldad...}{}{}{}{}
-{134}{¿Quizás yo podría recuperar esa reliquia?}{}{5}{}{81}{}
-{135}{Tengo algunas preguntas más...}{}{5}{}{91}{}
-{137}{Uh... ¿Igual yo traer relíquida para tú?}{}{-4}{}{81}{}
-{138}{¡Tener preguntas!}{}{-4}{}{91}{}
+{133}{Â¿La Draga?  Es un complejo de cavernas que antes era una mina de hierro. La entrada no estÃ¡ lejos de aquÃ­... justo al lado del palacio real. Un lugar espantoso, lleno de monstruos y maldad...}{Â¿La Draga?  Es un complejo de cavernas que antes era una mina de hierro. La entrada no estÃ¡ lejos de aquÃ­... justo al lado del palacio real. Un lugar espantoso, lleno de monstruos y maldad...}{}{}{}{}
+{134}{Â¿QuizÃ¡s yo podrÃ­a recuperar esa reliquia?}{}{5}{}{81}{}
+{135}{Tengo algunas preguntas mÃ¡s...}{}{5}{}{91}{}
+{137}{Uh... Â¿Igual yo traer relÃ­quida para tÃº?}{}{-4}{}{81}{}
+{138}{Â¡Tener preguntas!}{}{-4}{}{91}{}
 {139}{E:}{}{1}{}{0}{}
-{140}{¡Me has hecho un gran favor, amigo mío! ¡Gracias desde lo más profundo de mi corazón de piedra!}{¡Me has hecho un gran favor, amiga mía! ¡Gracias desde lo más profundo de mi corazón de piedra!}{}{}{}{}
-{141}{[Se ríe.] Sí, supongo que podría haberte dicho qué era lo que estabas buscando. Este vagón ha pertenecido a mi familia durante más de 1.000 años... La leyenda dice que fue la primera obra realizada por mi tatarabuelo, cuando no era más que un niño.}{[Se ríe.] Sí, supongo que podría haberte dicho qué era lo que estabas buscando. Este vagón ha pertenecido a mi familia durante más de 1.000 años... La leyenda dice que fue la primera obra realizada por mi tatarabuelo, cuando no era más que un niño.}{}{}{}{}
-{142}{Sí, pero todos esos peligros... Y tanto tiempo esperando... Por un juguete...}{}{5}{}{145}{}
-{143}{Sí-í... ¡Pero tantas cosas malas por tren de madera!}{}{-4}{}{145}{}
-{145}{[Sonríe afectuosamente.] ¿Es tan difícil de creer? ¿Esperabas algún antiguo artefacto enano, quizás algún objeto tecnológico perdido? [Se ríe.]  En este mundo de magia y mitos, ¿es imposible que algo tan simple como un vagón de juguete pueda tener valor? Una valiosa lección, amigo mío... a menudo, puedes hallar poder en las cosas más insignificantes. Que tengas un buen día...}{[Sonríe afectuosamente.] ¿Es tan difícil de creer? ¿Esperabas algún antiguo artefacto enano, quizás algún objeto tecnológico perdido? [Se ríe.]  En este mundo de magia y mitos, ¿es imposible que algo tan simple como un vagón de juguete pueda tener valor? Una valiosa lección, amiga mía... a menudo, puedes hallar poder en las cosas más insignificantes. Que tengas un buen día...}{}{}{}{}
+{140}{Â¡Me has hecho un gran favor, amigo mÃ­o! Â¡Gracias desde lo mÃ¡s profundo de mi corazÃ³n de piedra!}{Â¡Me has hecho un gran favor, amiga mÃ­a! Â¡Gracias desde lo mÃ¡s profundo de mi corazÃ³n de piedra!}{}{}{}{}
+{141}{[Se rÃ­e.] SÃ­, supongo que podrÃ­a haberte dicho quÃ© era lo que estabas buscando. Este vagÃ³n ha pertenecido a mi familia durante mÃ¡s de 1.000 aÃ±os... La leyenda dice que fue la primera obra realizada por mi tatarabuelo, cuando no era mÃ¡s que un niÃ±o.}{[Se rÃ­e.] SÃ­, supongo que podrÃ­a haberte dicho quÃ© era lo que estabas buscando. Este vagÃ³n ha pertenecido a mi familia durante mÃ¡s de 1.000 aÃ±os... La leyenda dice que fue la primera obra realizada por mi tatarabuelo, cuando no era mÃ¡s que un niÃ±o.}{}{}{}{}
+{142}{SÃ­, pero todos esos peligros... Y tanto tiempo esperando... Por un juguete...}{}{5}{}{145}{}
+{143}{SÃ­-Ã­... Â¡Pero tantas cosas malas por tren de madera!}{}{-4}{}{145}{}
+{145}{[SonrÃ­e afectuosamente.] Â¿Es tan difÃ­cil de creer? Â¿Esperabas algÃºn antiguo artefacto enano, quizÃ¡s algÃºn objeto tecnolÃ³gico perdido? [Se rÃ­e.]  En este mundo de magia y mitos, Â¿es imposible que algo tan simple como un vagÃ³n de juguete pueda tener valor? Una valiosa lecciÃ³n, amigo mÃ­o... a menudo, puedes hallar poder en las cosas mÃ¡s insignificantes. Que tengas un buen dÃ­a...}{[SonrÃ­e afectuosamente.] Â¿Es tan difÃ­cil de creer? Â¿Esperabas algÃºn antiguo artefacto enano, quizÃ¡s algÃºn objeto tecnolÃ³gico perdido? [Se rÃ­e.]  En este mundo de magia y mitos, Â¿es imposible que algo tan simple como un vagÃ³n de juguete pueda tener valor? Una valiosa lecciÃ³n, amiga mÃ­a... a menudo, puedes hallar poder en las cosas mÃ¡s insignificantes. Que tengas un buen dÃ­a...}{}{}{}{}
 {146}{E:}{}{5}{}{0}{lf2 1}
-{148}{El Clan Rueda es el más antiguo de todos los Clanes.  Loghaire Piedra Tronante es nuestro jefe del clan, y también el Rey de todos los Enanos. Ha estado reinando durante más de 600 años, hasta que... bueno...}{El Clan Rueda es el más antiguo de todos los Clanes.  Loghaire Piedra Tronante es nuestro jefe del clan, y también el Rey de todos los Enanos. Ha estado reinando durante más de 600 años, hasta que... bueno...}{}{}{}{}
-{149}{¿Qué? ¿Qué le sucedió a Loghaire?}{}{5}{ra 2}{182}{}
-{150}{¿Qué? ¿Qué le sucedió a Loghaire?}{}{5}{ra -2}{166}{}
-{151}{¿Dijiste que habías perdido algo en la Draga?}{}{5}{lf3 1, qu1092 0, lf2 0}{125}{}
-{152}{¿Qué más me puedes contar del Clan Rueda?}{}{5}{}{195}{}
-{153}{Tengo algunas preguntas más generales...}{}{5}{}{91}{}
-{155}{¿Qué pasar a Rey?}{}{-4}{}{161}{}
-{156}{¿Qué perder tú en Draga?}{}{-4}{lf3 1, qu1092 0, lf2 0}{125}{}
-{157}{Uh... ¿Algo más sobre Clan Rueda?}{}{-4}{}{195}{}
-{158}{¡Otras preguntas!}{}{-4}{}{91}{}
+{148}{El Clan Rueda es el mÃ¡s antiguo de todos los Clanes.  Loghaire Piedra Tronante es nuestro jefe del clan, y tambiÃ©n el Rey de todos los Enanos. Ha estado reinando durante mÃ¡s de 600 aÃ±os, hasta que... bueno...}{El Clan Rueda es el mÃ¡s antiguo de todos los Clanes.  Loghaire Piedra Tronante es nuestro jefe del clan, y tambiÃ©n el Rey de todos los Enanos. Ha estado reinando durante mÃ¡s de 600 aÃ±os, hasta que... bueno...}{}{}{}{}
+{149}{Â¿QuÃ©? Â¿QuÃ© le sucediÃ³ a Loghaire?}{}{5}{ra 2}{182}{}
+{150}{Â¿QuÃ©? Â¿QuÃ© le sucediÃ³ a Loghaire?}{}{5}{ra -2}{166}{}
+{151}{Â¿Dijiste que habÃ­as perdido algo en la Draga?}{}{5}{lf3 1, qu1092 0, lf2 0}{125}{}
+{152}{Â¿QuÃ© mÃ¡s me puedes contar del Clan Rueda?}{}{5}{}{195}{}
+{153}{Tengo algunas preguntas mÃ¡s generales...}{}{5}{}{91}{}
+{155}{Â¿QuÃ© pasar a Rey?}{}{-4}{}{161}{}
+{156}{Â¿QuÃ© perder tÃº en Draga?}{}{-4}{lf3 1, qu1092 0, lf2 0}{125}{}
+{157}{Uh... Â¿Algo mÃ¡s sobre Clan Rueda?}{}{-4}{}{195}{}
+{158}{Â¡Otras preguntas!}{}{-4}{}{91}{}
 {159}{E:}{}{1}{}{0}{}
-{161}{Lo siento, muchacho. No te ofendas, pero eres un poco lento, y de todas formas no debería estar hablando sobre el Rey.}{Lo siento, muchacha. No te ofendas, pero eres un poco lenta, y de todas formas no debería estar hablando sobre el Rey.}{}{}{}{}
-{162}{Uh... ¿Algo más sobre Clan Rueda?}{}{-4}{}{195}{}
-{163}{¡Más preguntas!}{}{-4}{}{91}{}
+{161}{Lo siento, muchacho. No te ofendas, pero eres un poco lento, y de todas formas no deberÃ­a estar hablando sobre el Rey.}{Lo siento, muchacha. No te ofendas, pero eres un poco lenta, y de todas formas no deberÃ­a estar hablando sobre el Rey.}{}{}{}{}
+{162}{Uh... Â¿Algo mÃ¡s sobre Clan Rueda?}{}{-4}{}{195}{}
+{163}{Â¡MÃ¡s preguntas!}{}{-4}{}{91}{}
 {164}{E:}{}{-4}{}{0}{}
-{166}{Lo siento, muchacho. No siendo tú un enano, no debería hablar sobre el Rey, o sus asuntos...}{Lo siento, muchacha. No siendo tú una enana, no debería hablar sobre el Rey, o sus asuntos...}{}{}{}{}
-{167}{¿Estás seguro? Puedes confiar en mí...}{}{5}{ps 20}{173}{}
-{168}{¿Estás seguro? Puedes confiar en mí...}{}{5}{ps -19}{177}{}
-{169}{Por supuesto. ¿Qué más puedes contarme sobre el Clan Rueda?}{}{5}{}{195}{}
-{170}{Unas preguntas más generales...}{}{5}{}{91}{}
+{166}{Lo siento, muchacho. No siendo tÃº un enano, no deberÃ­a hablar sobre el Rey, o sus asuntos...}{Lo siento, muchacha. No siendo tÃº una enana, no deberÃ­a hablar sobre el Rey, o sus asuntos...}{}{}{}{}
+{167}{Â¿EstÃ¡s seguro? Puedes confiar en mÃ­...}{}{5}{ps 20}{173}{}
+{168}{Â¿EstÃ¡s seguro? Puedes confiar en mÃ­...}{}{5}{ps -19}{177}{}
+{169}{Por supuesto. Â¿QuÃ© mÃ¡s puedes contarme sobre el Clan Rueda?}{}{5}{}{195}{}
+{170}{Unas preguntas mÃ¡s generales...}{}{5}{}{91}{}
 {171}{E:}{}{5}{}{0}{}
-{173}{Hmmm. [Te mira, meditándolo.] Quizás tengas razón. En cualquier caso, hablas como una persona de confianza. [Baja la voz.]  Loghaire tuvo algunos problemas con los elfos hace unos 50 ó 60 años. Se había ido a uno de esos concilios, y cuando regresó... bueno... Se puso furibundo.  Aporreaba las paredes, chillando sobre traición y sangre...}{Hmmm. [Te mira, meditándolo.] Quizás tengas razón. En cualquier caso, hablas como una persona de confianza. [Baja la voz.]  Loghaire tuvo algunos problemas con los elfos hace unos 50 ó 60 años. Se había ido a uno de esos concilios, y cuando regresó... bueno... Se puso furibundo.  Aporreaba las paredes, chillando sobre traición y sangre...}{}{}{}{}
-{174}{¿De veras? ¿Qué había ocurrido?}{}{5}{}{186}{}
+{173}{Hmmm. [Te mira, meditÃ¡ndolo.] QuizÃ¡s tengas razÃ³n. En cualquier caso, hablas como una persona de confianza. [Baja la voz.]  Loghaire tuvo algunos problemas con los elfos hace unos 50 Ã³ 60 aÃ±os. Se habÃ­a ido a uno de esos concilios, y cuando regresÃ³... bueno... Se puso furibundo.  Aporreaba las paredes, chillando sobre traiciÃ³n y sangre...}{Hmmm. [Te mira, meditÃ¡ndolo.] QuizÃ¡s tengas razÃ³n. En cualquier caso, hablas como una persona de confianza. [Baja la voz.]  Loghaire tuvo algunos problemas con los elfos hace unos 50 Ã³ 60 aÃ±os. Se habÃ­a ido a uno de esos concilios, y cuando regresÃ³... bueno... Se puso furibundo.  Aporreaba las paredes, chillando sobre traiciÃ³n y sangre...}{}{}{}{}
+{174}{Â¿De veras? Â¿QuÃ© habÃ­a ocurrido?}{}{5}{}{186}{}
 {175}{E:}{}{5}{}{0}{}
-{177}{Hmmm. [Te mira, meditándolo.]  Lo siento, muchacho. Los enanos no confían en cualquiera. Quizá deberíamos hablar de otras cosas...}{Hmmm.  [Te mira, meditándolo.]  Lo siento, muchacha. Los enanos no confían en cualquiera. Quizá deberíamos hablar de otras cosas...}{}{}{}{}
-{178}{Lo comprendo. ¿Qué más puedes contarme del Clan Rueda?}{}{5}{}{195}{}
-{179}{Tengo unas preguntas más generales...}{}{5}{}{91}{}
+{177}{Hmmm. [Te mira, meditÃ¡ndolo.]  Lo siento, muchacho. Los enanos no confÃ­an en cualquiera. QuizÃ¡ deberÃ­amos hablar de otras cosas...}{Hmmm.  [Te mira, meditÃ¡ndolo.]  Lo siento, muchacha. Los enanos no confÃ­an en cualquiera. QuizÃ¡ deberÃ­amos hablar de otras cosas...}{}{}{}{}
+{178}{Lo comprendo. Â¿QuÃ© mÃ¡s puedes contarme del Clan Rueda?}{}{5}{}{195}{}
+{179}{Tengo unas preguntas mÃ¡s generales...}{}{5}{}{91}{}
 {180}{E:}{}{5}{}{0}{}
-{182}{Normalmente, no hablaría de ello... Pero, ya que eres un enano y todo eso, supongo que no pasa nada. [Baja la voz.]  Loghaire tuvo algunos problemas con los elfos hace unos 50 ó 60 años. Se había ido a uno de esos concilios, y cuando regresó... bueno... Se puso furibundo.  Aporreaba las paredes, chillando sobre traición y sangre...}{Normalmente, no hablaría de ello... Pero, ya que eres una enana y todo eso, supongo que no pasa nada. [Baja la voz.]  Loghaire tuvo algunos problemas con los elfos hace unos 50 ó 60 años. Se había ido a uno de esos concilios, y cuando regresó... bueno... Se puso furibundo.  Aporreaba las paredes, chillando sobre traición y sangre...}{}{}{}{}
-{183}{¿De veras?  ¿Qué había ocurrido?}{}{5}{}{186}{}
+{182}{Normalmente, no hablarÃ­a de ello... Pero, ya que eres un enano y todo eso, supongo que no pasa nada. [Baja la voz.]  Loghaire tuvo algunos problemas con los elfos hace unos 50 Ã³ 60 aÃ±os. Se habÃ­a ido a uno de esos concilios, y cuando regresÃ³... bueno... Se puso furibundo.  Aporreaba las paredes, chillando sobre traiciÃ³n y sangre...}{Normalmente, no hablarÃ­a de ello... Pero, ya que eres una enana y todo eso, supongo que no pasa nada. [Baja la voz.]  Loghaire tuvo algunos problemas con los elfos hace unos 50 Ã³ 60 aÃ±os. Se habÃ­a ido a uno de esos concilios, y cuando regresÃ³... bueno... Se puso furibundo.  Aporreaba las paredes, chillando sobre traiciÃ³n y sangre...}{}{}{}{}
+{183}{Â¿De veras?  Â¿QuÃ© habÃ­a ocurrido?}{}{5}{}{186}{}
 {184}{E:}{}{5}{}{0}{}
-{186}{Nadie lo sabe. Pero al día siguiente, salió de su casa, vestido como el día que vino al mundo y llevando su hacha familiar. Y desapareció en la Draga.  No le hemos visto ni sabemos nada de él desde entonces...}{Nadie lo sabe. Pero al día siguiente, salió de su casa, vestido como el día que vino al mundo y llevando su hacha familiar. Y desapareció en la Draga.  No le hemos visto ni sabemos nada de él desde entonces...}{}{}{}{}
-{187}{¿Y quién gobierna en su lugar?}{}{5}{}{190}{}
+{186}{Nadie lo sabe. Pero al dÃ­a siguiente, saliÃ³ de su casa, vestido como el dÃ­a que vino al mundo y llevando su hacha familiar. Y desapareciÃ³ en la Draga.  No le hemos visto ni sabemos nada de Ã©l desde entonces...}{Nadie lo sabe. Pero al dÃ­a siguiente, saliÃ³ de su casa, vestido como el dÃ­a que vino al mundo y llevando su hacha familiar. Y desapareciÃ³ en la Draga.  No le hemos visto ni sabemos nada de Ã©l desde entonces...}{}{}{}{}
+{187}{Â¿Y quiÃ©n gobierna en su lugar?}{}{5}{}{190}{}
 {188}{E:}{}{5}{}{0}{}
-{190}{Su hijo, Randver. Si quieres hablar con él, se encuentra en el Salón Principal. No suele recibir a gente a menudo...}{Su hijo, Randver. Si quieres hablar con él, se encuentra en el Salón Principal. No suele recibir a gente a menudo...}{}{}{}{}
-{191}{Entiendo. ¿Qué más puedes contarme del Clan Rueda?}{}{5}{}{195}{}
-{192}{Tengo unas preguntas más generales...}{}{5}{}{91}{}
+{190}{Su hijo, Randver. Si quieres hablar con Ã©l, se encuentra en el SalÃ³n Principal. No suele recibir a gente a menudo...}{Su hijo, Randver. Si quieres hablar con Ã©l, se encuentra en el SalÃ³n Principal. No suele recibir a gente a menudo...}{}{}{}{}
+{191}{Entiendo. Â¿QuÃ© mÃ¡s puedes contarme del Clan Rueda?}{}{5}{}{195}{}
+{192}{Tengo unas preguntas mÃ¡s generales...}{}{5}{}{91}{}
 {193}{E:}{}{5}{}{0}{}
-{195}{No hay mucho más que contar. Tenemos unas cuantas tiendas aquí y allá, siempre dispuestas a hacer negocios.  En general, aquí, en el Clan Rueda, somos buena gente, pero no des mucho la nota. Con la Draga, y el Rey desaparecido... bueno, sea como sea, tú vigila por dónde andas...}{No hay mucho más que contar. Tenemos unas cuantas tiendas aquí y allá, siempre dispuestas a hacer negocios.  En general, aquí, en el Clan Rueda, somos buena gente, pero no des mucho la nota. Con la Draga, y el Rey desaparecido... bueno, sea como sea, tú vigila por dónde andas...}{}{}{}{}
-{196}{Unas preguntas más generales...}{}{5}{}{91}{}
-{198}{¡Más preguntas!}{}{-4}{}{91}{}
+{195}{No hay mucho mÃ¡s que contar. Tenemos unas cuantas tiendas aquÃ­ y allÃ¡, siempre dispuestas a hacer negocios.  En general, aquÃ­, en el Clan Rueda, somos buena gente, pero no des mucho la nota. Con la Draga, y el Rey desaparecido... bueno, sea como sea, tÃº vigila por dÃ³nde andas...}{No hay mucho mÃ¡s que contar. Tenemos unas cuantas tiendas aquÃ­ y allÃ¡, siempre dispuestas a hacer negocios.  En general, aquÃ­, en el Clan Rueda, somos buena gente, pero no des mucho la nota. Con la Draga, y el Rey desaparecido... bueno, sea como sea, tÃº vigila por dÃ³nde andas...}{}{}{}{}
+{196}{Unas preguntas mÃ¡s generales...}{}{5}{}{91}{}
+{198}{Â¡MÃ¡s preguntas!}{}{-4}{}{91}{}
 {199}{E:}{}{-4}{}{0}{}
-{201}{Claro, muchacho.  Tienes aspecto de saber bastante ya.  Voy a tener que cobrarte 500 monedas de oro, claro.  Es como una tradición... Ya sabes cómo son estas cosas...}{Claro, muchacha.  Tienes aspecto de saber bastante ya.  Voy a tener que cobrarte 500 monedas de oro, claro.  Es como una tradición... Ya sabes cómo son estas cosas...}{}{}{}{}
-{202}{Por supuesto. Aquí tienes el dinero... [Se lo das.]}{}{5}{$$500}{210}{$$-500}
-{203}{Ya veo. Quizás vuelva más tarde. Pero unas preguntas más...}{}{5}{$$500}{91}{}
+{201}{Claro, muchacho.  Tienes aspecto de saber bastante ya.  Voy a tener que cobrarte 500 monedas de oro, claro.  Es como una tradiciÃ³n... Ya sabes cÃ³mo son estas cosas...}{Claro, muchacha.  Tienes aspecto de saber bastante ya.  Voy a tener que cobrarte 500 monedas de oro, claro.  Es como una tradiciÃ³n... Ya sabes cÃ³mo son estas cosas...}{}{}{}{}
+{202}{Por supuesto. AquÃ­ tienes el dinero... [Se lo das.]}{}{5}{$$500}{210}{$$-500}
+{203}{Ya veo. QuizÃ¡s vuelva mÃ¡s tarde. Pero unas preguntas mÃ¡s...}{}{5}{$$500}{91}{}
 {204}{Ahora mismo no tengo el dinero...}{}{5}{$$-499}{219}{}
-{205}{¡Sí-í! ¡Tomar dinero...! [Se lo das.]}{}{-4}{$$500}{210}{$$-500}
-{206}{Uh... igual más tarde. ¡Tener más preguntas!}{}{-4}{$$500}{91}{}
+{205}{Â¡SÃ­-Ã­! Â¡Tomar dinero...! [Se lo das.]}{}{-4}{$$500}{210}{$$-500}
+{206}{Uh... igual mÃ¡s tarde. Â¡Tener mÃ¡s preguntas!}{}{-4}{$$500}{91}{}
 {207}{No tener dinero ahora...}{}{-4}{$$-499}{219}{}
 {208}{E:}{}{1}{}{0}{}
-{210}{¡Ahí lo tienes, muchacho! ¡Ahora eres Hábil en Detectar Trampas!}{¡Ahí lo tienes, muchacha!  Ahora eres Hábil en Detectar Trampas!}{}{}{}{tr 7 2, rq2181}
-{211}{Dime... ¿Quién enseña la Maestría en Detectar Trampas?}{}{5}{}{214}{}
-{212}{Uh... ¿Quién dar Maestría de Ver Trampas?}{}{-4}{}{214}{}
-{214}{El hombre que estás buscando es Frederick T. Fitzgerald. Si alguna vez vas a Tarant, tiene una casa por allí en algún sitio...}{El hombre que estás buscando es Frederick T. Fitzgerald. Si alguna vez vas a Tarant, tiene una casa por allí en algún sitio...}{}{}{}{ru 2167}
-{215}{Gracias, Vegard. ¿Unas preguntas más?}{}{5}{}{91}{}
-{216}{¡Vale, Vergas!  ¿Algunas preguntas más?}{}{-4}{}{91}{}
+{210}{Â¡AhÃ­ lo tienes, muchacho! Â¡Ahora eres HÃ¡bil en Detectar Trampas!}{Â¡AhÃ­ lo tienes, muchacha!  Ahora eres HÃ¡bil en Detectar Trampas!}{}{}{}{tr 7 2, rq2181}
+{211}{Dime... Â¿QuiÃ©n enseÃ±a la MaestrÃ­a en Detectar Trampas?}{}{5}{}{214}{}
+{212}{Uh... Â¿QuiÃ©n dar MaestrÃ­a de Ver Trampas?}{}{-4}{}{214}{}
+{214}{El hombre que estÃ¡s buscando es Frederick T. Fitzgerald. Si alguna vez vas a Tarant, tiene una casa por allÃ­ en algÃºn sitio...}{El hombre que estÃ¡s buscando es Frederick T. Fitzgerald. Si alguna vez vas a Tarant, tiene una casa por allÃ­ en algÃºn sitio...}{}{}{}{ru 2167}
+{215}{Gracias, Vegard. Â¿Unas preguntas mÃ¡s?}{}{5}{}{91}{}
+{216}{Â¡Vale, Vergas!  Â¿Algunas preguntas mÃ¡s?}{}{-4}{}{91}{}
 {217}{E:}{}{1}{}{0}{}
 {219}{Bueno, en cuanto tengas el dinero puedes volver...}{Bueno, en cuanto tengas el dinero puedes volver...}{}{}{}{}
 {220}{K:}{}{1}{}{91}{}

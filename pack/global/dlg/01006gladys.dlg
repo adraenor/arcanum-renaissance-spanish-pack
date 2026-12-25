@@ -1,89 +1,89 @@
 {1}{G: 9 160}{G: 9 160}{}{}{}{ }
-{2}{¿Os puedo ayudar en algo?}{}{5}{qu1003 0}{10}{ }
+{2}{Â¿Os puedo ayudar en algo?}{}{5}{qu1003 0}{10}{ }
 {3}{He estado pensando en vuestro anillo.}{}{5}{qu1003 1}{50}{ }
-{4}{Aún estoy buscando vuestro anillo, señora.}{}{5}{qu1003 2, ni2801}{70}{ }
-{5}{Siento lo de vuestro anillo, señora.}{}{5}{qu1003 6}{0}{fl 211}
+{4}{AÃºn estoy buscando vuestro anillo, seÃ±ora.}{}{5}{qu1003 2, ni2801}{70}{ }
+{5}{Siento lo de vuestro anillo, seÃ±ora.}{}{5}{qu1003 6}{0}{fl 211}
 {6}{He encontrado vuestro anillo..}{}{5}{qa1003 1, in2801}{100}{ }
-{7}{Archibald os llamó vieja bruja y dijo que nunca os entregará vuestro anillo.}{}{5}{gf2622 1}{215}{ }
-{8}{Hablé con Archibald. Él tiene vuestro anillo.}{}{5}{gf2618 1, qa1003 1, ni2801, gf2619 0}{290}{ }
+{7}{Archibald os llamÃ³ vieja bruja y dijo que nunca os entregarÃ¡ vuestro anillo.}{}{5}{gf2622 1}{215}{ }
+{8}{HablÃ© con Archibald. Ã‰l tiene vuestro anillo.}{}{5}{gf2618 1, qa1003 1, ni2801, gf2619 0}{290}{ }
 {9}{E:}{}{1}{}{0}{ }
-{10}{No desearía agobiar con mis problemas a un extraño.}{No desearía agobiar con mis problemas a una extraña.}{}{}{}{ }
+{10}{No desearÃ­a agobiar con mis problemas a un extraÃ±o.}{No desearÃ­a agobiar con mis problemas a una extraÃ±a.}{}{}{}{ }
 {11}{Contadme, por favor, tal vez pueda ayudar.}{}{5}{}{20}{ }
-{12}{Eso está bien porque hablar con vos es bastante agobiante.}{}{5}{}{0}{lf2 1, re-15, fl 210}
+{12}{Eso estÃ¡ bien porque hablar con vos es bastante agobiante.}{}{5}{}{0}{lf2 1, re-15, fl 210}
 {19}{E:}{}{1}{}{0}{ }
-{20}{Me han robado un recuerdo de familia. Un anillo de plata que perteneció a mi abuela.}{Me han robado un recuerdo de familia. Un anillo de plata que perteneció a mi abuela.}{}{}{}{qu1003 1 }
-{21}{¿Tenéis alguna idea de quién pudo haberlo robado?}{}{5}{}{30}{ }
-{22}{¿Cuándo fue la última vez que visteis el anillo?}{}{5}{lf0 0}{80}{lf0 1 }
-{30}{No. Estuvo extraviado durante años. Temo que moriré  sin poder volverlo a ver.}{No. Estuvo extraviado durante años. Temo que moriré  sin poder volverlo a ver.}{}{}{}{ }
-{31}{¿Cuándo fue la última vez que lo visteis?}{}{5}{lf0 0}{80}{lf0 1 }
-{32}{¿Cuánto me pagaréis por encontrarlo?}{}{5}{}{60}{ }
-{39}{Eso es verdaderamente penoso. Oh, vaya, buenos días.}{}{5}{}{0}{re-5 }
-{40}{¡Gracias buen señor!}{¡Gracias, buena señora!}{}{}{}{qu1003 2 }
-{41}{¿Cuándo fue la última vez que visteis el anillo?}{}{5}{lf0 0}{80}{lf0 1 }
-{49}{Volveré dentro de poco.}{}{5}{lf0 1}{0}{ }
-{50}{¿Entonces me ayudaréis? ¿Podréis encontrar el anillo para mí? ¿Por favor?}{¿Entonces me ayudaréis? ¿Podréis encontrar el anillo para mí? ¿Por favor?}{}{}{}{ }
-{51}{¿Hay alguna clase de recompensa?}{}{5}{}{60}{ }
-{52}{Por supuesto, ¿cómo podría negarme?}{}{5}{}{40}{re+5 }
-{53}{Me dais lástima porque sois patética y miserable..}{}{5}{}{0}{lf2 1, re-15, fl 210}
-{59}{No creo. Buenos días.}{}{5}{}{0}{re-5 }
-{60}{Sólo soy una pobre anciana. No tengo nada que ofreceros.}{Sólo soy una pobre anciana. No tengo nada que ofreceros.}{}{}{}{ }
-{61}{Entonces nada es lo que conseguiréis.}{}{5}{}{0}{lf2 1, re-10, fl 210}
-{62}{Aún y así, os ayudaré..}{}{5}{}{40}{re+5 }
-{63}{Eso estuvo bastante bien. ¿Cuándo fue la última vez que visteis el anillo?}{}{5}{lf0 0}{80}{lf0 1 }
-{70}{Entiendo, he esperado por él 20 años. Podré esperar un poco más.}{Entiendo, he esperado por él 20 años. Podré esperar un poco más.}{}{}{}{ }
-{71}{¿Cuándo fue la última vez que visteis el anillo?}{}{5}{lf0 0}{80}{lf0 1 }
+{20}{Me han robado un recuerdo de familia. Un anillo de plata que perteneciÃ³ a mi abuela.}{Me han robado un recuerdo de familia. Un anillo de plata que perteneciÃ³ a mi abuela.}{}{}{}{qu1003 1 }
+{21}{Â¿TenÃ©is alguna idea de quiÃ©n pudo haberlo robado?}{}{5}{}{30}{ }
+{22}{Â¿CuÃ¡ndo fue la Ãºltima vez que visteis el anillo?}{}{5}{lf0 0}{80}{lf0 1 }
+{30}{No. Estuvo extraviado durante aÃ±os. Temo que morirÃ©  sin poder volverlo a ver.}{No. Estuvo extraviado durante aÃ±os. Temo que morirÃ©  sin poder volverlo a ver.}{}{}{}{ }
+{31}{Â¿CuÃ¡ndo fue la Ãºltima vez que lo visteis?}{}{5}{lf0 0}{80}{lf0 1 }
+{32}{Â¿CuÃ¡nto me pagarÃ©is por encontrarlo?}{}{5}{}{60}{ }
+{39}{Eso es verdaderamente penoso. Oh, vaya, buenos dÃ­as.}{}{5}{}{0}{re-5 }
+{40}{Â¡Gracias buen seÃ±or!}{Â¡Gracias, buena seÃ±ora!}{}{}{}{qu1003 2 }
+{41}{Â¿CuÃ¡ndo fue la Ãºltima vez que visteis el anillo?}{}{5}{lf0 0}{80}{lf0 1 }
+{49}{VolverÃ© dentro de poco.}{}{5}{lf0 1}{0}{ }
+{50}{Â¿Entonces me ayudarÃ©is? Â¿PodrÃ©is encontrar el anillo para mÃ­? Â¿Por favor?}{Â¿Entonces me ayudarÃ©is? Â¿PodrÃ©is encontrar el anillo para mÃ­? Â¿Por favor?}{}{}{}{ }
+{51}{Â¿Hay alguna clase de recompensa?}{}{5}{}{60}{ }
+{52}{Por supuesto, Â¿cÃ³mo podrÃ­a negarme?}{}{5}{}{40}{re+5 }
+{53}{Me dais lÃ¡stima porque sois patÃ©tica y miserable..}{}{5}{}{0}{lf2 1, re-15, fl 210}
+{59}{No creo. Buenos dÃ­as.}{}{5}{}{0}{re-5 }
+{60}{SÃ³lo soy una pobre anciana. No tengo nada que ofreceros.}{SÃ³lo soy una pobre anciana. No tengo nada que ofreceros.}{}{}{}{ }
+{61}{Entonces nada es lo que conseguirÃ©is.}{}{5}{}{0}{lf2 1, re-10, fl 210}
+{62}{AÃºn y asÃ­, os ayudarÃ©..}{}{5}{}{40}{re+5 }
+{63}{Eso estuvo bastante bien. Â¿CuÃ¡ndo fue la Ãºltima vez que visteis el anillo?}{}{5}{lf0 0}{80}{lf0 1 }
+{70}{Entiendo, he esperado por Ã©l 20 aÃ±os. PodrÃ© esperar un poco mÃ¡s.}{Entiendo, he esperado por Ã©l 20 aÃ±os. PodrÃ© esperar un poco mÃ¡s.}{}{}{}{ }
+{71}{Â¿CuÃ¡ndo fue la Ãºltima vez que visteis el anillo?}{}{5}{lf0 0}{80}{lf0 1 }
 {79}{E:}{}{1}{lf0 1}{0}{ }
-{80}{Se lo confié a mi hijo antes de que muriera.}{Se lo confié a mi hijo antes de que muriera.}{}{}{}{ }
-{81}{¿Cuándo murió?}{}{5}{}{90}{ }
-{90}{Hace veinte años. Él y mi marido murieron ambos por la plaga. He estado sola desde entonces.}{Hace veinte años. Él y mi marido murieron ambos por la plaga. He estado sola desde entonces.}{}{}{}{ }
-{92}{¿Con quién mas puedo hablar acerca de vuestro hijo?}{}{5}{}{180}{ }
-{100}{¿Lo hicisteis? ¿Cómo lo encontrasteis?}{Oh, bendita seáis. ¿Puedo tenerlo, por favor?}{}{}{}{ }
+{80}{Se lo confiÃ© a mi hijo antes de que muriera.}{Se lo confiÃ© a mi hijo antes de que muriera.}{}{}{}{ }
+{81}{Â¿CuÃ¡ndo muriÃ³?}{}{5}{}{90}{ }
+{90}{Hace veinte aÃ±os. Ã‰l y mi marido murieron ambos por la plaga. He estado sola desde entonces.}{Hace veinte aÃ±os. Ã‰l y mi marido murieron ambos por la plaga. He estado sola desde entonces.}{}{}{}{ }
+{92}{Â¿Con quiÃ©n mas puedo hablar acerca de vuestro hijo?}{}{5}{}{180}{ }
+{100}{Â¿Lo hicisteis? Â¿CÃ³mo lo encontrasteis?}{Oh, bendita seÃ¡is. Â¿Puedo tenerlo, por favor?}{}{}{}{ }
 {101}{Err, Archibald... Me lo dio.}{}{5}{in2801, gf1001 0}{250}{ }
 {102}{Archibald me lo dio, junto con sus saludos.}{}{5}{in2801, gf1001 1}{130}{in 2801 }
-{103}{¡Maté al bastardo que os lo robó!}{}{5}{in2801, gf1001 0, gf2621 1}{0}{lf5 1, qu1003 6, re-20, fl 270}
+{103}{Â¡MatÃ© al bastardo que os lo robÃ³!}{}{5}{in2801, gf1001 0, gf2621 1}{0}{lf5 1, qu1003 6, re-20, fl 270}
 {110}{Gracias por vuestras molestias...}{Gracias por vuestras molestias...}{}{}{}{qu1003 4, re+10, al+50 }
-{111}{No hay de qué, señora.}{}{5}{}{0}{ }
-{130}{¿Eso hizo? Qué atento por su parte al acordarse de mí.}{¿Eso hizo? Qué atento por su parte al acordarse de mí.}{}{}{}{qu1003 4, re+25, al+50 }
-{131}{Deberíais ir a saludarlo.}{}{5}{}{200}{xp1 }
-{140}{Sólo soy una pobre anciana que no posee nada de valor. Por favor, dejadme el anillo.}{Sólo soy una pobre anciana que no posee nada de valor. Por favor, dejadme el anillo.}{}{}{}{ }
-{141}{Claro, aquí está.}{}{5}{in2801}{110}{in 2801 }
-{142}{Me quedaré con él hasta que podáis reunir 50 monedas.}{}{5}{}{0}{qu1003 6, lf2 1, re-20, al-50, fl 212}
+{111}{No hay de quÃ©, seÃ±ora.}{}{5}{}{0}{ }
+{130}{Â¿Eso hizo? QuÃ© atento por su parte al acordarse de mÃ­.}{Â¿Eso hizo? QuÃ© atento por su parte al acordarse de mÃ­.}{}{}{}{qu1003 4, re+25, al+50 }
+{131}{DeberÃ­ais ir a saludarlo.}{}{5}{}{200}{xp1 }
+{140}{SÃ³lo soy una pobre anciana que no posee nada de valor. Por favor, dejadme el anillo.}{SÃ³lo soy una pobre anciana que no posee nada de valor. Por favor, dejadme el anillo.}{}{}{}{ }
+{141}{Claro, aquÃ­ estÃ¡.}{}{5}{in2801}{110}{in 2801 }
+{142}{Me quedarÃ© con Ã©l hasta que podÃ¡is reunir 50 monedas.}{}{5}{}{0}{qu1003 6, lf2 1, re-20, al-50, fl 212}
 {150}{Gracias por recuperar mi anillo.}{Gracias por recuperar mi anillo.}{}{}{}{ }
-{160}{[Esta anciana está sollozando en silencio.]...Hola...}{[Esta anciana está sollozando en silencio.]...Hola...}{}{}{}{ }
-{161}{¿Os puedo ayudar en algo?}{}{5}{qu1003 0}{10}{ }
+{160}{[Esta anciana estÃ¡ sollozando en silencio.]...Hola...}{[Esta anciana estÃ¡ sollozando en silencio.]...Hola...}{}{}{}{ }
+{161}{Â¿Os puedo ayudar en algo?}{}{5}{qu1003 0}{10}{ }
 {162}{He estado pensando en vuestro anillo.}{}{5}{qu1003 1}{50}{ }
-{163}{Aún estoy buscando vuestro anillo, señora.}{}{5}{qu1003 2, ni2801}{70}{ }
-{164}{Siento lo de vuestro anillo, señora.}{}{5}{qu1003 6}{0}{fl 211}
+{163}{AÃºn estoy buscando vuestro anillo, seÃ±ora.}{}{5}{qu1003 2, ni2801}{70}{ }
+{164}{Siento lo de vuestro anillo, seÃ±ora.}{}{5}{qu1003 6}{0}{fl 211}
 {165}{He encontrado vuestro anillo..}{}{5}{qa1003 1, in2801}{100}{ }
-{166}{Hablé con Archibald. Él tiene vuestro anillo.}{}{5}{gf2618 1, qa1003 1, ni2801, gf2619 0}{290}{ }
-{167}{Conozco el jueguecito que vos y Archibald os traéis entre manos.}{}{5}{gf2619 1, ni2801, lf15 0}{300}{lf15 1 }
+{166}{HablÃ© con Archibald. Ã‰l tiene vuestro anillo.}{}{5}{gf2618 1, qa1003 1, ni2801, gf2619 0}{290}{ }
+{167}{Conozco el jueguecito que vos y Archibald os traÃ©is entre manos.}{}{5}{gf2619 1, ni2801, lf15 0}{300}{lf15 1 }
 {169}{E:}{}{1}{}{0}{ }
-{170}{Oh, qué pena, un idiota babeante.}{Oh, qué pena, un idiota babeante.}{}{}{}{ }
+{170}{Oh, quÃ© pena, un idiota babeante.}{Oh, quÃ© pena, un idiota babeante.}{}{}{}{ }
 {171}{Urgh.}{}{1}{}{0}{ }
-{180}{Un hombre llamado Archibald se mostró amable con mi hijo antes de morir.}{Un hombre llamado Archibald se mostró amable con mi hijo antes de morir.}{}{}{}{gf2620 1, ru2212 }
-{181}{¿Cómo puedo encontrar a ese tal Archibald?}{}{5}{}{190}{ }
-{190}{Lo último que he oído sobre él, es que vivía abajo, en el puerto.}{Lo último que he oído sobre él, es que vivía abajo, en el puerto.}{}{}{}{ }
-{191}{Hablaré con él. Quizás sepa algo.}{}{5}{}{40}{re+5 }
+{180}{Un hombre llamado Archibald se mostrÃ³ amable con mi hijo antes de morir.}{Un hombre llamado Archibald se mostrÃ³ amable con mi hijo antes de morir.}{}{}{}{gf2620 1, ru2212 }
+{181}{Â¿CÃ³mo puedo encontrar a ese tal Archibald?}{}{5}{}{190}{ }
+{190}{Lo Ãºltimo que he oÃ­do sobre Ã©l, es que vivÃ­a abajo, en el puerto.}{Lo Ãºltimo que he oÃ­do sobre Ã©l, es que vivÃ­a abajo, en el puerto.}{}{}{}{ }
+{191}{HablarÃ© con Ã©l. QuizÃ¡s sepa algo.}{}{5}{}{40}{re+5 }
 {199}{Ya veo, bueno, ahora tengo que irme.}{}{5}{}{0}{ }
-{200}{¡Qué gran idea! Eso es precisamente lo que haré. Gracias otra vez, joven.}{¡Qué gran idea! Eso es precisamente lo que haré. Gracias otra vez, joven.}{}{}{}{gf1002 1 }
+{200}{Â¡QuÃ© gran idea! Eso es precisamente lo que harÃ©. Gracias otra vez, joven.}{Â¡QuÃ© gran idea! Eso es precisamente lo que harÃ©. Gracias otra vez, joven.}{}{}{}{gf1002 1 }
 {209}{Buena suerte.}{}{5}{}{0}{ }
-{210}{¡Qué hombre más malvado!}{¡Qué mujer más malvada!}{}{}{}{ }
+{210}{Â¡QuÃ© hombre mÃ¡s malvado!}{Â¡QuÃ© mujer mÃ¡s malvada!}{}{}{}{ }
 {211}{[Comienza a llorar desconsoladamente.]}{[Comienza a llorar desconsoladamente.]}{}{}{}{ }
-{212}{¡Fuera de aquí!, jamás os pagaré nada!}{¡Fuera de aquí!, jamás os pagaré nada!}{}{}{}{ }
-{213}{¡Dejadme en paz, desgraciado!}{¡Dejadme en paz, desgraciada!}{}{}{}{ }
-{215}{¡Eso es lo que yo esperaría de ese perro!}{¡Eso es lo que yo esperaría de ese perro!}{}{}{}{ }
-{216}{¿Hay algo que podáis recordar que pudiera ayudarme a recuperar el anillo?}{}{5}{}{0}{fl 240}
+{212}{Â¡Fuera de aquÃ­!, jamÃ¡s os pagarÃ© nada!}{Â¡Fuera de aquÃ­!, jamÃ¡s os pagarÃ© nada!}{}{}{}{ }
+{213}{Â¡Dejadme en paz, desgraciado!}{Â¡Dejadme en paz, desgraciada!}{}{}{}{ }
+{215}{Â¡Eso es lo que yo esperarÃ­a de ese perro!}{Â¡Eso es lo que yo esperarÃ­a de ese perro!}{}{}{}{ }
+{216}{Â¿Hay algo que podÃ¡is recordar que pudiera ayudarme a recuperar el anillo?}{}{5}{}{0}{fl 240}
 {239}{E:}{}{1}{}{0}{ }
 {240}{No... nada que yo recuerde.}{No... nada que yo recuerde.}{}{}{}{ }
-{250}{¿Lo hizo? [Parece triste] Comprendo. Oh, bueno... os doy las gracias, por supuesto. ¿Puedo tener el anillo, por favor?}{¿Lo hizo? [Parece triste] Comprendo. Oh, bueno... os doy las gracias, por supuesto. ¿Puedo tener el anillo, por favor?}{}{}{}{ }
-{260}{No puedo renunciar a él por menos de 50 monedas.}{}{5}{}{140}{ }
-{261}{Claro, aquí está.}{}{5}{}{110}{in 2801 }
-{270}{¡¡¡¿Qué?!!! ¡Cómo os atrevéis a matar a aquel buen hombre! Salid de aquí  ¡No quiero volver a veros a vos o a ese anillo nunca más!}{¡¡¡¿Qué?!!! ¡Cómo os atrevéis a matar a aquel buen hombre! Salid de aquí  ¡No quiero volver a veros a vos o a ese anillo nunca más!}{}{}{}{ }
-{280}{¡Aléjate de mí, perro!}{¡Aléjate de mi, perra!}{}{}{}{ }
-{290}{¡¿Lo tiene él?! ¡Qué sorpresa! ¡El muy canalla!}{¡¿Lo tiene él?! ¡Qué sorpresa! ¡El muy canalla!}{}{}{}{ }
-{291}{¿Hay algo que podáis recordar que pudiera ayudarme a recuperar el anillo?}{}{5}{}{0}{fl 240}
+{250}{Â¿Lo hizo? [Parece triste] Comprendo. Oh, bueno... os doy las gracias, por supuesto. Â¿Puedo tener el anillo, por favor?}{Â¿Lo hizo? [Parece triste] Comprendo. Oh, bueno... os doy las gracias, por supuesto. Â¿Puedo tener el anillo, por favor?}{}{}{}{ }
+{260}{No puedo renunciar a Ã©l por menos de 50 monedas.}{}{5}{}{140}{ }
+{261}{Claro, aquÃ­ estÃ¡.}{}{5}{}{110}{in 2801 }
+{270}{Â¡Â¡Â¡Â¿QuÃ©?!!! Â¡CÃ³mo os atrevÃ©is a matar a aquel buen hombre! Salid de aquÃ­  Â¡No quiero volver a veros a vos o a ese anillo nunca mÃ¡s!}{Â¡Â¡Â¡Â¿QuÃ©?!!! Â¡CÃ³mo os atrevÃ©is a matar a aquel buen hombre! Salid de aquÃ­  Â¡No quiero volver a veros a vos o a ese anillo nunca mÃ¡s!}{}{}{}{ }
+{280}{Â¡AlÃ©jate de mÃ­, perro!}{Â¡AlÃ©jate de mi, perra!}{}{}{}{ }
+{290}{Â¡Â¿Lo tiene Ã©l?! Â¡QuÃ© sorpresa! Â¡El muy canalla!}{Â¡Â¿Lo tiene Ã©l?! Â¡QuÃ© sorpresa! Â¡El muy canalla!}{}{}{}{ }
+{291}{Â¿Hay algo que podÃ¡is recordar que pudiera ayudarme a recuperar el anillo?}{}{5}{}{0}{fl 240}
 {299}{E:}{}{1}{}{0}{ }
-{300}{¿Qué...? Err... ¿de qué estáis hablando?}{¿Qué...? Err... ¿de qué estáis hablando?}{}{}{}{ }
-{301}{¡Sabíais todo el rato que Archibald tiene el anillo! Me estabais utilizando.}{}{5}{}{0}{fl 310}
-{310}{Yo, err, no tengo ni la más remota idea de sobre qué estáis hablando. Por favor, devolvedme el anillo...}{Yo, err, no tengo ni la más remota idea de sobre qué estáis hablando. Por favor, devolvedme el anillo...}{}{}{}{ }
+{300}{Â¿QuÃ©...? Err... Â¿de quÃ© estÃ¡is hablando?}{Â¿QuÃ©...? Err... Â¿de quÃ© estÃ¡is hablando?}{}{}{}{ }
+{301}{Â¡SabÃ­ais todo el rato que Archibald tiene el anillo! Me estabais utilizando.}{}{5}{}{0}{fl 310}
+{310}{Yo, err, no tengo ni la mÃ¡s remota idea de sobre quÃ© estÃ¡is hablando. Por favor, devolvedme el anillo...}{Yo, err, no tengo ni la mÃ¡s remota idea de sobre quÃ© estÃ¡is hablando. Por favor, devolvedme el anillo...}{}{}{}{ }
 

@@ -1,194 +1,194 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{Saludos, buen hombre. ¿Podría saber vuestro cargo?}{}{5}{lf1 0, re 41}{54}{}
-{3}{¡Señor! ¡¿Siempre saludáis a los clientes de esa forma?!}{}{5}{lf1 0, re -40, ch -10}{29}{}
-{4}{¡Señor! ¡¿Siempre saludáis a los clientes de esa forma?!}{}{5}{lf1 0, re -40, ch 11}{46}{}
-{5}{Saludos, Sr. Hallaway. ¿Podría molestaros un momento?}{}{5}{lf1 1, lf2 0, Re 41}{74}{}
+{2}{Saludos, buen hombre. Â¿PodrÃ­a saber vuestro cargo?}{}{5}{lf1 0, re 41}{54}{}
+{3}{Â¡SeÃ±or! Â¡Â¿Siempre saludÃ¡is a los clientes de esa forma?!}{}{5}{lf1 0, re -40, ch -10}{29}{}
+{4}{Â¡SeÃ±or! Â¡Â¿Siempre saludÃ¡is a los clientes de esa forma?!}{}{5}{lf1 0, re -40, ch 11}{46}{}
+{5}{Saludos, Sr. Hallaway. Â¿PodrÃ­a molestaros un momento?}{}{5}{lf1 1, lf2 0, Re 41}{74}{}
 {6}{No hay necesidad de ser tan grosero, Sr. Hallaway.}{}{5}{lf1 1, lf2 0, Re -40}{80}{}
 {7}{No hay necesidad de faltar al respeto, Sr. Hallaway.}{}{5}{lf2 1, re -40, re 25}{}{re -5, fl 45}
 {8}{No hay necesidad de faltar al respeto, Sr. Hallaway.}{}{5}{lf2 1, re -24}{}{co, fl 44}
 {9}{Puede que sea capaz de conseguiros esa caja fuerte...}{}{5}{qu1083 1, ni 5645}{103}{}
-{10}{Todavía tengo que conseguiros la caja fuerte...}{}{5}{qu1083 2, ni 5645}{110}{}
+{10}{TodavÃ­a tengo que conseguiros la caja fuerte...}{}{5}{qu1083 2, ni 5645}{110}{}
 {11}{He conseguido la caja fuerte.}{}{5}{qa1083 1, qb1083 3,  in 5645}{144}{}
-{15}{¿Quién ser tú?}{}{-4}{lf1 0, re 41}{54}{}
-{16}{¡Eh! ¡Eso no gustar!}{}{-4}{lf1 0, re -40, ch -10}{29}{}
-{17}{¡Eh! ¡Eso no gustar!}{}{-4}{lf1 0, re -40, ch 11}{46}{}
-{18}{¿Yo preguntar algo, Senior Hallaway?}{}{-4}{lf1 1, lf2 0, Re 41}{74}{}
-{19}{¿Yo preguntar algo a antipático?}{}{-4}{lf1 1, lf2 0, Re -40}{80}{}
-{20}{¿Yo preguntar algo a antipático?}{}{-4}{lf2 1, re -40, re 25}{}{re -5, fl 45}
-{21}{¿Yo preguntar algo a antipático?}{}{-4}{lf2 1, re -24}{}{co, fl 44}
-{22}{Vale. Yo ir traer caja para tú...}{}{-4}{qu1083 1, ni 5645}{103}{}
-{23}{Yo no traer caja todavía...}{}{-4}{qu1083 2, ni 5645}{110}{}
-{24}{¡Yo tener caja! ¡Yo tener caja!}{}{-4}{qa1083 1, qb1083 3,  in 5645}{144}{}
+{15}{Â¿QuiÃ©n ser tÃº?}{}{-4}{lf1 0, re 41}{54}{}
+{16}{Â¡Eh! Â¡Eso no gustar!}{}{-4}{lf1 0, re -40, ch -10}{29}{}
+{17}{Â¡Eh! Â¡Eso no gustar!}{}{-4}{lf1 0, re -40, ch 11}{46}{}
+{18}{Â¿Yo preguntar algo, Senior Hallaway?}{}{-4}{lf1 1, lf2 0, Re 41}{74}{}
+{19}{Â¿Yo preguntar algo a antipÃ¡tico?}{}{-4}{lf1 1, lf2 0, Re -40}{80}{}
+{20}{Â¿Yo preguntar algo a antipÃ¡tico?}{}{-4}{lf2 1, re -40, re 25}{}{re -5, fl 45}
+{21}{Â¿Yo preguntar algo a antipÃ¡tico?}{}{-4}{lf2 1, re -24}{}{co, fl 44}
+{22}{Vale. Yo ir traer caja para tÃº...}{}{-4}{qu1083 1, ni 5645}{103}{}
+{23}{Yo no traer caja todavÃ­a...}{}{-4}{qu1083 2, ni 5645}{110}{}
+{24}{Â¡Yo tener caja! Â¡Yo tener caja!}{}{-4}{qa1083 1, qb1083 3,  in 5645}{144}{}
 {25}{E:}{}{-4}{}{0}{}
-{29}{Aquí no atendemos a los de vuestra clase. Salid de mi establecimiento, o me veré forzado a llamar a los guardias.}{Aquí no atendemos a las de vuestra clase. Salid de mi establecimiento, o me veré forzado a llamar a los guardias.}{}{}{}{}
-{30}{Por favor, buen gnomo, sólo tengo un par de preguntas para vos.}{}{5}{}{50}{}
-{31}{Más vale que cuides el tono cuando hablas conmigo.}{}{5}{sk2 -11}{37}{re -5}
-{32}{Más vale que cuides el tono cuando hablas conmigo.}{}{5}{sk2 12}{46}{}
-{33}{Uh... Yo portar bien. Yo sólo querer preguntar...}{}{-4}{}{50}{}
-{34}{[Amenazante] Yo pensar tú mejor ser amable ahora.}{}{-4}{sk2 -11}{37}{re -5}
-{35}{[Amenazante] Yo pensar tú mejor ser amable ahora.}{}{-4}{sk2 12}{46}{}
+{29}{AquÃ­ no atendemos a los de vuestra clase. Salid de mi establecimiento, o me verÃ© forzado a llamar a los guardias.}{AquÃ­ no atendemos a las de vuestra clase. Salid de mi establecimiento, o me verÃ© forzado a llamar a los guardias.}{}{}{}{}
+{30}{Por favor, buen gnomo, sÃ³lo tengo un par de preguntas para vos.}{}{5}{}{50}{}
+{31}{MÃ¡s vale que cuides el tono cuando hablas conmigo.}{}{5}{sk2 -11}{37}{re -5}
+{32}{MÃ¡s vale que cuides el tono cuando hablas conmigo.}{}{5}{sk2 12}{46}{}
+{33}{Uh... Yo portar bien. Yo sÃ³lo querer preguntar...}{}{-4}{}{50}{}
+{34}{[Amenazante] Yo pensar tÃº mejor ser amable ahora.}{}{-4}{sk2 -11}{37}{re -5}
+{35}{[Amenazante] Yo pensar tÃº mejor ser amable ahora.}{}{-4}{sk2 12}{46}{}
 {36}{E:}{}{1}{}{0}{}
-{37}{¿Me estáis amenazando, señor?}{¿Me estáis amenazando, señora?}{}{}{}{}
-{38}{No, no... no pretendía ofenderos. Por favor, aceptad mis disculpas.}{}{5}{}{50}{}
-{39}{[Mirándole furiosamente] Sí, así es, bufón arrogante.}{}{5}{}{}{re -5, lf2 1, fl 43}
-{40}{¡Oh! No... No... Yo portar bien. Yo sentir. ¿Yo preguntar, por favor?}{}{-4}{}{50}{}
-{41}{[Mirándole furiosamente] Sí... Igual tú ser más listo que parecer...}{}{-4}{}{}{re -5, lf2 1, fl 43}
+{37}{Â¿Me estÃ¡is amenazando, seÃ±or?}{Â¿Me estÃ¡is amenazando, seÃ±ora?}{}{}{}{}
+{38}{No, no... no pretendÃ­a ofenderos. Por favor, aceptad mis disculpas.}{}{5}{}{50}{}
+{39}{[MirÃ¡ndole furiosamente] SÃ­, asÃ­ es, bufÃ³n arrogante.}{}{5}{}{}{re -5, lf2 1, fl 43}
+{40}{Â¡Oh! No... No... Yo portar bien. Yo sentir. Â¿Yo preguntar, por favor?}{}{-4}{}{50}{}
+{41}{[MirÃ¡ndole furiosamente] SÃ­... Igual tÃº ser mÃ¡s listo que parecer...}{}{-4}{}{}{re -5, lf2 1, fl 43}
 {42}{E:}{}{1}{}{0}{}
-{43}{Abandonad ahora mismo mi establecimiento. ¡Nadie le habla al Sr. Hallaway así! ¡Si me volvéis a dirigir la palabra, llamaré a las autoridades inmediatamente!}{Abandonad ahora mismo mi establecimiento. ¡Nadie le habla al Sr. Hallaway así! ¡Si me volvéis a dirigir la palabra, llamaré a las autoridades inmediatamente!}{}{}{}{}
-{44}{¡Guardias! ¡¡Guardias!!}{¡Guardias! ¡¡Guardias!!}{}{}{}{}
-{45}{Lo he dicho en serio. ¡Si continuáis acosándome, me veré forzado a tomar medidas contra vos!}{Lo he dicho en serio. ¡Si continuáis acosándome, me veré forzado a tomar medidas contra vos!}{}{}{}{}
-{46}{¡Oh!... Yo, eh, no quería... Eh, quiero decir...  ¡Por favor, aceptad mis disculpas, señor! Os confundí con otra persona. ¿En qué puedo serviros?}{¡Oh!... Yo, eh, no quería... Eh, quiero decir...  ¡Por favor, aceptad mis disculpas, señora! Os confundí con otra persona. ¿En qué puedo serviros?}{}{}{}{re+10}
-{47}{¿Podría saber quién sois?}{}{5}{}{54}{}
-{48}{¿Cómo tú llamar?}{}{-4}{}{54}{}
+{43}{Abandonad ahora mismo mi establecimiento. Â¡Nadie le habla al Sr. Hallaway asÃ­! Â¡Si me volvÃ©is a dirigir la palabra, llamarÃ© a las autoridades inmediatamente!}{Abandonad ahora mismo mi establecimiento. Â¡Nadie le habla al Sr. Hallaway asÃ­! Â¡Si me volvÃ©is a dirigir la palabra, llamarÃ© a las autoridades inmediatamente!}{}{}{}{}
+{44}{Â¡Guardias! Â¡Â¡Guardias!!}{Â¡Guardias! Â¡Â¡Guardias!!}{}{}{}{}
+{45}{Lo he dicho en serio. Â¡Si continuÃ¡is acosÃ¡ndome, me verÃ© forzado a tomar medidas contra vos!}{Lo he dicho en serio. Â¡Si continuÃ¡is acosÃ¡ndome, me verÃ© forzado a tomar medidas contra vos!}{}{}{}{}
+{46}{Â¡Oh!... Yo, eh, no querÃ­a... Eh, quiero decir...  Â¡Por favor, aceptad mis disculpas, seÃ±or! Os confundÃ­ con otra persona. Â¿En quÃ© puedo serviros?}{Â¡Oh!... Yo, eh, no querÃ­a... Eh, quiero decir...  Â¡Por favor, aceptad mis disculpas, seÃ±ora! Os confundÃ­ con otra persona. Â¿En quÃ© puedo serviros?}{}{}{}{re+10}
+{47}{Â¿PodrÃ­a saber quiÃ©n sois?}{}{5}{}{54}{}
+{48}{Â¿CÃ³mo tÃº llamar?}{}{-4}{}{54}{}
 {49}{E:}{}{1}{}{0}{}
-{50}{[Te mira desdeñosamente.] ¿Qué pasa? Date prisa. No tengo tiempo para perder contigo.}{[Te mira desdeñosamente.] ¿Qué pasa? Date prisa. No tengo tiempo para perder contigo.}{}{}{}{}
-{51}{¿Podría saber quién sois?}{}{5}{}{54}{}
-{52}{¿Cómo tú llamar?}{}{-4}{}{54}{}
+{50}{[Te mira desdeÃ±osamente.] Â¿QuÃ© pasa? Date prisa. No tengo tiempo para perder contigo.}{[Te mira desdeÃ±osamente.] Â¿QuÃ© pasa? Date prisa. No tengo tiempo para perder contigo.}{}{}{}{}
+{51}{Â¿PodrÃ­a saber quiÃ©n sois?}{}{5}{}{54}{}
+{52}{Â¿CÃ³mo tÃº llamar?}{}{-4}{}{54}{}
 {53}{E:}{}{1}{}{0}{}
-{54}{Soy el Sr. Hallaway, patrón de este distinguido establecimiento.}{Soy el Sr. Hallaway, patrón de este distinguido establecimiento.}{}{}{}{lf1 1}
-{55}{Es un placer, Sr. Hallaway. ¿Qué servicios ofrecéis a los viajeros?}{}{5}{re 41}{60}{}
-{56}{¿Es éste un establecimiento de categoría, Sr. Hallaway?}{}{5}{re-40}{68}{}
-{57}{¿Señor Hallaway?  Uhhhh... Yo querer lugar bueno... ¿Éste ser bueno?}{}{-4}{re 41}{60}{}
-{58}{¿Señor Hallaway?  Uhhhh... Yo querer lugar bueno... ¿Éste ser bueno?}{}{-4}{re-40}{68}{}
+{54}{Soy el Sr. Hallaway, patrÃ³n de este distinguido establecimiento.}{Soy el Sr. Hallaway, patrÃ³n de este distinguido establecimiento.}{}{}{}{lf1 1}
+{55}{Es un placer, Sr. Hallaway. Â¿QuÃ© servicios ofrecÃ©is a los viajeros?}{}{5}{re 41}{60}{}
+{56}{Â¿Es Ã©ste un establecimiento de categorÃ­a, Sr. Hallaway?}{}{5}{re-40}{68}{}
+{57}{Â¿SeÃ±or Hallaway?  Uhhhh... Yo querer lugar bueno... Â¿Ã‰ste ser bueno?}{}{-4}{re 41}{60}{}
+{58}{Â¿SeÃ±or Hallaway?  Uhhhh... Yo querer lugar bueno... Â¿Ã‰ste ser bueno?}{}{-4}{re-40}{68}{}
 {59}{E:}{}{1}{}{0}{}
-{60}{¡Oh, desde luego, señor! Sólo ofrecemos habitaciones de la más alta calidad y con excelentes servicios. Cada habitación está decorada a la última moda, incluyendo baúles para guardar vuestros objetos de valor. Además, tenemos contratados guardias para garantizar la seguridad de nuestros huéspedes, y todo por sólo 25 monedas la noche.}{¡Oh, desde luego, señora! Sólo ofrecemos habitaciones de la más alta calidad y con excelentes servicios. Cada habitación está decorada a la última moda, incluyendo baúles para guardar vuestros objetos de valor. Además, tenemos contratados guardias para garantizar la seguridad de nuestros huéspedes, y todo por sólo 25 monedas la noche.}{}{}{}{lf3 1}
-{61}{Suena muy bien, pero es más de lo que puedo pagar.}{}{5}{lf 10 0, gf 2400 0}{86}{}
-{62}{Parece muy moderno. Quizás en otra ocasión. Gracias.}{}{5}{lf 10 0, gf 2400 0}{0}{}
-{63}{Quiero una habitación para esta noche.}{}{5}{$$25, lf 10 0, gf 2400 0}{118}{}
-{64}{¡Ser bonito!  Hmmm... Muchas monedas.}{}{-4}{lf 10 0, gf 2400 0}{86}{}
+{60}{Â¡Oh, desde luego, seÃ±or! SÃ³lo ofrecemos habitaciones de la mÃ¡s alta calidad y con excelentes servicios. Cada habitaciÃ³n estÃ¡ decorada a la Ãºltima moda, incluyendo baÃºles para guardar vuestros objetos de valor. AdemÃ¡s, tenemos contratados guardias para garantizar la seguridad de nuestros huÃ©spedes, y todo por sÃ³lo 25 monedas la noche.}{Â¡Oh, desde luego, seÃ±ora! SÃ³lo ofrecemos habitaciones de la mÃ¡s alta calidad y con excelentes servicios. Cada habitaciÃ³n estÃ¡ decorada a la Ãºltima moda, incluyendo baÃºles para guardar vuestros objetos de valor. AdemÃ¡s, tenemos contratados guardias para garantizar la seguridad de nuestros huÃ©spedes, y todo por sÃ³lo 25 monedas la noche.}{}{}{}{lf3 1}
+{61}{Suena muy bien, pero es mÃ¡s de lo que puedo pagar.}{}{5}{lf 10 0, gf 2400 0}{86}{}
+{62}{Parece muy moderno. QuizÃ¡s en otra ocasiÃ³n. Gracias.}{}{5}{lf 10 0, gf 2400 0}{0}{}
+{63}{Quiero una habitaciÃ³n para esta noche.}{}{5}{$$25, lf 10 0, gf 2400 0}{118}{}
+{64}{Â¡Ser bonito!  Hmmm... Muchas monedas.}{}{-4}{lf 10 0, gf 2400 0}{86}{}
 {65}{Yo querer cuarto para hoy noche.}{}{-4}{$$25, lf 10 0, gf 2400 0}{118}{}
 {66}{K:}{}{1}{}{74}{}
 {67}{E:}{}{1}{}{0}{}
-{68}{¡Bah! ¿Qué sabrás "tú" de calidad? Te diré una cosa... No te alojarás en este magnífico establecimiento por menos de 35 monedas la noche. ¡Eso desde luego...! Por tu aspecto, dudo que tengas ni siquiera tal cantidad. ¡Sal de mi local, vagabundo!}{¡Bah! ¿Qué sabrás "tú" de calidad? Te diré una cosa... No te alojarás en este magnífico establecimiento por menos de 35 monedas la noche. ¡Eso desde luego...! Por tu aspecto, dudo que tengas ni siquiera tal cantidad. ¡Sal de mi local, vagabunda!}{}{}{}{lf3 1}
-{69}{Quizás en otra ocasión. Adiós.}{}{5}{lf 10 0, gf 2400 0}{0}{}
-{70}{¡Tengo el dinero! ¡Mirad!}{}{5}{$$35, lf 10 0, gf 2400 0}{-2}{$$-35, lf 11 1 , lf 10 1, gf 2326 0}
+{68}{Â¡Bah! Â¿QuÃ© sabrÃ¡s "tÃº" de calidad? Te dirÃ© una cosa... No te alojarÃ¡s en este magnÃ­fico establecimiento por menos de 35 monedas la noche. Â¡Eso desde luego...! Por tu aspecto, dudo que tengas ni siquiera tal cantidad. Â¡Sal de mi local, vagabundo!}{Â¡Bah! Â¿QuÃ© sabrÃ¡s "tÃº" de calidad? Te dirÃ© una cosa... No te alojarÃ¡s en este magnÃ­fico establecimiento por menos de 35 monedas la noche. Â¡Eso desde luego...! Por tu aspecto, dudo que tengas ni siquiera tal cantidad. Â¡Sal de mi local, vagabunda!}{}{}{}{lf3 1}
+{69}{QuizÃ¡s en otra ocasiÃ³n. AdiÃ³s.}{}{5}{lf 10 0, gf 2400 0}{0}{}
+{70}{Â¡Tengo el dinero! Â¡Mirad!}{}{5}{$$35, lf 10 0, gf 2400 0}{-2}{$$-35, lf 11 1 , lf 10 1, gf 2326 0}
 {71}{Uh... demasiadas monedas. Yo marchar ahora.}{}{-4}{lf 10 0, gf 2400 0}{0}{}
-{72}{¡Yo tener monedas! ¿Tú ver? [Le muestras las monedas] Tener 35 para noche.}{}{-4}{$$35, lf 10 0, gf 2400 0}{-2}{$$-35, lf 11 1, lf 10 1, gf 2326 0}
+{72}{Â¡Yo tener monedas! Â¿TÃº ver? [Le muestras las monedas] Tener 35 para noche.}{}{-4}{$$35, lf 10 0, gf 2400 0}{-2}{$$-35, lf 11 1, lf 10 1, gf 2326 0}
 {73}{F:}{}{1}{}{0}{re-1}
-{74}{Claro, por supuesto. ¿Qué necesitáis...?}{Claro. ¿Qué necesitáis...?}{}{}{}{}
+{74}{Claro, por supuesto. Â¿QuÃ© necesitÃ¡is...?}{Claro. Â¿QuÃ© necesitÃ¡is...?}{}{}{}{}
 {75}{T:9, 11}{}{1}{}{74}{}
-{76}{Quiero una habitación para esta noche.}{}{5}{lf 10 0, gf 2400 0}{118}{}
-{77}{¿Yo quedar aquí noche?}{}{-4}{lf 10 0, gf 2400 0}{118}{}
+{76}{Quiero una habitaciÃ³n para esta noche.}{}{5}{lf 10 0, gf 2400 0}{118}{}
+{77}{Â¿Yo quedar aquÃ­ noche?}{}{-4}{lf 10 0, gf 2400 0}{118}{}
 {78}{R:$0, 1175-1184}{}{1}{}{74}{}
 {79}{E:}{}{1}{}{0}{}
-{80}{[Parece muy irritado.] ¿Qué pasa "ahora"?}{[Parece muy irritado.] ¿Qué pasa "ahora"?}{}{}{}{}
+{80}{[Parece muy irritado.] Â¿QuÃ© pasa "ahora"?}{[Parece muy irritado.] Â¿QuÃ© pasa "ahora"?}{}{}{}{}
 {81}{T:9, 11}{}{1}{}{80}{}
-{82}{¿Cuánto cuesta la noche?}{}{5}{lf 10 0, gf 2400 0}{125}{}
-{83}{¿Yo querer estar aquí noche? ¿Cuánto?}{}{-4}{lf 10 0, gf 2400 0}{125}{}
+{82}{Â¿CuÃ¡nto cuesta la noche?}{}{5}{lf 10 0, gf 2400 0}{125}{}
+{83}{Â¿Yo querer estar aquÃ­ noche? Â¿CuÃ¡nto?}{}{-4}{lf 10 0, gf 2400 0}{125}{}
 {84}{R:$0, 1175-1184}{}{1}{}{80}{}
 {85}{E:}{}{1}{}{0}{}
-{86}{[Te mira de arriba hacia abajo, como si estuviera valorando tus aptitudes.] Bueno, en este momento no hay mucho trabajo. ¿Os interesaría llevar a cabo una tarea a cambio de una habitación?}{[Te mira de arriba hacia abajo, como si estuviera valorando tus aptitudes.] Bueno, en este momento no hay mucho trabajo. ¿Os interesaría llevar a cabo una tarea a cambio de una habitación?}{}{}{}{}
+{86}{[Te mira de arriba hacia abajo, como si estuviera valorando tus aptitudes.] Bueno, en este momento no hay mucho trabajo. Â¿Os interesarÃ­a llevar a cabo una tarea a cambio de una habitaciÃ³n?}{[Te mira de arriba hacia abajo, como si estuviera valorando tus aptitudes.] Bueno, en este momento no hay mucho trabajo. Â¿Os interesarÃ­a llevar a cabo una tarea a cambio de una habitaciÃ³n?}{}{}{}{}
 {87}{Supongo que depende de la tarea...}{}{5}{}{91}{}
-{88}{¿Qué querer yo hacer?}{}{-4}{}{91}{}
+{88}{Â¿QuÃ© querer yo hacer?}{}{-4}{}{91}{}
 {89}{K:}{}{1}{}{74}{}
 {90}{E:}{}{1}{}{0}{}
-{91}{Hace un tiempo, le llevé mi caja fuerte al herrero del pueblo, Garret, para que me la reparara. Dijo que la arreglaría por 50 monedas, a lo cual yo accedí. Cuando fui a recogerla, me pidió 137 monedas. Me negué a pagar.  ¡No me voy a dejar estafar por ese mal nacido! Sin embargo, es una antigua reliquia familiar, y quiero recuperarla.}{Hace un tiempo, le llevé mi caja fuerte al herrero del pueblo, Garret, para que me la reparara. Dijo que la arreglaría por 50 monedas, a lo cual yo accedí. Cuando fui a recogerla, me pidió 137 monedas. Me negué a pagar.  ¡No me voy a dejar estafar por ese mal nacido! Sin embargo, es una antigua reliquia familiar, y quiero recuperarla.}{}{}{}{}
-{92}{¿Así que requerís mi ayuda para recuperarla?}{}{5}{}{103}{}
-{93}{¿No os dio ninguna explicación por el encarecimiento?}{}{5}{}{99}{}
-{94}{Creo que la caja de la que habláis está en mi posesión.}{}{5}{in 5645}{113}{re -10}
-{95}{¿Yo traer caja?}{}{-4}{}{103}{}
-{96}{Oh, más monedas... Eso no bueno.}{}{-4}{}{99}{}
-{97}{¡Yo tener caja! ¡Yo tener caja!}{}{-4}{in 5645}{113}{re -10}
+{91}{Hace un tiempo, le llevÃ© mi caja fuerte al herrero del pueblo, Garret, para que me la reparara. Dijo que la arreglarÃ­a por 50 monedas, a lo cual yo accedÃ­. Cuando fui a recogerla, me pidiÃ³ 137 monedas. Me neguÃ© a pagar.  Â¡No me voy a dejar estafar por ese mal nacido! Sin embargo, es una antigua reliquia familiar, y quiero recuperarla.}{Hace un tiempo, le llevÃ© mi caja fuerte al herrero del pueblo, Garret, para que me la reparara. Dijo que la arreglarÃ­a por 50 monedas, a lo cual yo accedÃ­. Cuando fui a recogerla, me pidiÃ³ 137 monedas. Me neguÃ© a pagar.  Â¡No me voy a dejar estafar por ese mal nacido! Sin embargo, es una antigua reliquia familiar, y quiero recuperarla.}{}{}{}{}
+{92}{Â¿AsÃ­ que requerÃ­s mi ayuda para recuperarla?}{}{5}{}{103}{}
+{93}{Â¿No os dio ninguna explicaciÃ³n por el encarecimiento?}{}{5}{}{99}{}
+{94}{Creo que la caja de la que hablÃ¡is estÃ¡ en mi posesiÃ³n.}{}{5}{in 5645}{113}{re -10}
+{95}{Â¿Yo traer caja?}{}{-4}{}{103}{}
+{96}{Oh, mÃ¡s monedas... Eso no bueno.}{}{-4}{}{99}{}
+{97}{Â¡Yo tener caja! Â¡Yo tener caja!}{}{-4}{in 5645}{113}{re -10}
 {98}{E:}{}{1}{}{0}{}
-{99}{Intentó convencerme de que yo le había pedido un trabajo extra, lo cual no hice, y de que le llevó mucho más tiempo de lo que había calculado, y de que eso hizo que perdiera otros trabajos, debido al tiempo invertido en mi pedido. Quise negociar, pero, ¡no hay manera con ese bruto!}{Intentó convencerme de que yo le había pedido un trabajo extra, lo cual no hice, y de que le llevó mucho más tiempo de lo que había calculado, y de que eso hizo que perdiera otros trabajos, debido al tiempo invertido en mi pedido. Quise negociar, pero, ¡no hay manera con ese bruto!}{}{}{}{}
-{100}{¿Queréis mi ayuda para recuperarla?}{}{5}{}{103}{}
-{101}{¿Igual yo ayudar al Sr. Hallaway?}{}{-4}{}{103}{}
+{99}{IntentÃ³ convencerme de que yo le habÃ­a pedido un trabajo extra, lo cual no hice, y de que le llevÃ³ mucho mÃ¡s tiempo de lo que habÃ­a calculado, y de que eso hizo que perdiera otros trabajos, debido al tiempo invertido en mi pedido. Quise negociar, pero, Â¡no hay manera con ese bruto!}{IntentÃ³ convencerme de que yo le habÃ­a pedido un trabajo extra, lo cual no hice, y de que le llevÃ³ mucho mÃ¡s tiempo de lo que habÃ­a calculado, y de que eso hizo que perdiera otros trabajos, debido al tiempo invertido en mi pedido. Quise negociar, pero, Â¡no hay manera con ese bruto!}{}{}{}{}
+{100}{Â¿QuerÃ©is mi ayuda para recuperarla?}{}{5}{}{103}{}
+{101}{Â¿Igual yo ayudar al Sr. Hallaway?}{}{-4}{}{103}{}
 {102}{E:}{}{1}{}{0}{}
-{103}{Sí, os estaría muy agradecido por vuestra ayuda. Si podéis traerme la caja fuerte de vuelta, os recompensaría proporcionandoos una habitación gratis. De hecho, si me la traéis de vuelta, podréis ocupar una habitación todo el tiempo que queráis.}{Sí, Os estaría muy agradecido por vuestra ayuda. Si podéis traerme la caja fuerte de vuelta, os recompensaría proporcionandoos una habitación gratis. De hecho, si me la traéis de vuelta, podréis ocupar una habitación todo el tiempo que queráis.}{}{}{}{qu1083 1}
-{104}{Eso me parece bien. ¡Consideradlo hecho!}{}{5}{}{108}{qu1083 2}
-{105}{Lo pensaré. Que tengáis un buen día...}{}{5}{}{0}{}
-{106}{¡Huy! ¡Yo hacer!}{}{-4}{}{108}{qu1083 2}
-{107}{Yo no saber, hablar más tarde...}{}{-4}{}{0}{}
-{108}{Un acuerdo excelente, señor. Espero vuestro regreso.}{Un acuerdo excelente, señora. Espero vuestro regreso.}{}{}{}{}
+{103}{SÃ­, os estarÃ­a muy agradecido por vuestra ayuda. Si podÃ©is traerme la caja fuerte de vuelta, os recompensarÃ­a proporcionandoos una habitaciÃ³n gratis. De hecho, si me la traÃ©is de vuelta, podrÃ©is ocupar una habitaciÃ³n todo el tiempo que querÃ¡is.}{SÃ­, Os estarÃ­a muy agradecido por vuestra ayuda. Si podÃ©is traerme la caja fuerte de vuelta, os recompensarÃ­a proporcionandoos una habitaciÃ³n gratis. De hecho, si me la traÃ©is de vuelta, podrÃ©is ocupar una habitaciÃ³n todo el tiempo que querÃ¡is.}{}{}{}{qu1083 1}
+{104}{Eso me parece bien. Â¡Consideradlo hecho!}{}{5}{}{108}{qu1083 2}
+{105}{Lo pensarÃ©. Que tengÃ¡is un buen dÃ­a...}{}{5}{}{0}{}
+{106}{Â¡Huy! Â¡Yo hacer!}{}{-4}{}{108}{qu1083 2}
+{107}{Yo no saber, hablar mÃ¡s tarde...}{}{-4}{}{0}{}
+{108}{Un acuerdo excelente, seÃ±or. Espero vuestro regreso.}{Un acuerdo excelente, seÃ±ora. Espero vuestro regreso.}{}{}{}{}
 {109}{E:}{}{1}{}{0}{}
-{110}{Os agradecería que la recuperéis lo antes posible...}{Os agradecería que la recuperéis lo antes posible...}{}{}{}{}
+{110}{Os agradecerÃ­a que la recuperÃ©is lo antes posible...}{Os agradecerÃ­a que la recuperÃ©is lo antes posible...}{}{}{}{}
 {111}{K:}{}{1}{}{74}{}
 {112}{E:}{}{1}{}{0}{}
-{113}{¿La caja fuerte está en vuestra posesión? ¿Qué...? ¿Cómo...?  [un súbito entendimiento se refleja en su rostro] ¡Ladrón! [Te quita la caja] ¡Eres un ladrón! ¡Guardias!}{¿La caja fuerte está en vuestra posesión? ¿Qué...? ¿Cómo...?  [un súbito entendimiento se refleja en su rostro] ¡Ladrona! [Te quita la caja] ¡Eres una ladrona! ¡Guardias!}{}{}{}{qu1083 6, in 5645 }
-{114}{Pensaba que os alegraría recuperar la caja...}{}{5}{}{}{co, fl 44}
-{115}{Uh-oh... ¿Tú no contento tener caja otra vez?}{}{-4}{}{}{co, fl 44}
+{113}{Â¿La caja fuerte estÃ¡ en vuestra posesiÃ³n? Â¿QuÃ©...? Â¿CÃ³mo...?  [un sÃºbito entendimiento se refleja en su rostro] Â¡LadrÃ³n! [Te quita la caja] Â¡Eres un ladrÃ³n! Â¡Guardias!}{Â¿La caja fuerte estÃ¡ en vuestra posesiÃ³n? Â¿QuÃ©...? Â¿CÃ³mo...?  [un sÃºbito entendimiento se refleja en su rostro] Â¡Ladrona! [Te quita la caja] Â¡Eres una ladrona! Â¡Guardias!}{}{}{}{qu1083 6, in 5645 }
+{114}{Pensaba que os alegrarÃ­a recuperar la caja...}{}{5}{}{}{co, fl 44}
+{115}{Uh-oh... Â¿TÃº no contento tener caja otra vez?}{}{-4}{}{}{co, fl 44}
 {116}{Eso no era necesario, la verdad.}{}{5}{}{}{co, fl 44}
-{117}{Señor Hallaway malo... No necesitar de guardias.}{}{-4}{}{}{co, fl 44}
-{118}{Oh, pero por supuesto, señor. Son 25 monedas, por favor.}{Oh, pero por supuesto, señora. Son 25 monedas, por favor.}{}{}{}{}
-{119}{Aquí tenéis.}{}{5}{lf 10 0, gf 2400 0}{-2}{$$ -25, lf 11 0, lf 10 1, gf 2326 1}
-{120}{¡Oh! Es un poco demasiado... ¿Es ése vuestro precio final?}{}{5}{qu1083 0, lf 10 0, gf 2400 0}{86}{}
+{117}{SeÃ±or Hallaway malo... No necesitar de guardias.}{}{-4}{}{}{co, fl 44}
+{118}{Oh, pero por supuesto, seÃ±or. Son 25 monedas, por favor.}{Oh, pero por supuesto, seÃ±ora. Son 25 monedas, por favor.}{}{}{}{}
+{119}{AquÃ­ tenÃ©is.}{}{5}{lf 10 0, gf 2400 0}{-2}{$$ -25, lf 11 0, lf 10 1, gf 2326 1}
+{120}{Â¡Oh! Es un poco demasiado... Â¿Es Ã©se vuestro precio final?}{}{5}{qu1083 0, lf 10 0, gf 2400 0}{86}{}
 {121}{Ummmm, tomar.}{}{-4}{lf 10 0, gf 2400 0}{-2}{$$ -25, lf 11 0, lf 10 1, gf 2326 1}
-{122}{¡Oh! ¡Eso ser mucho! ¿Yo poder dar menos?}{}{-4}{qu1083 0, lf 10 0, gf 2400 0}{86}{}
+{122}{Â¡Oh! Â¡Eso ser mucho! Â¿Yo poder dar menos?}{}{-4}{qu1083 0, lf 10 0, gf 2400 0}{86}{}
 {123}{K:}{}{1}{}{74}{re -5}
 {124}{E:}{}{1}{}{0}{}
-{125}{35 monedas. ¡Y ni una menos! ¡Dudo que alguien tan miserable como tú posea esa cantidad siquiera!}{35 monedas. ¡Y ni una menos! ¡Dudo que alguien tan miserable como tú posea esa cantidad siquiera!}{}{}{}{}
+{125}{35 monedas. Â¡Y ni una menos! Â¡Dudo que alguien tan miserable como tÃº posea esa cantidad siquiera!}{35 monedas. Â¡Y ni una menos! Â¡Dudo que alguien tan miserable como tÃº posea esa cantidad siquiera!}{}{}{}{}
 {126}{Tengo el dinero... Tomad.}{}{5}{$$35 , lf 10 0, gf 2400 0}{-2}{$$-35, lf 11 1, lf 10 1, gf 2326 0}
-{127}{Dudo que hubiera merecido la pena, de todas formas. Adiós.}{}{5}{lf 10 0, gf 2400 0}{0}{0}
-{128}{¡Yo tener monedas! ¿Tú ver? [Le muestras las monedas.] Tomar 35 por noche.}{}{-4}{$$35, lf 10 0, gf 2400 0}{-2}{$$-35, lf 11 1, lf 10 1, gf 2326 0}
-{129}{¡Éste sitio no valer 35! ¡Yo marchar ahora! ¡Hm!}{}{-4}{lf 10 0, gf 2400 0}{0}{0}
+{127}{Dudo que hubiera merecido la pena, de todas formas. AdiÃ³s.}{}{5}{lf 10 0, gf 2400 0}{0}{0}
+{128}{Â¡Yo tener monedas! Â¿TÃº ver? [Le muestras las monedas.] Tomar 35 por noche.}{}{-4}{$$35, lf 10 0, gf 2400 0}{-2}{$$-35, lf 11 1, lf 10 1, gf 2326 0}
+{129}{Â¡Ã‰ste sitio no valer 35! Â¡Yo marchar ahora! Â¡Hm!}{}{-4}{lf 10 0, gf 2400 0}{0}{0}
 {130}{K:}{}{1}{}{80}{re -5}
 {131}{F:}{}{1}{}{0}{}
-{132}{Como acordamos, os daré una habitación para que la uséis cuanto queráis. Encontraréis una suite excelente pasillo abajo. Espero que disfrutéis de vuestra estancia, y gracias de nuevo.}{Como acordamos, os daré una habitación para que la uséis cuanto queráis. Encontraréis una suite excelente pasillo abajo. Espero que disfrutéis de vuestra estancia, y gracias de nuevo.}{}{}{}{GF2400 1, gf2326 1}
+{132}{Como acordamos, os darÃ© una habitaciÃ³n para que la usÃ©is cuanto querÃ¡is. EncontrarÃ©is una suite excelente pasillo abajo. Espero que disfrutÃ©is de vuestra estancia, y gracias de nuevo.}{Como acordamos, os darÃ© una habitaciÃ³n para que la usÃ©is cuanto querÃ¡is. EncontrarÃ©is una suite excelente pasillo abajo. Espero que disfrutÃ©is de vuestra estancia, y gracias de nuevo.}{}{}{}{GF2400 1, gf2326 1}
 {133}{Es un placer hacer negocios con vos.}{}{5}{}{0}{}
-{134}{Gracias. Tengo un par de preguntas más...}{}{5}{}{74}{}
+{134}{Gracias. Tengo un par de preguntas mÃ¡s...}{}{5}{}{74}{}
 {135}{Gra-cias.}{}{-4}{}{0}{}
-{136}{Gra-cias. ¿Yo preguntar cosa más?}{}{-4}{}{74}{}
-{137}{¡Gracias, señor! Vuestra habitación es aquí a la derecha. Espero que disfrutéis de vuestra estancia.}{¡Gracias, señora! Vuestra habitación es aquí a la derecha. Espero que disfrutéis de vuestra estancia.}{}{}{}{}
+{136}{Gra-cias. Â¿Yo preguntar cosa mÃ¡s?}{}{-4}{}{74}{}
+{137}{Â¡Gracias, seÃ±or! Vuestra habitaciÃ³n es aquÃ­ a la derecha. Espero que disfrutÃ©is de vuestra estancia.}{Â¡Gracias, seÃ±ora! Vuestra habitaciÃ³n es aquÃ­ a la derecha. Espero que disfrutÃ©is de vuestra estancia.}{}{}{}{}
 {138}{Gracias.}{}{5}{}{0}{}
 {139}{Uh... gra-cias.}{}{-4}{}{0}{}
 {140}{K:}{}{1}{}{74}{}
-{141}{¡Bueno! Eso sí que ha sido una sorpresa...  Supongo que puedes dormir en la habitación de la izquierda. [Murmura entre dientes "Dudo que puedas conseguir que ese cuarto huela todavía peor."] Vigila tus modales cuando estés por aquí. Te estaré vigilando...}{¡Bueno! Eso sí que ha sido una sorpresa...  Supongo que puedes dormir en la habitación de la izquierda. [Murmura entre dientes "Dudo que puedas conseguir que ese cuarto huela todavía peor."] Vigila tus modales cuando estés por aquí. Te estaré vigilando...}{}{}{}{re +3}
+{141}{Â¡Bueno! Eso sÃ­ que ha sido una sorpresa...  Supongo que puedes dormir en la habitaciÃ³n de la izquierda. [Murmura entre dientes "Dudo que puedas conseguir que ese cuarto huela todavÃ­a peor."] Vigila tus modales cuando estÃ©s por aquÃ­. Te estarÃ© vigilando...}{Â¡Bueno! Eso sÃ­ que ha sido una sorpresa...  Supongo que puedes dormir en la habitaciÃ³n de la izquierda. [Murmura entre dientes "Dudo que puedas conseguir que ese cuarto huela todavÃ­a peor."] Vigila tus modales cuando estÃ©s por aquÃ­. Te estarÃ© vigilando...}{}{}{}{re +3}
 {142}{K:}{}{1}{}{80}{}
 {143}{E:}{}{1}{}{0}{}
-{144}{¡Oh, bien hecho! Dadme. [Te la quita.] Estoy seguro de que ha sido difícil negociar con ese insustancial. Decidme, ¿cómo habéis hecho para recuperarla de ese salvaje?}{¡Oh, bien hecho! Dadme. [Te la quita.] Estoy seguro de que ha sido difícil negociar con ese insustancial. Decidme, ¿cómo habéis hecho para recuperarla de ese salvaje?}{}{}{}{in 5645}
-{145}{Era un tipo duro de roer, pero creo que negocié un buen precio.}{}{5}{}{155}{qu1083 4}
-{146}{Creo que ese idiota no se habrá dado cuenta de que ha desaparecido... todavía.}{}{5}{}{161}{re -5}
-{147}{Se lo pensó dos veces antes de timar a alguien de mi capacidad.}{}{5}{}{155}{qu1083 4}
-{148}{Digamos que él nunca os volverá a molestar...}{}{5}{}{176}{re -5}
-{149}{Garret os envía sus disculpas, y os la devuelve gratis.}{}{5}{}{158}{qu1083 4, re +10}
-{150}{Sí. Ser duro. Pero yo creer que sacar precio bueno.}{}{-4}{}{155}{qu1083 4}
-{151}{Yo apostar él no saber todavía que él no tener.}{}{-4}{}{161}{re -5}
-{152}{Él mirar yo, y pensar mejor antes de timar yo.}{}{-4}{}{155}{qu1083 4}
-{153}{Él no volver a molestar a tú... nunca.}{}{-4}{}{176}{re -5}
-{154}{Él pedir perdón por enfadar tú. Dar la caja por nada.}{}{-4}{}{158}{qu1083 4, re +10}
-{155}{¡Muy bien! ¡Estoy tan contento de tenerla de vuelta!}{¡Muy bien! ¡Estoy tan contento de tenerla de vuelta!}{}{}{}{}
-{156}{¿Qué hay de nuestro trato?}{}{5}{}{132}{}
-{157}{¿Yo tener habitación ahora?}{}{-4}{}{132}{}
-{158}{¡¿¡Que él me la "devuelve"!?! ¡Esto es increíble! Debéis tener mucha habilidad con las palabras. Estoy impresionado. Quizás Garret no sea tan necio como yo pensaba.}{¡¿¡Que él me la "devuelve"!?! ¡Esto es increíble! Debéis tener mucha habilidad con las palabras. Estoy impresionado. Quizás Garret no sea tan necio como yo pensaba.}{}{}{}{}
-{159}{Me alegra haberos sido de ayuda. ¿Qué hay de nuestro trato?}{}{5}{}{132}{}
-{160}{Yo feliz de ayudar. ¿Yo tener cuarto ahora?}{}{-4}{}{132}{}
-{161}{¡¿¡Se la habéis robado!?!}{¡¿¡Se la habéis robado!?!}{}{}{}{}
-{162}{Así es.}{}{5}{}{166}{re -5}
-{163}{Eso suena mal. Simplemente, se la he devuelto a su dueño.}{}{5}{}{166}{re -5}
-{164}{Sí. Yo coger.}{}{-4}{}{166}{re -5}
-{165}{Yo no gustar esa palabra. Yo sólo devolver a quién pertenecer.}{}{-4}{}{166}{re -5}
-{166}{¡No me había dado cuenta de que utilizabais esos métodos! No sé qué hacer ahora. ¡No habéis resuelto mi problema! ¡Lo habéis complicado aún más! ¡¿¡...No os dais cuenta de que él vendrá directamente a mí cuando la eche en falta!?!}{¡No me había dado cuenta de que utilizabais esos métodos! No sé qué hacer ahora. ¡No habéis resuelto mi problema! ¡Lo habéis complicado aún más! ¡¿¡...No os dais cuenta de que él vendrá directamente a mí cuando la eche en falta!?!}{}{}{}{}
-{167}{¿Por qué iba a hacerlo? Él no sabe que la tenéis vos. }{}{5}{}{171}{}
-{168}{Él no tiene ni idea de adónde ha ido a parar. ¿Por qué iba a pensar en vos?}{}{5}{}{171}{}
-{169}{¿Por qué él hacer eso? Él no saber tú tener caja. }{}{-4}{}{171}{}
-{170}{Él no saber que caja aquí. ¡Tu ser último que él querer hablar!}{}{-4}{}{171}{}
-{171}{[Lo piensa un momento.] ...Supongo que estáis en lo cierto. No tiene por qué asociarme a mí con la desaparición, ¿verdad? [De repente, parece animarse] Es más, cuando le pregunte por la caja... Tendrá que admitir que ha desaparecido. ¡Y entonces me tendrá que pagar su valor total! ¡Oh, vaya giro de acontecimientos más estupendo!}{[Lo piensa un momento.] ...Supongo que estáis en lo cierto. No tiene por qué asociarme a mí con la desaparición, ¿verdad? [De repente, parece animarse] Es más, cuando le pregunte por la caja... Tendrá que admitir que ha desaparecido. ¡Y entonces me tendrá que pagar su valor total! ¡Oh, vaya giro de acontecimientos más estupendo!}{}{}{}{re +15}
-{172}{Sí. Sabía que os complacería. Entonces, ¿qué hay de nuestro trato?}{}{5}{}{132}{qu1083 4}
-{173}{¿Qué hay de nuestro trato?}{}{5}{}{132}{qu1083 4}
-{174}{Sí-í. Yo saber que tú contento. ¿Yo tener cuarto ahora?}{}{-4}{}{132}{qu1083 4}
-{175}{¿Yo tener cuarto ahora?}{}{-4}{}{132}{qu1083 4}
-{176}{¡¿¡Le... Le habéis matado!?! [Está conmocionado.] Yo sólo quería recuperar la caja por un precio justo... ¡Yo no quería que le asesinarais! ¡¿¡En qué estabais pensando!?!}{¡¿¡Le... Le habéis matado!?! [Está conmocionado.] Yo sólo quería recuperar la caja por un precio justo... ¡Yo no quería que le asesinarais! ¡¿¡En qué estabais pensando!?!}{}{}{}{}
-{177}{Fue un accidente. Siento que haya ocurrido así.}{}{5}{}{183}{}
-{178}{¡Ese cerdo merecía morir! ¡No era más que un ladrón!}{}{5}{}{183}{}
-{179}{Ya tenéis vuestra caja. Cómo la he conseguido no importa.}{}{5}{}{183}{}
+{144}{Â¡Oh, bien hecho! Dadme. [Te la quita.] Estoy seguro de que ha sido difÃ­cil negociar con ese insustancial. Decidme, Â¿cÃ³mo habÃ©is hecho para recuperarla de ese salvaje?}{Â¡Oh, bien hecho! Dadme. [Te la quita.] Estoy seguro de que ha sido difÃ­cil negociar con ese insustancial. Decidme, Â¿cÃ³mo habÃ©is hecho para recuperarla de ese salvaje?}{}{}{}{in 5645}
+{145}{Era un tipo duro de roer, pero creo que negociÃ© un buen precio.}{}{5}{}{155}{qu1083 4}
+{146}{Creo que ese idiota no se habrÃ¡ dado cuenta de que ha desaparecido... todavÃ­a.}{}{5}{}{161}{re -5}
+{147}{Se lo pensÃ³ dos veces antes de timar a alguien de mi capacidad.}{}{5}{}{155}{qu1083 4}
+{148}{Digamos que Ã©l nunca os volverÃ¡ a molestar...}{}{5}{}{176}{re -5}
+{149}{Garret os envÃ­a sus disculpas, y os la devuelve gratis.}{}{5}{}{158}{qu1083 4, re +10}
+{150}{SÃ­. Ser duro. Pero yo creer que sacar precio bueno.}{}{-4}{}{155}{qu1083 4}
+{151}{Yo apostar Ã©l no saber todavÃ­a que Ã©l no tener.}{}{-4}{}{161}{re -5}
+{152}{Ã‰l mirar yo, y pensar mejor antes de timar yo.}{}{-4}{}{155}{qu1083 4}
+{153}{Ã‰l no volver a molestar a tÃº... nunca.}{}{-4}{}{176}{re -5}
+{154}{Ã‰l pedir perdÃ³n por enfadar tÃº. Dar la caja por nada.}{}{-4}{}{158}{qu1083 4, re +10}
+{155}{Â¡Muy bien! Â¡Estoy tan contento de tenerla de vuelta!}{Â¡Muy bien! Â¡Estoy tan contento de tenerla de vuelta!}{}{}{}{}
+{156}{Â¿QuÃ© hay de nuestro trato?}{}{5}{}{132}{}
+{157}{Â¿Yo tener habitaciÃ³n ahora?}{}{-4}{}{132}{}
+{158}{Â¡Â¿Â¡Que Ã©l me la "devuelve"!?! Â¡Esto es increÃ­ble! DebÃ©is tener mucha habilidad con las palabras. Estoy impresionado. QuizÃ¡s Garret no sea tan necio como yo pensaba.}{Â¡Â¿Â¡Que Ã©l me la "devuelve"!?! Â¡Esto es increÃ­ble! DebÃ©is tener mucha habilidad con las palabras. Estoy impresionado. QuizÃ¡s Garret no sea tan necio como yo pensaba.}{}{}{}{}
+{159}{Me alegra haberos sido de ayuda. Â¿QuÃ© hay de nuestro trato?}{}{5}{}{132}{}
+{160}{Yo feliz de ayudar. Â¿Yo tener cuarto ahora?}{}{-4}{}{132}{}
+{161}{Â¡Â¿Â¡Se la habÃ©is robado!?!}{Â¡Â¿Â¡Se la habÃ©is robado!?!}{}{}{}{}
+{162}{AsÃ­ es.}{}{5}{}{166}{re -5}
+{163}{Eso suena mal. Simplemente, se la he devuelto a su dueÃ±o.}{}{5}{}{166}{re -5}
+{164}{SÃ­. Yo coger.}{}{-4}{}{166}{re -5}
+{165}{Yo no gustar esa palabra. Yo sÃ³lo devolver a quiÃ©n pertenecer.}{}{-4}{}{166}{re -5}
+{166}{Â¡No me habÃ­a dado cuenta de que utilizabais esos mÃ©todos! No sÃ© quÃ© hacer ahora. Â¡No habÃ©is resuelto mi problema! Â¡Lo habÃ©is complicado aÃºn mÃ¡s! Â¡Â¿Â¡...No os dais cuenta de que Ã©l vendrÃ¡ directamente a mÃ­ cuando la eche en falta!?!}{Â¡No me habÃ­a dado cuenta de que utilizabais esos mÃ©todos! No sÃ© quÃ© hacer ahora. Â¡No habÃ©is resuelto mi problema! Â¡Lo habÃ©is complicado aÃºn mÃ¡s! Â¡Â¿Â¡...No os dais cuenta de que Ã©l vendrÃ¡ directamente a mÃ­ cuando la eche en falta!?!}{}{}{}{}
+{167}{Â¿Por quÃ© iba a hacerlo? Ã‰l no sabe que la tenÃ©is vos. }{}{5}{}{171}{}
+{168}{Ã‰l no tiene ni idea de adÃ³nde ha ido a parar. Â¿Por quÃ© iba a pensar en vos?}{}{5}{}{171}{}
+{169}{Â¿Por quÃ© Ã©l hacer eso? Ã‰l no saber tÃº tener caja. }{}{-4}{}{171}{}
+{170}{Ã‰l no saber que caja aquÃ­. Â¡Tu ser Ãºltimo que Ã©l querer hablar!}{}{-4}{}{171}{}
+{171}{[Lo piensa un momento.] ...Supongo que estÃ¡is en lo cierto. No tiene por quÃ© asociarme a mÃ­ con la desapariciÃ³n, Â¿verdad? [De repente, parece animarse] Es mÃ¡s, cuando le pregunte por la caja... TendrÃ¡ que admitir que ha desaparecido. Â¡Y entonces me tendrÃ¡ que pagar su valor total! Â¡Oh, vaya giro de acontecimientos mÃ¡s estupendo!}{[Lo piensa un momento.] ...Supongo que estÃ¡is en lo cierto. No tiene por quÃ© asociarme a mÃ­ con la desapariciÃ³n, Â¿verdad? [De repente, parece animarse] Es mÃ¡s, cuando le pregunte por la caja... TendrÃ¡ que admitir que ha desaparecido. Â¡Y entonces me tendrÃ¡ que pagar su valor total! Â¡Oh, vaya giro de acontecimientos mÃ¡s estupendo!}{}{}{}{re +15}
+{172}{SÃ­. SabÃ­a que os complacerÃ­a. Entonces, Â¿quÃ© hay de nuestro trato?}{}{5}{}{132}{qu1083 4}
+{173}{Â¿QuÃ© hay de nuestro trato?}{}{5}{}{132}{qu1083 4}
+{174}{SÃ­-Ã­. Yo saber que tÃº contento. Â¿Yo tener cuarto ahora?}{}{-4}{}{132}{qu1083 4}
+{175}{Â¿Yo tener cuarto ahora?}{}{-4}{}{132}{qu1083 4}
+{176}{Â¡Â¿Â¡Le... Le habÃ©is matado!?! [EstÃ¡ conmocionado.] Yo sÃ³lo querÃ­a recuperar la caja por un precio justo... Â¡Yo no querÃ­a que le asesinarais! Â¡Â¿Â¡En quÃ© estabais pensando!?!}{Â¡Â¿Â¡Le... Le habÃ©is matado!?! [EstÃ¡ conmocionado.] Yo sÃ³lo querÃ­a recuperar la caja por un precio justo... Â¡Yo no querÃ­a que le asesinarais! Â¡Â¿Â¡En quÃ© estabais pensando!?!}{}{}{}{}
+{177}{Fue un accidente. Siento que haya ocurrido asÃ­.}{}{5}{}{183}{}
+{178}{Â¡Ese cerdo merecÃ­a morir! Â¡No era mÃ¡s que un ladrÃ³n!}{}{5}{}{183}{}
+{179}{Ya tenÃ©is vuestra caja. CÃ³mo la he conseguido no importa.}{}{5}{}{183}{}
 {180}{Yo sentir. Ser acsidiente.}{}{-4}{}{183}{}
-{181}{¡Él hombre malo! ¡Tener que morir!}{}{-4}{}{183}{}
-{182}{Tú tener caja. No importar cómo yo traer.}{}{-4}{}{183}{}
-{183}{Tendré que informar de esto a las autoridades. ¡No podéis andar por ahí matando a la gente!}{Tendré que informar de esto a las autoridades. ¡No podéis andar por ahí matando a la gente!}{}{}{}{}
-{184}{[Amenazadoramente.] Yo no lo haría si fuera tú... Teníamos un acuerdo.}{}{5}{}{195}{}
-{185}{No querrás que encuentren 2 cuerpos, ¿verdad? Y ahora, ese acuerdo...}{}{5}{}{195}{}
-{186}{No. No. Me iré. No hay necesidad de hacer eso...}{}{5}{}{190}{}
-{187}{[Amenazadoramente.] Tú mejor no hacer eso... Nosotros tener trato...}{}{-4}{}{195}{}
-{188}{¿Tú no querer ellos encontrar 2 muertos, ¿no? Yo querer ese cuarto...}{}{-4}{}{195}{}
+{181}{Â¡Ã‰l hombre malo! Â¡Tener que morir!}{}{-4}{}{183}{}
+{182}{TÃº tener caja. No importar cÃ³mo yo traer.}{}{-4}{}{183}{}
+{183}{TendrÃ© que informar de esto a las autoridades. Â¡No podÃ©is andar por ahÃ­ matando a la gente!}{TendrÃ© que informar de esto a las autoridades. Â¡No podÃ©is andar por ahÃ­ matando a la gente!}{}{}{}{}
+{184}{[Amenazadoramente.] Yo no lo harÃ­a si fuera tÃº... TenÃ­amos un acuerdo.}{}{5}{}{195}{}
+{185}{No querrÃ¡s que encuentren 2 cuerpos, Â¿verdad? Y ahora, ese acuerdo...}{}{5}{}{195}{}
+{186}{No. No. Me irÃ©. No hay necesidad de hacer eso...}{}{5}{}{190}{}
+{187}{[Amenazadoramente.] TÃº mejor no hacer eso... Nosotros tener trato...}{}{-4}{}{195}{}
+{188}{Â¿TÃº no querer ellos encontrar 2 muertos, Â¿no? Yo querer ese cuarto...}{}{-4}{}{195}{}
 {189}{No. No llamar. Yo marchar.}{}{-4}{}{190}{}
-{190}{Abandona mi establecimiento. Aquí no queremos a gente como tú. ¡Si alguna vez me vuelves a dirigir la palabra, llamaré a las autoridades de inmediato!}{Abandona mi establecimiento. Aquí no queremos a gente como tú. ¡Si alguna vez me vuelves a dirigir la palabra, llamaré a las autoridades de inmediato!}{}{}{}{}
+{190}{Abandona mi establecimiento. AquÃ­ no queremos a gente como tÃº. Â¡Si alguna vez me vuelves a dirigir la palabra, llamarÃ© a las autoridades de inmediato!}{Abandona mi establecimiento. AquÃ­ no queremos a gente como tÃº. Â¡Si alguna vez me vuelves a dirigir la palabra, llamarÃ© a las autoridades de inmediato!}{}{}{}{}
 {191}{Me marcho.}{}{5}{}{0}{lf2 1, qu1083 4}
-{192}{[Amenazadoramente.] Yo no lo haría si fuera tú... Teníamos un trato.}{}{5}{}{195}{}
+{192}{[Amenazadoramente.] Yo no lo harÃ­a si fuera tÃº... TenÃ­amos un trato.}{}{5}{}{195}{}
 {193}{Yo marchar ahora.}{}{-4}{}{0}{lf2 1, qu1083 4}
-{194}{[Amenazadoramente.] Tú mejor no hacer eso... Nosotros tener trato...}{}{-4}{}{195}{}
-{195}{[Palidece hasta quedarse lívido] Ah... Sí... Claro que sí.  Ah... Vuestro [Tose] Vuestro cuarto está justo aquí a la derecha. Usadlo todo el tiempo que queráis. Yo estoy... uh, muy [Tose] muy contento de teneros aquí.}{[Palidece hasta quedarse lívido] Ah... Sí... Claro que sí.  Ah... Vuestro [Tose] Vuestro cuarto está justo aquí a la derecha. Usadlo todo el tiempo que queráis. Yo estoy... uh, muy [Tose] muy contento de teneros aquí.}{}{}{}{GF2400 1, gf 2326 1}
-{196}{Eso está mejor. Adiós.}{}{5}{}{0}{qu1083 4}
-{197}{Así ser mejor. A-diós.}{}{-4}{}{0}{qu1083 4}
+{194}{[Amenazadoramente.] TÃº mejor no hacer eso... Nosotros tener trato...}{}{-4}{}{195}{}
+{195}{[Palidece hasta quedarse lÃ­vido] Ah... SÃ­... Claro que sÃ­.  Ah... Vuestro [Tose] Vuestro cuarto estÃ¡ justo aquÃ­ a la derecha. Usadlo todo el tiempo que querÃ¡is. Yo estoy... uh, muy [Tose] muy contento de teneros aquÃ­.}{[Palidece hasta quedarse lÃ­vido] Ah... SÃ­... Claro que sÃ­.  Ah... Vuestro [Tose] Vuestro cuarto estÃ¡ justo aquÃ­ a la derecha. Usadlo todo el tiempo que querÃ¡is. Yo estoy... uh, muy [Tose] muy contento de teneros aquÃ­.}{}{}{}{GF2400 1, gf 2326 1}
+{196}{Eso estÃ¡ mejor. AdiÃ³s.}{}{5}{}{0}{qu1083 4}
+{197}{AsÃ­ ser mejor. A-diÃ³s.}{}{-4}{}{0}{qu1083 4}
 {198}{}{}{}{}{}{}
 {199}{}{}{}{}{}{}
 {200}{}{}{}{}{}{}

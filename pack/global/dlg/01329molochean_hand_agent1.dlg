@@ -1,115 +1,115 @@
-{1}{[El hombre que está ante ti es un gnomo más bien joven, vestido con un elegante traje a medida.]  Disculpadme, pero... no he podido evitar darme cuenta que sois nuevo en la ciudad. He oído lo del IFS Céfiro... ¿Os encontrabais a bordo del dirigible cuando se estrelló?}{[El hombre que está ante ti es un gnomo más bien joven, vestido con un elegante traje a medida.]  Disculpadme, pero... no he podido evitar darme cuenta que sois nueva en la ciudad. He oído lo del IFS Céfiro... ¿Os encontrabais a bordo del dirigible cuando se estrelló?}{}{}{}{}
-{2}{Sí, lo estaba.}{}{5}{}{13}{re +5}
-{3}{Ocupaos de vuestros asuntos, señor.}{}{5}{}{7}{re -5}
-{4}{Preferiría no hablar de ello... El suceso me ha traumatizado bastante...}{}{5}{}{7}{}
-{5}{Uh... ¡Sí!  ¡Yo en dirigible!}{}{-4}{}{13}{re +5}
-{7}{¡Por favor, señor!  ¡Debo saberlo!  ¿Ibais en ese dirigible, o no?  ¡Tengo una muy buena razón para querer saberlo!  ¡Os lo suplico...!}{Por favor, señora!  ¡Debo saberlo!  ¿Ibais en ese dirigible, o no?  ¡Tengo una muy buena razón para querer saberlo!  ¡Os lo suplico...!}{}{}{}{}
-{8}{Si tanto os importa... Sí, iba a bordo del dirigible...}{}{5}{}{13}{}
-{9}{Y yo os he dicho que preferiría no hablar de ello. Buenos días...}{}{5}{}{}{lf2 1, gf2132 1, re -5, fl 116}
-{10}{Uh... ¡Sí-í!  ¡Yo en dirigible!}{}{-4}{}{13}{}
-{11}{¡NO!  ¡No querer hablar más!  ¡Dejar en paz!}{}{-4}{}{}{lf2 1, gf2132 1, re -5, fl 116}
-{13}{¡Oh!  ¡Alabados sean los dioses!  ¡Entonces hubo supervivientes!  ¿Los otros también han venido aquí?  ¿Dónde se alojan?}{¡Oh!  ¡Alabados sean los dioses!  ¡Entonces hubo supervivientes!  ¿Los otros también han venido aquí?  ¿Dónde se alojan?}{}{}{}{}
+{1}{[El hombre que estÃ¡ ante ti es un gnomo mÃ¡s bien joven, vestido con un elegante traje a medida.]  Disculpadme, pero... no he podido evitar darme cuenta que sois nuevo en la ciudad. He oÃ­do lo del IFS CÃ©firo... Â¿Os encontrabais a bordo del dirigible cuando se estrellÃ³?}{[El hombre que estÃ¡ ante ti es un gnomo mÃ¡s bien joven, vestido con un elegante traje a medida.]  Disculpadme, pero... no he podido evitar darme cuenta que sois nueva en la ciudad. He oÃ­do lo del IFS CÃ©firo... Â¿Os encontrabais a bordo del dirigible cuando se estrellÃ³?}{}{}{}{}
+{2}{SÃ­, lo estaba.}{}{5}{}{13}{re +5}
+{3}{Ocupaos de vuestros asuntos, seÃ±or.}{}{5}{}{7}{re -5}
+{4}{PreferirÃ­a no hablar de ello... El suceso me ha traumatizado bastante...}{}{5}{}{7}{}
+{5}{Uh... Â¡SÃ­!  Â¡Yo en dirigible!}{}{-4}{}{13}{re +5}
+{7}{Â¡Por favor, seÃ±or!  Â¡Debo saberlo!  Â¿Ibais en ese dirigible, o no?  Â¡Tengo una muy buena razÃ³n para querer saberlo!  Â¡Os lo suplico...!}{Por favor, seÃ±ora!  Â¡Debo saberlo!  Â¿Ibais en ese dirigible, o no?  Â¡Tengo una muy buena razÃ³n para querer saberlo!  Â¡Os lo suplico...!}{}{}{}{}
+{8}{Si tanto os importa... SÃ­, iba a bordo del dirigible...}{}{5}{}{13}{}
+{9}{Y yo os he dicho que preferirÃ­a no hablar de ello. Buenos dÃ­as...}{}{5}{}{}{lf2 1, gf2132 1, re -5, fl 116}
+{10}{Uh... Â¡SÃ­-Ã­!  Â¡Yo en dirigible!}{}{-4}{}{13}{}
+{11}{Â¡NO!  Â¡No querer hablar mÃ¡s!  Â¡Dejar en paz!}{}{-4}{}{}{lf2 1, gf2132 1, re -5, fl 116}
+{13}{Â¡Oh!  Â¡Alabados sean los dioses!  Â¡Entonces hubo supervivientes!  Â¿Los otros tambiÃ©n han venido aquÃ­?  Â¿DÃ³nde se alojan?}{Â¡Oh!  Â¡Alabados sean los dioses!  Â¡Entonces hubo supervivientes!  Â¿Los otros tambiÃ©n han venido aquÃ­?  Â¿DÃ³nde se alojan?}{}{}{}{}
 {14}{No hubo otros supervivientes.  Solamente yo.}{}{5}{}{17}{}
-{15}{Uh... Yo ser única persona que vivir...}{}{-4}{}{17}{}
-{17}{¿Estáis seguro?  [El gnomo parece consternado.]  Mi hermano mayor... iba a bordo del dirigible. Un caballero gnomo de cierta edad.  ¿No le habréis visto por casualidad, señor?}{¿Estáis segura?  [El gnomo parece consternado.]  Mi hermano mayor... iba a bordo del dirigible. Un caballero gnomo de cierta edad.  ¿No le habréis visto por casualidad, señora?}{}{}{}{}
-{18}{Sí que vi a un gnomo. [Se lo describes.]  Lo siento, pero murió...}{}{5}{}{38}{}
-{19}{Sí que hablé con un gnomo. ¿Cómo decís que os llamáis?}{}{5}{}{32}{}
-{20}{Preferiría olvidarme de todo el asunto, muchas gracias.}{}{5}{}{24}{}
-{21}{¡Yo ver gnomo!  Él morir...}{}{-4}{}{38}{}
+{15}{Uh... Yo ser Ãºnica persona que vivir...}{}{-4}{}{17}{}
+{17}{Â¿EstÃ¡is seguro?  [El gnomo parece consternado.]  Mi hermano mayor... iba a bordo del dirigible. Un caballero gnomo de cierta edad.  Â¿No le habrÃ©is visto por casualidad, seÃ±or?}{Â¿EstÃ¡is segura?  [El gnomo parece consternado.]  Mi hermano mayor... iba a bordo del dirigible. Un caballero gnomo de cierta edad.  Â¿No le habrÃ©is visto por casualidad, seÃ±ora?}{}{}{}{}
+{18}{SÃ­ que vi a un gnomo. [Se lo describes.]  Lo siento, pero muriÃ³...}{}{5}{}{38}{}
+{19}{SÃ­ que hablÃ© con un gnomo. Â¿CÃ³mo decÃ­s que os llamÃ¡is?}{}{5}{}{32}{}
+{20}{PreferirÃ­a olvidarme de todo el asunto, muchas gracias.}{}{5}{}{24}{}
+{21}{Â¡Yo ver gnomo!  Ã‰l morir...}{}{-4}{}{38}{}
 {22}{Uh... Yo cansar.  Yo marchar ahora...}{}{-4}{}{24}{}
-{24}{¡Por favor, señor!  ¡Estamos hablando de mi hermano!  ¡Necesito saber...!}{¡Por favor, señora!  ¡Estamos hablando de mi hermano!  ¡Necesito saber...!}{}{}{}{}
-{25}{Y yo os he dicho que preferiría no hablar de ello.  Buenos días...}{}{5}{}{}{lf2 1, gf2132 1, re -5, fl 116}
-{26}{Sí que vi a un gnomo. [Se lo describes.]  Lo siento, pero murió...}{}{5}{}{38}{}
-{27}{Sí que hablé con un gnomo. ¿Cómo decís que os llamáis?}{}{5}{}{32}{}
-{28}{¡NO!  ¡No querer hablar más!  ¡Dejar en paz!}{}{-4}{}{}{lf2 1, gf2132 1, re -5, fl 116}
-{29}{¡Yo ver gnomo!  Él morir...}{}{-4}{}{38}{}
-{32}{Mi nombre es Radcliffe... William Radcliffe.  Mi hermano se llamaba Preston... ¿le conocíais, señor?  ¿Tal vez podría encontrarse todavía en el lugar del siniestro, vivo...?}{Mi nombre es Radcliffe... William Radcliffe.  Mi hermano se llamaba Preston... ¿le conocíais, señora?  ¿Tal vez podría encontrarse todavía en el lugar del siniestro, vivo...?}{}{}{}{}
-{33}{No.  Hablé con un gnomo, pero murió.  Lo siento mucho...}{}{5}{gf2130 0}{38}{}
-{34}{Hablé con vuestro hermano.  Murió poco después.  Lo siento.}{}{5}{gf2130 1}{38}{}
-{38}{[Su cara palidece.]  No... Preston no.  [Se queda en silencio un rato, volviendo la cara.]  Entiendo.  Gracias, señor.  Habéis sido de gran ayuda...}{[Su cara palidece.]  No... Preston no.  [Se queda en silencio un rato, volviendo la cara.]  Entiendo.  Gracias, señora.  Habéis sido de gran ayuda...}{}{}{}{gf2312 1}
-{39}{Lamento vuestra pérdida.  Que tengáis un buen día...}{}{5}{}{0}{lf2 1, gf2132 1}
-{40}{¡Esperad!  ¡Me dijo que "encontrara al chico" y que le diera este anillo...!}{}{5}{in 2804}{48}{}
+{24}{Â¡Por favor, seÃ±or!  Â¡Estamos hablando de mi hermano!  Â¡Necesito saber...!}{Â¡Por favor, seÃ±ora!  Â¡Estamos hablando de mi hermano!  Â¡Necesito saber...!}{}{}{}{}
+{25}{Y yo os he dicho que preferirÃ­a no hablar de ello.  Buenos dÃ­as...}{}{5}{}{}{lf2 1, gf2132 1, re -5, fl 116}
+{26}{SÃ­ que vi a un gnomo. [Se lo describes.]  Lo siento, pero muriÃ³...}{}{5}{}{38}{}
+{27}{SÃ­ que hablÃ© con un gnomo. Â¿CÃ³mo decÃ­s que os llamÃ¡is?}{}{5}{}{32}{}
+{28}{Â¡NO!  Â¡No querer hablar mÃ¡s!  Â¡Dejar en paz!}{}{-4}{}{}{lf2 1, gf2132 1, re -5, fl 116}
+{29}{Â¡Yo ver gnomo!  Ã‰l morir...}{}{-4}{}{38}{}
+{32}{Mi nombre es Radcliffe... William Radcliffe.  Mi hermano se llamaba Preston... Â¿le conocÃ­ais, seÃ±or?  Â¿Tal vez podrÃ­a encontrarse todavÃ­a en el lugar del siniestro, vivo...?}{Mi nombre es Radcliffe... William Radcliffe.  Mi hermano se llamaba Preston... Â¿le conocÃ­ais, seÃ±ora?  Â¿Tal vez podrÃ­a encontrarse todavÃ­a en el lugar del siniestro, vivo...?}{}{}{}{}
+{33}{No.  HablÃ© con un gnomo, pero muriÃ³.  Lo siento mucho...}{}{5}{gf2130 0}{38}{}
+{34}{HablÃ© con vuestro hermano.  MuriÃ³ poco despuÃ©s.  Lo siento.}{}{5}{gf2130 1}{38}{}
+{38}{[Su cara palidece.]  No... Preston no.  [Se queda en silencio un rato, volviendo la cara.]  Entiendo.  Gracias, seÃ±or.  HabÃ©is sido de gran ayuda...}{[Su cara palidece.]  No... Preston no.  [Se queda en silencio un rato, volviendo la cara.]  Entiendo.  Gracias, seÃ±ora.  HabÃ©is sido de gran ayuda...}{}{}{}{gf2312 1}
+{39}{Lamento vuestra pÃ©rdida.  Que tengÃ¡is un buen dÃ­a...}{}{5}{}{0}{lf2 1, gf2132 1}
+{40}{Â¡Esperad!  Â¡Me dijo que "encontrara al chico" y que le diera este anillo...!}{}{5}{in 2804}{48}{}
 {41}{Yo sentir, gnomo.  Yo marchar ahora...}{}{-4}{}{0}{lf2 1, gf2132 1}
-{42}{¡Esperar!  ¡Él dar anillo a yo!  Decir "dar a chico..."  ¿Quizás tú?}{}{-4}{in 2804}{48}{}
+{42}{Â¡Esperar!  Â¡Ã‰l dar anillo a yo!  Decir "dar a chico..."  Â¿QuizÃ¡s tÃº?}{}{-4}{in 2804}{48}{}
 {48}{Entiendo.  [Mira ansiosamente el anillo.]  Era suyo... una reliquia familiar... [Parece a punto de llorar.]  Incluso en la muerte, pensaba primero en su familia...}{Entiendo.  [Mira ansiosamente el anillo.]  Era suyo... una reliquia familiar... [Parece a punto de llorar.]  Incluso en la muerte, pensaba primero en su familia...}{}{}{}{}
-{49}{Creo que quería que vos lo tuvierais. [Le das el anillo.]}{}{5}{}{54}{in 2804, gf2311 1, lf3 1}
-{50}{Parecía muy alterado... dijo que se había escapado de algún lugar...}{}{5}{lf1 0}{60}{lf1 1}
-{51}{Tener... ¡Tomar anillo!  Él querer que chico tener... [Se lo das.]}{}{-4}{}{54}{in 2804, gf2311 1, lf3 1}
-{52}{Uh... ¿Él decir que escapar de un sitio...?}{}{-4}{lf1 0}{60}{lf1 1}
+{49}{Creo que querÃ­a que vos lo tuvierais. [Le das el anillo.]}{}{5}{}{54}{in 2804, gf2311 1, lf3 1}
+{50}{ParecÃ­a muy alterado... dijo que se habÃ­a escapado de algÃºn lugar...}{}{5}{lf1 0}{60}{lf1 1}
+{51}{Tener... Â¡Tomar anillo!  Ã‰l querer que chico tener... [Se lo das.]}{}{-4}{}{54}{in 2804, gf2311 1, lf3 1}
+{52}{Uh... Â¿Ã‰l decir que escapar de un sitio...?}{}{-4}{lf1 0}{60}{lf1 1}
 {53}{}{}{}{}{}{}
-{54}{Os lo agradezco mucho, señor.  Tened... Por favor, coged esta pequeña muestra de mi gratitud [te da 25 monedas de oro.]  No es mucho, pero es todo lo que tengo.  Decidme, ¿os contó algo Preston antes de morir?}{Os lo agradezco mucho, señora.  Tened... Por favor, coged esta pequeña muestra de mi gratitud [te da 25 monedas de oro.]  No es mucho, pero es todo lo que tengo.  Decidme, ¿os contó algo Preston antes de morir?}{}{}{}{$$25}
-{55}{Parecía muy alterado... dijo que se había escapado de algún lugar...}{}{5}{lf1 0}{60}{lf1 1}
+{54}{Os lo agradezco mucho, seÃ±or.  Tened... Por favor, coged esta pequeÃ±a muestra de mi gratitud [te da 25 monedas de oro.]  No es mucho, pero es todo lo que tengo.  Decidme, Â¿os contÃ³ algo Preston antes de morir?}{Os lo agradezco mucho, seÃ±ora.  Tened... Por favor, coged esta pequeÃ±a muestra de mi gratitud [te da 25 monedas de oro.]  No es mucho, pero es todo lo que tengo.  Decidme, Â¿os contÃ³ algo Preston antes de morir?}{}{}{}{$$25}
+{55}{ParecÃ­a muy alterado... dijo que se habÃ­a escapado de algÃºn lugar...}{}{5}{lf1 0}{60}{lf1 1}
 {56}{Uh... nada importante, en realidad...}{}{5}{}{111}{}
-{57}{Uh... ¿Él decir que escapar de algún sitio...?}{}{-4}{lf1 0}{60}{lf1 1}
+{57}{Uh... Â¿Ã‰l decir que escapar de algÃºn sitio...?}{}{-4}{lf1 0}{60}{lf1 1}
 {58}{Uh... Yo no recordar...}{}{-4}{}{111}{}
-{60}{¿De verdad? [El hombre parece sorprendido... un poco nervioso.]  Sí, bueno... Preston se estaba haciendo mayor... a veces tenía algunos problemas para recordar dónde se encontraba exactamente.  Estaba en el extranjero... [Baja la voz]... recibiendo "tratamiento"...}{¿De verdad? [El hombre parece sorprendido... un poco nervioso.]  Sí, bueno... Preston se estaba haciendo mayor... a veces tenía algunos problemas para recordar dónde se encontraba exactamente.  Estaba en el extranjero... [Baja la voz]... recibiendo "tratamiento"...}{}{}{}{}
+{60}{Â¿De verdad? [El hombre parece sorprendido... un poco nervioso.]  SÃ­, bueno... Preston se estaba haciendo mayor... a veces tenÃ­a algunos problemas para recordar dÃ³nde se encontraba exactamente.  Estaba en el extranjero... [Baja la voz]... recibiendo "tratamiento"...}{Â¿De verdad? [El hombre parece sorprendido... un poco nervioso.]  SÃ­, bueno... Preston se estaba haciendo mayor... a veces tenÃ­a algunos problemas para recordar dÃ³nde se encontraba exactamente.  Estaba en el extranjero... [Baja la voz]... recibiendo "tratamiento"...}{}{}{}{}
 {61}{Ah.  Bueno, supongo que el anillo es vuestro... [Se lo das]}{}{5}{in 2804, lf3 0}{54}{in 2804, gf2311 1, lf3 1}
-{62}{Hmmm.  Si lleváis un documento de identificación, os daré el anillo...}{}{5}{lf3 0}{74}{}
-{63}{Creo que es mejor que me vaya ya.  Que tengáis un buen día...}{}{5}{lf3 0}{68}{}
-{64}{Uh... ¡Tomar!  ¡Tú quedar anillo! [Se lo das.]}{}{-4}{in 2804, lf3 0}{54}{in 2804, gf2311 1, lf3 1}
-{65}{¿Cómo sé que sois realmente su hermano?}{}{-4}{lf3 0}{74}{}
+{62}{Hmmm.  Si llevÃ¡is un documento de identificaciÃ³n, os darÃ© el anillo...}{}{5}{lf3 0}{74}{}
+{63}{Creo que es mejor que me vaya ya.  Que tengÃ¡is un buen dÃ­a...}{}{5}{lf3 0}{68}{}
+{64}{Uh... Â¡Tomar!  Â¡TÃº quedar anillo! [Se lo das.]}{}{-4}{in 2804, lf3 0}{54}{in 2804, gf2311 1, lf3 1}
+{65}{Â¿CÃ³mo sÃ© que sois realmente su hermano?}{}{-4}{lf3 0}{74}{}
 {66}{Yo marchar...}{}{-4}{lf3 0}{68}{}
 {67}{E:}{}{1}{lf3 1}{111}{}
-{68}{¡Esperad!  Por favor, ¿puedo quedarme con el anillo?  Parece que él quería que yo lo tuviera... soy su hermano pequeño... él, uh, solía llamarme "chico" todo el tiempo.  [Su voz se resquebraja.  Luego susurra...]  Es todo cuanto tengo para recordarle...}{¡Esperad!  Por favor, ¿puedo quedarme con el anillo?  Parece que él quería que yo lo tuviera... soy su hermano pequeño... él, uh, solía llamarme "chico" todo el tiempo.  [Su voz se resquebraja.  Luego susurra...]  Es todo cuanto tengo para recordarle...}{}{}{}{}
-{69}{Hmmm.  Si lleváis un documento de identificación, os daré el anillo...}{}{5}{}{74}{}
-{70}{Lo siento, pero me lo quedo.  Gracias y buenos días...}{}{5}{}{82}{}
-{71}{¿Cómo saber tú ser hermano de verdad?}{}{-4}{}{74}{}
+{68}{Â¡Esperad!  Por favor, Â¿puedo quedarme con el anillo?  Parece que Ã©l querÃ­a que yo lo tuviera... soy su hermano pequeÃ±o... Ã©l, uh, solÃ­a llamarme "chico" todo el tiempo.  [Su voz se resquebraja.  Luego susurra...]  Es todo cuanto tengo para recordarle...}{Â¡Esperad!  Por favor, Â¿puedo quedarme con el anillo?  Parece que Ã©l querÃ­a que yo lo tuviera... soy su hermano pequeÃ±o... Ã©l, uh, solÃ­a llamarme "chico" todo el tiempo.  [Su voz se resquebraja.  Luego susurra...]  Es todo cuanto tengo para recordarle...}{}{}{}{}
+{69}{Hmmm.  Si llevÃ¡is un documento de identificaciÃ³n, os darÃ© el anillo...}{}{5}{}{74}{}
+{70}{Lo siento, pero me lo quedo.  Gracias y buenos dÃ­as...}{}{5}{}{82}{}
+{71}{Â¿CÃ³mo saber tÃº ser hermano de verdad?}{}{-4}{}{74}{}
 {72}{Yo guardar anillo.  Yo marchar ahora...}{}{-4}{}{82}{}
-{74}{[Parece dolido por tus dudas.]  ¡Señor!  Éste es un momento difícil para mí... no tengo mi pasaporte, lo perdí de camino hacia aquí... [Su rostro refleja enfado, frustración.]  Os agradecería que me entregaseis el anillo, por favor... me pertenece...}{[Parece dolido por tus dudas.]  ¡Señora!  Éste es un momento difícil para mí... no tengo mi pasaporte, lo perdí de camino hacia aquí... [Su rostro refleja enfado, frustración.]  Os agradecería que me entregaseis el anillo, por favor... me pertenece......}{}{}{}{}
+{74}{[Parece dolido por tus dudas.]  Â¡SeÃ±or!  Ã‰ste es un momento difÃ­cil para mÃ­... no tengo mi pasaporte, lo perdÃ­ de camino hacia aquÃ­... [Su rostro refleja enfado, frustraciÃ³n.]  Os agradecerÃ­a que me entregaseis el anillo, por favor... me pertenece...}{[Parece dolido por tus dudas.]  Â¡SeÃ±ora!  Ã‰ste es un momento difÃ­cil para mÃ­... no tengo mi pasaporte, lo perdÃ­ de camino hacia aquÃ­... [Su rostro refleja enfado, frustraciÃ³n.]  Os agradecerÃ­a que me entregaseis el anillo, por favor... me pertenece......}{}{}{}{}
 {75}{Por supuesto.  Tomadlo, por favor... [Se lo das.]}{}{5}{in 2804}{54}{in 2804, gf2311 1, lf3 1}
-{76}{Tal vez podríais describirme detalladamente el anillo...}{}{5}{}{86}{}
-{77}{No. Voy a quedármelo, y se acabó.  Que tengáis un buen día, señor.}{}{5}{}{82}{}
-{78}{Vale... ¡Tomar anillo!}{}{-4}{in 2804}{54}{in 2804, gf2311 1, lf3 1}
-{79}{Uh... ¿Cómo ser anillo?}{}{-4}{}{86}{}
-{80}{No sé... Creer que yo guardar...}{}{-4}{}{82}{}
-{82}{Entiendo.  Bien, señor, no sois un caballero.  Os deseo buenos días.  [Se da la vuelta para marcharse, y luego se vuelve a mirarte.]  Creo que estáis cometiendo un grave error.}{Entiendo.  Bien, no sois una dama.  Os deseo buenos días.  [Se da la vuelta para marcharse, y luego se vuelve a mirarte.]  Creo que estáis cometiendo un grave error.}{}{}{}{}
-{83}{Muy bien.  Que tengáis un buen día...}{}{5}{}{0}{lf2 1, gf2132 1}
+{76}{Tal vez podrÃ­ais describirme detalladamente el anillo...}{}{5}{}{86}{}
+{77}{No. Voy a quedÃ¡rmelo, y se acabÃ³.  Que tengÃ¡is un buen dÃ­a, seÃ±or.}{}{5}{}{82}{}
+{78}{Vale... Â¡Tomar anillo!}{}{-4}{in 2804}{54}{in 2804, gf2311 1, lf3 1}
+{79}{Uh... Â¿CÃ³mo ser anillo?}{}{-4}{}{86}{}
+{80}{No sÃ©... Creer que yo guardar...}{}{-4}{}{82}{}
+{82}{Entiendo.  Bien, seÃ±or, no sois un caballero.  Os deseo buenos dÃ­as.  [Se da la vuelta para marcharse, y luego se vuelve a mirarte.]  Creo que estÃ¡is cometiendo un grave error.}{Entiendo.  Bien, no sois una dama.  Os deseo buenos dÃ­as.  [Se da la vuelta para marcharse, y luego se vuelve a mirarte.]  Creo que estÃ¡is cometiendo un grave error.}{}{}{}{}
+{83}{Muy bien.  Que tengÃ¡is un buen dÃ­a...}{}{5}{}{0}{lf2 1, gf2132 1}
 {84}{E:}{}{-4}{}{0}{lf2 1, gf2132 1}
-{86}{[Su cara enrojece a medida que su nerviosismo aumenta.]  Escuchad, he venido desde muy lejos... Llevo años sin ver ese anillo.  [Aprieta la mandíbula, exhalando el aliento.]  Mirad, os pagaré por él...}{[Su cara enrojece a medida que su nerviosismo aumenta.]  Escuchad, he venido desde muy lejos... Llevo años sin ver ese anillo.  [Aprieta la mandíbula, exhalando el aliento.]  Mirad, os pagaré por él...}{}{}{}{}
-{87}{No... Lleváoslo ya.  [Se lo das.]}{}{5}{in 2804}{101}{in 2804, gf2311 1, lf3 1}
-{88}{¿De dónde habéis venido?  Habéis llegado aquí increíblemente rápido...}{}{5}{}{95}{}
-{89}{¿Cuánto?}{}{5}{in 2804}{123}{}
+{86}{[Su cara enrojece a medida que su nerviosismo aumenta.]  Escuchad, he venido desde muy lejos... Llevo aÃ±os sin ver ese anillo.  [Aprieta la mandÃ­bula, exhalando el aliento.]  Mirad, os pagarÃ© por Ã©l...}{[Su cara enrojece a medida que su nerviosismo aumenta.]  Escuchad, he venido desde muy lejos... Llevo aÃ±os sin ver ese anillo.  [Aprieta la mandÃ­bula, exhalando el aliento.]  Mirad, os pagarÃ© por Ã©l...}{}{}{}{}
+{87}{No... LlevÃ¡oslo ya.  [Se lo das.]}{}{5}{in 2804}{101}{in 2804, gf2311 1, lf3 1}
+{88}{Â¿De dÃ³nde habÃ©is venido?  HabÃ©is llegado aquÃ­ increÃ­blemente rÃ¡pido...}{}{5}{}{95}{}
+{89}{Â¿CuÃ¡nto?}{}{5}{in 2804}{123}{}
 {90}{Esto me aburre.  Me voy ya.}{}{5}{}{82}{}
-{91}{Bah... tú poder quedar anillo.  [Se lo das.]}{}{-4}{in 2804}{101}{in 2804, gf2311 1, lf3 1}
-{92}{¡Sí!  ¡Dinero!  ¡Dinero!  ¿Cuánto?}{}{-4}{}{123}{}
+{91}{Bah... tÃº poder quedar anillo.  [Se lo das.]}{}{-4}{in 2804}{101}{in 2804, gf2311 1, lf3 1}
+{92}{Â¡SÃ­!  Â¡Dinero!  Â¡Dinero!  Â¿CuÃ¡nto?}{}{-4}{}{123}{}
 {93}{Esto aburrido.  Yo marchar ahora...}{}{-4}{}{82}{}
-{95}{[El gnomo abre la boca, como para decir algo, y luego la cierra. Su expresión se vuelve amenazadora, y da un paso hacia delante.]  Os recomiendo que me deis el anillo, amigo.  Aquí sois un desconocido, y podéis tener la certeza de que el alguacil de la ciudad también lo verá así...}{[El gnomo abre la boca, como para decir algo, y luego la cierra. Su expresión se vuelve amenazadora, y da un paso hacia delante.]  Os recomiendo que me deis el anillo, señora.  Aquí sois una desconocida, y podéis tener la certeza de que el alguacil de la ciudad también lo verá así...}{}{}{}{}
-{96}{Quizás deberíamos ir a hablar con él...}{}{5}{}{106}{}
+{95}{[El gnomo abre la boca, como para decir algo, y luego la cierra. Su expresiÃ³n se vuelve amenazadora, y da un paso hacia delante.]  Os recomiendo que me deis el anillo, amigo.  AquÃ­ sois un desconocido, y podÃ©is tener la certeza de que el alguacil de la ciudad tambiÃ©n lo verÃ¡ asÃ­...}{[El gnomo abre la boca, como para decir algo, y luego la cierra. Su expresiÃ³n se vuelve amenazadora, y da un paso hacia delante.]  Os recomiendo que me deis el anillo, seÃ±ora.  AquÃ­ sois una desconocida, y podÃ©is tener la certeza de que el alguacil de la ciudad tambiÃ©n lo verÃ¡ asÃ­...}{}{}{}{}
+{96}{QuizÃ¡s deberÃ­amos ir a hablar con Ã©l...}{}{5}{}{106}{}
 {97}{De acuerdo.  Tomad el anillo ya, y acabemos con esto.  [Se lo das.]}{}{5}{in 2804}{101}{}
-{98}{Igual nosotros ir hablar con él...}{}{-4}{}{106}{}
-{99}{Yo dar anillo así tú callar... [Se lo das.]}{}{-4}{in 2804}{101}{}
-{101}{Gracias.  [Recupera su compostura casi inmediatamente.]  ¿Entiendo que os quedaréis aquí en Colinas Cubiertas?  Estoy seguro de que nos veremos de nuevo...}{Gracias.  [Recupera su compostura casi inmediatamente.]  ¿Entiendo que os quedaréis aquí en Colinas Cubiertas?  Estoy seguro de que nos veremos de nuevo...}{}{}{}{}
-{102}{Puede ser.  Que tengáis un buen día...}{}{5}{}{0}{lf2 1, gf2132 1}
-{103}{Uh, igual.  A-diós.}{}{-4}{}{0}{lf2 1, gf2132 1}
-{106}{[Da otro paso más hacia ti, y luego se echa atrás, al parecer se lo piensa dos veces.]  De acuerdo, desconocido.  Como vos queráis.  Estáis cometiendo un gran error.  Conseguiré ese anillo de una forma u otra...}{[Da otro paso más hacia ti, y luego se echa atrás, al parecer se lo piensa dos veces.]  De acuerdo, desconocida.  Como vos queráis.  Estáis cometiendo un gran error.  Conseguiré ese anillo de una forma u otra...}{}{}{}{}
-{107}{Puede ser.  Os deseo un buen día.}{}{5}{}{0}{lf2 1, gf2132 1}
+{98}{Igual nosotros ir hablar con Ã©l...}{}{-4}{}{106}{}
+{99}{Yo dar anillo asÃ­ tÃº callar... [Se lo das.]}{}{-4}{in 2804}{101}{}
+{101}{Gracias.  [Recupera su compostura casi inmediatamente.]  Â¿Entiendo que os quedarÃ©is aquÃ­ en Colinas Cubiertas?  Estoy seguro de que nos veremos de nuevo...}{Gracias.  [Recupera su compostura casi inmediatamente.]  Â¿Entiendo que os quedarÃ©is aquÃ­ en Colinas Cubiertas?  Estoy seguro de que nos veremos de nuevo...}{}{}{}{}
+{102}{Puede ser.  Que tengÃ¡is un buen dÃ­a...}{}{5}{}{0}{lf2 1, gf2132 1}
+{103}{Uh, igual.  A-diÃ³s.}{}{-4}{}{0}{lf2 1, gf2132 1}
+{106}{[Da otro paso mÃ¡s hacia ti, y luego se echa atrÃ¡s, al parecer se lo piensa dos veces.]  De acuerdo, desconocido.  Como vos querÃ¡is.  EstÃ¡is cometiendo un gran error.  ConseguirÃ© ese anillo de una forma u otra...}{[Da otro paso mÃ¡s hacia ti, y luego se echa atrÃ¡s, al parecer se lo piensa dos veces.]  De acuerdo, desconocida.  Como vos querÃ¡is.  EstÃ¡is cometiendo un gran error.  ConseguirÃ© ese anillo de una forma u otra...}{}{}{}{}
+{107}{Puede ser.  Os deseo un buen dÃ­a.}{}{5}{}{0}{lf2 1, gf2132 1}
 {108}{E:}{}{-4}{}{0}{lf2 1, gf2132 1}
-{111}{[El gnomo te observa durante un momento, al parecer considerando tus palabras.  Luego sonríe, tristemente.]  Bueno, gracias, desconocido.  Lo siento, ¿cómo dijisteis que os llamabais...?}{[El gnomo te observa durante un momento, al parecer considerando tus palabras.  Luego sonríe, tristemente.]  Bueno, gracias, desconocida.  Lo siento, ¿cómo dijisteis que os llamabais...?}{}{}{}{}
+{111}{[El gnomo te observa durante un momento, al parecer considerando tus palabras.  Luego sonrÃ­e, tristemente.]  Bueno, gracias, desconocido.  Lo siento, Â¿cÃ³mo dijisteis que os llamabais...?}{[El gnomo te observa durante un momento, al parecer considerando tus palabras.  Luego sonrÃ­e, tristemente.]  Bueno, gracias, desconocida.  Lo siento, Â¿cÃ³mo dijisteis que os llamabais...?}{}{}{}{}
 {112}{No lo dije, gnomo.}{}{5}{}{}{lf2 1, gf2132 1, re -5, fl 116}
 {113}{Lo siento... Me llamo @PCNAME@.}{}{5}{}{119}{re +5}
-{114}{¡Yo llamar @PCNAME@!}{}{-4}{}{119}{re +5}
-{116}{[Parece desconcertado por tu respuesta.]  ¡Hmmph!  No es necesario ser maleducado, señor.  Supongo que os quedaréis aquí en Colinas Cubiertas.  Estoy seguro de que nos veremos de nuevo...}{[Parece desconcertado por tu respuesta.]  ¡Hmmph!  No es necesario ser maleducada, señora.  Supongo que os quedaréis aquí en Colinas Cubiertas.  Estoy seguro de que nos veremos de nuevo...}{}{}{}{}
-{119}{Un placer conoceros, @PCNAME@.  Me quedaré en la ciudad... Estoy seguro de que nos encontraremos de nuevo...}{Un placer conoceros, @PCNAME@.  Me quedaré en la ciudad... Estoy seguro de que nos encontraremos a ver de nuevo...}{}{}{}{}
+{114}{Â¡Yo llamar @PCNAME@!}{}{-4}{}{119}{re +5}
+{116}{[Parece desconcertado por tu respuesta.]  Â¡Hmmph!  No es necesario ser maleducado, seÃ±or.  Supongo que os quedarÃ©is aquÃ­ en Colinas Cubiertas.  Estoy seguro de que nos veremos de nuevo...}{[Parece desconcertado por tu respuesta.]  Â¡Hmmph!  No es necesario ser maleducada, seÃ±ora.  Supongo que os quedarÃ©is aquÃ­ en Colinas Cubiertas.  Estoy seguro de que nos veremos de nuevo...}{}{}{}{}
+{119}{Un placer conoceros, @PCNAME@.  Me quedarÃ© en la ciudad... Estoy seguro de que nos encontraremos de nuevo...}{Un placer conoceros, @PCNAME@.  Me quedarÃ© en la ciudad... Estoy seguro de que nos encontraremos a ver de nuevo...}{}{}{}{}
 {120}{E:}{}{5}{}{0}{lf2 1, gf2132 1}
 {121}{E:}{}{-4}{}{0}{lf2 1, gf2132 1}
-{123}{[El hombre sonríe.]  Podría pagaros 50 piezas de oro por él...}{[El hombre sonríe.]  Podría pagaros 50 piezas de oro por él...}{}{}{}{}
+{123}{[El hombre sonrÃ­e.]  PodrÃ­a pagaros 50 piezas de oro por Ã©l...}{[El hombre sonrÃ­e.]  PodrÃ­a pagaros 50 piezas de oro por Ã©l...}{}{}{}{}
 {124}{Trato hecho. [Se lo das.]}{}{5}{}{135}{in 2804, $$50, gf2311 1, lf3 1}
-{125}{Os lo daré por 55. [Se lo das.]}{}{5}{ha -5}{135}{in 2804, $$55, gf2311 1, lf3 1}
-{126}{Os lo daré por 60. [Se lo das.]}{}{5}{ha 6, ha -6}{135}{in 2804, $$60, gf2311 1, lf3 1}
-{127}{Os lo daré por 65. [Se lo das.]}{}{5}{ha 7}{135}{in 2804, $$65, gf2311 1, lf3 1}
+{125}{Os lo darÃ© por 55. [Se lo das.]}{}{5}{ha -5}{135}{in 2804, $$55, gf2311 1, lf3 1}
+{126}{Os lo darÃ© por 60. [Se lo das.]}{}{5}{ha 6, ha -6}{135}{in 2804, $$60, gf2311 1, lf3 1}
+{127}{Os lo darÃ© por 65. [Se lo das.]}{}{5}{ha 7}{135}{in 2804, $$65, gf2311 1, lf3 1}
 {128}{Olvidadlo.  Me quedo con el anillo.}{}{5}{}{95}{}
-{129}{¡Va-le! [Se lo das.]}{}{-4}{}{135}{in 2804, $$50, gf2311 1, lf3 1}
-{130}{¡Más! ¡55 de oro! [Se lo das.]}{}{-4}{ha -5}{135}{in 2804, $$55, gf2311 1, lf3 1}
-{131}{¡Más! ¡60 de oro! [Se lo das.]}{}{-4}{ha 6, ha -6}{135}{in 2804, $$60, gf2311 1, lf3 1}
-{132}{¡Más! ¡65 de oro! [Se lo das.]}{}{-4}{ha 7}{135}{in 2804, $$65, gf2311 1, lf3 1}
+{129}{Â¡Va-le! [Se lo das.]}{}{-4}{}{135}{in 2804, $$50, gf2311 1, lf3 1}
+{130}{Â¡MÃ¡s! Â¡55 de oro! [Se lo das.]}{}{-4}{ha -5}{135}{in 2804, $$55, gf2311 1, lf3 1}
+{131}{Â¡MÃ¡s! Â¡60 de oro! [Se lo das.]}{}{-4}{ha 6, ha -6}{135}{in 2804, $$60, gf2311 1, lf3 1}
+{132}{Â¡MÃ¡s! Â¡65 de oro! [Se lo das.]}{}{-4}{ha 7}{135}{in 2804, $$65, gf2311 1, lf3 1}
 {133}{Yo quedar con anillo.}{}{-4}{}{95}{}
-{135}{Hecho.  Muchas gracias.  ¿Os quedaréis aquí en Colinas Cubiertas, supongo?  Estoy seguro de que nos veremos de nuevo...}{Hecho.  Muchas gracias.  ¿Os quedaréis aquí en Colinas Cubiertas, supongo?  Estoy seguro de que nos veremos de nuevo...}{}{}{}{}
+{135}{Hecho.  Muchas gracias.  Â¿Os quedarÃ©is aquÃ­ en Colinas Cubiertas, supongo?  Estoy seguro de que nos veremos de nuevo...}{Hecho.  Muchas gracias.  Â¿Os quedarÃ©is aquÃ­ en Colinas Cubiertas, supongo?  Estoy seguro de que nos veremos de nuevo...}{}{}{}{}
 {136}{E:}{}{5}{}{0}{lf2 1, gf2132 1}
 {137}{E:}{}{-4}{}{0}{lf2 1, gf2132 1}
-{138}{No tenemos más qué hablar, señor.  Tengo asuntos pendientes.  Que tengáis un buen día...}{No tenemos más qué hablar, señora.  Tengo asuntos pendientes.  Que tengáis un buen día...}{}{}{}{}
-{140}{Disculpadme, señor, pero no pude evitar oír cómo le decíais al buen alguacil que sois el único superviviente del IFS Céfiro. ¿Es eso cierto?}{Disculpadme, señora, pero no pude evitar oír cómo le decíais al buen alguacil que sois la única superviviente del IFS Céfiro. ¿Es eso cierto?}{}{}{}{}
-{141}{Sí, lo es.}{}{5}{}{13}{re +5}
-{142}{Ocupaos de vuestros asuntos, señor.}{}{5}{}{7}{re -5}
-{143}{Preferiría no hablar de ello... El suceso me ha traumatizado bastante...}{}{5}{}{7}{}
-{144}{Uh... ¡Sí-í!  ¡Yo en dirigible!}{}{-4}{}{13}{re +5}
+{138}{No tenemos mÃ¡s quÃ© hablar, seÃ±or.  Tengo asuntos pendientes.  Que tengÃ¡is un buen dÃ­a...}{No tenemos mÃ¡s quÃ© hablar, seÃ±ora.  Tengo asuntos pendientes.  Que tengÃ¡is un buen dÃ­a...}{}{}{}{}
+{140}{Disculpadme, seÃ±or, pero no pude evitar oÃ­r cÃ³mo le decÃ­ais al buen alguacil que sois el Ãºnico superviviente del IFS CÃ©firo. Â¿Es eso cierto?}{Disculpadme, seÃ±ora, pero no pude evitar oÃ­r cÃ³mo le decÃ­ais al buen alguacil que sois la Ãºnica superviviente del IFS CÃ©firo. Â¿Es eso cierto?}{}{}{}{}
+{141}{SÃ­, lo es.}{}{5}{}{13}{re +5}
+{142}{Ocupaos de vuestros asuntos, seÃ±or.}{}{5}{}{7}{re -5}
+{143}{PreferirÃ­a no hablar de ello... El suceso me ha traumatizado bastante...}{}{5}{}{7}{}
+{144}{Uh... Â¡SÃ­-Ã­!  Â¡Yo en dirigible!}{}{-4}{}{13}{re +5}
 

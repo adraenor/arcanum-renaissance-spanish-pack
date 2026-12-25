@@ -1,245 +1,245 @@
 {1}{G: 1 23, 2 43, 3 43, 5 43, 6 43}{G: 1 23, 2 43, 3 43, 5 43, 6 43}{}{}{}{ }
 {2}{W:}{}{1}{me 0, re 41}{63}{ }
-{3}{He oído que sois el hombre con quien hablar sobre el Gigante de Aguastranquilas.}{}{5}{qa1043 1, re 41, lf1 0, me 0}{103}{lf1 1 }
+{3}{He oÃ­do que sois el hombre con quien hablar sobre el Gigante de Aguastranquilas.}{}{5}{qa1043 1, re 41, lf1 0, me 0}{103}{lf1 1 }
 {4}{He decidido cazar al Gigante de Aguastranquilas.}{}{5}{re 41 qa1043 1, me 1, lf1 1, lf3 0, ni 5610, lf5 0}{143}{lf3 1 }
-{5}{¿Cómo puedo acercarme lo suficiente al Gigante para poder atraparle?}{}{5}{lf6 1, lf4 0, re 41}{243}{ }
-{6}{¿Dónde puedo encontrar la guarida del Gigante de Aguastranquilas?}{}{5}{lf4 1, lf5 0, re 41}{263}{ }
-{7}{Aún no he localizado al Gigante.}{}{5}{re 41, lf5 1, ni 5610, lf8 0}{266}{ }
-{8}{¿Qué podéis contarme sobre el Gigante de Aguastranquilas?}{}{5}{re 41, lf1 0, qa1043 1, me 1}{93}{lf1 1 }
-{9}{¡Yo he capturado al Gigante, señor! [Le enseñas al gigante enjaulado.]}{}{5}{in 5610, lf8 0, re 41}{268}{ }
+{5}{Â¿CÃ³mo puedo acercarme lo suficiente al Gigante para poder atraparle?}{}{5}{lf6 1, lf4 0, re 41}{243}{ }
+{6}{Â¿DÃ³nde puedo encontrar la guarida del Gigante de Aguastranquilas?}{}{5}{lf4 1, lf5 0, re 41}{263}{ }
+{7}{AÃºn no he localizado al Gigante.}{}{5}{re 41, lf5 1, ni 5610, lf8 0}{266}{ }
+{8}{Â¿QuÃ© podÃ©is contarme sobre el Gigante de Aguastranquilas?}{}{5}{re 41, lf1 0, qa1043 1, me 1}{93}{lf1 1 }
+{9}{Â¡Yo he capturado al Gigante, seÃ±or! [Le enseÃ±as al gigante enjaulado.]}{}{5}{in 5610, lf8 0, re 41}{268}{ }
 {10}{He llevado al... gigante a mi colega, y me dijo que eso es un conejo.}{}{5}{re 41, gf1053 1, gf1054 0}{286}{ }
 {11}{Yo he visto la piel del Gigante de Aguastranquilas en un museo de Tarant.}{}{5}{gf1048 1, lf1 1, re 41, lf11 0}{153}{lf11 1 }
-{12}{El Dr. Fenwick me dijo que eso era un conejo, y que el mismo gigante es un engaño.}{}{5}{re 41, gf1054 1, lf9 0}{301}{lf9 1 }
-{13}{Perdonadme, ¿os estáis dirigiendo a mí?}{}{5}{re -40, ch 15}{313}{re50 }
-{14}{Por favor, señor, solo deseo haceros algunas preguntas, si puede ser.}{}{5}{re -40, ch -14}{326}{re41 }
-{15}{¿Qué es lo que acabáis de tener la audacia de decirme?}{}{5}{re -40}{346}{re -10 }
-{16}{He matado al conejo azul, pero no se transformó en el gigante.}{}{5}{gf2532 1, lf1 1}{415}{re-10 }
-{17}{¿Yo encontrar gigante?}{}{-4}{qa1043 1, lf3 0}{359}{ }
-{18}{¡Yo encontrar gigante!}{}{-4}{in 5610}{365}{ }
+{12}{El Dr. Fenwick me dijo que eso era un conejo, y que el mismo gigante es un engaÃ±o.}{}{5}{re 41, gf1054 1, lf9 0}{301}{lf9 1 }
+{13}{Perdonadme, Â¿os estÃ¡is dirigiendo a mÃ­?}{}{5}{re -40, ch 15}{313}{re50 }
+{14}{Por favor, seÃ±or, solo deseo haceros algunas preguntas, si puede ser.}{}{5}{re -40, ch -14}{326}{re41 }
+{15}{Â¿QuÃ© es lo que acabÃ¡is de tener la audacia de decirme?}{}{5}{re -40}{346}{re -10 }
+{16}{He matado al conejo azul, pero no se transformÃ³ en el gigante.}{}{5}{gf2532 1, lf1 1}{415}{re-10 }
+{17}{Â¿Yo encontrar gigante?}{}{-4}{qa1043 1, lf3 0}{359}{ }
+{18}{Â¡Yo encontrar gigante!}{}{-4}{in 5610}{365}{ }
 {19}{Elfo decir que esto conejo.}{}{-4}{gf1053 1,gf1054 0}{367}{ }
 {20}{Cerebro inteligente de doctor decir que eso falso.}{}{-4}{gf1054 1}{301}{ }
-{21}{¡Yo matar conejo!}{}{-4}{gf2532 1, lf1 1}{415}{re-10 }
+{21}{Â¡Yo matar conejo!}{}{-4}{gf2532 1, lf1 1}{415}{re-10 }
 {22}{E:}{}{1}{}{0}{ }
-{23}{Que interesante. ¿Os molestaría si examino vuestra obra desde algo más de cerca? No tengo muchas oportunidades de estudiar criaturas del reino mágico, sabéis.}{Que interesante. ¿Os molestaría si examino vuestra obra desde algo más de cerca? No tengo muchas oportunidades de estudiar criaturas del reino mágico, sabéis.}{}{}{}{ }
-{24}{En absoluto. ¿Puedo preguntaros quién sois?}{}{5}{me 0}{63}{ }
-{25}{En absoluto. He oído que sois el hombre con quien hablar sobre el Gigante de Aguastranquilas.}{}{5}{qa1043 1, lf1 0, me 0}{103}{ }
-{26}{En absoluto. Estoy aquí por que he decidido cazar al Gigante.}{}{5}{qa1043 1, me 1, lf1 1, lf3 0, ni 5610}{143}{lf3 1 }
-{27}{En absoluto. Aún no he localizado al Gigante.}{}{5}{ lf5 1, ni 5610, lf8 0}{266}{ }
-{28}{En absoluto. ¿Qué podéis contarme sobre el Gigante de Aguastranquilas?}{}{5}{ lf1 0, qa1043 1, me 1}{93}{lf1 1 }
-{29}{¡Yo he capturado al Gigante, señor! [Le enseñas al gigante enjaulado.]}{}{5}{in 5610, lf8 0}{268}{ }
+{23}{Que interesante. Â¿Os molestarÃ­a si examino vuestra obra desde algo mÃ¡s de cerca? No tengo muchas oportunidades de estudiar criaturas del reino mÃ¡gico, sabÃ©is.}{Que interesante. Â¿Os molestarÃ­a si examino vuestra obra desde algo mÃ¡s de cerca? No tengo muchas oportunidades de estudiar criaturas del reino mÃ¡gico, sabÃ©is.}{}{}{}{ }
+{24}{En absoluto. Â¿Puedo preguntaros quiÃ©n sois?}{}{5}{me 0}{63}{ }
+{25}{En absoluto. He oÃ­do que sois el hombre con quien hablar sobre el Gigante de Aguastranquilas.}{}{5}{qa1043 1, lf1 0, me 0}{103}{ }
+{26}{En absoluto. Estoy aquÃ­ por que he decidido cazar al Gigante.}{}{5}{qa1043 1, me 1, lf1 1, lf3 0, ni 5610}{143}{lf3 1 }
+{27}{En absoluto. AÃºn no he localizado al Gigante.}{}{5}{ lf5 1, ni 5610, lf8 0}{266}{ }
+{28}{En absoluto. Â¿QuÃ© podÃ©is contarme sobre el Gigante de Aguastranquilas?}{}{5}{ lf1 0, qa1043 1, me 1}{93}{lf1 1 }
+{29}{Â¡Yo he capturado al Gigante, seÃ±or! [Le enseÃ±as al gigante enjaulado.]}{}{5}{in 5610, lf8 0}{268}{ }
 {30}{He llevado al... "gigante" a mi colega, y dijo que era solo un conejo.}{}{5}{ gf1053 1, gf1054 0}{286}{ }
 {31}{Yo he visto la piel del Gigante de Aguastranquilas en un museo de Tarant.}{}{5}{gf1048 1, lf1 1, lf11 0}{153}{lf11 1 }
-{32}{El Dr. Fenwick me dijo que eso era un conejo, y que el mismo gigante es un engaño.}{}{5}{gf1054 1, lf9 0}{301}{lf9 1 }
-{33}{¿Cómo puedo acercarme lo suficiente al Gigante para poder atraparle?}{}{5}{lf6 1, lf4 0}{243}{ }
-{34}{¿Dónde puedo encontrar la guarida del Gigante de Aguastranquilas?}{}{5}{lf4 1, lf5 0}{263}{ }
+{32}{El Dr. Fenwick me dijo que eso era un conejo, y que el mismo gigante es un engaÃ±o.}{}{5}{gf1054 1, lf9 0}{301}{lf9 1 }
+{33}{Â¿CÃ³mo puedo acercarme lo suficiente al Gigante para poder atraparle?}{}{5}{lf6 1, lf4 0}{243}{ }
+{34}{Â¿DÃ³nde puedo encontrar la guarida del Gigante de Aguastranquilas?}{}{5}{lf4 1, lf5 0}{263}{ }
 {42}{E:}{}{5}{}{0}{ }
-{43}{¡Bravo, señor! Es extraordinariamente raro encontrar a un mago dispuesto a hacer gala de sus mercancías, por decirlo así.}{¡Bravo, señor! Es extraordinariamente raro encontrar a una maga dispuesto a hacer gala de sus mercancías, por decirlo así.}{}{}{}{ }
-{44}{¿Puedo preguntaros quién sois?}{}{5}{me 0}{63}{ }
-{45}{He oído que sois el hombre con quien hablar sobre el Gigante de Aguastranquilas.}{}{5}{qa1043 1, lf1 0, me 0}{103}{ }
+{43}{Â¡Bravo, seÃ±or! Es extraordinariamente raro encontrar a un mago dispuesto a hacer gala de sus mercancÃ­as, por decirlo asÃ­.}{Â¡Bravo, seÃ±or! Es extraordinariamente raro encontrar a una maga dispuesto a hacer gala de sus mercancÃ­as, por decirlo asÃ­.}{}{}{}{ }
+{44}{Â¿Puedo preguntaros quiÃ©n sois?}{}{5}{me 0}{63}{ }
+{45}{He oÃ­do que sois el hombre con quien hablar sobre el Gigante de Aguastranquilas.}{}{5}{qa1043 1, lf1 0, me 0}{103}{ }
 {46}{He decidido cazar al Gigante de Aguastranquilas.}{}{5}{qa1043 1, me 1, lf1 1, lf3 0, ni 5610}{143}{lf3 1 }
-{47}{Aún no he localizado al Gigante.}{}{5}{lf5 1, ni 5610, lf8 0}{266}{ }
-{48}{¿Qué podéis contarme sobre el Gigante de Aguastranquilas?}{}{5}{ lf1 0, qa1043 1, me 1}{93}{lf1 1 }
-{49}{¡Yo he capturado al Gigante, señor! [Le enseñas al gigante enjaulado.]}{}{5}{in 5610, lf8 0}{268}{ }
+{47}{AÃºn no he localizado al Gigante.}{}{5}{lf5 1, ni 5610, lf8 0}{266}{ }
+{48}{Â¿QuÃ© podÃ©is contarme sobre el Gigante de Aguastranquilas?}{}{5}{ lf1 0, qa1043 1, me 1}{93}{lf1 1 }
+{49}{Â¡Yo he capturado al Gigante, seÃ±or! [Le enseÃ±as al gigante enjaulado.]}{}{5}{in 5610, lf8 0}{268}{ }
 {50}{He llevado al... gigante a mi colega, y me dijo que eso es un conejo.}{}{5}{ gf1053 1, gf1054 0}{286}{ }
 {51}{Yo he visto la piel del Gigante de Aguastranquilas en un museo de Tarant.}{}{5}{gf1048 1, lf1 1, lf11 0}{153}{lf11 1 }
-{52}{El Dr. Fenwick me dijo que eso era un conejo, y que el mismo gigante es un engaño.}{}{5}{gf1054 1, lf9 0}{301}{lf9 1 }
-{53}{¿Cómo puedo acercarme lo suficiente al Gigante para poder atraparle?}{}{5}{lf6 1, lf4 0}{243}{ }
-{54}{¿Dónde puedo encontrar la guarida del Gigante de Aguastranquilas?}{}{5}{lf4 1, lf5 0}{263}{ }
+{52}{El Dr. Fenwick me dijo que eso era un conejo, y que el mismo gigante es un engaÃ±o.}{}{5}{gf1054 1, lf9 0}{301}{lf9 1 }
+{53}{Â¿CÃ³mo puedo acercarme lo suficiente al Gigante para poder atraparle?}{}{5}{lf6 1, lf4 0}{243}{ }
+{54}{Â¿DÃ³nde puedo encontrar la guarida del Gigante de Aguastranquilas?}{}{5}{lf4 1, lf5 0}{263}{ }
 {62}{E:}{}{5}{}{0}{ }
-{63}{Stanley Xavier Hippington, renombrado criptozoólogo, a vuestro servicio.}{Stanley Xavier Hippington, renombrado criptozoólogo, a vuestro servicio.}{}{}{}{ }
-{64}{¿Criptozoólogo? ¿Qué es eso?}{}{5}{}{73}{ }
-{65}{¿Criptozoólogo? ¿Alguien que estudia bestias imaginarias?}{}{15}{}{83}{ }
-{66}{He oído que sois el hombre con quien hablar sobre el Gigante de Aguastranquilas.}{}{5}{qa1043 1}{103}{ }
-{67}{¿Kyptozo que más?}{}{-4}{}{351}{ }
+{63}{Stanley Xavier Hippington, renombrado criptozoÃ³logo, a vuestro servicio.}{Stanley Xavier Hippington, renombrado criptozoÃ³logo, a vuestro servicio.}{}{}{}{ }
+{64}{Â¿CriptozoÃ³logo? Â¿QuÃ© es eso?}{}{5}{}{73}{ }
+{65}{Â¿CriptozoÃ³logo? Â¿Alguien que estudia bestias imaginarias?}{}{15}{}{83}{ }
+{66}{He oÃ­do que sois el hombre con quien hablar sobre el Gigante de Aguastranquilas.}{}{5}{qa1043 1}{103}{ }
+{67}{Â¿Kyptozo que mÃ¡s?}{}{-4}{}{351}{ }
 {71}{Bupi.}{}{-4}{}{0}{ }
 {72}{E:}{}{5}{}{0}{ }
-{73}{Un criptozoólogo es alguien que estudia a las criaturas demasiado escurridizas para ser capturadas o de las que ni siquiera tenemos pruebas de su propia existencia. En mi caso, resulta que soy un experto en el Gigantopithecus Arcanus, más comúnmente conocido como Gigante de Aguastranquilas.}{Un criptozoólogo es alguien que estudia a las criaturas demasiado escurridizas para ser capturadas o de las que ni siquiera tenemos pruebas de su propia existencia. En mi caso, resulta que soy un experto en el Gigantopithecus Arcanus, más comúnmente conocido como Gigante de Aguastranquilas.}{}{}{}{ }
-{74}{¿Demasiado escurridizas? ¿Es que el Gigante de Aguastranquilas no es un engaño?}{}{10}{}{83}{ }
-{75}{¿El Gigante de Aguastranquilas?}{}{5}{lf1 0}{93}{lf1 1 }
+{73}{Un criptozoÃ³logo es alguien que estudia a las criaturas demasiado escurridizas para ser capturadas o de las que ni siquiera tenemos pruebas de su propia existencia. En mi caso, resulta que soy un experto en el Gigantopithecus Arcanus, mÃ¡s comÃºnmente conocido como Gigante de Aguastranquilas.}{Un criptozoÃ³logo es alguien que estudia a las criaturas demasiado escurridizas para ser capturadas o de las que ni siquiera tenemos pruebas de su propia existencia. En mi caso, resulta que soy un experto en el Gigantopithecus Arcanus, mÃ¡s comÃºnmente conocido como Gigante de Aguastranquilas.}{}{}{}{ }
+{74}{Â¿Demasiado escurridizas? Â¿Es que el Gigante de Aguastranquilas no es un engaÃ±o?}{}{10}{}{83}{ }
+{75}{Â¿El Gigante de Aguastranquilas?}{}{5}{lf1 0}{93}{lf1 1 }
 {77}{Yo he visto la piel del Gigante de Aguastranquilas en un museo de Tarant.}{}{5}{gf1048 1, lf11 0}{153}{lf11 1 }
-{81}{Creía que eso era alguien que no era demasiado prometedor para ser un zoólogo de verdad.}{}{8}{ch10}{83}{re -5 }
+{81}{CreÃ­a que eso era alguien que no era demasiado prometedor para ser un zoÃ³logo de verdad.}{}{8}{ch10}{83}{re -5 }
 {82}{Es un placer conoceros, pero he de continuar mi camino.}{}{5}{}{0}{ }
-{83}{La mayoría de la gente es incapaz de comprender la diligencia y paciencia necesarias para estudiar a las criaturas de este tipo. No comprenden los largos años que lleva reunir pruebas auténticas y verificables. Pero, como podéis ver a vuestro alrededor, tengo toda una colección de pruebas.}{La mayoría de la gente es incapaz de comprender la diligencia y paciencia necesarias para estudiar a las criaturas de este tipo. No comprenden los largos años que lleva reunir pruebas auténticas y verificables. Pero, como podéis ver a vuestro alrededor, tengo toda una colección de pruebas.}{}{}{}{ }
-{84}{¿Qué pruebas?}{}{5}{}{123}{ }
+{83}{La mayorÃ­a de la gente es incapaz de comprender la diligencia y paciencia necesarias para estudiar a las criaturas de este tipo. No comprenden los largos aÃ±os que lleva reunir pruebas autÃ©nticas y verificables. Pero, como podÃ©is ver a vuestro alrededor, tengo toda una colecciÃ³n de pruebas.}{La mayorÃ­a de la gente es incapaz de comprender la diligencia y paciencia necesarias para estudiar a las criaturas de este tipo. No comprenden los largos aÃ±os que lleva reunir pruebas autÃ©nticas y verificables. Pero, como podÃ©is ver a vuestro alrededor, tengo toda una colecciÃ³n de pruebas.}{}{}{}{ }
+{84}{Â¿QuÃ© pruebas?}{}{5}{}{123}{ }
 {85}{Tengo que capturar al Gigante de Aguastranquilas.}{}{5}{qa1043 1}{133}{ }
-{86}{¿Qué podéis contarme sobre él?}{}{5}{}{93}{ }
+{86}{Â¿QuÃ© podÃ©is contarme sobre Ã©l?}{}{5}{}{93}{ }
 {92}{E:}{}{5}{}{0}{ }
-{93}{El Gigante de Aguastranquilas, Gigantopithecus Arcanus, es una especie de gigante extremadamente primitiva que se creía ya extinguida hace 25.000 años.  Era una ramificación bastante rara del género Gigantopithecus.}{El Gigante de Aguastranquilas, Gigantopithecus Arcanus, es una especie de gigante extremadamente primitiva que se creía ya extinguida hace 25.000 años.  Era una ramificación bastante rara del género Gigantopithecus.}{}{}{}{lf1 1 }
-{94}{¿Rara? ¿En qué?}{}{5}{}{113}{ }
-{96}{Había oído que hay un debate sobre si realmente existió alguna vez.}{}{13}{}{163}{ }
+{93}{El Gigante de Aguastranquilas, Gigantopithecus Arcanus, es una especie de gigante extremadamente primitiva que se creÃ­a ya extinguida hace 25.000 aÃ±os.  Era una ramificaciÃ³n bastante rara del gÃ©nero Gigantopithecus.}{El Gigante de Aguastranquilas, Gigantopithecus Arcanus, es una especie de gigante extremadamente primitiva que se creÃ­a ya extinguida hace 25.000 aÃ±os.  Era una ramificaciÃ³n bastante rara del gÃ©nero Gigantopithecus.}{}{}{}{lf1 1 }
+{94}{Â¿Rara? Â¿En quÃ©?}{}{5}{}{113}{ }
+{96}{HabÃ­a oÃ­do que hay un debate sobre si realmente existiÃ³ alguna vez.}{}{13}{}{163}{ }
 {97}{Yo he visto la piel del Gigante de Aguastranquilas en un museo de Tarant.}{}{5}{gf1048 1}{153}{ }
-{103}{Así es. Yo soy la máxima autoridad en lo concerniente al Gigante de Aguastranquilas. He hecho del rastreo de esta bestia, el trabajo de toda mi vida.}{Así es. Yo soy la máxima autoridad en lo concerniente al Gigante de Aguastranquilas. He hecho del rastreo de esta bestia, el trabajo de toda mi vida.}{}{}{}{ }
-{104}{¿Y qué es, en realidad?}{}{5}{}{93}{ }
+{103}{AsÃ­ es. Yo soy la mÃ¡xima autoridad en lo concerniente al Gigante de Aguastranquilas. He hecho del rastreo de esta bestia, el trabajo de toda mi vida.}{AsÃ­ es. Yo soy la mÃ¡xima autoridad en lo concerniente al Gigante de Aguastranquilas. He hecho del rastreo de esta bestia, el trabajo de toda mi vida.}{}{}{}{ }
+{104}{Â¿Y quÃ© es, en realidad?}{}{5}{}{93}{ }
 {112}{E:}{}{5}{}{0}{ }
-{113}{Bien, aparte del hecho de que era extraordinariamente hirsuto para un gigante, tenía unos largos cuernos. Pero el aspecto más fascinante del Gigantopithecus Arcanus era su habilidad para cambiar de forma.}{Bien, aparte del hecho de que era extraordinariamente hirsuto para un gigante, tenía unos largos cuernos. Pero el aspecto más fascinante del Gigantopithecus Arcanus era su habilidad para cambiar de forma.}{}{}{}{lf2 1 }
+{113}{Bien, aparte del hecho de que era extraordinariamente hirsuto para un gigante, tenÃ­a unos largos cuernos. Pero el aspecto mÃ¡s fascinante del Gigantopithecus Arcanus era su habilidad para cambiar de forma.}{Bien, aparte del hecho de que era extraordinariamente hirsuto para un gigante, tenÃ­a unos largos cuernos. Pero el aspecto mÃ¡s fascinante del Gigantopithecus Arcanus era su habilidad para cambiar de forma.}{}{}{}{lf2 1 }
 {114}{Necesito capturarlo.}{}{5}{qa 1043 1}{143}{ }
-{115}{¿Hirsuto? ¿Qué quiere decir eso?}{}{5}{lf12 0}{378}{lf12 1 }
-{122}{Gracias por la información. He de irme.}{}{5}{}{0}{ }
-{123}{He reunido toda una gran cantidad de muestras de pelo, excrementos, y moldes completos y parciales de huellas. ¡Sin mencionar los numerosos testimonios de personas que aseguran haber visto a la bestia con sus propios ojos!}{He reunido toda una gran cantidad de muestras de pelo, excrementos, y moldes completos y parciales de huellas. ¡Sin mencionar los numerosos testimonios de personas que aseguran haber visto a la bestia con sus propios ojos!}{}{}{}{ }
-{124}{¿Qué podéis contarme sobre él?}{}{5}{}{93}{ }
-{133}{¿Capturarlo? ¿Sabéis algo sobre él siquiera?}{¿Capturarlo? ¿Sabéis algo sobre él siquiera?}{}{}{}{ }
-{134}{En realidad, no. ¿Qué podéis contarme sobre él?}{}{5}{}{93}{ }
-{135}{¿No era una especie primitiva de gigante? ¿Qué más hay que saber?}{}{12}{}{113}{ }
+{115}{Â¿Hirsuto? Â¿QuÃ© quiere decir eso?}{}{5}{lf12 0}{378}{lf12 1 }
+{122}{Gracias por la informaciÃ³n. He de irme.}{}{5}{}{0}{ }
+{123}{He reunido toda una gran cantidad de muestras de pelo, excrementos, y moldes completos y parciales de huellas. Â¡Sin mencionar los numerosos testimonios de personas que aseguran haber visto a la bestia con sus propios ojos!}{He reunido toda una gran cantidad de muestras de pelo, excrementos, y moldes completos y parciales de huellas. Â¡Sin mencionar los numerosos testimonios de personas que aseguran haber visto a la bestia con sus propios ojos!}{}{}{}{ }
+{124}{Â¿QuÃ© podÃ©is contarme sobre Ã©l?}{}{5}{}{93}{ }
+{133}{Â¿Capturarlo? Â¿SabÃ©is algo sobre Ã©l siquiera?}{Â¿Capturarlo? Â¿SabÃ©is algo sobre Ã©l siquiera?}{}{}{}{ }
+{134}{En realidad, no. Â¿QuÃ© podÃ©is contarme sobre Ã©l?}{}{5}{}{93}{ }
+{135}{Â¿No era una especie primitiva de gigante? Â¿QuÃ© mÃ¡s hay que saber?}{}{12}{}{113}{ }
 {136}{Todo lo que necesito saber es como atraparlo.}{}{5}{lf2 1}{143}{ }
-{143}{De acuerdo entonces, ya es bastante fortuito para ambos que me hayáis buscado. La mayoría de la gente cree que la captura del Gigante de Aguastranquilas sería algo imposible, pero yo he encontrado una manera. He seguido su rastro hasta su guarida, y he estado buscando a un cazador de caza mayor para llevar a cabo mi plan.}{De acuerdo entonces, ya es bastante fortuito para ambos que me hayáis buscado. La mayoría de la gente cree que la captura del Gigante de Aguastranquilas sería algo imposible, pero yo he encontrado una manera. He seguido su rastro hasta su guarida, y he estado buscando a un cazador de caza mayor para llevar a cabo mi plan.}{}{}{}{ }
-{144}{¿Por qué se necesita a un cazador de caza mayor? ¿No podéis hacerlo vos mismo?}{}{5}{}{173}{ }
+{143}{De acuerdo entonces, ya es bastante fortuito para ambos que me hayÃ¡is buscado. La mayorÃ­a de la gente cree que la captura del Gigante de Aguastranquilas serÃ­a algo imposible, pero yo he encontrado una manera. He seguido su rastro hasta su guarida, y he estado buscando a un cazador de caza mayor para llevar a cabo mi plan.}{De acuerdo entonces, ya es bastante fortuito para ambos que me hayÃ¡is buscado. La mayorÃ­a de la gente cree que la captura del Gigante de Aguastranquilas serÃ­a algo imposible, pero yo he encontrado una manera. He seguido su rastro hasta su guarida, y he estado buscando a un cazador de caza mayor para llevar a cabo mi plan.}{}{}{}{ }
+{144}{Â¿Por quÃ© se necesita a un cazador de caza mayor? Â¿No podÃ©is hacerlo vos mismo?}{}{5}{}{173}{ }
 {145}{Decidme que hay que hacer.}{}{5}{}{193}{ }
-{153}{Sí, yo también lo he visto. Algo bastante divertido, de hecho. Evidentemente es un fraude, cosido a partir de viejas pieles de oso apolilladas junto con unos falsos cuernos unidos con pegamento a su cabeza para que den el pego.}{Sí, yo también lo he visto. Algo bastante divertido, de hecho. Evidentemente es un fraude, cosido a partir de viejas pieles de oso apolilladas junto con unos falsos cuernos unidos con pegamento a su cabeza para que den el pego.}{}{}{}{ }
-{154}{Lo sospechaba. ¿Qué podéis contarme del verdadero Gigante?}{}{5}{lf1 0, lf2 0}{93}{ }
-{155}{Ya veo. ¿Qué hace tan único al Gigante de Aguastranquilas?}{}{5}{lf1 1, lf2 0}{113}{ }
+{153}{SÃ­, yo tambiÃ©n lo he visto. Algo bastante divertido, de hecho. Evidentemente es un fraude, cosido a partir de viejas pieles de oso apolilladas junto con unos falsos cuernos unidos con pegamento a su cabeza para que den el pego.}{SÃ­, yo tambiÃ©n lo he visto. Algo bastante divertido, de hecho. Evidentemente es un fraude, cosido a partir de viejas pieles de oso apolilladas junto con unos falsos cuernos unidos con pegamento a su cabeza para que den el pego.}{}{}{}{ }
+{154}{Lo sospechaba. Â¿QuÃ© podÃ©is contarme del verdadero Gigante?}{}{5}{lf1 0, lf2 0}{93}{ }
+{155}{Ya veo. Â¿QuÃ© hace tan Ãºnico al Gigante de Aguastranquilas?}{}{5}{lf1 1, lf2 0}{113}{ }
 {156}{He decidido cazar al Gigante de Aguastranquilas.}{}{5}{lf2 1}{143}{ }
 {162}{Interesante. Bien, he de irme.}{}{5}{}{0}{ }
-{163}{Alguno de mis colegas peor informados todavía podría mantener esa posición, pero aquellos que se hallan en cabeza de este campo del conocimiento no albergan dudas de que el Gigantopithecus Arcanus es una especie auténtica. Lo que ahora se debate es si queda alguno con vida.}{Alguno de mis colegas peor informados todavía podría mantener esa posición, pero aquellos que se hallan en cabeza de este campo del conocimiento no albergan dudas de que el Gigantopithecus Arcanus es una especie auténtica. Lo que ahora se debate es si queda alguno con vida.}{}{}{}{ }
-{164}{¿Qué la hace tan única sobre todas las demás especies de gigantes?}{}{5}{}{113}{ }
-{173}{Desearía tener las cualidades necesarias para poder llevar a cabo yo mismo la captura de la bestia, pero yo solamente soy un científico. El Gigante es un animal peligroso, y solo los cazadores más fuertes y experimentados podrían tener una oportunidad siquiera contra su temible ataque.}{Desearía tener las cualidades necesarias para poder llevar a cabo yo mismo la captura de la bestia, pero yo solamente soy un científico. El Gigante es un animal peligroso, y solo los cazadores más fuertes y experimentados podrían tener una oportunidad siquiera contra su temible ataque.}{}{}{}{ }
-{174}{Me temo que eso me excluye a mí. ¿No podemos conseguir a alguien más para que lo haga?}{}{5}{}{183}{ }
+{163}{Alguno de mis colegas peor informados todavÃ­a podrÃ­a mantener esa posiciÃ³n, pero aquellos que se hallan en cabeza de este campo del conocimiento no albergan dudas de que el Gigantopithecus Arcanus es una especie autÃ©ntica. Lo que ahora se debate es si queda alguno con vida.}{Alguno de mis colegas peor informados todavÃ­a podrÃ­a mantener esa posiciÃ³n, pero aquellos que se hallan en cabeza de este campo del conocimiento no albergan dudas de que el Gigantopithecus Arcanus es una especie autÃ©ntica. Lo que ahora se debate es si queda alguno con vida.}{}{}{}{ }
+{164}{Â¿QuÃ© la hace tan Ãºnica sobre todas las demÃ¡s especies de gigantes?}{}{5}{}{113}{ }
+{173}{DesearÃ­a tener las cualidades necesarias para poder llevar a cabo yo mismo la captura de la bestia, pero yo solamente soy un cientÃ­fico. El Gigante es un animal peligroso, y solo los cazadores mÃ¡s fuertes y experimentados podrÃ­an tener una oportunidad siquiera contra su temible ataque.}{DesearÃ­a tener las cualidades necesarias para poder llevar a cabo yo mismo la captura de la bestia, pero yo solamente soy un cientÃ­fico. El Gigante es un animal peligroso, y solo los cazadores mÃ¡s fuertes y experimentados podrÃ­an tener una oportunidad siquiera contra su temible ataque.}{}{}{}{ }
+{174}{Me temo que eso me excluye a mÃ­. Â¿No podemos conseguir a alguien mÃ¡s para que lo haga?}{}{5}{}{183}{ }
 {175}{Decidme lo que se tiene que hacer para capturarlo.}{}{5}{}{193}{ }
-{176}{Eso parece apasionante, pero debo partir. Buenos días.}{}{5}{}{0}{ }
-{183}{He estado buscando al individuo adecuado para llevar a cabo esta tarea desde hace algún tiempo, pero sin resultado.}{He estado buscando al individuo adecuado para llevar a cabo esta tarea desde hace algún tiempo, pero sin resultado.}{}{}{}{ }
-{184}{Bien, supongo que eso no me deja elección. Lo haré.}{}{5}{}{193}{ }
-{185}{Os deseo suerte en vuestra búsqueda. Buenos días.}{}{5}{}{0}{ }
-{193}{¡Excelente! Tenía hecha una trampa especial por aquí, en algún sitio... ¡Ah! ¡Aqui esta! Utilizadla para atrapar al gigante. [Te entrega una trampa pequeña .]}{¡Excelente! Tenía hecha una trampa especial por aquí, en algún sitio... ¡Ah! ¡Aqui esta! Utilizadla para atrapar al gigante. [Te entrega una trampa pequeña .]}{}{}{}{in -5609, lf6 1 }
-{194}{Esta trampa es ridículamente pequeña. ¿Cómo puedo atrapar a un gigante con esto?}{}{5}{}{203}{ }
-{203}{Ésa es la belleza del plan. Nos aprovechamos de las habilidades únicas para cambiar de forma del gigante. Mantener a una criatura de ese tamaño conlleva una enorme cantidad de alimento, así que se transforma en una criatura de un tamaño relativamente pequeño para conservar su energía siempre que está a salvo en su guarida.}{Ésa es la belleza del plan. Nos aprovechamos de las habilidades únicas para cambiar de forma del gigante. Mantener a una criatura de ese tamaño conlleva una enorme cantidad de alimento, así que se transforma en una criatura de un tamaño relativamente pequeño para conservar su energía siempre que está a salvo en su guarida.}{}{}{}{ }
-{204}{¿Entonces, solamente tengo que acercarme sigilosamente a él y usar esta trampa? Parece fácil.}{}{5}{}{213}{ }
-{205}{¿Cómo sabré si ésa es la criatura cuando está en su forma pequeña?}{}{5}{lf7 0}{223}{ }
-{213}{Será fácil, siempre y cuando la criatura no se percate de vuestra presencia. Por eso se necesita a un cazador experto para este trabajo. Por que si os olfatea, os oye, o llega a presentir vuestra presencia siquiera, cambiará inmediatamente a su tamaño real y atacará con ferocidad.}{Será fácil, siempre y cuando la criatura no se percate de vuestra presencia. Por eso se necesita a un cazador experto para este trabajo. Por que si os olfatea, os oye, o llega a presentir vuestra presencia siquiera, cambiará inmediatamente a su tamaño real y atacará con ferocidad.}{}{}{}{ }
-{214}{¿Cómo se supone que conseguiré acercarme lo suficiente como para encerrarle en la trampa, entonces?}{}{5}{lf4 0}{243}{ }
-{215}{¿Cómo sabré si ésa es la criatura cuando está en su forma pequeña?}{}{5}{lf7 0}{223}{ }
-{222}{Todo esto es tan agobiante. Tendré que pensar más en ello. Buenos días.}{}{5}{}{0}{ }
-{223}{¡Sorprendentemente, tiene un enorme parecido a un conejo! La única característica distintiva para diferenciarlo de los conejos comunes es que es de color azul.}{¡Sorprendentemente, tiene un enorme parecido a un conejo! La única característica distintiva para diferenciarlo de los conejos comunes es que es de color azul.}{}{}{}{lf7 1, gf1091 1 }
-{224}{¿Un conejo? ¡Debéis estar bromeando! Es una broma, ¿no?}{}{5}{}{233}{ }
-{225}{¿Cómo podré acercarme lo suficiente para atraparla sin asustarla?}{}{5}{lf4 0}{243}{ }
-{226}{¿Y qué evitará que recupere su enorme tamaño después de haber sido capturada?}{}{5}{lf4 0}{271}{ }
-{227}{Ya la he matado, pero no se transformó en el gigante.}{}{5}{gf2532 1}{415}{ }
-{232}{Todo esto es tan agobiante. Tendré que pensar más en ello. Buenos días.}{}{5}{}{0}{ }
-{233}{No es ninguna broma, y no deberíais considerarla como tal. Su forma pequeña, además de conservar sus energías, la usa también para para acechar a sus presas sin levantar sospechas, ya que el gigante no es de las criaturas más rápidas cuando adopta su enorme tamaño. De manera que si lo asustáis, os sugiero que salgáis corriendo, ya que es posible que podáis dejarlo atrás.}{No es ninguna broma, y no deberíais considerarla como tal. Su forma pequeña, además de conservar sus energías, la usa también para para acechar a sus presas sin levantar sospechas, ya que el gigante no es de las criaturas más rápidas cuando adopta su enorme tamaño. De manera que si lo asustáis, os sugiero que salgáis corriendo, ya que es posible que podáis dejarlo atrás.}{}{}{}{ }
-{234}{¿Cómo podré acercarme lo suficiente para atraparla sin asustarla?}{}{5}{lf4 0}{243}{ }
-{235}{¿Adónde he de ir para encontrarlo?}{}{5}{lf4 1}{263}{ }
-{236}{¿Y qué evitará que recupere su enorme tamaño después de haber sido capturada?}{}{5}{lf4 0}{271}{ }
-{243}{Aquí tenéis una esencia que podéis usar para camuflar vuestro olor hacia ella. Os sugiero que os despojéis de cualquier tipo de armadura que llevéis y uséis esto antes de aproximaros. Seréis mucho más sigiloso sin armadura, y si lo asustáis, hay también una pequeña posibilidad de que no os vea como una amenaza.}{Aquí tenéis una esencia que podéis usar para camuflar vuestro olor hacia ella. Os sugiero que os despojéis de cualquier tipo de armadura que llevéis y uséis esto antes de aproximaros. Seréis mucho más sigilosa sin armadura, y si lo asustáis, hay también una pequeña posibilidad de que no os vea como una amenaza.}{}{}{}{in -3610, lf4 1, ru2028 }
-{244}{¿Adónde he de ir para encontrarlo?}{}{5}{lf7 1}{263}{ }
+{176}{Eso parece apasionante, pero debo partir. Buenos dÃ­as.}{}{5}{}{0}{ }
+{183}{He estado buscando al individuo adecuado para llevar a cabo esta tarea desde hace algÃºn tiempo, pero sin resultado.}{He estado buscando al individuo adecuado para llevar a cabo esta tarea desde hace algÃºn tiempo, pero sin resultado.}{}{}{}{ }
+{184}{Bien, supongo que eso no me deja elecciÃ³n. Lo harÃ©.}{}{5}{}{193}{ }
+{185}{Os deseo suerte en vuestra bÃºsqueda. Buenos dÃ­as.}{}{5}{}{0}{ }
+{193}{Â¡Excelente! TenÃ­a hecha una trampa especial por aquÃ­, en algÃºn sitio... Â¡Ah! Â¡Aqui esta! Utilizadla para atrapar al gigante. [Te entrega una trampa pequeÃ±a .]}{Â¡Excelente! TenÃ­a hecha una trampa especial por aquÃ­, en algÃºn sitio... Â¡Ah! Â¡Aqui esta! Utilizadla para atrapar al gigante. [Te entrega una trampa pequeÃ±a .]}{}{}{}{in -5609, lf6 1 }
+{194}{Esta trampa es ridÃ­culamente pequeÃ±a. Â¿CÃ³mo puedo atrapar a un gigante con esto?}{}{5}{}{203}{ }
+{203}{Ã‰sa es la belleza del plan. Nos aprovechamos de las habilidades Ãºnicas para cambiar de forma del gigante. Mantener a una criatura de ese tamaÃ±o conlleva una enorme cantidad de alimento, asÃ­ que se transforma en una criatura de un tamaÃ±o relativamente pequeÃ±o para conservar su energÃ­a siempre que estÃ¡ a salvo en su guarida.}{Ã‰sa es la belleza del plan. Nos aprovechamos de las habilidades Ãºnicas para cambiar de forma del gigante. Mantener a una criatura de ese tamaÃ±o conlleva una enorme cantidad de alimento, asÃ­ que se transforma en una criatura de un tamaÃ±o relativamente pequeÃ±o para conservar su energÃ­a siempre que estÃ¡ a salvo en su guarida.}{}{}{}{ }
+{204}{Â¿Entonces, solamente tengo que acercarme sigilosamente a Ã©l y usar esta trampa? Parece fÃ¡cil.}{}{5}{}{213}{ }
+{205}{Â¿CÃ³mo sabrÃ© si Ã©sa es la criatura cuando estÃ¡ en su forma pequeÃ±a?}{}{5}{lf7 0}{223}{ }
+{213}{SerÃ¡ fÃ¡cil, siempre y cuando la criatura no se percate de vuestra presencia. Por eso se necesita a un cazador experto para este trabajo. Por que si os olfatea, os oye, o llega a presentir vuestra presencia siquiera, cambiarÃ¡ inmediatamente a su tamaÃ±o real y atacarÃ¡ con ferocidad.}{SerÃ¡ fÃ¡cil, siempre y cuando la criatura no se percate de vuestra presencia. Por eso se necesita a un cazador experto para este trabajo. Por que si os olfatea, os oye, o llega a presentir vuestra presencia siquiera, cambiarÃ¡ inmediatamente a su tamaÃ±o real y atacarÃ¡ con ferocidad.}{}{}{}{ }
+{214}{Â¿CÃ³mo se supone que conseguirÃ© acercarme lo suficiente como para encerrarle en la trampa, entonces?}{}{5}{lf4 0}{243}{ }
+{215}{Â¿CÃ³mo sabrÃ© si Ã©sa es la criatura cuando estÃ¡ en su forma pequeÃ±a?}{}{5}{lf7 0}{223}{ }
+{222}{Todo esto es tan agobiante. TendrÃ© que pensar mÃ¡s en ello. Buenos dÃ­as.}{}{5}{}{0}{ }
+{223}{Â¡Sorprendentemente, tiene un enorme parecido a un conejo! La Ãºnica caracterÃ­stica distintiva para diferenciarlo de los conejos comunes es que es de color azul.}{Â¡Sorprendentemente, tiene un enorme parecido a un conejo! La Ãºnica caracterÃ­stica distintiva para diferenciarlo de los conejos comunes es que es de color azul.}{}{}{}{lf7 1, gf1091 1 }
+{224}{Â¿Un conejo? Â¡DebÃ©is estar bromeando! Es una broma, Â¿no?}{}{5}{}{233}{ }
+{225}{Â¿CÃ³mo podrÃ© acercarme lo suficiente para atraparla sin asustarla?}{}{5}{lf4 0}{243}{ }
+{226}{Â¿Y quÃ© evitarÃ¡ que recupere su enorme tamaÃ±o despuÃ©s de haber sido capturada?}{}{5}{lf4 0}{271}{ }
+{227}{Ya la he matado, pero no se transformÃ³ en el gigante.}{}{5}{gf2532 1}{415}{ }
+{232}{Todo esto es tan agobiante. TendrÃ© que pensar mÃ¡s en ello. Buenos dÃ­as.}{}{5}{}{0}{ }
+{233}{No es ninguna broma, y no deberÃ­ais considerarla como tal. Su forma pequeÃ±a, ademÃ¡s de conservar sus energÃ­as, la usa tambiÃ©n para para acechar a sus presas sin levantar sospechas, ya que el gigante no es de las criaturas mÃ¡s rÃ¡pidas cuando adopta su enorme tamaÃ±o. De manera que si lo asustÃ¡is, os sugiero que salgÃ¡is corriendo, ya que es posible que podÃ¡is dejarlo atrÃ¡s.}{No es ninguna broma, y no deberÃ­ais considerarla como tal. Su forma pequeÃ±a, ademÃ¡s de conservar sus energÃ­as, la usa tambiÃ©n para para acechar a sus presas sin levantar sospechas, ya que el gigante no es de las criaturas mÃ¡s rÃ¡pidas cuando adopta su enorme tamaÃ±o. De manera que si lo asustÃ¡is, os sugiero que salgÃ¡is corriendo, ya que es posible que podÃ¡is dejarlo atrÃ¡s.}{}{}{}{ }
+{234}{Â¿CÃ³mo podrÃ© acercarme lo suficiente para atraparla sin asustarla?}{}{5}{lf4 0}{243}{ }
+{235}{Â¿AdÃ³nde he de ir para encontrarlo?}{}{5}{lf4 1}{263}{ }
+{236}{Â¿Y quÃ© evitarÃ¡ que recupere su enorme tamaÃ±o despuÃ©s de haber sido capturada?}{}{5}{lf4 0}{271}{ }
+{243}{AquÃ­ tenÃ©is una esencia que podÃ©is usar para camuflar vuestro olor hacia ella. Os sugiero que os despojÃ©is de cualquier tipo de armadura que llevÃ©is y usÃ©is esto antes de aproximaros. SerÃ©is mucho mÃ¡s sigiloso sin armadura, y si lo asustÃ¡is, hay tambiÃ©n una pequeÃ±a posibilidad de que no os vea como una amenaza.}{AquÃ­ tenÃ©is una esencia que podÃ©is usar para camuflar vuestro olor hacia ella. Os sugiero que os despojÃ©is de cualquier tipo de armadura que llevÃ©is y usÃ©is esto antes de aproximaros. SerÃ©is mucho mÃ¡s sigilosa sin armadura, y si lo asustÃ¡is, hay tambiÃ©n una pequeÃ±a posibilidad de que no os vea como una amenaza.}{}{}{}{in -3610, lf4 1, ru2028 }
+{244}{Â¿AdÃ³nde he de ir para encontrarlo?}{}{5}{lf7 1}{263}{ }
 {245}{No pienso desguarnecerme y enfrentarme a ese monstruo sin armadura.}{}{5}{}{253}{ }
-{246}{¿Cómo sabré si ésa es la criatura cuando está en su forma pequeña?}{}{5}{lf7 0}{223}{ }
-{253}{Entonces posiblemente moriréis. Si tratáis de luchar contra el gigante cara a cara, elogio vuestro coraje, aunque no pueda decir lo mismo sobre vuestra inteligencia.}{Entonces posiblemente moriréis. Si tratáis de luchar contra el gigante cara a cara, elogio vuestro coraje, aunque no pueda decir lo mismo sobre vuestra inteligencia.}{}{}{}{ }
-{254}{¿Adónde he de ir para encontrarlo?}{}{5}{}{263}{ }
-{255}{Esto suena a suicidio. Tendré que rechazarlo. Buenos días.}{}{5}{}{0}{ }
-{263}{Ahhh, ésa es la parte fácil de vuestra tarea. He construido esta casa lo más cerca de su guarida que me he atrevido. Tenéis que tomar simplemente el camino que hay en la parte de atrás hasta que lleguéis a la entrada de una cueva. El gigante vive en alguna parte de lo más profundo del laberinto de túneles de su interior.}{Ahhh, ésa es la parte fácil de vuestra tarea. He construido esta casa lo más cerca de su guarida que me he atrevido. Tenéis que tomar simplemente el camino que hay en la parte de atrás hasta que lleguéis a la entrada de una cueva. El gigante vive en alguna parte de lo más profundo del laberinto de túneles de su interior.}{}{}{}{lf5 1 }
+{246}{Â¿CÃ³mo sabrÃ© si Ã©sa es la criatura cuando estÃ¡ en su forma pequeÃ±a?}{}{5}{lf7 0}{223}{ }
+{253}{Entonces posiblemente morirÃ©is. Si tratÃ¡is de luchar contra el gigante cara a cara, elogio vuestro coraje, aunque no pueda decir lo mismo sobre vuestra inteligencia.}{Entonces posiblemente morirÃ©is. Si tratÃ¡is de luchar contra el gigante cara a cara, elogio vuestro coraje, aunque no pueda decir lo mismo sobre vuestra inteligencia.}{}{}{}{ }
+{254}{Â¿AdÃ³nde he de ir para encontrarlo?}{}{5}{}{263}{ }
+{255}{Esto suena a suicidio. TendrÃ© que rechazarlo. Buenos dÃ­as.}{}{5}{}{0}{ }
+{263}{Ahhh, Ã©sa es la parte fÃ¡cil de vuestra tarea. He construido esta casa lo mÃ¡s cerca de su guarida que me he atrevido. TenÃ©is que tomar simplemente el camino que hay en la parte de atrÃ¡s hasta que lleguÃ©is a la entrada de una cueva. El gigante vive en alguna parte de lo mÃ¡s profundo del laberinto de tÃºneles de su interior.}{Ahhh, Ã©sa es la parte fÃ¡cil de vuestra tarea. He construido esta casa lo mÃ¡s cerca de su guarida que me he atrevido. TenÃ©is que tomar simplemente el camino que hay en la parte de atrÃ¡s hasta que lleguÃ©is a la entrada de una cueva. El gigante vive en alguna parte de lo mÃ¡s profundo del laberinto de tÃºneles de su interior.}{}{}{}{lf5 1 }
 {264}{A:}{}{5}{}{0}{ }
-{266}{Eso no es sorprendente. Algunos se han pasado toda su vida buscándolo.}{Eso no es sorprendente. Algunos se han pasado toda su vida buscándolo.}{}{}{}{ }
+{266}{Eso no es sorprendente. Algunos se han pasado toda su vida buscÃ¡ndolo.}{Eso no es sorprendente. Algunos se han pasado toda su vida buscÃ¡ndolo.}{}{}{}{ }
 {267}{E:}{}{5}{}{0}{ }
-{268}{Sí, sí, ya veo. [Examina al gigante.] Excelente. Ahora, necesitamos autentificación.}{Sí, sí, ya veo. [Examina al gigante.] Excelente. Ahora, necesitamos autentificación.}{}{}{}{ }
-{269}{¿Autentificación? Creí que dijisteis que esto era todo.}{}{5}{}{276}{ }
-{271}{En la trampa hay un campo mágico muy tenue que retardará la habilidad de la criatura para transformarse.}{En la trampa hay un campo mágico muy tenue que retardará la habilidad de la criatura para transformarse.}{}{}{}{ }
-{272}{¿Cómo podré acercarme lo suficiente para atraparla sin asustarla?}{}{5}{}{243}{ }
-{276}{Así es. Únicamente necesitamos la autentificación de la comunidad científica de Tarant para legitimizarlo. No podríamos ni siquiera esperar a publicar nuestros hallazgos sin su apoyo. LLevádselo al Dr. Tristan Fenwick de la sociedad zoológica de Tarant, es una eminencia. Estoy seguro de que nos ayudará.}{Así es. Únicamente necesitamos la autentificación de la comunidad científica de Tarant para legitimizarlo. No podríamos ni siquiera esperar a publicar nuestros hallazgos sin su apoyo. LLevádselo al Dr. Tristan Fenwick de la sociedad zoológica de Tarant, es una eminencia. Estoy seguro de que nos ayudará.}{}{}{}{lf8 1, gf2125 1, ru2029 }
-{277}{A mí me importa un bledo publicarlo. ¡Yo quiero ver cómo esa cosa se transforma!}{}{5}{}{281}{ }
-{278}{Iré a ver al Dr. Fenwick, entonces.}{}{5}{}{0}{ }
-{281}{¿Estáis loco? ¡En cuanto la liberásemos, esa cosa nos haría trizas arrancándonos los miembros uno a uno! Llevadselo al Dr. Fenwick, él ya encontrará un hábitat adecuado para que podamos contemplar su transformación desde un lugar seguro.}{¿Estáis loca? ¡En cuanto la liberásemos, esa cosa nos haría trizas arrancándonos los miembros uno a uno! Llevadselo al Dr. Fenwick, él ya encontrará un hábitat adecuado para que podamos contemplar su transformación desde un lugar seguro.}{}{}{}{ }
-{282}{Iré a ver al Dr. Fenwick, entonces.}{}{5}{}{0}{ }
-{286}{Supongo que vuestro colega no es un zoólogo. Hay unos cuantos rasgos sutiles que nos muestran que éste es el gigante, y no un conejo. Por ejemplo, su cabeza es mucho más larga y estrecha que la de un conejo de verdad, su piel es azul, y pesa mucho más de lo que debería.}{ASupongo que vuestro colega no es un zoólogo. Hay unos cuantos rasgos sutiles que nos muestran que éste es el gigante, y no un conejo. Por ejemplo, su cabeza es mucho más larga y estrecha que la de un conejo de verdad, su piel es azul, y pesa mucho más de lo que debería.}{}{}{}{ }
-{287}{Creo que me estáis tomando por idiota, señor.}{}{5}{}{291}{ }
-{288}{Entonces, ¿me estáis diciendo que es él?}{}{5}{lf8 0}{276}{ }
-{291}{Creed lo que os parezca, yo estoy diciendo la verdad. El Dr. Fenwick también verificará que ésta es la criatura, y no un simple conejo.}{Creed lo que os parezca, yo estoy diciendo la verdad. El Dr. Fenwick también verificará que ésta es la criatura, y no un simple conejo.}{}{}{}{ }
-{292}{¿El Dr. Fenwick?}{}{5}{lf8 0}{296}{ }
-{293}{Iré a ver al Dr. Fenwick, entonces.}{}{5}{lf 8 1}{0}{ }
-{296}{El Dr. Tristan Fenwick de la sociedad zoológica de Tarant, es una eminencia. Estoy seguro de que nos ayudará. Necesitamos la legitimización de la comunidad científica de Tarant para legitimar nuestro logro. Sin su apoyo no tendríamos ninguna esperanza de publicar nuestros hallazgos.}{El Dr. Tristan Fenwick de la sociedad zoológica de Tarant, es una eminencia. Estoy seguro de que nos ayudará. Necesitamos la legitimización de la comunidad científica de Tarant para legitimar nuestro logro. Sin su apoyo no tendríamos ninguna esperanza de publicar nuestros hallazgos.}{}{}{}{lf8 1, gf2125 1 }
-{297}{Iré a ver al Dr. Fenwick, entonces.}{}{5}{}{0}{ }
-{301}{¿Cóm...? él no podía, yo err, quiero decir, él es una eminencia científica. No entiendo absolutamente nada.}{¿Cóm...? él no podía, yo err, quiero decir, él es una eminencia científica. No entiendo absolutamente nada.}{}{}{}{lf10 1 }
-{302}{Dijo que el conejo estaba pintado de azul, y que vos estáis loco.}{}{5}{}{307}{ }
-{303}{¡Ese conejo estaba pintado! ¡Me habéis tomado por idiota!}{}{5}{}{307}{ }
-{304}{El decir tú estúpido. Conejo pintado azul.}{}{-4}{}{307}{ }
-{305}{¿Qué es lo que no entendéis? Estáis loco. Adiós.}{}{5}{}{0}{re -10 }
-{306}{Buenos días, señor.}{}{5}{}{0}{ }
-{307}{¡Mentiras! ¡Todo mentiras! He sido de embaucado algún modo. Quizás vos cambiasteis la criatura por un conejo, ¿eh? No, esperad, ya sé, ¡el Dr. Fenwick ha sido poseído por otros demonios materiales que buscan mi destrucción! Debe de ser eso, a menos que él ahh...}{¡Mentiras! ¡Todo mentiras! He sido de embaucado algún modo. Quizás vos cambiasteis la criatura por un conejo, ¿eh? No, esperad, ya sé, ¡el Dr. Fenwick ha sido poseído por otros demonios materiales que buscan mi destrucción! Debe de ser eso, a menos que él ahh...}{}{}{}{ }
-{308}{Voy a salir de aquí.}{}{5}{}{0}{fl 312}
+{268}{SÃ­, sÃ­, ya veo. [Examina al gigante.] Excelente. Ahora, necesitamos autentificaciÃ³n.}{SÃ­, sÃ­, ya veo. [Examina al gigante.] Excelente. Ahora, necesitamos autentificaciÃ³n.}{}{}{}{ }
+{269}{Â¿AutentificaciÃ³n? CreÃ­ que dijisteis que esto era todo.}{}{5}{}{276}{ }
+{271}{En la trampa hay un campo mÃ¡gico muy tenue que retardarÃ¡ la habilidad de la criatura para transformarse.}{En la trampa hay un campo mÃ¡gico muy tenue que retardarÃ¡ la habilidad de la criatura para transformarse.}{}{}{}{ }
+{272}{Â¿CÃ³mo podrÃ© acercarme lo suficiente para atraparla sin asustarla?}{}{5}{}{243}{ }
+{276}{AsÃ­ es. Ãšnicamente necesitamos la autentificaciÃ³n de la comunidad cientÃ­fica de Tarant para legitimizarlo. No podrÃ­amos ni siquiera esperar a publicar nuestros hallazgos sin su apoyo. LLevÃ¡dselo al Dr. Tristan Fenwick de la sociedad zoolÃ³gica de Tarant, es una eminencia. Estoy seguro de que nos ayudarÃ¡.}{AsÃ­ es. Ãšnicamente necesitamos la autentificaciÃ³n de la comunidad cientÃ­fica de Tarant para legitimizarlo. No podrÃ­amos ni siquiera esperar a publicar nuestros hallazgos sin su apoyo. LLevÃ¡dselo al Dr. Tristan Fenwick de la sociedad zoolÃ³gica de Tarant, es una eminencia. Estoy seguro de que nos ayudarÃ¡.}{}{}{}{lf8 1, gf2125 1, ru2029 }
+{277}{A mÃ­ me importa un bledo publicarlo. Â¡Yo quiero ver cÃ³mo esa cosa se transforma!}{}{5}{}{281}{ }
+{278}{IrÃ© a ver al Dr. Fenwick, entonces.}{}{5}{}{0}{ }
+{281}{Â¿EstÃ¡is loco? Â¡En cuanto la liberÃ¡semos, esa cosa nos harÃ­a trizas arrancÃ¡ndonos los miembros uno a uno! Llevadselo al Dr. Fenwick, Ã©l ya encontrarÃ¡ un hÃ¡bitat adecuado para que podamos contemplar su transformaciÃ³n desde un lugar seguro.}{Â¿EstÃ¡is loca? Â¡En cuanto la liberÃ¡semos, esa cosa nos harÃ­a trizas arrancÃ¡ndonos los miembros uno a uno! Llevadselo al Dr. Fenwick, Ã©l ya encontrarÃ¡ un hÃ¡bitat adecuado para que podamos contemplar su transformaciÃ³n desde un lugar seguro.}{}{}{}{ }
+{282}{IrÃ© a ver al Dr. Fenwick, entonces.}{}{5}{}{0}{ }
+{286}{Supongo que vuestro colega no es un zoÃ³logo. Hay unos cuantos rasgos sutiles que nos muestran que Ã©ste es el gigante, y no un conejo. Por ejemplo, su cabeza es mucho mÃ¡s larga y estrecha que la de un conejo de verdad, su piel es azul, y pesa mucho mÃ¡s de lo que deberÃ­a.}{ASupongo que vuestro colega no es un zoÃ³logo. Hay unos cuantos rasgos sutiles que nos muestran que Ã©ste es el gigante, y no un conejo. Por ejemplo, su cabeza es mucho mÃ¡s larga y estrecha que la de un conejo de verdad, su piel es azul, y pesa mucho mÃ¡s de lo que deberÃ­a.}{}{}{}{ }
+{287}{Creo que me estÃ¡is tomando por idiota, seÃ±or.}{}{5}{}{291}{ }
+{288}{Entonces, Â¿me estÃ¡is diciendo que es Ã©l?}{}{5}{lf8 0}{276}{ }
+{291}{Creed lo que os parezca, yo estoy diciendo la verdad. El Dr. Fenwick tambiÃ©n verificarÃ¡ que Ã©sta es la criatura, y no un simple conejo.}{Creed lo que os parezca, yo estoy diciendo la verdad. El Dr. Fenwick tambiÃ©n verificarÃ¡ que Ã©sta es la criatura, y no un simple conejo.}{}{}{}{ }
+{292}{Â¿El Dr. Fenwick?}{}{5}{lf8 0}{296}{ }
+{293}{IrÃ© a ver al Dr. Fenwick, entonces.}{}{5}{lf 8 1}{0}{ }
+{296}{El Dr. Tristan Fenwick de la sociedad zoolÃ³gica de Tarant, es una eminencia. Estoy seguro de que nos ayudarÃ¡. Necesitamos la legitimizaciÃ³n de la comunidad cientÃ­fica de Tarant para legitimar nuestro logro. Sin su apoyo no tendrÃ­amos ninguna esperanza de publicar nuestros hallazgos.}{El Dr. Tristan Fenwick de la sociedad zoolÃ³gica de Tarant, es una eminencia. Estoy seguro de que nos ayudarÃ¡. Necesitamos la legitimizaciÃ³n de la comunidad cientÃ­fica de Tarant para legitimar nuestro logro. Sin su apoyo no tendrÃ­amos ninguna esperanza de publicar nuestros hallazgos.}{}{}{}{lf8 1, gf2125 1 }
+{297}{IrÃ© a ver al Dr. Fenwick, entonces.}{}{5}{}{0}{ }
+{301}{Â¿CÃ³m...? Ã©l no podÃ­a, yo err, quiero decir, Ã©l es una eminencia cientÃ­fica. No entiendo absolutamente nada.}{Â¿CÃ³m...? Ã©l no podÃ­a, yo err, quiero decir, Ã©l es una eminencia cientÃ­fica. No entiendo absolutamente nada.}{}{}{}{lf10 1 }
+{302}{Dijo que el conejo estaba pintado de azul, y que vos estÃ¡is loco.}{}{5}{}{307}{ }
+{303}{Â¡Ese conejo estaba pintado! Â¡Me habÃ©is tomado por idiota!}{}{5}{}{307}{ }
+{304}{El decir tÃº estÃºpido. Conejo pintado azul.}{}{-4}{}{307}{ }
+{305}{Â¿QuÃ© es lo que no entendÃ©is? EstÃ¡is loco. AdiÃ³s.}{}{5}{}{0}{re -10 }
+{306}{Buenos dÃ­as, seÃ±or.}{}{5}{}{0}{ }
+{307}{Â¡Mentiras! Â¡Todo mentiras! He sido de embaucado algÃºn modo. QuizÃ¡s vos cambiasteis la criatura por un conejo, Â¿eh? No, esperad, ya sÃ©, Â¡el Dr. Fenwick ha sido poseÃ­do por otros demonios materiales que buscan mi destrucciÃ³n! Debe de ser eso, a menos que Ã©l ahh...}{Â¡Mentiras! Â¡Todo mentiras! He sido de embaucado algÃºn modo. QuizÃ¡s vos cambiasteis la criatura por un conejo, Â¿eh? No, esperad, ya sÃ©, Â¡el Dr. Fenwick ha sido poseÃ­do por otros demonios materiales que buscan mi destrucciÃ³n! Debe de ser eso, a menos que Ã©l ahh...}{}{}{}{ }
+{308}{Voy a salir de aquÃ­.}{}{5}{}{0}{fl 312}
 {309}{Yo marchar ahora.}{}{-4}{}{0}{fl 312}
-{312}{No, demonios no, él quiere robarme mi descubrimiento para él... Por algún motivo, presiento que hay demonios involucrados de alguna manera... ¡El gigante tiene capacidades de control mental! ¡Eso es! ...o, uh...}{No, demonios no, él quiere robarme mi descubrimiento para él... Por algún motivo, presiento que hay demonios involucrados de alguna manera... ¡El gigante tiene capacidades de control mental! ¡Eso es! ...o, uh...}{}{}{}{ }
-{313}{[De pronto parece horrorizado.] Oh, lo siento muchísimo. Yo, uh, yo... No pretendía hablar cuando no toca. No me di cuenta de que, em... quiero decir, uh, ¿en qué puedo ayudaros?}{[De pronto parece horrorizado.] Oh, lo siento muchísimo. Yo, uh, yo... No pretendía hablar cuando no toca. No me di cuenta de que, em... quiero decir, uh, ¿en qué puedo ayudaros?}{}{}{}{re +10 }
-{314}{¿Quién sois?}{}{5}{me 0}{63}{ }
-{315}{He oído que sois el hombre con quien hablar sobre el Gigante de Aguastranquilas.}{}{5}{qa1043 1, lf1 0, me 0}{103}{lf1 1 }
+{312}{No, demonios no, Ã©l quiere robarme mi descubrimiento para Ã©l... Por algÃºn motivo, presiento que hay demonios involucrados de alguna manera... Â¡El gigante tiene capacidades de control mental! Â¡Eso es! ...o, uh...}{No, demonios no, Ã©l quiere robarme mi descubrimiento para Ã©l... Por algÃºn motivo, presiento que hay demonios involucrados de alguna manera... Â¡El gigante tiene capacidades de control mental! Â¡Eso es! ...o, uh...}{}{}{}{ }
+{313}{[De pronto parece horrorizado.] Oh, lo siento muchÃ­simo. Yo, uh, yo... No pretendÃ­a hablar cuando no toca. No me di cuenta de que, em... quiero decir, uh, Â¿en quÃ© puedo ayudaros?}{[De pronto parece horrorizado.] Oh, lo siento muchÃ­simo. Yo, uh, yo... No pretendÃ­a hablar cuando no toca. No me di cuenta de que, em... quiero decir, uh, Â¿en quÃ© puedo ayudaros?}{}{}{}{re +10 }
+{314}{Â¿QuiÃ©n sois?}{}{5}{me 0}{63}{ }
+{315}{He oÃ­do que sois el hombre con quien hablar sobre el Gigante de Aguastranquilas.}{}{5}{qa1043 1, lf1 0, me 0}{103}{lf1 1 }
 {316}{He decidido cazar al Gigante de Aguastranquilas.}{}{5}{qa1043 1, me 1, lf1 1, lf3 0, ni 5610}{143}{lf3 1 }
-{317}{¿Cómo puedo acercarme lo suficiente al Gigante para poder atraparle?}{}{5}{lf6 1, lf4 0}{243}{ }
-{318}{¿Dónde puedo encontrar la guarida del Gigante de Aguastranquilas?}{}{5}{lf4 1, lf5 0}{263}{ }
-{319}{Aún no he localizado al Gigante.}{}{5}{lf5 1, ni 5610, lf8 0}{266}{ }
-{320}{¿Qué podéis contarme sobre el Gigante de Aguastranquilas?}{}{5}{ lf1 0, qa1043 1, me 1}{93}{lf1 1 }
-{321}{¡Yo he capturado al Gigante, señor! [Le enseñas al gigante enjaulado.]}{}{5}{in 5610, lf8 0}{268}{ }
+{317}{Â¿CÃ³mo puedo acercarme lo suficiente al Gigante para poder atraparle?}{}{5}{lf6 1, lf4 0}{243}{ }
+{318}{Â¿DÃ³nde puedo encontrar la guarida del Gigante de Aguastranquilas?}{}{5}{lf4 1, lf5 0}{263}{ }
+{319}{AÃºn no he localizado al Gigante.}{}{5}{lf5 1, ni 5610, lf8 0}{266}{ }
+{320}{Â¿QuÃ© podÃ©is contarme sobre el Gigante de Aguastranquilas?}{}{5}{ lf1 0, qa1043 1, me 1}{93}{lf1 1 }
+{321}{Â¡Yo he capturado al Gigante, seÃ±or! [Le enseÃ±as al gigante enjaulado.]}{}{5}{in 5610, lf8 0}{268}{ }
 {322}{He llevado al... gigante a mi colega, y me dijo que eso es un conejo.}{}{5}{ gf1053 1, gf1054 0}{286}{ }
 {323}{Yo he visto la piel del Gigante de Aguastranquilas en un museo de Tarant.}{}{5}{gf1048 1, lf1 1, lf11 0}{153}{lf11 1 }
-{324}{El Dr. Fenwick me dijo que eso era un conejo, y que el mismo gigante es un engaño.}{}{5}{gf1054 1, lf9 0}{301}{lf9 1 }
+{324}{El Dr. Fenwick me dijo que eso era un conejo, y que el mismo gigante es un engaÃ±o.}{}{5}{gf1054 1, lf9 0}{301}{lf9 1 }
 {325}{E:}{}{5}{}{0}{ }
-{326}{No tengo todo el día para indigentes como vos. Soy un hombre ocupado. Estoy llevando a cabo unas observaciones de campo muy rigurosas que alguien como vos no entenderíais.}{No tengo todo el día para indigentes como vos. Soy un hombre ocupado. Estoy llevando a cabo unas observaciones de campo muy rigurosas que alguien como vos no entenderíais.}{}{}{}{ }
-{327}{Solamente busco el consejo de vuestra sabiduría, honorable señor.}{}{5}{}{332}{ }
-{328}{Me gustaría que observaras mi rodilla sobre tu cara.}{}{5}{}{0}{fl 330 ,co}
-{330}{¡Muerte a las masas ignorantes!}{¡Muerte a las masas ignorantes!}{}{}{}{ }
-{332}{Supongo que podría concederos un momento, ya que parecéis una persona muy perceptiva, en contra de las apariencias.}{Supongo que podría concederos un momento, ya que parecéis una persona muy perceptiva, en contra de las apariencias.}{}{}{}{ }
-{333}{¿Quién sois?}{}{5}{me 0}{63}{ }
-{334}{He oído que sois el hombre con quien hablar sobre el Gigante de Aguastranquilas.}{}{5}{qa1043 1,  lf1 0, me 0}{103}{lf1 1 }
+{326}{No tengo todo el dÃ­a para indigentes como vos. Soy un hombre ocupado. Estoy llevando a cabo unas observaciones de campo muy rigurosas que alguien como vos no entenderÃ­ais.}{No tengo todo el dÃ­a para indigentes como vos. Soy un hombre ocupado. Estoy llevando a cabo unas observaciones de campo muy rigurosas que alguien como vos no entenderÃ­ais.}{}{}{}{ }
+{327}{Solamente busco el consejo de vuestra sabidurÃ­a, honorable seÃ±or.}{}{5}{}{332}{ }
+{328}{Me gustarÃ­a que observaras mi rodilla sobre tu cara.}{}{5}{}{0}{fl 330 ,co}
+{330}{Â¡Muerte a las masas ignorantes!}{Â¡Muerte a las masas ignorantes!}{}{}{}{ }
+{332}{Supongo que podrÃ­a concederos un momento, ya que parecÃ©is una persona muy perceptiva, en contra de las apariencias.}{Supongo que podrÃ­a concederos un momento, ya que parecÃ©is una persona muy perceptiva, en contra de las apariencias.}{}{}{}{ }
+{333}{Â¿QuiÃ©n sois?}{}{5}{me 0}{63}{ }
+{334}{He oÃ­do que sois el hombre con quien hablar sobre el Gigante de Aguastranquilas.}{}{5}{qa1043 1,  lf1 0, me 0}{103}{lf1 1 }
 {335}{He decidido cazar al Gigante de Aguastranquilas.}{}{5}{ qa1043 1, me 1, lf1 1, lf3 0, ni 5610}{143}{lf3 1 }
-{336}{¿Cómo puedo acercarme lo suficiente al Gigante para poder atraparle?}{}{5}{lf6 1, lf4 0}{243}{ }
-{337}{¿Dónde puedo encontrar la guarida del Gigante de Aguastranquilas?}{}{5}{lf4 1, lf5 0}{263}{ }
-{338}{Aún no he localizado al Gigante.}{}{5}{lf5 1, ni 5610, lf8 0}{266}{ }
-{339}{¿Qué podéis contarme sobre el Gigante de Aguastranquilas?}{}{5}{ lf1 0, qa1043 1, me 1}{93}{lf1 1 }
-{340}{¡Yo he capturado al Gigante, señor! [Le enseñas al gigante enjaulado.]}{}{5}{in 5610, lf8 0}{268}{ }
+{336}{Â¿CÃ³mo puedo acercarme lo suficiente al Gigante para poder atraparle?}{}{5}{lf6 1, lf4 0}{243}{ }
+{337}{Â¿DÃ³nde puedo encontrar la guarida del Gigante de Aguastranquilas?}{}{5}{lf4 1, lf5 0}{263}{ }
+{338}{AÃºn no he localizado al Gigante.}{}{5}{lf5 1, ni 5610, lf8 0}{266}{ }
+{339}{Â¿QuÃ© podÃ©is contarme sobre el Gigante de Aguastranquilas?}{}{5}{ lf1 0, qa1043 1, me 1}{93}{lf1 1 }
+{340}{Â¡Yo he capturado al Gigante, seÃ±or! [Le enseÃ±as al gigante enjaulado.]}{}{5}{in 5610, lf8 0}{268}{ }
 {341}{He llevado al... gigante a mi colega, y me dijo que eso es un conejo.}{}{5}{ gf1053 1, gf1054 0}{286}{ }
 {342}{Yo he visto la piel del Gigante de Aguastranquilas en un museo de Tarant.}{}{5}{gf1048 1, lf1 1,  lf11 0}{153}{lf11 1 }
-{343}{El Dr. Fenwick me dijo que eso era un conejo, y que el mismo gigante es un engaño.}{}{5}{ gf1054 1, lf9 0}{301}{lf9 1 }
-{344}{¡Y tú pareces una persona a punto de morir!}{}{5}{}{0}{fl 330, co}
+{343}{El Dr. Fenwick me dijo que eso era un conejo, y que el mismo gigante es un engaÃ±o.}{}{5}{ gf1054 1, lf9 0}{301}{lf9 1 }
+{344}{Â¡Y tÃº pareces una persona a punto de morir!}{}{5}{}{0}{fl 330, co}
 {345}{E:}{}{5}{}{0}{ }
-{346}{Creo que ya me habéis oído, señor. A menos que seáis tan sordo como descerebrado.}{Creo que ya me habéis oído, señora. A menos que seáis tan sorda como descerebrada.}{}{}{}{ }
-{347}{Ni una cosa ni otra, aunque estoy preparado para descerebrarte a ti, estúpido.}{}{5}{sk2 8}{313}{re45 }
+{346}{Creo que ya me habÃ©is oÃ­do, seÃ±or. A menos que seÃ¡is tan sordo como descerebrado.}{Creo que ya me habÃ©is oÃ­do, seÃ±ora. A menos que seÃ¡is tan sorda como descerebrada.}{}{}{}{ }
+{347}{Ni una cosa ni otra, aunque estoy preparado para descerebrarte a ti, estÃºpido.}{}{5}{sk2 8}{313}{re45 }
 {348}{Por favor, perdonad mi impertinencia. Necesito preguntaros algunas cosas.}{}{5}{}{326}{re41 }
-{349}{Ni una cosa ni otra, aunque estoy preparado para descerebrarte a ti, estúpido.}{}{5}{sk2 -7}{0}{fl 330, co}
+{349}{Ni una cosa ni otra, aunque estoy preparado para descerebrarte a ti, estÃºpido.}{}{5}{sk2 -7}{0}{fl 330, co}
 {350}{E:}{}{5}{}{0}{ }
-{351}{Oh, ya veo, un idiota. Que pena. Bien, yo soy Cien - tí - fi - co. Busco al Gigante de Aguastranquilas.}{Oh, ya veo, una idiota. Que pena. Bien, yo soy Cien - tí - fi - co. Busco al Gigante de Aguastranquilas.}{}{}{}{ }
-{352}{¿Gigante?}{}{-4}{}{355}{ }
-{353}{Yo buscar gigante también.}{}{-4}{qa1043, 1lf3 0}{359}{ }
+{351}{Oh, ya veo, un idiota. Que pena. Bien, yo soy Cien - tÃ­ - fi - co. Busco al Gigante de Aguastranquilas.}{Oh, ya veo, una idiota. Que pena. Bien, yo soy Cien - tÃ­ - fi - co. Busco al Gigante de Aguastranquilas.}{}{}{}{ }
+{352}{Â¿Gigante?}{}{-4}{}{355}{ }
+{353}{Yo buscar gigante tambiÃ©n.}{}{-4}{qa1043, 1lf3 0}{359}{ }
 {354}{Ga ga.}{}{-4}{}{0}{ }
-{355}{Sí, el Gigantopithicus... uh, da igual. Es un gigante grande, peludo, con cuernos.}{Sí, el Gigantopithicus... uh, da igual. Es un gigante grande, peludo, con cuernos.}{}{}{}{ }
-{356}{¿Yo coger gigante?}{}{-4}{}{359}{ }
-{357}{A-diós.}{}{-4}{}{0}{ }
-{359}{Supongo que podrías ser lo bastante estúpido para intentarlo. Aqui tienes una esencia de animal y una trampa para capturar al gigante. Quitate la armadura, frota sobre ti la esencia, para que así el gigante no pueda oírte ni olfatearte. Acércate sigilosamente hasta él y utiliza la trampa.}{Supongo que podrías ser lo bastante estúpido para intentarlo. Aqui tienes una esencia de animal y una trampa para capturar al gigante. Quitate la armadura, frota sobre ti la esencia, para que así el gigante no pueda oírte ni olfatearte. Acércate sigilosamente hasta él y utiliza la trampa.}{}{}{}{in -3610, in -5609, lf3 1, ru2028 }
-{360}{Ser trampa muy pequeña para gigante.}{}{-4}{}{361}{ }
-{361}{El gigante puede hacerse pequeño, cambiar de forma. Si no te oye ni te olfatea, seguirá siendo pequeño, como un conejo azul.}{El gigante puede hacerse pequeño, cambiar de forma. Si no te oye ni te olfatea, seguirá siendo pequeño, como un conejo azul.}{}{}{}{ }
-{362}{¿Gigante parecer conejo azul? Jajaja.}{}{-4}{}{363}{ }
-{363}{Toma el camino que hay por detrás de mi casa hasta el final, hasta que encuentres la entrada a las Cavernas de... unas cavernas. El gigante vive allí. ¿Entiendes?}{Toma el camino que hay por detrás de mi casa hasta el final, hasta que encuentres la entrada a las Cavernas de... unas cavernas. El gigante vive allí. ¿Entiendes?}{}{}{}{ }
-{364}{A-já.}{}{-4}{}{0}{ }
-{365}{Excelente. Tienes que llevárselo al Dr. Fenwick de la sociedad zoológica, uh, el sitio donde estudian animales, en Tarant. El verificará que es el gigante.}{Excelente. Tienes que llevárselo al Dr. Fenwick de la sociedad zoológica, uh, el sitio donde estudian animales, en Tarant. El verificará que es el gigante.}{}{}{}{gf2125 1, ru2029 }
+{355}{SÃ­, el Gigantopithicus... uh, da igual. Es un gigante grande, peludo, con cuernos.}{SÃ­, el Gigantopithicus... uh, da igual. Es un gigante grande, peludo, con cuernos.}{}{}{}{ }
+{356}{Â¿Yo coger gigante?}{}{-4}{}{359}{ }
+{357}{A-diÃ³s.}{}{-4}{}{0}{ }
+{359}{Supongo que podrÃ­as ser lo bastante estÃºpido para intentarlo. Aqui tienes una esencia de animal y una trampa para capturar al gigante. Quitate la armadura, frota sobre ti la esencia, para que asÃ­ el gigante no pueda oÃ­rte ni olfatearte. AcÃ©rcate sigilosamente hasta Ã©l y utiliza la trampa.}{Supongo que podrÃ­as ser lo bastante estÃºpido para intentarlo. Aqui tienes una esencia de animal y una trampa para capturar al gigante. Quitate la armadura, frota sobre ti la esencia, para que asÃ­ el gigante no pueda oÃ­rte ni olfatearte. AcÃ©rcate sigilosamente hasta Ã©l y utiliza la trampa.}{}{}{}{in -3610, in -5609, lf3 1, ru2028 }
+{360}{Ser trampa muy pequeÃ±a para gigante.}{}{-4}{}{361}{ }
+{361}{El gigante puede hacerse pequeÃ±o, cambiar de forma. Si no te oye ni te olfatea, seguirÃ¡ siendo pequeÃ±o, como un conejo azul.}{El gigante puede hacerse pequeÃ±o, cambiar de forma. Si no te oye ni te olfatea, seguirÃ¡ siendo pequeÃ±o, como un conejo azul.}{}{}{}{ }
+{362}{Â¿Gigante parecer conejo azul? Jajaja.}{}{-4}{}{363}{ }
+{363}{Toma el camino que hay por detrÃ¡s de mi casa hasta el final, hasta que encuentres la entrada a las Cavernas de... unas cavernas. El gigante vive allÃ­. Â¿Entiendes?}{Toma el camino que hay por detrÃ¡s de mi casa hasta el final, hasta que encuentres la entrada a las Cavernas de... unas cavernas. El gigante vive allÃ­. Â¿Entiendes?}{}{}{}{ }
+{364}{A-jÃ¡.}{}{-4}{}{0}{ }
+{365}{Excelente. Tienes que llevÃ¡rselo al Dr. Fenwick de la sociedad zoolÃ³gica, uh, el sitio donde estudian animales, en Tarant. El verificarÃ¡ que es el gigante.}{Excelente. Tienes que llevÃ¡rselo al Dr. Fenwick de la sociedad zoolÃ³gica, uh, el sitio donde estudian animales, en Tarant. El verificarÃ¡ que es el gigante.}{}{}{}{gf2125 1, ru2029 }
 {366}{Va-le.}{}{-4}{}{0}{ }
-{367}{Es evidente que este elfo con el que estás hablando está jugando con tus limitadas capacidades mentales. Se está riendo de ti porque eres estúpido, ¿entiendes?}{Es evidente que este elfo con el que estás hablando está jugando con tus limitadas capacidades mentales. Se está riendo de ti porque eres estúpida, ¿entiendes?}{}{}{}{ }
-{368}{Elfo estúpido.}{}{-4}{}{0}{ }
-{375}{...Es tan obvio que el Dr. Fenwick pintó al conejo de azul, y entonces me dijo, no espera, hizo que se transformara y me lo envió para que me atacara o me destruyera... Hmmm... Y donde encajan los elfos en todo esto... Esto debe ser una prueba de mi talento para Fenwick...}{...Es tan obvio que el Dr. Fenwick pintó al conejo de azul, y entonces me dijo, no espera, hizo que se transformara y me lo envió para que me atacara o me destruyera... Hmmm... Y donde encajan los elfos en todo esto... Esto debe ser una prueba de mi talento para Fenwick...}{}{}{}{ }
-{378}{Perdonadme, olvidé que estaba hablando con un profano. Hirsuto significa que tenía una increíble cantidad de pelo. ¿Lo entendéis, ahora?}{Perdonadme, olvidé que estaba hablando con alguien que desconoce el tema. Hirsuto significa que tenía una increíble cantidad de pelo. ¿Lo entendéis, ahora?}{}{}{}{ }
-{379}{Sí, gracias por la explicación. Tengo que capturarlo.}{}{5}{qa 1043 1}{143}{ }
-{380}{Su tono me ofende, señor.}{}{5}{}{384}{ }
-{381}{Gracias por la información. He de irme.}{}{5}{}{0}{ }
-{384}{No pretendía ofenderos, señor. No todo el mundo puede tener una predisposición intelectual como la mía.}{No pretendía ofenderos, señora. No todo el mundo puede tener una predisposición intelectual como la mía.}{}{}{}{ }
+{367}{Es evidente que este elfo con el que estÃ¡s hablando estÃ¡ jugando con tus limitadas capacidades mentales. Se estÃ¡ riendo de ti porque eres estÃºpido, Â¿entiendes?}{Es evidente que este elfo con el que estÃ¡s hablando estÃ¡ jugando con tus limitadas capacidades mentales. Se estÃ¡ riendo de ti porque eres estÃºpida, Â¿entiendes?}{}{}{}{ }
+{368}{Elfo estÃºpido.}{}{-4}{}{0}{ }
+{375}{...Es tan obvio que el Dr. Fenwick pintÃ³ al conejo de azul, y entonces me dijo, no espera, hizo que se transformara y me lo enviÃ³ para que me atacara o me destruyera... Hmmm... Y donde encajan los elfos en todo esto... Esto debe ser una prueba de mi talento para Fenwick...}{...Es tan obvio que el Dr. Fenwick pintÃ³ al conejo de azul, y entonces me dijo, no espera, hizo que se transformara y me lo enviÃ³ para que me atacara o me destruyera... Hmmm... Y donde encajan los elfos en todo esto... Esto debe ser una prueba de mi talento para Fenwick...}{}{}{}{ }
+{378}{Perdonadme, olvidÃ© que estaba hablando con un profano. Hirsuto significa que tenÃ­a una increÃ­ble cantidad de pelo. Â¿Lo entendÃ©is, ahora?}{Perdonadme, olvidÃ© que estaba hablando con alguien que desconoce el tema. Hirsuto significa que tenÃ­a una increÃ­ble cantidad de pelo. Â¿Lo entendÃ©is, ahora?}{}{}{}{ }
+{379}{SÃ­, gracias por la explicaciÃ³n. Tengo que capturarlo.}{}{5}{qa 1043 1}{143}{ }
+{380}{Su tono me ofende, seÃ±or.}{}{5}{}{384}{ }
+{381}{Gracias por la informaciÃ³n. He de irme.}{}{5}{}{0}{ }
+{384}{No pretendÃ­a ofenderos, seÃ±or. No todo el mundo puede tener una predisposiciÃ³n intelectual como la mÃ­a.}{No pretendÃ­a ofenderos, seÃ±ora. No todo el mundo puede tener una predisposiciÃ³n intelectual como la mÃ­a.}{}{}{}{ }
 {385}{Disculpas aceptadas. Necesito vuestra ayuda para capturar a la criatura.}{}{5}{qa 1043 1}{143}{ }
-{386}{Y yo espero que tú no te ofendas por la paliza que te voy a dar.}{}{5}{}{0}{fl 330 , co}
-{389}{Necesito meditar sobre todo esto. Buenos días.}{}{5}{}{0}{ }
-{390}{¿Acortas mi vida y luego vuelves a arrastrarme a este plano de existencia? ¿Por qué me atormentas así?}{¿Acortas mi vida y luego vuelves a arrastrarme a este plano de existencia? ¿Por qué me atormentas así?}{}{}{}{ }
+{386}{Y yo espero que tÃº no te ofendas por la paliza que te voy a dar.}{}{5}{}{0}{fl 330 , co}
+{389}{Necesito meditar sobre todo esto. Buenos dÃ­as.}{}{5}{}{0}{ }
+{390}{Â¿Acortas mi vida y luego vuelves a arrastrarme a este plano de existencia? Â¿Por quÃ© me atormentas asÃ­?}{Â¿Acortas mi vida y luego vuelves a arrastrarme a este plano de existencia? Â¿Por quÃ© me atormentas asÃ­?}{}{}{}{ }
 {391}{Tengo que capturar al Gigante de Aguastranquilas.}{}{5}{qa1043 1, gf1057 0, ni 5609}{397}{ }
 {392}{Tengo que conseguir que el gigante se transforme.}{}{5}{gf1057 1}{430}{ }
-{393}{Solo quería hacerte saber que el trabajo de tu vida fue una farsa.}{}{5}{gf1054 1, lf9 0}{435}{ }
-{394}{Pues ya puedes volver a morirte entonces. Adiós.}{}{5}{}{0}{ }
-{397}{Tomad el camino que hay por detrás de mi casa hasta el final, hasta que encontréis la entrada a las cavernas. El gigante vive allí. ¿Comprendéis? Usad esta trampa para capturarle.}{Tomad el camino que hay por detrás de mi casa hasta el final, hasta que encontréis la entrada a las cavernas. El gigante vive allí. ¿Comprendéis? Usad esta trampa para capturarle.}{}{}{}{in -5609 }
-{398}{Esta trampa es bastante pequeña.}{}{5}{}{400}{ }
+{393}{Solo querÃ­a hacerte saber que el trabajo de tu vida fue una farsa.}{}{5}{gf1054 1, lf9 0}{435}{ }
+{394}{Pues ya puedes volver a morirte entonces. AdiÃ³s.}{}{5}{}{0}{ }
+{397}{Tomad el camino que hay por detrÃ¡s de mi casa hasta el final, hasta que encontrÃ©is la entrada a las cavernas. El gigante vive allÃ­. Â¿ComprendÃ©is? Usad esta trampa para capturarle.}{Tomad el camino que hay por detrÃ¡s de mi casa hasta el final, hasta que encontrÃ©is la entrada a las cavernas. El gigante vive allÃ­. Â¿ComprendÃ©is? Usad esta trampa para capturarle.}{}{}{}{in -5609 }
+{398}{Esta trampa es bastante pequeÃ±a.}{}{5}{}{400}{ }
 {400}{El gigante es un cambiaformas. Cuando no se le molesta, se asemeja a un conejo azul. Quitaos la armadura antes de acercaros, y usad esta esencia. [Te entrega una botella que huele horrorosamente mal.]}{El gigante es un cambiaformas. Cuando no se le molesta, se asemeja a un conejo azul. Quitaos la armadura antes de acercaros, y usad esta esencia. [Te entrega una botella que huele horrorosamente mal.]}{}{}{}{in -3610, ru2028 }
-{401}{¿Por qué debería quitarme la armadura y usar esta maloliente esencia?}{}{5}{}{405}{ }
-{402}{Te libero de este mundo. Adiós.}{}{5}{}{0}{ }
-{405}{Esta esencia enmascarará vuestra presencia, y la ausencia de armadura os hará ser más silencioso. Si resultara que la bestia os ve, tal vez no os reconozca como alguien hostil sin armadura. Si se percata de vuestra presencia, salid corriendo antes de que tenga ocasión de transformarse, o moriréis.}{Esta esencia enmascarará vuestra presencia, y la ausencia de armadura os hará ser más silenciosa. Si resultara que la bestia os ve, tal vez no os reconozca como alguien hostil sin armadura. Si se percata de vuestra presencia, salid corriendo antes de que tenga ocasión de transformarse, o moriréis.}{}{}{}{ }
-{406}{Ahora puedes irte. Adiós.}{}{5}{}{0}{ }
-{415}{¡¿Que hicisteis qué?! ¡El trabajo de toda mi vida, destruido!}{¡¿Que hicisteis qué?! ¡El trabajo de toda mi vida, destruido!}{}{}{}{ }
-{416}{¿Qué tengo que hacer ahora? Aún necesito conseguir una piel.}{}{5}{}{0}{lf20 1, fl 420}
+{401}{Â¿Por quÃ© deberÃ­a quitarme la armadura y usar esta maloliente esencia?}{}{5}{}{405}{ }
+{402}{Te libero de este mundo. AdiÃ³s.}{}{5}{}{0}{ }
+{405}{Esta esencia enmascararÃ¡ vuestra presencia, y la ausencia de armadura os harÃ¡ ser mÃ¡s silencioso. Si resultara que la bestia os ve, tal vez no os reconozca como alguien hostil sin armadura. Si se percata de vuestra presencia, salid corriendo antes de que tenga ocasiÃ³n de transformarse, o morirÃ©is.}{Esta esencia enmascararÃ¡ vuestra presencia, y la ausencia de armadura os harÃ¡ ser mÃ¡s silenciosa. Si resultara que la bestia os ve, tal vez no os reconozca como alguien hostil sin armadura. Si se percata de vuestra presencia, salid corriendo antes de que tenga ocasiÃ³n de transformarse, o morirÃ©is.}{}{}{}{ }
+{406}{Ahora puedes irte. AdiÃ³s.}{}{5}{}{0}{ }
+{415}{Â¡Â¿Que hicisteis quÃ©?! Â¡El trabajo de toda mi vida, destruido!}{Â¡Â¿Que hicisteis quÃ©?! Â¡El trabajo de toda mi vida, destruido!}{}{}{}{ }
+{416}{Â¿QuÃ© tengo que hacer ahora? AÃºn necesito conseguir una piel.}{}{5}{}{0}{lf20 1, fl 420}
 {417}{Pero yo necesitar gigante.}{}{-4}{}{0}{lf20 1, fl 420}
 {420}{Eso no es de mi incumbencia. Dejadme solo.}{Eso no es de mi incumbencia. Dejadme solo.}{}{}{}{ }
 {421}{Por favor, dejadme solo.}{Por favor, dejadme solo.}{}{}{}{ }
-{422}{El gigante no estaba muerto. Yo lo capturé.}{}{5}{in 5610, lf8 0, re 41}{268}{lf20 0 }
+{422}{El gigante no estaba muerto. Yo lo capturÃ©.}{}{5}{in 5610, lf8 0, re 41}{268}{lf20 0 }
 {423}{Gigante no muerto. Yo coger.}{}{-4}{in 5610}{365}{lf20 0 }
 {429}{E:}{}{1}{}{0}{ }
-{430}{¿Estáis loco? ¡En cuanto la liberásemos, esa cosa nos haría trizas arrancándonos los miembros uno a uno! Llevadselo al Dr. Fenwick, de la Sociedad Zoológica de Tarant, él ya encontrará un hábitat adecuado para que podamos contemplar su transformación desde un lugar seguro.  El Dr. Fenwick es una eminencia y también puede autentificar la criatura para nosotros.}{¿Estáis loca? ¡En cuanto la liberásemos, esa cosa nos haría trizas arrancándonos los miembros uno a uno! Llevadselo al Dr. Fenwick, de la Sociedad Zoológica de Tarant, él ya encontrará un hábitat adecuado para que podamos contemplar su transformación desde un lugar seguro.  El Dr. Fenwick es una eminencia y también puede autentificar la criatura para nosotros.}{}{}{}{lf8 1, gf2125 1, ru2029 }
-{431}{Iré a ver al Dr. Fenwick, entonces.}{}{5}{}{0}{ }
-{435}{¿Qué? ¿De qué estáis hablando?}{¿Qué? ¿Qué? ¿De qué estáis hablando?}{}{}{}{ }
-{436}{El Dr. Fenwick me dijo que eso era un conejo, y que el mismo gigante es un engaño.}{}{5}{}{301}{lf9 1 }
-{440}{En este momento estoy ocupado, ¿podéis volver más tarde, tal vez?}{En este momento estoy ocupado, ¿podéis volver más tarde, tal vez?}{}{}{}{ }
+{430}{Â¿EstÃ¡is loco? Â¡En cuanto la liberÃ¡semos, esa cosa nos harÃ­a trizas arrancÃ¡ndonos los miembros uno a uno! Llevadselo al Dr. Fenwick, de la Sociedad ZoolÃ³gica de Tarant, Ã©l ya encontrarÃ¡ un hÃ¡bitat adecuado para que podamos contemplar su transformaciÃ³n desde un lugar seguro.  El Dr. Fenwick es una eminencia y tambiÃ©n puede autentificar la criatura para nosotros.}{Â¿EstÃ¡is loca? Â¡En cuanto la liberÃ¡semos, esa cosa nos harÃ­a trizas arrancÃ¡ndonos los miembros uno a uno! Llevadselo al Dr. Fenwick, de la Sociedad ZoolÃ³gica de Tarant, Ã©l ya encontrarÃ¡ un hÃ¡bitat adecuado para que podamos contemplar su transformaciÃ³n desde un lugar seguro.  El Dr. Fenwick es una eminencia y tambiÃ©n puede autentificar la criatura para nosotros.}{}{}{}{lf8 1, gf2125 1, ru2029 }
+{431}{IrÃ© a ver al Dr. Fenwick, entonces.}{}{5}{}{0}{ }
+{435}{Â¿QuÃ©? Â¿De quÃ© estÃ¡is hablando?}{Â¿QuÃ©? Â¿QuÃ©? Â¿De quÃ© estÃ¡is hablando?}{}{}{}{ }
+{436}{El Dr. Fenwick me dijo que eso era un conejo, y que el mismo gigante es un engaÃ±o.}{}{5}{}{301}{lf9 1 }
+{440}{En este momento estoy ocupado, Â¿podÃ©is volver mÃ¡s tarde, tal vez?}{En este momento estoy ocupado, Â¿podÃ©is volver mÃ¡s tarde, tal vez?}{}{}{}{ }
 

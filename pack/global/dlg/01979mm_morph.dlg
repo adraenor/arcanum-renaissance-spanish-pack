@@ -1,171 +1,171 @@
 {1}{G:}{}{}{}{}{}
-{2}{Saludos, Maestra.  ¿Puedo preguntar en qué escuela de magia tenéis Maestría?}{}{5}{lf1 0, re 41}{28}{}
-{3}{¿De qué escuela sois Maestra, gran maga?}{}{5}{lf1 0, re 41}{28}{}
-{4}{¿Así que sois Maestra de qué, maga?}{}{5}{lf1 0, re 41}{28}{}
-{5}{Perdonadme si os he ofendido, maga.  ¿Puedo preguntar vuestro nombre?}{}{5}{lf1 0, re -40}{28}{re+5}
-{6}{Uh...  ¿Puedo preguntar vuestro nombre, señora?}{}{5}{lf1 0, re -40}{28}{re+2}
-{7}{Bastante descortés para ser una "Maestra".  ¿Quién sois, en cualquier caso?}{}{5}{lf1 0, re -40}{28}{}
+{2}{Saludos, Maestra.  Â¿Puedo preguntar en quÃ© escuela de magia tenÃ©is MaestrÃ­a?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Â¿De quÃ© escuela sois Maestra, gran maga?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Â¿AsÃ­ que sois Maestra de quÃ©, maga?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonadme si os he ofendido, maga.  Â¿Puedo preguntar vuestro nombre?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Uh...  Â¿Puedo preguntar vuestro nombre, seÃ±ora?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Bastante descortÃ©s para ser una "Maestra".  Â¿QuiÃ©n sois, en cualquier caso?}{}{5}{lf1 0, re -40}{28}{}
 {8}{Tengo una pregunta.}{}{5}{lf1 1, re 41}{38}{}
-{9}{¿S'Btin'ka?  ¿Puedo haceros una pregunta?}{}{5}{lf1 1, re 41}{38}{}
-{10}{¿Puedo disponer de un momento de vuestro tiempo, S'Btin'ka?}{}{5}{lf1 1, re 41}{38}{}
-{11}{¡Humph!  ...Tengo una pregunta, "Maestra".}{}{5}{lf1 1, re -40}{38}{}
-{12}{Por favor, perdonad mi intrusión, S'Btin'ka.  ¿Puedo haceros una pregunta?}{}{5}{lf1 1, re -40}{38}{re+2}
-{13}{¿Puedo disponer de un momento de vuestro tiempo, S'Btin'ka, por favor?}{}{5}{lf1 1, re -40}{38}{re+1}
-{14}{Uh...  ¿Cuálo ser tu nombre?}{}{-4}{lf1 0, re 41}{28}{}
-{15}{Uh...  ¿Cuálo ser tu nombre, antipática?}{}{-4}{lf1 0, re -40}{28}{}
-{16}{Uh...   ¿Yo poder preguntar algo?}{}{-4}{lf1 1, re 41}{38}{}
-{17}{Uh...   ¿Yo poder preguntar algo, antipática?}{}{-4}{lf1 1, re -40}{38}{}
-{18}{He mejorado mis habilidades en magia de Transformación, S'Btin'ka.}{}{5}{lf4 1, sc9 5, lf5 0}{84}{}
-{19}{He aumentado mi aura mágica, S'Btin'ka.}{}{5}{lf14 1, lf6 0, ma 30, lf7 0}{101}{}
-{20}{Me interesaría alcanzar la Maestría en magia de Transformación.}{}{5}{gf2411 0, ma30, sc9 5}{107}{}
-{21}{Aún no he completado la prueba para alcanzar la Maestría, S'Btin'ka.}{}{5}{LF7 1, gf2421 0}{121}{}
-{22}{¡He completado la prueba y he alcanzado la Maestría en magia de Transformación!}{}{5}{gf2421 1, lf13 0}{125}{}
-{23}{¡Tengo las monedas para el Reconstituyente de Licántropo!}{}{5}{lf12 1}{160}{}
-{24}{¡Yo tener monedas para posción!}{}{-4}{lf12 1}{160}{}
+{9}{Â¿S'Btin'ka?  Â¿Puedo haceros una pregunta?}{}{5}{lf1 1, re 41}{38}{}
+{10}{Â¿Puedo disponer de un momento de vuestro tiempo, S'Btin'ka?}{}{5}{lf1 1, re 41}{38}{}
+{11}{Â¡Humph!  ...Tengo una pregunta, "Maestra".}{}{5}{lf1 1, re -40}{38}{}
+{12}{Por favor, perdonad mi intrusiÃ³n, S'Btin'ka.  Â¿Puedo haceros una pregunta?}{}{5}{lf1 1, re -40}{38}{re+2}
+{13}{Â¿Puedo disponer de un momento de vuestro tiempo, S'Btin'ka, por favor?}{}{5}{lf1 1, re -40}{38}{re+1}
+{14}{Uh...  Â¿CuÃ¡lo ser tu nombre?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Uh...  Â¿CuÃ¡lo ser tu nombre, antipÃ¡tica?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh...   Â¿Yo poder preguntar algo?}{}{-4}{lf1 1, re 41}{38}{}
+{17}{Uh...   Â¿Yo poder preguntar algo, antipÃ¡tica?}{}{-4}{lf1 1, re -40}{38}{}
+{18}{He mejorado mis habilidades en magia de TransformaciÃ³n, S'Btin'ka.}{}{5}{lf4 1, sc9 5, lf5 0}{84}{}
+{19}{He aumentado mi aura mÃ¡gica, S'Btin'ka.}{}{5}{lf14 1, lf6 0, ma 30, lf7 0}{101}{}
+{20}{Me interesarÃ­a alcanzar la MaestrÃ­a en magia de TransformaciÃ³n.}{}{5}{gf2411 0, ma30, sc9 5}{107}{}
+{21}{AÃºn no he completado la prueba para alcanzar la MaestrÃ­a, S'Btin'ka.}{}{5}{LF7 1, gf2421 0}{121}{}
+{22}{Â¡He completado la prueba y he alcanzado la MaestrÃ­a en magia de TransformaciÃ³n!}{}{5}{gf2421 1, lf13 0}{125}{}
+{23}{Â¡Tengo las monedas para el Reconstituyente de LicÃ¡ntropo!}{}{5}{lf12 1}{160}{}
+{24}{Â¡Yo tener monedas para posciÃ³n!}{}{-4}{lf12 1}{160}{}
 {27}{E:}{}{1}{}{0}{}
-{28}{Soy S'Btin'ka, "Maestra" de la Magia de Transformación.}{Soy S'Btin'ka, "Maestra" De la Magia de Transformación.}{}{}{}{lf1 1}
-{29}{Es un gran honor para mí, señora.}{}{5}{sc9 1, sc9 -4, lf4 0}{79}{}
-{30}{Es un gran honor para mí, señora.}{}{5}{sc9 5, lf5 0}{84}{}
-{31}{¿Habéis oído hablar mucho de la tecnología?}{}{5}{sc9 0, lf3 0}{71}{}
-{32}{Por favor, entrenadme en la magia de Transformación.}{}{5}{sc9 0, lf2 0}{63}{}
-{33}{¿Cuálo magia trasfumación?}{}{-4}{sc9 0, lf2 0}{63}{}
-{34}{¿Tú saber qué ser tesnolejía?}{}{-4}{sc9 0, lf3 0}{71}{}
-{35}{¿Conocéis algo que pueda curar a un hombre-lobo, Maestra?}{}{5}{qa1138 1, in-3605}{129}{}
-{36}{¿Tener algo para mejorar hombre-lobo señora?}{}{-4}{qa1138 1, in-3605}{129}{}
+{28}{Soy S'Btin'ka, "Maestra" de la Magia de TransformaciÃ³n.}{Soy S'Btin'ka, "Maestra" De la Magia de TransformaciÃ³n.}{}{}{}{lf1 1}
+{29}{Es un gran honor para mÃ­, seÃ±ora.}{}{5}{sc9 1, sc9 -4, lf4 0}{79}{}
+{30}{Es un gran honor para mÃ­, seÃ±ora.}{}{5}{sc9 5, lf5 0}{84}{}
+{31}{Â¿HabÃ©is oÃ­do hablar mucho de la tecnologÃ­a?}{}{5}{sc9 0, lf3 0}{71}{}
+{32}{Por favor, entrenadme en la magia de TransformaciÃ³n.}{}{5}{sc9 0, lf2 0}{63}{}
+{33}{Â¿CuÃ¡lo magia trasfumaciÃ³n?}{}{-4}{sc9 0, lf2 0}{63}{}
+{34}{Â¿TÃº saber quÃ© ser tesnolejÃ­a?}{}{-4}{sc9 0, lf3 0}{71}{}
+{35}{Â¿ConocÃ©is algo que pueda curar a un hombre-lobo, Maestra?}{}{5}{qa1138 1, in-3605}{129}{}
+{36}{Â¿Tener algo para mejorar hombre-lobo seÃ±ora?}{}{-4}{qa1138 1, in-3605}{129}{}
 {37}{E:}{}{1}{sc9 0}{0}{}
-{38}{¿En qué puedo ayudaros?}{¿En qué puedo ayudaros?}{}{}{}{}
-{39}{He mejorado mis habilidades en magia de Transformación, S'Btin'ka.}{}{5}{lf4 1, sc9 5, lf5 0}{84}{}
-{40}{He aumentado mi aura mágica, S'Btin'ka.}{}{5}{lf14 1, lf6 0, ma 30, lf7 0}{101}{}
-{41}{Me interesaría alcanzar la Maestría en magia de Transformación.}{}{5}{gf2411 0, ma30, sc9 5}{107}{}
-{42}{¿Habéis oído hablar mucho de la tecnología?}{}{5}{lf3 0}{71}{}
-{43}{Por favor, entrenadme en la magia de Transformación.}{}{5}{lf2 0}{63}{}
-{44}{¿Cuálo magia trasfumación?}{}{-4}{lf2 0}{63}{}
-{45}{¿Tú saber qué ser tesnolejía?}{}{-4}{lf3 0}{71}{}
-{46}{¿Conocéis algo que pueda curar a un hombre-lobo?}{}{5}{qa1138 1, in-3605}{129}{}
-{47}{¿Tener algo para hombre-lobo?}{}{-4}{qa1138 1, in-3605}{129}{}
+{38}{Â¿En quÃ© puedo ayudaros?}{Â¿En quÃ© puedo ayudaros?}{}{}{}{}
+{39}{He mejorado mis habilidades en magia de TransformaciÃ³n, S'Btin'ka.}{}{5}{lf4 1, sc9 5, lf5 0}{84}{}
+{40}{He aumentado mi aura mÃ¡gica, S'Btin'ka.}{}{5}{lf14 1, lf6 0, ma 30, lf7 0}{101}{}
+{41}{Me interesarÃ­a alcanzar la MaestrÃ­a en magia de TransformaciÃ³n.}{}{5}{gf2411 0, ma30, sc9 5}{107}{}
+{42}{Â¿HabÃ©is oÃ­do hablar mucho de la tecnologÃ­a?}{}{5}{lf3 0}{71}{}
+{43}{Por favor, entrenadme en la magia de TransformaciÃ³n.}{}{5}{lf2 0}{63}{}
+{44}{Â¿CuÃ¡lo magia trasfumaciÃ³n?}{}{-4}{lf2 0}{63}{}
+{45}{Â¿TÃº saber quÃ© ser tesnolejÃ­a?}{}{-4}{lf3 0}{71}{}
+{46}{Â¿ConocÃ©is algo que pueda curar a un hombre-lobo?}{}{5}{qa1138 1, in-3605}{129}{}
+{47}{Â¿Tener algo para hombre-lobo?}{}{-4}{qa1138 1, in-3605}{129}{}
 {48}{F:}{}{1}{}{0}{}
 {49}{E:}{}{1}{}{0}{}
-{50}{¿Alguna otra cosa, @pcname@?}{¿Alguna otra cosa, @pcname@?}{}{}{}{}
-{51}{He mejorado mis habilidades en magia de Transformación, S'Btin'ka.}{}{5}{lf4 1, sc9 5, lf5 0}{84}{}
-{52}{He aumentado mi aura mágica, S'Btin'ka.}{}{5}{lf14 1, lf6 0, ma 30, lf7 0}{101}{}
-{53}{Me interesaría alcanzar la Maestría en magia de Transformación.}{}{5}{gf2411 0, ma30, sc9 5}{107}{}
-{54}{¿Habéis oído hablar mucho de la tecnología?}{}{5}{lf3 0}{71}{}
-{55}{Por favor, entrenadme en la magia de Transformación.}{}{5}{lf2 0}{63}{}
+{50}{Â¿Alguna otra cosa, @pcname@?}{Â¿Alguna otra cosa, @pcname@?}{}{}{}{}
+{51}{He mejorado mis habilidades en magia de TransformaciÃ³n, S'Btin'ka.}{}{5}{lf4 1, sc9 5, lf5 0}{84}{}
+{52}{He aumentado mi aura mÃ¡gica, S'Btin'ka.}{}{5}{lf14 1, lf6 0, ma 30, lf7 0}{101}{}
+{53}{Me interesarÃ­a alcanzar la MaestrÃ­a en magia de TransformaciÃ³n.}{}{5}{gf2411 0, ma30, sc9 5}{107}{}
+{54}{Â¿HabÃ©is oÃ­do hablar mucho de la tecnologÃ­a?}{}{5}{lf3 0}{71}{}
+{55}{Por favor, entrenadme en la magia de TransformaciÃ³n.}{}{5}{lf2 0}{63}{}
 {56}{No.  Gracias por vuestro tiempo.}{}{5}{}{0}{}
-{57}{¿Cuálo magia trasfumación?}{}{-4}{lf2 0}{63}{}
-{58}{¿Tú saber qué ser tesnolejía?}{}{-4}{lf3 0}{71}{}
+{57}{Â¿CuÃ¡lo magia trasfumaciÃ³n?}{}{-4}{lf2 0}{63}{}
+{58}{Â¿TÃº saber quÃ© ser tesnolejÃ­a?}{}{-4}{lf3 0}{71}{}
 {59}{No.  Graszcias.}{}{-4}{}{0}{}
-{60}{¿Conocéis algo que pueda curar a un hombre-lobo?}{}{5}{qa1138 1, in-3605}{129}{}
-{61}{¿Tener algo para hombre-lobo?}{}{-4}{qa1138 1, in-3605}{129}{}
+{60}{Â¿ConocÃ©is algo que pueda curar a un hombre-lobo?}{}{5}{qa1138 1, in-3605}{129}{}
+{61}{Â¿Tener algo para hombre-lobo?}{}{-4}{qa1138 1, in-3605}{129}{}
 {62}{E:}{}{1}{}{0}{}
-{63}{¡La magia de Transformación es una magia increíble!  Ver debilitarse la sustancia de una criatura ante tus ojos...  o convertirse en una minúscula representación de lo que una vez fue...  Esto inspira un temor extraordinario.  Sólo un tonto se atrevería a despertar la ira de un mago que posee estas habilidades.}{¡La magia de Transformación es una magia increíble!  Ver debilitarse la sustancia de una criatura ante tus ojos...  o convertirse en una minúscula representación de lo que una vez fue...  Esto inspira un temor extraordinario.  Sólo un tonto se atrevería a despertar la ira de un mago que posee estas habilidades.}{}{}{}{lf2 1}
-{64}{Una de las mejores habilidades mágicas, en mi opinión, señora.}{}{5}{}{50}{re+2}
+{63}{Â¡La magia de TransformaciÃ³n es una magia increÃ­ble!  Ver debilitarse la sustancia de una criatura ante tus ojos...  o convertirse en una minÃºscula representaciÃ³n de lo que una vez fue...  Esto inspira un temor extraordinario.  SÃ³lo un tonto se atreverÃ­a a despertar la ira de un mago que posee estas habilidades.}{Â¡La magia de TransformaciÃ³n es una magia increÃ­ble!  Ver debilitarse la sustancia de una criatura ante tus ojos...  o convertirse en una minÃºscula representaciÃ³n de lo que una vez fue...  Esto inspira un temor extraordinario.  SÃ³lo un tonto se atreverÃ­a a despertar la ira de un mago que posee estas habilidades.}{}{}{}{lf2 1}
+{64}{Una de las mejores habilidades mÃ¡gicas, en mi opiniÃ³n, seÃ±ora.}{}{5}{}{50}{re+2}
 {65}{Muy interesante...}{}{5}{}{50}{}
-{66}{Sí, un tonto con una pistola.}{}{5}{ma-29}{50}{re-2}
-{67}{¿Habéis oído hablar mucho de la tecnología?}{}{5}{lf3 0}{71}{}
-{68}{¿Tú saber qué ser tesnolejía?}{}{-4}{lf3 0}{71}{}
+{66}{SÃ­, un tonto con una pistola.}{}{5}{ma-29}{50}{re-2}
+{67}{Â¿HabÃ©is oÃ­do hablar mucho de la tecnologÃ­a?}{}{5}{lf3 0}{71}{}
+{68}{Â¿TÃº saber quÃ© ser tesnolejÃ­a?}{}{-4}{lf3 0}{71}{}
 {69}{Ah...  vale.  Ggracias.}{}{-4}{}{0}{}
 {70}{E:}{}{1}{}{0}{}
-{71}{¿Tecnología?  Sólo que las masas "no cualificadas" la están utilizando para "grandes" proezas y milagros.  Cosas que NOSOTROS hemos estado realizando sin esfuerzo durante milenios.  Que criaturas tan estúpidas... la gente corriente.}{¿Tecnología?  Sólo que las masas "no cualificadas" la están utilizando para "grandes" proezas y milagros.  Cosas que NOSOTROS hemos estado realizando sin esfuerzo durante milenios.  Que criaturas tan estúpidas... la gente corriente.}{}{}{}{lf3 1}
-{72}{Sí.  Sois muy sabia, S'Btin'ka, al daros cuenta de la verdad.}{}{5}{}{50}{re+3}
-{73}{Sois increíblemente ingenua, si "eso" es lo que pensáis, maga.}{}{5}{ma-29}{50}{re-3}
-{74}{Hmm...  Una opinión interesante.  Gracias por compartirla conmigo.}{}{5}{}{50}{}
-{75}{Por favor, entrenadme en la magia de Transformación.}{}{5}{lf2 0}{63}{}
-{76}{¿Cuálo magia trasfumación?}{}{-4}{lf2 0}{63}{}
+{71}{Â¿TecnologÃ­a?  SÃ³lo que las masas "no cualificadas" la estÃ¡n utilizando para "grandes" proezas y milagros.  Cosas que NOSOTROS hemos estado realizando sin esfuerzo durante milenios.  Que criaturas tan estÃºpidas... la gente corriente.}{Â¿TecnologÃ­a?  SÃ³lo que las masas "no cualificadas" la estÃ¡n utilizando para "grandes" proezas y milagros.  Cosas que NOSOTROS hemos estado realizando sin esfuerzo durante milenios.  Que criaturas tan estÃºpidas... la gente corriente.}{}{}{}{lf3 1}
+{72}{SÃ­.  Sois muy sabia, S'Btin'ka, al daros cuenta de la verdad.}{}{5}{}{50}{re+3}
+{73}{Sois increÃ­blemente ingenua, si "eso" es lo que pensÃ¡is, maga.}{}{5}{ma-29}{50}{re-3}
+{74}{Hmm...  Una opiniÃ³n interesante.  Gracias por compartirla conmigo.}{}{5}{}{50}{}
+{75}{Por favor, entrenadme en la magia de TransformaciÃ³n.}{}{5}{lf2 0}{63}{}
+{76}{Â¿CuÃ¡lo magia trasfumaciÃ³n?}{}{-4}{lf2 0}{63}{}
 {77}{Ah...  vale.  Ggracias.}{}{-4}{}{0}{}
 {78}{E:}{}{1}{}{0}{}
-{79}{Habéis estudiado la magia de Transformación, ¿no es así?  Puedo distinguirlo, sabéis... Es una excelente elección de estudios, señor.  ¡Una de las magias más poderosas!  ...Para mí también es un honor conoceros.}{Habéis estudiado la magia de Transformación, ¿no es así?  Puedo distinguirlo, sabéis... Es una excelente elección de estudios, señora.  ¡Una de las magias más poderosas!  ...Para mí también es un honor conoceros.}{}{}{}{lf4 1}
-{80}{Gracias, señora.  ¿Habéis oído hablar mucho de la tecnología?}{}{5}{lf3 0}{71}{}
-{81}{Gracias, señora.  ¿Podríais entrenarme un poco más en la magia de Transformación?}{}{5}{lf2 0}{63}{}
+{79}{HabÃ©is estudiado la magia de TransformaciÃ³n, Â¿no es asÃ­?  Puedo distinguirlo, sabÃ©is... Es una excelente elecciÃ³n de estudios, seÃ±or.  Â¡Una de las magias mÃ¡s poderosas!  ...Para mÃ­ tambiÃ©n es un honor conoceros.}{HabÃ©is estudiado la magia de TransformaciÃ³n, Â¿no es asÃ­?  Puedo distinguirlo, sabÃ©is... Es una excelente elecciÃ³n de estudios, seÃ±ora.  Â¡Una de las magias mÃ¡s poderosas!  ...Para mÃ­ tambiÃ©n es un honor conoceros.}{}{}{}{lf4 1}
+{80}{Gracias, seÃ±ora.  Â¿HabÃ©is oÃ­do hablar mucho de la tecnologÃ­a?}{}{5}{lf3 0}{71}{}
+{81}{Gracias, seÃ±ora.  Â¿PodrÃ­ais entrenarme un poco mÃ¡s en la magia de TransformaciÃ³n?}{}{5}{lf2 0}{63}{}
 {82}{Gracias, Maestra.}{}{5}{}{0}{}
 {83}{E:}{}{1}{}{0}{}
-{84}{Veo que os habéis entrenado duramente en la magia de Transformación.  Impresionante.  Es una de las escuelas más difíciles de dominar, requiere una concentración extrema de la voluntad.  ¿Encontrasteis el hechizo de polimorfar difícil de dominar, @pcname@?}{Veo que os habéis entrenado duramente en la magia de Transformación.  Impresionante.  Es una de las escuelas más difíciles de dominar, requiere una concentración extrema de la voluntad.  ¿Encontrasteis el hechizo de polimorfar difícil de dominar, @pcname@?}{}{}{}{lf5 1}
-{85}{Fue algo innato, señora.}{}{5}{gf2411 0, ma 30}{101}{}
-{86}{Me tomó algún tiempo, pero bien mereció la pena el esfuerzo.}{}{5}{gf2411 0, ma 30}{101}{}
-{87}{Muchísimo, señora.  En cualquier caso mi perseverancia ha dado sus frutos.}{}{5}{gf2411 0, ma 30}{101}{}
-{88}{Fue algo innato, señora.}{}{5}{gf2411 0, ma -29}{95}{}
-{89}{Me tomó algún tiempo, pero bien mereció la pena el esfuerzo.}{}{5}{gf2411 0, ma -29}{95}{}
-{90}{Muchísimo, señora.  En cualquier caso mi perseverancia ha dado sus frutos.}{}{5}{gf2411 0, ma -29}{95}{}
-{91}{Fue algo innato, señora.}{}{5}{gf2411 1}{50}{}
-{92}{Me tomó algún tiempo, pero bien mereció la pena el esfuerzo.}{}{5}{gf2411 1}{50}{}
-{93}{Muchísimo, señora.  En cualquier caso mi perseverancia ha dado sus frutos.}{}{5}{gf2411 1}{50}{}
+{84}{Veo que os habÃ©is entrenado duramente en la magia de TransformaciÃ³n.  Impresionante.  Es una de las escuelas mÃ¡s difÃ­ciles de dominar, requiere una concentraciÃ³n extrema de la voluntad.  Â¿Encontrasteis el hechizo de polimorfar difÃ­cil de dominar, @pcname@?}{Veo que os habÃ©is entrenado duramente en la magia de TransformaciÃ³n.  Impresionante.  Es una de las escuelas mÃ¡s difÃ­ciles de dominar, requiere una concentraciÃ³n extrema de la voluntad.  Â¿Encontrasteis el hechizo de polimorfar difÃ­cil de dominar, @pcname@?}{}{}{}{lf5 1}
+{85}{Fue algo innato, seÃ±ora.}{}{5}{gf2411 0, ma 30}{101}{}
+{86}{Me tomÃ³ algÃºn tiempo, pero bien mereciÃ³ la pena el esfuerzo.}{}{5}{gf2411 0, ma 30}{101}{}
+{87}{MuchÃ­simo, seÃ±ora.  En cualquier caso mi perseverancia ha dado sus frutos.}{}{5}{gf2411 0, ma 30}{101}{}
+{88}{Fue algo innato, seÃ±ora.}{}{5}{gf2411 0, ma -29}{95}{}
+{89}{Me tomÃ³ algÃºn tiempo, pero bien mereciÃ³ la pena el esfuerzo.}{}{5}{gf2411 0, ma -29}{95}{}
+{90}{MuchÃ­simo, seÃ±ora.  En cualquier caso mi perseverancia ha dado sus frutos.}{}{5}{gf2411 0, ma -29}{95}{}
+{91}{Fue algo innato, seÃ±ora.}{}{5}{gf2411 1}{50}{}
+{92}{Me tomÃ³ algÃºn tiempo, pero bien mereciÃ³ la pena el esfuerzo.}{}{5}{gf2411 1}{50}{}
+{93}{MuchÃ­simo, seÃ±ora.  En cualquier caso mi perseverancia ha dado sus frutos.}{}{5}{gf2411 1}{50}{}
 {94}{E:}{}{1}{}{0}{}
-{95}{Hmm...  Es bastante raro que hayáis probado ser un poderoso mago a través de la magia de Transformación, ya que sigo sintiendo que vuestra aura mágica es débil...}{Hmm...  Es bastante raro que hayáis probado ser un poderoso mago a través de la magia de Transformación, ya que sigo sintiendo que vuestra aura mágica es débil...}{}{}{}{lf14 1}
-{96}{¿Habéis oído hablar mucho de la tecnología?}{}{5}{lf3 0}{71}{}
-{97}{He estudiado tanto la magia como la tecnología, señora.}{}{5}{}{50}{re-2}
-{98}{Ahora me dedico a la tecnología, como mi fuente primaria de estudios, señora.}{}{5}{}{50}{re-5}
-{99}{Estoy trabajando en mejorar mis habilidades mágicas, señora.}{}{5}{}{50}{re+5}
+{95}{Hmm...  Es bastante raro que hayÃ¡is probado ser un poderoso mago a travÃ©s de la magia de TransformaciÃ³n, ya que sigo sintiendo que vuestra aura mÃ¡gica es dÃ©bil...}{Hmm...  Es bastante raro que hayÃ¡is probado ser un poderoso mago a travÃ©s de la magia de TransformaciÃ³n, ya que sigo sintiendo que vuestra aura mÃ¡gica es dÃ©bil...}{}{}{}{lf14 1}
+{96}{Â¿HabÃ©is oÃ­do hablar mucho de la tecnologÃ­a?}{}{5}{lf3 0}{71}{}
+{97}{He estudiado tanto la magia como la tecnologÃ­a, seÃ±ora.}{}{5}{}{50}{re-2}
+{98}{Ahora me dedico a la tecnologÃ­a, como mi fuente primaria de estudios, seÃ±ora.}{}{5}{}{50}{re-5}
+{99}{Estoy trabajando en mejorar mis habilidades mÃ¡gicas, seÃ±ora.}{}{5}{}{50}{re+5}
 {100}{E:}{}{1}{}{0}{}
-{101}{Hmm...  Parecéis ser un mago muy poderoso...  Me pregunto si podríais estar interesado en ampliar vuestras habilidades convirtiéndoos en Maestro de la magia de Transformación...}{Hmm...  Parecéis ser una maga muy poderosa...  Me pregunto si podríais estar interesada en ampliar vuestras habilidades convirtiéndoos en Maestra de la magia de Transformación...}{}{}{}{lf6 1}
-{102}{¿Una Maestría?  ¿Y qué comporta lograr ese título?}{}{5}{}{107}{}
-{103}{¿Qué tengo que hacer?}{}{5}{}{107}{}
+{101}{Hmm...  ParecÃ©is ser un mago muy poderoso...  Me pregunto si podrÃ­ais estar interesado en ampliar vuestras habilidades convirtiÃ©ndoos en Maestro de la magia de TransformaciÃ³n...}{Hmm...  ParecÃ©is ser una maga muy poderosa...  Me pregunto si podrÃ­ais estar interesada en ampliar vuestras habilidades convirtiÃ©ndoos en Maestra de la magia de TransformaciÃ³n...}{}{}{}{lf6 1}
+{102}{Â¿Una MaestrÃ­a?  Â¿Y quÃ© comporta lograr ese tÃ­tulo?}{}{5}{}{107}{}
+{103}{Â¿QuÃ© tengo que hacer?}{}{5}{}{107}{}
 {104}{Ahora mismo no, gracias.}{}{5}{}{50}{}
 {106}{E:}{}{1}{}{0}{}
-{107}{Para llegar a ser Maestro, debéis pasar una prueba.  Por supuesto es tan difícil como peligrosa.  Pero la recompensa bien merece el riesgo...  Los Maestros conjuran sus hechizos de Transformación con sólo la mitad de esfuerzo que los demás magos.  ¿...Queréis intentar pasar la prueba?}{Para llegar a ser Maestra, debéis pasar una prueba.  Por supuesto es tan difícil como peligrosa.  Pero la recompensa bien merece el riesgo...  Los Maestros conjuran sus hechizos de Transformación con sólo la mitad de esfuerzo que los demás magos.  ¿...Queréis intentar pasar la prueba?}{}{}{}{}
-{108}{Sí, señora.}{}{5}{}{112}{}
-{109}{Sí.}{}{5}{}{112}{}
+{107}{Para llegar a ser Maestro, debÃ©is pasar una prueba.  Por supuesto es tan difÃ­cil como peligrosa.  Pero la recompensa bien merece el riesgo...  Los Maestros conjuran sus hechizos de TransformaciÃ³n con sÃ³lo la mitad de esfuerzo que los demÃ¡s magos.  Â¿...QuerÃ©is intentar pasar la prueba?}{Para llegar a ser Maestra, debÃ©is pasar una prueba.  Por supuesto es tan difÃ­cil como peligrosa.  Pero la recompensa bien merece el riesgo...  Los Maestros conjuran sus hechizos de TransformaciÃ³n con sÃ³lo la mitad de esfuerzo que los demÃ¡s magos.  Â¿...QuerÃ©is intentar pasar la prueba?}{}{}{}{}
+{108}{SÃ­, seÃ±ora.}{}{5}{}{112}{}
+{109}{SÃ­.}{}{5}{}{112}{}
 {110}{Ahora mismo no, gracias.}{}{5}{}{50}{}
 {111}{E:}{}{1}{}{0}{}
-{112}{Sin embargo, debo advertiros...  Sólo podéis ganar la Maestría en una única escuela de magia.  ¿Queréis intentar pasar la prueba y alcanzar la Maestría en la escuela de magia de Transformación sobre todas las demás?}{Sin embargo, debo advertiros...  Sólo podéis ganar la Maestría en una única escuela de magia.  ¿Queréis intentar pasar la prueba y alcanzar la Maestría en la escuela de magia de Transformación sobre todas las demás?}{}{}{}{}
-{113}{Sí, me gustaría.}{}{5}{}{117}{}
-{114}{Lo pensaré.}{}{5}{}{50}{}
+{112}{Sin embargo, debo advertiros...  SÃ³lo podÃ©is ganar la MaestrÃ­a en una Ãºnica escuela de magia.  Â¿QuerÃ©is intentar pasar la prueba y alcanzar la MaestrÃ­a en la escuela de magia de TransformaciÃ³n sobre todas las demÃ¡s?}{Sin embargo, debo advertiros...  SÃ³lo podÃ©is ganar la MaestrÃ­a en una Ãºnica escuela de magia.  Â¿QuerÃ©is intentar pasar la prueba y alcanzar la MaestrÃ­a en la escuela de magia de TransformaciÃ³n sobre todas las demÃ¡s?}{}{}{}{}
+{113}{SÃ­, me gustarÃ­a.}{}{5}{}{117}{}
+{114}{Lo pensarÃ©.}{}{5}{}{50}{}
 {115}{Ahora mismo no, gracias.}{}{5}{}{50}{}
 {116}{E:}{}{1}{}{0}{}
-{117}{Una elección excelente.  Tened.  [Se quita el medallón alrededor de su cuello.]  Tomad este medallón.  Cuando estéis listo para afrontar la prueba, ponéoslo y entrad por el portal en el centro de esta habitación.  Así empezará vuestra prueba.  Os deseo lo mejor, @pcname@.}{Una elección excelente.  Tened.  [Se quita el medallón alrededor de su cuello.]  Tomad este medallón.  Cuando estéis lista para afrontar la prueba, ponéoslo y entrad por el portal en el centro de esta habitación.  Así empezará vuestra prueba.  Os deseo lo mejor, @pcname@.}{}{}{}{in-2841, lf7 1, gf2411 1}
+{117}{Una elecciÃ³n excelente.  Tened.  [Se quita el medallÃ³n alrededor de su cuello.]  Tomad este medallÃ³n.  Cuando estÃ©is listo para afrontar la prueba, ponÃ©oslo y entrad por el portal en el centro de esta habitaciÃ³n.  AsÃ­ empezarÃ¡ vuestra prueba.  Os deseo lo mejor, @pcname@.}{Una elecciÃ³n excelente.  Tened.  [Se quita el medallÃ³n alrededor de su cuello.]  Tomad este medallÃ³n.  Cuando estÃ©is lista para afrontar la prueba, ponÃ©oslo y entrad por el portal en el centro de esta habitaciÃ³n.  AsÃ­ empezarÃ¡ vuestra prueba.  Os deseo lo mejor, @pcname@.}{}{}{}{in-2841, lf7 1, gf2411 1}
 {118}{Gracias.}{}{5}{}{0}{}
 {119}{A:}{}{5}{}{0}{}
 {120}{E:}{}{5}{}{0}{}
-{121}{Sí...  A veces es difícil prepararse uno mismo para una prueba así.  Cuando os sintáis preparado, pasad a través de los arcos que hay en el centro de Tulla.  Recordad, para que la prueba dé comienzo, debéis llevar puesto el medallón que creé para vos. }{Sí...  A veces es difícil prepararse uno mismo para una prueba así.  Cuando os sintáis preparada, pasad a través de los arcos que hay en el centro de Tulla.  Recordad, para que la prueba dé comienzo, debéis llevar puesto el medallón que creé para vos. }{}{}{}{}
-{122}{Completaré mi preparación y realizaré la prueba.  Adiós.}{}{5}{}{0}{}
-{123}{¡Voy a alcanzar la Maestría!  Adiós.}{}{5}{}{0}{}
+{121}{SÃ­...  A veces es difÃ­cil prepararse uno mismo para una prueba asÃ­.  Cuando os sintÃ¡is preparado, pasad a travÃ©s de los arcos que hay en el centro de Tulla.  Recordad, para que la prueba dÃ© comienzo, debÃ©is llevar puesto el medallÃ³n que creÃ© para vos. }{SÃ­...  A veces es difÃ­cil prepararse uno mismo para una prueba asÃ­.  Cuando os sintÃ¡is preparada, pasad a travÃ©s de los arcos que hay en el centro de Tulla.  Recordad, para que la prueba dÃ© comienzo, debÃ©is llevar puesto el medallÃ³n que creÃ© para vos. }{}{}{}{}
+{122}{CompletarÃ© mi preparaciÃ³n y realizarÃ© la prueba.  AdiÃ³s.}{}{5}{}{0}{}
+{123}{Â¡Voy a alcanzar la MaestrÃ­a!  AdiÃ³s.}{}{5}{}{0}{}
 {124}{E:}{}{5}{}{0}{}
-{125}{¡Muy bien, @pcname@!  Aplaudo vuestra proeza.  De aquí en adelante, vuestros hechizos os costarán la mitad de poder cuando los conjuréis.  De nuevo, os felicito.}{¡Muy bien, @pcname@!  Aplaudo vuestra proeza.  De aquí en adelante, vuestros hechizos os costarán la mitad de poder cuando los conjuréis.  De nuevo, os felicito.}{}{}{}{lf13 1}
-{126}{Gracias señora.}{}{5}{}{0}{}
-{127}{Gracias S'Btin'ka.  ¿Puedo preguntaros algo más?}{}{5}{}{50}{}
+{125}{Â¡Muy bien, @pcname@!  Aplaudo vuestra proeza.  De aquÃ­ en adelante, vuestros hechizos os costarÃ¡n la mitad de poder cuando los conjurÃ©is.  De nuevo, os felicito.}{Â¡Muy bien, @pcname@!  Aplaudo vuestra proeza.  De aquÃ­ en adelante, vuestros hechizos os costarÃ¡n la mitad de poder cuando los conjurÃ©is.  De nuevo, os felicito.}{}{}{}{lf13 1}
+{126}{Gracias seÃ±ora.}{}{5}{}{0}{}
+{127}{Gracias S'Btin'ka.  Â¿Puedo preguntaros algo mÃ¡s?}{}{5}{}{50}{}
 {128}{E:}{}{5}{}{0}{}
-{129}{Ah, por supuesto...  El Reconstituyente de Licántropo curará a una persona que haya sido infectada por un hombre-lobo.  Es una poción muy difícil de crear, requiere 7 años para prepararla correctamente.  Su preparación es un secreto muy bien guardado aquí, en Tulla.}{Ah, por supuesto...  El Reconstituyente de Licántropo curará a una persona que ha sido infectada por un hombre-lobo.  Es una poción muy difícil de crear, requiere 7 años para prepararla correctamente.  Su preparación es un secreto muy bien guardado aquí, en Tulla.}{}{}{}{}
-{130}{¿Puedo adquirir una?  Hay una chica en Caladon con este mal.}{}{5}{sc9 2, gf2421 0, ma 30}{156}{}
-{131}{¿Puedo adquirir una?  Hay una chica en Caladon con este mal.}{}{5}{gf2421 1}{144}{}
-{132}{¿Puedo adquirir una?  Hay una chica en Caladon con este mal.}{}{5}{sc9 2, gf2421 0, ma -29}{150}{}
-{133}{¿Puedo adquirir una?  Hay una chica en Caladon con este mal.}{}{5}{sc9 -1, ha -8}{138}{}
-{134}{¿Puedo adquirir una?  Hay una chica en Caladon con este mal.}{}{5}{sc9 -1, ha 9}{150}{}
-{135}{¿Yo poder tener una?  Chica enferma...}{}{-4}{ha -8}{138}{}
-{136}{¿Yo poder tener una?  Chica enferma...}{}{-4}{ha 9}{150}{}
+{129}{Ah, por supuesto...  El Reconstituyente de LicÃ¡ntropo curarÃ¡ a una persona que haya sido infectada por un hombre-lobo.  Es una pociÃ³n muy difÃ­cil de crear, requiere 7 aÃ±os para prepararla correctamente.  Su preparaciÃ³n es un secreto muy bien guardado aquÃ­, en Tulla.}{Ah, por supuesto...  El Reconstituyente de LicÃ¡ntropo curarÃ¡ a una persona que ha sido infectada por un hombre-lobo.  Es una pociÃ³n muy difÃ­cil de crear, requiere 7 aÃ±os para prepararla correctamente.  Su preparaciÃ³n es un secreto muy bien guardado aquÃ­, en Tulla.}{}{}{}{}
+{130}{Â¿Puedo adquirir una?  Hay una chica en Caladon con este mal.}{}{5}{sc9 2, gf2421 0, ma 30}{156}{}
+{131}{Â¿Puedo adquirir una?  Hay una chica en Caladon con este mal.}{}{5}{gf2421 1}{144}{}
+{132}{Â¿Puedo adquirir una?  Hay una chica en Caladon con este mal.}{}{5}{sc9 2, gf2421 0, ma -29}{150}{}
+{133}{Â¿Puedo adquirir una?  Hay una chica en Caladon con este mal.}{}{5}{sc9 -1, ha -8}{138}{}
+{134}{Â¿Puedo adquirir una?  Hay una chica en Caladon con este mal.}{}{5}{sc9 -1, ha 9}{150}{}
+{135}{Â¿Yo poder tener una?  Chica enferma...}{}{-4}{ha -8}{138}{}
+{136}{Â¿Yo poder tener una?  Chica enferma...}{}{-4}{ha 9}{150}{}
 {137}{E:}{}{1}{}{0}{}
-{138}{¡Oh, cielos!  Pensaba que los hombres-lobo se habían extinguido, hace 100 años...  Hay una remesa disponible en nuestros almacenes.  Podéis comprarla por 2.000 monedas.  Siento que sea tan cara, pero los ingredientes y el tiempo requieren que lo sea.}{¡Oh, cielos!  Pensaba que los hombres-lobo se habían extinguido, hace 100 años...  Hay una remesa disponible en nuestros almacenes.  Podéis comprarla por 2.000 monedas.  Siento que sea tan cara, pero los ingredientes y el tiempo requieren que lo sea.}{}{}{}{lf8 1, lf12 1}
-{139}{¡Caramba!  ¡Sí que es cara!  [Suspiro]  Tomad.  Tengo las monedas.}{}{5}{$$2000}{144}{$$-2000}
-{140}{Necesito conseguir más dinero.  Volveré.}{}{5}{$$-1999}{0}{}
-{141}{¡Eso mucho!  [Suspiro]  Tomar.  Yo tener dinero.}{}{-4}{$$2000}{144}{$$-2000}
-{142}{Yo conseguir más dinero.  Yo volver.}{}{-4}{$$-1999}{0}{}
+{138}{Â¡Oh, cielos!  Pensaba que los hombres-lobo se habÃ­an extinguido, hace 100 aÃ±os...  Hay una remesa disponible en nuestros almacenes.  PodÃ©is comprarla por 2.000 monedas.  Siento que sea tan cara, pero los ingredientes y el tiempo requieren que lo sea.}{Â¡Oh, cielos!  Pensaba que los hombres-lobo se habÃ­an extinguido, hace 100 aÃ±os...  Hay una remesa disponible en nuestros almacenes.  PodÃ©is comprarla por 2.000 monedas.  Siento que sea tan cara, pero los ingredientes y el tiempo requieren que lo sea.}{}{}{}{lf8 1, lf12 1}
+{139}{Â¡Caramba!  Â¡SÃ­ que es cara!  [Suspiro]  Tomad.  Tengo las monedas.}{}{5}{$$2000}{144}{$$-2000}
+{140}{Necesito conseguir mÃ¡s dinero.  VolverÃ©.}{}{5}{$$-1999}{0}{}
+{141}{Â¡Eso mucho!  [Suspiro]  Tomar.  Yo tener dinero.}{}{-4}{$$2000}{144}{$$-2000}
+{142}{Yo conseguir mÃ¡s dinero.  Yo volver.}{}{-4}{$$-1999}{0}{}
 {143}{F:}{}{1}{}{0}{}
-{144}{Gracias, @pcname@.  Aquí tenéis.  [Te da la poción]  Espero que estéis a tiempo, y que nadie haya acabado con la chica a la que intentáis ayudar.  Buena suerte.}{Gracias, @pcname@.  Aquí tenéis.  [Te da la poción]  Espero que estéis a tiempo, y que nadie haya acabado con la chica a la que intentáis ayudar.  Buena suerte.}{}{}{}{in-3605, lf12 0}
-{145}{Gracias, señora.}{}{5}{}{50}{}
-{146}{Gracias.  Se la llevaré inmediatamente.  Adiós.}{}{5}{}{0}{}
+{144}{Gracias, @pcname@.  AquÃ­ tenÃ©is.  [Te da la pociÃ³n]  Espero que estÃ©is a tiempo, y que nadie haya acabado con la chica a la que intentÃ¡is ayudar.  Buena suerte.}{Gracias, @pcname@.  AquÃ­ tenÃ©is.  [Te da la pociÃ³n]  Espero que estÃ©is a tiempo, y que nadie haya acabado con la chica a la que intentÃ¡is ayudar.  Buena suerte.}{}{}{}{in-3605, lf12 0}
+{145}{Gracias, seÃ±ora.}{}{5}{}{50}{}
+{146}{Gracias.  Se la llevarÃ© inmediatamente.  AdiÃ³s.}{}{5}{}{0}{}
 {147}{Eh...  Ggracias...}{}{-4}{}{50}{}
-{148}{Ggracias.  Yo ir ahora.  A-diós.}{}{-4}{}{0}{}
+{148}{Ggracias.  Yo ir ahora.  A-diÃ³s.}{}{-4}{}{0}{}
 {149}{E:}{}{1}{}{0}{}
-{150}{¡Oh, cielos!  Pensaba que los hombres-lobo se habían extinguido, hace 100 años...  Hay una remesa disponible en nuestros almacenes.  Podéis comprarla por 1.000 monedas.  Siento que sea tan cara, pero los ingredientes y el tiempo requieren que lo sea.}{¡Oh, cielos!  Pensaba que los hombres-lobo se habían extinguido, hace 100 años...  Hay una remesa disponible en nuestros almacenes.  Podéis comprarla por 1.000 monedas.  Siento que sea tan cara, pero los ingredientes y el tiempo requieren que lo sea.}{}{}{}{lf9 1, lf12 1}
-{151}{¡Caramba!  ¡Sí que es cara!  [Suspiro]  Tomad.  Tengo las monedas.}{}{5}{$$1000}{144}{$$-1000}
-{152}{Necesito conseguir más dinero.  Volveré.}{}{5}{$$-999}{0}{}
-{153}{¡Eso mucho!  [Suspiro]  Tomar.  Yo tener dinero.}{}{-4}{$$1000}{144}{$$-1000}
-{154}{Yo conseguir más dinero.  Yo volver.}{}{-4}{$$-999}{0}{}
+{150}{Â¡Oh, cielos!  Pensaba que los hombres-lobo se habÃ­an extinguido, hace 100 aÃ±os...  Hay una remesa disponible en nuestros almacenes.  PodÃ©is comprarla por 1.000 monedas.  Siento que sea tan cara, pero los ingredientes y el tiempo requieren que lo sea.}{Â¡Oh, cielos!  Pensaba que los hombres-lobo se habÃ­an extinguido, hace 100 aÃ±os...  Hay una remesa disponible en nuestros almacenes.  PodÃ©is comprarla por 1.000 monedas.  Siento que sea tan cara, pero los ingredientes y el tiempo requieren que lo sea.}{}{}{}{lf9 1, lf12 1}
+{151}{Â¡Caramba!  Â¡SÃ­ que es cara!  [Suspiro]  Tomad.  Tengo las monedas.}{}{5}{$$1000}{144}{$$-1000}
+{152}{Necesito conseguir mÃ¡s dinero.  VolverÃ©.}{}{5}{$$-999}{0}{}
+{153}{Â¡Eso mucho!  [Suspiro]  Tomar.  Yo tener dinero.}{}{-4}{$$1000}{144}{$$-1000}
+{154}{Yo conseguir mÃ¡s dinero.  Yo volver.}{}{-4}{$$-999}{0}{}
 {155}{F:}{}{1}{}{0}{}
-{156}{¡Oh dios mío!  Pensaba que los hombres-lobo se habían extinguido, hace 100 años...  Hay una remesa disponible en nuestros almacenes.  Podéis comprarla por 500 monedas.  Siento que sea tan cara, pero los ingredientes y el tiempo requieren que lo sea.}{¡Oh dios mío!  Pensaba que los hombres-lobo se habían extinguido, hace 100 años...  Hay una remesa disponible en nuestros almacenes.  Podéis comprarla por 500 monedas.  Siento que sea tan cara, pero los ingredientes y el tiempo requieren que lo sea.}{}{}{}{lf10 1, lf12 1}
-{157}{¡Caramba!  ¡Sí que es cara!  [Suspiro]  Tomad.  Tengo las monedas.}{}{5}{$$500}{144}{$$-500}
-{158}{Necesito conseguir más dinero.  Volveré.}{}{5}{$$-499}{0}{}
+{156}{Â¡Oh dios mÃ­o!  Pensaba que los hombres-lobo se habÃ­an extinguido, hace 100 aÃ±os...  Hay una remesa disponible en nuestros almacenes.  PodÃ©is comprarla por 500 monedas.  Siento que sea tan cara, pero los ingredientes y el tiempo requieren que lo sea.}{Â¡Oh dios mÃ­o!  Pensaba que los hombres-lobo se habÃ­an extinguido, hace 100 aÃ±os...  Hay una remesa disponible en nuestros almacenes.  PodÃ©is comprarla por 500 monedas.  Siento que sea tan cara, pero los ingredientes y el tiempo requieren que lo sea.}{}{}{}{lf10 1, lf12 1}
+{157}{Â¡Caramba!  Â¡SÃ­ que es cara!  [Suspiro]  Tomad.  Tengo las monedas.}{}{5}{$$500}{144}{$$-500}
+{158}{Necesito conseguir mÃ¡s dinero.  VolverÃ©.}{}{5}{$$-499}{0}{}
 {159}{F:}{}{1}{}{0}{}
-{160}{¿Tenéis la cantidad que os pedí, @pcname@?}{¿Tenéis la cantidad que os pedí, @pcname@?}{}{}{}{}
-{161}{Sí, señora.  Tomad.  2.000 monedas, como pedisteis.}{}{5}{lf8 1, $$2000}{144}{$$-2000}
-{162}{Hmm...  Todavía me falta un poco.  Volveré.}{}{5}{lf8 1, $$-1999}{0}{}
-{163}{Sí, señora.  Tomad.  1.000 monedas, como pedisteis.}{}{5}{lf9 1, $$1000}{144}{$$-1000}
-{164}{Hmm...  Todavía me falta un poco.  Volveré.}{}{5}{lf9 1, $$-999}{0}{}
-{165}{Sí, señora.  Tomad.  500 monedas, como pedisteis.}{}{5}{lf10 1, $$500}{144}{$$-500}
-{166}{Hmm...  Todavía me falta un poco.  Volveré.}{}{5}{lf10 1, $$-499}{0}{}
-{167}{Sí.  Tomar 2.000 monedas que tú pedir.}{}{-4}{lf8 1, $$2000}{144}{$$-2000}
-{168}{Eh...  Yo buscar mas.  A-diós.}{}{-4}{lf8 1, $$-1999}{0}{}
-{169}{Sí.  Tomar 1.000 monedas que tú pedir.}{}{-4}{lf9 1, $$1000}{144}{$$-1000}
-{170}{Eh...  Yo buscar mas.  A-diós.}{}{-4}{lf9 1, $$-999}{0}{}
-{171}{Sí.  Toma 500 monedas que tú pedir.}{}{-4}{lf10 1, $$500}{144}{$$-500}
-{172}{Eh...  Yo buscar mas.  A-diós.}{}{-4}{lf10 1, $$-499}{0}{}
+{160}{Â¿TenÃ©is la cantidad que os pedÃ­, @pcname@?}{Â¿TenÃ©is la cantidad que os pedÃ­, @pcname@?}{}{}{}{}
+{161}{SÃ­, seÃ±ora.  Tomad.  2.000 monedas, como pedisteis.}{}{5}{lf8 1, $$2000}{144}{$$-2000}
+{162}{Hmm...  TodavÃ­a me falta un poco.  VolverÃ©.}{}{5}{lf8 1, $$-1999}{0}{}
+{163}{SÃ­, seÃ±ora.  Tomad.  1.000 monedas, como pedisteis.}{}{5}{lf9 1, $$1000}{144}{$$-1000}
+{164}{Hmm...  TodavÃ­a me falta un poco.  VolverÃ©.}{}{5}{lf9 1, $$-999}{0}{}
+{165}{SÃ­, seÃ±ora.  Tomad.  500 monedas, como pedisteis.}{}{5}{lf10 1, $$500}{144}{$$-500}
+{166}{Hmm...  TodavÃ­a me falta un poco.  VolverÃ©.}{}{5}{lf10 1, $$-499}{0}{}
+{167}{SÃ­.  Tomar 2.000 monedas que tÃº pedir.}{}{-4}{lf8 1, $$2000}{144}{$$-2000}
+{168}{Eh...  Yo buscar mas.  A-diÃ³s.}{}{-4}{lf8 1, $$-1999}{0}{}
+{169}{SÃ­.  Tomar 1.000 monedas que tÃº pedir.}{}{-4}{lf9 1, $$1000}{144}{$$-1000}
+{170}{Eh...  Yo buscar mas.  A-diÃ³s.}{}{-4}{lf9 1, $$-999}{0}{}
+{171}{SÃ­.  Toma 500 monedas que tÃº pedir.}{}{-4}{lf10 1, $$500}{144}{$$-500}
+{172}{Eh...  Yo buscar mas.  A-diÃ³s.}{}{-4}{lf10 1, $$-499}{0}{}
 {173}{F:}{}{1}{}{0}{}
 

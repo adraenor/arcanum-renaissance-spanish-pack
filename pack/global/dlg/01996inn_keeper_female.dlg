@@ -1,120 +1,120 @@
 {1}{G:}{}{}{}{}{lf 11 0, lf 12 0 , lf 13 0, lf 14 0}
-{2}{Saludos, buena señora.}{}{5}{lf1 0, re 41}{25}{lf1 1}
-{3}{¡¿Siempre saludáis a los nuevos clientes de esa manera?!}{}{5}{lf1 0, ch-10, re -40}{19}{lf1 1}
-{4}{Hola posadera.  ¿Podría abusar de vos un momento?}{}{5}{lf1 1, re 41}{25}{}
-{5}{¿Puedo haceros una pregunta, posadera?}{}{5}{lf1 1, ch-10, re -40}{19}{}
-{6}{No hay necesidad de ser grosera, señora.}{}{5}{lf1 1, ch11, re -40}{83}{}
-{7}{¡¿Siempre saludáis a los nuevos clientes de esa manera?!}{}{5}{lf1 0, ch11, re -40}{83}{lf1 1}
+{2}{Saludos, buena seÃ±ora.}{}{5}{lf1 0, re 41}{25}{lf1 1}
+{3}{Â¡Â¿Siempre saludÃ¡is a los nuevos clientes de esa manera?!}{}{5}{lf1 0, ch-10, re -40}{19}{lf1 1}
+{4}{Hola posadera.  Â¿PodrÃ­a abusar de vos un momento?}{}{5}{lf1 1, re 41}{25}{}
+{5}{Â¿Puedo haceros una pregunta, posadera?}{}{5}{lf1 1, ch-10, re -40}{19}{}
+{6}{No hay necesidad de ser grosera, seÃ±ora.}{}{5}{lf1 1, ch11, re -40}{83}{}
+{7}{Â¡Â¿Siempre saludÃ¡is a los nuevos clientes de esa manera?!}{}{5}{lf1 0, ch11, re -40}{83}{lf1 1}
 {14}{Huuu-laaaa.}{}{-4}{lf1 0, re 41}{25}{lf1 1}
-{15}{Tú mujer mala y estúpida.}{}{-4}{lf1 0, re -40}{19}{lf1 1}
-{16}{¿Yo hablar con posadera?}{}{-4}{lf1 1, re 41}{25}{}
-{17}{¿Yo preguntar chica posadera algo?}{}{-4}{lf1 1, re -40}{140}{}
+{15}{TÃº mujer mala y estÃºpida.}{}{-4}{lf1 0, re -40}{19}{lf1 1}
+{16}{Â¿Yo hablar con posadera?}{}{-4}{lf1 1, re 41}{25}{}
+{17}{Â¿Yo preguntar chica posadera algo?}{}{-4}{lf1 1, re -40}{140}{}
 {18}{E:}{}{1}{}{0}{}
-{19}{Aquí no servimos a los de tu clase.  Sal del local por tu propio pie o me veré forzada a llamar a los guardias.}{Aquí no servimos a los de tu clase.  Sal del local por tu propio pie o me veré forzada a llamar a los guardias.}{}{}{}{}
-{20}{Por favor, señora, sólo deseo alquilar una habitación.}{}{5}{lf 10 0}{100}{}
-{21}{No, te verás forzada a llamar al enterrador.}{}{5}{}{0}{re -10, fl 130}
-{22}{Pero yo querer alquilar habitación.}{}{-4}{lf 10 0}{100}{}
+{19}{AquÃ­ no servimos a los de tu clase.  Sal del local por tu propio pie o me verÃ© forzada a llamar a los guardias.}{AquÃ­ no servimos a los de tu clase.  Sal del local por tu propio pie o me verÃ© forzada a llamar a los guardias.}{}{}{}{}
+{20}{Por favor, seÃ±ora, sÃ³lo deseo alquilar una habitaciÃ³n.}{}{5}{lf 10 0}{100}{}
+{21}{No, te verÃ¡s forzada a llamar al enterrador.}{}{5}{}{0}{re -10, fl 130}
+{22}{Pero yo querer alquilar habitaciÃ³n.}{}{-4}{lf 10 0}{100}{}
 {23}{K:}{}{1}{lf 10 1}{25}{}
 {24}{F:}{}{1}{}{0}{}
-{25}{¿En qué puedo ayudaros?}{¿En qué puedo ayudaros?}{}{}{}{}
-{26}{Desearía una habitación para pasar la noche.}{}{5}{lf 10 0}{45}{}
-{27}{Estaré en la ciudad una temporada.  Desearía una habitación para una semana.}{}{5}{ha7, lf 10 0}{52}{}
-{28}{Estaré en la ciudad una temporada.  Desearía una habitación para una semana.}{}{5}{ha-6, lf 10 0}{57}{}
-{29}{¿Yo quedar aquí ista noche?}{}{-4}{lf 10 0}{45}{}
-{30}{Yo estar aquí mucho.  ¿Yo conseguir habitación para semana?}{}{-4}{ha7, lf 10 0}{52}{}
-{31}{Yo estar aquí mucho.  ¿Yo conseguir habitación para semana?}{}{-4}{ha-6, lf 10 0}{57}{}
+{25}{Â¿En quÃ© puedo ayudaros?}{Â¿En quÃ© puedo ayudaros?}{}{}{}{}
+{26}{DesearÃ­a una habitaciÃ³n para pasar la noche.}{}{5}{lf 10 0}{45}{}
+{27}{EstarÃ© en la ciudad una temporada.  DesearÃ­a una habitaciÃ³n para una semana.}{}{5}{ha7, lf 10 0}{52}{}
+{28}{EstarÃ© en la ciudad una temporada.  DesearÃ­a una habitaciÃ³n para una semana.}{}{5}{ha-6, lf 10 0}{57}{}
+{29}{Â¿Yo quedar aquÃ­ ista noche?}{}{-4}{lf 10 0}{45}{}
+{30}{Yo estar aquÃ­ mucho.  Â¿Yo conseguir habitaciÃ³n para semana?}{}{-4}{ha7, lf 10 0}{52}{}
+{31}{Yo estar aquÃ­ mucho.  Â¿Yo conseguir habitaciÃ³n para semana?}{}{-4}{ha-6, lf 10 0}{57}{}
 {32}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
 {33}{E:}{}{1}{}{0}{}
 {34}{}{}{}{}{}{}
-{35}{¿Algo más?}{¿Algo más?}{}{}{}{}
-{36}{Desearía una habitación para pasar la noche.}{}{5}{lf 10 0}{45}{}
-{37}{Estaré en la ciudad un tiempo.  Desearía una habitación para una semana.}{}{5}{ha7, lf 10 0}{52}{}
-{38}{Estaré en la ciudad un tiempo.  Desearía una habitación para una semana.}{}{5}{ha-6, lf 10 0}{57}{}
-{39}{¿Yo quedar aquí por la noche?}{}{-4}{lf 10 0}{45}{}
-{40}{¿Yo conseguir habitación para semana?}{}{-4}{ha7, lf 10 0}{52}{}
-{41}{¿Yo conseguir habitación para semana?}{}{-4}{ha-6, lf 10 0}{57}{}
+{35}{Â¿Algo mÃ¡s?}{Â¿Algo mÃ¡s?}{}{}{}{}
+{36}{DesearÃ­a una habitaciÃ³n para pasar la noche.}{}{5}{lf 10 0}{45}{}
+{37}{EstarÃ© en la ciudad un tiempo.  DesearÃ­a una habitaciÃ³n para una semana.}{}{5}{ha7, lf 10 0}{52}{}
+{38}{EstarÃ© en la ciudad un tiempo.  DesearÃ­a una habitaciÃ³n para una semana.}{}{5}{ha-6, lf 10 0}{57}{}
+{39}{Â¿Yo quedar aquÃ­ por la noche?}{}{-4}{lf 10 0}{45}{}
+{40}{Â¿Yo conseguir habitaciÃ³n para semana?}{}{-4}{ha7, lf 10 0}{52}{}
+{41}{Â¿Yo conseguir habitaciÃ³n para semana?}{}{-4}{ha-6, lf 10 0}{57}{}
 {42}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
 {43}{E:}{}{1}{}{0}{}
 {44}{}{}{}{}{}{}
-{45}{Oh, como no, señor.  Serán 25 monedas, por favor.}{Oh, como no, señora.  Serán 25 monedas, por favor.}{}{}{}{}
-{46}{Aquí tenéis. [Le das las monedas]}{}{5}{$$ 25}{-2}{$$-25, lf 13 0, lf 10 1}
+{45}{Oh, como no, seÃ±or.  SerÃ¡n 25 monedas, por favor.}{Oh, como no, seÃ±ora.  SerÃ¡n 25 monedas, por favor.}{}{}{}{}
+{46}{AquÃ­ tenÃ©is. [Le das las monedas]}{}{5}{$$ 25}{-2}{$$-25, lf 13 0, lf 10 1}
 {47}{Es un poco excesivo... [Suspiro]  Tomad. [Le das las monedas]}{}{5}{$$ 25}{-2}{$$-25, lf 13 0, lf 10 1}
 {48}{Eh...  Toma.  [Le das las monedas]}{}{-4}{$$ 25}{-2}{$$-25, lf 13 0, lf 10 1}
-{49}{¡Eso ser mucho! Bueno, toma.  [Le das las monedas]}{}{-4}{$$ 25}{-2}{$$-25, lf 13 0, lf 10 1}
+{49}{Â¡Eso ser mucho! Bueno, toma.  [Le das las monedas]}{}{-4}{$$ 25}{-2}{$$-25, lf 13 0, lf 10 1}
 {50}{K:}{}{1}{}{35}{}
 {51}{F:}{}{1}{}{0}{re-2}
-{52}{Oh...  ¡Sí señor!  Sería todo un placer si bendijerais mi establecimiento con vuestra compañía durante una prolongada estancia.  Mmm... [reflexiona un momento]  Por demostrar una fidelidad semejante, os haré un descuento y os dejaré una semana completa por 130 monedas.}{Oh...  ¡Sí señora!  Sería todo un placer si bendijerais mi establecimiento con vuestra compañía durante una prolongada estancia.  Mmm... [reflexiona un momento]  Por demostrar una fidelidad semejante, os haré un descuento y os dejaré una semana completa por 130 monedas.}{}{}{}{}
+{52}{Oh...  Â¡SÃ­ seÃ±or!  SerÃ­a todo un placer si bendijerais mi establecimiento con vuestra compaÃ±Ã­a durante una prolongada estancia.  Mmm... [reflexiona un momento]  Por demostrar una fidelidad semejante, os harÃ© un descuento y os dejarÃ© una semana completa por 130 monedas.}{Oh...  Â¡SÃ­ seÃ±ora!  SerÃ­a todo un placer si bendijerais mi establecimiento con vuestra compaÃ±Ã­a durante una prolongada estancia.  Mmm... [reflexiona un momento]  Por demostrar una fidelidad semejante, os harÃ© un descuento y os dejarÃ© una semana completa por 130 monedas.}{}{}{}{}
 {53}{Gracias.  Tomad. [Le das las monedas]}{}{5}{$$ 130}{-5}{$$-130, lf 13 1, lf 10 1}
 {54}{Eh...  Graszcias.  Toma.  [Le das las monedas]}{}{-4}{$$ 130}{-5}{$$-130, lf 13 1, lf 10 1}
 {55}{K:}{}{1}{}{35}{}
 {56}{F:}{}{1}{}{0}{re -2}
-{57}{¡Oh!  Pues claro...  El coste por una semana es de 175 monedas, señor.}{¡Oh!  Pues claro...  El coste por una semana es de 175 monedas, madam.}{}{}{}{}
+{57}{Â¡Oh!  Pues claro...  El coste por una semana es de 175 monedas, seÃ±or.}{Â¡Oh!  Pues claro...  El coste por una semana es de 175 monedas, madam.}{}{}{}{}
 {58}{Gracias.  Tomad. [Le das las monedas]}{}{5}{$$ 175}{-5}{$$-175, lf 13 1, lf 10 1}
-{59}{¿No ofrecéis un descuento por pagos por adelantado?}{}{5}{}{78}{}
+{59}{Â¿No ofrecÃ©is un descuento por pagos por adelantado?}{}{5}{}{78}{}
 {60}{Eh...  Graszcias.  Toma.  [Le das las monedas]}{}{-4}{$$ 175}{-5}{$$-175, lf 13 1, lf 10 1}
-{61}{¡Qué!  ¿No costar menos quedarse mucho?}{}{-4}{}{78}{}
+{61}{Â¡QuÃ©!  Â¿No costar menos quedarse mucho?}{}{-4}{}{78}{}
 {62}{K:}{}{1}{}{35}{}
 {63}{F:}{}{1}{}{0}{re -2}
-{64}{¡Gracias señor!  Encontraréis vuestra habitación por el pasillo.  Tendréis uso de la habitación sólo por esta noche.  La puerta no estará cerrada con llave.  Espero que disfrutéis de vuestra estancia.}{¡Gracias señora!  Encontraréis vuestra habitación por el pasillo.  Tendréis uso de la habitación sólo por esta noche.  La puerta no estará cerrada con llave.  Espero que disfrutéis de vuestra estancia.}{}{}{}{}
+{64}{Â¡Gracias seÃ±or!  EncontrarÃ©is vuestra habitaciÃ³n por el pasillo.  TendrÃ©is uso de la habitaciÃ³n sÃ³lo por esta noche.  La puerta no estarÃ¡ cerrada con llave.  Espero que disfrutÃ©is de vuestra estancia.}{Â¡Gracias seÃ±ora!  EncontrarÃ©is vuestra habitaciÃ³n por el pasillo.  TendrÃ©is uso de la habitaciÃ³n sÃ³lo por esta noche.  La puerta no estarÃ¡ cerrada con llave.  Espero que disfrutÃ©is de vuestra estancia.}{}{}{}{}
 {65}{Gracias.}{}{5}{}{0}{}
 {66}{Eh...  Graszcias.}{}{-4}{}{0}{}
 {67}{K:}{}{1}{}{35}{}
 {68}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
 {69}{E:}{}{1}{}{0}{}
 {70}{}{}{}{}{}{}
-{71}{¡Gracias señor!  Encontraréis vuestra habitación por el pasillo.  Tendréis uso de la habitación durante las siguientes siete noches. La puerta no estará cerrada con llave.  Espero que disfrutéis de vuestra estancia.}{¡Gracias señora!  Encontraréis vuestra habitación por el pasillo.  Tendréis uso de la habitación durante las siguientes siete noches. La puerta no estará cerrada con llave.  Espero que disfrutéis de vuestra estancia.}{}{}{}{}
+{71}{Â¡Gracias seÃ±or!  EncontrarÃ©is vuestra habitaciÃ³n por el pasillo.  TendrÃ©is uso de la habitaciÃ³n durante las siguientes siete noches. La puerta no estarÃ¡ cerrada con llave.  Espero que disfrutÃ©is de vuestra estancia.}{Â¡Gracias seÃ±ora!  EncontrarÃ©is vuestra habitaciÃ³n por el pasillo.  TendrÃ©is uso de la habitaciÃ³n durante las siguientes siete noches. La puerta no estarÃ¡ cerrada con llave.  Espero que disfrutÃ©is de vuestra estancia.}{}{}{}{}
 {72}{Gracias.}{}{5}{}{0}{}
 {73}{Eh...  Graszcias.}{}{-4}{}{0}{}
 {74}{K:}{}{1}{}{35}{}
 {75}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
 {76}{E:}{}{1}{}{0}{}
 {77}{}{}{}{}{}{}
-{78}{Lo siento señor.  Hemos tenido un gran número de reservas últimamente.  Me ha sorprendido que incluso tengamos una habitación disponible.  Si decidís rechazarla, estoy segura de que no durará mucho.}{Lo siento señora.  Hemos tenido un gran número de reservas últimamente.  Me ha sorprendido que incluso tengamos una habitación disponible.  Si decidís rechazarla, estoy segura de que no durará mucho.}{}{}{}{}
+{78}{Lo siento seÃ±or.  Hemos tenido un gran nÃºmero de reservas Ãºltimamente.  Me ha sorprendido que incluso tengamos una habitaciÃ³n disponible.  Si decidÃ­s rechazarla, estoy segura de que no durarÃ¡ mucho.}{Lo siento seÃ±ora.  Hemos tenido un gran nÃºmero de reservas Ãºltimamente.  Me ha sorprendido que incluso tengamos una habitaciÃ³n disponible.  Si decidÃ­s rechazarla, estoy segura de que no durarÃ¡ mucho.}{}{}{}{}
 {79}{[Suspiras]  Tomad. [Le das las monedas]}{}{5}{$$ 175}{-5}{$$-175, lf 13 1, lf 10 1}
 {80}{[Suspiras]  Toma.  [Le das las monedas]}{}{-4}{$$ 175}{-5}{$$-175, lf 13 1, lf 10 1}
 {81}{K:}{}{1}{}{35}{}
 {82}{F:}{}{1}{}{0}{re -2}
-{83}{¡Oh!... Yo, ah, no pretendía eh, quiero decir, ¡aceptad mis disculpas, por favor, señor!  Os había tomado por otra persona.  ¿En qué puedo serviros?}{¡Oh!... Yo, ah, no pretendía eh, quiero decir, ¡aceptad mis disculpas, por favor, madam!  Os había tomado por otra persona.  ¿En qué puedo serviros?}{}{}{}{}
-{84}{Desearía una habitación para pasar la noche.}{}{5}{lf 10 0}{45}{}
-{85}{Estaré en la ciudad una temporada  Desearía una habitación para una semana.}{}{5}{ha7, lf 10 0}{52}{}
-{86}{Estaré en la ciudad una temporada  Desearía una habitación para una semana.}{}{5}{ha-6, lf 10 0}{57}{}
-{87}{¿Yo quedar aquí ista noche?}{}{-4}{lf 10 0}{45}{}
-{88}{Yo estar aquí mucho.  ¿Yo conseguir habitación para semana?}{}{-4}{ha7, lf 10 0}{52}{}
-{89}{Yo estar aquí mucho.  ¿Yo conseguir habitación para semana?}{}{-4}{ha-6, lf 10 0}{57}{}
+{83}{Â¡Oh!... Yo, ah, no pretendÃ­a eh, quiero decir, Â¡aceptad mis disculpas, por favor, seÃ±or!  Os habÃ­a tomado por otra persona.  Â¿En quÃ© puedo serviros?}{Â¡Oh!... Yo, ah, no pretendÃ­a eh, quiero decir, Â¡aceptad mis disculpas, por favor, madam!  Os habÃ­a tomado por otra persona.  Â¿En quÃ© puedo serviros?}{}{}{}{}
+{84}{DesearÃ­a una habitaciÃ³n para pasar la noche.}{}{5}{lf 10 0}{45}{}
+{85}{EstarÃ© en la ciudad una temporada  DesearÃ­a una habitaciÃ³n para una semana.}{}{5}{ha7, lf 10 0}{52}{}
+{86}{EstarÃ© en la ciudad una temporada  DesearÃ­a una habitaciÃ³n para una semana.}{}{5}{ha-6, lf 10 0}{57}{}
+{87}{Â¿Yo quedar aquÃ­ ista noche?}{}{-4}{lf 10 0}{45}{}
+{88}{Yo estar aquÃ­ mucho.  Â¿Yo conseguir habitaciÃ³n para semana?}{}{-4}{ha7, lf 10 0}{52}{}
+{89}{Yo estar aquÃ­ mucho.  Â¿Yo conseguir habitaciÃ³n para semana?}{}{-4}{ha-6, lf 10 0}{57}{}
 {90}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
 {91}{E:}{}{1}{}{0}{}
-{100}{[Te examina, con desaprobación.] Bueno, una noche te costará 30 monedas, cinco monedas más de lo normal, ya que tendré que limpiar la cama para deshacerme de los piojos que no me cabe duda que llevas.}{[Te examina, con desaprobación.] Bueno, una noche te costará 30 monedas, cinco monedas más de lo normal, ya que tendré que limpiar la cama para deshacerme de los piojos que no me cabe duda que llevas. Pero, probablemente no puedas permitirte 30 monedas, ¿no?}{}{}{}{}
-{101}{Cogeré una habitación para pasar la noche. [Le das las monedas]}{}{5}{$$30, lf 10 0}{-2}{$$-30, re +5, lf 12 1, lf 10 1}
-{102}{¿Cuánto por una semana?}{}{5}{lf 10 0}{120}{}
-{103}{¡Yo no te pagaría ni un centavo por alojarme aquí, puta!}{}{5}{}{0}{re -10, fl 130}
-{104}{No creo que alojarse aquí valga 30 monedas. Buenos días.}{}{5}{}{0}{re -5}
-{105}{Tenéis razón, no tengo el dinero. Buenos días.}{}{5}{}{0}{}
-{106}{Yo tener dinero. Yo querer habitación. [Le das las monedas]}{}{-4}{$$30, lf 10 0}{-2}{$$-30, re +5, lf 12 1, lf 10 1}
-{107}{¡Yo querer habitación para semana! ¿Cuánto ser eso?}{}{-4}{lf 10 0}{120}{}
-{109}{Yo tener dinero, ¡pero no dar a nena mala!}{}{-4}{}{0}{re-5}
+{100}{[Te examina, con desaprobaciÃ³n.] Bueno, una noche te costarÃ¡ 30 monedas, cinco monedas mÃ¡s de lo normal, ya que tendrÃ© que limpiar la cama para deshacerme de los piojos que no me cabe duda que llevas.}{[Te examina, con desaprobaciÃ³n.] Bueno, una noche te costarÃ¡ 30 monedas, cinco monedas mÃ¡s de lo normal, ya que tendrÃ© que limpiar la cama para deshacerme de los piojos que no me cabe duda que llevas. Pero, probablemente no puedas permitirte 30 monedas, Â¿no?}{}{}{}{}
+{101}{CogerÃ© una habitaciÃ³n para pasar la noche. [Le das las monedas]}{}{5}{$$30, lf 10 0}{-2}{$$-30, re +5, lf 12 1, lf 10 1}
+{102}{Â¿CuÃ¡nto por una semana?}{}{5}{lf 10 0}{120}{}
+{103}{Â¡Yo no te pagarÃ­a ni un centavo por alojarme aquÃ­, puta!}{}{5}{}{0}{re -10, fl 130}
+{104}{No creo que alojarse aquÃ­ valga 30 monedas. Buenos dÃ­as.}{}{5}{}{0}{re -5}
+{105}{TenÃ©is razÃ³n, no tengo el dinero. Buenos dÃ­as.}{}{5}{}{0}{}
+{106}{Yo tener dinero. Yo querer habitaciÃ³n. [Le das las monedas]}{}{-4}{$$30, lf 10 0}{-2}{$$-30, re +5, lf 12 1, lf 10 1}
+{107}{Â¡Yo querer habitaciÃ³n para semana! Â¿CuÃ¡nto ser eso?}{}{-4}{lf 10 0}{120}{}
+{109}{Yo tener dinero, Â¡pero no dar a nena mala!}{}{-4}{}{0}{re-5}
 {110}{Eh, yo tener que marchar ahora.}{}{-4}{}{0}{}
-{120}{Para ti 210 monedas, pero dudo que alguien de tu clase pueda permitírselo.}{Para ti 210 monedas, pero dudo que alguien de tu clase pueda permitírselo.}{}{}{}{}
-{121}{Sí puedo, y cogeré la habitación. [Le das las monedas]}{}{5}{$$210}{-5}{$$-210, re 45, lf 11 1, lf 10 1}
-{122}{¡Yo tener dinero! ¡Yo coger habitación! [Le das las monedas]}{}{-4}{$$210}{-5}{$$-210, re 45, lf 11 1, lf 10 1}
-{123}{Eso no vale ni la mitad. Buenos días, señora.}{}{5}{}{0}{re-5}
-{124}{Yo tener dinero, pero yo no gustar tu posada. Adiós.}{}{-4}{}{0}{re-5}
-{127}{¡Ya estoy hasta las narices de ti, y de tu apestosa posada! ¡Buenos días!}{}{5}{}{0}{re-10}
+{120}{Para ti 210 monedas, pero dudo que alguien de tu clase pueda permitÃ­rselo.}{Para ti 210 monedas, pero dudo que alguien de tu clase pueda permitÃ­rselo.}{}{}{}{}
+{121}{SÃ­ puedo, y cogerÃ© la habitaciÃ³n. [Le das las monedas]}{}{5}{$$210}{-5}{$$-210, re 45, lf 11 1, lf 10 1}
+{122}{Â¡Yo tener dinero! Â¡Yo coger habitaciÃ³n! [Le das las monedas]}{}{-4}{$$210}{-5}{$$-210, re 45, lf 11 1, lf 10 1}
+{123}{Eso no vale ni la mitad. Buenos dÃ­as, seÃ±ora.}{}{5}{}{0}{re-5}
+{124}{Yo tener dinero, pero yo no gustar tu posada. AdiÃ³s.}{}{-4}{}{0}{re-5}
+{127}{Â¡Ya estoy hasta las narices de ti, y de tu apestosa posada! Â¡Buenos dÃ­as!}{}{5}{}{0}{re-10}
 {128}{Eh, yo marchar.}{}{-4}{}{0}{}
-{129}{Entiendo. Quizás vuelva más tarde.}{}{5}{}{0}{}
-{130}{No me ha hecho ninguna gracia, señor. Haga el favor de arrastrar su apestoso pellejo fuera de mi establecimiento, o me veré forzada a llamar a los guardias.}{No me ha hecho ninguna gracia, madam. Haga el favor de arrastrar su apestoso pellejo fuera de mi establecimiento, o me veré forzada a llamar a los guardias.}{}{}{}{}
-{140}{Sí, ¿qué pasa, imbécil?}{Sí, ¿qué pasa, imbécil?}{}{}{}{}
-{141}{¿Yo quedar aquí ista noche?}{}{-4}{lf 10 0}{45}{}
-{142}{Yo estar aquí mucho.  ¿Yo conseguir habitación para semana?}{}{-4}{ha7, lf 10 0}{52}{}
-{143}{Yo estar aquí mucho.  ¿Yo conseguir habitación para semana?}{}{-4}{ha-6, lf 10 0}{57}{}
+{129}{Entiendo. QuizÃ¡s vuelva mÃ¡s tarde.}{}{5}{}{0}{}
+{130}{No me ha hecho ninguna gracia, seÃ±or. Haga el favor de arrastrar su apestoso pellejo fuera de mi establecimiento, o me verÃ© forzada a llamar a los guardias.}{No me ha hecho ninguna gracia, madam. Haga el favor de arrastrar su apestoso pellejo fuera de mi establecimiento, o me verÃ© forzada a llamar a los guardias.}{}{}{}{}
+{140}{SÃ­, Â¿quÃ© pasa, imbÃ©cil?}{SÃ­, Â¿quÃ© pasa, imbÃ©cil?}{}{}{}{}
+{141}{Â¿Yo quedar aquÃ­ ista noche?}{}{-4}{lf 10 0}{45}{}
+{142}{Yo estar aquÃ­ mucho.  Â¿Yo conseguir habitaciÃ³n para semana?}{}{-4}{ha7, lf 10 0}{52}{}
+{143}{Yo estar aquÃ­ mucho.  Â¿Yo conseguir habitaciÃ³n para semana?}{}{-4}{ha-6, lf 10 0}{57}{}
 {144}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
 {145}{E:}{}{1}{}{0}{}
-{150}{[Acepta tus monedas con avaricia.] Oh, ¡mil perdones, señor! No sabía que fueseis una persona con recursos. Encontraréis vuestra habitación justo pasillo abajo.  Tendréis uso de ella durante las próximas siete noches. La puerta no estará cerrada con llave.  Espero que disfrutéis de vuestra estancia, y, por favor, disculpad cualquier ofensa que pueda haberos causado por mi parte.}{[Acepta tus monedas con avaricia.] Oh, ¡mil perdones, madam! No sabía que fueseis una persona con recursos. Encontraréis vuestra habitación justo pasillo abajo.  Tendréis uso de ella durante las próximas siete noches. La puerta no estará cerrada con llave.  Espero que disfrutéis de vuestra estancia, y, por favor, disculpad cualquier ofensa que pueda haberos causado por mi parte.}{}{}{}{}
+{150}{[Acepta tus monedas con avaricia.] Oh, Â¡mil perdones, seÃ±or! No sabÃ­a que fueseis una persona con recursos. EncontrarÃ©is vuestra habitaciÃ³n justo pasillo abajo.  TendrÃ©is uso de ella durante las prÃ³ximas siete noches. La puerta no estarÃ¡ cerrada con llave.  Espero que disfrutÃ©is de vuestra estancia, y, por favor, disculpad cualquier ofensa que pueda haberos causado por mi parte.}{[Acepta tus monedas con avaricia.] Oh, Â¡mil perdones, madam! No sabÃ­a que fueseis una persona con recursos. EncontrarÃ©is vuestra habitaciÃ³n justo pasillo abajo.  TendrÃ©is uso de ella durante las prÃ³ximas siete noches. La puerta no estarÃ¡ cerrada con llave.  Espero que disfrutÃ©is de vuestra estancia, y, por favor, disculpad cualquier ofensa que pueda haberos causado por mi parte.}{}{}{}{}
 {151}{Gracias.}{}{5}{}{0}{}
 {152}{Eh...  Graszcias.}{}{-4}{}{0}{}
 {153}{K:}{}{1}{}{35}{}
 {154}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
 {155}{E:}{}{1}{}{0}{}
-{160}{Bien, entonces. Encontraréis vuestra habitación justo pasillo abajo, pero tendréis uso de la habitación sólo durante esta noche. No causéis problemas, o no dudaré en echaros. Y no hay devoluciones.}{Bien, entonces. Encontraréis vuestra habitación justo pasillo abajo, pero tendréis uso de la habitación sólo durante esta noche. No causéis problemas, o no dudaré en echaros. Y no hay devoluciones.}{}{}{}{}
+{160}{Bien, entonces. EncontrarÃ©is vuestra habitaciÃ³n justo pasillo abajo, pero tendrÃ©is uso de la habitaciÃ³n sÃ³lo durante esta noche. No causÃ©is problemas, o no dudarÃ© en echaros. Y no hay devoluciones.}{Bien, entonces. EncontrarÃ©is vuestra habitaciÃ³n justo pasillo abajo, pero tendrÃ©is uso de la habitaciÃ³n sÃ³lo durante esta noche. No causÃ©is problemas, o no dudarÃ© en echaros. Y no hay devoluciones.}{}{}{}{}
 {161}{Gracias.}{}{5}{}{0}{}
 {162}{Eh...  Graszcias.}{}{-4}{}{0}{}
 {163}{K:}{}{1}{}{35}{}

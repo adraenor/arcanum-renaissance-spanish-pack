@@ -1,145 +1,145 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{¿Podría preguntar quién sois, señor?}{}{5}{re 41, me 0}{44}{}
-{3}{¡Señor! ¿Qué he hecho yo para recibir semejante trato?}{}{5}{re -40, me 0}{17}{}
-{6}{Saludos, Edwin Wallows. ¿Podría hablar con vos un momento?}{}{5}{re 41, me 1}{51}{}
-{7}{¡Sr. Wallows! ¿Por qué me habláis de esa manera?}{}{5}{re -40, me 1}{17}{}
-{8}{¡Hola! Yo no muy inteligente. ¿Quién tú?}{}{-4}{me 0}{44}{}
-{9}{¡Hola Wallows! ¿Poder preguntar algunas cosas?}{}{-4}{me 1}{51}{}
+{2}{Â¿PodrÃ­a preguntar quiÃ©n sois, seÃ±or?}{}{5}{re 41, me 0}{44}{}
+{3}{Â¡SeÃ±or! Â¿QuÃ© he hecho yo para recibir semejante trato?}{}{5}{re -40, me 0}{17}{}
+{6}{Saludos, Edwin Wallows. Â¿PodrÃ­a hablar con vos un momento?}{}{5}{re 41, me 1}{51}{}
+{7}{Â¡Sr. Wallows! Â¿Por quÃ© me hablÃ¡is de esa manera?}{}{5}{re -40, me 1}{17}{}
+{8}{Â¡Hola! Yo no muy inteligente. Â¿QuiÃ©n tÃº?}{}{-4}{me 0}{44}{}
+{9}{Â¡Hola Wallows! Â¿Poder preguntar algunas cosas?}{}{-4}{me 1}{51}{}
 {10}{E:}{}{1}{me 1}{0}{}
-{17}{Lo siento, señor. Los sacerdotes de Vooriden son compasivos, ¡pero con sólo echaros un vistazo quiero dejar el clero! ¡Largaos de aquí!}{Lo siento, señora. Los sacerdotes de Vooriden son compasivos, ¡pero con sólo echaros un vistazo quiero dejar el clero! ¡Largaos de aquí!}{}{}{}{}
-{18}{¿Perdón? ¿Estáis seguro de vuestra valoración?}{}{5}{ch 16}{23}{re +15}
-{19}{Por favor, señor... tened un poco de compasión de una pobre persona desgraciada como yo...}{}{5}{}{27}{re +10}
-{20}{No tendré ningún problema en castrarte, clérigo...}{}{5}{}{35}{re -5}
+{17}{Lo siento, seÃ±or. Los sacerdotes de Vooriden son compasivos, Â¡pero con sÃ³lo echaros un vistazo quiero dejar el clero! Â¡Largaos de aquÃ­!}{Lo siento, seÃ±ora. Los sacerdotes de Vooriden son compasivos, Â¡pero con sÃ³lo echaros un vistazo quiero dejar el clero! Â¡Largaos de aquÃ­!}{}{}{}{}
+{18}{Â¿PerdÃ³n? Â¿EstÃ¡is seguro de vuestra valoraciÃ³n?}{}{5}{ch 16}{23}{re +15}
+{19}{Por favor, seÃ±or... tened un poco de compasiÃ³n de una pobre persona desgraciada como yo...}{}{5}{}{27}{re +10}
+{20}{No tendrÃ© ningÃºn problema en castrarte, clÃ©rigo...}{}{5}{}{35}{re -5}
 {21}{E:}{}{5}{}{0}{}
-{23}{[Al sacerdote parecen desconcertarle tus palabras. Hace una leve reverencia.]  De acuerdo, señor. Parece que incluso un sacerdote puede cometer errores sobre la naturaleza de un hombre. Por favor, perdonadme...}{Al sacerdote parecen desconcertarle tus palabras. Hace una leve reverencia. De acuerdo, señora. Parece que incluso un sacerdote puede cometer errores sobre la naturaleza de una mujer. Por favor, perdonadme...}{}{}{}{}
-{24}{Olvidemos lo sucedido, señor. ¿Puedo preguntar quién sois?}{}{5}{me 0}{44}{}
-{25}{Está olvidado. ¿Tenéis un momento?}{}{5}{me 1}{51}{}
-{27}{[El sacerdote posa su mano sobre ti, haciendo la forma de un signo. Hace una leve inclinación de cabeza .] Tenéis razón, hijo mío. Un clérigo debería tener más paciencia y comprensión. Haré lo que pueda para pasar por alto vuestros defectos...}{[El sacerdote posa su mano sobre ti, haciendo la forma de un signo. Hace una leve inclinación de cabeza .] Tenéis razón, hija mía. Un clérigo debería tener más paciencia y comprensión. Haré lo que pueda para pasar por alto vuestros defectos...}{}{}{}{}
-{28}{Gracias. ¿Podría preguntar quién sois?}{}{5}{me 0}{44}{}
-{29}{Sois muy generoso, Señor Wallows. ¿Tenéis un momento?}{}{5}{me 1}{51}{}
-{35}{[El sacerdote retrocede un paso, frunciendo el ceño.] No os recomiendo que me habléis de esa forma. Puedo ser un clérigo, pero no tengo remordimientos para derramar la sangre de un extranjero ignorante...}{[El sacerdote retrocede un paso, frunciendo el ceño.] No os recomiendo que me habléis de esa forma.  Puedo ser un clérigo, pero no tengo remordimientos para derramar la sangre de una extranjera ignorante...}{}{}{}{}
+{23}{[Al sacerdote parecen desconcertarle tus palabras. Hace una leve reverencia.]  De acuerdo, seÃ±or. Parece que incluso un sacerdote puede cometer errores sobre la naturaleza de un hombre. Por favor, perdonadme...}{Al sacerdote parecen desconcertarle tus palabras. Hace una leve reverencia. De acuerdo, seÃ±ora. Parece que incluso un sacerdote puede cometer errores sobre la naturaleza de una mujer. Por favor, perdonadme...}{}{}{}{}
+{24}{Olvidemos lo sucedido, seÃ±or. Â¿Puedo preguntar quiÃ©n sois?}{}{5}{me 0}{44}{}
+{25}{EstÃ¡ olvidado. Â¿TenÃ©is un momento?}{}{5}{me 1}{51}{}
+{27}{[El sacerdote posa su mano sobre ti, haciendo la forma de un signo. Hace una leve inclinaciÃ³n de cabeza .] TenÃ©is razÃ³n, hijo mÃ­o. Un clÃ©rigo deberÃ­a tener mÃ¡s paciencia y comprensiÃ³n. HarÃ© lo que pueda para pasar por alto vuestros defectos...}{[El sacerdote posa su mano sobre ti, haciendo la forma de un signo. Hace una leve inclinaciÃ³n de cabeza .] TenÃ©is razÃ³n, hija mÃ­a. Un clÃ©rigo deberÃ­a tener mÃ¡s paciencia y comprensiÃ³n. HarÃ© lo que pueda para pasar por alto vuestros defectos...}{}{}{}{}
+{28}{Gracias. Â¿PodrÃ­a preguntar quiÃ©n sois?}{}{5}{me 0}{44}{}
+{29}{Sois muy generoso, SeÃ±or Wallows. Â¿TenÃ©is un momento?}{}{5}{me 1}{51}{}
+{35}{[El sacerdote retrocede un paso, frunciendo el ceÃ±o.] No os recomiendo que me hablÃ©is de esa forma. Puedo ser un clÃ©rigo, pero no tengo remordimientos para derramar la sangre de un extranjero ignorante...}{[El sacerdote retrocede un paso, frunciendo el ceÃ±o.] No os recomiendo que me hablÃ©is de esa forma.  Puedo ser un clÃ©rigo, pero no tengo remordimientos para derramar la sangre de una extranjera ignorante...}{}{}{}{}
 {36}{No creo que eso sea necesario. Por favor, perdonad mis duras palabras...}{}{5}{}{27}{re +10}
-{37}{Espero que hayáis hecho las paces con vuestros dioses, clérigo...}{}{5}{}{}{co, fl 40}
+{37}{Espero que hayÃ¡is hecho las paces con vuestros dioses, clÃ©rigo...}{}{5}{}{}{co, fl 40}
 {38}{E:}{}{5}{}{0}{}
 {40}{Siento mucho que las cosas se hayan torcido de esa manera...}{Siento mucho que las cosas se hayan torcido de esa manera...}{}{}{}{}
-{44}{Soy Edwin Wallows, un sacerdote de la Orden de Halcyon aquí, en Vooriden. ¿En qué podría ayudaros en este día?}{Soy Edwin Wallows, un sacerdote de la Orden de Halcyon aquí, en Vooriden. ¿En qué podría ayudaros en este día?}{}{}{}{}
-{45}{Es un placer, Edwin. ¿Tenéis un momento para conversar?}{}{5}{}{51}{}
-{48}{¡Hola! ¿Poder preguntar?}{}{-4}{}{51}{}
+{44}{Soy Edwin Wallows, un sacerdote de la Orden de Halcyon aquÃ­, en Vooriden. Â¿En quÃ© podrÃ­a ayudaros en este dÃ­a?}{Soy Edwin Wallows, un sacerdote de la Orden de Halcyon aquÃ­, en Vooriden. Â¿En quÃ© podrÃ­a ayudaros en este dÃ­a?}{}{}{}{}
+{45}{Es un placer, Edwin. Â¿TenÃ©is un momento para conversar?}{}{5}{}{51}{}
+{48}{Â¡Hola! Â¿Poder preguntar?}{}{-4}{}{51}{}
 {51}{Por supuesto...}{Por supuesto...}{}{}{}{}
 {52}{Habladme de este templo, Edwin...}{}{5}{}{66}{}
-{53}{Tengo algunas preguntas sobre vuestra religión...}{}{5}{lf1 1}{81}{}
-{54}{Quizás podría solucionar el problema de vuestro altar.}{}{5}{lf2 1, lf3 0, lf4 0}{148}{}
-{55}{Todavía estoy buscando la piedra del altar...}{}{5}{lf3 1, lf4 0, ni 5621}{182}{}
+{53}{Tengo algunas preguntas sobre vuestra religiÃ³n...}{}{5}{lf1 1}{81}{}
+{54}{QuizÃ¡s podrÃ­a solucionar el problema de vuestro altar.}{}{5}{lf2 1, lf3 0, lf4 0}{148}{}
+{55}{TodavÃ­a estoy buscando la piedra del altar...}{}{5}{lf3 1, lf4 0, ni 5621}{182}{}
 {56}{He vuelto con la piedra del altar...}{}{5}{qa1151 1, in 5621, lf3 1, lf4 0, qb1055 0}{185}{}
 {57}{He vuelto con la piedra del altar...}{}{5}{qa1055 1, in 5621, lf3 1, lf4 0}{189}{}
-{58}{¿Qué ser este templo...?}{}{-4}{}{66}{}
-{59}{¿Yo preguntar sobre rel-iggión...?}{}{-4}{lf1 1}{81}{}
-{60}{Quizá yo ayudar tú con piedra alt-tar...}{}{-4}{lf2 1, lf3 0, lf4 0}{148}{}
-{61}{Yo todavía buscar piedra alt-tar...}{}{-4}{lf3 1, lf4 0, ni 5621}{182}{}
-{62}{¡Yo tener piedra de alt-tar!}{}{-4}{qa1151 1, in 5621, lf3 1, lf4 0}{185}{}
-{63}{¡Yo tener piedra de alt-tar!}{}{-4}{qa1055 1, in 5621, lf3 1, lf4 0}{189}{}
+{58}{Â¿QuÃ© ser este templo...?}{}{-4}{}{66}{}
+{59}{Â¿Yo preguntar sobre rel-iggiÃ³n...?}{}{-4}{lf1 1}{81}{}
+{60}{QuizÃ¡ yo ayudar tÃº con piedra alt-tar...}{}{-4}{lf2 1, lf3 0, lf4 0}{148}{}
+{61}{Yo todavÃ­a buscar piedra alt-tar...}{}{-4}{lf3 1, lf4 0, ni 5621}{182}{}
+{62}{Â¡Yo tener piedra de alt-tar!}{}{-4}{qa1151 1, in 5621, lf3 1, lf4 0}{185}{}
+{63}{Â¡Yo tener piedra de alt-tar!}{}{-4}{qa1055 1, in 5621, lf3 1, lf4 0}{189}{}
 {64}{E:}{}{1}{}{0}{}
 {65}{}{}{}{}{}{}
-{66}{El templo de aquí es el más antiguo, amigo mío. Es para el dios Halcyon. Veréis, hace muchos años había muchos dioses, y cada dios representaba una virtud particular. Un hombre escogía a sus dioses cuidadosamente. La religión era una cosa muy seria...}{El templo de aquí es el más antiguo, amiga mía. Es para el dios Halcyon. Veréis, hace muchos años había muchos dioses, y cada dios representaba una virtud particular. Un hombre escogía a sus dioses cuidadosamente.}{}{}{}{lf1 1}
+{66}{El templo de aquÃ­ es el mÃ¡s antiguo, amigo mÃ­o. Es para el dios Halcyon. VerÃ©is, hace muchos aÃ±os habÃ­a muchos dioses, y cada dios representaba una virtud particular. Un hombre escogÃ­a a sus dioses cuidadosamente. La religiÃ³n era una cosa muy seria...}{El templo de aquÃ­ es el mÃ¡s antiguo, amiga mÃ­a. Es para el dios Halcyon. VerÃ©is, hace muchos aÃ±os habÃ­a muchos dioses, y cada dios representaba una virtud particular. Un hombre escogÃ­a a sus dioses cuidadosamente.}{}{}{}{lf1 1}
 {67}{[Escuchas.]}{}{1}{}{69}{}
-{69}{Todos los dioses fueron creados por el Padre-De-Todos, quien los dirigía y procuraba que ninguno fuera más importante, o más poderoso, que los demás. El equilibrio entre los dioses se cuidaba sobremanera, y ninguna religión era más poderosa que otra...}{Todos los dioses fueron creados por el Padre-De-Todos, quien los dirigía y procuraba que ninguno fuera más importante, o más poderoso, que los demás. El equilibrio entre los dioses se cuidaba sobremanera, y ninguna religión era más poderosa que otra...}{}{}{}{}
-{70}{¿Qué sucedió?}{}{5}{}{73}{}
-{71}{¿Qué suceder?}{}{-4}{}{73}{}
-{73}{Oh, supongo que sencillamente es que las cosas cambian. La religión Panarii apareció, hablando de Nasrudin y su sabiduría. Su religión era mucho más sencilla, y mucho más misericordiosa. Los dioses antiguos no siguieron ese camino. Y sin embargo su voz es débil, todavía puedes oírlos... Y ellos todavía oyen a aquellos que los llaman. Nosotros, los de la Orden de Halcyon todavía adoramos a nuestro dios Halcyon...}{Oh, supongo que sencillamente es que las cosas cambian. La religión Panarii apareció, hablando de Nasrudin y su sabiduría. Su religión era mucho más sencilla, y mucho más misericordiosa. Los dioses antiguos no siguieron ese camino. Y sin embargo su voz es débil, todavía puedes oírlos... Y ellos todavía oyen a aquellos que los llaman. Nosotros, los de la Orden de Halcyon todavía adoramos a nuestro dios Halcyon...}{}{}{}{}
-{74}{Tengo unas cuantas preguntas sobre vuestra religión...}{}{5}{}{81}{}
-{75}{¿Yo preguntar tú sobre relig-gión...?}{}{-4}{}{81}{}
+{69}{Todos los dioses fueron creados por el Padre-De-Todos, quien los dirigÃ­a y procuraba que ninguno fuera mÃ¡s importante, o mÃ¡s poderoso, que los demÃ¡s. El equilibrio entre los dioses se cuidaba sobremanera, y ninguna religiÃ³n era mÃ¡s poderosa que otra...}{Todos los dioses fueron creados por el Padre-De-Todos, quien los dirigÃ­a y procuraba que ninguno fuera mÃ¡s importante, o mÃ¡s poderoso, que los demÃ¡s. El equilibrio entre los dioses se cuidaba sobremanera, y ninguna religiÃ³n era mÃ¡s poderosa que otra...}{}{}{}{}
+{70}{Â¿QuÃ© sucediÃ³?}{}{5}{}{73}{}
+{71}{Â¿QuÃ© suceder?}{}{-4}{}{73}{}
+{73}{Oh, supongo que sencillamente es que las cosas cambian. La religiÃ³n Panarii apareciÃ³, hablando de Nasrudin y su sabidurÃ­a. Su religiÃ³n era mucho mÃ¡s sencilla, y mucho mÃ¡s misericordiosa. Los dioses antiguos no siguieron ese camino. Y sin embargo su voz es dÃ©bil, todavÃ­a puedes oÃ­rlos... Y ellos todavÃ­a oyen a aquellos que los llaman. Nosotros, los de la Orden de Halcyon todavÃ­a adoramos a nuestro dios Halcyon...}{Oh, supongo que sencillamente es que las cosas cambian. La religiÃ³n Panarii apareciÃ³, hablando de Nasrudin y su sabidurÃ­a. Su religiÃ³n era mucho mÃ¡s sencilla, y mucho mÃ¡s misericordiosa. Los dioses antiguos no siguieron ese camino. Y sin embargo su voz es dÃ©bil, todavÃ­a puedes oÃ­rlos... Y ellos todavÃ­a oyen a aquellos que los llaman. Nosotros, los de la Orden de Halcyon todavÃ­a adoramos a nuestro dios Halcyon...}{}{}{}{}
+{74}{Tengo unas cuantas preguntas sobre vuestra religiÃ³n...}{}{5}{}{81}{}
+{75}{Â¿Yo preguntar tÃº sobre relig-giÃ³n...?}{}{-4}{}{81}{}
 {78}{K:}{}{1}{}{51}{}
 {79}{E:}{}{1}{}{0}{}
-{81}{¡Por supuesto! ¿Qué puedo contaros sobre nuestras creencias?}{¡Por supuesto! ¿Qué puedo contaros sobre nuestras creencias?}{}{}{}{}
+{81}{Â¡Por supuesto! Â¿QuÃ© puedo contaros sobre nuestras creencias?}{Â¡Por supuesto! Â¿QuÃ© puedo contaros sobre nuestras creencias?}{}{}{}{}
 {82}{Habladme sobre los dioses antiguos...}{}{5}{}{99}{}
 {83}{Habladme sobre el dios Halcyon...}{}{5}{}{106}{}
-{84}{¿Puedo realizar una ofrenda al dios Halcyon?}{}{5}{lf2 0, lf4 0}{115}{}
-{85}{¿Puedo realizar una ofrenda al dios Halcyon?}{}{5}{lf4 1}{94}{}
+{84}{Â¿Puedo realizar una ofrenda al dios Halcyon?}{}{5}{lf2 0, lf4 0}{115}{}
+{85}{Â¿Puedo realizar una ofrenda al dios Halcyon?}{}{5}{lf4 1}{94}{}
 {86}{Algunas preguntas generales...}{}{5}{}{51}{}
-{87}{¡Hablar sobre dioses antiguos!}{}{-4}{}{99}{}
-{88}{¡Hablar sobre tu dios!}{}{-4}{}{106}{}
-{89}{¿Poder hacer uff-rend-a a tu dios?}{}{-4}{lf2 0, lf4 0}{115}{}
-{90}{¿Poder hacer uff-rend-a a tu dios?}{}{-4}{lf4 1}{94}{}
-{91}{¡Otras preguntas!}{}{-4}{}{51}{}
+{87}{Â¡Hablar sobre dioses antiguos!}{}{-4}{}{99}{}
+{88}{Â¡Hablar sobre tu dios!}{}{-4}{}{106}{}
+{89}{Â¿Poder hacer uff-rend-a a tu dios?}{}{-4}{lf2 0, lf4 0}{115}{}
+{90}{Â¿Poder hacer uff-rend-a a tu dios?}{}{-4}{lf4 1}{94}{}
+{91}{Â¡Otras preguntas!}{}{-4}{}{51}{}
 {92}{E:}{}{1}{}{0}{}
-{94}{Sí, si vais al altar, os diré lo que tenéis que hacer.}{Sí, si vais al altar, os diré lo que tenéis que hacer.}{}{}{}{}
-{95}{Gracias. Unas cuantas preguntas más...}{}{5}{}{51}{}
-{96}{¡Bien! Yo tener más preguntas...}{}{-4}{}{51}{}
+{94}{SÃ­, si vais al altar, os dirÃ© lo que tenÃ©is que hacer.}{SÃ­, si vais al altar, os dirÃ© lo que tenÃ©is que hacer.}{}{}{}{}
+{95}{Gracias. Unas cuantas preguntas mÃ¡s...}{}{5}{}{51}{}
+{96}{Â¡Bien! Yo tener mÃ¡s preguntas...}{}{-4}{}{51}{}
 {97}{E:}{}{1}{}{0}{}
-{99}{¿Los dioses antiguos? Había un montón de ellos, aunque los nombres de la mayoría se han perdido en las crónicas. Conozco algunos... Shakar era el dios de la Guerra, Geshtianna la diosa del Amor, Bolo el dios de los Ladrones. Pocas personas conocen algo sobre todas estas cosas, pero he oído que hay un hombre en la universidad de Tarant que estudia los dioses antiguos... él podría saber más...}{¿Los dioses antiguos? Había un montón de ellos, aunque los nombres de la mayoría se han perdido en las crónicas. Conozco algunos... Shakar era el dios de la Guerra, Geshtianna la diosa del Amor, Bolo el dios de los Ladrones. Pocas personas conocen algo sobre todas estas cosas, pero he oído que hay un hombre en la universidad de Tarant que estudia los dioses antiguos... él podría saber más...}{}{}{}{}
-{100}{¿Y el dios Halcyon?}{}{5}{}{106}{}
-{101}{Unas cuantas preguntas más sobre vuestra religión...}{}{5}{}{81}{}
-{102}{¿Qué saber sobre tu dios?}{}{-4}{}{106}{}
+{99}{Â¿Los dioses antiguos? HabÃ­a un montÃ³n de ellos, aunque los nombres de la mayorÃ­a se han perdido en las crÃ³nicas. Conozco algunos... Shakar era el dios de la Guerra, Geshtianna la diosa del Amor, Bolo el dios de los Ladrones. Pocas personas conocen algo sobre todas estas cosas, pero he oÃ­do que hay un hombre en la universidad de Tarant que estudia los dioses antiguos... Ã©l podrÃ­a saber mÃ¡s...}{Â¿Los dioses antiguos? HabÃ­a un montÃ³n de ellos, aunque los nombres de la mayorÃ­a se han perdido en las crÃ³nicas. Conozco algunos... Shakar era el dios de la Guerra, Geshtianna la diosa del Amor, Bolo el dios de los Ladrones. Pocas personas conocen algo sobre todas estas cosas, pero he oÃ­do que hay un hombre en la universidad de Tarant que estudia los dioses antiguos... Ã©l podrÃ­a saber mÃ¡s...}{}{}{}{}
+{100}{Â¿Y el dios Halcyon?}{}{5}{}{106}{}
+{101}{Unas cuantas preguntas mÃ¡s sobre vuestra religiÃ³n...}{}{5}{}{81}{}
+{102}{Â¿QuÃ© saber sobre tu dios?}{}{-4}{}{106}{}
 {103}{Yo preguntar sobre ree-li-ggion...}{}{-4}{}{81}{}
 {104}{E:}{}{1}{}{0}{}
-{106}{El dios Halcyon es el dios de la Verdad. Le adoramos buscando en nuestro interior y descubriendo la verdad. Eliminamos cualquier cosa que esté en conflicto con esa verdad interna. La verdad es diferente para cada hombre... Halcyon sólo pide que todos los hombres sean honestos consigo mismos cuando la busquen. Entonces, y sólo entonces, puede emerger el Halcyon interior de un hombre. [Inclina la cabeza, con respeto hacia su dios.]}{El dios Halcyon es el dios de la Verdad. Le adoramos buscando en nuestro interior y descubriendo la verdad. Eliminamos cualquier cosa que esté en conflicto con esa verdad interna. La verdad es diferente para cada hombre... Halcyon sólo pide que todos los hombres sean honestos consigo mismos cuando la busquen. Entonces, y sólo entonces, puede emerger el Halcyon interior de un hombre. [Inclina la cabeza, con respeto hacia su dios.]}{}{}{}{}
-{107}{¿Puedo realizar una ofrenda al dios Halcyon?}{}{5}{lf2 0, lf4 0}{115}{}
-{108}{¿Puedo realizar una ofrenda al dios Halcyon?}{}{5}{lf4 1}{94}{}
-{109}{Unas cuantas preguntas más sobre vuestra religión...}{}{5}{}{81}{}
-{110}{¿Poder realizar uff-rend-a a tu dios?}{}{-4}{lf2 0, lf4 0}{115}{}
-{111}{¿Poder realizar uff-rend-a a tu dios?}{}{-4}{lf4 1}{94}{}
-{112}{¿Preguntar sobre ree-li-ggion...?}{}{-4}{}{81}{}
+{106}{El dios Halcyon es el dios de la Verdad. Le adoramos buscando en nuestro interior y descubriendo la verdad. Eliminamos cualquier cosa que estÃ© en conflicto con esa verdad interna. La verdad es diferente para cada hombre... Halcyon sÃ³lo pide que todos los hombres sean honestos consigo mismos cuando la busquen. Entonces, y sÃ³lo entonces, puede emerger el Halcyon interior de un hombre. [Inclina la cabeza, con respeto hacia su dios.]}{El dios Halcyon es el dios de la Verdad. Le adoramos buscando en nuestro interior y descubriendo la verdad. Eliminamos cualquier cosa que estÃ© en conflicto con esa verdad interna. La verdad es diferente para cada hombre... Halcyon sÃ³lo pide que todos los hombres sean honestos consigo mismos cuando la busquen. Entonces, y sÃ³lo entonces, puede emerger el Halcyon interior de un hombre. [Inclina la cabeza, con respeto hacia su dios.]}{}{}{}{}
+{107}{Â¿Puedo realizar una ofrenda al dios Halcyon?}{}{5}{lf2 0, lf4 0}{115}{}
+{108}{Â¿Puedo realizar una ofrenda al dios Halcyon?}{}{5}{lf4 1}{94}{}
+{109}{Unas cuantas preguntas mÃ¡s sobre vuestra religiÃ³n...}{}{5}{}{81}{}
+{110}{Â¿Poder realizar uff-rend-a a tu dios?}{}{-4}{lf2 0, lf4 0}{115}{}
+{111}{Â¿Poder realizar uff-rend-a a tu dios?}{}{-4}{lf4 1}{94}{}
+{112}{Â¿Preguntar sobre ree-li-ggion...?}{}{-4}{}{81}{}
 {113}{E:}{}{1}{}{0}{}
-{115}{No... Lo siento, pero nadie ha realizado una ofrenda real a Halcyon aquí en casi 200 años...}{No... Lo siento, pero nadie ha realizado una ofrenda real a Halcyon aquí en casi 200 años...}{}{}{}{}
-{116}{¿Por qué no?}{}{5}{}{119}{}
-{117}{Uh... ¿Por?}{}{-4}{}{119}{}
-{119}{Bueno, hace dos siglos había un malvado pirata llamado Pete el Pérfido. Era un redomado demonio... no existía un acto de malicia, depravación o falta de respeto que no cometiera mientras navegó por los mares de Arcanum. Y entonces un día llegó y echó el ancla justo al oeste de aquí, y encontró nuestro pequeño pueblo...}{Bueno, hace dos siglos había un malvado pirata llamado Pete el Pérfido. Era un redomado demonio... no existía un acto de malicia, depravación o falta de respeto que no cometiera mientras navegó por los mares de Arcanum. Y entonces un día llegó y echó el ancla justo al oeste de aquí, y encontró nuestro pequeño pueblo...}{}{}{}{}
+{115}{No... Lo siento, pero nadie ha realizado una ofrenda real a Halcyon aquÃ­ en casi 200 aÃ±os...}{No... Lo siento, pero nadie ha realizado una ofrenda real a Halcyon aquÃ­ en casi 200 aÃ±os...}{}{}{}{}
+{116}{Â¿Por quÃ© no?}{}{5}{}{119}{}
+{117}{Uh... Â¿Por?}{}{-4}{}{119}{}
+{119}{Bueno, hace dos siglos habÃ­a un malvado pirata llamado Pete el PÃ©rfido. Era un redomado demonio... no existÃ­a un acto de malicia, depravaciÃ³n o falta de respeto que no cometiera mientras navegÃ³ por los mares de Arcanum. Y entonces un dÃ­a llegÃ³ y echÃ³ el ancla justo al oeste de aquÃ­, y encontrÃ³ nuestro pequeÃ±o pueblo...}{Bueno, hace dos siglos habÃ­a un malvado pirata llamado Pete el PÃ©rfido. Era un redomado demonio... no existÃ­a un acto de malicia, depravaciÃ³n o falta de respeto que no cometiera mientras navegÃ³ por los mares de Arcanum. Y entonces un dÃ­a llegÃ³ y echÃ³ el ancla justo al oeste de aquÃ­, y encontrÃ³ nuestro pequeÃ±o pueblo...}{}{}{}{}
 {120}{[Escuchas.]}{}{1}{qu1055 0}{124}{}
-{121}{De hecho, por eso estoy aquí...}{}{5}{qa1055 1}{169}{}
-{122}{Uh... Por eso yo venir aquí..}{}{-4}{qa1055 1}{169}{}
-{124}{En el pueblo, él y sus hombres lo destruyeron todo, saquearon lo que quisieron y el resto lo quemaron. Cuando encontraron el templo... bueno, digamos que no hace falta volver a describir lo que le hizo el viejo pirata a nuestro altar. No se ha vuelto a hacer una ofrenda en ese altar desde entonces...}{En el pueblo, él y sus hombres lo destruyeron todo, saquearon lo que quisieron y el resto lo quemaron. Cuando encontraron el templo... bueno, digamos que no hace falta volver a describir lo que le hizo el viejo pirata a nuestro altar. No se ha vuelto a hacer una ofrenda en ese altar desde entonces...}{}{}{}{}
-{125}{Entiendo. ¿Por qué no hacéis un nuevo altar?}{}{5}{}{131}{}
-{126}{Unas cuantas preguntas más sobre vuestra religión...}{}{5}{}{81}{}
-{127}{¿Por qué no crear altar nu-uevo?}{}{-4}{}{131}{}
-{128}{¿Yo preguntar sobre ri-li-jion...?}{}{-4}{}{81}{}
+{121}{De hecho, por eso estoy aquÃ­...}{}{5}{qa1055 1}{169}{}
+{122}{Uh... Por eso yo venir aquÃ­..}{}{-4}{qa1055 1}{169}{}
+{124}{En el pueblo, Ã©l y sus hombres lo destruyeron todo, saquearon lo que quisieron y el resto lo quemaron. Cuando encontraron el templo... bueno, digamos que no hace falta volver a describir lo que le hizo el viejo pirata a nuestro altar. No se ha vuelto a hacer una ofrenda en ese altar desde entonces...}{En el pueblo, Ã©l y sus hombres lo destruyeron todo, saquearon lo que quisieron y el resto lo quemaron. Cuando encontraron el templo... bueno, digamos que no hace falta volver a describir lo que le hizo el viejo pirata a nuestro altar. No se ha vuelto a hacer una ofrenda en ese altar desde entonces...}{}{}{}{}
+{125}{Entiendo. Â¿Por quÃ© no hacÃ©is un nuevo altar?}{}{5}{}{131}{}
+{126}{Unas cuantas preguntas mÃ¡s sobre vuestra religiÃ³n...}{}{5}{}{81}{}
+{127}{Â¿Por quÃ© no crear altar nu-uevo?}{}{-4}{}{131}{}
+{128}{Â¿Yo preguntar sobre ri-li-jion...?}{}{-4}{}{81}{}
 {129}{E:}{}{1}{}{0}{}
-{131}{No es tan fácil como pensáis. Veréis, existen reglas pertinentes para la creación de altares...}{Veréis, existen reglas pertinentes para la creación de altares...}{}{}{}{}
-{132}{¿Cuáles son?}{}{5}{}{135}{}
-{133}{Uh... ¿Cuálo raglas?}{}{-4}{}{135}{}
-{135}{Bueno, lo importante es que la piedra proceda de la antigua cantera enana de Torin. El camino hasta allí es peligroso, y la cantera en sí misma está plagada de monstruos y toda clase de demonios. Nosotros somos gente sencilla... ninguno de nosotros podría sobrevivir a semejante viaje...}{Bueno, lo importante es que la piedra proceda de la antigua cantera enana de Torin. El camino hasta allí es peligroso, y la cantera en sí misma está plagada de monstruos y toda clase de demonios. Nosotros somos gente sencilla... ninguno de nosotros podría sobrevivir a semejante viaje...}{}{}{}{}
-{136}{Entiendo. ¿Quizás podría seros de ayuda?}{}{5}{}{141}{}
-{137}{Unas cuantas preguntas más sobre religión...}{}{5}{}{81}{}
-{138}{¿Quizá podría ir yo?}{}{-4}{}{141}{}
-{139}{¿Yo preguntar sobre ri-li-jión...?}{}{-4}{}{81}{}
+{131}{No es tan fÃ¡cil como pensÃ¡is. VerÃ©is, existen reglas pertinentes para la creaciÃ³n de altares...}{VerÃ©is, existen reglas pertinentes para la creaciÃ³n de altares...}{}{}{}{}
+{132}{Â¿CuÃ¡les son?}{}{5}{}{135}{}
+{133}{Uh... Â¿CuÃ¡lo raglas?}{}{-4}{}{135}{}
+{135}{Bueno, lo importante es que la piedra proceda de la antigua cantera enana de Torin. El camino hasta allÃ­ es peligroso, y la cantera en sÃ­ misma estÃ¡ plagada de monstruos y toda clase de demonios. Nosotros somos gente sencilla... ninguno de nosotros podrÃ­a sobrevivir a semejante viaje...}{Bueno, lo importante es que la piedra proceda de la antigua cantera enana de Torin. El camino hasta allÃ­ es peligroso, y la cantera en sÃ­ misma estÃ¡ plagada de monstruos y toda clase de demonios. Nosotros somos gente sencilla... ninguno de nosotros podrÃ­a sobrevivir a semejante viaje...}{}{}{}{}
+{136}{Entiendo. Â¿QuizÃ¡s podrÃ­a seros de ayuda?}{}{5}{}{141}{}
+{137}{Unas cuantas preguntas mÃ¡s sobre religiÃ³n...}{}{5}{}{81}{}
+{138}{Â¿QuizÃ¡ podrÃ­a ir yo?}{}{-4}{}{141}{}
+{139}{Â¿Yo preguntar sobre ri-li-jiÃ³n...?}{}{-4}{}{81}{}
 {140}{E:}{}{1}{}{0}{}
-{141}{Hmmm. Quizás estéis capacitado para hacerlo. La roca que tenéis que recuperar será grande y pesada. A no ser que seáis muy fuerte, os recomiendo que intentéis buscar a Murgo. Es un medio-ogro que trabaja cerca de aquí, y podría ayudaros.}{Hmmm. Quizás estéis capacitada para hacerlo. La roca que tenéis que recuperar será grande y pesada. A no ser que seáis muy fuerte, os recomiendo que intentéis buscar a Murgo. Es un medio-ogro que trabaja cerca de aquí, y podría ayudaros.}{}{}{}{}
-{142}{¿Dónde está la Cantera Torin?}{}{5}{qa1055 1, ni 5621}{157}{}
-{143}{¿Dónde estar Con-t-e-era To-r-rin?}{}{-4}{qa1055 1, ni 5621}{157}{}
-{144}{¿Dónde está la Cantera Torin?}{}{5}{qu1055 0, ni 5621}{148}{}
-{145}{¿Dónde estar Con-t-e-era To-r-rin?}{}{-4}{qu1055 0, ni 5621}{148}{}
-{146}{Resulta que precisamente tengo justo aquí una roca que nos vendría como anillo al dedo...}{}{5}{qu1055 0, in 5621}{185}{}
-{147}{¡Esperar! ¡Yo ya tener una!}{}{-4}{qu1055 0, in 5621}{185}{}
-{148}{La Cantera de Torin está al oeste de aquí... al pie de las Montañas Infranqueables. [Marca el lugar en tu mapa.] Deberíais ser capaz de encontrar una roca adecuada por los alrededores. Aquí somos pobres... No puedo ofreceros otra cosa más que las gracias...}{La Cantera de Torin está al oeste de aquí... al pie de las Montañas Infranqueables. [Marca el lugar en tu mapa.] Deberíais ser capaz de encontrar una roca adecuada por los alrededores. Aquí somos pobres... No puedo ofreceros otra cosa más que las gracias...}{}{}{}{mm 28, qu1151 1, lf2 1}
-{149}{Resulta que precisamente tengo justo aquí una roca que nos vendría como anillo al dedo...}{}{5}{qu1055 0, in 5621}{185}{}
-{150}{¡Esperar! ¡Yo ya tener una!}{}{-4}{qu1055 0, in 5621}{185}{}
-{151}{No preguntaré nada más. Lo haré...}{}{5}{}{166}{qu1151 2, lf3 1}
-{152}{¡Bien! ¡Yo hacer!}{}{-4}{}{166}{qu1151 2, lf3 1}
-{153}{Pensaré en ello. Unas cuantas preguntas más...}{}{5}{}{51}{}
-{154}{Quiz-za. ¡Tener más preguntas!}{}{-4}{}{51}{}
+{141}{Hmmm. QuizÃ¡s estÃ©is capacitado para hacerlo. La roca que tenÃ©is que recuperar serÃ¡ grande y pesada. A no ser que seÃ¡is muy fuerte, os recomiendo que intentÃ©is buscar a Murgo. Es un medio-ogro que trabaja cerca de aquÃ­, y podrÃ­a ayudaros.}{Hmmm. QuizÃ¡s estÃ©is capacitada para hacerlo. La roca que tenÃ©is que recuperar serÃ¡ grande y pesada. A no ser que seÃ¡is muy fuerte, os recomiendo que intentÃ©is buscar a Murgo. Es un medio-ogro que trabaja cerca de aquÃ­, y podrÃ­a ayudaros.}{}{}{}{}
+{142}{Â¿DÃ³nde estÃ¡ la Cantera Torin?}{}{5}{qa1055 1, ni 5621}{157}{}
+{143}{Â¿DÃ³nde estar Con-t-e-era To-r-rin?}{}{-4}{qa1055 1, ni 5621}{157}{}
+{144}{Â¿DÃ³nde estÃ¡ la Cantera Torin?}{}{5}{qu1055 0, ni 5621}{148}{}
+{145}{Â¿DÃ³nde estar Con-t-e-era To-r-rin?}{}{-4}{qu1055 0, ni 5621}{148}{}
+{146}{Resulta que precisamente tengo justo aquÃ­ una roca que nos vendrÃ­a como anillo al dedo...}{}{5}{qu1055 0, in 5621}{185}{}
+{147}{Â¡Esperar! Â¡Yo ya tener una!}{}{-4}{qu1055 0, in 5621}{185}{}
+{148}{La Cantera de Torin estÃ¡ al oeste de aquÃ­... al pie de las MontaÃ±as Infranqueables. [Marca el lugar en tu mapa.] DeberÃ­ais ser capaz de encontrar una roca adecuada por los alrededores. AquÃ­ somos pobres... No puedo ofreceros otra cosa mÃ¡s que las gracias...}{La Cantera de Torin estÃ¡ al oeste de aquÃ­... al pie de las MontaÃ±as Infranqueables. [Marca el lugar en tu mapa.] DeberÃ­ais ser capaz de encontrar una roca adecuada por los alrededores. AquÃ­ somos pobres... No puedo ofreceros otra cosa mÃ¡s que las gracias...}{}{}{}{mm 28, qu1151 1, lf2 1}
+{149}{Resulta que precisamente tengo justo aquÃ­ una roca que nos vendrÃ­a como anillo al dedo...}{}{5}{qu1055 0, in 5621}{185}{}
+{150}{Â¡Esperar! Â¡Yo ya tener una!}{}{-4}{qu1055 0, in 5621}{185}{}
+{151}{No preguntarÃ© nada mÃ¡s. Lo harÃ©...}{}{5}{}{166}{qu1151 2, lf3 1}
+{152}{Â¡Bien! Â¡Yo hacer!}{}{-4}{}{166}{qu1151 2, lf3 1}
+{153}{PensarÃ© en ello. Unas cuantas preguntas mÃ¡s...}{}{5}{}{51}{}
+{154}{Quiz-za. Â¡Tener mÃ¡s preguntas!}{}{-4}{}{51}{}
 {155}{E:}{}{1}{}{0}{}
-{157}{La Cantera de Torin está al oeste de aquí... al pie de las Montañas Infranqueables. [Marca el lugar en tu mapa.] Deberíais ser capaz de encontrar una roca adecuada por los alrededores. Aquí somos pobres... No puedo ofreceros otra cosa más que las gracias...}{La Cantera de Torin está al oeste de aquí... al pie de las Montañas Infranqueables. [Marca el lugar en tu mapa.] Deberíais ser capaz de encontrar una roca adecuada por los alrededores. Aquí somos pobres... No puedo ofreceros otra cosa más que las gracias...}{}{}{}{mm 28, lf2 1}
-{158}{Resulta que precisamente tengo justo aquí una roca que nos vendría como anillo al dedo...}{}{5}{qa1055 1, in 5621}{189}{}
-{159}{¡Esperar! ¡Yo ya tener una!}{}{-4}{qa1055 1, in 5621}{189}{}
-{160}{No preguntaré nada más. Lo haré...}{}{5}{}{166}{lf3 1}
-{161}{¡Bien! ¡Yo hacer!}{}{-4}{}{166}{lf3 1}
-{162}{Pensaré en ello. Unas cuantas preguntas más...}{}{5}{}{51}{}
-{163}{Quiz-za. ¡Tener más preguntas!}{}{-4}{}{51}{}
+{157}{La Cantera de Torin estÃ¡ al oeste de aquÃ­... al pie de las MontaÃ±as Infranqueables. [Marca el lugar en tu mapa.] DeberÃ­ais ser capaz de encontrar una roca adecuada por los alrededores. AquÃ­ somos pobres... No puedo ofreceros otra cosa mÃ¡s que las gracias...}{La Cantera de Torin estÃ¡ al oeste de aquÃ­... al pie de las MontaÃ±as Infranqueables. [Marca el lugar en tu mapa.] DeberÃ­ais ser capaz de encontrar una roca adecuada por los alrededores. AquÃ­ somos pobres... No puedo ofreceros otra cosa mÃ¡s que las gracias...}{}{}{}{mm 28, lf2 1}
+{158}{Resulta que precisamente tengo justo aquÃ­ una roca que nos vendrÃ­a como anillo al dedo...}{}{5}{qa1055 1, in 5621}{189}{}
+{159}{Â¡Esperar! Â¡Yo ya tener una!}{}{-4}{qa1055 1, in 5621}{189}{}
+{160}{No preguntarÃ© nada mÃ¡s. Lo harÃ©...}{}{5}{}{166}{lf3 1}
+{161}{Â¡Bien! Â¡Yo hacer!}{}{-4}{}{166}{lf3 1}
+{162}{PensarÃ© en ello. Unas cuantas preguntas mÃ¡s...}{}{5}{}{51}{}
+{163}{Quiz-za. Â¡Tener mÃ¡s preguntas!}{}{-4}{}{51}{}
 {164}{E:}{}{1}{}{0}{}
-{166}{¡Muchísimas gracias por vuestra ayuda! Aseguraos de encontrar a Murgo si necesitaseis su ayuda. [Realiza un gesto sobre ti, formando un signo.] Os deseo mucha suerte y que la bendición de Halcyon sea con vos...}{¡Muchísimas gracias por vuestra ayuda! Aseguraos de encontrar a Murgo si necesitaseis su ayuda. [Realiza un gesto sobre ti, formando un signo.] Os deseo mucha suerte y que la bendición de Halcyon sea con vos...}{}{}{}{gf2434 1}
+{166}{Â¡MuchÃ­simas gracias por vuestra ayuda! Aseguraos de encontrar a Murgo si necesitaseis su ayuda. [Realiza un gesto sobre ti, formando un signo.] Os deseo mucha suerte y que la bendiciÃ³n de Halcyon sea con vos...}{Â¡MuchÃ­simas gracias por vuestra ayuda! Aseguraos de encontrar a Murgo si necesitaseis su ayuda. [Realiza un gesto sobre ti, formando un signo.] Os deseo mucha suerte y que la bendiciÃ³n de Halcyon sea con vos...}{}{}{}{gf2434 1}
 {167}{E:}{}{1}{}{0}{}
-{169}{¿Qué significa esto? ¿Cómo podríais saber lo de nuestro altar?}{¿Qué significa esto? ¿Cómo podríais saber lo de nuestro altar?}{}{}{}{}
+{169}{Â¿QuÃ© significa esto? Â¿CÃ³mo podrÃ­ais saber lo de nuestro altar?}{Â¿QuÃ© significa esto? Â¿CÃ³mo podrÃ­ais saber lo de nuestro altar?}{}{}{}{}
 {170}{Es una LARGA historia, pero... [Le cuentas la historia.]}{}{5}{}{173}{}
 {171}{Uh... [Le cuentas la historia.]}{}{-4}{}{173}{}
-{173}{Bien. Debo decir que jamás oí nada parecido en toda mi vida. El fantasma de Pete el Pérfido, intentando reparar los daños causados...}{Bien. Debo decir que jamás oí nada parecido en toda mi vida. El fantasma de Pete el Pérfido, intentando reparar los daños causados...}{}{}{}{}
+{173}{Bien. Debo decir que jamÃ¡s oÃ­ nada parecido en toda mi vida. El fantasma de Pete el PÃ©rfido, intentando reparar los daÃ±os causados...}{Bien. Debo decir que jamÃ¡s oÃ­ nada parecido en toda mi vida. El fantasma de Pete el PÃ©rfido, intentando reparar los daÃ±os causados...}{}{}{}{}
 {174}{Ni yo puedo casi creerlo...}{}{5}{}{177}{}
-{175}{Extraño, ¿eh?}{}{-4}{}{177}{}
-{177}{Así que... ¿estáis aquí para reparar el altar?}{Así que... ¿estáis aquí para reparar el altar?}{}{}{}{}
-{178}{Sí... ¿Qué tengo que hacer?}{}{5}{}{131}{}
-{179}{¡Sí! ¿Qué tener que hacer?}{}{-4}{}{131}{}
-{182}{Entiendo. Os deseo la mejor de las suertes en vuestra búsqueda...}{Entiendo. Os deseo la mejor de las suertes en vuestra búsqueda...}{}{}{}{}
+{175}{ExtraÃ±o, Â¿eh?}{}{-4}{}{177}{}
+{177}{AsÃ­ que... Â¿estÃ¡is aquÃ­ para reparar el altar?}{AsÃ­ que... Â¿estÃ¡is aquÃ­ para reparar el altar?}{}{}{}{}
+{178}{SÃ­... Â¿QuÃ© tengo que hacer?}{}{5}{}{131}{}
+{179}{Â¡SÃ­! Â¿QuÃ© tener que hacer?}{}{-4}{}{131}{}
+{182}{Entiendo. Os deseo la mejor de las suertes en vuestra bÃºsqueda...}{Entiendo. Os deseo la mejor de las suertes en vuestra bÃºsqueda...}{}{}{}{}
 {183}{E:}{}{1}{}{0}{}
-{185}{¡La tenéis! ¡Eso es maravilloso! A ver, permitidme cogerla... [La coge.] ¡Uffff! ¡Es pesada! ¡Tenemos que llevarla al altar sin demora! ¡Muchas gracias! Que Halcyon ilumine siempre vuestro camino, y os muestre la verdad que todos esperamos...}{¡La tenéis! ¡Eso es maravilloso! A ver, permitidme cogerla... [La coge.] ¡Uffff! ¡Es pesada! ¡Tenemos que llevarla al altar sin demora! ¡Muchas gracias! Que Halcyon ilumine siempre vuestro camino, y os muestre la verdad que todos esperamos...}{}{}{}{gf2749 1, in 5621, qu1151 4, lf4 1, gf2435 1, fp}
+{185}{Â¡La tenÃ©is! Â¡Eso es maravilloso! A ver, permitidme cogerla... [La coge.] Â¡Uffff! Â¡Es pesada! Â¡Tenemos que llevarla al altar sin demora! Â¡Muchas gracias! Que Halcyon ilumine siempre vuestro camino, y os muestre la verdad que todos esperamos...}{Â¡La tenÃ©is! Â¡Eso es maravilloso! A ver, permitidme cogerla... [La coge.] Â¡Uffff! Â¡Es pesada! Â¡Tenemos que llevarla al altar sin demora! Â¡Muchas gracias! Que Halcyon ilumine siempre vuestro camino, y os muestre la verdad que todos esperamos...}{}{}{}{gf2749 1, in 5621, qu1151 4, lf4 1, gf2435 1, fp}
 {186}{E:}{}{1}{}{-2}{}
-{189}{¡La tenéis! ¡Eso es maravilloso! A ver, permitidme cogerla... [La coge.] ¡Uffff! ¡Es pesada! ¡Tendremos el altar reparado dentro de poco! ¡Muchas gracias! Que Halcyon ilumine siempre vuestro camino, y os muestre la verdad que todos esperamos...}{¡La tenéis! ¡Eso es maravilloso! A ver, permitidme cogerla... [La coge.] ¡Uffff! ¡Es pesada! ¡Tenemos que llevarla al altar sin demora! ¡Muchas gracias! Que Halcyon ilumine siempre vuestro camino, y os muestre la verdad que todos esperamos...}{}{}{}{in 5621, lf4 1, gf2435 1, qu1055 4, fp, gf2749 1, qu1151 5}
+{189}{Â¡La tenÃ©is! Â¡Eso es maravilloso! A ver, permitidme cogerla... [La coge.] Â¡Uffff! Â¡Es pesada! Â¡Tendremos el altar reparado dentro de poco! Â¡Muchas gracias! Que Halcyon ilumine siempre vuestro camino, y os muestre la verdad que todos esperamos...}{Â¡La tenÃ©is! Â¡Eso es maravilloso! A ver, permitidme cogerla... [La coge.] Â¡Uffff! Â¡Es pesada! Â¡Tenemos que llevarla al altar sin demora! Â¡Muchas gracias! Que Halcyon ilumine siempre vuestro camino, y os muestre la verdad que todos esperamos...}{}{}{}{in 5621, lf4 1, gf2435 1, qu1055 4, fp, gf2749 1, qu1151 5}
 {190}{E:}{}{1}{}{-2}{}
 

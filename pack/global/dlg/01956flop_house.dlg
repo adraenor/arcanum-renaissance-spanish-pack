@@ -1,89 +1,89 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{Hola. ¿Puedo preguntaros algo?}{}{5}{lf1 0, re 41}{25}{}
-{3}{¿¡Siempre recibís a los "huéspedes" potenciales de esta manera?!}{}{5}{lf1 0, re -40}{19}{}
-{4}{Hola. ¿Puedo preguntaros algo?}{}{5}{lf1 1, re 41}{25}{}
-{5}{Err...  ¿Puedo haceros una pregunta?}{}{5}{lf1 1, re -40}{25}{}
-{14}{¿Quién ser tú?}{}{-4}{lf1 0, re 41}{25}{}
-{15}{¿Quién ser tú, antipático?}{}{-4}{lf1 0, re -40}{19}{}
-{16}{¿Yo poder preguntar algo?}{}{-4}{lf1 1, re 41}{25}{}
-{17}{Uh... ¿Yo poder preguntar algo?}{}{-4}{lf1 1, re -40}{25}{}
+{2}{Hola. Â¿Puedo preguntaros algo?}{}{5}{lf1 0, re 41}{25}{}
+{3}{Â¿Â¡Siempre recibÃ­s a los "huÃ©spedes" potenciales de esta manera?!}{}{5}{lf1 0, re -40}{19}{}
+{4}{Hola. Â¿Puedo preguntaros algo?}{}{5}{lf1 1, re 41}{25}{}
+{5}{Err...  Â¿Puedo haceros una pregunta?}{}{5}{lf1 1, re -40}{25}{}
+{14}{Â¿QuiÃ©n ser tÃº?}{}{-4}{lf1 0, re 41}{25}{}
+{15}{Â¿QuiÃ©n ser tÃº, antipÃ¡tico?}{}{-4}{lf1 0, re -40}{19}{}
+{16}{Â¿Yo poder preguntar algo?}{}{-4}{lf1 1, re 41}{25}{}
+{17}{Uh... Â¿Yo poder preguntar algo?}{}{-4}{lf1 1, re -40}{25}{}
 {18}{E:}{}{1}{}{0}{}
-{19}{[Con mucho sarcasmo]  ¡Ja!  ¡Huéspedes!  ...Aquí no nos gustan los de tu clase, señor...}{[Con mucho sarcasmo]  ¡Ja!  ¡Huéspedes!  ...Aquí no nos gustan los de tu clase, señora...}{}{}{}{}
+{19}{[Con mucho sarcasmo]  Â¡Ja!  Â¡HuÃ©spedes!  ...AquÃ­ no nos gustan los de tu clase, seÃ±or...}{[Con mucho sarcasmo]  Â¡Ja!  Â¡HuÃ©spedes!  ...AquÃ­ no nos gustan los de tu clase, seÃ±ora...}{}{}{}{}
 {20}{Uh...  Yo "tener" monedas...}{}{5}{}{76}{}
-{21}{¡Bien!  ¡Seguro que mi dinero será apreciado en otro lugar!  ¡Adiós!}{}{5}{}{0}{}
+{21}{Â¡Bien!  Â¡Seguro que mi dinero serÃ¡ apreciado en otro lugar!  Â¡AdiÃ³s!}{}{5}{}{0}{}
 {22}{Uh...  Yo tener monedas...}{}{-4}{}{76}{}
-{23}{¡Bah!  ¡Yo llevar dinero a otra parte, intoncesl!}{}{-4}{}{0}{}
+{23}{Â¡Bah!  Â¡Yo llevar dinero a otra parte, intoncesl!}{}{-4}{}{0}{}
 {24}{F:}{}{1}{}{0}{}
-{25}{¿Qué quieres?}{¿Qué quieres?}{}{}{}{lf1 1}
+{25}{Â¿QuÃ© quieres?}{Â¿QuÃ© quieres?}{}{}{}{lf1 1}
 {26}{Quisiera una cama para esta noche.}{}{5}{gf2399 0, lf 10 0}{45}{}
-{27}{¿Cuánto por una semana de estancia?}{}{5}{ha7, gf2399 0, lf 10 0}{52}{}
-{28}{¿Cuánto por una semana de estancia?}{}{5}{ha-6, gf2399 0, lf 10 0}{57}{}
-{29}{¿Yo quedar aquí esta noche?}{}{-4}{gf2399 0, lf 10 0}{45}{}
-{30}{¿Yo poder quedar una semana?}{}{-4}{ha7, gf2399 0, lf 10 0}{52}{}
-{31}{¿Yo poder quedar una semana?}{}{-4}{ha-6, gf2399 0, lf 10 0}{57}{}
-{32}{Me gustaría recibir entrenamiento para ser Hábil en Carterista.}{}{5}{tr5 -1}{35}{et5 86}
-{33}{Uh... Yo querer ser Jábil Vaciar Bolsillos.}{}{-4}{tr5 -1}{35}{et5 86}
+{27}{Â¿CuÃ¡nto por una semana de estancia?}{}{5}{ha7, gf2399 0, lf 10 0}{52}{}
+{28}{Â¿CuÃ¡nto por una semana de estancia?}{}{5}{ha-6, gf2399 0, lf 10 0}{57}{}
+{29}{Â¿Yo quedar aquÃ­ esta noche?}{}{-4}{gf2399 0, lf 10 0}{45}{}
+{30}{Â¿Yo poder quedar una semana?}{}{-4}{ha7, gf2399 0, lf 10 0}{52}{}
+{31}{Â¿Yo poder quedar una semana?}{}{-4}{ha-6, gf2399 0, lf 10 0}{57}{}
+{32}{Me gustarÃ­a recibir entrenamiento para ser HÃ¡bil en Carterista.}{}{5}{tr5 -1}{35}{et5 86}
+{33}{Uh... Yo querer ser JÃ¡bil Vaciar Bolsillos.}{}{-4}{tr5 -1}{35}{et5 86}
 {34}{E:}{}{1}{}{0}{}
-{35}{¿Alguna otra cosa?}{¿Alguna otra cosa?}{}{}{}{}
+{35}{Â¿Alguna otra cosa?}{Â¿Alguna otra cosa?}{}{}{}{}
 {36}{Quisiera una cama para esta noche.}{}{5}{gf2399 0, lf 10 0}{45}{}
-{37}{¿Cuánto por una semana?}{}{5}{ha7, gf2399 0, lf 10 0}{52}{}
-{38}{¿Cuánto por una semana?}{}{5}{ha-6, gf2399 0, lf 10 0}{57}{}
-{39}{¿Yo quedar aquí esta noche?}{}{-4}{gf2399 0, lf 10 0}{45}{}
-{40}{¿Yo poder quedar una semana?}{}{-4}{ha7, gf2399 0, lf 10 0}{52}{}
-{41}{¿Yo poder quedar una semana?}{}{-4}{ha-6, gf2399 0, lf 10 0}{57}{}
-{42}{Me gustaría recibir entrenamiento para ser Hábil en Carterista.}{}{5}{tr5 1, tr5 -1, sk5 9}{86}{}
-{43}{Uh... Yo querer ser Jábil Vaciar Bolsillos.}{}{-4}{tr5 1, tr5 -1, sk5 9}{86}{}
+{37}{Â¿CuÃ¡nto por una semana?}{}{5}{ha7, gf2399 0, lf 10 0}{52}{}
+{38}{Â¿CuÃ¡nto por una semana?}{}{5}{ha-6, gf2399 0, lf 10 0}{57}{}
+{39}{Â¿Yo quedar aquÃ­ esta noche?}{}{-4}{gf2399 0, lf 10 0}{45}{}
+{40}{Â¿Yo poder quedar una semana?}{}{-4}{ha7, gf2399 0, lf 10 0}{52}{}
+{41}{Â¿Yo poder quedar una semana?}{}{-4}{ha-6, gf2399 0, lf 10 0}{57}{}
+{42}{Me gustarÃ­a recibir entrenamiento para ser HÃ¡bil en Carterista.}{}{5}{tr5 1, tr5 -1, sk5 9}{86}{}
+{43}{Uh... Yo querer ser JÃ¡bil Vaciar Bolsillos.}{}{-4}{tr5 1, tr5 -1, sk5 9}{86}{}
 {44}{E:}{}{1}{}{0}{}
-{45}{El precio es de 13 monedas.  Tomadlo o dejadlo amigo...}{El precio es de 13 monedas.  Tomadlo o dejadlo señora...}{}{}{}{}
-{46}{Aquí tienes. [Le das el dinero]}{}{5}{$$ 13}{-2}{$$-13, lf 13 1, lf 10 1}
+{45}{El precio es de 13 monedas.  Tomadlo o dejadlo amigo...}{El precio es de 13 monedas.  Tomadlo o dejadlo seÃ±ora...}{}{}{}{}
+{46}{AquÃ­ tienes. [Le das el dinero]}{}{5}{$$ 13}{-2}{$$-13, lf 13 1, lf 10 1}
 {47}{[Mirando a tu alrededor] eso es un poco excesivo... Pero ten. [Le das el dinero]}{}{5}{$$ 13}{-2}{$$-13, lf 13 1, lf 10 1}
 {48}{Uh...  tomar.  [Le das el dinero]}{}{-4}{$$ 13}{-2}{$$-13, lf 13 1, lf 10 1}
-{49}{¡Valla!  Eso ser mucho...  [Suspiras]  Tomar.  [Le das el dinero]}{}{-4}{$$ 13}{-2}{$$-13, lf 13 1, lf 10 1}
+{49}{Â¡Valla!  Eso ser mucho...  [Suspiras]  Tomar.  [Le das el dinero]}{}{-4}{$$ 13}{-2}{$$-13, lf 13 1, lf 10 1}
 {50}{K:}{}{1}{}{35}{}
 {51}{F:}{}{1}{}{0}{re-2}
-{52}{Has tenido suerte en los muelles, ¿eh?  Debe ser agradable ser rico.  Hmm... [Parece desconcertado por un momento]  Nunca fui bueno haciendo cálculos...  Déjame ver...  [Se queda pensativo un poco más]  Una semana completa te costará 67 monedas.}{Has tenido suerte en los muelles, ¿eh?  Debe ser agradable ser rico.  Hmm... [Parece desconcertado por un momento]  Nunca fui bueno haciendo cálculos...  Déjame ver...  [Se queda pensativo un poco más]  Una semana completa te costará 67 monedas.}{}{}{}{}
+{52}{Has tenido suerte en los muelles, Â¿eh?  Debe ser agradable ser rico.  Hmm... [Parece desconcertado por un momento]  Nunca fui bueno haciendo cÃ¡lculos...  DÃ©jame ver...  [Se queda pensativo un poco mÃ¡s]  Una semana completa te costarÃ¡ 67 monedas.}{Has tenido suerte en los muelles, Â¿eh?  Debe ser agradable ser rico.  Hmm... [Parece desconcertado por un momento]  Nunca fui bueno haciendo cÃ¡lculos...  DÃ©jame ver...  [Se queda pensativo un poco mÃ¡s]  Una semana completa te costarÃ¡ 67 monedas.}{}{}{}{}
 {53}{Toma. [Le das el dinero]}{}{5}{$$ 67}{-5}{$$-67, lf 13 0, lf 10 1}
 {54}{Uh...  Graszcias.  Tomar.  [Le das el dinero]}{}{-4}{$$ 67}{-5}{$$-67, lf 13 0, lf 10 1}
 {55}{K:}{}{1}{}{35}{}
 {56}{F:}{}{1}{}{0}{re-2}
-{57}{Has tenido suerte en los muelles, ¿eh?  Debe ser agradable ser rico.  Hmm... [Parece desconcertado por un momento]  Nunca fui bueno haciendo cálculos...  Déjame ver...  [Se queda pensativo un poco más]  Una semana completa te costará 90 monedas.}{Has tenido suerte en los muelles, ¿eh?  Debe ser agradable ser rico.  Hmm... [Parece desconcertado por un momento]  Nunca fui bueno haciendo cálculos...  Déjame ver...  [Se queda pensativo un poco más]  Una semana completa te costará 90 monedas..}{}{}{}{}
+{57}{Has tenido suerte en los muelles, Â¿eh?  Debe ser agradable ser rico.  Hmm... [Parece desconcertado por un momento]  Nunca fui bueno haciendo cÃ¡lculos...  DÃ©jame ver...  [Se queda pensativo un poco mÃ¡s]  Una semana completa te costarÃ¡ 90 monedas.}{Has tenido suerte en los muelles, Â¿eh?  Debe ser agradable ser rico.  Hmm... [Parece desconcertado por un momento]  Nunca fui bueno haciendo cÃ¡lculos...  DÃ©jame ver...  [Se queda pensativo un poco mÃ¡s]  Una semana completa te costarÃ¡ 90 monedas..}{}{}{}{}
 {58}{Gracias.  Ten. [Le das el dinero]}{}{5}{$$ 90}{-5}{$$-90, lf 13 0, lf 10 1}
 {59}{Uh...  Graszcias.  Tomar.  [Le das el dinero]}{}{-4}{$$ 90}{-5}{$$-90, lf 13 0, lf 10 1}
 {60}{K:}{}{1}{}{35}{}
 {61}{F:}{}{1}{}{0}{re-2}
-{62}{Vale.  Ve tú mismo y coge algún camastro de los que estén vacíos.  Este dinero sólo cubre esta noche. Recuérdalo...  En este establecimiento no tolero ni rufianes ni ladronzuelos, ¿me oyes?  Mantenlo en secreto y todo irá bien.}{Vale.  Ve tú misma y coge algún camastro de los que estén vacíos.  Este dinero sólo cubre esta noche. Recuérdalo...  En este establecimiento no tolero ni rufianes ni ladronzuelos, ¿me oyes?  Mantenlo en secreto y todo irá bien.}{}{}{}{}
+{62}{Vale.  Ve tÃº mismo y coge algÃºn camastro de los que estÃ©n vacÃ­os.  Este dinero sÃ³lo cubre esta noche. RecuÃ©rdalo...  En este establecimiento no tolero ni rufianes ni ladronzuelos, Â¿me oyes?  Mantenlo en secreto y todo irÃ¡ bien.}{Vale.  Ve tÃº misma y coge algÃºn camastro de los que estÃ©n vacÃ­os.  Este dinero sÃ³lo cubre esta noche. RecuÃ©rdalo...  En este establecimiento no tolero ni rufianes ni ladronzuelos, Â¿me oyes?  Mantenlo en secreto y todo irÃ¡ bien.}{}{}{}{}
 {63}{Gracias.}{}{5}{}{0}{}
 {64}{Uh...  Gracias.}{}{-4}{}{0}{}
 {65}{K:}{}{1}{}{35}{}
-{66}{Me gustaría recibir entrenamiento para ser Hábil en Carterista.}{}{5}{tr5 1, tr5 -1, sk5 9}{86}{}
-{67}{Uh... Yo querer ser Jábil Vaciar Bolsillos.}{}{-4}{tr5 1, tr5 -1, sk5 9}{86}{}
+{66}{Me gustarÃ­a recibir entrenamiento para ser HÃ¡bil en Carterista.}{}{5}{tr5 1, tr5 -1, sk5 9}{86}{}
+{67}{Uh... Yo querer ser JÃ¡bil Vaciar Bolsillos.}{}{-4}{tr5 1, tr5 -1, sk5 9}{86}{}
 {68}{E:}{}{1}{}{0}{}
-{69}{Vale.  Ve tú mismo y coge algún camastro de los que estén vacíos. Este dinero es para las próximas siete noches. Recuérdalo...  En este establecimiento no tolero ni rufianes ni ladronzuelos, ¿me oyes?  Mantenlo en secreto y todo irá bien.}{Vale.  Ve tú misma y coge algún camastro de los que estén vacíos. Este dinero es para las próximas siete noches. Recuérdalo...  En este establecimiento no tolero ni rufianes ni ladronzuelos, ¿me oyes?  Mantenlo en secreto y todo irá bien.}{}{}{}{}
+{69}{Vale.  Ve tÃº mismo y coge algÃºn camastro de los que estÃ©n vacÃ­os. Este dinero es para las prÃ³ximas siete noches. RecuÃ©rdalo...  En este establecimiento no tolero ni rufianes ni ladronzuelos, Â¿me oyes?  Mantenlo en secreto y todo irÃ¡ bien.}{Vale.  Ve tÃº misma y coge algÃºn camastro de los que estÃ©n vacÃ­os. Este dinero es para las prÃ³ximas siete noches. RecuÃ©rdalo...  En este establecimiento no tolero ni rufianes ni ladronzuelos, Â¿me oyes?  Mantenlo en secreto y todo irÃ¡ bien.}{}{}{}{}
 {70}{Gracias.}{}{5}{}{0}{}
 {71}{Uh...  Graszcias.}{}{-4}{}{0}{}
 {72}{K:}{}{1}{}{35}{}
-{73}{Me gustaría recibir entrenamiento para ser Hábil en Carterista.}{}{5}{tr5 1, tr5 -1, sk5 9}{86}{}
-{74}{Uh... Yo querer ser Jábil Vaciar Bolsillos.}{}{-4}{tr5 1, tr5 -1, sk5 9}{86}{}
+{73}{Me gustarÃ­a recibir entrenamiento para ser HÃ¡bil en Carterista.}{}{5}{tr5 1, tr5 -1, sk5 9}{86}{}
+{74}{Uh... Yo querer ser JÃ¡bil Vaciar Bolsillos.}{}{-4}{tr5 1, tr5 -1, sk5 9}{86}{}
 {75}{E:}{}{1}{}{0}{}
-{76}{Bueno... En ese caso... ¿Qué puedo hacer por ti?}{Bueno... En ese caso... ¿Qué puedo hacer por ti?}{}{}{}{}
+{76}{Bueno... En ese caso... Â¿QuÃ© puedo hacer por ti?}{Bueno... En ese caso... Â¿QuÃ© puedo hacer por ti?}{}{}{}{}
 {77}{Quisiera una cama para esta noche.}{}{5}{gf2399 0, lf 10 0}{45}{}
-{78}{¿Cuánto por una semana de estancia?}{}{5}{ha7, gf2399 0, lf 10 0}{52}{}
-{79}{¿Cuánto por una semana de estancia?}{}{5}{ha-6, gf2399 0, lf 10 0}{57}{}
-{80}{¿Yo quedar aquí esta noche?}{}{-4}{gf2399 0, lf 10 0}{45}{}
-{81}{¿Yo poder quedar una semana?}{}{-4}{ha7, gf2399 0, lf 10 0}{52}{}
-{82}{¿Yo poder quedar una semana?}{}{-4}{ha-6, gf2399 0, lf 10 0}{57}{}
-{83}{Me gustaría recibir entrenamiento para ser Hábil en Carterista.}{}{5}{tr5 1, tr5 -1, sk5 9}{86}{}
-{84}{Uh... Yo querer ser Jábil Vaciar Bolsillos.}{}{-4}{tr5 1, tr5 -1, sk5 9}{86}{}
+{78}{Â¿CuÃ¡nto por una semana de estancia?}{}{5}{ha7, gf2399 0, lf 10 0}{52}{}
+{79}{Â¿CuÃ¡nto por una semana de estancia?}{}{5}{ha-6, gf2399 0, lf 10 0}{57}{}
+{80}{Â¿Yo quedar aquÃ­ esta noche?}{}{-4}{gf2399 0, lf 10 0}{45}{}
+{81}{Â¿Yo poder quedar una semana?}{}{-4}{ha7, gf2399 0, lf 10 0}{52}{}
+{82}{Â¿Yo poder quedar una semana?}{}{-4}{ha-6, gf2399 0, lf 10 0}{57}{}
+{83}{Me gustarÃ­a recibir entrenamiento para ser HÃ¡bil en Carterista.}{}{5}{tr5 1, tr5 -1, sk5 9}{86}{}
+{84}{Uh... Yo querer ser JÃ¡bil Vaciar Bolsillos.}{}{-4}{tr5 1, tr5 -1, sk5 9}{86}{}
 {85}{E:}{}{1}{}{0}{}
-{86}{Sí...  Puedo hacerlo.  Aunque quiero 500 por enseñarte.  ¿Lo pillas?}{Sí...  Puedo hacerlo.  Aunque quiero 500 por enseñarte.  ¿Lo pillas?}{}{}{}{}
-{87}{Si.  Aquí esta el dinero. [Le das las monedas]}{}{5}{$$500}{92}{}
-{88}{Necesito conseguir algo de dinero antes.  Volveré.}{}{5}{$$-499}{0}{}
-{89}{Uh...  sí.  Tomar dinero.  [Le das las monedas]}{}{-4}{$$500}{92}{}
+{86}{SÃ­...  Puedo hacerlo.  Aunque quiero 500 por enseÃ±arte.  Â¿Lo pillas?}{SÃ­...  Puedo hacerlo.  Aunque quiero 500 por enseÃ±arte.  Â¿Lo pillas?}{}{}{}{}
+{87}{Si.  AquÃ­ esta el dinero. [Le das las monedas]}{}{5}{$$500}{92}{}
+{88}{Necesito conseguir algo de dinero antes.  VolverÃ©.}{}{5}{$$-499}{0}{}
+{89}{Uh...  sÃ­.  Tomar dinero.  [Le das las monedas]}{}{-4}{$$500}{92}{}
 {90}{Yo no tener dinero.  Yo volver.}{}{-4}{$$-499}{0}{}
 {91}{F:}{}{1}{}{0}{}
-{92}{[Parece sorprendido]  Gracias amigo.  [Se toma unos minutos para revisar tus habilidades y mostrarte algunas técnicas nuevas.]  Sí.  Considérate un Carterista Hábil.  Si quieres alcanzar la Maestría, ve a ver a Sammie White.  Suele pasar el rato cerca de la Estación Metro.}{[Parece sorprendido]  Gracias señora.  [Se toma unos minutos para revisar tus habilidades y mostrarte algunas técnicas nuevas.]  Sí.  Considérate una Carterista Hábil.  Si quieres alcanzar la Maestría, ve a ver a Sammie White.  Suele pasar el rato cerca de la Estación Metro.}{}{}{}{$$-500, tr5 2, ru2160}
-{93}{Gracias.  Adiós.}{}{5}{}{0}{}
+{92}{[Parece sorprendido]  Gracias amigo.  [Se toma unos minutos para revisar tus habilidades y mostrarte algunas tÃ©cnicas nuevas.]  SÃ­.  ConsidÃ©rate un Carterista HÃ¡bil.  Si quieres alcanzar la MaestrÃ­a, ve a ver a Sammie White.  Suele pasar el rato cerca de la EstaciÃ³n Metro.}{[Parece sorprendido]  Gracias seÃ±ora.  [Se toma unos minutos para revisar tus habilidades y mostrarte algunas tÃ©cnicas nuevas.]  SÃ­.  ConsidÃ©rate una Carterista HÃ¡bil.  Si quieres alcanzar la MaestrÃ­a, ve a ver a Sammie White.  Suele pasar el rato cerca de la EstaciÃ³n Metro.}{}{}{}{$$-500, tr5 2, ru2160}
+{93}{Gracias.  AdiÃ³s.}{}{5}{}{0}{}
 {94}{K:}{}{1}{}{35}{}
-{95}{Gracias.  Adiós.}{}{-4}{}{0}{}
+{95}{Gracias.  AdiÃ³s.}{}{-4}{}{0}{}
 {96}{E:}{}{1}{}{0}{}
 

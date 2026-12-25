@@ -1,45 +1,45 @@
-{1}{Oficina de Telégrafos de Tarant, ¿en qué puedo seros hoy de ayuda?}{Oficina de Telégrafos de Tarant, ¿en qué puedo seros hoy de ayuda?}{}{}{}{}
-{2}{¿Tenéis un telegrama para Virgil?}{}{5}{ru2146, lf1 0}{10}{}
-{3}{¿Tú tener tele gran pa Vrigil?}{}{-4}{ru2146, lf1 0}{10}{}
+{1}{Oficina de TelÃ©grafos de Tarant, Â¿en quÃ© puedo seros hoy de ayuda?}{Oficina de TelÃ©grafos de Tarant, Â¿en quÃ© puedo seros hoy de ayuda?}{}{}{}{}
+{2}{Â¿TenÃ©is un telegrama para Virgil?}{}{5}{ru2146, lf1 0}{10}{}
+{3}{Â¿TÃº tener tele gran pa Vrigil?}{}{-4}{ru2146, lf1 0}{10}{}
 {9}{E:}{}{1}{}{0}{}
-{10}{[Revuelve unos cuantos papeles a su alrededor.] Sí, de hecho tenemos uno. Serán 2 monedas.}{[Revuelve unos cuantos papeles a su alrededor.] Sí, de hecho tenemos uno. Serán 2 monedas.}{}{}{}{}
+{10}{[Revuelve unos cuantos papeles a su alrededor.] SÃ­, de hecho tenemos uno. SerÃ¡n 2 monedas.}{[Revuelve unos cuantos papeles a su alrededor.] SÃ­, de hecho tenemos uno. SerÃ¡n 2 monedas.}{}{}{}{}
 {11}{Muy bien, tomad. [Le das las monedas]}{}{5}{$$2}{0}{lf1 1, $$-2, in-5230, fl 20}
 {12}{Bienn. [Le das las monedas.]}{}{-4}{$$2}{0}{lf1 1, $$-2, in-5230, fl 20}
 {13}{Tengo cierta escasez de dinero en efectivo.}{}{5}{$$-2}{0}{fl 30}
 {14}{Yo no tener eso.}{}{-4}{$$-2}{0}{fl 30}
 {19}{E:}{}{1}{}{0}{}
 {20}{Gracias, volved alguna otra vez, por favor. [Te entrega el telegrama.]}{Gracias, volved alguna otra vez, por favor. [Te entrega el telegrama.]}{}{}{}{}
-{30}{Volved cuando podáis pagar el telegrama, por favor. Buenos días.}{Volved cuando podáis pagar el telegrama, por favor. Buenos días.}{}{}{}{}
-{40}{Oficina de Telegramas, ¿qué se os ofrece? Os juro que no tengo nada para alguien de vuestra... clase.}{Oficina de Telegramas, ¿qué se os ofrece? Os juro que no tengo nada para alguien de vuestra... clase.}{}{}{}{}
-{41}{¿Tenéis un telegrama para Virgil?}{}{5}{ru2146, lf1 0, ch-12}{49}{}
-{42}{¿Tú tener tele gran pa Vrigil?}{}{-4}{ru2146, lf1 0}{49}{}
-{43}{Pues en realidad podríais. Vengo a recoger un telegrama para Virgil.}{}{5}{ru2146, lf1 0, ch12}{70}{re50}
-{44}{Pero puede que YO sí tenga algo para ti, una rápida patada en la cabeza.}{}{5}{}{80}{re-10}
+{30}{Volved cuando podÃ¡is pagar el telegrama, por favor. Buenos dÃ­as.}{Volved cuando podÃ¡is pagar el telegrama, por favor. Buenos dÃ­as.}{}{}{}{}
+{40}{Oficina de Telegramas, Â¿quÃ© se os ofrece? Os juro que no tengo nada para alguien de vuestra... clase.}{Oficina de Telegramas, Â¿quÃ© se os ofrece? Os juro que no tengo nada para alguien de vuestra... clase.}{}{}{}{}
+{41}{Â¿TenÃ©is un telegrama para Virgil?}{}{5}{ru2146, lf1 0, ch-12}{49}{}
+{42}{Â¿TÃº tener tele gran pa Vrigil?}{}{-4}{ru2146, lf1 0}{49}{}
+{43}{Pues en realidad podrÃ­ais. Vengo a recoger un telegrama para Virgil.}{}{5}{ru2146, lf1 0, ch12}{70}{re50}
+{44}{Pero puede que YO sÃ­ tenga algo para ti, una rÃ¡pida patada en la cabeza.}{}{5}{}{80}{re-10}
 {48}{E:}{}{1}{}{0}{}
-{49}{[Revuelve unos cuantos papeles a su alrededor, mirándote con recelo.] Aunque parezca mentira, lo tenemos. Serán 4 monedas.}{[Revuelve unos cuantos papeles a su alrededor, mirándote con recelo.] Aunque parezca mentira, lo tenemos. Serán 4 monedas.}{}{}{}{}
+{49}{[Revuelve unos cuantos papeles a su alrededor, mirÃ¡ndote con recelo.] Aunque parezca mentira, lo tenemos. SerÃ¡n 4 monedas.}{[Revuelve unos cuantos papeles a su alrededor, mirÃ¡ndote con recelo.] Aunque parezca mentira, lo tenemos. SerÃ¡n 4 monedas.}{}{}{}{}
 {50}{De acuerdo, tomad. [Le das las monedas.]}{}{5}{$$4}{0}{lf1 1, $$-4, in-5230, fl 59}
 {51}{Bien. [Le das las monedas.]}{}{-4}{$$4}{0}{lf1 1, $$-4, in-5230, fl 59}
 {52}{Tengo cierta escasez de dinero en efectivo.}{}{5}{}{0}{fl 69}
 {53}{Yo no tener eso.}{}{-4}{}{0}{fl 69}
 {58}{E:}{}{1}{}{0}{}
 {59}{Tened, tomad. [Te tira el telegrama.] Ahora marchaos, por favor.}{Tened, tomad. [Te tira el telegrama.] Ahora marchaos, por favor.}{}{}{}{}
-{69}{Entonces, ¿por qué me estáis haciendo perder el tiempo? Debería haber visto que estabais en la miseria.}{Entonces, ¿por qué me estáis haciendo perder el tiempo? Debería haber visto que estabais en la miseria.}{}{}{}{}
-{70}{Oh, por favor, perdonadme señor. Os había confundido con alguien de clase baja. Espero que podáis perdonar mi impertinencia. [Revuelve unos cuantos papeles a su alrededor.] Sí, sí, aquí está vuestro telegrama. Serán unas... bueno, dejadlo, tened. Una vez más, disculpad mi grosería.}{Oh, por favor, perdonadme señora. Os había confundido con alguien de clase baja. Espero que podáis perdonar mi impertinencia. [Revuelve unos cuantos papeles a su alrededor.] Sí, sí, aquí está vuestro telegrama. Serán unas... bueno, dejadlo, tened. Una vez más, disculpad mi grosería.}{}{}{}{in-5230}
+{69}{Entonces, Â¿por quÃ© me estÃ¡is haciendo perder el tiempo? DeberÃ­a haber visto que estabais en la miseria.}{Entonces, Â¿por quÃ© me estÃ¡is haciendo perder el tiempo? DeberÃ­a haber visto que estabais en la miseria.}{}{}{}{}
+{70}{Oh, por favor, perdonadme seÃ±or. Os habÃ­a confundido con alguien de clase baja. Espero que podÃ¡is perdonar mi impertinencia. [Revuelve unos cuantos papeles a su alrededor.] SÃ­, sÃ­, aquÃ­ estÃ¡ vuestro telegrama. SerÃ¡n unas... bueno, dejadlo, tened. Una vez mÃ¡s, disculpad mi groserÃ­a.}{Oh, por favor, perdonadme seÃ±ora. Os habÃ­a confundido con alguien de clase baja. Espero que podÃ¡is perdonar mi impertinencia. [Revuelve unos cuantos papeles a su alrededor.] SÃ­, sÃ­, aquÃ­ estÃ¡ vuestro telegrama. SerÃ¡n unas... bueno, dejadlo, tened. Una vez mÃ¡s, disculpad mi groserÃ­a.}{}{}{}{in-5230}
 {71}{Gracias.}{}{5}{}{0}{fl 75}
 {75}{Gracias, volved alguna otra vez, por favor.}{Gracias, volved alguna otra vez, por favor.}{}{}{}{}
 {80}{Yo no encuentro nada divertido lo que pueda pasar por gracioso entre vosotros, los rufianes. Te sugiero que te vayas.}{Yo no encuentro nada divertido lo que pueda pasar por gracioso entre vosotros, los rufianes. Te sugiero que te vayas.}{}{}{}{}
-{81}{Después de recoger un telegrama para Virgil.}{}{5}{ru2146, lf1 0}{90}{}
-{82}{Después de acabar con tu miserable vida.}{}{5}{}{0}{fl 85 ,co}
+{81}{DespuÃ©s de recoger un telegrama para Virgil.}{}{5}{ru2146, lf1 0}{90}{}
+{82}{DespuÃ©s de acabar con tu miserable vida.}{}{5}{}{0}{fl 85 ,co}
 {84}{E:}{}{5}{}{0}{}
-{85}{¡Guardias!}{¡Guardias!}{}{}{}{}
-{90}{[Revuelve unos cuantos papeles a su alrededor, mirándote con recelo.] Tengo uno para Virgil. Te costará 8 monedas.}{[Revuelve unos cuantos papeles a su alrededor, mirándote con recelo.] Tengo uno para Virgil. Te costará 8 monedas.}{}{}{}{}
+{85}{Â¡Guardias!}{Â¡Guardias!}{}{}{}{}
+{90}{[Revuelve unos cuantos papeles a su alrededor, mirÃ¡ndote con recelo.] Tengo uno para Virgil. Te costarÃ¡ 8 monedas.}{[Revuelve unos cuantos papeles a su alrededor, mirÃ¡ndote con recelo.] Tengo uno para Virgil. Te costarÃ¡ 8 monedas.}{}{}{}{}
 {91}{Muy bien, toma. [Le das las monedas.]}{}{5}{$$8}{0}{lf1 1, $$-8, in-5230, fl 59}
 {92}{Tengo cierta escasez de dinero en efectivo.}{}{5}{}{0}{fl 69}
-{93}{¡Eso es ridículo!}{}{5}{}{100}{}
+{93}{Â¡Eso es ridÃ­culo!}{}{5}{}{100}{}
 {99}{E:}{}{5}{}{0}{}
-{100}{Quizás en el futuro cuides más tus modales si quieres pagar una tarifa razonable por los telegramas en MI oficina.}{Quizás en el futuro cuides más tus modales si quieres pagar una tarifa razonable por los telegramas en MI oficina.}{}{}{}{}
+{100}{QuizÃ¡s en el futuro cuides mÃ¡s tus modales si quieres pagar una tarifa razonable por los telegramas en MI oficina.}{QuizÃ¡s en el futuro cuides mÃ¡s tus modales si quieres pagar una tarifa razonable por los telegramas en MI oficina.}{}{}{}{}
 {101}{Muy bien, ten. [Le das las monedas.]}{}{5}{$$8}{0}{lf1 1, $$-8, in-5230, fl 59}
 {102}{No tengo esa cantidad.}{}{5}{}{0}{fl 69}
-{103}{Ya me he hartado de ti. Ahora morirás.}{}{5}{}{0}{fl 85 ,co}
+{103}{Ya me he hartado de ti. Ahora morirÃ¡s.}{}{5}{}{0}{fl 85 ,co}
 {109}{E:}{}{5}{}{0}{}
 

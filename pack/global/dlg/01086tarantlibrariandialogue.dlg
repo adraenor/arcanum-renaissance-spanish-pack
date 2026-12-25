@@ -1,16 +1,16 @@
-{1}{Perdonadme señor, ¿pero sois miembro?}{Perdonadme señora, ¿pero sois miembro?}{}{}{}{}
+{1}{Perdonadme seÃ±or, Â¿pero sois miembro?}{Perdonadme seÃ±ora, Â¿pero sois miembro?}{}{}{}{}
 {2}{Desgraciadamente, no.}{}{5}{}{115}{}
-{3}{¿Miembro?  ¿Miembro de qué?}{}{5}{}{115}{}
-{4}{¿En dónde estoy?}{}{5}{}{169}{}
-{5}{¿Tenéis "T'sen-Ang: Horror entre los Elfos Oscuros"?}{}{5}{lf12 0,qa1022 1}{94}{lf12 1}
+{3}{Â¿Miembro?  Â¿Miembro de quÃ©?}{}{5}{}{115}{}
+{4}{Â¿En dÃ³nde estoy?}{}{5}{}{169}{}
+{5}{Â¿TenÃ©is "T'sen-Ang: Horror entre los Elfos Oscuros"?}{}{5}{lf12 0,qa1022 1}{94}{lf12 1}
 {6}{Humm... Hula.}{}{-4}{lf13 0}{204}{}
-{7}{¿Dónde estar yo?}{}{-4}{lf13 1}{202}{}
+{7}{Â¿DÃ³nde estar yo?}{}{-4}{lf13 1}{202}{}
 {8}{Ugh... Libro... Buscar libro.}{}{-4}{lf12 0, qa1022 1}{208}{}
 {9}{E:}{}{1}{}{0}{}
-{10}{Saludos. Permitidme daros la bienvenida a la Biblioteca de Tarant. ¿Estaríais interesado en ser uno de nuestros estimados miembros? }{Saludos. Permitidme daros la bienvenida a la Biblioteca de Tarant. ¿Estaríais interesada en ser una de nuestras estimadas miembros? }{}{}{}{}
-{11}{¿Miembro?}{}{5}{lf8 0}{98}{}
-{12}{¿Podéis contarme algo más sobre vuestras instalaciones?}{}{5}{lf9 0}{103}{}
-{13}{¿Tenéis "T'sen-Ang: Horror entre los Elfos Oscuros"?}{}{5}{lf12 0,qa1022 1}{89}{lf12 1}
+{10}{Saludos. Permitidme daros la bienvenida a la Biblioteca de Tarant. Â¿EstarÃ­ais interesado en ser uno de nuestros estimados miembros? }{Saludos. Permitidme daros la bienvenida a la Biblioteca de Tarant. Â¿EstarÃ­ais interesada en ser una de nuestras estimadas miembros? }{}{}{}{}
+{11}{Â¿Miembro?}{}{5}{lf8 0}{98}{}
+{12}{Â¿PodÃ©is contarme algo mÃ¡s sobre vuestras instalaciones?}{}{5}{lf9 0}{103}{}
+{13}{Â¿TenÃ©is "T'sen-Ang: Horror entre los Elfos Oscuros"?}{}{5}{lf12 0,qa1022 1}{89}{lf12 1}
 {14}{Ugh... Libro... Buscar libro.}{}{-4}{lf12 0,qa1022 1}{208}{}
 {15}{G:}{G:}{}{}{}{}
 {16}{Tengo el dinero para ser miembro.}{}{5}{lf10 1,$$ 1500, lf13 0}{165}{$$ -1500}
@@ -18,35 +18,35 @@
 {18}{Tengo el dinero para ser miembro.}{}{5}{lf6 1,$$ 1000,lf13 0}{165}{$$ -1000}
 {19}{Tengo el dinero para ser miembro.}{}{5}{lf7 1,$$ 500,lf13 0}{165}{$$ -500}
 {20}{Tengo el dinero para ser miembro.}{}{5}{lf3 1,$$ 5000,lf13 0}{165}{$$ -5000}
-{21}{¿Cuánto cuesta ser miembro?}{}{5}{lf3 1,$$ -5000,lf13 0}{53}{}
-{22}{¿Cuánto cuesta ser miembro?}{}{5}{lf10 1,$$ -1500,lf13 0}{56}{}
-{23}{¿Cuánto cuesta ser miembro?}{}{5}{lf4 1,$$ -2000,lf13 0}{59}{}
-{24}{¿Cuánto cuesta ser miembro?}{}{5}{lf6 1,$$ -1000,lf13 0}{62}{}
-{25}{¿Cuánto cuesta ser miembro?}{}{5}{lf7 1,$$ -500,lf13 0}{65}{}
+{21}{Â¿CuÃ¡nto cuesta ser miembro?}{}{5}{lf3 1,$$ -5000,lf13 0}{53}{}
+{22}{Â¿CuÃ¡nto cuesta ser miembro?}{}{5}{lf10 1,$$ -1500,lf13 0}{56}{}
+{23}{Â¿CuÃ¡nto cuesta ser miembro?}{}{5}{lf4 1,$$ -2000,lf13 0}{59}{}
+{24}{Â¿CuÃ¡nto cuesta ser miembro?}{}{5}{lf6 1,$$ -1000,lf13 0}{62}{}
+{25}{Â¿CuÃ¡nto cuesta ser miembro?}{}{5}{lf7 1,$$ -500,lf13 0}{65}{}
 {26}{Me interesa ser miembro.}{}{5}{lf8 0,lf13 0}{98}{}
-{27}{¿Podéis contarme algo más sobre vuestras instalaciones?}{}{5}{lf9 0}{103}{}
-{28}{¿Tenéis "T'sen-Ang: Horror entre los Elfos Oscuros"?}{}{5}{lf12 0,lf13 0,re 45,qa1022 1}{89}{lf12 1}
-{29}{¿Tenéis "T'sen-Ang: Horror entre los Elfos Oscuros"?}{}{5}{lf12 0,lf13 0,re -44,qa1022 1}{94}{lf12 1}
-{30}{"T'sen-Ang: Horror entre los Elfos Oscuros", ¿lo tenéis?}{}{5}{lf17 0,lf13 1,qa1022 1}{183}{}
-{31}{He venido para examinar los libros. Buenos días.}{}{5}{lf13 1}{0}{}
+{27}{Â¿PodÃ©is contarme algo mÃ¡s sobre vuestras instalaciones?}{}{5}{lf9 0}{103}{}
+{28}{Â¿TenÃ©is "T'sen-Ang: Horror entre los Elfos Oscuros"?}{}{5}{lf12 0,lf13 0,re 45,qa1022 1}{89}{lf12 1}
+{29}{Â¿TenÃ©is "T'sen-Ang: Horror entre los Elfos Oscuros"?}{}{5}{lf12 0,lf13 0,re -44,qa1022 1}{94}{lf12 1}
+{30}{"T'sen-Ang: Horror entre los Elfos Oscuros", Â¿lo tenÃ©is?}{}{5}{lf17 0,lf13 1,qa1022 1}{183}{}
+{31}{He venido para examinar los libros. Buenos dÃ­as.}{}{5}{lf13 1}{0}{}
 {32}{I:}{}{5}{re -39,re 10}{0}{re -5}
 {33}{I:}{}{5}{re -9}{42}{}
 {34}{Holis.}{}{-4}{}{204}{}
 {35}{Yo buscar libro.}{}{-4}{qa1022 1,lf13 0,lf17 0,lf20 0}{208}{}
 {36}{Yo buscar libro.}{}{-4}{qa1022 1,lf13 1,lf17 0}{223}{}
 {37}{Ugh... Libro... Buscar libro.}{}{-4}{qa1022 1,lf13 0,lf17 0,lf20 1}{216}{}
-{38}{¡Dinero! ¡Yo tener dinero para miembro!}{}{-4}{$$ 6000,lf18 1,lf13 0}{221}{$$ -6000}
-{39}{¡Yo tener dinero para ser mi-embro!}{}{-4}{$$ 5000,lf19 1,lf13 0}{221}{$$ -5000}
+{38}{Â¡Dinero! Â¡Yo tener dinero para miembro!}{}{-4}{$$ 6000,lf18 1,lf13 0}{221}{$$ -6000}
+{39}{Â¡Yo tener dinero para ser mi-embro!}{}{-4}{$$ 5000,lf19 1,lf13 0}{221}{$$ -5000}
 {40}{E:}{}{1}{}{0}{}
 {41}{Lamentablemente debo informaros de que ya no sois bienvenido en la Biblioteca de Tarant. Marchaos, por favor.}{Lamentablemente debo informaros de que ya no sois bienvenida en la Biblioteca de Tarant. Marchaos, por favor.}{}{}{}{}
-{42}{¡No necesitamos a nadie de vuestra clase sin ninguna duda! Consideraos rechazado como miembro. Os rogaría que os vayáis... AHORA.}{¡No necesitamos a nadie de vuestra clase sin ninguna duda! Consideraos rechazada como miembro. Os rogaría que os vayáis... AHORA.}{}{}{}{}
-{43}{¡Esperad, por favor! ¡Estaba bromeando!}{}{5}{ch 19}{49}{}
-{44}{¡Esperad! ¡Era sólo una broma!}{}{5}{ch -18}{0}{fl 48}
+{42}{Â¡No necesitamos a nadie de vuestra clase sin ninguna duda! Consideraos rechazado como miembro. Os rogarÃ­a que os vayÃ¡is... AHORA.}{Â¡No necesitamos a nadie de vuestra clase sin ninguna duda! Consideraos rechazada como miembro. Os rogarÃ­a que os vayÃ¡is... AHORA.}{}{}{}{}
+{43}{Â¡Esperad, por favor! Â¡Estaba bromeando!}{}{5}{ch 19}{49}{}
+{44}{Â¡Esperad! Â¡Era sÃ³lo una broma!}{}{5}{ch -18}{0}{fl 48}
 {45}{Devolvedme el dinero.}{}{5}{}{0}{fl 48}
 {46}{Bien. De todas formas, este sitio no vale la pena. }{}{5}{}{0}{gf2011 1 }
 {47}{E:}{}{5}{}{0}{gf2011 1 }
-{48}{¡¡¡Marchaos ya!!!}{¡¡¡Marchaos ya!!!}{}{}{}{gf2011 1 }
-{49}{Os perdonaré este incidente, pero tened cuidado con lo que hacéis.}{Os perdonaré este incidente, pero tened cuidado con lo que hacéis.}{}{}{}{}
+{48}{Â¡Â¡Â¡Marchaos ya!!!}{Â¡Â¡Â¡Marchaos ya!!!}{}{}{}{gf2011 1 }
+{49}{Os perdonarÃ© este incidente, pero tened cuidado con lo que hacÃ©is.}{Os perdonarÃ© este incidente, pero tened cuidado con lo que hacÃ©is.}{}{}{}{}
 {50}{A:}{}{5}{}{0}{re 39}
 {51}{I:}{}{5}{}{0}{fl 48}
 {52}{E:}{}{5}{}{0}{re 29}
@@ -65,164 +65,164 @@
 {65}{La cuota de miembro vitalicio es de 500 monedas.}{La cuota de miembro vitalicio es de 500 monedas.}{}{}{}{}
 {66}{Debo decir que el precio me parece un poco exagerado.}{}{5}{ha 14,lf16 0}{142}{lf16 1}
 {67}{E:}{}{1}{}{0}{}
-{68}{¿En qué puedo serviros señor?}{¿En qué puedo serviros señora?}{}{}{}{}
-{69}{Os he traído el dinero para mi cuota de miembro.}{}{5}{lf10 1, $$ 1500, lf13 0}{165}{$$ -1500}
-{70}{Os he traído el dinero para mi cuota de miembro.}{}{5}{lf4 1, $$ 2000, lf13 0}{165}{$$ -2000}
-{71}{Os he traído el dinero para mi cuota de miembro.}{}{5}{lf6 1, $$ 1000, lf13 0}{165}{$$ -1000}
-{72}{Os he traído el dinero para mi cuota de miembro.}{}{5}{lf7 1, $$ 500, lf13 0}{165}{$$ -500}
-{73}{Os he traído el dinero para mi cuota de miembro.}{}{5}{lf3 1, $$ 5000, lf13 0}{165}{$$ -5000}
-{74}{Disculpad que os lo vuelva a preguntar, pero, ¿cuánto hay que pagar para ser miembro?}{}{5}{lf3 1, $$ -5000, lf13 0}{53}{}
-{75}{Disculpad que os lo vuelva a preguntar, pero, ¿cuánto hay que pagar para ser miembro?}{}{5}{lf10 1, $$ -1500, lf13 0}{56}{}
-{76}{Disculpad que os lo vuelva a preguntar, pero, ¿cuánto hay que pagar para ser miembro?}{}{5}{lf4 1, $$ -2000, lf13 0}{59}{}
-{77}{Disculpad que os lo vuelva a preguntar, pero, ¿cuánto hay que pagar para ser miembro?}{}{5}{lf6 1, $$ -1000, lf13 0}{62}{}
-{78}{Disculpad que os lo vuelva a preguntar, pero, ¿cuánto hay que pagar para ser miembro?}{}{5}{lf7 1, $$ -500, lf13 0}{65}{}
-{79}{¿Tenéis "T'sen-Ang: Horror entre los Elfos Oscuros"?}{}{5}{lf12 0, qa1022 1, lf13 0}{94}{lf12 1}
-{80}{¿Tenéis "T'sen-Ang: Horror entre los Elfos Oscuros"?}{}{5}{qa1022 1, lf13 1, lf17 0}{183}{}
-{81}{¿Dijisteis algo sobre una cuota de miembro?}{}{5}{lf8 0}{98}{}
-{82}{¿Podéis contarme algo más sobre vuestras instalaciones?}{}{5}{lf9 0}{103}{}
+{68}{Â¿En quÃ© puedo serviros seÃ±or?}{Â¿En quÃ© puedo serviros seÃ±ora?}{}{}{}{}
+{69}{Os he traÃ­do el dinero para mi cuota de miembro.}{}{5}{lf10 1, $$ 1500, lf13 0}{165}{$$ -1500}
+{70}{Os he traÃ­do el dinero para mi cuota de miembro.}{}{5}{lf4 1, $$ 2000, lf13 0}{165}{$$ -2000}
+{71}{Os he traÃ­do el dinero para mi cuota de miembro.}{}{5}{lf6 1, $$ 1000, lf13 0}{165}{$$ -1000}
+{72}{Os he traÃ­do el dinero para mi cuota de miembro.}{}{5}{lf7 1, $$ 500, lf13 0}{165}{$$ -500}
+{73}{Os he traÃ­do el dinero para mi cuota de miembro.}{}{5}{lf3 1, $$ 5000, lf13 0}{165}{$$ -5000}
+{74}{Disculpad que os lo vuelva a preguntar, pero, Â¿cuÃ¡nto hay que pagar para ser miembro?}{}{5}{lf3 1, $$ -5000, lf13 0}{53}{}
+{75}{Disculpad que os lo vuelva a preguntar, pero, Â¿cuÃ¡nto hay que pagar para ser miembro?}{}{5}{lf10 1, $$ -1500, lf13 0}{56}{}
+{76}{Disculpad que os lo vuelva a preguntar, pero, Â¿cuÃ¡nto hay que pagar para ser miembro?}{}{5}{lf4 1, $$ -2000, lf13 0}{59}{}
+{77}{Disculpad que os lo vuelva a preguntar, pero, Â¿cuÃ¡nto hay que pagar para ser miembro?}{}{5}{lf6 1, $$ -1000, lf13 0}{62}{}
+{78}{Disculpad que os lo vuelva a preguntar, pero, Â¿cuÃ¡nto hay que pagar para ser miembro?}{}{5}{lf7 1, $$ -500, lf13 0}{65}{}
+{79}{Â¿TenÃ©is "T'sen-Ang: Horror entre los Elfos Oscuros"?}{}{5}{lf12 0, qa1022 1, lf13 0}{94}{lf12 1}
+{80}{Â¿TenÃ©is "T'sen-Ang: Horror entre los Elfos Oscuros"?}{}{5}{qa1022 1, lf13 1, lf17 0}{183}{}
+{81}{Â¿Dijisteis algo sobre una cuota de miembro?}{}{5}{lf8 0}{98}{}
+{82}{Â¿PodÃ©is contarme algo mÃ¡s sobre vuestras instalaciones?}{}{5}{lf9 0}{103}{}
 {83}{E:}{}{1}{}{0}{}
-{84}{¿Qué estáis buscando?}{¿Qué estáis buscando?}{}{}{}{}
-{85}{¿Tenéis "T'sen-Ang: Horror entre los Elfos Oscuros"?}{}{5}{lf12 0, qa 1022 1, lf13 0}{94}{lf12 1}
-{86}{¿Dijisteis algo sobre una cuota de miembro?}{}{5}{lf8 0}{98}{}
-{87}{¿Tenéis "T'sen-Ang: Horror entre los Elfos Oscuros"?}{}{5}{qa1022 1, lf13 1, lf17 0}{183}{}
+{84}{Â¿QuÃ© estÃ¡is buscando?}{Â¿QuÃ© estÃ¡is buscando?}{}{}{}{}
+{85}{Â¿TenÃ©is "T'sen-Ang: Horror entre los Elfos Oscuros"?}{}{5}{lf12 0, qa 1022 1, lf13 0}{94}{lf12 1}
+{86}{Â¿Dijisteis algo sobre una cuota de miembro?}{}{5}{lf8 0}{98}{}
+{87}{Â¿TenÃ©is "T'sen-Ang: Horror entre los Elfos Oscuros"?}{}{5}{qa1022 1, lf13 1, lf17 0}{183}{}
 {88}{E:}{}{1}{}{0}{}
-{89}{Supongo que podría tener una copia. Sin embargo, lo siento, pero sin ser miembro no puedo ayudaros.}{Supongo que podría tener una copia. Sin embargo, lo siento, pero sin ser miembro no puedo ayudaros.}{}{}{}{}
-{90}{¿Miembro?}{}{5}{lf8 0}{98}{}
-{91}{¿Podéis contarme algo más sobre vuestras instalaciones?}{}{5}{lf9 0}{103}{}
+{89}{Supongo que podrÃ­a tener una copia. Sin embargo, lo siento, pero sin ser miembro no puedo ayudaros.}{Supongo que podrÃ­a tener una copia. Sin embargo, lo siento, pero sin ser miembro no puedo ayudaros.}{}{}{}{}
+{90}{Â¿Miembro?}{}{5}{lf8 0}{98}{}
+{91}{Â¿PodÃ©is contarme algo mÃ¡s sobre vuestras instalaciones?}{}{5}{lf9 0}{103}{}
 {92}{K:}{}{5}{}{68}{}
 {93}{E:}{}{1}{}{0}{}
-{94}{Supongo que podría tener una copia. Sin embargo, lo siento, pero sin ser miembro no puedo ayudaros.}{Supongo que podría tener una copia. Sin embargo, lo siento, pero sin ser miembro no puedo ayudaros.}{}{}{}{}
-{95}{¿Miembro?}{}{5}{}{115}{}
-{96}{¿Qué lugar es éste?}{}{5}{lf10 0}{169}{}
-{97}{De nuevo, ¿cuánto cuesta esa cuota de miembro?}{}{5}{lf10 1}{124}{}
-{98}{Así es. Cualquiera que quiera utilizar el conocimiento de nuestros libros debe convertirse en miembro. La biblioteca de Tarant contiene una miríada de libros que alojan muchos temas diversos.}{Así es. Cualquiera que quiera utilizar el conocimiento de nuestros libros debe convertirse en miembro. La biblioteca de Tarant contiene una miríada de libros que alojan muchos temas diversos.}{}{}{}{}
-{99}{¿Cuánto cuesta ser miembro?}{}{5}{}{124}{lf8 1}
-{100}{¿Podéis contarme algo más sobre vuestras instalaciones?}{}{5}{lf9 0}{103}{}
+{94}{Supongo que podrÃ­a tener una copia. Sin embargo, lo siento, pero sin ser miembro no puedo ayudaros.}{Supongo que podrÃ­a tener una copia. Sin embargo, lo siento, pero sin ser miembro no puedo ayudaros.}{}{}{}{}
+{95}{Â¿Miembro?}{}{5}{}{115}{}
+{96}{Â¿QuÃ© lugar es Ã©ste?}{}{5}{lf10 0}{169}{}
+{97}{De nuevo, Â¿cuÃ¡nto cuesta esa cuota de miembro?}{}{5}{lf10 1}{124}{}
+{98}{AsÃ­ es. Cualquiera que quiera utilizar el conocimiento de nuestros libros debe convertirse en miembro. La biblioteca de Tarant contiene una mirÃ­ada de libros que alojan muchos temas diversos.}{AsÃ­ es. Cualquiera que quiera utilizar el conocimiento de nuestros libros debe convertirse en miembro. La biblioteca de Tarant contiene una mirÃ­ada de libros que alojan muchos temas diversos.}{}{}{}{}
+{99}{Â¿CuÃ¡nto cuesta ser miembro?}{}{5}{}{124}{lf8 1}
+{100}{Â¿PodÃ©is contarme algo mÃ¡s sobre vuestras instalaciones?}{}{5}{lf9 0}{103}{}
 {101}{K:}{}{5}{}{68}{}
 {102}{E:}{}{1}{}{0}{}
-{103}{Ésta es la gran biblioteca de Tarant. Fue creada hace 60 años cuando el Rey decidió que su extensa biblioteca estuviera disponible al público.}{Ésta es la gran biblioteca de Tarant. Fue creada hace 60 años cuando el Rey decidió que su extensa biblioteca estuviera disponible al público.}{}{}{}{}
-{104}{¿Rey? ¿Tarant tiene un rey?}{}{5}{}{107}{}
-{105}{¿Habéis dicho algo sobre ser miembro?}{}{5}{lf8 0}{98}{}
+{103}{Ã‰sta es la gran biblioteca de Tarant. Fue creada hace 60 aÃ±os cuando el Rey decidiÃ³ que su extensa biblioteca estuviera disponible al pÃºblico.}{Ã‰sta es la gran biblioteca de Tarant. Fue creada hace 60 aÃ±os cuando el Rey decidiÃ³ que su extensa biblioteca estuviera disponible al pÃºblico.}{}{}{}{}
+{104}{Â¿Rey? Â¿Tarant tiene un rey?}{}{5}{}{107}{}
+{105}{Â¿HabÃ©is dicho algo sobre ser miembro?}{}{5}{lf8 0}{98}{}
 {106}{E:}{}{1}{}{0}{}
-{107}{Tarant ya no tiene rey. Es una historia desgarradora. Algunos dirían que cuando la tecnología empezó a acceder al poder, el deseo del Rey fue industrializar poco a poco a Tarant. Otros pensaron que el Rey estaba manteniendo tecnología a espaldas del pueblo. Aunque el reino estaba prosperando, la corte real se hallaba en absoluta confusión.}{Tarant ya no tiene rey. Es una historia desgarradora. Algunos dirían que cuando la tecnología empezó a acceder al poder, el deseo del Rey fue industrializar poco a poco a Tarant. Otros pensaron que el Rey estaba manteniendo tecnología a espaldas del pueblo. Aunque el reino estaba prosperando, la corte real se hallaba en absoluta confusión.}{}{}{}{lf9 1}
+{107}{Tarant ya no tiene rey. Es una historia desgarradora. Algunos dirÃ­an que cuando la tecnologÃ­a empezÃ³ a acceder al poder, el deseo del Rey fue industrializar poco a poco a Tarant. Otros pensaron que el Rey estaba manteniendo tecnologÃ­a a espaldas del pueblo. Aunque el reino estaba prosperando, la corte real se hallaba en absoluta confusiÃ³n.}{Tarant ya no tiene rey. Es una historia desgarradora. Algunos dirÃ­an que cuando la tecnologÃ­a empezÃ³ a acceder al poder, el deseo del Rey fue industrializar poco a poco a Tarant. Otros pensaron que el Rey estaba manteniendo tecnologÃ­a a espaldas del pueblo. Aunque el reino estaba prosperando, la corte real se hallaba en absoluta confusiÃ³n.}{}{}{}{lf9 1}
 {108}{Continuad.}{}{5}{}{111}{}
-{109}{¿Habéis dicho algo sobre ser miembro?}{}{5}{lf8 0}{98}{}
+{109}{Â¿HabÃ©is dicho algo sobre ser miembro?}{}{5}{lf8 0}{98}{}
 {110}{E:}{}{1}{}{0}{}
-{111}{Sí, la liga de comerciantes gnomos estaba ganando poder. Hasta que un día encontraron muerto al rey. La reina y el príncipe habían desaparecido. No existiendo herederos, se procedió a disolver la corte y el gremio de comerciantes gnomos tomó el control.}{Sí... La liga de comerciantes gnomos estaba ganando poder. Hasta que un día encontraron muerto al rey. La reina y el príncipe habían desaparecido. No existiendo herederos, se procedió a disolver la corte y el gremio de comerciantes gnomos tomó el control.}{}{}{}{}
+{111}{SÃ­, la liga de comerciantes gnomos estaba ganando poder. Hasta que un dÃ­a encontraron muerto al rey. La reina y el prÃ­ncipe habÃ­an desaparecido. No existiendo herederos, se procediÃ³ a disolver la corte y el gremio de comerciantes gnomos tomÃ³ el control.}{SÃ­... La liga de comerciantes gnomos estaba ganando poder. Hasta que un dÃ­a encontraron muerto al rey. La reina y el prÃ­ncipe habÃ­an desaparecido. No existiendo herederos, se procediÃ³ a disolver la corte y el gremio de comerciantes gnomos tomÃ³ el control.}{}{}{}{}
 {112}{Una historia fascinante. Habladme sobre la cuota de miembro.}{}{5}{lf8 0}{98}{}
 {113}{K:}{}{5}{}{68}{}
 {114}{E:}{}{1}{}{0}{}
-{115}{Todos nuestros cultos clientes habituales son miembros. La Biblioteca de Tarant exige ser miembro a cualquiera que desee leer nuestros volúmenes. Descubrimos que eso mantenía alejados a los que causan problemas.}{Todos nuestros cultos clientes habituales son miembros. La Biblioteca de Tarant exige ser miembro a cualquiera que desee leer nuestros volúmenes. Descubrimos que eso mantenía alejados a los que causan problemas.}{}{}{}{lf12 1}
-{116}{¿Cuánto cuesta ser miembro?}{}{5}{lf8 0}{120}{}
-{117}{¿Qué lugar es éste?}{}{5}{}{169}{}
-{118}{Mi querida señora, por favor, no me juzguéis por mi apariencia.}{}{5}{ch 13}{179}{}
+{115}{Todos nuestros cultos clientes habituales son miembros. La Biblioteca de Tarant exige ser miembro a cualquiera que desee leer nuestros volÃºmenes. Descubrimos que eso mantenÃ­a alejados a los que causan problemas.}{Todos nuestros cultos clientes habituales son miembros. La Biblioteca de Tarant exige ser miembro a cualquiera que desee leer nuestros volÃºmenes. Descubrimos que eso mantenÃ­a alejados a los que causan problemas.}{}{}{}{lf12 1}
+{116}{Â¿CuÃ¡nto cuesta ser miembro?}{}{5}{lf8 0}{120}{}
+{117}{Â¿QuÃ© lugar es Ã©ste?}{}{5}{}{169}{}
+{118}{Mi querida seÃ±ora, por favor, no me juzguÃ©is por mi apariencia.}{}{5}{ch 13}{179}{}
 {119}{E:}{}{1}{}{0}{}
-{120}{¿Debemos continuar con esta farsa?  Es del todo evidente para vos que éste no es vuestro elemento. La taberna se encuentra precisamente calle abajo.}{¿Debemos continuar con esta farsa?  Es del todo evidente para vos que éste no es vuestro elemento. La taberna se encuentra precisamente calle abajo.}{}{}{}{}
-{121}{Decidme por favor cuánto cuesta convertirse en miembro.}{}{5}{ra -7,ra -8}{129}{lf8 1}
-{122}{Decidme por favor cuánto cuesta convertirse en miembro.}{}{5}{ra -1,ra -2,ra -3,ra -4,ra -5,ra -6}{133}{lf8 1}
-{123}{¡Olvidadlo! Ya iré a la taberna. ¡Adiós!!}{}{5}{}{0}{}
-{124}{Ser miembro vitalicio sólo cuesta unas 1500 monedas.}{Ser miembro vitalicio sólo cuesta unas 1500 monedas.}{}{}{}{lf10 1}
-{125}{Quiero ser miembro, aquí está el dinero.}{}{5}{lf10 1,$$ 1500}{165}{$$ -1500, lf13 1}
-{126}{Me gustaría ser miembro, pero el precio me parece un poco exagerado.}{}{5}{ha 14}{142}{}
+{120}{Â¿Debemos continuar con esta farsa?  Es del todo evidente para vos que Ã©ste no es vuestro elemento. La taberna se encuentra precisamente calle abajo.}{Â¿Debemos continuar con esta farsa?  Es del todo evidente para vos que Ã©ste no es vuestro elemento. La taberna se encuentra precisamente calle abajo.}{}{}{}{}
+{121}{Decidme por favor cuÃ¡nto cuesta convertirse en miembro.}{}{5}{ra -7,ra -8}{129}{lf8 1}
+{122}{Decidme por favor cuÃ¡nto cuesta convertirse en miembro.}{}{5}{ra -1,ra -2,ra -3,ra -4,ra -5,ra -6}{133}{lf8 1}
+{123}{Â¡Olvidadlo! Ya irÃ© a la taberna. Â¡AdiÃ³s!!}{}{5}{}{0}{}
+{124}{Ser miembro vitalicio sÃ³lo cuesta unas 1500 monedas.}{Ser miembro vitalicio sÃ³lo cuesta unas 1500 monedas.}{}{}{}{lf10 1}
+{125}{Quiero ser miembro, aquÃ­ estÃ¡ el dinero.}{}{5}{lf10 1,$$ 1500}{165}{$$ -1500, lf13 1}
+{126}{Me gustarÃ­a ser miembro, pero el precio me parece un poco exagerado.}{}{5}{ha 14}{142}{}
 {127}{K:}{}{5}{}{68}{}
 {128}{E:}{}{1}{}{0}{}
-{129}{Ser miembro vitalicio sólo cuesta unas 2.000 monedas.}{Ser miembro vitalicio sólo cuesta unas 2.000 monedas.}{}{}{}{lf4 1}
+{129}{Ser miembro vitalicio sÃ³lo cuesta unas 2.000 monedas.}{Ser miembro vitalicio sÃ³lo cuesta unas 2.000 monedas.}{}{}{}{lf4 1}
 {130}{Quiero ser miembro.}{}{5}{}{137}{}
 {131}{K:}{}{5}{}{68}{}
 {132}{E:}{}{1}{}{0}{}
-{133}{Ser miembro vitalicio sólo cuesta unas 5000 monedas.}{Ser miembro vitalicio sólo cuesta unas 5000 monedas.}{}{}{}{lf3 1}
+{133}{Ser miembro vitalicio sÃ³lo cuesta unas 5000 monedas.}{Ser miembro vitalicio sÃ³lo cuesta unas 5000 monedas.}{}{}{}{lf3 1}
 {134}{Quiero ser miembro.}{}{5}{}{137}{}
 {135}{K:}{}{5}{}{68}{}
 {136}{E:}{}{1}{}{0}{}
-{137}{[Asombrada] ¿¡De verdad!? Oh, ¡caramba!...}{[Asombrada] ¿¡De verdad!? Oh, ¡caramba!...}{}{}{}{}
-{138}{Sí, por favor, aquí está el dinero para mi cuota de miembro.}{}{5}{lf4 1,$$ 2000}{165}{$$ -2000, lf13 1}
-{139}{Sí, por favor, aquí está el dinero para mi cuota de miembro.}{}{5}{lf3 1,$$ 5000}{165}{$$ -5000, lf13 1}
-{140}{Sí, me gustaría. Pero el precio me parece un poco exagerado..}{}{5}{ha 14,lf16 0}{142}{lf16 1}
-{141}{Sí, pero no ahora. Volveré más tarde.}{}{5}{}{0}{}
-{142}{La Biblioteca contiene una fortuna en conocimientos para el uso exclusivo de sus acaudalados miembros. Por curiosidad, ¿cuál creéis que sería la cuota justa?}{La Biblioteca contiene una fortuna en conocimientos para el uso exclusivo de sus acaudalados miembros. Por curiosidad, ¿cuál creéis que sería la cuota justa?}{}{}{}{}
+{137}{[Asombrada] Â¿Â¡De verdad!? Oh, Â¡caramba!...}{[Asombrada] Â¿Â¡De verdad!? Oh, Â¡caramba!...}{}{}{}{}
+{138}{SÃ­, por favor, aquÃ­ estÃ¡ el dinero para mi cuota de miembro.}{}{5}{lf4 1,$$ 2000}{165}{$$ -2000, lf13 1}
+{139}{SÃ­, por favor, aquÃ­ estÃ¡ el dinero para mi cuota de miembro.}{}{5}{lf3 1,$$ 5000}{165}{$$ -5000, lf13 1}
+{140}{SÃ­, me gustarÃ­a. Pero el precio me parece un poco exagerado..}{}{5}{ha 14,lf16 0}{142}{lf16 1}
+{141}{SÃ­, pero no ahora. VolverÃ© mÃ¡s tarde.}{}{5}{}{0}{}
+{142}{La Biblioteca contiene una fortuna en conocimientos para el uso exclusivo de sus acaudalados miembros. Por curiosidad, Â¿cuÃ¡l creÃ©is que serÃ­a la cuota justa?}{La Biblioteca contiene una fortuna en conocimientos para el uso exclusivo de sus acaudalados miembros. Por curiosidad, Â¿cuÃ¡l creÃ©is que serÃ­a la cuota justa?}{}{}{}{}
 {143}{2.000 monedas.}{}{5}{ha 14,lf3 1}{147}{lf3 0,lf4 1}
 {144}{1.000 monedas.}{}{5}{ha 14,lf4 1}{151}{lf4 0,lf6 1}
 {145}{500 monedas.}{}{5}{ha 14,lf10 1}{155}{lf10 0, lf7 1}
 {146}{No importa.}{}{5}{}{0}{}
-{147}{Encuentro aceptable vuestra oferta. Si tenéis las 2.000 monedas, entonces ya sois miembro.}{Encuentro aceptable vuestra oferta. Si tenéis las 2.000 monedas, entonces ya sois miembro.}{}{}{}{lf4 1}
-{148}{Aquí está el dinero. Gracias.}{}{5}{$$ 2000}{165}{$$ -2000, lf13 1}
-{149}{Aquí está.}{}{5}{$$ -1999}{159}{}
-{150}{Volveré más tarde.}{}{5}{}{0}{}
-{151}{Encuentro vuestra oferta difícil de resistir...  ¡1.000 monedas son 1.000 monedas!}{Encuentro vuestra oferta difícil de resistir...  ¡1.000 monedas son 1.000 monedas!}{}{}{}{lf6 1}
-{152}{Aquí está el dinero. Gracias.}{}{5}{$$ 1000}{165}{$$ -1000, lf13 1}
-{153}{Aquí está.}{}{5}{$$ -999,lf4 1}{159}{}
-{154}{Volveré más tarde.}{}{1}{}{0}{}
-{155}{Normalmente no acepto una oferta así, pero me resulta difícil resistirme a vos.}{Normalmente no acepto una oferta así, pero me resulta difícil resistirme a vos.}{}{}{}{lf7 1}
-{156}{Aquí está el dinero. Gracias.}{}{5}{$$ 500}{165}{$$ -500, lf13 1}
-{157}{Aquí está.}{}{5}{$$ -499,lf10 1}{162}{}
-{158}{Volveré más tarde.}{}{1}{}{0}{}
-{159}{¡Lo que pensaba! Volved cuando tengáis dinero y ya veremos qué se puede hacer con vuestra cuota de miembro.}{¡Lo que pensaba! Volved cuando tengáis dinero y ya veremos qué se puede hacer con vuestra cuota de miembro.}{}{}{}{}
+{147}{Encuentro aceptable vuestra oferta. Si tenÃ©is las 2.000 monedas, entonces ya sois miembro.}{Encuentro aceptable vuestra oferta. Si tenÃ©is las 2.000 monedas, entonces ya sois miembro.}{}{}{}{lf4 1}
+{148}{AquÃ­ estÃ¡ el dinero. Gracias.}{}{5}{$$ 2000}{165}{$$ -2000, lf13 1}
+{149}{AquÃ­ estÃ¡.}{}{5}{$$ -1999}{159}{}
+{150}{VolverÃ© mÃ¡s tarde.}{}{5}{}{0}{}
+{151}{Encuentro vuestra oferta difÃ­cil de resistir...  Â¡1.000 monedas son 1.000 monedas!}{Encuentro vuestra oferta difÃ­cil de resistir...  Â¡1.000 monedas son 1.000 monedas!}{}{}{}{lf6 1}
+{152}{AquÃ­ estÃ¡ el dinero. Gracias.}{}{5}{$$ 1000}{165}{$$ -1000, lf13 1}
+{153}{AquÃ­ estÃ¡.}{}{5}{$$ -999,lf4 1}{159}{}
+{154}{VolverÃ© mÃ¡s tarde.}{}{1}{}{0}{}
+{155}{Normalmente no acepto una oferta asÃ­, pero me resulta difÃ­cil resistirme a vos.}{Normalmente no acepto una oferta asÃ­, pero me resulta difÃ­cil resistirme a vos.}{}{}{}{lf7 1}
+{156}{AquÃ­ estÃ¡ el dinero. Gracias.}{}{5}{$$ 500}{165}{$$ -500, lf13 1}
+{157}{AquÃ­ estÃ¡.}{}{5}{$$ -499,lf10 1}{162}{}
+{158}{VolverÃ© mÃ¡s tarde.}{}{1}{}{0}{}
+{159}{Â¡Lo que pensaba! Volved cuando tengÃ¡is dinero y ya veremos quÃ© se puede hacer con vuestra cuota de miembro.}{Â¡Lo que pensaba! Volved cuando tengÃ¡is dinero y ya veremos quÃ© se puede hacer con vuestra cuota de miembro.}{}{}{}{}
 {160}{K:}{}{5}{}{84}{}
 {161}{E:}{}{1}{}{0}{}
-{162}{Por favor, volved cuando tengáis suficiente dinero. Vuestra cuota de miembro os estará esperando.}{Por favor, volved cuando tengáis suficiente dinero. Vuestra cuota de miembro os estará esperando.}{}{}{}{}
+{162}{Por favor, volved cuando tengÃ¡is suficiente dinero. Vuestra cuota de miembro os estarÃ¡ esperando.}{Por favor, volved cuando tengÃ¡is suficiente dinero. Vuestra cuota de miembro os estarÃ¡ esperando.}{}{}{}{}
 {163}{K:}{}{5}{}{68}{}
 {164}{E:}{}{1}{}{0}{}
-{165}{Gracias y bienvenido. Podéis examinar y pedir prestado todos los libros que contiene la gran Biblioteca con plena libertad.}{Gracias y bienvenida . Podéis examinar y pedir prestado todos los libros que contiene la gran Biblioteca con plena libertad.}{}{}{}{lf13 1}
+{165}{Gracias y bienvenido. PodÃ©is examinar y pedir prestado todos los libros que contiene la gran Biblioteca con plena libertad.}{Gracias y bienvenida . PodÃ©is examinar y pedir prestado todos los libros que contiene la gran Biblioteca con plena libertad.}{}{}{}{lf13 1}
 {166}{K:}{}{5}{re 45}{68}{}
 {167}{K:}{}{5}{re -44}{84}{}
 {168}{E:}{}{1}{}{0}{}
-{169}{Ésta es la gran Biblioteca de Tarant. Seguramente habéis leído el letrero que hay sobre la entrada... Es decir, si es que sabéis leer.}{Ésta es la gran Biblioteca de Tarant. Seguramente habéis leído el letrero que hay sobre la entrada... Es decir, si es que sabéis leer.}{}{}{}{lf1 1}
-{170}{Creedme señora, tengo muy buena educación.}{}{15}{}{179}{}
-{171}{Perdonadme señora, sólo lo hacía por decir algo.}{}{10}{ch 13}{179}{}
+{169}{Ã‰sta es la gran Biblioteca de Tarant. Seguramente habÃ©is leÃ­do el letrero que hay sobre la entrada... Es decir, si es que sabÃ©is leer.}{Ã‰sta es la gran Biblioteca de Tarant. Seguramente habÃ©is leÃ­do el letrero que hay sobre la entrada... Es decir, si es que sabÃ©is leer.}{}{}{}{lf1 1}
+{170}{Creedme seÃ±ora, tengo muy buena educaciÃ³n.}{}{15}{}{179}{}
+{171}{Perdonadme seÃ±ora, sÃ³lo lo hacÃ­a por decir algo.}{}{10}{ch 13}{179}{}
 {172}{Yo puedo leer... un poquito.}{}{-9}{}{176}{}
-{173}{¿Cuánto cuesta convertirse en miembro?}{}{5}{lf12 1}{120}{}
-{174}{Sí, ¡por supuesto que puedo leer!}{}{10}{}{176}{}
+{173}{Â¿CuÃ¡nto cuesta convertirse en miembro?}{}{5}{lf12 1}{120}{}
+{174}{SÃ­, Â¡por supuesto que puedo leer!}{}{10}{}{176}{}
 {175}{E:}{}{1}{}{0}{}
-{176}{Estoy seguro de que podéis. Pero aquí no leéreis ningún libro. Los libros de la Biblioteca de Tarant son exclusivamente para miembros.}{Estoy seguro de que podéis. Pero aquí no leéreis ningún libro. Los libros de la Biblioteca de Tarant son exclusivamente para miembros.}{}{}{}{}
-{177}{¿Cuánto cuesta convertirse en miembro?}{}{5}{}{120}{}
+{176}{Estoy seguro de que podÃ©is. Pero aquÃ­ no leÃ©reis ningÃºn libro. Los libros de la Biblioteca de Tarant son exclusivamente para miembros.}{Estoy seguro de que podÃ©is. Pero aquÃ­ no leÃ©reis ningÃºn libro. Los libros de la Biblioteca de Tarant son exclusivamente para miembros.}{}{}{}{}
+{177}{Â¿CuÃ¡nto cuesta convertirse en miembro?}{}{5}{}{120}{}
 {178}{E:}{}{1}{}{0}{}
-{179}{¿Oh? Por favor perdonadme. Pensaréis que trabajando en una biblioteca podría haberme enseñado a no juzgar a un libro sólo por su tapa.  ¿En qué puedo ayudaros?}{¿Oh? Por favor perdonadme. Pensaréis que trabajando en una biblioteca podría haberme enseñado a no juzgar a un libro sólo por su tapa.  ¿En qué puedo ayudaros?}{}{}{}{re 55}
-{180}{¿Podéis contarme algo más sobre vuestras instalaciones?}{}{5}{lf9 0}{103}{}
-{181}{¿Dijisteis algo sobre ser miembro?}{}{5}{lf8 0}{98}{lf8 1}
+{179}{Â¿Oh? Por favor perdonadme. PensarÃ©is que trabajando en una biblioteca podrÃ­a haberme enseÃ±ado a no juzgar a un libro sÃ³lo por su tapa.  Â¿En quÃ© puedo ayudaros?}{Â¿Oh? Por favor perdonadme. PensarÃ©is que trabajando en una biblioteca podrÃ­a haberme enseÃ±ado a no juzgar a un libro sÃ³lo por su tapa.  Â¿En quÃ© puedo ayudaros?}{}{}{}{re 55}
+{180}{Â¿PodÃ©is contarme algo mÃ¡s sobre vuestras instalaciones?}{}{5}{lf9 0}{103}{}
+{181}{Â¿Dijisteis algo sobre ser miembro?}{}{5}{lf8 0}{98}{lf8 1}
 {182}{E:}{}{1}{}{0}{}
-{183}{¿"T'sen-Ang: Horror entre los Elfos Oscuros"? Suena a novela de terror...}{¿"T'sen-Ang: Horror entre los Elfos Oscuros"? Suena a novela de terror...}{}{}{}{}
-{184}{¿Está en la Biblioteca?}{}{5}{}{185}{}
-{185}{¿No sabéis cuál es el autor?}{¿No sabéis cuál es el autor?}{}{}{}{}
+{183}{Â¿"T'sen-Ang: Horror entre los Elfos Oscuros"? Suena a novela de terror...}{Â¿"T'sen-Ang: Horror entre los Elfos Oscuros"? Suena a novela de terror...}{}{}{}{}
+{184}{Â¿EstÃ¡ en la Biblioteca?}{}{5}{}{185}{}
+{185}{Â¿No sabÃ©is cuÃ¡l es el autor?}{Â¿No sabÃ©is cuÃ¡l es el autor?}{}{}{}{}
 {186}{Renford A. Terwilliger}{}{5}{}{187}{}
-{187}{Esperad un momento, iré a ver.}{Esperad un momento, iré a ver.}{}{}{}{}
+{187}{Esperad un momento, irÃ© a ver.}{Esperad un momento, irÃ© a ver.}{}{}{}{}
 {188}{[Esperas]}{}{5}{}{190}{}
 {189}{[Te marchas]}{}{5}{}{0}{}
-{190}{Lo siento señor. Pero no he podido encontrar  "T'sen-Ang: Horror entre los Elfos Oscuros". Sin embargo, encontré otro libro que puede que os interese.}{Lo siento señora. Pero no he podido encontrar  "T'sen-Ang: Horror entre los Elfos Oscuros". Sin embargo, encontré otro libro que puede que os interese.}{}{}{}{}
-{191}{No, gracias. Buenos días.}{}{5}{}{0}{}
-{192}{¿Cuál es ese libro?}{}{5}{}{193}{}
-{193}{El libro se titula "La maldición de T'sen-Ang". Parece ser un libro sobre el libro que estáis buscando.}{El libro se titula "La maldición de T'sen-Ang". Parece ser un libro sobre el libro que estáis buscando.}{}{}{}{}
+{190}{Lo siento seÃ±or. Pero no he podido encontrar  "T'sen-Ang: Horror entre los Elfos Oscuros". Sin embargo, encontrÃ© otro libro que puede que os interese.}{Lo siento seÃ±ora. Pero no he podido encontrar  "T'sen-Ang: Horror entre los Elfos Oscuros". Sin embargo, encontrÃ© otro libro que puede que os interese.}{}{}{}{}
+{191}{No, gracias. Buenos dÃ­as.}{}{5}{}{0}{}
+{192}{Â¿CuÃ¡l es ese libro?}{}{5}{}{193}{}
+{193}{El libro se titula "La maldiciÃ³n de T'sen-Ang". Parece ser un libro sobre el libro que estÃ¡is buscando.}{El libro se titula "La maldiciÃ³n de T'sen-Ang". Parece ser un libro sobre el libro que estÃ¡is buscando.}{}{}{}{}
 {194}{No, no lo necesito. Gracias por buscar.}{}{5}{}{0}{}
-{195}{Parece interesante. ¿Podría llevármelo?}{}{5}{}{196}{}
-{196}{Sí, por supuesto señor. [Te entrega el libro]}{Sí, por supuesto señora. [Te entrega el libro]}{}{}{}{in -5206, lf17 1}
+{195}{Parece interesante. Â¿PodrÃ­a llevÃ¡rmelo?}{}{5}{}{196}{}
+{196}{SÃ­, por supuesto seÃ±or. [Te entrega el libro]}{SÃ­, por supuesto seÃ±ora. [Te entrega el libro]}{}{}{}{in -5206, lf17 1}
 {197}{Gracias.}{}{5}{}{199}{}
 {198}{E:}{}{1}{}{0}{}
-{199}{¿Hay algo más en lo que pueda ayudaros?}{¿Hay algo más en lo que pueda ayudaros?}{}{}{}{}
+{199}{Â¿Hay algo mÃ¡s en lo que pueda ayudaros?}{Â¿Hay algo mÃ¡s en lo que pueda ayudaros?}{}{}{}{}
 {200}{K:}{}{5}{}{68}{}
 {201}{E:}{}{1}{}{0}{}
 {202}{Hola @pcname@, recordad que hay que tratar bien a los libros.}{Hola @pcname@, recordad que hay que tratar bien a los libros.}{}{}{}{}
-{203}{Vale, yo haré.}{}{-4}{}{0}{}
-{204}{¡Vete por favor! Éste no es lugar para ti. Ni siquiera puedes leer.}{¡Vete por favor! Éste no es lugar para ti. Ni siquiera puedes leer.}{}{}{}{}
+{203}{Vale, yo harÃ©.}{}{-4}{}{0}{}
+{204}{Â¡Vete por favor! Ã‰ste no es lugar para ti. Ni siquiera puedes leer.}{Â¡Vete por favor! Ã‰ste no es lugar para ti. Ni siquiera puedes leer.}{}{}{}{}
 {205}{Yo buscar libro.}{}{-4}{lf12 0,qa1022 1,lf18 0,lf17 0}{208}{}
 {206}{Yo buscar libro.}{}{-4}{qa1022 1,lf18 1,lf13 1,lf17 0}{223}{}
 {207}{E:}{}{1}{}{0}{}
-{208}{¿Qué harías tú con un libro? ¡No puedes leer!}{¿Qué harías tú con un libro? ¡No puedes leer!}{}{}{}{}
-{209}{¿Huh?}{}{-4}{}{211}{}
+{208}{Â¿QuÃ© harÃ­as tÃº con un libro? Â¡No puedes leer!}{Â¿QuÃ© harÃ­as tÃº con un libro? Â¡No puedes leer!}{}{}{}{}
+{209}{Â¿Huh?}{}{-4}{}{211}{}
 {210}{E:}{}{-4}{}{0}{}
-{211}{Esto es lo que puedo hacer por ti.  Dame las 6000 monedas necesarias para ser miembro, y te dejaré que mires todos los libros que tenemos.}{Esto es lo que puedo hacer por ti.  Dame las 6000 monedas necesarias para ser miembro, y te dejaré que mires todos los libros que tenemos.}{}{}{}{lf18 1,lf20 1}
-{212}{Ahí van.}{}{-4}{$$ 6000}{221}{$$ -6000}
+{211}{Esto es lo que puedo hacer por ti.  Dame las 6000 monedas necesarias para ser miembro, y te dejarÃ© que mires todos los libros que tenemos.}{Esto es lo que puedo hacer por ti.  Dame las 6000 monedas necesarias para ser miembro, y te dejarÃ© que mires todos los libros que tenemos.}{}{}{}{lf18 1,lf20 1}
+{212}{AhÃ­ van.}{}{-4}{$$ 6000}{221}{$$ -6000}
 {213}{Necesitar libro con Elfos Oscuros, elfos malos.}{}{-4}{}{216}{}
-{214}{No. Muy caro. ¡¡Muy caro!!  [Empiezas a llorar]}{}{-4}{ps 14}{218}{}
+{214}{No. Muy caro. Â¡Â¡Muy caro!!  [Empiezas a llorar]}{}{-4}{ps 14}{218}{}
 {215}{E:}{}{1}{}{0}{}
-{216}{Dame el dinero para ser miembro y te ayudaré.}{Dame el dinero para ser miembro y te ayudaré.}{}{}{}{}
+{216}{Dame el dinero para ser miembro y te ayudarÃ©.}{Dame el dinero para ser miembro y te ayudarÃ©.}{}{}{}{}
 {217}{E:}{}{1}{}{0}{}
-{218}{Huy, huy, no me hagas una escena.  Oye... te lo bajo a 5.000, pero ni un céntimo menos, y sólo si dejas de llorar.}{Huy, huy, no me hagas una escena.  Oye... te lo bajo a 5.000, pero ni un céntimo menos, y sólo si dejas de llorar.}{}{}{}{lf19 1,lf18 0}
-{219}{Sollozos... Tener... Tú coger monedas... [Sollozo]}{}{-4}{$$ 5000}{221}{$$ -5000}
+{218}{Huy, huy, no me hagas una escena.  Oye... te lo bajo a 5.000, pero ni un cÃ©ntimo menos, y sÃ³lo si dejas de llorar.}{Huy, huy, no me hagas una escena.  Oye... te lo bajo a 5.000, pero ni un cÃ©ntimo menos, y sÃ³lo si dejas de llorar.}{}{}{}{lf19 1,lf18 0}
+{219}{Sollozos... Tener... TÃº coger monedas... [Sollozo]}{}{-4}{$$ 5000}{221}{$$ -5000}
 {220}{E:}{}{1}{}{0}{}
-{221}{¿¡Caray!? ¿De dónde has sacado TÚ tantísimo dinero?... Bueno, supongo que un trato es un trato.  Puedes ver los libros, pero ten mucho cuidado... ¡Y no los rompas!}{¿¡Caray!? ¿De dónde has sacado TÚ tantísimo dinero?... Bueno, supongo que un trato es un trato.  Puedes ver los libros, pero ten mucho cuidado... ¡Y no los rompas!}{}{}{}{lf13 1}
+{221}{Â¿Â¡Caray!? Â¿De dÃ³nde has sacado TÃš tantÃ­simo dinero?... Bueno, supongo que un trato es un trato.  Puedes ver los libros, pero ten mucho cuidado... Â¡Y no los rompas!}{Â¿Â¡Caray!? Â¿De dÃ³nde has sacado TÃš tantÃ­simo dinero?... Bueno, supongo que un trato es un trato.  Puedes ver los libros, pero ten mucho cuidado... Â¡Y no los rompas!}{}{}{}{lf13 1}
 {222}{Necesitar encontrar libro con elfos dar miedo, Elfos Oscuros.}{}{-4}{}{223}{}
-{223}{Tienes que contarme más cosas sobre el libro que buscas. ¡O no voy a poder encontrarlo!}{Tienes que contarme más cosas sobre el libro que buscas. ¡O no voy a poder encontrarlo!}{}{}{}{}
+{223}{Tienes que contarme mÃ¡s cosas sobre el libro que buscas. Â¡O no voy a poder encontrarlo!}{Tienes que contarme mÃ¡s cosas sobre el libro que buscas. Â¡O no voy a poder encontrarlo!}{}{}{}{}
 {224}{Tang-sing - error y Elfos Oscuros.}{}{-4}{}{225}{}
-{225}{[Con evidente frustración] ¡Eso es imposible! Trataré de encontrar para ti un libro que contenga Elfos Oscuros.}{[Con evidente frustración] ¡Eso es imposible! Trataré de encontrar para ti un libro que contenga Elfos Oscuros.}{}{}{}{}
+{225}{[Con evidente frustraciÃ³n] Â¡Eso es imposible! TratarÃ© de encontrar para ti un libro que contenga Elfos Oscuros.}{[Con evidente frustraciÃ³n] Â¡Eso es imposible! TratarÃ© de encontrar para ti un libro que contenga Elfos Oscuros.}{}{}{}{}
 {226}{[Esperas]}{}{-4}{}{229}{}
 {227}{Yo querer libro con elfos dar miedo.}{}{-4}{re 30}{233}{re -5}
 {228}{Yo querer libro con elfos dar miedo.}{}{-4}{re -29}{237}{}
@@ -234,8 +234,8 @@
 {234}{[Esperas]}{}{-4}{}{239}{}
 {235}{Yo querer libro con elfos dar miedo.}{}{-4}{re 30}{233}{re -5}
 {236}{Yo querer libro con elfos dar miedo.}{}{-4}{re -29}{237}{}
-{237}{¡Vas a tener que esperar! ¡Estoy intentando encontrar tu libro!}{¡Vas a tener que esperar! ¡Estoy intentando encontrar tu libro!}{}{}{}{}
+{237}{Â¡Vas a tener que esperar! Â¡Estoy intentando encontrar tu libro!}{Â¡Vas a tener que esperar! Â¡Estoy intentando encontrar tu libro!}{}{}{}{}
 {238}{[Esperas]}{}{-4}{}{229}{}
-{239}{¡Aquí está! Este libro tiene Elfos Oscuros, "T'sen-Ang: Horror Entre los Elfos Oscuros", ¡cógelo y vete!}{¡Aquí está! Este libro tiene Elfos Oscuros, "T'sen-Ang: Horror Entre los Elfos Oscuros", ¡cógelo y vete!}{}{}{}{in -5206,lf17 1}
+{239}{Â¡AquÃ­ estÃ¡! Este libro tiene Elfos Oscuros, "T'sen-Ang: Horror Entre los Elfos Oscuros", Â¡cÃ³gelo y vete!}{Â¡AquÃ­ estÃ¡! Este libro tiene Elfos Oscuros, "T'sen-Ang: Horror Entre los Elfos Oscuros", Â¡cÃ³gelo y vete!}{}{}{}{in -5206,lf17 1}
 {240}{Aaaaa... Yo feliz.}{}{-4}{}{0}{}
 

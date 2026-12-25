@@ -1,205 +1,205 @@
 {1}{G:}{G:}{}{}{}{}
 {2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1}
 {3}{No creo que os haya entendido bien...}{}{5}{re-40, ch10}{380}{re50}
-{4}{Por favor, señor, disculpad mi aspecto. No pretendía ofenderos.}{}{5}{re-40, ch-9}{390}{re41}
-{5}{Háblame así otra vez y lo vas a lamentar de verdad.}{}{5}{re-40, sk2 12}{400}{re41}
+{4}{Por favor, seÃ±or, disculpad mi aspecto. No pretendÃ­a ofenderos.}{}{5}{re-40, ch-9}{390}{re41}
+{5}{HÃ¡blame asÃ­ otra vez y lo vas a lamentar de verdad.}{}{5}{re-40, sk2 12}{400}{re41}
 {6}{W:}{}{-4}{lf1 0}{260}{lf1 1}
 {7}{He decidido buscar la pieza que quieres.}{}{5}{qu 1047 1}{100}{}
-{8}{Tengo la pieza que querías.}{}{5}{qa1047 1, in 5605, qb1047 3}{250}{}
+{8}{Tengo la pieza que querÃ­as.}{}{5}{qa1047 1, in 5605, qb1047 3}{250}{}
 {9}{K:}{}{1}{lf1 1, re41}{30}{}
-{10}{¡Yo ir buscar cosa que tú querer!}{}{-4}{qu 1047 1}{100}{}
-{11}{Yo tener cosa para tú.}{}{-4}{qa1047 1, in 5605, qb1047 3}{250}{}
-{12}{No veo motivos para que me habléis de forma tan grosera, señor.}{}{5}{re-40, sk2 12}{400}{re45}
-{13}{¿Welod, te unirás a mi otra vez?}{}{5}{lf30 1}{0}{lf30 0, jo 0 60}
+{10}{Â¡Yo ir buscar cosa que tÃº querer!}{}{-4}{qu 1047 1}{100}{}
+{11}{Yo tener cosa para tÃº.}{}{-4}{qa1047 1, in 5605, qb1047 3}{250}{}
+{12}{No veo motivos para que me hablÃ©is de forma tan grosera, seÃ±or.}{}{5}{re-40, sk2 12}{400}{re45}
+{13}{Â¿Welod, te unirÃ¡s a mi otra vez?}{}{5}{lf30 1}{0}{lf30 0, jo 0 60}
 {14}{E:}{}{1}{}{0}{}
-{20}{Soy Weldo Rubin, el célebre aventurero mediano, a vuestro servicio, señor.}{Soy Weldo Rubin, el célebre aventurero mediano, a vuestro servicio, señora.}{}{}{}{}
-{21}{¿Qué hacéis por aquí, Weldo?}{}{5}{}{350}{}
-{22}{¿Un mediano aventurero?}{}{5}{ra-2, ra-5, ra-6}{360}{re -5}
+{20}{Soy Weldo Rubin, el cÃ©lebre aventurero mediano, a vuestro servicio, seÃ±or.}{Soy Weldo Rubin, el cÃ©lebre aventurero mediano, a vuestro servicio, seÃ±ora.}{}{}{}{}
+{21}{Â¿QuÃ© hacÃ©is por aquÃ­, Weldo?}{}{5}{}{350}{}
+{22}{Â¿Un mediano aventurero?}{}{5}{ra-2, ra-5, ra-6}{360}{re -5}
 {24}{E:}{}{1}{}{0}{}
-{30}{¿Qué deseas saber?}{¿Qué deseáis saber?}{}{}{}{}
-{31}{¿Podéis contarme vuestras aventuras?}{}{5}{lf 0 0}{40}{lf0 1}
-{32}{Contadme más cosas sobre vuestras aventuras.}{}{5}{lf 0 1}{40}{}
+{30}{Â¿QuÃ© deseas saber?}{Â¿QuÃ© deseÃ¡is saber?}{}{}{}{}
+{31}{Â¿PodÃ©is contarme vuestras aventuras?}{}{5}{lf 0 0}{40}{lf0 1}
+{32}{Contadme mÃ¡s cosas sobre vuestras aventuras.}{}{5}{lf 0 1}{40}{}
 {33}{Acerca de esa ciudad en el desierto...}{}{5}{lf10 1, ar-11}{50}{}
-{34}{He decidido ir a buscar la pieza que queréis.}{}{5}{qu 1047 1}{100}{}
-{35}{Tengo la pieza que querías.}{}{5}{qu 1047 2, in 5605}{250}{}
-{36}{¡Yo necesitar encontrar ciudad en desierto! }{}{-4}{qu 1047 0, qa1027 1, ni 5616}{410}{lf10 1}
-{37}{¡Yo necesitar encontrar ciudad en desierto! }{}{-4}{qu 1047 0, qu1027 0, qa1051 1, ni5616}{410}{lf10 1}
+{34}{He decidido ir a buscar la pieza que querÃ©is.}{}{5}{qu 1047 1}{100}{}
+{35}{Tengo la pieza que querÃ­as.}{}{5}{qu 1047 2, in 5605}{250}{}
+{36}{Â¡Yo necesitar encontrar ciudad en desierto! }{}{-4}{qu 1047 0, qa1027 1, ni 5616}{410}{lf10 1}
+{37}{Â¡Yo necesitar encontrar ciudad en desierto! }{}{-4}{qu 1047 0, qu1027 0, qa1051 1, ni5616}{410}{lf10 1}
 {38}{E:}{}{1}{}{0}{}
-{40}{¡Siempre estoy encantado de hablar de mis aventuras! ¿Qué queréis que os cuente?}{¡Siempre estoy encantado de hablar de mis aventuras! ¿Qué queréis que os cuente?}{}{}{}{}
-{41}{¿Habéis encontrado algo interesante en tus viajes?}{}{5}{}{130}{lf3 1}
-{42}{¿Habéis visto alguna ciudad en los yermos?}{}{5}{lf10 0}{170}{lf10 1}
-{43}{¿Qué clase de monstruos habéis visto en el desierto?}{}{5}{}{210}{lf 0 1}
+{40}{Â¡Siempre estoy encantado de hablar de mis aventuras! Â¿QuÃ© querÃ©is que os cuente?}{Â¡Siempre estoy encantado de hablar de mis aventuras! Â¿QuÃ© querÃ©is que os cuente?}{}{}{}{}
+{41}{Â¿HabÃ©is encontrado algo interesante en tus viajes?}{}{5}{}{130}{lf3 1}
+{42}{Â¿HabÃ©is visto alguna ciudad en los yermos?}{}{5}{lf10 0}{170}{lf10 1}
+{43}{Â¿QuÃ© clase de monstruos habÃ©is visto en el desierto?}{}{5}{}{210}{lf 0 1}
 {45}{E:}{}{1}{}{0}{}
-{50}{Sí, ¿qué pasa?}{Sí, ¿qué pasa?}{}{}{}{}
-{51}{Uníos a mí y viajaremos allí.}{}{5}{re 60}{460}{jo 0 60}
-{53}{Uníos a mí y viajaremos allí.}{}{5}{re -59}{70}{}
-{54}{¿Podríais marcar en mi mapa dónde se encuentra?}{}{5}{re 60, lf25 0}{80}{}
-{55}{¿Podríais marcar en mi mapa dónde se encuentra?}{}{5}{re 40, re -59, lf3 0, lf25 0}{480}{}
-{57}{¿Podríais marcar en mi mapa dónde se encuentra?}{}{5}{re 40, re -59,  lf 3 1, lf25 0}{90}{}
-{58}{¿Podríais marcar en mi mapa dónde se encuentra?}{}{5}{re -39, lf25 0}{110}{}
+{50}{SÃ­, Â¿quÃ© pasa?}{SÃ­, Â¿quÃ© pasa?}{}{}{}{}
+{51}{UnÃ­os a mÃ­ y viajaremos allÃ­.}{}{5}{re 60}{460}{jo 0 60}
+{53}{UnÃ­os a mÃ­ y viajaremos allÃ­.}{}{5}{re -59}{70}{}
+{54}{Â¿PodrÃ­ais marcar en mi mapa dÃ³nde se encuentra?}{}{5}{re 60, lf25 0}{80}{}
+{55}{Â¿PodrÃ­ais marcar en mi mapa dÃ³nde se encuentra?}{}{5}{re 40, re -59, lf3 0, lf25 0}{480}{}
+{57}{Â¿PodrÃ­ais marcar en mi mapa dÃ³nde se encuentra?}{}{5}{re 40, re -59,  lf 3 1, lf25 0}{90}{}
+{58}{Â¿PodrÃ­ais marcar en mi mapa dÃ³nde se encuentra?}{}{5}{re -39, lf25 0}{110}{}
 {59}{E:}{}{1}{}{0}{}
-{60}{¡Eso suena estupendamente! ¡Me encantaría ir en busca de más aventuras!}{¡Eso suena estupendamente! ¡Me encantaría ir en busca de más aventuras!}{}{}{}{mm 11}
+{60}{Â¡Eso suena estupendamente! Â¡Me encantarÃ­a ir en busca de mÃ¡s aventuras!}{Â¡Eso suena estupendamente! Â¡Me encantarÃ­a ir en busca de mÃ¡s aventuras!}{}{}{}{mm 11}
 {61}{Salgamos ya, entonces.}{}{1}{}{0}{}
-{70}{No, gracias, señor. Prefiero ir de aventuras yo solo.}{No, gracias, señora. Prefiero ir de aventuras yo solo.}{}{}{}{}
-{71}{¿Podríais al menos mostrarme dónde se encuentra?}{}{5}{re 60, lf25 0}{80}{}
-{72}{¿Podríais al menos mostrarme dónde se encuentra?}{}{5}{re 40, re -59, lf 10 1, lf25 0, lf10 0}{80}{}
-{73}{¿Podríais al menos mostrarme dónde se encuentra?}{}{5}{re 40, re -59, lf 3 1, lf25 0}{90}{}
-{75}{¿Podríais al menos mostrarme dónde se encuentra?}{}{5}{re -39, lf 3 0, lf25 0}{110}{}
+{70}{No, gracias, seÃ±or. Prefiero ir de aventuras yo solo.}{No, gracias, seÃ±ora. Prefiero ir de aventuras yo solo.}{}{}{}{}
+{71}{Â¿PodrÃ­ais al menos mostrarme dÃ³nde se encuentra?}{}{5}{re 60, lf25 0}{80}{}
+{72}{Â¿PodrÃ­ais al menos mostrarme dÃ³nde se encuentra?}{}{5}{re 40, re -59, lf 10 1, lf25 0, lf10 0}{80}{}
+{73}{Â¿PodrÃ­ais al menos mostrarme dÃ³nde se encuentra?}{}{5}{re 40, re -59, lf 3 1, lf25 0}{90}{}
+{75}{Â¿PodrÃ­ais al menos mostrarme dÃ³nde se encuentra?}{}{5}{re -39, lf 3 0, lf25 0}{110}{}
 {79}{E:}{}{1}{}{0}{}
-{80}{Vale. He marcado la ubicación de la ciudad en vuestro mapa.}{Vale. He marcado la ubicación de la ciudad en tu mapa.}{}{}{}{mm 11, lf25 1}
+{80}{Vale. He marcado la ubicaciÃ³n de la ciudad en vuestro mapa.}{Vale. He marcado la ubicaciÃ³n de la ciudad en tu mapa.}{}{}{}{mm 11, lf25 1}
 {81}{K:}{}{5}{}{30}{}
-{83}{¡Uníos a mí, y viajaremos juntos a la ciudad del desierto!}{}{5}{re 60}{460}{jo 0 60}
-{84}{¡Uníos a mí, y viajaremos juntos a la ciudad del desierto!}{}{5}{re -59}{70}{}
+{83}{Â¡UnÃ­os a mÃ­, y viajaremos juntos a la ciudad del desierto!}{}{5}{re 60}{460}{jo 0 60}
+{84}{Â¡UnÃ­os a mÃ­, y viajaremos juntos a la ciudad del desierto!}{}{5}{re -59}{70}{}
 {89}{E:}{}{1}{}{0}{}
-{90}{Os lo marcaré en vuestro mapa si me traéis una pieza del instrumento que os he enseñado. Creo que necesito una ruedecilla dentada de metal que cayó por la zona del accidente. ¿Lo haréis?}{Os lo marcaré en vuestro mapa si me traéis una pieza del instrumento que os he enseñado. Creo que necesito una ruedecilla dentada de metal que cayó por la zona del accidente. ¿Lo haréis?}{}{}{}{qu 1047 1}
-{91}{Lo haré. ¿Dónde puedo encontrar esas ruinas?}{}{5}{}{100}{}
-{92}{Mira, pequeño estúpido, más vale que me lo digas.}{}{5}{ra -2, ra -5, ra -6, ps 10, lf25 0}{80}{re -10}
-{93}{Estoy empezando a preguntarme si de verdad sabéis dónde está la ciudad.}{}{8}{ps 10}{120}{}
-{94}{¿Y si os pago?}{}{5}{}{270}{}
-{98}{¿Serviría esto? [Le muestras el viejo engranaje]}{}{5}{in5605}{250}{}
+{90}{Os lo marcarÃ© en vuestro mapa si me traÃ©is una pieza del instrumento que os he enseÃ±ado. Creo que necesito una ruedecilla dentada de metal que cayÃ³ por la zona del accidente. Â¿Lo harÃ©is?}{Os lo marcarÃ© en vuestro mapa si me traÃ©is una pieza del instrumento que os he enseÃ±ado. Creo que necesito una ruedecilla dentada de metal que cayÃ³ por la zona del accidente. Â¿Lo harÃ©is?}{}{}{}{qu 1047 1}
+{91}{Lo harÃ©. Â¿DÃ³nde puedo encontrar esas ruinas?}{}{5}{}{100}{}
+{92}{Mira, pequeÃ±o estÃºpido, mÃ¡s vale que me lo digas.}{}{5}{ra -2, ra -5, ra -6, ps 10, lf25 0}{80}{re -10}
+{93}{Estoy empezando a preguntarme si de verdad sabÃ©is dÃ³nde estÃ¡ la ciudad.}{}{8}{ps 10}{120}{}
+{94}{Â¿Y si os pago?}{}{5}{}{270}{}
+{98}{Â¿ServirÃ­a esto? [Le muestras el viejo engranaje]}{}{5}{in5605}{250}{}
 {99}{E:}{}{1}{}{0}{}
-{100}{¡Fantástico! Aquí está la ubicación de las ruinas. [Lo marca en tu mapa]  Volved con la pieza cuando la hayáis encontrado. }{¡Fantástico! Aquí está la ubicación de las ruinas. [Lo marca en tu mapa]  Volved con la pieza cuando la hayáis encontrado. }{}{}{}{mm73, qu 1047 2}
+{100}{Â¡FantÃ¡stico! AquÃ­ estÃ¡ la ubicaciÃ³n de las ruinas. [Lo marca en tu mapa]  Volved con la pieza cuando la hayÃ¡is encontrado. }{Â¡FantÃ¡stico! AquÃ­ estÃ¡ la ubicaciÃ³n de las ruinas. [Lo marca en tu mapa]  Volved con la pieza cuando la hayÃ¡is encontrado. }{}{}{}{mm73, qu 1047 2}
 {101}{E:}{}{1}{}{0}{}
-{110}{No. No me fío de vos. Parecían gente agradable.}{No. No me fío de vos. Parecían gente agradable.}{}{}{}{}
-{111}{Mira, pequeño estúpido, más vale que me lo digas.}{}{5}{ra -2, ra -5, ra -6, ps 10}{80}{re -10}
-{112}{¿Hay algo que os interese a cambio de la información?}{}{5}{lf3 0}{470}{}
-{113}{Estoy empezando a preguntarme si de verdad sabéis dónde está la ciudad.}{}{5}{ps 10}{120}{}
-{114}{¿Y si os pago?}{}{5}{}{270}{}
-{115}{¿Hay algo que os interese a cambio de la información?}{}{5}{lf3 1}{90}{}
-{120}{¡Por supuesto que sé dónde se encuentra!}{¡Por supuesto que sé dónde se encuentra!}{}{}{}{}
-{121}{Entonces decídmelo. No hay nada malo en ello.}{}{5}{}{80}{}
+{110}{No. No me fÃ­o de vos. ParecÃ­an gente agradable.}{No. No me fÃ­o de vos. ParecÃ­an gente agradable.}{}{}{}{}
+{111}{Mira, pequeÃ±o estÃºpido, mÃ¡s vale que me lo digas.}{}{5}{ra -2, ra -5, ra -6, ps 10}{80}{re -10}
+{112}{Â¿Hay algo que os interese a cambio de la informaciÃ³n?}{}{5}{lf3 0}{470}{}
+{113}{Estoy empezando a preguntarme si de verdad sabÃ©is dÃ³nde estÃ¡ la ciudad.}{}{5}{ps 10}{120}{}
+{114}{Â¿Y si os pago?}{}{5}{}{270}{}
+{115}{Â¿Hay algo que os interese a cambio de la informaciÃ³n?}{}{5}{lf3 1}{90}{}
+{120}{Â¡Por supuesto que sÃ© dÃ³nde se encuentra!}{Â¡Por supuesto que sÃ© dÃ³nde se encuentra!}{}{}{}{}
+{121}{Entonces decÃ­dmelo. No hay nada malo en ello.}{}{5}{}{80}{}
 {123}{K:}{}{5}{}{30}{}
-{130}{Pues sí, de hecho lo hay. Encontré un instrumento muy interesante en una mis incursiones cerca de aquí. [Sostiene en alto un objeto peculiar, bastante pequeño, para que lo mires.] Encontré esto en unas ruinas antiguas, por los yermos.}{Pues sí, de hecho lo hay. Encontré un instrumento muy interesante en una mis incursiones cerca de aquí. [Sostiene en alto un objeto peculiar, bastante pequeño, para que lo mires.] Encontré esto en unas ruinas antiguas, por los yermos.}{}{}{}{}
-{131}{¿De verdad?}{}{5}{}{140}{}
-{140}{Sí. Las ruinas estaban hechas de una clase de metal que yo nunca había visto antes. Había todo tipo de chatarra por los alrededores y en el interior. Encontré este instrumento escarbando entre la chatarra.}{Sí. Las ruinas estaban hechas de una clase de metal que yo nunca había visto antes. Había todo tipo de chatarra por los alrededores y en el interior. Encontré este instrumento escarbando entre la chatarra.}{}{}{}{}
+{130}{Pues sÃ­, de hecho lo hay. EncontrÃ© un instrumento muy interesante en una mis incursiones cerca de aquÃ­. [Sostiene en alto un objeto peculiar, bastante pequeÃ±o, para que lo mires.] EncontrÃ© esto en unas ruinas antiguas, por los yermos.}{Pues sÃ­, de hecho lo hay. EncontrÃ© un instrumento muy interesante en una mis incursiones cerca de aquÃ­. [Sostiene en alto un objeto peculiar, bastante pequeÃ±o, para que lo mires.] EncontrÃ© esto en unas ruinas antiguas, por los yermos.}{}{}{}{}
+{131}{Â¿De verdad?}{}{5}{}{140}{}
+{140}{SÃ­. Las ruinas estaban hechas de una clase de metal que yo nunca habÃ­a visto antes. HabÃ­a todo tipo de chatarra por los alrededores y en el interior. EncontrÃ© este instrumento escarbando entre la chatarra.}{SÃ­. Las ruinas estaban hechas de una clase de metal que yo nunca habÃ­a visto antes. HabÃ­a todo tipo de chatarra por los alrededores y en el interior. EncontrÃ© este instrumento escarbando entre la chatarra.}{}{}{}{}
 {141}{Ya veo.}{}{5}{}{150}{}
-{150}{Debe haber lagartos asquerosos viviendo allí debajo, porque salieron en bandada al oír el ruido y tuve que alejarme.}{Debe haber lagartos asquerosos viviendo allí debajo, porque salieron en bandada al oír el ruido y tuve que alejarme.}{}{}{}{}
+{150}{Debe haber lagartos asquerosos viviendo allÃ­ debajo, porque salieron en bandada al oÃ­r el ruido y tuve que alejarme.}{Debe haber lagartos asquerosos viviendo allÃ­ debajo, porque salieron en bandada al oÃ­r el ruido y tuve que alejarme.}{}{}{}{}
 {151}{No suena muy bien.}{}{5}{}{160}{}
 {160}{Bueno, en el tipo de trabajo que yo hago siempre hay peligros.}{Bueno, en el tipo de trabajo que yo hago siempre hay peligros.}{}{}{}{}
 {161}{K:}{}{5}{}{30}{}
 {162}{E:}{}{1}{}{0}{}
-{170}{Bueno, no hay gran cosa por allí, y no llevo tanto tiempo explorando por estos lares. Pero sí que encontré una ciudad, perdida en los yermos, rodeada de arenas movedizas. No hay camino que lleve hasta allí o que salga de allí.}{Bueno, no hay gran cosa por allí, y no llevo tanto tiempo explorando por estos lares. Pero sí que encontré una ciudad, perdida en los yermos, rodeada de arenas movedizas. No hay camino que lleve hasta allí o que salga de allí.}{}{}{}{}
+{170}{Bueno, no hay gran cosa por allÃ­, y no llevo tanto tiempo explorando por estos lares. Pero sÃ­ que encontrÃ© una ciudad, perdida en los yermos, rodeada de arenas movedizas. No hay camino que lleve hasta allÃ­ o que salga de allÃ­.}{Bueno, no hay gran cosa por allÃ­, y no llevo tanto tiempo explorando por estos lares. Pero sÃ­ que encontrÃ© una ciudad, perdida en los yermos, rodeada de arenas movedizas. No hay camino que lleve hasta allÃ­ o que salga de allÃ­.}{}{}{}{}
 {171}{Continuad, por favor.}{}{5}{}{180}{}
-{180}{No hay ninguna entrada a la vista, así que escalé la muralla que la rodea. Desde esa altura puede verse todo el lugar.}{No hay ninguna entrada a la vista, así que escalé la muralla que la rodea. Desde esa altura puede verse todo el lugar.}{}{}{}{}
-{181}{¿Vive alguien allí?}{}{5}{}{190}{}
-{190}{Sí, había un montón de gente dentro, de muchas razas distintas. Todos llevaban túnicas y parecían muy educados y todo eso.}{Sí, había un montón de gente dentro, de muchas razas distintas. Todos llevaban túnicas y parecían muy educados y todo eso.}{}{}{}{}
-{191}{¿Entraste dentro?}{}{5}{}{200}{}
-{200}{No, volví a bajar y me fui. Esta gente importante tiene sus costumbres, y yo no quería molestarles.}{No, volví a bajar y me fui. Esta gente importante tiene sus costumbres, y yo no quería molestarles.}{}{}{}{}
-{201}{¿Queréis uniros a mí y viajar juntos allí?}{}{5}{re 60}{460}{jo 0 60}
-{202}{¿Queréis uniros a mí y viajar juntos allí?}{}{5}{re -59}{70}{}
-{204}{¿Podéis mostrarme dónde está, en mi mapa?}{}{5}{re 60, lf25 0}{80}{}
-{205}{¿Podéis mostrarme dónde está, en mi mapa?}{}{5}{re 40, re -59, lf3 0, lf25 0}{480}{}
-{206}{¿Podéis mostrarme dónde está, en mi mapa?}{}{5}{re 40, re -59,  lf 3 1, lf25 0}{90}{}
-{207}{¿Podéis mostrarme dónde está, en mi mapa?}{}{5}{re -39, lf25 0}{110}{}
+{180}{No hay ninguna entrada a la vista, asÃ­ que escalÃ© la muralla que la rodea. Desde esa altura puede verse todo el lugar.}{No hay ninguna entrada a la vista, asÃ­ que escalÃ© la muralla que la rodea. Desde esa altura puede verse todo el lugar.}{}{}{}{}
+{181}{Â¿Vive alguien allÃ­?}{}{5}{}{190}{}
+{190}{SÃ­, habÃ­a un montÃ³n de gente dentro, de muchas razas distintas. Todos llevaban tÃºnicas y parecÃ­an muy educados y todo eso.}{SÃ­, habÃ­a un montÃ³n de gente dentro, de muchas razas distintas. Todos llevaban tÃºnicas y parecÃ­an muy educados y todo eso.}{}{}{}{}
+{191}{Â¿Entraste dentro?}{}{5}{}{200}{}
+{200}{No, volvÃ­ a bajar y me fui. Esta gente importante tiene sus costumbres, y yo no querÃ­a molestarles.}{No, volvÃ­ a bajar y me fui. Esta gente importante tiene sus costumbres, y yo no querÃ­a molestarles.}{}{}{}{}
+{201}{Â¿QuerÃ©is uniros a mÃ­ y viajar juntos allÃ­?}{}{5}{re 60}{460}{jo 0 60}
+{202}{Â¿QuerÃ©is uniros a mÃ­ y viajar juntos allÃ­?}{}{5}{re -59}{70}{}
+{204}{Â¿PodÃ©is mostrarme dÃ³nde estÃ¡, en mi mapa?}{}{5}{re 60, lf25 0}{80}{}
+{205}{Â¿PodÃ©is mostrarme dÃ³nde estÃ¡, en mi mapa?}{}{5}{re 40, re -59, lf3 0, lf25 0}{480}{}
+{206}{Â¿PodÃ©is mostrarme dÃ³nde estÃ¡, en mi mapa?}{}{5}{re 40, re -59,  lf 3 1, lf25 0}{90}{}
+{207}{Â¿PodÃ©is mostrarme dÃ³nde estÃ¡, en mi mapa?}{}{5}{re -39, lf25 0}{110}{}
 {209}{E:}{}{1}{}{0}{}
-{210}{He visto todo tipo de bichos extraños. ¡He visto arañas gigantes con cuerpo de mujer de cintura para arriba! Aunque ésa no ha sido la cosa más extraña.}{He visto todo tipo de bichos extraños. ¡He visto arañas gigantes con cuerpo de mujer de cintura para arriba! Aunque ésa no ha sido la cosa más extraña.}{}{}{}{}
-{211}{¿Qué puede ser más extraño que eso?}{}{5}{}{220}{}
-{220}{Una vez vi una cosa de lo más alucinante. En lo profundo del desierto, vi a una roca levantarse y moverse por ahí. Os juro que me miró, además.}{Una vez vi una cosa de lo más alucinante. En lo profundo del desierto, vi a una roca levantarse y moverse por ahí. Os juro que me miró, además.}{}{}{}{}
-{221}{¿Le hablasteis?}{}{5}{}{230}{}
-{222}{¿Le atacasteis?}{}{5}{}{240}{}
-{230}{No seáis absurdo. Me quité el sombrero, me incliné cortésmente y lo dejé tranquilo.}{No seáis absurda. Me quité el sombrero, me incliné cortésmente y lo dejé tranquilo.}{}{}{}{}
+{210}{He visto todo tipo de bichos extraÃ±os. Â¡He visto araÃ±as gigantes con cuerpo de mujer de cintura para arriba! Aunque Ã©sa no ha sido la cosa mÃ¡s extraÃ±a.}{He visto todo tipo de bichos extraÃ±os. Â¡He visto araÃ±as gigantes con cuerpo de mujer de cintura para arriba! Aunque Ã©sa no ha sido la cosa mÃ¡s extraÃ±a.}{}{}{}{}
+{211}{Â¿QuÃ© puede ser mÃ¡s extraÃ±o que eso?}{}{5}{}{220}{}
+{220}{Una vez vi una cosa de lo mÃ¡s alucinante. En lo profundo del desierto, vi a una roca levantarse y moverse por ahÃ­. Os juro que me mirÃ³, ademÃ¡s.}{Una vez vi una cosa de lo mÃ¡s alucinante. En lo profundo del desierto, vi a una roca levantarse y moverse por ahÃ­. Os juro que me mirÃ³, ademÃ¡s.}{}{}{}{}
+{221}{Â¿Le hablasteis?}{}{5}{}{230}{}
+{222}{Â¿Le atacasteis?}{}{5}{}{240}{}
+{230}{No seÃ¡is absurdo. Me quitÃ© el sombrero, me inclinÃ© cortÃ©smente y lo dejÃ© tranquilo.}{No seÃ¡is absurda. Me quitÃ© el sombrero, me inclinÃ© cortÃ©smente y lo dejÃ© tranquilo.}{}{}{}{}
 {231}{K:}{}{5}{}{30}{}
 {232}{E:}{}{1}{}{0}{}
-{240}{Qué pregunta tan típica... no, no lo hice. Me fui.}{Qué pregunta tan típica... no, no lo hice. Me fui.}{}{}{}{}
+{240}{QuÃ© pregunta tan tÃ­pica... no, no lo hice. Me fui.}{QuÃ© pregunta tan tÃ­pica... no, no lo hice. Me fui.}{}{}{}{}
 {241}{K:}{}{5}{}{30}{}
 {242}{E:}{}{1}{}{0}{}
-{250}{¡Estupendo! Dádmelo, y lo marcaré en vuestro mapa.}{¡Estupendo! Dádmelo, y lo marcaré en vuestro mapa.}{}{}{}{}
-{251}{Aquí está.}{}{5}{}{80}{qu 1047 4, in 5605}
-{252}{¡Aquí estar!}{}{-4}{}{80}{qu 1047 4, in 5605}
+{250}{Â¡Estupendo! DÃ¡dmelo, y lo marcarÃ© en vuestro mapa.}{Â¡Estupendo! DÃ¡dmelo, y lo marcarÃ© en vuestro mapa.}{}{}{}{}
+{251}{AquÃ­ estÃ¡.}{}{5}{}{80}{qu 1047 4, in 5605}
+{252}{Â¡AquÃ­ estar!}{}{-4}{}{80}{qu 1047 4, in 5605}
 {258}{Yo no querer. Yo marchar.}{}{-4}{}{0}{}
-{259}{Creo que no. Buenos días.}{}{5}{}{0}{}
-{260}{Ay, madre... un imbécil. MI NOMBRE ES WELDO RUBIN. YO SOY UN AVENTURERO, ¿QUÉ QUIERES?}{Ay, madre... una imbécil. MI NOMBRE ES WELDO RUBIN. YO SOY UN AVENTURERO, ¿QUÉ QUIERES?}{}{}{}{}
-{261}{¡Yo necesitar encontrar ciudad vieja en desierto!}{}{-4}{qa1027 1, ni 5616}{410}{}
-{262}{¡Yo necesitar encontrar ciudad vieja en desierto!}{}{-4}{qu1027 0, qa1051 1, ni5616}{410}{}
+{259}{Creo que no. Buenos dÃ­as.}{}{5}{}{0}{}
+{260}{Ay, madre... un imbÃ©cil. MI NOMBRE ES WELDO RUBIN. YO SOY UN AVENTURERO, Â¿QUÃ‰ QUIERES?}{Ay, madre... una imbÃ©cil. MI NOMBRE ES WELDO RUBIN. YO SOY UN AVENTURERO, Â¿QUÃ‰ QUIERES?}{}{}{}{}
+{261}{Â¡Yo necesitar encontrar ciudad vieja en desierto!}{}{-4}{qa1027 1, ni 5616}{410}{}
+{262}{Â¡Yo necesitar encontrar ciudad vieja en desierto!}{}{-4}{qu1027 0, qa1051 1, ni5616}{410}{}
 {269}{Na-da.}{}{-4}{}{0}{}
-{270}{Dame 100 monedas y te lo marcaré en el mapa. }{Dame 100 monedas y te lo marcaré en el mapa. }{}{}{}{}
+{270}{Dame 100 monedas y te lo marcarÃ© en el mapa. }{Dame 100 monedas y te lo marcarÃ© en el mapa. }{}{}{}{}
 {271}{Vale, toma 100 monedas.}{}{5}{$$ 100}{80}{$$ -100}
 {272}{No tengo todo ese dinero.}{}{5}{$$ -99}{280}{}
-{273}{¿Qué tal 50 monedas?}{}{5}{ha 10, $$ 50}{80}{$$ -50}
+{273}{Â¿QuÃ© tal 50 monedas?}{}{5}{ha 10, $$ 50}{80}{$$ -50}
 {274}{N:}{}{5}{}{280}{}
-{280}{Qué le vamos a hacer, entonces.}{Qué le vamos a hacer, entonces.}{}{}{}{}
+{280}{QuÃ© le vamos a hacer, entonces.}{QuÃ© le vamos a hacer, entonces.}{}{}{}{}
 {281}{K:}{}{5}{}{30}{}
 {282}{E:}{}{5}{}{0}{}
-{290}{¿En qué puedo ayudarte?}{¿En qué puedo ayudarte?}{}{}{}{}
+{290}{Â¿En quÃ© puedo ayudarte?}{Â¿En quÃ© puedo ayudarte?}{}{}{}{}
 {291}{B:}{}{5}{wa 0}{297}{}
 {292}{U: 12}{}{5}{wa 0}{297}{}
 {293}{K:}{}{5}{wa 0}{311}{}
 {294}{Necesito que hagas algo...}{}{5}{fo 1, wa 0}{304}{}
 {295}{Vamos.}{}{5}{wa 1}{297}{uw 0 297}
 {296}{E:}{}{5}{}{0}{}
-{297}{¿Algo más?}{¿Algo más?}{}{}{}{}
+{297}{Â¿Algo mÃ¡s?}{Â¿Algo mÃ¡s?}{}{}{}{}
 {298}{B:}{}{5}{wa 0}{297}{}
 {299}{U: 12}{}{5}{wa 0}{297}{}
 {300}{K:}{}{5}{wa 0}{311}{}
 {301}{Necesito que hagas algo...}{}{5}{fo 1, wa 0}{304}{}
 {302}{Vamos.}{}{5}{wa 1}{297}{uw 0 297}
-{303}{No. Nada más.}{}{5}{wa 0}{0}{}
-{304}{¿Qué quieres que haga?}{¿Qué quieres que haga?}{}{}{}{}
-{305}{Aléjate un poco.}{}{5}{}{297}{so}
-{306}{Acércate un poco.}{}{5}{}{297}{sc}
-{307}{Espera aquí.}{}{5}{wa 0}{0}{wa }
+{303}{No. Nada mÃ¡s.}{}{5}{wa 0}{0}{}
+{304}{Â¿QuÃ© quieres que haga?}{Â¿QuÃ© quieres que haga?}{}{}{}{}
+{305}{AlÃ©jate un poco.}{}{5}{}{297}{so}
+{306}{AcÃ©rcate un poco.}{}{5}{}{297}{sc}
+{307}{Espera aquÃ­.}{}{5}{wa 0}{0}{wa }
 {308}{Lo mejor es que dejes el grupo.}{}{5}{}{0}{lv, lf30 1}
 {309}{[Volver]}{}{5}{}{290}{}
-{310}{Lo haré.}{Lo haré.}{}{}{}{}
-{311}{¿Qué necesitas saber?}{¿Qué necesitas saber?}{}{}{}{}
-{312}{Me gustaría saber más cosas sobre ti, Weldo...}{}{5}{}{}{ce}
-{330}{¿Qué me puedes contar sobre las ruinas de Vendigroth?}{}{5}{ss 18,ss-18}{344}{}
+{310}{Lo harÃ©.}{Lo harÃ©.}{}{}{}{}
+{311}{Â¿QuÃ© necesitas saber?}{Â¿QuÃ© necesitas saber?}{}{}{}{}
+{312}{Me gustarÃ­a saber mÃ¡s cosas sobre ti, Weldo...}{}{5}{}{}{ce}
+{330}{Â¿QuÃ© me puedes contar sobre las ruinas de Vendigroth?}{}{5}{ss 18,ss-18}{344}{}
 {340}{E:}{}{1}{}{0}{}
 {341}{Lo siento, no puedo ayudarte con eso.}{Lo siento, no puedo ayudarte con eso.}{}{}{}{}
 {342}{K:}{}{5}{}{311}{}
 {343}{E:}{}{1}{}{0}{}
-{344}{Me temo que no mucho. Sólo sé lo de la ciudad en los yermos.}{Me temo que no mucho. Sólo sé lo de la ciudad en los yermos.}{}{}{}{}
+{344}{Me temo que no mucho. SÃ³lo sÃ© lo de la ciudad en los yermos.}{Me temo que no mucho. SÃ³lo sÃ© lo de la ciudad en los yermos.}{}{}{}{}
 {345}{K:}{}{5}{}{311}{}
 {346}{E:}{}{5}{}{0}{}
-{350}{¡De aventuras, naturalmente! ¡Qué mejor lugar para explorar que los tenebrosos yermos de Vendigroth!}{¡De aventuras, naturalmente! ¡Qué mejor lugar para explorar que los tenebrosos yermos de Vendigroth!}{}{}{}{}
-{351}{¿Has visto alguna ciudad en los yermos, tal vez?}{}{5}{lf10 0}{170}{lf 0 1, lf 10 1}
-{352}{¿Has encontrado algo interesante en tus viajes?}{}{5}{}{130}{lf 0 1, lf 3 1}
-{353}{¿Qué tipo de monstruos has visto en el desierto?}{}{5}{}{210}{lf 0 1}
-{360}{[Se yergue hasta su máxima altura, intentando mirarte cara a cara.] ¿Qué estás sugiriendo? ¡Soy tan aventurero como el que más!}{[Se yergue hasta su máxima altura, intentando mirarte cara a cara.] ¿Qué estás sugiriendo? ¡Soy tan aventurero como el que más!}{}{}{}{}
-{361}{Es sólo que a la mayoría de los medianos no les va mucho la aventura, nada más.}{}{5}{}{370}{}
-{370}{Oh. Bueno, la verdad es yo encuentro a la mayoría de los medianos un tanto aburridos. No tienen emoción en sus vidas, ni tampoco la quieren.}{Oh. Bueno, la verdad es yo encuentro a la mayoría de los medianos un tanto aburridos. NO tienen emoción en sus vidas, ni tampoco la quieren.}{}{}{}{}
+{350}{Â¡De aventuras, naturalmente! Â¡QuÃ© mejor lugar para explorar que los tenebrosos yermos de Vendigroth!}{Â¡De aventuras, naturalmente! Â¡QuÃ© mejor lugar para explorar que los tenebrosos yermos de Vendigroth!}{}{}{}{}
+{351}{Â¿Has visto alguna ciudad en los yermos, tal vez?}{}{5}{lf10 0}{170}{lf 0 1, lf 10 1}
+{352}{Â¿Has encontrado algo interesante en tus viajes?}{}{5}{}{130}{lf 0 1, lf 3 1}
+{353}{Â¿QuÃ© tipo de monstruos has visto en el desierto?}{}{5}{}{210}{lf 0 1}
+{360}{[Se yergue hasta su mÃ¡xima altura, intentando mirarte cara a cara.] Â¿QuÃ© estÃ¡s sugiriendo? Â¡Soy tan aventurero como el que mÃ¡s!}{[Se yergue hasta su mÃ¡xima altura, intentando mirarte cara a cara.] Â¿QuÃ© estÃ¡s sugiriendo? Â¡Soy tan aventurero como el que mÃ¡s!}{}{}{}{}
+{361}{Es sÃ³lo que a la mayorÃ­a de los medianos no les va mucho la aventura, nada mÃ¡s.}{}{5}{}{370}{}
+{370}{Oh. Bueno, la verdad es yo encuentro a la mayorÃ­a de los medianos un tanto aburridos. No tienen emociÃ³n en sus vidas, ni tampoco la quieren.}{Oh. Bueno, la verdad es yo encuentro a la mayorÃ­a de los medianos un tanto aburridos. NO tienen emociÃ³n en sus vidas, ni tampoco la quieren.}{}{}{}{}
 {371}{K:}{}{5}{}{30}{}
 {379}{E:}{}{5}{}{0}{}
-{380}{Oh, por favor, perdona mi grosería. No sé lo que me ha pasado. ¿En qué puedo ayudarte?}{Oh, por favor, perdona mi grosería. No sé lo que me ha pasado. ¿En qué puedo ayudarte?}{}{}{}{}
+{380}{Oh, por favor, perdona mi groserÃ­a. No sÃ© lo que me ha pasado. Â¿En quÃ© puedo ayudarte?}{Oh, por favor, perdona mi groserÃ­a. No sÃ© lo que me ha pasado. Â¿En quÃ© puedo ayudarte?}{}{}{}{}
 {381}{W:}{}{1}{lf1 0}{20}{lf1 1}
 {382}{K:}{}{1}{lf1 1}{30}{}
 {389}{E:}{}{1}{}{0}{}
-{390}{Bueno, supongo que no puedes evitar ser la clase de mísero que pareces ser. ¿En qué te puedo ayudar?}{Bueno, supongo que no puedes evitar ser la clase de mísera que pareces ser. ¿En qué te puedo ayudar?}{}{}{}{}
+{390}{Bueno, supongo que no puedes evitar ser la clase de mÃ­sero que pareces ser. Â¿En quÃ© te puedo ayudar?}{Bueno, supongo que no puedes evitar ser la clase de mÃ­sera que pareces ser. Â¿En quÃ© te puedo ayudar?}{}{}{}{}
 {391}{W:}{}{1}{lf1 0}{20}{lf1 1}
 {392}{K:}{}{1}{lf1 1}{40}{}
 {393}{Puedes pedir clemencia mientras te mato.}{}{5}{}{0}{co}
 {399}{E:}{}{1}{}{0}{}
-{400}{Vale, vale, me disculpo. ¡No hace falta que te pongas tan burro conmigo! ¿Qué quieres?}{Vale, vale, me disculpo. ¡No hace falta que te pongas tan burra conmigo! ¿Qué quieres?}{}{}{}{}
+{400}{Vale, vale, me disculpo. Â¡No hace falta que te pongas tan burro conmigo! Â¿QuÃ© quieres?}{Vale, vale, me disculpo. Â¡No hace falta que te pongas tan burra conmigo! Â¿QuÃ© quieres?}{}{}{}{}
 {401}{W:}{}{1}{lf1 0}{20}{lf1 1}
 {402}{K:}{}{1}{lf1 1}{40}{}
 {403}{Quiero que pidas clemencia mientras te mato.}{}{5}{}{0}{co}
-{409}{Nada. Buenos días.}{}{5}{}{0}{}
-{410}{En mis muchos viajes a través de los yermos, solamente me he encontrado una ciudad... Pero no sé si me parece bien compartir su ubicación con un idiota como tú.}{En mis muchos viajes a través de los yermos, solamente me he encontrado una ciudad... Pero no sé si me parece bien compartir su ubicación con una idiota como tú.}{}{}{}{}
-{411}{¿Por favooooooor?}{}{-4}{}{420}{}
-{412}{¡Yo no idiota! ¡Yo no gustar tú ahora!}{}{-4}{}{450}{}
-{420}{Hmmm. Hay algo que necesito. Si me lo trajeras, te diría dónde se encuentra la ciudad.}{Hmmm. Hay algo que necesito. Si me lo trajeras, te diría dónde se encuentra la ciudad.}{}{}{}{}
-{421}{¿Qué ser?}{}{-4}{}{430}{}
-{430}{Encontré un instrumento muy interesante en una mis incursiones cerca de allí. [Sostiene en alto un objeto peculiar, bastante pequeño, para que lo mires.] Encontré esto en unas ruinas antiguas por los yermos.}{Encontré un instrumento muy interesante en una mis incursiones cerca de allí. [Sostiene en alto un objeto peculiar, bastante pequeño, para que lo mires.] Encontré esto en unas ruinas antiguas por los yermos.}{}{}{}{}
-{431}{¿Huh?}{}{-4}{}{440}{}
-{440}{Exacto. Me fue imposible conseguir todas las piezas necesarias, al ser acosado por unos lagartos. Si me traes la pieza que necesito, te mostraré dónde se encuentra la ciudad antigua.}{Exacto. Me fue imposible conseguir todas las piezas necesarias, al ser acosado por unos lagartos. Si me traes la pieza que necesito, te mostraré dónde se encuentra la ciudad antigua.}{}{}{}{qu 1047 1}
-{441}{¡Vale!}{}{-4}{}{100}{qu1047 2}
-{442}{¿Ser esta piesza? [Le muestras la pieza]}{}{-4}{in5605}{250}{}
+{409}{Nada. Buenos dÃ­as.}{}{5}{}{0}{}
+{410}{En mis muchos viajes a travÃ©s de los yermos, solamente me he encontrado una ciudad... Pero no sÃ© si me parece bien compartir su ubicaciÃ³n con un idiota como tÃº.}{En mis muchos viajes a travÃ©s de los yermos, solamente me he encontrado una ciudad... Pero no sÃ© si me parece bien compartir su ubicaciÃ³n con una idiota como tÃº.}{}{}{}{}
+{411}{Â¿Por favooooooor?}{}{-4}{}{420}{}
+{412}{Â¡Yo no idiota! Â¡Yo no gustar tÃº ahora!}{}{-4}{}{450}{}
+{420}{Hmmm. Hay algo que necesito. Si me lo trajeras, te dirÃ­a dÃ³nde se encuentra la ciudad.}{Hmmm. Hay algo que necesito. Si me lo trajeras, te dirÃ­a dÃ³nde se encuentra la ciudad.}{}{}{}{}
+{421}{Â¿QuÃ© ser?}{}{-4}{}{430}{}
+{430}{EncontrÃ© un instrumento muy interesante en una mis incursiones cerca de allÃ­. [Sostiene en alto un objeto peculiar, bastante pequeÃ±o, para que lo mires.] EncontrÃ© esto en unas ruinas antiguas por los yermos.}{EncontrÃ© un instrumento muy interesante en una mis incursiones cerca de allÃ­. [Sostiene en alto un objeto peculiar, bastante pequeÃ±o, para que lo mires.] EncontrÃ© esto en unas ruinas antiguas por los yermos.}{}{}{}{}
+{431}{Â¿Huh?}{}{-4}{}{440}{}
+{440}{Exacto. Me fue imposible conseguir todas las piezas necesarias, al ser acosado por unos lagartos. Si me traes la pieza que necesito, te mostrarÃ© dÃ³nde se encuentra la ciudad antigua.}{Exacto. Me fue imposible conseguir todas las piezas necesarias, al ser acosado por unos lagartos. Si me traes la pieza que necesito, te mostrarÃ© dÃ³nde se encuentra la ciudad antigua.}{}{}{}{qu 1047 1}
+{441}{Â¡Vale!}{}{-4}{}{100}{qu1047 2}
+{442}{Â¿Ser esta piesza? [Le muestras la pieza]}{}{-4}{in5605}{250}{}
 {449}{Yo no quierer. Yo marchar.}{}{-4}{}{0}{}
-{450}{Hmmm. Hay algo que necesito. Si me lo traes, te mostraré dónde se encuentra la ciudad antigua.}{Hmmm. Hay algo que necesito. Si me lo traes, te mostraré dónde se encuentra la ciudad antigua.}{}{}{}{}
-{451}{¿Qué ser eso?}{}{-4}{}{430}{}
-{460}{¿Algo más?}{¿Algo más?}{}{}{}{}
-{461}{¿Puedes contarme alguna de tus aventuras?}{}{5}{lf 0 0}{40}{}
-{462}{Cuéntame más cosas sobre tus aventuras.}{}{5}{lf 0 1}{40}{}
+{450}{Hmmm. Hay algo que necesito. Si me lo traes, te mostrarÃ© dÃ³nde se encuentra la ciudad antigua.}{Hmmm. Hay algo que necesito. Si me lo traes, te mostrarÃ© dÃ³nde se encuentra la ciudad antigua.}{}{}{}{}
+{451}{Â¿QuÃ© ser eso?}{}{-4}{}{430}{}
+{460}{Â¿Algo mÃ¡s?}{Â¿Algo mÃ¡s?}{}{}{}{}
+{461}{Â¿Puedes contarme alguna de tus aventuras?}{}{5}{lf 0 0}{40}{}
+{462}{CuÃ©ntame mÃ¡s cosas sobre tus aventuras.}{}{5}{lf 0 1}{40}{}
 {463}{Acerca de esa ciudad en el desierto...}{}{5}{lf10 1, ar-11}{50}{}
 {464}{He decidido buscar la pieza que necesitas.}{}{5}{qu 1047 1}{100}{}
 {465}{Tengo la pieza que necesitas.}{}{5}{qu 1047 2, in 5605}{250}{}
 {468}{E:}{}{1}{}{0}{}
-{470}{Encontré un instrumento muy interesante en una mis incursiones cerca de aquí. [Sostiene en alto un objeto peculiar, bastante pequeño, para que lo mires.] Encontré esto en unas ruinas antiguas por los yermos. El problema es que le falta una pieza. Tal como está, no funciona.}{Encontré un instrumento muy interesante en una mis incursiones cerca de aquí. [Sostiene en alto un objeto peculiar, bastante pequeño, para que lo mires.] Encontré esto en unas ruinas antiguas por los yermos. El problema es que le falta una pieza. Tal como está, no funciona.}{}{}{}{}
+{470}{EncontrÃ© un instrumento muy interesante en una mis incursiones cerca de aquÃ­. [Sostiene en alto un objeto peculiar, bastante pequeÃ±o, para que lo mires.] EncontrÃ© esto en unas ruinas antiguas por los yermos. El problema es que le falta una pieza. Tal como estÃ¡, no funciona.}{EncontrÃ© un instrumento muy interesante en una mis incursiones cerca de aquÃ­. [Sostiene en alto un objeto peculiar, bastante pequeÃ±o, para que lo mires.] EncontrÃ© esto en unas ruinas antiguas por los yermos. El problema es que le falta una pieza. Tal como estÃ¡, no funciona.}{}{}{}{}
 {471}{Te escucho.}{}{5}{}{90}{}
-{480}{No sé... tal vez, si antes hicieras algo por mí...}{No sé... tal vez, si antes hicieras algo por mí...}{}{}{}{}
-{481}{Mira, pequeño estúpido, más te vale contármelo.}{}{5}{ra -2, ra -5, ra -6, ps 10}{80}{re -10}
-{482}{¿De qué se trataría?}{}{5}{lf3 1}{90}{}
-{483}{Me estoy empezando a preguntar si verdaderamente sabes dónde está la ciudad...}{}{5}{ps 10}{120}{}
-{484}{¿Y si en vez de eso te pago?}{}{5}{}{270}{}
-{485}{¿De qué se trataría?}{}{5}{lf3 0}{470}{}
+{480}{No sÃ©... tal vez, si antes hicieras algo por mÃ­...}{No sÃ©... tal vez, si antes hicieras algo por mÃ­...}{}{}{}{}
+{481}{Mira, pequeÃ±o estÃºpido, mÃ¡s te vale contÃ¡rmelo.}{}{5}{ra -2, ra -5, ra -6, ps 10}{80}{re -10}
+{482}{Â¿De quÃ© se tratarÃ­a?}{}{5}{lf3 1}{90}{}
+{483}{Me estoy empezando a preguntar si verdaderamente sabes dÃ³nde estÃ¡ la ciudad...}{}{5}{ps 10}{120}{}
+{484}{Â¿Y si en vez de eso te pago?}{}{5}{}{270}{}
+{485}{Â¿De quÃ© se tratarÃ­a?}{}{5}{lf3 0}{470}{}
 

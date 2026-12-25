@@ -1,71 +1,71 @@
 {1}{G:}{G:}{}{}{}{}
 {2}{W:}{}{5}{re41, lf1 0}{15}{}
-{3}{Os ruego que me perdonéis, señor, ¿os dirigíais a mí?}{}{5}{re-40, ch10}{55}{re41}
-{4}{Por favor, disculpad mi atrevimiento al dirigirme a uno de mis superiores, señor.}{}{5}{re-40, ch-9}{50}{re+10}
-{5}{¡He matado a gente por hablarme en ese tono, escoria!}{}{5}{lf1 0, re-40, sk2 -3}{40}{re-10}
-{6}{¡He matado a gente por hablarme en ese tono, escoria!}{}{5}{lf1 0, re-40, sk2 4}{90}{re41}
+{3}{Os ruego que me perdonÃ©is, seÃ±or, Â¿os dirigÃ­ais a mÃ­?}{}{5}{re-40, ch10}{55}{re41}
+{4}{Por favor, disculpad mi atrevimiento al dirigirme a uno de mis superiores, seÃ±or.}{}{5}{re-40, ch-9}{50}{re+10}
+{5}{Â¡He matado a gente por hablarme en ese tono, escoria!}{}{5}{lf1 0, re-40, sk2 -3}{40}{re-10}
+{6}{Â¡He matado a gente por hablarme en ese tono, escoria!}{}{5}{lf1 0, re-40, sk2 4}{90}{re41}
 {9}{W:}{}{-4}{qu1131 0}{65}{}
 {10}{Yo matar ratas.}{}{-4}{gv1039 20}{80}{qu1131 4, re+15}
-{11}{Su almacén ya está libre de ratas, señor.}{}{5}{gv1039 20}{80}{qu1131 4, re+15}
+{11}{Su almacÃ©n ya estÃ¡ libre de ratas, seÃ±or.}{}{5}{gv1039 20}{80}{qu1131 4, re+15}
 {12}{He decidido ayudaros en vuestro problema con las ratas.}{}{5}{qu1131 1}{30}{qu1131 2}
 {13}{Yo ayudar con ratas.}{}{-4}{qu1131 1}{30}{qu1131 2}
 {14}{E:}{}{1}{}{0}{}
-{15}{Oh, disculpad mis modales, señor. Mi nombre es Simon Plough. Estoy algo distraído, porque me encuentro un poco apurado.}{Oh, disculpad mis modales, señora. Mi nombre es Simon Plough. Estoy algo distraído, porque me encuentro un poco apurado.}{}{}{}{lf1 1}
-{16}{¿Cuál es el problema, señor?}{}{5}{}{20}{}
-{20}{Recientemente heredé esos almacenes de ahí, y necesito venderlos para pagar mis deudas. Pero tengo un problema con las ratas. Un GRAN problema. Y obviamente nadie los comprará hasta que las ratas sean eliminadas.}{Recientemente heredé esos almacenes de ahí, y necesito venderlos para pagar mis deudas. Pero tengo un problema con las ratas. Un GRAN problema. Y obviamente nadie los comprará hasta que las ratas sean eliminadas.}{}{}{}{qu1131 1}
-{21}{¿Cuánto me pagaríais por solucionar vuestro problema con las ratas?}{}{5}{}{25}{}
+{15}{Oh, disculpad mis modales, seÃ±or. Mi nombre es Simon Plough. Estoy algo distraÃ­do, porque me encuentro un poco apurado.}{Oh, disculpad mis modales, seÃ±ora. Mi nombre es Simon Plough. Estoy algo distraÃ­do, porque me encuentro un poco apurado.}{}{}{}{lf1 1}
+{16}{Â¿CuÃ¡l es el problema, seÃ±or?}{}{5}{}{20}{}
+{20}{Recientemente heredÃ© esos almacenes de ahÃ­, y necesito venderlos para pagar mis deudas. Pero tengo un problema con las ratas. Un GRAN problema. Y obviamente nadie los comprarÃ¡ hasta que las ratas sean eliminadas.}{Recientemente heredÃ© esos almacenes de ahÃ­, y necesito venderlos para pagar mis deudas. Pero tengo un problema con las ratas. Un GRAN problema. Y obviamente nadie los comprarÃ¡ hasta que las ratas sean eliminadas.}{}{}{}{qu1131 1}
+{21}{Â¿CuÃ¡nto me pagarÃ­ais por solucionar vuestro problema con las ratas?}{}{5}{}{25}{}
 {22}{Ya he matado todas las ratas.}{}{5}{gv1039 20}{80}{qu1131 4, re+15}
 {24}{E:}{}{1}{}{0}{}
-{25}{Ése es el problema, señor. Estoy arruinado, y necesito desesperadamente el dinero que obtendría por la venta de esas propiedades. Si os parece, en pago por vuestros servicios podéis coger todos los objetos que encontréis mientras hacéis la limpieza. Por lo menos deberían haber algunos restos y partes de material tecnológico valioso.}{Ése es el problema, señora. Estoy arruinado, y necesito desesperadamente el dinero que obtendría por la venta de esas propiedades. Si os parece, en pago por vuestros servicios podéis coger todos los objetos que encontréis mientras hacéis la limpieza. Por lo menos deberían haber algunos restos y partes de material tecnológico valioso.}{}{}{}{}
-{26}{No hay problema, señor. Me encargaré de eso por vos.}{}{5}{}{30}{al+25, qu1131 2}
+{25}{Ã‰se es el problema, seÃ±or. Estoy arruinado, y necesito desesperadamente el dinero que obtendrÃ­a por la venta de esas propiedades. Si os parece, en pago por vuestros servicios podÃ©is coger todos los objetos que encontrÃ©is mientras hacÃ©is la limpieza. Por lo menos deberÃ­an haber algunos restos y partes de material tecnolÃ³gico valioso.}{Ã‰se es el problema, seÃ±ora. Estoy arruinado, y necesito desesperadamente el dinero que obtendrÃ­a por la venta de esas propiedades. Si os parece, en pago por vuestros servicios podÃ©is coger todos los objetos que encontrÃ©is mientras hacÃ©is la limpieza. Por lo menos deberÃ­an haber algunos restos y partes de material tecnolÃ³gico valioso.}{}{}{}{}
+{26}{No hay problema, seÃ±or. Me encargarÃ© de eso por vos.}{}{5}{}{30}{al+25, qu1131 2}
 {27}{Lo siento, mi tiempo no se vende tan barato.}{}{5}{}{35}{}
-{28}{Los objetos de naturaleza tecnológica no me interesan, señor.}{}{5}{ma30}{95}{re-10}
+{28}{Los objetos de naturaleza tecnolÃ³gica no me interesan, seÃ±or.}{}{5}{ma30}{95}{re-10}
 {29}{E:}{}{5}{}{0}{}
-{30}{Gracias. Avisadme cuando todas las ratas estén muertas, por favor.}{Gracias. Avisadme cuando todas las ratas estén muertas, por favor.}{}{}{}{}
+{30}{Gracias. Avisadme cuando todas las ratas estÃ©n muertas, por favor.}{Gracias. Avisadme cuando todas las ratas estÃ©n muertas, por favor.}{}{}{}{}
 {31}{E:}{}{1}{}{0}{}
 {35}{Entonces, dejad de hacerme perder el tiempo, por favor.}{Entonces, dejad de hacerme perder el tiempo, por favor.}{}{}{}{}
-{36}{Toda tu vida es una pérdida de tiempo, estúpido.}{}{5}{}{40}{re-10}
+{36}{Toda tu vida es una pÃ©rdida de tiempo, estÃºpido.}{}{5}{}{40}{re-10}
 {37}{E:}{}{5}{}{0}{}
-{40}{¡Yo nunca! Retiradlo, o me veré obligado a... a...¡Heriros!}{¡Yo nunca! Retiradlo, o me veré obligado a... a...¡Heriros!}{}{}{}{}
-{41}{Está bien, de acuerdo, lo siento.}{}{5}{}{45}{re+5}
-{42}{Déjame enseñarte la mejor forma de herir a la gente, escoria.}{}{5}{}{0}{fl 110 ,co}
-{44}{No tengo necesidad de esto. Buenos días.}{}{5}{}{0}{}
-{45}{No estoy seguro de que me gustéis. Habéis ofendido mi fina sensibilidad.}{No estoy seguro de que me gustéis. Habéis ofendido mi fina sensibilidad.}{}{}{}{}
-{46}{Disculpadme señor, sólo era una broma.}{}{5}{}{50}{re+5}
-{47}{Espero que la visión de tus propias entrañas no te ofenda.}{}{5}{}{90}{re41}
+{40}{Â¡Yo nunca! Retiradlo, o me verÃ© obligado a... a...Â¡Heriros!}{Â¡Yo nunca! Retiradlo, o me verÃ© obligado a... a...Â¡Heriros!}{}{}{}{}
+{41}{EstÃ¡ bien, de acuerdo, lo siento.}{}{5}{}{45}{re+5}
+{42}{DÃ©jame enseÃ±arte la mejor forma de herir a la gente, escoria.}{}{5}{}{0}{fl 110 ,co}
+{44}{No tengo necesidad de esto. Buenos dÃ­as.}{}{5}{}{0}{}
+{45}{No estoy seguro de que me gustÃ©is. HabÃ©is ofendido mi fina sensibilidad.}{No estoy seguro de que me gustÃ©is. HabÃ©is ofendido mi fina sensibilidad.}{}{}{}{}
+{46}{Disculpadme seÃ±or, sÃ³lo era una broma.}{}{5}{}{50}{re+5}
+{47}{Espero que la visiÃ³n de tus propias entraÃ±as no te ofenda.}{}{5}{}{90}{re41}
 {49}{E:}{}{5}{}{0}{}
-{50}{Ya que parece que sabéis cual es vuestro lugar, supongo que puedo conversar con vos. La verdad sea dicha, estoy teniendo algunas pequeñas dificultades.}{Ya que parece que sabéis cual es vuestro lugar, supongo que puedo conversar con vos. La verdad sea dicha, estoy teniendo algunas pequeñas dificultades.}{}{}{}{}
-{51}{¿Cuál es vuestro problema, señor?}{}{5}{}{20}{}
-{52}{¡Mi lugar es bailar sobre tu tumba, estúpido!}{}{5}{}{0}{fl 110 ,co}
+{50}{Ya que parece que sabÃ©is cual es vuestro lugar, supongo que puedo conversar con vos. La verdad sea dicha, estoy teniendo algunas pequeÃ±as dificultades.}{Ya que parece que sabÃ©is cual es vuestro lugar, supongo que puedo conversar con vos. La verdad sea dicha, estoy teniendo algunas pequeÃ±as dificultades.}{}{}{}{}
+{51}{Â¿CuÃ¡l es vuestro problema, seÃ±or?}{}{5}{}{20}{}
+{52}{Â¡Mi lugar es bailar sobre tu tumba, estÃºpido!}{}{5}{}{0}{fl 110 ,co}
 {54}{E:}{}{5}{}{0}{}
-{55}{Perdonad mi imperdonable falta de educación, por favor. Hoy no tengo un buen día.}{Perdonad mi imperdonable falta de educación, por favor. Hoy no tengo un buen día.}{}{}{}{}
-{56}{¿Qué problema hay, señor?}{}{5}{}{15}{}
-{57}{Tu falta de educación es imperdonable. ¡Exijo una satisfacción, cerdo!}{}{5}{}{90}{re41}
+{55}{Perdonad mi imperdonable falta de educaciÃ³n, por favor. Hoy no tengo un buen dÃ­a.}{Perdonad mi imperdonable falta de educaciÃ³n, por favor. Hoy no tengo un buen dÃ­a.}{}{}{}{}
+{56}{Â¿QuÃ© problema hay, seÃ±or?}{}{5}{}{15}{}
+{57}{Tu falta de educaciÃ³n es imperdonable. Â¡Exijo una satisfacciÃ³n, cerdo!}{}{5}{}{90}{re41}
 {59}{E:}{}{5}{}{0}{}
-{65}{Oh, es un imbécil. MI NOMBRE ES SR. PLOUGH. ¿QUIERES MATAR RATAS?}{Oh, es una imbécil. MI NOMBRE ES SR. PLOUGH. ¿QUIERES MATAR RATAS?}{}{}{}{}
+{65}{Oh, es un imbÃ©cil. MI NOMBRE ES SR. PLOUGH. Â¿QUIERES MATAR RATAS?}{Oh, es una imbÃ©cil. MI NOMBRE ES SR. PLOUGH. Â¿QUIERES MATAR RATAS?}{}{}{}{}
 {66}{Fale.}{}{-4}{}{70}{}
-{67}{¿Cuál ser tu nombre, utra ves?}{}{-4}{}{100}{}
+{67}{Â¿CuÃ¡l ser tu nombre, utra ves?}{}{-4}{}{100}{}
 {69}{No. Yo marchar.}{}{-4}{}{0}{}
-{70}{MATA A TODAS LAS RATAS DE MIS ALMACENES, AHÍ, Y PUEDES LLEVARTE TODO LO QUE ENCUENTRES.}{MATA A TODAS LAS RATAS DE MIS ALMACENES, AHÍ, Y PUEDES LLEVARTE TODO LO QUE ENCUENTRES.}{}{}{}{qu1131 1}
+{70}{MATA A TODAS LAS RATAS DE MIS ALMACENES, AHÃ, Y PUEDES LLEVARTE TODO LO QUE ENCUENTRES.}{MATA A TODAS LAS RATAS DE MIS ALMACENES, AHÃ, Y PUEDES LLEVARTE TODO LO QUE ENCUENTRES.}{}{}{}{qu1131 1}
 {71}{YO MATAR RATAS AHORA.}{}{1}{}{0}{qu1131 2}
 {74}{E:}{}{-4}{}{0}{}
-{80}{Muchas gracias. Me habéis ayudado más de lo que creéis. Siento no tener otra cosa que ofreceros más que mi sincero agradecimiento.}{Muchas gracias. Me habéis ayudado más de lo que creéis. Siento no tener otra cosa que ofreceros más que mi sincero agradecimiento.}{}{}{}{}
-{81}{Eso está muy bien. Buenos días.}{}{5}{}{-5}{}
-{82}{Eso no tiene valor para mí. Me cobraré lo mío de tu pellejo.}{}{5}{}{0}{fl 110 ,co}
+{80}{Muchas gracias. Me habÃ©is ayudado mÃ¡s de lo que creÃ©is. Siento no tener otra cosa que ofreceros mÃ¡s que mi sincero agradecimiento.}{Muchas gracias. Me habÃ©is ayudado mÃ¡s de lo que creÃ©is. Siento no tener otra cosa que ofreceros mÃ¡s que mi sincero agradecimiento.}{}{}{}{}
+{81}{Eso estÃ¡ muy bien. Buenos dÃ­as.}{}{5}{}{-5}{}
+{82}{Eso no tiene valor para mÃ­. Me cobrarÃ© lo mÃ­o de tu pellejo.}{}{5}{}{0}{fl 110 ,co}
 {83}{E:}{}{-4}{}{-5}{}
-{90}{¡Eeek! ¡Por favor no hagáis que me meta en una pelea a puñetazos! ¡Es tan grosero! Lamento haberos ofendido, buen señor...}{¡Eeek! ¡Por favor no hagáis que me meta en una pelea a puñetazos! ¡Es tan grosero! Lamento haberos ofendido, buena señora...}{}{}{}{}
-{91}{Bien, entonces... ¿Cuál es tu nombre?}{}{5}{lf1 0}{15}{}
-{93}{Así está bien, matarte hará que me sienta mejor.}{}{5}{}{}{fl 110 ,co}
+{90}{Â¡Eeek! Â¡Por favor no hagÃ¡is que me meta en una pelea a puÃ±etazos! Â¡Es tan grosero! Lamento haberos ofendido, buen seÃ±or...}{Â¡Eeek! Â¡Por favor no hagÃ¡is que me meta en una pelea a puÃ±etazos! Â¡Es tan grosero! Lamento haberos ofendido, buena seÃ±ora...}{}{}{}{}
+{91}{Bien, entonces... Â¿CuÃ¡l es tu nombre?}{}{5}{lf1 0}{15}{}
+{93}{AsÃ­ estÃ¡ bien, matarte harÃ¡ que me sienta mejor.}{}{5}{}{}{fl 110 ,co}
 {94}{E:}{}{1}{}{0}{}
-{95}{Oh... Así que vos sois uno de esos. Bien, estoy seguro que cualquier cosa que podáis encontrar se venderá a buen precio, si no os sirviera de nada.}{Oh... Así que vos sois uno de esos. Bien, estoy seguro que cualquier cosa que podáis encontrar se venderá a buen precio, si no os sirviera de nada.}{}{}{}{}
-{96}{De acuerdo entonces. Lo haré.}{}{5}{}{30}{al+25, qu1131 2}
-{97}{Lo siento, pero no me interesa. Que tenga un buen día.}{}{5}{}{0}{}
-{100}{¡MI NOMBRE, OTRA VEZ, ES SR. PLOUGH! ¿QUIERES MATAR ALGUNAS RATAS?}{¡MI NOMBRE, OTRA VEZ, ES SR. PLOUGH! ¿QUIERES MATAR ALGUNAS RATAS?}{}{}{}{}
+{95}{Oh... AsÃ­ que vos sois uno de esos. Bien, estoy seguro que cualquier cosa que podÃ¡is encontrar se venderÃ¡ a buen precio, si no os sirviera de nada.}{Oh... AsÃ­ que vos sois uno de esos. Bien, estoy seguro que cualquier cosa que podÃ¡is encontrar se venderÃ¡ a buen precio, si no os sirviera de nada.}{}{}{}{}
+{96}{De acuerdo entonces. Lo harÃ©.}{}{5}{}{30}{al+25, qu1131 2}
+{97}{Lo siento, pero no me interesa. Que tenga un buen dÃ­a.}{}{5}{}{0}{}
+{100}{Â¡MI NOMBRE, OTRA VEZ, ES SR. PLOUGH! Â¿QUIERES MATAR ALGUNAS RATAS?}{Â¡MI NOMBRE, OTRA VEZ, ES SR. PLOUGH! Â¿QUIERES MATAR ALGUNAS RATAS?}{}{}{}{}
 {101}{Fale.}{}{-4}{}{70}{}
 {104}{No. Yo marchar.}{}{-4}{}{0}{}
-{110}{¡Escoria insolente! ¡Te haré pagar por esto!}{¡Escoria insolente! ¡Te haré pagar por esto!}{}{}{}{}
-{120}{¿Ya habéis librado de ratas a mis almacenes?}{¿Ya habéis librado de ratas a mis almacenes?}{}{}{}{}
-{121}{No, aún no.}{}{5}{}{0}{fl 130}
-{122}{Esto... aún no.}{}{-4}{}{0}{fl 130}
-{130}{Apresuraos con vuestro trabajo, por favor, señor. Necesito librarme de este horrible lugar.}{Apresuraos con vuestro trabajo, por favor, señora. Necesito librarme de este horrible lugar.}{}{}{}{}
+{110}{Â¡Escoria insolente! Â¡Te harÃ© pagar por esto!}{Â¡Escoria insolente! Â¡Te harÃ© pagar por esto!}{}{}{}{}
+{120}{Â¿Ya habÃ©is librado de ratas a mis almacenes?}{Â¿Ya habÃ©is librado de ratas a mis almacenes?}{}{}{}{}
+{121}{No, aÃºn no.}{}{5}{}{0}{fl 130}
+{122}{Esto... aÃºn no.}{}{-4}{}{0}{fl 130}
+{130}{Apresuraos con vuestro trabajo, por favor, seÃ±or. Necesito librarme de este horrible lugar.}{Apresuraos con vuestro trabajo, por favor, seÃ±ora. Necesito librarme de este horrible lugar.}{}{}{}{}
 

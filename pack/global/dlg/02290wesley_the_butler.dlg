@@ -1,55 +1,55 @@
-{1}{Saludos, señor.  ¿Puedo ser de ayuda?}{Saludos, señor.  ¿Puedo ser de ayuda?}{}{}{}{}
-{2}{Sí.  ¿Puedo preguntar quién sois?}{}{5}{me 0}{8}{}
-{3}{Hola, Wesley.  ¿Tenéis un momento?}{}{5}{me 1}{16}{}
-{4}{Eh... ¡hola!  ¿Quién tú?}{}{-4}{me 0}{8}{}
-{5}{Hola, ¡Westy!}{}{-4}{me 1}{13}{}
+{1}{Saludos, seÃ±or.  Â¿Puedo ser de ayuda?}{Saludos, seÃ±or.  Â¿Puedo ser de ayuda?}{}{}{}{}
+{2}{SÃ­.  Â¿Puedo preguntar quiÃ©n sois?}{}{5}{me 0}{8}{}
+{3}{Hola, Wesley.  Â¿TenÃ©is un momento?}{}{5}{me 1}{16}{}
+{4}{Eh... Â¡hola!  Â¿QuiÃ©n tÃº?}{}{-4}{me 0}{8}{}
+{5}{Hola, Â¡Westy!}{}{-4}{me 1}{13}{}
 {6}{E:}{}{1}{me 1}{}{}
-{8}{Por supuesto, señor.  Soy Wesley Carrington, el Mayordomo de la familia Misk.}{Por supuesto, señora.  Soy Wesley Carrington, el Mayordomo de la familia Misk.}{}{}{}{}
-{9}{Ya veo.  ¿Puedo haceros unas cuantas preguntas, Wesley?}{}{5}{}{16}{}
-{10}{¡Hula!  ¿Yo preguntar algunas preguntas Westy?}{}{-4}{}{13}{}
+{8}{Por supuesto, seÃ±or.  Soy Wesley Carrington, el Mayordomo de la familia Misk.}{Por supuesto, seÃ±ora.  Soy Wesley Carrington, el Mayordomo de la familia Misk.}{}{}{}{}
+{9}{Ya veo.  Â¿Puedo haceros unas cuantas preguntas, Wesley?}{}{5}{}{16}{}
+{10}{Â¡Hula!  Â¿Yo preguntar algunas preguntas Westy?}{}{-4}{}{13}{}
 {11}{E:}{}{1}{}{0}{}
-{13}{[Levanta la cabeza, obviamente disgustado por tu falta de intelecto.]  Lo siento , señor.  Pero tengo algo que hacer en otra parte.  Buenos días.}{[Levanta la cabeza, obviamente disgustado por tu falta de intelecto.]  Lo siento , señora.  Pero tengo algo que hacer en otra parte.  Buenos días.  Buenos días.}{}{}{}{}
+{13}{[Levanta la cabeza, obviamente disgustado por tu falta de intelecto.]  Lo siento , seÃ±or.  Pero tengo algo que hacer en otra parte.  Buenos dÃ­as.}{[Levanta la cabeza, obviamente disgustado por tu falta de intelecto.]  Lo siento , seÃ±ora.  Pero tengo algo que hacer en otra parte.  Buenos dÃ­as.  Buenos dÃ­as.}{}{}{}{}
 {14}{E:}{}{1}{}{0}{}
-{16}{Por supuesto, señor...}{Por supuesto, señora...}{}{}{}{}
-{17}{¿Dónde puedo encontrar al Sr. Victor Misk?}{}{5}{gf2521 0, lf1 0}{30}{lf1 1}
+{16}{Por supuesto, seÃ±or...}{Por supuesto, seÃ±ora...}{}{}{}{}
+{17}{Â¿DÃ³nde puedo encontrar al Sr. Victor Misk?}{}{5}{gf2521 0, lf1 0}{30}{lf1 1}
 {18}{Tengo algunas preguntas sobre ese libro del Sr. Wales...}{}{5}{gf2521 1, qa1052 1}{35}{}
-{19}{No hay preguntas ahora mismo, Wesley.  Buenos días...}{}{5}{}{0}{}
-{30}{[Su cara palidece.]  ¿No os habéis enterado...?  Oh, ya veo.  Quizás deberíais hablar con la Sra. Misk.  Está en el salón, señor...}{[Su cara palidece.]  ¿No os habéis enterado...?  Oh, ya veo.  Quizás deberíais hablar con la Sra. Misk.  Está en el salón, señora...}{}{}{}{}
-{31}{Lo haré.  Gracias Wesley...}{}{5}{}{0}{}
-{35}{[Sus ojos se abren un poco más.]  ¿Queréis decir "La Maldición de T'sen-Ang"?  ¿Esa basura?  Me sorprende que tengáis la audacia de mencionar su nombre en esta casa, señor.  Especialmente sabiendo lo que eso le hizo al Sr. Misk...}{[Sus ojos se abren un poco más.]  ¿Queréis decir "La Maldición de T'sen-Ang"?  ¿Esa basura?  Me sorprende que tengáis la audacia de mencionar su nombre en esta casa, señora.  Especialmente sabiendo lo que eso le hizo al Sr. Misk...}{}{}{}{}
+{19}{No hay preguntas ahora mismo, Wesley.  Buenos dÃ­as...}{}{5}{}{0}{}
+{30}{[Su cara palidece.]  Â¿No os habÃ©is enterado...?  Oh, ya veo.  QuizÃ¡s deberÃ­ais hablar con la Sra. Misk.  EstÃ¡ en el salÃ³n, seÃ±or...}{[Su cara palidece.]  Â¿No os habÃ©is enterado...?  Oh, ya veo.  QuizÃ¡s deberÃ­ais hablar con la Sra. Misk.  EstÃ¡ en el salÃ³n, seÃ±ora...}{}{}{}{}
+{31}{Lo harÃ©.  Gracias Wesley...}{}{5}{}{0}{}
+{35}{[Sus ojos se abren un poco mÃ¡s.]  Â¿QuerÃ©is decir "La MaldiciÃ³n de T'sen-Ang"?  Â¿Esa basura?  Me sorprende que tengÃ¡is la audacia de mencionar su nombre en esta casa, seÃ±or.  Especialmente sabiendo lo que eso le hizo al Sr. Misk...}{[Sus ojos se abren un poco mÃ¡s.]  Â¿QuerÃ©is decir "La MaldiciÃ³n de T'sen-Ang"?  Â¿Esa basura?  Me sorprende que tengÃ¡is la audacia de mencionar su nombre en esta casa, seÃ±ora.  Especialmente sabiendo lo que eso le hizo al Sr. Misk...}{}{}{}{}
 {36}{Perdonadme, pero estoy investigando el asunto para la Sra. Misk...}{}{5}{}{40}{}
-{40}{[Te dirige una dura mirada.]  ¿Estáis insinuando que puede que yo haya tenido algo que ver con eso, señor...?}{[Te dirige una dura mirada.]  ¿Estáis insinuando que puede que yo haya tenido algo que ver con eso, señora...?}{}{}{}{lf5 1}
-{41}{No he dicho eso, Wesley.  Quizás vos podáis ayudarme...}{}{5}{gf2520 0}{45}{re +5}
-{42}{Parecéis terriblemente nervioso por la situación, Wesley...}{}{5}{gf2520 0}{55}{re -10}
-{43}{¿Qué podéis contarme sobre Elmer Burbottom, Wesley?}{}{5}{gf2520 1}{69}{}
-{44}{Por supuesto que no.  Me despido de vos, señor...}{}{5}{gf2520 0}{0}{}
-{45}{[Parece aliviado.]  Bien, bien.  He sido un sirviente leal de los Misk durante muchos años.  Odiaría pensar que la Sra. Misk no confiara ya en mí...}{[Parece aliviado.]  Bien, bien.  He sido un sirviente leal de los Misk durante muchos años.  Odiaría pensar que la Sra. Misk no confiara ya en mí...}{}{}{}{}
-{46}{Mmmm.  ¿Hay algo que sepáis que pueda ayudarme?}{}{5}{}{49}{}
-{49}{[Mira a todas partes, bajando la voz.]  Yo no soy quién para hablar mal de la gente, pero si estáis buscando un lugar para empezar vuestra búsqueda, yo no iría más allá de Brinda, la criada.  Puede que no lo parezca, pero es... [está casi susurrando...] una SEMI-ORCA.  Nunca se sabe...}{[Mira a todas partes, bajando la voz.]  Yo no soy quién para hablar mal de la gente, pero si estáis buscando un lugar para empezar vuestra búsqueda, yo no iría más allá de Brinda, la criada.  Puede que no lo parezca, pero es... [está casi susurrando...] una SEMI-ORCA.  Nunca se sabe...}{}{}{}{}
-{50}{Una teoría interesante, Wesley.  ¿Hay algo más que podáis contarme?}{}{5}{}{52}{}
-{52}{No.  Sólo que me pone furioso que alguien traicionara al Sr. Misk.  Espero que descubráis al grupo responsable...}{No.  Solo es que me pone furioso que alguien traicionara al Sr. Misk.  Espero que descubráis al grupo responsable...}{}{}{}{lf3 1}
-{53}{Haré todo lo que esté en mi mano, Wesley.  Buenos días...}{}{5}{}{0}{}
-{55}{¡Cómo OS ATREVÉIS, señor!  ¡He sido un sirviente leal de los Misk durante muchos años!  ¡Nunca los traicionaría!  ¡Jamás!}{¡Cómo OS ATREVÉIS, señora!  ¡He sido un sirviente leal de los Misk durante muchos años!  ¡Nunca los traicionaría!  ¡Jamás!}{}{}{}{}
-{56}{Perdonadme, Wesley.  No quería acusaros...}{}{5}{}{58}{}
+{40}{[Te dirige una dura mirada.]  Â¿EstÃ¡is insinuando que puede que yo haya tenido algo que ver con eso, seÃ±or...?}{[Te dirige una dura mirada.]  Â¿EstÃ¡is insinuando que puede que yo haya tenido algo que ver con eso, seÃ±ora...?}{}{}{}{lf5 1}
+{41}{No he dicho eso, Wesley.  QuizÃ¡s vos podÃ¡is ayudarme...}{}{5}{gf2520 0}{45}{re +5}
+{42}{ParecÃ©is terriblemente nervioso por la situaciÃ³n, Wesley...}{}{5}{gf2520 0}{55}{re -10}
+{43}{Â¿QuÃ© podÃ©is contarme sobre Elmer Burbottom, Wesley?}{}{5}{gf2520 1}{69}{}
+{44}{Por supuesto que no.  Me despido de vos, seÃ±or...}{}{5}{gf2520 0}{0}{}
+{45}{[Parece aliviado.]  Bien, bien.  He sido un sirviente leal de los Misk durante muchos aÃ±os.  OdiarÃ­a pensar que la Sra. Misk no confiara ya en mÃ­...}{[Parece aliviado.]  Bien, bien.  He sido un sirviente leal de los Misk durante muchos aÃ±os.  OdiarÃ­a pensar que la Sra. Misk no confiara ya en mÃ­...}{}{}{}{}
+{46}{Mmmm.  Â¿Hay algo que sepÃ¡is que pueda ayudarme?}{}{5}{}{49}{}
+{49}{[Mira a todas partes, bajando la voz.]  Yo no soy quiÃ©n para hablar mal de la gente, pero si estÃ¡is buscando un lugar para empezar vuestra bÃºsqueda, yo no irÃ­a mÃ¡s allÃ¡ de Brinda, la criada.  Puede que no lo parezca, pero es... [estÃ¡ casi susurrando...] una SEMI-ORCA.  Nunca se sabe...}{[Mira a todas partes, bajando la voz.]  Yo no soy quiÃ©n para hablar mal de la gente, pero si estÃ¡is buscando un lugar para empezar vuestra bÃºsqueda, yo no irÃ­a mÃ¡s allÃ¡ de Brinda, la criada.  Puede que no lo parezca, pero es... [estÃ¡ casi susurrando...] una SEMI-ORCA.  Nunca se sabe...}{}{}{}{}
+{50}{Una teorÃ­a interesante, Wesley.  Â¿Hay algo mÃ¡s que podÃ¡is contarme?}{}{5}{}{52}{}
+{52}{No.  SÃ³lo que me pone furioso que alguien traicionara al Sr. Misk.  Espero que descubrÃ¡is al grupo responsable...}{No.  Solo es que me pone furioso que alguien traicionara al Sr. Misk.  Espero que descubrÃ¡is al grupo responsable...}{}{}{}{lf3 1}
+{53}{HarÃ© todo lo que estÃ© en mi mano, Wesley.  Buenos dÃ­as...}{}{5}{}{0}{}
+{55}{Â¡CÃ³mo OS ATREVÃ‰IS, seÃ±or!  Â¡He sido un sirviente leal de los Misk durante muchos aÃ±os!  Â¡Nunca los traicionarÃ­a!  Â¡JamÃ¡s!}{Â¡CÃ³mo OS ATREVÃ‰IS, seÃ±ora!  Â¡He sido un sirviente leal de los Misk durante muchos aÃ±os!  Â¡Nunca los traicionarÃ­a!  Â¡JamÃ¡s!}{}{}{}{}
+{56}{Perdonadme, Wesley.  No querÃ­a acusaros...}{}{5}{}{58}{}
 {57}{El dinero puede ayudar a un hombre a olvidar muchas cosas, Wesley...}{}{5}{}{60}{}
-{58}{[Parece relajarse un poco.]  Bueno, tenéis que entender que me emocione.  Yo apreciaba mucho al Sr.Misk... Fue un patrón muy comprensivo y justo.  Lo echaré mucho de menos...}{[Parece relajarse un poco.]  Bueno, tenéis que entender que me emocione.  Yo apreciaba mucho al Sr.Misk... Fue un patrón muy comprensivo y justo.  Lo echaré mucho de menos...}{}{}{}{}
-{59}{No me cabe duda.  ¿Hay algo que sepáis que pueda ayudarme?}{}{5}{}{49}{}
-{60}{[Ves el odio en sus ojos.]  Señor, os recomiendo que os despidáis aquí, ahora mismo.  De lo contrario, no me responsabilizaré de lo que pueda hacer.  No admitiré ni toleraré tales palabras traicioneras de nadie... Soy, y siempre he sido, leal a los Misk.  Ahora por favor marchaos...}{[Ves el odio en sus ojos.]  Señora, os recomiendo que os despidáis aquí, ahora mismo.  De lo contrario, no me responsabilizaré de lo que pueda hacer.  No admitiré ni toleraré tales palabras traicioneras de nadie... Soy, y siempre he sido, leal a los Misk.  Ahora por favor marchaos...}{}{}{}{lf2 1}
-{61}{De acuerdo, Wesley.  Investigaré el asunto.  Buenos días...}{}{5}{}{0}{}
-{62}{Desde luego espero que el alma de Victor valiese el precio de tu traición...}{}{5}{}{}{co, fl 65}
-{63}{Por favor, abandonad esta casa, señor...}{ Por favor, abandonad esta casa, señora...}{}{}{}{}
-{64}{Os deseo suerte en vuestra búsqueda, señor...}{Os deseo suerte en vuestra búsqueda, señora...}{}{}{}{}
-{65}{¡Enséñame esos puños, cretino!  ¡Te daré una lección que tardarás en olvidar!}{¡Enséñame esos puños, cretina!  ¡Te daré una lección que tardarás en olvidar!}{}{}{}{}
-{66}{¿Sí?  ¿En qué puedo ayudaros, señor?}{¿Sí?  ¿En qué puedo ayudaros, señora?}{}{}{}{}
-{67}{¿Qué podéis decirme de Elmer Burbottom, Wesley?}{}{5}{}{69}{}
-{69}{[De pronto parece muy preocupado.]  ¿Q--Qué?  ¿Cómo os...? [Su expresión se endurece.]  ¿Habéis estado revisando mis efectos personales, señor?  ¿Vais a obligarme a llamar a las autoridades, señor?}{[De pronto parece muy preocupado.]  ¿Q--Qué?  ¿Cómo os...? [Su expresión se endurece.]  ¿Habéis estado revisando mis efectos personales, señora?  ¿Vais a obligarme a llamar a las autoridades, señora?}{}{}{}{}
-{70}{Simplemente contestad a la pregunta, Wesley.  ¿Quién es él?}{}{5}{}{74}{re -5}
-{71}{He estado preguntando por ahí.  ¿Tenéis algo de lo que preocuparos?}{}{5}{}{77}{re -5}
-{72}{Quizás me haya pasado de la raya.  Buenos días, Wesley...}{}{5}{}{80}{}
-{74}{No, señor.  Si alguna vez averiguo que habéis estado revisando mis cosas otra vez, llamaré a la Guardia Real y haré que os atraviesen con sus espadas en el acto.  Ahora, no tengo nada más que deciros.  Marchaos, por favor.  AHORA.}{No, señora.  Si alguna vez averiguo que habéis estado revisando mis cosas otra vez, llamaré a la Guardia Real y haré que os atraviesen con sus espadas en el acto.  Ahora, no tengo nada más que deciros.  Marchaos, por favor.  AHORA.}{}{}{}{lf4 1}
-{75}{Tengo el convencimiento de que volveremos a vernos otra vez, Wesley.  Buenos días...}{}{5}{}{0}{}
-{77}{Eh... nada.  Nada de nada.  Simplemente no aprecio vuestras acusaciones, señor.  Y no me gusta que andéis mirando mis efectos personales, señor.  Os recomiendo que no lo volváis a hacer.  Bien, ya no tenemos nada más que hablar.  Abandonad esta casa, por favor.  AHORA.}{Eh... nada.  Nada de nada.  Simplemente no aprecio vuestras acusaciones, señora.   Y no me gusta que andéis mirando mis efectos personales, señora.  Os recomiendo que no lo volváis a hacer.  Bien, ya no tenemos nada más que hablar.  Abandonad esta casa, por favor.  AHORA.}{}{}{}{lf4 1}
-{78}{Tengo el convencimiento de que volveremos a vernos otra vez, Wesley.  Buenos días...}{}{5}{}{0}{}
-{80}{Está más que claro que eso es lo que habéis hecho, señor.  Por favor abandonad esta casa.  AHORA.}{Está más que claro que eso es lo que habéis hecho, señora.  Por favor abandonad esta casa.  AHORA.  Por favor abandonad esta casa.  AHORA.}{}{}{}{lf4 1}
+{58}{[Parece relajarse un poco.]  Bueno, tenÃ©is que entender que me emocione.  Yo apreciaba mucho al Sr.Misk... Fue un patrÃ³n muy comprensivo y justo.  Lo echarÃ© mucho de menos...}{[Parece relajarse un poco.]  Bueno, tenÃ©is que entender que me emocione.  Yo apreciaba mucho al Sr.Misk... Fue un patrÃ³n muy comprensivo y justo.  Lo echarÃ© mucho de menos...}{}{}{}{}
+{59}{No me cabe duda.  Â¿Hay algo que sepÃ¡is que pueda ayudarme?}{}{5}{}{49}{}
+{60}{[Ves el odio en sus ojos.]  SeÃ±or, os recomiendo que os despidÃ¡is aquÃ­, ahora mismo.  De lo contrario, no me responsabilizarÃ© de lo que pueda hacer.  No admitirÃ© ni tolerarÃ© tales palabras traicioneras de nadie... Soy, y siempre he sido, leal a los Misk.  Ahora por favor marchaos...}{[Ves el odio en sus ojos.]  SeÃ±ora, os recomiendo que os despidÃ¡is aquÃ­, ahora mismo.  De lo contrario, no me responsabilizarÃ© de lo que pueda hacer.  No admitirÃ© ni tolerarÃ© tales palabras traicioneras de nadie... Soy, y siempre he sido, leal a los Misk.  Ahora por favor marchaos...}{}{}{}{lf2 1}
+{61}{De acuerdo, Wesley.  InvestigarÃ© el asunto.  Buenos dÃ­as...}{}{5}{}{0}{}
+{62}{Desde luego espero que el alma de Victor valiese el precio de tu traiciÃ³n...}{}{5}{}{}{co, fl 65}
+{63}{Por favor, abandonad esta casa, seÃ±or...}{ Por favor, abandonad esta casa, seÃ±ora...}{}{}{}{}
+{64}{Os deseo suerte en vuestra bÃºsqueda, seÃ±or...}{Os deseo suerte en vuestra bÃºsqueda, seÃ±ora...}{}{}{}{}
+{65}{Â¡EnsÃ©Ã±ame esos puÃ±os, cretino!  Â¡Te darÃ© una lecciÃ³n que tardarÃ¡s en olvidar!}{Â¡EnsÃ©Ã±ame esos puÃ±os, cretina!  Â¡Te darÃ© una lecciÃ³n que tardarÃ¡s en olvidar!}{}{}{}{}
+{66}{Â¿SÃ­?  Â¿En quÃ© puedo ayudaros, seÃ±or?}{Â¿SÃ­?  Â¿En quÃ© puedo ayudaros, seÃ±ora?}{}{}{}{}
+{67}{Â¿QuÃ© podÃ©is decirme de Elmer Burbottom, Wesley?}{}{5}{}{69}{}
+{69}{[De pronto parece muy preocupado.]  Â¿Q--QuÃ©?  Â¿CÃ³mo os...? [Su expresiÃ³n se endurece.]  Â¿HabÃ©is estado revisando mis efectos personales, seÃ±or?  Â¿Vais a obligarme a llamar a las autoridades, seÃ±or?}{[De pronto parece muy preocupado.]  Â¿Q--QuÃ©?  Â¿CÃ³mo os...? [Su expresiÃ³n se endurece.]  Â¿HabÃ©is estado revisando mis efectos personales, seÃ±ora?  Â¿Vais a obligarme a llamar a las autoridades, seÃ±ora?}{}{}{}{}
+{70}{Simplemente contestad a la pregunta, Wesley.  Â¿QuiÃ©n es Ã©l?}{}{5}{}{74}{re -5}
+{71}{He estado preguntando por ahÃ­.  Â¿TenÃ©is algo de lo que preocuparos?}{}{5}{}{77}{re -5}
+{72}{QuizÃ¡s me haya pasado de la raya.  Buenos dÃ­as, Wesley...}{}{5}{}{80}{}
+{74}{No, seÃ±or.  Si alguna vez averiguo que habÃ©is estado revisando mis cosas otra vez, llamarÃ© a la Guardia Real y harÃ© que os atraviesen con sus espadas en el acto.  Ahora, no tengo nada mÃ¡s que deciros.  Marchaos, por favor.  AHORA.}{No, seÃ±ora.  Si alguna vez averiguo que habÃ©is estado revisando mis cosas otra vez, llamarÃ© a la Guardia Real y harÃ© que os atraviesen con sus espadas en el acto.  Ahora, no tengo nada mÃ¡s que deciros.  Marchaos, por favor.  AHORA.}{}{}{}{lf4 1}
+{75}{Tengo el convencimiento de que volveremos a vernos otra vez, Wesley.  Buenos dÃ­as...}{}{5}{}{0}{}
+{77}{Eh... nada.  Nada de nada.  Simplemente no aprecio vuestras acusaciones, seÃ±or.  Y no me gusta que andÃ©is mirando mis efectos personales, seÃ±or.  Os recomiendo que no lo volvÃ¡is a hacer.  Bien, ya no tenemos nada mÃ¡s que hablar.  Abandonad esta casa, por favor.  AHORA.}{Eh... nada.  Nada de nada.  Simplemente no aprecio vuestras acusaciones, seÃ±ora.   Y no me gusta que andÃ©is mirando mis efectos personales, seÃ±ora.  Os recomiendo que no lo volvÃ¡is a hacer.  Bien, ya no tenemos nada mÃ¡s que hablar.  Abandonad esta casa, por favor.  AHORA.}{}{}{}{lf4 1}
+{78}{Tengo el convencimiento de que volveremos a vernos otra vez, Wesley.  Buenos dÃ­as...}{}{5}{}{0}{}
+{80}{EstÃ¡ mÃ¡s que claro que eso es lo que habÃ©is hecho, seÃ±or.  Por favor abandonad esta casa.  AHORA.}{EstÃ¡ mÃ¡s que claro que eso es lo que habÃ©is hecho, seÃ±ora.  Por favor abandonad esta casa.  AHORA.  Por favor abandonad esta casa.  AHORA.}{}{}{}{lf4 1}
 {81}{E:}{}{5}{}{0}{}
 

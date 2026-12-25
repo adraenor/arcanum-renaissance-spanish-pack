@@ -1,112 +1,112 @@
 {1}{G:}{G:}{}{}{}{ }
-{2}{¿Hay alguna aventura que llevar a cabo por estos lares?}{}{5}{qu1008 0, re 41}{10}{ }
-{3}{He decidido registrar la casa del científico por encargo vuestro.}{}{5}{qu1008 1}{50}{qu1008 2 }
-{4}{Todavía tengo que recuperar vuestra armadura.}{}{5}{ni 2803, qu1008 2}{90}{ }
+{2}{Â¿Hay alguna aventura que llevar a cabo por estos lares?}{}{5}{qu1008 0, re 41}{10}{ }
+{3}{He decidido registrar la casa del cientÃ­fico por encargo vuestro.}{}{5}{qu1008 1}{50}{qu1008 2 }
+{4}{TodavÃ­a tengo que recuperar vuestra armadura.}{}{5}{ni 2803, qu1008 2}{90}{ }
 {5}{Tengo vuestra armadura.}{}{5}{qu1008 2, in 2803}{100}{ }
-{6}{Por favor, señor, perdonadme.}{}{5}{re-40, ch-9}{215}{re45 }
-{7}{¿Con permiso?}{}{5}{re-40, ch10}{226}{re50 }
-{8}{Si volvéis a proferir insultos hacia mi persona, ésas serán las últimas palabras que pronunciéis.}{}{5}{re-40, ch-9, sk2 8}{240}{re45 }
+{6}{Por favor, seÃ±or, perdonadme.}{}{5}{re-40, ch-9}{215}{re45 }
+{7}{Â¿Con permiso?}{}{5}{re-40, ch10}{226}{re50 }
+{8}{Si volvÃ©is a proferir insultos hacia mi persona, Ã©sas serÃ¡n las Ãºltimas palabras que pronunciÃ©is.}{}{5}{re-40, ch-9, sk2 8}{240}{re45 }
 {9}{E:}{}{1}{}{0}{ }
-{10}{Es curioso que vos lo preguntéis. Tengo un pequeño problema...}{Es curioso que vos lo preguntéis. Tengo un pequeño problema...}{}{}{}{ }
-{11}{Dejadme adivinar. Necesitáis mi ayuda.}{}{5}{}{80}{re -5 }
-{12}{Eso es evidente con sólo miraros.}{}{5}{sk2 -7}{80}{re-15 }
+{10}{Es curioso que vos lo preguntÃ©is. Tengo un pequeÃ±o problema...}{Es curioso que vos lo preguntÃ©is. Tengo un pequeÃ±o problema...}{}{}{}{ }
+{11}{Dejadme adivinar. NecesitÃ¡is mi ayuda.}{}{5}{}{80}{re -5 }
+{12}{Eso es evidente con sÃ³lo miraros.}{}{5}{sk2 -7}{80}{re-15 }
 {13}{Estoy escuchando.}{}{5}{}{20}{ }
-{14}{Eso es evidente con sólo miraros.}{}{5}{sk2 8}{250}{ }
+{14}{Eso es evidente con sÃ³lo miraros.}{}{5}{sk2 8}{250}{ }
 {19}{E:}{}{1}{}{0}{ }
-{20}{Hay un científico bastante excéntrico que vive aquí, en el pueblo. No se le ha visto el pelo desde hace quince días.}{Hay un científico bastante excéntrico que vive aquí, en el pueblo. No se le ha visto el pelo desde hace quince días.}{}{}{}{ }
-{21}{¿Y qué tiene eso que ver con vos?}{}{5}{}{30}{ }
-{30}{Yo había contratado a este compañero para que utilizara su "tecnología" para mejorar una vieja armadura de placas que tenía.}{Yo había contratado a este compañero para que utilizara su "tecnología" para mejorar una vieja armadura de placas que tenía.}{}{}{}{ }
-{31}{¿Por qué necesitas mi ayuda?}{}{5}{}{200}{ }
-{40}{Es demasiado difícil para mí, pero alguien de vuestro ingenio podría entrar en su casa y sacar mi armadura.}{Es demasiado difícil para mí, pero una mujer de vuestro ingenio podría entrar en su casa y sacar mi armadura.}{}{}{}{qu1008 1 }
-{41}{¿Y qué saco yo de todo esto?}{}{5}{}{50}{ }
-{42}{Olvídalo. Parece una trampa.}{}{5}{}{60}{ }
-{50}{Os daré 200 monedas por recuperar mi armadura.}{Os daré 200 monedas por recuperar mi armadura.}{}{}{}{ }
-{51}{Va en contra de mi sentido común, pero lo haré.}{}{5}{}{70}{qu1008 2 }
+{20}{Hay un cientÃ­fico bastante excÃ©ntrico que vive aquÃ­, en el pueblo. No se le ha visto el pelo desde hace quince dÃ­as.}{Hay un cientÃ­fico bastante excÃ©ntrico que vive aquÃ­, en el pueblo. No se le ha visto el pelo desde hace quince dÃ­as.}{}{}{}{ }
+{21}{Â¿Y quÃ© tiene eso que ver con vos?}{}{5}{}{30}{ }
+{30}{Yo habÃ­a contratado a este compaÃ±ero para que utilizara su "tecnologÃ­a" para mejorar una vieja armadura de placas que tenÃ­a.}{Yo habÃ­a contratado a este compaÃ±ero para que utilizara su "tecnologÃ­a" para mejorar una vieja armadura de placas que tenÃ­a.}{}{}{}{ }
+{31}{Â¿Por quÃ© necesitas mi ayuda?}{}{5}{}{200}{ }
+{40}{Es demasiado difÃ­cil para mÃ­, pero alguien de vuestro ingenio podrÃ­a entrar en su casa y sacar mi armadura.}{Es demasiado difÃ­cil para mÃ­, pero una mujer de vuestro ingenio podrÃ­a entrar en su casa y sacar mi armadura.}{}{}{}{qu1008 1 }
+{41}{Â¿Y quÃ© saco yo de todo esto?}{}{5}{}{50}{ }
+{42}{OlvÃ­dalo. Parece una trampa.}{}{5}{}{60}{ }
+{50}{Os darÃ© 200 monedas por recuperar mi armadura.}{Os darÃ© 200 monedas por recuperar mi armadura.}{}{}{}{ }
+{51}{Va en contra de mi sentido comÃºn, pero lo harÃ©.}{}{5}{}{70}{qu1008 2 }
 {52}{Lo siento, pero eso no basta para arriesgar mi vida.}{}{5}{}{60}{ }
-{53}{Eso no basta para arriesgar mi vida. Buenos días.}{}{5}{}{0}{ }
+{53}{Eso no basta para arriesgar mi vida. Buenos dÃ­as.}{}{5}{}{0}{ }
 {60}{Que pena. Podria haber sido provechoso para ambos.}{Que pena. Podria haber sido provechoso para ambos.}{}{}{}{ }
-{61}{Hmmm. De acuerdo, lo haré.}{}{5}{}{70}{qu1008 2 }
+{61}{Hmmm. De acuerdo, lo harÃ©.}{}{5}{}{70}{qu1008 2 }
 {62}{E:}{}{5}{}{0}{ }
-{70}{¡Bien hecho! Os estaré esperando aquí a que regreséis.}{¡Bien hecho! Os estaré esperando aquí a que regreséis.}{}{}{}{ }
+{70}{Â¡Bien hecho! Os estarÃ© esperando aquÃ­ a que regresÃ©is.}{Â¡Bien hecho! Os estarÃ© esperando aquÃ­ a que regresÃ©is.}{}{}{}{ }
 {71}{E:}{}{5}{}{0}{ }
-{80}{No hay necesidad ni de vuestra sarcástica actitud, ni de los comentarios que la acompañan, señor.}{No hay necesidad ni de vuestra sarcástica actitud, ni de los comentarios que la acompañan, señora.}{}{}{}{ }
-{81}{Mis disculpas.  ¿Cuál es vuestro problema?}{}{5}{}{20}{ }
-{82}{¿Y qué os parece una paliza de acompañamiento?}{}{5}{}{0}{fl 210 ,co}
+{80}{No hay necesidad ni de vuestra sarcÃ¡stica actitud, ni de los comentarios que la acompaÃ±an, seÃ±or.}{No hay necesidad ni de vuestra sarcÃ¡stica actitud, ni de los comentarios que la acompaÃ±an, seÃ±ora.}{}{}{}{ }
+{81}{Mis disculpas.  Â¿CuÃ¡l es vuestro problema?}{}{5}{}{20}{ }
+{82}{Â¿Y quÃ© os parece una paliza de acompaÃ±amiento?}{}{5}{}{0}{fl 210 ,co}
 {83}{E:}{}{5}{}{0}{ }
 {90}{Mantenedme al tanto de vuestros progresos.}{Mantenedme al tanto de vuestros progresos.}{}{}{}{ }
 {91}{E:}{}{5}{}{0}{ }
-{100}{¡Excelente! Dádmela.}{¡Excelente! Dádmela.}{}{}{}{ }
-{101}{Aquí está.}{}{5}{}{110}{in 2803, qu1008 4 }
-{102}{Abrirse paso por allí valía más de 200 monedas.}{}{5}{ha4}{120}{ }
-{103}{He decidido quedármela.}{}{5}{}{160}{re-15 }
-{110}{Y aquí están vuestras 200 monedas. Buenos días, señor.}{Y aquí están vuestras 200 monedas. Buenos días, señora.}{}{}{}{$$200 }
+{100}{Â¡Excelente! DÃ¡dmela.}{Â¡Excelente! DÃ¡dmela.}{}{}{}{ }
+{101}{AquÃ­ estÃ¡.}{}{5}{}{110}{in 2803, qu1008 4 }
+{102}{Abrirse paso por allÃ­ valÃ­a mÃ¡s de 200 monedas.}{}{5}{ha4}{120}{ }
+{103}{He decidido quedÃ¡rmela.}{}{5}{}{160}{re-15 }
+{110}{Y aquÃ­ estÃ¡n vuestras 200 monedas. Buenos dÃ­as, seÃ±or.}{Y aquÃ­ estÃ¡n vuestras 200 monedas. Buenos dÃ­as, seÃ±ora.}{}{}{}{$$200 }
 {111}{A:}{}{5}{}{0}{ }
-{120}{¡Claro que sí! Os daré 300 monedas por vuestros esfuerzos. Entregadme la armadura ya, por favor.}{¡Claro que sí! Os daré 300 monedas por vuestros esfuerzos. Entregadme la armadura ya, por favor.}{}{}{}{ }
-{121}{Aquí está.}{}{5}{}{140}{in 2803, qu1008 4 }
-{122}{He decidido quedármela.}{}{5}{}{170}{ }
-{123}{Creo que podría conseguir 400 monedas en una armería.}{}{5}{ha8}{130}{ }
-{130}{Que sean 400, entonces. Pero es mi última oferta.}{Que sean 400, entonces. Pero es mi última oferta.}{}{}{}{ }
-{131}{Tenéis un trato por vos mismo..}{}{5}{}{150}{in 2803, qu1008 4 }
-{132}{He decidido quedármela, después de todo.}{}{5}{}{0}{fl 210 ,co}
-{140}{Y aquí están vuestras 300 monedas. Buenos días, señor.}{Y aquí están vuestras 300 monedas. Buenos días, señora.}{}{}{}{$$300 }
+{120}{Â¡Claro que sÃ­! Os darÃ© 300 monedas por vuestros esfuerzos. Entregadme la armadura ya, por favor.}{Â¡Claro que sÃ­! Os darÃ© 300 monedas por vuestros esfuerzos. Entregadme la armadura ya, por favor.}{}{}{}{ }
+{121}{AquÃ­ estÃ¡.}{}{5}{}{140}{in 2803, qu1008 4 }
+{122}{He decidido quedÃ¡rmela.}{}{5}{}{170}{ }
+{123}{Creo que podrÃ­a conseguir 400 monedas en una armerÃ­a.}{}{5}{ha8}{130}{ }
+{130}{Que sean 400, entonces. Pero es mi Ãºltima oferta.}{Que sean 400, entonces. Pero es mi Ãºltima oferta.}{}{}{}{ }
+{131}{TenÃ©is un trato por vos mismo..}{}{5}{}{150}{in 2803, qu1008 4 }
+{132}{He decidido quedÃ¡rmela, despuÃ©s de todo.}{}{5}{}{0}{fl 210 ,co}
+{140}{Y aquÃ­ estÃ¡n vuestras 300 monedas. Buenos dÃ­as, seÃ±or.}{Y aquÃ­ estÃ¡n vuestras 300 monedas. Buenos dÃ­as, seÃ±ora.}{}{}{}{$$300 }
 {141}{A:}{}{5}{}{0}{ }
-{150}{Y aquí están vuestras monedas. Buenos días, señor.}{Y aquí están vuestras monedas. Buenos días, señora.}{}{}{}{$$400 }
+{150}{Y aquÃ­ estÃ¡n vuestras monedas. Buenos dÃ­as, seÃ±or.}{Y aquÃ­ estÃ¡n vuestras monedas. Buenos dÃ­as, seÃ±ora.}{}{}{}{$$400 }
 {151}{A:}{}{5}{}{0}{ }
-{160}{Por favor, dádmela. Os daré 250 monedas.}{Por favor, dádmela. Os daré 250 monedas.}{}{}{}{ }
-{161}{Tenéis un trato por vos mismo..}{}{5}{}{180}{in 2803, qu1008 4 }
+{160}{Por favor, dÃ¡dmela. Os darÃ© 250 monedas.}{Por favor, dÃ¡dmela. Os darÃ© 250 monedas.}{}{}{}{ }
+{161}{TenÃ©is un trato por vos mismo..}{}{5}{}{180}{in 2803, qu1008 4 }
 {162}{N:}{}{5}{}{0}{fl 210 ,co}
-{170}{Por favor, dádmela. Os daré 350 monedas.}{Por favor, dádmela. Os daré 350 monedas.}{}{}{}{ }
-{171}{Tenéis un trato por vos mismo..}{}{5}{}{190}{in 2803, qu1008 4 }
+{170}{Por favor, dÃ¡dmela. Os darÃ© 350 monedas.}{Por favor, dÃ¡dmela. Os darÃ© 350 monedas.}{}{}{}{ }
+{171}{TenÃ©is un trato por vos mismo..}{}{5}{}{190}{in 2803, qu1008 4 }
 {172}{N:}{}{5}{}{0}{fl 210 ,co}
-{180}{Y aquí están vuestras monedas. Buenos días, señor.}{Y aquí están vuestras monedas. Buenos días, señora.}{}{}{}{$$250 }
+{180}{Y aquÃ­ estÃ¡n vuestras monedas. Buenos dÃ­as, seÃ±or.}{Y aquÃ­ estÃ¡n vuestras monedas. Buenos dÃ­as, seÃ±ora.}{}{}{}{$$250 }
 {181}{A:}{}{5}{}{0}{ }
-{190}{Y aquí están vuestras monedas. Buenos días, señor.}{Y aquí están vuestras monedas. Buenos días, señora.}{}{}{}{$$350 }
+{190}{Y aquÃ­ estÃ¡n vuestras monedas. Buenos dÃ­as, seÃ±or.}{Y aquÃ­ estÃ¡n vuestras monedas. Buenos dÃ­as, seÃ±ora.}{}{}{}{$$350 }
 {191}{A:}{}{5}{}{0}{ }
-{200}{Fui a buscarle a su casa hace dos días. Su puerta estaba abierta, así que entré. Inmediatamente me vi asaltado por toda clase de artilugios y me vi obligado a huir.}{Fui a buscarle a su casa hace dos días. Su puerta estaba abierta, así que entré. Inmediatamente me vi asaltado por toda clase de artilugios y me vi obligado a huir.}{}{}{}{ }
-{201}{¿Y esperáis que vaya allí en vuestro lugar?}{}{5}{}{40}{ }
-{202}{No tengo la necesidad de pelear contra los inventos de un científico chalado.}{}{5}{}{60}{ }
-{210}{¡Zoquete sin cultura! ¡Te arrancaré el pellejo por esto!}{¡Fulana sin cultura! ¡Te arrancaré el pellejo por esto!}{}{}{}{ }
-{215}{¿Qué quiere de mí alguien tan despreciable como vos?}{¿Qué quiere de mí una mujer tan despreciable como vos?}{}{}{}{ }
-{216}{Si pudiera hablar con vos tan sólo un momento, señor.}{}{5}{}{220}{re+5 }
-{217}{Quiero causaros una increíble cantidad de dolor.}{}{5}{}{0}{fl 210 ,co}
-{220}{Viendo que sabéis tratar a vuestros superiores con respeto, es lo menos que podría hacer para ayudaros. ¿Sobre qué deseabais hablarme?}{Viendo que sabéis tratar a vuestros superiores con respeto, es lo menos que podría hacer para ayudaros. ¿Sobre qué deseabais hablarme?}{}{}{}{ }
-{221}{¿Hay alguna aventura que llevar a cabo por estos lares?}{}{5}{qu1008 0, re 41}{10}{ }
-{222}{He decidido registrar la casa del científico por encargo vuestro.}{}{5}{qu1008 1}{50}{qu1008 2 }
-{223}{Todavía tengo que recuperar vuestra armadura.}{}{5}{ni 2803, qu1008 2}{90}{ }
+{200}{Fui a buscarle a su casa hace dos dÃ­as. Su puerta estaba abierta, asÃ­ que entrÃ©. Inmediatamente me vi asaltado por toda clase de artilugios y me vi obligado a huir.}{Fui a buscarle a su casa hace dos dÃ­as. Su puerta estaba abierta, asÃ­ que entrÃ©. Inmediatamente me vi asaltado por toda clase de artilugios y me vi obligado a huir.}{}{}{}{ }
+{201}{Â¿Y esperÃ¡is que vaya allÃ­ en vuestro lugar?}{}{5}{}{40}{ }
+{202}{No tengo la necesidad de pelear contra los inventos de un cientÃ­fico chalado.}{}{5}{}{60}{ }
+{210}{Â¡Zoquete sin cultura! Â¡Te arrancarÃ© el pellejo por esto!}{Â¡Fulana sin cultura! Â¡Te arrancarÃ© el pellejo por esto!}{}{}{}{ }
+{215}{Â¿QuÃ© quiere de mÃ­ alguien tan despreciable como vos?}{Â¿QuÃ© quiere de mÃ­ una mujer tan despreciable como vos?}{}{}{}{ }
+{216}{Si pudiera hablar con vos tan sÃ³lo un momento, seÃ±or.}{}{5}{}{220}{re+5 }
+{217}{Quiero causaros una increÃ­ble cantidad de dolor.}{}{5}{}{0}{fl 210 ,co}
+{220}{Viendo que sabÃ©is tratar a vuestros superiores con respeto, es lo menos que podrÃ­a hacer para ayudaros. Â¿Sobre quÃ© deseabais hablarme?}{Viendo que sabÃ©is tratar a vuestros superiores con respeto, es lo menos que podrÃ­a hacer para ayudaros. Â¿Sobre quÃ© deseabais hablarme?}{}{}{}{ }
+{221}{Â¿Hay alguna aventura que llevar a cabo por estos lares?}{}{5}{qu1008 0, re 41}{10}{ }
+{222}{He decidido registrar la casa del cientÃ­fico por encargo vuestro.}{}{5}{qu1008 1}{50}{qu1008 2 }
+{223}{TodavÃ­a tengo que recuperar vuestra armadura.}{}{5}{ni 2803, qu1008 2}{90}{ }
 {224}{Tengo vuestra armadura.}{}{5}{qu1008 2, in 2803}{100}{ }
 {225}{Disculpadme, debo marcharme.}{}{5}{}{0}{ }
-{226}{Disculpad mi grosería, por favor, señor. He hablado fuera de lugar. No sé en qué debía estar pensando. ¿En qué puedo ayudaros?}{Disculpad mi grosería, por favor, señora. He hablado fuera de lugar. No sé en qué debía estar pensando. ¿En qué puedo ayudaros?}{}{}{}{ }
-{227}{¿Hay alguna aventura que llevar a cabo por estos lares?}{}{5}{qu1008 0, re 41}{10}{ }
-{228}{He decidido registrar la casa del científico por encargo vuestro.}{}{5}{qu1008 1}{50}{qu1008 2 }
-{229}{Todavía tengo que recuperar vuestra armadura.}{}{5}{ni 2803, qu1008 2}{90}{ }
+{226}{Disculpad mi groserÃ­a, por favor, seÃ±or. He hablado fuera de lugar. No sÃ© en quÃ© debÃ­a estar pensando. Â¿En quÃ© puedo ayudaros?}{Disculpad mi groserÃ­a, por favor, seÃ±ora. He hablado fuera de lugar. No sÃ© en quÃ© debÃ­a estar pensando. Â¿En quÃ© puedo ayudaros?}{}{}{}{ }
+{227}{Â¿Hay alguna aventura que llevar a cabo por estos lares?}{}{5}{qu1008 0, re 41}{10}{ }
+{228}{He decidido registrar la casa del cientÃ­fico por encargo vuestro.}{}{5}{qu1008 1}{50}{qu1008 2 }
+{229}{TodavÃ­a tengo que recuperar vuestra armadura.}{}{5}{ni 2803, qu1008 2}{90}{ }
 {230}{Tengo vuestra armadura.}{}{5}{qu1008 2, in 2803}{100}{ }
 {231}{Disculpadme, debo marcharme.}{}{5}{}{0}{ }
-{240}{Por favor, señor, no me hagáis daño. No sé en podría estar pensando. ¿Hay algo que pueda hacer por vos?}{Por favor, señora, no me hagáis daño. No sé en podría estar pensando. ¿Hay algo que pueda hacer por vos?}{}{}{}{ }
-{241}{¿Hay alguna aventura que llevar a cabo por estos lares?}{}{5}{qu1008 0, re 41}{10}{ }
-{242}{He decidido registrar la casa del científico por encargo vuestro.}{}{5}{qu1008 1}{50}{qu1008 2 }
-{243}{Todavía tengo que recuperar vuestra armadura.}{}{5}{ni 2803, qu1008 2}{90}{ }
+{240}{Por favor, seÃ±or, no me hagÃ¡is daÃ±o. No sÃ© en podrÃ­a estar pensando. Â¿Hay algo que pueda hacer por vos?}{Por favor, seÃ±ora, no me hagÃ¡is daÃ±o. No sÃ© en podrÃ­a estar pensando. Â¿Hay algo que pueda hacer por vos?}{}{}{}{ }
+{241}{Â¿Hay alguna aventura que llevar a cabo por estos lares?}{}{5}{qu1008 0, re 41}{10}{ }
+{242}{He decidido registrar la casa del cientÃ­fico por encargo vuestro.}{}{5}{qu1008 1}{50}{qu1008 2 }
+{243}{TodavÃ­a tengo que recuperar vuestra armadura.}{}{5}{ni 2803, qu1008 2}{90}{ }
 {244}{Tengo vuestra armadura.}{}{5}{qu1008 2, in 2803}{100}{ }
 {245}{Me marcho.}{}{5}{}{0}{ }
 {249}{}{}{}{}{}{ }
-{250}{Je, je. Vaya broma, señor.}{Je, je. Vaya broma, señora.}{}{}{}{ }
-{251}{¿Cuál es vuestro problema?}{}{5}{}{20}{ }
-{260}{¡Ehh! ¡Esa armadura que tenéis ahí es mía!}{¡Ehh! ¡Esa armadura que tenéis ahí es mía!}{}{}{}{ }
-{261}{Sí  ¿Y qué?}{}{5}{sk2 8}{270}{ }
-{262}{Sí  ¿Y qué?}{}{5}{sk2 -7}{290}{ }
-{263}{Es cierto. Aquí está. [Se la das.]}{}{5}{}{110}{in 2803, qu1008 4 }
-{264}{Os la daré a vos por 400 monedas.}{}{5}{ha8}{280}{ }
-{270}{[Se acobarda.] Uhm... ¿Nada, nada? Es solamente que a mí me gustaría recuperarla.}{[Se acobarda.] Uhm... ¿Nada, nada? Es solamente que a mí me gustaría recuperarla.}{}{}{}{ }
-{271}{Sin duda alguna. Os costará 400 monedas.}{}{5}{}{280}{ }
-{272}{Por supuesto. Aquí está. [Se la das.]}{}{5}{}{110}{in 2803, qu1008 4 }
-{280}{¡Pero eso es el doble de lo que dije que os pagaría por ella!}{¡Pero eso es el doble de lo que dije que os pagaría por ella!}{}{}{}{ }
-{281}{Es la tarifa vigente. Podria golpearos y llevármela si quisiera.}{}{5}{}{130}{ }
-{282}{Estáis en lo cierto, me equivoqué. Aquí está. [Se la das.]}{}{5}{}{110}{in 2803, qu1008 4 }
-{290}{La cogeré por la fuerza si es necesario.}{La cogeré por la fuerza si es necesario.}{}{}{}{ }
+{250}{Je, je. Vaya broma, seÃ±or.}{Je, je. Vaya broma, seÃ±ora.}{}{}{}{ }
+{251}{Â¿CuÃ¡l es vuestro problema?}{}{5}{}{20}{ }
+{260}{Â¡Ehh! Â¡Esa armadura que tenÃ©is ahÃ­ es mÃ­a!}{Â¡Ehh! Â¡Esa armadura que tenÃ©is ahÃ­ es mÃ­a!}{}{}{}{ }
+{261}{SÃ­  Â¿Y quÃ©?}{}{5}{sk2 8}{270}{ }
+{262}{SÃ­  Â¿Y quÃ©?}{}{5}{sk2 -7}{290}{ }
+{263}{Es cierto. AquÃ­ estÃ¡. [Se la das.]}{}{5}{}{110}{in 2803, qu1008 4 }
+{264}{Os la darÃ© a vos por 400 monedas.}{}{5}{ha8}{280}{ }
+{270}{[Se acobarda.] Uhm... Â¿Nada, nada? Es solamente que a mÃ­ me gustarÃ­a recuperarla.}{[Se acobarda.] Uhm... Â¿Nada, nada? Es solamente que a mÃ­ me gustarÃ­a recuperarla.}{}{}{}{ }
+{271}{Sin duda alguna. Os costarÃ¡ 400 monedas.}{}{5}{}{280}{ }
+{272}{Por supuesto. AquÃ­ estÃ¡. [Se la das.]}{}{5}{}{110}{in 2803, qu1008 4 }
+{280}{Â¡Pero eso es el doble de lo que dije que os pagarÃ­a por ella!}{Â¡Pero eso es el doble de lo que dije que os pagarÃ­a por ella!}{}{}{}{ }
+{281}{Es la tarifa vigente. Podria golpearos y llevÃ¡rmela si quisiera.}{}{5}{}{130}{ }
+{282}{EstÃ¡is en lo cierto, me equivoquÃ©. AquÃ­ estÃ¡. [Se la das.]}{}{5}{}{110}{in 2803, qu1008 4 }
+{290}{La cogerÃ© por la fuerza si es necesario.}{La cogerÃ© por la fuerza si es necesario.}{}{}{}{ }
 {291}{Sois libre de intentarlo..}{}{5}{}{0}{fl 210 ,co}
-{292}{No hay necesidad de ello. Aquí está. [Se la das.]}{}{5}{}{110}{in 2803, qu1008 4 }
-{300}{¡Ehh! ¡Esa armadura que tiene vuestro amigo es mía!}{¡Ehh! ¡Esa armadura que tiene vuestra amiga es mía!}{}{}{}{ }
-{301}{Sí  ¿Y qué?}{}{5}{sk2 8}{270}{ }
-{302}{Sí  ¿Y qué?}{}{5}{sk2 -7}{290}{ }
-{303}{Es cierto. Aquí está. [Se la das.]}{}{5}{}{110}{in 2803, qu1008 4 }
-{304}{Os la daré a vos por 400 monedas.}{}{5}{ha8}{280}{ }
+{292}{No hay necesidad de ello. AquÃ­ estÃ¡. [Se la das.]}{}{5}{}{110}{in 2803, qu1008 4 }
+{300}{Â¡Ehh! Â¡Esa armadura que tiene vuestro amigo es mÃ­a!}{Â¡Ehh! Â¡Esa armadura que tiene vuestra amiga es mÃ­a!}{}{}{}{ }
+{301}{SÃ­  Â¿Y quÃ©?}{}{5}{sk2 8}{270}{ }
+{302}{SÃ­  Â¿Y quÃ©?}{}{5}{sk2 -7}{290}{ }
+{303}{Es cierto. AquÃ­ estÃ¡. [Se la das.]}{}{5}{}{110}{in 2803, qu1008 4 }
+{304}{Os la darÃ© a vos por 400 monedas.}{}{5}{ha8}{280}{ }
 

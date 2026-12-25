@@ -1,329 +1,329 @@
-{1}{Ah... Disculpa... Es sólo que... ¿Qué crees que estás haciendo en mi casa?}{Ah... Disculpa... Es sólo que... ¿Qué crees que estás haciendo en mi casa?}{}{}{}{}
-{2}{Disculpa la intrusión, pero esperaba que pudieras ayudarme.}{}{5}{re -35}{115}{re 20}
-{3}{DISCÚLPAME, elfo, pero yo voy al maldito lugar que me place...}{}{5}{re -35}{130}{re 10}
-{4}{Disculpa la intrusión, pero esperaba que pudieras ayudarme.}{}{5}{re 36,re -59,ra -6}{91}{re 40}
-{5}{Disculpa la intrusión, pero esperaba que pudieras ayudarme.}{}{5}{re 36,re -59,ra 6}{14}{re 50}
-{6}{Disculpa la intrusión, pero esperaba que pudieras ayudarme.}{}{5}{re 60}{11}{}
-{7}{Se me dijo que tú podrías saber donde está Qintarra... }{}{5}{qu1043 0, gf2754 1}{152}{}
-{8}{Perdóname Ya me despido.}{}{5}{}{0}{fl 89}
+{1}{Ah... Disculpa... Es sÃ³lo que... Â¿QuÃ© crees que estÃ¡s haciendo en mi casa?}{Ah... Disculpa... Es sÃ³lo que... Â¿QuÃ© crees que estÃ¡s haciendo en mi casa?}{}{}{}{}
+{2}{Disculpa la intrusiÃ³n, pero esperaba que pudieras ayudarme.}{}{5}{re -35}{115}{re 20}
+{3}{DISCÃšLPAME, elfo, pero yo voy al maldito lugar que me place...}{}{5}{re -35}{130}{re 10}
+{4}{Disculpa la intrusiÃ³n, pero esperaba que pudieras ayudarme.}{}{5}{re 36,re -59,ra -6}{91}{re 40}
+{5}{Disculpa la intrusiÃ³n, pero esperaba que pudieras ayudarme.}{}{5}{re 36,re -59,ra 6}{14}{re 50}
+{6}{Disculpa la intrusiÃ³n, pero esperaba que pudieras ayudarme.}{}{5}{re 60}{11}{}
+{7}{Se me dijo que tÃº podrÃ­as saber donde estÃ¡ Qintarra... }{}{5}{qu1043 0, gf2754 1}{152}{}
+{8}{PerdÃ³name Ya me despido.}{}{5}{}{0}{fl 89}
 {9}{Uhg.}{}{-4}{}{0}{fl 89}
-{10}{¿¿Dónde vivir elfos??}{}{-4}{ss 8,ss-8}{237}{re 20}
-{11}{¡No hay tal intrusión, amigo mío! Sólo fue que me sobresaltaste. ¿Qué puedo hacer por ti?}{¡No hay tal intrusión, amiga mía! Sólo fue que me sobresaltaste. ¿Qué puedo hacer por ti?}{}{}{}{}
+{10}{Â¿Â¿DÃ³nde vivir elfos??}{}{-4}{ss 8,ss-8}{237}{re 20}
+{11}{Â¡No hay tal intrusiÃ³n, amigo mÃ­o! SÃ³lo fue que me sobresaltaste. Â¿QuÃ© puedo hacer por ti?}{Â¡No hay tal intrusiÃ³n, amiga mÃ­a! SÃ³lo fue que me sobresaltaste. Â¿QuÃ© puedo hacer por ti?}{}{}{}{}
 {12}{K:}{}{5}{}{91}{}
 {13}{E:}{}{5}{}{0}{}
-{14}{¡El problema de tu estatura, es algo que yo no puedo solucionar, amigo mío!}{¡El problema de tu estatura, es algo que yo no puedo solucionar, amiga mía!}{}{}{}{}
-{15}{[Sarcásticamente] Eso ha sido MUY gracioso.}{}{5}{}{18}{}
-{16}{¡No voy a tolerar ese tipo de tonterías de un elfo! }{}{5}{}{21}{}
-{17}{Ya he tenido bastante de ti y de tu lengua. Adiós.}{}{5}{}{21}{}
-{18}{Eso creía... Así que, ¿qué puedo hacer por ti?}{Eso creía... Así que, ¿qué puedo hacer por ti?}{}{}{}{}
+{14}{Â¡El problema de tu estatura, es algo que yo no puedo solucionar, amigo mÃ­o!}{Â¡El problema de tu estatura, es algo que yo no puedo solucionar, amiga mÃ­a!}{}{}{}{}
+{15}{[SarcÃ¡sticamente] Eso ha sido MUY gracioso.}{}{5}{}{18}{}
+{16}{Â¡No voy a tolerar ese tipo de tonterÃ­as de un elfo! }{}{5}{}{21}{}
+{17}{Ya he tenido bastante de ti y de tu lengua. AdiÃ³s.}{}{5}{}{21}{}
+{18}{Eso creÃ­a... AsÃ­ que, Â¿quÃ© puedo hacer por ti?}{Eso creÃ­a... AsÃ­ que, Â¿quÃ© puedo hacer por ti?}{}{}{}{}
 {19}{K:}{}{5}{}{91}{}
 {20}{E:}{}{5}{}{0}{}
-{21}{No hace falta enojarse... El humor es bueno para el alma. Bien... ¿Qué puedo hacer por ti?}{No hace falta enojarse... El humor es bueno para el alma. Bien... ¿Qué puedo hacer por ti?}{}{}{}{}
+{21}{No hace falta enojarse... El humor es bueno para el alma. Bien... Â¿QuÃ© puedo hacer por ti?}{No hace falta enojarse... El humor es bueno para el alma. Bien... Â¿QuÃ© puedo hacer por ti?}{}{}{}{}
 {22}{K:}{}{5}{}{91}{}
 {23}{En verdad, me tengo que ir.}{}{5}{}{0}{re -5}
 {24}{G:}{G:}{}{}{}{}
-{25}{¿¿Dónde vivir elfos??}{}{-4}{ss 8,ss-8,qu1043 0,qu 1018 2}{237}{}
-{26}{¡Yo encontrar cosita peluda! ¡Para ti!}{}{-4}{qu1043 2,in 5612,qu 1018 2}{250}{}
-{27}{¿Dónde Gigante?}{}{-4}{qu1043 2,ni 5612,qu 1018 2}{246}{}
-{28}{¡Tomar! Enorme gigante. [Le enseñas la jaula.]}{}{-4}{qu1043 2,in 5610,lf7 0,qu 1018 2}{261}{lf7 1}
-{29}{Yo capturé al gigante. Echa un vistazo... [Le enseñas la jaula.]}{}{5}{qu1043 2,in 5610,lf7 0,qu 1018 2}{37}{lf7 1}
-{30}{Toma... Te he traído la piel...}{}{5}{qu1043 2,in 5612,qu 1018 2}{48}{}
-{31}{¿No querías esta piel?}{}{5}{lf16 1,lf17 0}{100}{lf17 1}
+{25}{Â¿Â¿DÃ³nde vivir elfos??}{}{-4}{ss 8,ss-8,qu1043 0,qu 1018 2}{237}{}
+{26}{Â¡Yo encontrar cosita peluda! Â¡Para ti!}{}{-4}{qu1043 2,in 5612,qu 1018 2}{250}{}
+{27}{Â¿DÃ³nde Gigante?}{}{-4}{qu1043 2,ni 5612,qu 1018 2}{246}{}
+{28}{Â¡Tomar! Enorme gigante. [Le enseÃ±as la jaula.]}{}{-4}{qu1043 2,in 5610,lf7 0,qu 1018 2}{261}{lf7 1}
+{29}{Yo capturÃ© al gigante. Echa un vistazo... [Le enseÃ±as la jaula.]}{}{5}{qu1043 2,in 5610,lf7 0,qu 1018 2}{37}{lf7 1}
+{30}{Toma... Te he traÃ­do la piel...}{}{5}{qu1043 2,in 5612,qu 1018 2}{48}{}
+{31}{Â¿No querÃ­as esta piel?}{}{5}{lf16 1,lf17 0}{100}{lf17 1}
 {32}{K:}{}{5}{}{91}{}
-{33}{Se me dijo que tú podrías saber donde está Qintarra...}{}{5}{qu1043 0,qu 1018 2}{152}{}
-{34}{Hablé con un zoólogo y dijo que el Gigante de Aguastranquilas es un engaño.}{}{5}{qu1043 2,gf1054 1,gf1065 0,ni 5612,qu 1018 2}{57}{}
-{35}{Hablé con un zoólogo y dijo que el Gigante de Aguastranquilas es un engaño.}{}{5}{qu1043 2,gf1054 1,gf1065 1,ni 5612,qu 1018 2}{51}{}
+{33}{Se me dijo que tÃº podrÃ­as saber donde estÃ¡ Qintarra...}{}{5}{qu1043 0,qu 1018 2}{152}{}
+{34}{HablÃ© con un zoÃ³logo y dijo que el Gigante de Aguastranquilas es un engaÃ±o.}{}{5}{qu1043 2,gf1054 1,gf1065 0,ni 5612,qu 1018 2}{57}{}
+{35}{HablÃ© con un zoÃ³logo y dijo que el Gigante de Aguastranquilas es un engaÃ±o.}{}{5}{qu1043 2,gf1054 1,gf1065 1,ni 5612,qu 1018 2}{51}{}
 {36}{E:}{}{1}{}{0}{}
-{37}{¿Por quién me has tomado? ¿Por tonto? Vas a tener que hacerlo un poco mejor que eso. ¡Como si fuera a caer en esta tomadura de pelo!}{¿Por quién me has tomado? ¿Por tonto? Vas a tener que hacerlo un poco mejor que eso. ¡Como si fuera a caer en esta tomadura de pelo!}{}{}{}{}
-{38}{¡Esto es el Gigante! Pero es que precisamente ahora está en su forma de "conejo"...}{}{5}{}{41}{}
-{39}{Toma. ¿Te convencerá esto? [Le enseñas la piel.]}{}{5}{qu1043 2,in 5612}{48}{}
-{40}{No importa, ya me voy. Adiós.}{}{5}{}{0}{}
-{41}{Mira, amigo mío.  Ya sabes lo que se tiene que hacer.  ¡Basta de tonterías! Quiero decir que, yo disfruto tanto con unas costillitas de conejo como cualquier elfo... ¡Pero esto es ridículo! Tráeme la piel y yo te daré la información que deseas...}{Mira, ricura.  Ya sabes lo que se tiene que hacer.  ¡Basta de tonterías! Quiero decir que, yo disfruto tanto con unas costillitas de conejo como cualquier elfo... ¡Pero esto es ridículo! Tráeme la piel y yo te daré la información que deseas...}{}{}{}{}
+{37}{Â¿Por quiÃ©n me has tomado? Â¿Por tonto? Vas a tener que hacerlo un poco mejor que eso. Â¡Como si fuera a caer en esta tomadura de pelo!}{Â¿Por quiÃ©n me has tomado? Â¿Por tonto? Vas a tener que hacerlo un poco mejor que eso. Â¡Como si fuera a caer en esta tomadura de pelo!}{}{}{}{}
+{38}{Â¡Esto es el Gigante! Pero es que precisamente ahora estÃ¡ en su forma de "conejo"...}{}{5}{}{41}{}
+{39}{Toma. Â¿Te convencerÃ¡ esto? [Le enseÃ±as la piel.]}{}{5}{qu1043 2,in 5612}{48}{}
+{40}{No importa, ya me voy. AdiÃ³s.}{}{5}{}{0}{}
+{41}{Mira, amigo mÃ­o.  Ya sabes lo que se tiene que hacer.  Â¡Basta de tonterÃ­as! Quiero decir que, yo disfruto tanto con unas costillitas de conejo como cualquier elfo... Â¡Pero esto es ridÃ­culo! TrÃ¡eme la piel y yo te darÃ© la informaciÃ³n que deseas...}{Mira, ricura.  Ya sabes lo que se tiene que hacer.  Â¡Basta de tonterÃ­as! Quiero decir que, yo disfruto tanto con unas costillitas de conejo como cualquier elfo... Â¡Pero esto es ridÃ­culo! TrÃ¡eme la piel y yo te darÃ© la informaciÃ³n que deseas...}{}{}{}{}
 {42}{Pero...}{}{5}{}{44}{}
-{43}{Toma. ¿Te convencerá esto? [Le enseñas la piel.]}{}{5}{qu1043 2,in 5612}{48}{}
-{44}{Y una piel de conejo teñida de azul tampoco dará el pego...}{Y una piel de conejo teñida de azul tampoco dará el pego...}{}{}{}{}
+{43}{Toma. Â¿Te convencerÃ¡ esto? [Le enseÃ±as la piel.]}{}{5}{qu1043 2,in 5612}{48}{}
+{44}{Y una piel de conejo teÃ±ida de azul tampoco darÃ¡ el pego...}{Y una piel de conejo teÃ±ida de azul tampoco darÃ¡ el pego...}{}{}{}{}
 {45}{K:}{}{5}{re 21}{91}{}
-{46}{Toma. ¿Te convencerá esto? [Le enseñas la piel.]}{}{5}{qu1043 2,in 5612}{48}{}
+{46}{Toma. Â¿Te convencerÃ¡ esto? [Le enseÃ±as la piel.]}{}{5}{qu1043 2,in 5612}{48}{}
 {47}{E:}{}{1}{}{0}{}
-{48}{[Una sincera expresión de estupefacción pasa rápidamente por su cara] ¿¡Qué!?}{[Una sincera expresión de estupefacción pasa rápidamente por su cara] ¿¡Qué!?}{}{}{}{}
-{49}{La piel que querías. Aquí está.}{}{5}{}{203}{}
-{50}{No importa. Adiós.}{}{5}{}{0}{}
-{51}{¿Un engaño? No me digas... [Esboza una ligera, casi imperceptible sonrisa]}{¿Un engaño? No me digas... [Esboza una ligera, casi imperceptible sonrisa]}{}{}{}{}
-{52}{Sí, un engaño. No me habrás estado tomando el pelo, ¿verdad?}{}{5}{}{54}{}
-{53}{¡Basta de jueguecitos! ¿Donde está Qintarra?}{}{5}{}{81}{re 20}
-{54}{[Riendo] ¡Me has pillado! ¡Pero lo has hecho realmente bien! Ven, te enseñaré dónde se encuentra Qintarra.}{[Riendo] ¡Me has pillado! ¡Pero lo has hecho realmente bien! Ven, te enseñaré dónde se encuentra Qintarra.}{}{}{}{}
+{48}{[Una sincera expresiÃ³n de estupefacciÃ³n pasa rÃ¡pidamente por su cara] Â¿Â¡QuÃ©!?}{[Una sincera expresiÃ³n de estupefacciÃ³n pasa rÃ¡pidamente por su cara] Â¿Â¡QuÃ©!?}{}{}{}{}
+{49}{La piel que querÃ­as. AquÃ­ estÃ¡.}{}{5}{}{203}{}
+{50}{No importa. AdiÃ³s.}{}{5}{}{0}{}
+{51}{Â¿Un engaÃ±o? No me digas... [Esboza una ligera, casi imperceptible sonrisa]}{Â¿Un engaÃ±o? No me digas... [Esboza una ligera, casi imperceptible sonrisa]}{}{}{}{}
+{52}{SÃ­, un engaÃ±o. No me habrÃ¡s estado tomando el pelo, Â¿verdad?}{}{5}{}{54}{}
+{53}{Â¡Basta de jueguecitos! Â¿Donde estÃ¡ Qintarra?}{}{5}{}{81}{re 20}
+{54}{[Riendo] Â¡Me has pillado! Â¡Pero lo has hecho realmente bien! Ven, te enseÃ±arÃ© dÃ³nde se encuentra Qintarra.}{[Riendo] Â¡Me has pillado! Â¡Pero lo has hecho realmente bien! Ven, te enseÃ±arÃ© dÃ³nde se encuentra Qintarra.}{}{}{}{}
 {55}{A:}{}{5}{}{0}{}
 {56}{K:}{}{5}{}{91}{}
-{57}{¡Bah! ¿Y qué puede saber un científico sobre criaturas mágicas?}{¡Bah! ¿Y qué puede saber un científico sobre criaturas mágicas?}{}{}{}{}
-{58}{Parecía muy convencido.}{}{5}{}{60}{}
-{59}{Por favor... ¡Es muy importante que encuentre Qintarra!}{}{5}{}{109}{}
-{60}{Estoy seguro de que lo estaba, pero eso no cambia nuestra situación. Todavía tienes que traerme la piel, sin tener en cuenta las opiniones erróneas de este noble zoólogo sin lugar a dudas...}{Estoy seguro de que lo estaba, pero eso no cambia nuestra situación. Todavía tienes que traerme la piel, sin tener en cuenta las opiniones erróneas de este noble zoólogo sin lugar a dudas...}{}{}{}{}
+{57}{Â¡Bah! Â¿Y quÃ© puede saber un cientÃ­fico sobre criaturas mÃ¡gicas?}{Â¡Bah! Â¿Y quÃ© puede saber un cientÃ­fico sobre criaturas mÃ¡gicas?}{}{}{}{}
+{58}{ParecÃ­a muy convencido.}{}{5}{}{60}{}
+{59}{Por favor... Â¡Es muy importante que encuentre Qintarra!}{}{5}{}{109}{}
+{60}{Estoy seguro de que lo estaba, pero eso no cambia nuestra situaciÃ³n. TodavÃ­a tienes que traerme la piel, sin tener en cuenta las opiniones errÃ³neas de este noble zoÃ³logo sin lugar a dudas...}{Estoy seguro de que lo estaba, pero eso no cambia nuestra situaciÃ³n. TodavÃ­a tienes que traerme la piel, sin tener en cuenta las opiniones errÃ³neas de este noble zoÃ³logo sin lugar a dudas...}{}{}{}{}
 {61}{K:}{}{5}{re 21}{91}{}
 {62}{E:}{}{5}{}{0}{}
-{63}{Tú otra vez. Supongo que debes tener una buena razón para molestarme de nuevo...}{Tú otra vez. Supongo que debes tener una buena razón para molestarme de nuevo...}{}{}{}{}
-{64}{¿¿Dónde vivir elfos??}{}{-4}{ss 8,ss-8, qu1043 0}{237}{}
+{63}{TÃº otra vez. Supongo que debes tener una buena razÃ³n para molestarme de nuevo...}{TÃº otra vez. Supongo que debes tener una buena razÃ³n para molestarme de nuevo...}{}{}{}{}
+{64}{Â¿Â¿DÃ³nde vivir elfos??}{}{-4}{ss 8,ss-8, qu1043 0}{237}{}
 {65}{Mira. Te traje la piel del gigante...}{}{5}{qu1043 2,in 5612}{48}{}
-{66}{¡Yo encontrar cosita peluda! ¡Para ti!}{}{-4}{qu1043 2,in 5612}{250}{}
-{67}{¿Dónde Gigante?}{}{-4}{qu1043 2,ni 5612}{246}{}
-{68}{¡Tomar! Enorme gigante. [Le enseñas la jaula.]}{}{-4}{qu1043 2,in 5610,lf7 0}{261}{}
-{69}{Yo capturé al gigante. Echa un vistazo... [Le enseñas la jaula.]}{}{5}{qu1043 2,in 5610,lf7 0}{37}{}
-{70}{Se me dijo que tú podrías saber donde está Qintarra...}{}{5}{qu1043 0}{152}{lf3 1}
-{71}{Tengo sólo una pregunta... ¿Me la podrías contestar para mí?}{}{5}{ch 10}{141}{}
-{72}{Tengo sólo una pregunta... ¿Me la podrías contestar para mí?}{}{5}{ch -9}{89}{}
-{73}{Hablé con un zoólogo y dijo que el Gigante de Aguastranquilas es un engaño.}{}{5}{qu1043 1,gf1054 1,gf1065 0,ni 5612}{57}{}
-{74}{Hablé con un zoólogo y dijo que el Gigante de Aguastranquilas es un engaño.}{}{5}{qu1043 1,gf1054 1,gf1065 1,ni 5612}{78}{}
-{75}{¿No querías esta piel?}{}{5}{lf16 1,lf17 0}{103}{lf17 1}
-{76}{Perdóname, por favor. No tengo intenciones de que seamos enemigos.}{}{5}{ch 14}{86}{}
+{66}{Â¡Yo encontrar cosita peluda! Â¡Para ti!}{}{-4}{qu1043 2,in 5612}{250}{}
+{67}{Â¿DÃ³nde Gigante?}{}{-4}{qu1043 2,ni 5612}{246}{}
+{68}{Â¡Tomar! Enorme gigante. [Le enseÃ±as la jaula.]}{}{-4}{qu1043 2,in 5610,lf7 0}{261}{}
+{69}{Yo capturÃ© al gigante. Echa un vistazo... [Le enseÃ±as la jaula.]}{}{5}{qu1043 2,in 5610,lf7 0}{37}{}
+{70}{Se me dijo que tÃº podrÃ­as saber donde estÃ¡ Qintarra...}{}{5}{qu1043 0}{152}{lf3 1}
+{71}{Tengo sÃ³lo una pregunta... Â¿Me la podrÃ­as contestar para mÃ­?}{}{5}{ch 10}{141}{}
+{72}{Tengo sÃ³lo una pregunta... Â¿Me la podrÃ­as contestar para mÃ­?}{}{5}{ch -9}{89}{}
+{73}{HablÃ© con un zoÃ³logo y dijo que el Gigante de Aguastranquilas es un engaÃ±o.}{}{5}{qu1043 1,gf1054 1,gf1065 0,ni 5612}{57}{}
+{74}{HablÃ© con un zoÃ³logo y dijo que el Gigante de Aguastranquilas es un engaÃ±o.}{}{5}{qu1043 1,gf1054 1,gf1065 1,ni 5612}{78}{}
+{75}{Â¿No querÃ­as esta piel?}{}{5}{lf16 1,lf17 0}{103}{lf17 1}
+{76}{PerdÃ³name, por favor. No tengo intenciones de que seamos enemigos.}{}{5}{ch 14}{86}{}
 {77}{E:}{}{1}{}{0}{}
-{78}{[Incrédulamente.] ¿¡Qué!? ¿Un engaño?}{[Incrédulamente.] ¿¡Qué!? ¿Un engaño?}{}{}{}{}
-{79}{Sí, eso es lo que dijo.}{}{5}{}{81}{}
-{80}{¡Ya me he hartado de tus juegos! [Le atacas]}{}{5}{}{0}{co}
-{81}{¡Ja! ¡Pues claro que era un engaño, mentecato! ¡Sólo estaba intentando librarme de ti! Ven, dame tu mapa... no sólo eres molesto sino increíblemente corto de mollera también...}{¡Ja! ¡Pues claro que era un engaño, zoquete! ¡Sólo estaba intentando librarme de ti! Ven, dame tu mapa... no sólo eres molesta sino increíblemente corta de mollera también...}{}{}{}{}
+{78}{[IncrÃ©dulamente.] Â¿Â¡QuÃ©!? Â¿Un engaÃ±o?}{[IncrÃ©dulamente.] Â¿Â¡QuÃ©!? Â¿Un engaÃ±o?}{}{}{}{}
+{79}{SÃ­, eso es lo que dijo.}{}{5}{}{81}{}
+{80}{Â¡Ya me he hartado de tus juegos! [Le atacas]}{}{5}{}{0}{co}
+{81}{Â¡Ja! Â¡Pues claro que era un engaÃ±o, mentecato! Â¡SÃ³lo estaba intentando librarme de ti! Ven, dame tu mapa... no sÃ³lo eres molesto sino increÃ­blemente corto de mollera tambiÃ©n...}{Â¡Ja! Â¡Pues claro que era un engaÃ±o, zoquete! Â¡SÃ³lo estaba intentando librarme de ti! Ven, dame tu mapa... no sÃ³lo eres molesta sino increÃ­blemente corta de mollera tambiÃ©n...}{}{}{}{}
 {82}{[Le entregas tu mapa]}{}{5}{}{84}{}
-{83}{Sacaría más satisfacción si te matara.}{}{5}{}{0}{co}
-{84}{Justo aquí. Y aquí está el paso que tendrás que tomar para llegar hasta allí. [Señala un punto en tu mapa. Luego te lo devuelve] ¡Y ahora vete de aquí! ¡No quiero volver a verte nunca más!}{Justo aquí. Y aquí está el paso que tendrás que tomar para llegar hasta allí. [Señala un punto en tu mapa. Luego te lo devuelve] ¡Y ahora vete de aquí! ¡No quiero volver a verte nunca más!}{}{}{}{mm 17, mm 6, qu1018 4, ss 9, gf2681 1}
+{83}{SacarÃ­a mÃ¡s satisfacciÃ³n si te matara.}{}{5}{}{0}{co}
+{84}{Justo aquÃ­. Y aquÃ­ estÃ¡ el paso que tendrÃ¡s que tomar para llegar hasta allÃ­. [SeÃ±ala un punto en tu mapa. Luego te lo devuelve] Â¡Y ahora vete de aquÃ­! Â¡No quiero volver a verte nunca mÃ¡s!}{Justo aquÃ­. Y aquÃ­ estÃ¡ el paso que tendrÃ¡s que tomar para llegar hasta allÃ­. [SeÃ±ala un punto en tu mapa. Luego te lo devuelve] Â¡Y ahora vete de aquÃ­! Â¡No quiero volver a verte nunca mÃ¡s!}{}{}{}{mm 17, mm 6, qu1018 4, ss 9, gf2681 1}
 {85}{E:}{}{5}{}{0}{}
-{86}{Considérate perdonado. ¿Qué puedo hacer por ti?}{Considérate perdonada. ¿Qué puedo hacer por ti?}{}{}{}{re 50}
+{86}{ConsidÃ©rate perdonado. Â¿QuÃ© puedo hacer por ti?}{ConsidÃ©rate perdonada. Â¿QuÃ© puedo hacer por ti?}{}{}{}{re 50}
 {87}{K:}{}{5}{}{91}{}
 {88}{E:}{}{5}{}{0}{}
-{89}{Te recomiendo que te vayas de aquí lo más rápido que puedas.}{Te recomiendo que te vayas de aquí lo más rápido que puedas.}{}{}{}{}
+{89}{Te recomiendo que te vayas de aquÃ­ lo mÃ¡s rÃ¡pido que puedas.}{Te recomiendo que te vayas de aquÃ­ lo mÃ¡s rÃ¡pido que puedas.}{}{}{}{}
 {90}{E:}{}{5}{}{0}{}
-{91}{¿Qué deseas saber?}{¿Qué deseas saber?}{}{}{}{}
+{91}{Â¿QuÃ© deseas saber?}{Â¿QuÃ© deseas saber?}{}{}{}{}
 {92}{C:}{}{5}{ss -7}{106}{}
-{93}{¿Podrías indicarme cómo llegar a la ciudad élfica de Qintarra?}{}{5}{ss 8,ss-8,qu1043 0,qu 1018 2}{152}{lf3 1}
-{94}{¿No podrías decirme donde está Qintarra, por favor?}{}{5}{ss 8,ss-8,qu1043 2,qu 1018 2}{109}{lf3 1}
+{93}{Â¿PodrÃ­as indicarme cÃ³mo llegar a la ciudad Ã©lfica de Qintarra?}{}{5}{ss 8,ss-8,qu1043 0,qu 1018 2}{152}{lf3 1}
+{94}{Â¿No podrÃ­as decirme donde estÃ¡ Qintarra, por favor?}{}{5}{ss 8,ss-8,qu1043 2,qu 1018 2}{109}{lf3 1}
 {95}{C:}{}{5}{ss 9}{106}{}
-{96}{¿Tú eres de la ciudad élfica de Qintarra?}{}{5}{lf1 0,lf3 1}{397}{lf1 1}
-{97}{¿Por qué vives aquí y no en Qintarra?}{}{5}{lf1 1, lf2 0,lf3 1,ra 3}{402}{lf2 1}
-{98}{¿Por qué vives aquí y no en Qintarra?}{}{5}{lf1 1, lf2 0,lf3 1,ra -3}{405}{lf2 1}
+{96}{Â¿TÃº eres de la ciudad Ã©lfica de Qintarra?}{}{5}{lf1 0,lf3 1}{397}{lf1 1}
+{97}{Â¿Por quÃ© vives aquÃ­ y no en Qintarra?}{}{5}{lf1 1, lf2 0,lf3 1,ra 3}{402}{lf2 1}
+{98}{Â¿Por quÃ© vives aquÃ­ y no en Qintarra?}{}{5}{lf1 1, lf2 0,lf3 1,ra -3}{405}{lf2 1}
 {99}{E:}{}{5}{}{0}{}
-{100}{¡Por supuesto que no! Para empezar, yo nunca la quise.}{¡Por supuesto que no! Para empezar, yo nunca la quise.}{}{}{}{}
+{100}{Â¡Por supuesto que no! Para empezar, yo nunca la quise.}{Â¡Por supuesto que no! Para empezar, yo nunca la quise.}{}{}{}{}
 {101}{K:}{}{5}{}{91}{}
 {102}{E:}{}{5}{}{0}{}
-{103}{¡NO! Nunca la quise. Y ahora te recomiendo que te vayas inmediatamente.}{¡¡NO! Nunca la quise. Y ahora te recomiendo que te vayas inmediatamente.}{}{}{}{re -5}
+{103}{Â¡NO! Nunca la quise. Y ahora te recomiendo que te vayas inmediatamente.}{Â¡Â¡NO! Nunca la quise. Y ahora te recomiendo que te vayas inmediatamente.}{}{}{}{re -5}
 {104}{K:}{}{5}{}{0}{fl 89}
 {105}{E:}{}{5}{}{0}{}
-{106}{¿Necesitas algo más?}{¿Necesitas algo más?}{}{}{}{}
+{106}{Â¿Necesitas algo mÃ¡s?}{Â¿Necesitas algo mÃ¡s?}{}{}{}{}
 {107}{K:}{}{5}{}{91}{}
 {108}{E:}{}{5}{}{0}{}
-{109}{No. Como ya dije, debes traerme la piel. Considéralo una especie de... "rito de iniciación".  [Sonríe.]}{No. Como ya dije, debes traerme la piel. Considéralo una especie de... "rito de iniciación".  [Sonríe.]}{}{}{}{}
-{110}{¿Puedes darme alguna pista de por dónde podría encontrarla?}{}{5}{}{112}{}
+{109}{No. Como ya dije, debes traerme la piel. ConsidÃ©ralo una especie de... "rito de iniciaciÃ³n".  [SonrÃ­e.]}{No. Como ya dije, debes traerme la piel. ConsidÃ©ralo una especie de... "rito de iniciaciÃ³n".  [SonrÃ­e.]}{}{}{}{}
+{110}{Â¿Puedes darme alguna pista de por dÃ³nde podrÃ­a encontrarla?}{}{5}{}{112}{}
 {111}{E:}{}{5}{}{0}{}
 {112}{Lo siento, pero tienes que actuar sin la ayuda de nadie.}{Lo siento, pero tienes que actuar sin la ayuda de nadie.}{}{}{}{}
 {113}{K:}{}{5}{}{91}{}
 {114}{E:}{}{5}{}{0}{}
-{115}{La esperanza es algo maravilloso. ¿Pero qué te hace pensar que yo ayudaría de verdad a los que son como tú?}{La esperanza es algo maravilloso. ¿Pero qué te hace pensar que yo ayudaría de verdad a los que son como tú?}{}{}{}{}
-{116}{Tal vez yo podría ayudarte...}{}{5}{}{119}{}
-{117}{¿Podría persuadirte para que me respondas una simple pregunta?}{}{5}{ps 13}{141}{}
+{115}{La esperanza es algo maravilloso. Â¿Pero quÃ© te hace pensar que yo ayudarÃ­a de verdad a los que son como tÃº?}{La esperanza es algo maravilloso. Â¿Pero quÃ© te hace pensar que yo ayudarÃ­a de verdad a los que son como tÃº?}{}{}{}{}
+{116}{Tal vez yo podrÃ­a ayudarte...}{}{5}{}{119}{}
+{117}{Â¿PodrÃ­a persuadirte para que me respondas una simple pregunta?}{}{5}{ps 13}{141}{}
 {118}{No importa. Me voy.}{}{5}{}{0}{fl 89}
-{119}{¿Qué? Yo no necesito TU ayuda. ¿Estás loco?  Ni necesito ayuda, ni tampoco la pedí.}{¿Qué? Yo no necesito TU ayuda. ¿Estás loca?  Ni necesito ayuda, ni tampoco la pedí.}{}{}{}{}
-{120}{Perdón por la intrusión. Volveré mas tarde...}{}{5}{}{0}{fl 89}
-{121}{Me parece que hemos empezado con el pie izquierdo... ¿Podríamos empezar de nuevo?}{}{5}{ch 15}{91}{}
-{122}{Me parece que hemos empezado con el pie izquierdo... ¿Podríamos empezar de nuevo?}{}{5}{ch -14}{89}{}
-{123}{Tengo que decir que NO eres un anfitrión muy servicial... }{}{5}{}{127}{re 20}
-{124}{Muy bien... ¿Qué es lo que necesitas exactamente?}{Muy bien... ¿Qué es lo que necesitas exactamente?}{}{}{}{re +5}
+{119}{Â¿QuÃ©? Yo no necesito TU ayuda. Â¿EstÃ¡s loco?  Ni necesito ayuda, ni tampoco la pedÃ­.}{Â¿QuÃ©? Yo no necesito TU ayuda. Â¿EstÃ¡s loca?  Ni necesito ayuda, ni tampoco la pedÃ­.}{}{}{}{}
+{120}{PerdÃ³n por la intrusiÃ³n. VolverÃ© mas tarde...}{}{5}{}{0}{fl 89}
+{121}{Me parece que hemos empezado con el pie izquierdo... Â¿PodrÃ­amos empezar de nuevo?}{}{5}{ch 15}{91}{}
+{122}{Me parece que hemos empezado con el pie izquierdo... Â¿PodrÃ­amos empezar de nuevo?}{}{5}{ch -14}{89}{}
+{123}{Tengo que decir que NO eres un anfitriÃ³n muy servicial... }{}{5}{}{127}{re 20}
+{124}{Muy bien... Â¿QuÃ© es lo que necesitas exactamente?}{Muy bien... Â¿QuÃ© es lo que necesitas exactamente?}{}{}{}{re +5}
 {125}{K:}{}{5}{}{141}{}
-{126}{No quiero hacerte perder más tiempo. Buenos días...}{}{5}{}{0}{}
-{127}{¡¿Anfitrión servicial...?! Será mejor que te vayas de aquí, amigo.  AHORA.}{¡¿Anfitrión servicial...?! Será mejor que te vayas de aquí, amiga mía.  AHORA.}{}{}{}{}
-{128}{Nunca me di cuenta de lo ridículo que se ve un elfo enfadado...}{}{5}{}{0}{co}
-{129}{Eso haré. Que pases un buen día, amigo...}{}{5}{}{0}{}
-{130}{No estoy buscando problemas. Por favor, déjame solo y ya está...}{No estoy buscando problemas. Por favor, déjame solo y ya está...}{}{}{}{}
+{126}{No quiero hacerte perder mÃ¡s tiempo. Buenos dÃ­as...}{}{5}{}{0}{}
+{127}{Â¡Â¿AnfitriÃ³n servicial...?! SerÃ¡ mejor que te vayas de aquÃ­, amigo.  AHORA.}{Â¡Â¿AnfitriÃ³n servicial...?! SerÃ¡ mejor que te vayas de aquÃ­, amiga mÃ­a.  AHORA.}{}{}{}{}
+{128}{Nunca me di cuenta de lo ridÃ­culo que se ve un elfo enfadado...}{}{5}{}{0}{co}
+{129}{Eso harÃ©. Que pases un buen dÃ­a, amigo...}{}{5}{}{0}{}
+{130}{No estoy buscando problemas. Por favor, dÃ©jame solo y ya estÃ¡...}{No estoy buscando problemas. Por favor, dÃ©jame solo y ya estÃ¡...}{}{}{}{}
 {131}{Hay un problema... Y ya lo has encontrado, y es malo. [Le atacas.]}{}{5}{}{0}{co}
-{132}{Bien. Me marcharé...}{}{5}{}{0}{}
-{133}{Sé breve. ¿Qué es lo que quieres de mí exactamente?}{Sé breve. ¿Qué es lo que quieres de mí exactamente?}{}{}{}{}
-{134}{¿Puedo hacerte una pregunta?}{}{5}{}{135}{}
-{135}{Ya te lo he dicho... sé breve.}{Ya te lo he dicho... sé breve.}{}{}{}{}
+{132}{Bien. Me marcharÃ©...}{}{5}{}{0}{}
+{133}{SÃ© breve. Â¿QuÃ© es lo que quieres de mÃ­ exactamente?}{SÃ© breve. Â¿QuÃ© es lo que quieres de mÃ­ exactamente?}{}{}{}{}
+{134}{Â¿Puedo hacerte una pregunta?}{}{5}{}{135}{}
+{135}{Ya te lo he dicho... sÃ© breve.}{Ya te lo he dicho... sÃ© breve.}{}{}{}{}
 {136}{C:}{}{5}{ss -7}{147}{}
-{137}{¿Podrías indicarme cómo llegar a la ciudad élfica de Qintarra?}{}{5}{ss 8,ss-8,qu1043 0}{152}{}
-{138}{¿Podrías indicarme cómo llegar a la ciudad élfica de Qintarra?}{}{5}{ss 8,ss-8,qu1043 1}{89}{}
+{137}{Â¿PodrÃ­as indicarme cÃ³mo llegar a la ciudad Ã©lfica de Qintarra?}{}{5}{ss 8,ss-8,qu1043 0}{152}{}
+{138}{Â¿PodrÃ­as indicarme cÃ³mo llegar a la ciudad Ã©lfica de Qintarra?}{}{5}{ss 8,ss-8,qu1043 1}{89}{}
 {139}{C:}{}{5}{ss 9}{147}{}
-{140}{¿Los malos modales son una característica de TODOS los elfos?}{}{5}{ra -3}{89}{}
-{141}{Sólo una pregunta.}{Sólo una pregunta.}{}{}{}{}
+{140}{Â¿Los malos modales son una caracterÃ­stica de TODOS los elfos?}{}{5}{ra -3}{89}{}
+{141}{SÃ³lo una pregunta.}{SÃ³lo una pregunta.}{}{}{}{}
 {142}{C:}{}{5}{ss -7}{147}{}
-{143}{¿Podrías indicarme cómo llegar a la ciudad élfica de Qintarra?}{}{5}{ss 8,ss-8,qu1043 0}{152}{}
-{144}{¿Podrías indicarme cómo llegar a la ciudad élfica de Qintarra?}{}{5}{ss 8,ss-8,qu1043 2,qu1018 2}{0}{fl 265}
+{143}{Â¿PodrÃ­as indicarme cÃ³mo llegar a la ciudad Ã©lfica de Qintarra?}{}{5}{ss 8,ss-8,qu1043 0}{152}{}
+{144}{Â¿PodrÃ­as indicarme cÃ³mo llegar a la ciudad Ã©lfica de Qintarra?}{}{5}{ss 8,ss-8,qu1043 2,qu1018 2}{0}{fl 265}
 {145}{C:}{}{5}{ss 9}{147}{}
-{146}{¿Todos los elfos son tan groseros como tú?}{}{5}{ra -3}{89}{}
+{146}{Â¿Todos los elfos son tan groseros como tÃº?}{}{5}{ra -3}{89}{}
 {147}{Tu pregunta ya ha sido contestada. Vete. Ahora.}{Tu pregunta ya ha sido contestada. Vete.}{}{}{}{lf0 1}
-{148}{Muy bien. Me marcharé...}{}{5}{}{0}{}
-{149}{¡Ya estoy harto de ti! ¡Vete!}{¡Ya estoy harto de ti! ¡Vete!}{}{}{}{}
-{150}{Muy bien. Me marcharé...}{}{5}{}{0}{}
+{148}{Muy bien. Me marcharÃ©...}{}{5}{}{0}{}
+{149}{Â¡Ya estoy harto de ti! Â¡Vete!}{Â¡Ya estoy harto de ti! Â¡Vete!}{}{}{}{}
+{150}{Muy bien. Me marcharÃ©...}{}{5}{}{0}{}
 {151}{No hasta que hayas respondido a mi pregunta...}{}{5}{}{0}{co}
-{152}{¿Qintarra? ¿Dijiste Qintarra?}{¿Qintarra? ¿Dijiste Qintarra?}{}{}{}{}
-{153}{Sí, eso es lo que dije. ¿Sabes dónde se encuentra?}{}{5}{ra -3}{155}{lf15 1}
-{154}{Sí. ¿Sabes dónde está?}{}{5}{ra 3}{267}{lf15 1}
-{155}{Está en el bosque. Eso hasta un tonto lo sabe.}{Está en el bosque. Eso hasta un tonto lo sabe.}{}{}{}{}
-{156}{Ya me he dado cuenta de que está en el bosque...}{}{5}{}{158}{}
-{157}{¿Dónde? ¿En qué parte del bosque?}{}{5}{}{168}{}
-{158}{[Sonriendo] ¿Entonces por qué me estás preguntando donde está?}{[Sonriendo] ¿Entonces por qué me estás preguntando donde está?}{}{}{}{}
-{159}{¿Sabes dónde se encuentra Qintarra sí o no?}{}{5}{}{161}{}
-{160}{Ya me estoy cansando de ti. Ya la encontraré por mis propios medios.}{}{5}{}{0}{re -10}
-{161}{Sí.}{Sí.}{}{}{}{}
-{162}{¡Desembucha, hombre!}{}{5}{}{164}{}
-{163}{¡Olvídalo!}{}{5}{}{0}{re -10}
-{164}{En el Bosque Trémulo. [Se le nota que está tratando de no reírse.]}{En el Bosque Trémulo. [Se le nota que está tratando de no reírse.]}{}{}{}{}
-{165}{¿En qué parte del bosque está Qintarra, exactamente?}{}{5}{}{168}{}
-{166}{Esto es ridículo. Creo que voy a romperte la cabeza y acabaremos de una vez.}{}{5}{lf15 1}{0}{co}
-{167}{Ya he tenido bastantes jueguecitos por hoy. Muy buenos días...}{}{5}{}{0}{re -10}
-{168}{En los árboles. [Esbozando una leve sonrisa.]}{En los árboles. [Esbozando una leve sonrisa.]}{}{}{}{}
-{169}{¿En qué árboles?}{}{5}{lf14 0}{164}{lf14 1}
+{152}{Â¿Qintarra? Â¿Dijiste Qintarra?}{Â¿Qintarra? Â¿Dijiste Qintarra?}{}{}{}{}
+{153}{SÃ­, eso es lo que dije. Â¿Sabes dÃ³nde se encuentra?}{}{5}{ra -3}{155}{lf15 1}
+{154}{SÃ­. Â¿Sabes dÃ³nde estÃ¡?}{}{5}{ra 3}{267}{lf15 1}
+{155}{EstÃ¡ en el bosque. Eso hasta un tonto lo sabe.}{EstÃ¡ en el bosque. Eso hasta un tonto lo sabe.}{}{}{}{}
+{156}{Ya me he dado cuenta de que estÃ¡ en el bosque...}{}{5}{}{158}{}
+{157}{Â¿DÃ³nde? Â¿En quÃ© parte del bosque?}{}{5}{}{168}{}
+{158}{[Sonriendo] Â¿Entonces por quÃ© me estÃ¡s preguntando donde estÃ¡?}{[Sonriendo] Â¿Entonces por quÃ© me estÃ¡s preguntando donde estÃ¡?}{}{}{}{}
+{159}{Â¿Sabes dÃ³nde se encuentra Qintarra sÃ­ o no?}{}{5}{}{161}{}
+{160}{Ya me estoy cansando de ti. Ya la encontrarÃ© por mis propios medios.}{}{5}{}{0}{re -10}
+{161}{SÃ­.}{SÃ­.}{}{}{}{}
+{162}{Â¡Desembucha, hombre!}{}{5}{}{164}{}
+{163}{Â¡OlvÃ­dalo!}{}{5}{}{0}{re -10}
+{164}{En el Bosque TrÃ©mulo. [Se le nota que estÃ¡ tratando de no reÃ­rse.]}{En el Bosque TrÃ©mulo. [Se le nota que estÃ¡ tratando de no reÃ­rse.]}{}{}{}{}
+{165}{Â¿En quÃ© parte del bosque estÃ¡ Qintarra, exactamente?}{}{5}{}{168}{}
+{166}{Esto es ridÃ­culo. Creo que voy a romperte la cabeza y acabaremos de una vez.}{}{5}{lf15 1}{0}{co}
+{167}{Ya he tenido bastantes jueguecitos por hoy. Muy buenos dÃ­as...}{}{5}{}{0}{re -10}
+{168}{En los Ã¡rboles. [Esbozando una leve sonrisa.]}{En los Ã¡rboles. [Esbozando una leve sonrisa.]}{}{}{}{}
+{169}{Â¿En quÃ© Ã¡rboles?}{}{5}{lf14 0}{164}{lf14 1}
 {170}{Por favor. Es urgente que encuentre Qintarra...}{}{5}{}{173}{}
-{171}{Supongo que en vez de eso tendré que sacarte la información a la fuerza...}{}{5}{lf15 1}{0}{co}
-{172}{Olvídalo. Es una pérdida de tiempo. Adiós.}{}{5}{}{0}{re -10}
-{173}{¿Por qué es tan importante que encuentres Qintarra, si no te molesta mi pregunta?}{¿Por qué es tan importante que encuentres Qintarra, si no te molesta mi pregunta?}{}{}{}{}
+{171}{Supongo que en vez de eso tendrÃ© que sacarte la informaciÃ³n a la fuerza...}{}{5}{lf15 1}{0}{co}
+{172}{OlvÃ­dalo. Es una pÃ©rdida de tiempo. AdiÃ³s.}{}{5}{}{0}{re -10}
+{173}{Â¿Por quÃ© es tan importante que encuentres Qintarra, si no te molesta mi pregunta?}{Â¿Por quÃ© es tan importante que encuentres Qintarra, si no te molesta mi pregunta?}{}{}{}{}
 {174}{No, no me importa en absoluto que me preguntes.}{}{5}{}{176}{}
 {175}{Por favor, dime solamente lo que quiero saber.}{}{5}{lf13 0}{155}{lf13 1}
-{176}{¿Y pues...? ¿Por qué es tan importante?}{¿Y pues...? ¿Por qué es tan importante?}{}{}{}{}
+{176}{Â¿Y pues...? Â¿Por quÃ© es tan importante?}{Â¿Y pues...? Â¿Por quÃ© es tan importante?}{}{}{}{}
 {177}{Un clan de Enanos ha desaparecido en su totalidad...}{}{5}{lf12 0}{189}{}
 {178}{[Lo dejas aguardando]}{}{5}{}{180}{}
-{179}{Olvídalo.}{}{5}{}{0}{}
-{180}{¿Y...?}{¿Y...?}{}{}{}{}
+{179}{OlvÃ­dalo.}{}{5}{}{0}{}
+{180}{Â¿Y...?}{Â¿Y...?}{}{}{}{}
 {181}{Un clan de Enanos ha desaparecido en su totalidad...}{}{5}{lf12 0}{189}{lf12 1}
 {182}{[Lo dejas aguardando]}{}{5}{}{183}{}
-{183}{Bueno, ¿vas a contármelo o no?}{Bueno, ¿vas a contármelo o no?}{}{}{}{}
-{184}{Está bien... Un clan de Enanos ha desaparecido en su totalidad...}{}{5}{lf12 0}{191}{lf12 1}
+{183}{Bueno, Â¿vas a contÃ¡rmelo o no?}{Bueno, Â¿vas a contÃ¡rmelo o no?}{}{}{}{}
+{184}{EstÃ¡ bien... Un clan de Enanos ha desaparecido en su totalidad...}{}{5}{lf12 0}{191}{lf12 1}
 {185}{Dije que no me importaba que me preguntaras, no que fuera a responder.}{}{5}{}{187}{}
-{186}{Me aburres. Ya encontraré la información de alguna otra manera...}{}{5}{}{0}{re -10}
-{187}{¡Ja! ¡Muy bien! ¡Un hombre enteramente a mi gusto! [Se ríe] Qintarra... Sí, sé dónde está.}{¡Ja! ¡Muy bien! ¡Una mujer enteramente a mi gusto! [Se ríe] Qintarra... Sí, sé dónde está.}{}{}{}{re +10}
-{188}{¿Puedes decirme dónde se encuentra?}{}{5}{}{194}{}
+{186}{Me aburres. Ya encontrarÃ© la informaciÃ³n de alguna otra manera...}{}{5}{}{0}{re -10}
+{187}{Â¡Ja! Â¡Muy bien! Â¡Un hombre enteramente a mi gusto! [Se rÃ­e] Qintarra... SÃ­, sÃ© dÃ³nde estÃ¡.}{Â¡Ja! Â¡Muy bien! Â¡Una mujer enteramente a mi gusto! [Se rÃ­e] Qintarra... SÃ­, sÃ© dÃ³nde estÃ¡.}{}{}{}{re +10}
+{188}{Â¿Puedes decirme dÃ³nde se encuentra?}{}{5}{}{194}{}
 {189}{Prosigue.}{Prosigue.}{}{}{}{}
-{190}{Alguien en Qintarra puede que sea capaz de contarme lo que pasó.}{}{5}{}{191}{}
+{190}{Alguien en Qintarra puede que sea capaz de contarme lo que pasÃ³.}{}{5}{}{191}{}
 {191}{[Te mira con escepticismo.]}{[Te mira con escepticismo.]}{}{}{}{}
-{192}{¿Me dirás dónde se encuentra Qintarra?}{}{5}{}{161}{}
-{193}{Todo esto me cansa terriblemente. Adiós, buenos días...}{}{5}{}{0}{}
-{194}{Hmmm. Por lo general los elfos no vamos revelando esa información a las primeras de cambio... ¡PERO...! Me doy cuenta de lo complicado de la situación... Te mostraré dónde se encuentra Quintarra... pero antes tienes que demostrar tu valía.}{Hmmm. Por lo general los elfos no vamos revelando esa información a las primeras de cambio... ¡PERO...! Me doy cuenta de lo complicado de la situación... Te mostraré dónde se encuentra Quintarra... pero antes tienes que demostrar tu valía.}{}{}{}{}
-{195}{¿Y yo sabré hacerlo?}{}{5}{}{196}{}
-{196}{No estoy muy seguro de que seas capaz de hacerlo... Se trata de un rito de iniciación para elfos jóvenes... una tradición cultural. Muy antigua, y MUY difícil. [Exhibe una amplia sonrisa]}{No estoy muy seguro de que seas capaz de hacerlo... Se trata de un rito de iniciación para elfos jóvenes... una tradición cultural. Muy antigua, y MUY difícil. [Exhibe una amplia sonrisa]}{}{}{}{}
-{197}{Yo puedo hacerlo. Tú sólo dime qué tengo que hacer.}{}{5}{}{198}{}
-{198}{Sólo tienes que traerme la piel del mítico Gigante de Aguastranquilas. Sólo entonces podré confiarte la ubicación de la ciudad madre...}{Sólo tienes que traerme la piel del mítico Gigante de Aguastranquilas. Sólo entonces podré confiarte la ubicación de la ciudad madre...}{}{}{}{qu1043 2}
-{199}{¡Qué suerte! Resulta que precisamente tengo eso mismo que estás buscando...}{}{5}{qu1043 2,in 5612}{203}{}
-{200}{¿La misma criatura a la que se le erigió una estatua en la plaza de la ciudad?}{}{5}{gf1067 1,lf6 0,ni 5612}{234}{lf6 1}
-{201}{El Gigante de Aguastranquilas. Hmmm. ¿Qué puedes contarme sobre él?}{}{5}{ni 5612}{230}{}
-{202}{¿Y por dónde busco, exactamente, a esta mítica criatura?}{}{5}{ni 5612}{226}{}
-{203}{¿De verdad? [Sonríe con suficiencia] ¿Y dónde la conseguiste?}{¿De verdad? [Sonríe con suficiencia] ¿Y dónde la conseguiste?}{}{}{}{}
-{204}{Es una larga historia, pero yo capturé y desollé uno sin ayuda...    }{}{5}{re -20}{218}{}
-{205}{Es una larga historia, pero yo capturé y desollé uno sin ayuda... }{}{5}{re 21}{207}{re -10}
-{206}{En realidad, la robé del museo H.T. Parnell de Tarant...}{}{5}{}{223}{re +10}
-{207}{[Su sonrisa se desvanece] Encuentro eso muy difícil de creer, amigo mío.}{[Su sonrisa se desvanece] Encuentro eso muy difícil de creer, amiga mía.}{}{}{}{}
-{209}{¡Si! Lo sé... ¡A mí también me cuesta creerlo! Pero es la verdad...}{}{5}{ps 8}{211}{}
-{210}{En realidad, la robé del museo H.T. Parnell de Tarant...}{}{5}{}{223}{}
-{211}{[Asombrado] Yo creía... ¡Creía que era sólo una leyenda! ¿Cómo te las arreglaste? }{[Asombrado] ¡Yo creía... ¡Creía que era sólo una leyenda! ¿Cómo te las arreglaste?  }{}{}{}{re +10,in 5612,qu1043 4}
-{212}{Los detalles son terroríficos y repugnantes... Pero triunfé. }{}{5}{}{213}{}
-{213}{Es... realmente impresionante. He conocido a pocos hombres como tú...}{Es... realmente impresionante. He conocido a pocas mujeres como tú...}{}{}{}{}
-{214}{Gracias. ¿Y Qintarra? ¿Puedes decirme dónde encontrarla?}{}{5}{}{215}{}
-{215}{¡Oh, sí! ¡Desde luego! ¡Tus hazañas se han ganado el derecho! Qintarra está justo aquí, y aquí está el paso montañoso que tendrás que tomar para llegar a allí. [Señala un punto en tu mapa.]}{¡Oh, sí! ¡Desde luego! ¡Tus hazañas se han ganado el derecho! Qintarra está justo aquí, y aquí está el paso montañoso que tendrás que tomar para llegar a allí. [Señala un punto en tu mapa.]}{}{}{}{mm17, re +5,mm 6,qu1018 4,ss 9, gf2681 1}
+{192}{Â¿Me dirÃ¡s dÃ³nde se encuentra Qintarra?}{}{5}{}{161}{}
+{193}{Todo esto me cansa terriblemente. AdiÃ³s, buenos dÃ­as...}{}{5}{}{0}{}
+{194}{Hmmm. Por lo general los elfos no vamos revelando esa informaciÃ³n a las primeras de cambio... Â¡PERO...! Me doy cuenta de lo complicado de la situaciÃ³n... Te mostrarÃ© dÃ³nde se encuentra Quintarra... pero antes tienes que demostrar tu valÃ­a.}{Hmmm. Por lo general los elfos no vamos revelando esa informaciÃ³n a las primeras de cambio... Â¡PERO...! Me doy cuenta de lo complicado de la situaciÃ³n... Te mostrarÃ© dÃ³nde se encuentra Quintarra... pero antes tienes que demostrar tu valÃ­a.}{}{}{}{}
+{195}{Â¿Y yo sabrÃ© hacerlo?}{}{5}{}{196}{}
+{196}{No estoy muy seguro de que seas capaz de hacerlo... Se trata de un rito de iniciaciÃ³n para elfos jÃ³venes... una tradiciÃ³n cultural. Muy antigua, y MUY difÃ­cil. [Exhibe una amplia sonrisa]}{No estoy muy seguro de que seas capaz de hacerlo... Se trata de un rito de iniciaciÃ³n para elfos jÃ³venes... una tradiciÃ³n cultural. Muy antigua, y MUY difÃ­cil. [Exhibe una amplia sonrisa]}{}{}{}{}
+{197}{Yo puedo hacerlo. TÃº sÃ³lo dime quÃ© tengo que hacer.}{}{5}{}{198}{}
+{198}{SÃ³lo tienes que traerme la piel del mÃ­tico Gigante de Aguastranquilas. SÃ³lo entonces podrÃ© confiarte la ubicaciÃ³n de la ciudad madre...}{SÃ³lo tienes que traerme la piel del mÃ­tico Gigante de Aguastranquilas. SÃ³lo entonces podrÃ© confiarte la ubicaciÃ³n de la ciudad madre...}{}{}{}{qu1043 2}
+{199}{Â¡QuÃ© suerte! Resulta que precisamente tengo eso mismo que estÃ¡s buscando...}{}{5}{qu1043 2,in 5612}{203}{}
+{200}{Â¿La misma criatura a la que se le erigiÃ³ una estatua en la plaza de la ciudad?}{}{5}{gf1067 1,lf6 0,ni 5612}{234}{lf6 1}
+{201}{El Gigante de Aguastranquilas. Hmmm. Â¿QuÃ© puedes contarme sobre Ã©l?}{}{5}{ni 5612}{230}{}
+{202}{Â¿Y por dÃ³nde busco, exactamente, a esta mÃ­tica criatura?}{}{5}{ni 5612}{226}{}
+{203}{Â¿De verdad? [SonrÃ­e con suficiencia] Â¿Y dÃ³nde la conseguiste?}{Â¿De verdad? [SonrÃ­e con suficiencia] Â¿Y dÃ³nde la conseguiste?}{}{}{}{}
+{204}{Es una larga historia, pero yo capturÃ© y desollÃ© uno sin ayuda...    }{}{5}{re -20}{218}{}
+{205}{Es una larga historia, pero yo capturÃ© y desollÃ© uno sin ayuda... }{}{5}{re 21}{207}{re -10}
+{206}{En realidad, la robÃ© del museo H.T. Parnell de Tarant...}{}{5}{}{223}{re +10}
+{207}{[Su sonrisa se desvanece] Encuentro eso muy difÃ­cil de creer, amigo mÃ­o.}{[Su sonrisa se desvanece] Encuentro eso muy difÃ­cil de creer, amiga mÃ­a.}{}{}{}{}
+{209}{Â¡Si! Lo sÃ©... Â¡A mÃ­ tambiÃ©n me cuesta creerlo! Pero es la verdad...}{}{5}{ps 8}{211}{}
+{210}{En realidad, la robÃ© del museo H.T. Parnell de Tarant...}{}{5}{}{223}{}
+{211}{[Asombrado] Yo creÃ­a... Â¡CreÃ­a que era sÃ³lo una leyenda! Â¿CÃ³mo te las arreglaste? }{[Asombrado] Â¡Yo creÃ­a... Â¡CreÃ­a que era sÃ³lo una leyenda! Â¿CÃ³mo te las arreglaste?  }{}{}{}{re +10,in 5612,qu1043 4}
+{212}{Los detalles son terrorÃ­ficos y repugnantes... Pero triunfÃ©. }{}{5}{}{213}{}
+{213}{Es... realmente impresionante. He conocido a pocos hombres como tÃº...}{Es... realmente impresionante. He conocido a pocas mujeres como tÃº...}{}{}{}{}
+{214}{Gracias. Â¿Y Qintarra? Â¿Puedes decirme dÃ³nde encontrarla?}{}{5}{}{215}{}
+{215}{Â¡Oh, sÃ­! Â¡Desde luego! Â¡Tus hazaÃ±as se han ganado el derecho! Qintarra estÃ¡ justo aquÃ­, y aquÃ­ estÃ¡ el paso montaÃ±oso que tendrÃ¡s que tomar para llegar a allÃ­. [SeÃ±ala un punto en tu mapa.]}{Â¡Oh, sÃ­! Â¡Desde luego! Â¡Tus hazaÃ±as se han ganado el derecho! Qintarra estÃ¡ justo aquÃ­, y aquÃ­ estÃ¡ el paso montaÃ±oso que tendrÃ¡s que tomar para llegar a allÃ­. [SeÃ±ala un punto en tu mapa.]}{}{}{}{mm17, re +5,mm 6,qu1018 4,ss 9, gf2681 1}
 {216}{K:}{}{5}{re 50}{91}{}
 {217}{E:}{}{5}{}{0}{}
-{218}{¡Eso es imposible, imbécil! ¡El Gigante de Aguastranquilas es sólo una leyenda, un cuento para niños! ¡Te envié a buscarlo sólo porque pensaba que nunca volverías! Eras un fastidio, y ésa era la manera más fácil de librarme de ti...}{¡Eso es imposible, imbécil! ¡El Gigante de Aguastranquilas es sólo una leyenda, un cuento para niños! ¡Te envié a buscarlo sólo porque pensaba que nunca volverías! Eras un fastidio, y ésa era la manera más fácil de librarme de ti...}{}{}{}{lf16 1,qu1043 4}
-{219}{Bien, pues tú sólo dame la ubicación de Qintarra y te librarás de mí...}{}{5}{}{221}{}
-{220}{Entiendo. A lo mejor tendré simplemente que sacarte la información a golpes...}{}{5}{}{0}{co}
-{221}{¡Bien! ¡Dame tu mapa!}{¡Bien! ¡Dame tu mapa!}{}{}{}{gf2681 1}
+{218}{Â¡Eso es imposible, imbÃ©cil! Â¡El Gigante de Aguastranquilas es sÃ³lo una leyenda, un cuento para niÃ±os! Â¡Te enviÃ© a buscarlo sÃ³lo porque pensaba que nunca volverÃ­as! Eras un fastidio, y Ã©sa era la manera mÃ¡s fÃ¡cil de librarme de ti...}{Â¡Eso es imposible, imbÃ©cil! Â¡El Gigante de Aguastranquilas es sÃ³lo una leyenda, un cuento para niÃ±os! Â¡Te enviÃ© a buscarlo sÃ³lo porque pensaba que nunca volverÃ­as! Eras un fastidio, y Ã©sa era la manera mÃ¡s fÃ¡cil de librarme de ti...}{}{}{}{lf16 1,qu1043 4}
+{219}{Bien, pues tÃº sÃ³lo dame la ubicaciÃ³n de Qintarra y te librarÃ¡s de mÃ­...}{}{5}{}{221}{}
+{220}{Entiendo. A lo mejor tendrÃ© simplemente que sacarte la informaciÃ³n a golpes...}{}{5}{}{0}{co}
+{221}{Â¡Bien! Â¡Dame tu mapa!}{Â¡Bien! Â¡Dame tu mapa!}{}{}{}{gf2681 1}
 {222}{[Le das tu mapa]}{}{5}{}{84}{}
-{223}{¡Ja! ¡Muy bien! ¡Eres un tramposo, y también una buena persona! Te has ganado la ubicación de Qintarra. Ven, deja que te la muestre en tu mapa. [Te indica dos puntos en tu mapa] ...Y aquí se encuentra el paso montañoso que tendrás que tomar para llegar hasta allí.}{¡Ja! ¡Muy bien! ¡Eres una tramposa, y también una buena persona! Te has ganado la ubicación de Qintarra. Ven, deja que te la muestre en tu mapa. [Te indica dos puntos en tu mapa] ...Y aquí se encuentra el paso montañoso que tendrás que tomar para llegar hasta allí.}{}{}{}{qu1043 4, qu1018 4,lf16 1, mm17, mm6, ss9, gf2702 1, gf2681 1}
+{223}{Â¡Ja! Â¡Muy bien! Â¡Eres un tramposo, y tambiÃ©n una buena persona! Te has ganado la ubicaciÃ³n de Qintarra. Ven, deja que te la muestre en tu mapa. [Te indica dos puntos en tu mapa] ...Y aquÃ­ se encuentra el paso montaÃ±oso que tendrÃ¡s que tomar para llegar hasta allÃ­.}{Â¡Ja! Â¡Muy bien! Â¡Eres una tramposa, y tambiÃ©n una buena persona! Te has ganado la ubicaciÃ³n de Qintarra. Ven, deja que te la muestre en tu mapa. [Te indica dos puntos en tu mapa] ...Y aquÃ­ se encuentra el paso montaÃ±oso que tendrÃ¡s que tomar para llegar hasta allÃ­.}{}{}{}{qu1043 4, qu1018 4,lf16 1, mm17, mm6, ss9, gf2702 1, gf2681 1}
 {224}{A:}{}{5}{}{0}{}
 {225}{K:}{}{5}{re 21}{91}{}
-{226}{Te recomiendo que hables con Stanley Xavier Hippington... él es el especialista local en el Gigante de Aguastranquilas.}{Te recomiendo que hables con Stanley Xavier Hippington... él es el especialista local en el Gigante de Aguastranquilas.}{}{}{}{}
-{227}{¿Qué me puedes contar sobre este Gigante de Aguastranquilas?}{}{5}{lf4 0}{230}{lf4 1}
-{228}{¿La misma criatura a la que se le erigió una estatua en la plaza de la ciudad?}{}{5}{gf1067 1,lf6 0}{234}{lf6 1}
+{226}{Te recomiendo que hables con Stanley Xavier Hippington... Ã©l es el especialista local en el Gigante de Aguastranquilas.}{Te recomiendo que hables con Stanley Xavier Hippington... Ã©l es el especialista local en el Gigante de Aguastranquilas.}{}{}{}{}
+{227}{Â¿QuÃ© me puedes contar sobre este Gigante de Aguastranquilas?}{}{5}{lf4 0}{230}{lf4 1}
+{228}{Â¿La misma criatura a la que se le erigiÃ³ una estatua en la plaza de la ciudad?}{}{5}{gf1067 1,lf6 0}{234}{lf6 1}
 {229}{E:}{}{5}{}{0}{}
-{230}{Es una criatura mítica y antigua. De una época anterior a la Edad de las Leyendas. Una bestia espantosa, y con fama de poseer poderes mágicos. }{Es una criatura mítica y antigua. De una época anterior a la Edad de las Leyendas. Una bestia espantosa, y con fama de poseer poderes mágicos. }{}{}{}{}
-{231}{¿Y dónde podría a encontrar a este Gigante de Aguastranquilas?}{}{5}{lf5 0}{226}{lf5 1}
-{232}{¿La misma criatura a la que se le erigió una estatua en la plaza de la ciudad?}{}{5}{gf1067 1,lf6 0}{234}{lf6 1}
+{230}{Es una criatura mÃ­tica y antigua. De una Ã©poca anterior a la Edad de las Leyendas. Una bestia espantosa, y con fama de poseer poderes mÃ¡gicos. }{Es una criatura mÃ­tica y antigua. De una Ã©poca anterior a la Edad de las Leyendas. Una bestia espantosa, y con fama de poseer poderes mÃ¡gicos. }{}{}{}{}
+{231}{Â¿Y dÃ³nde podrÃ­a a encontrar a este Gigante de Aguastranquilas?}{}{5}{lf5 0}{226}{lf5 1}
+{232}{Â¿La misma criatura a la que se le erigiÃ³ una estatua en la plaza de la ciudad?}{}{5}{gf1067 1,lf6 0}{234}{lf6 1}
 {233}{E:}{}{5}{}{0}{}
-{234}{Sí.}{Sí.}{}{}{}{}
-{235}{¿Qué me puedes contar sobre este Gigante de Aguastranquilas?}{}{5}{lf4 0}{230}{lf4 1}
-{236}{¿Y en dónde lo voy a encontrar?}{}{5}{lf5 0}{226}{lf5 1}
-{237}{¿Qintarra?}{¿Qintarra?}{}{}{}{}
-{238}{¡Ti! ¿Ande?}{}{-4}{}{239}{}
-{239}{Yo diría que tu idiotez te convierte en un candidato muy poco probable para averiguar la situación de Qintarra.  }{Yo diría que tu idiotez te convierte en un candidato muy poco probable para averiguar la situación de Qintarra.  }{}{}{}{}
-{240}{Ya sé... Donde Kinn.. Tar.. A.}{}{-4}{}{241}{}
+{234}{SÃ­.}{SÃ­.}{}{}{}{}
+{235}{Â¿QuÃ© me puedes contar sobre este Gigante de Aguastranquilas?}{}{5}{lf4 0}{230}{lf4 1}
+{236}{Â¿Y en dÃ³nde lo voy a encontrar?}{}{5}{lf5 0}{226}{lf5 1}
+{237}{Â¿Qintarra?}{Â¿Qintarra?}{}{}{}{}
+{238}{Â¡Ti! Â¿Ande?}{}{-4}{}{239}{}
+{239}{Yo dirÃ­a que tu idiotez te convierte en un candidato muy poco probable para averiguar la situaciÃ³n de Qintarra.  }{Yo dirÃ­a que tu idiotez te convierte en un candidato muy poco probable para averiguar la situaciÃ³n de Qintarra.  }{}{}{}{}
+{240}{Ya sÃ©... Donde Kinn.. Tar.. A.}{}{-4}{}{241}{}
 {241}{Bien. [Piensa por un momento]}{Bien. [Piensa por un momento]}{}{}{}{}
-{242}{¿¿Quéeuh??}{}{-4}{}{244}{}
-{243}{¿Hunh?}{}{-4}{}{244}{}
-{244}{[Sonriendo] Te diré donde está Qintarra si me traes la piel del Gigante de Aguastranquilas...}{[Sonriendo] Te diré donde está Qintarra si me traes la piel del Gigante de Aguastranquilas...}{}{}{}{qu1043 2}
-{245}{¿¿Cúalo??}{}{-4}{}{246}{}
-{246}{Tráeme la piel del Gigante de Aguastranquilas. Ve a ver a Stanley Hippington... Puede que él sea capaz de ayudarte.}{Tráeme la piel del Gigante de Aguastranquilas. Ve a ver a Stanley Hippington... Puede que él sea capaz de ayudarte..}{}{}{}{}
-{247}{¿Dónde star Stan?}{}{-4}{}{0}{fl 249}
-{248}{¡Ten! ¡¡¡Yo tener una aquí!!! ¡Para ti! ¡Tomar, tomar!}{}{-4}{qu1043 2,in 5612}{250}{}
-{249}{Está por aquí... aquí, en Aguastranquilas. Ve a buscarle. Ahora vete.}{Está por aquí... aquí, en Aguastranquilas. Ve a buscarle. Ahora vete.}{}{}{}{}
-{250}{[Una sincera expresión de estupefacción pasa rápidamente por su cara] ¿¡Qué!?}{[Una sincera expresión de estupefacción pasa rápidamente por su cara] ¿¡Qué!?}{}{}{}{}
-{251}{¡Yo encontrar para ti! ¡Mirar!}{}{-4}{}{252}{}
+{242}{Â¿Â¿QuÃ©euh??}{}{-4}{}{244}{}
+{243}{Â¿Hunh?}{}{-4}{}{244}{}
+{244}{[Sonriendo] Te dirÃ© donde estÃ¡ Qintarra si me traes la piel del Gigante de Aguastranquilas...}{[Sonriendo] Te dirÃ© donde estÃ¡ Qintarra si me traes la piel del Gigante de Aguastranquilas...}{}{}{}{qu1043 2}
+{245}{Â¿Â¿CÃºalo??}{}{-4}{}{246}{}
+{246}{TrÃ¡eme la piel del Gigante de Aguastranquilas. Ve a ver a Stanley Hippington... Puede que Ã©l sea capaz de ayudarte.}{TrÃ¡eme la piel del Gigante de Aguastranquilas. Ve a ver a Stanley Hippington... Puede que Ã©l sea capaz de ayudarte..}{}{}{}{}
+{247}{Â¿DÃ³nde star Stan?}{}{-4}{}{0}{fl 249}
+{248}{Â¡Ten! Â¡Â¡Â¡Yo tener una aquÃ­!!! Â¡Para ti! Â¡Tomar, tomar!}{}{-4}{qu1043 2,in 5612}{250}{}
+{249}{EstÃ¡ por aquÃ­... aquÃ­, en Aguastranquilas. Ve a buscarle. Ahora vete.}{EstÃ¡ por aquÃ­... aquÃ­, en Aguastranquilas. Ve a buscarle. Ahora vete.}{}{}{}{}
+{250}{[Una sincera expresiÃ³n de estupefacciÃ³n pasa rÃ¡pidamente por su cara] Â¿Â¡QuÃ©!?}{[Una sincera expresiÃ³n de estupefacciÃ³n pasa rÃ¡pidamente por su cara] Â¿Â¡QuÃ©!?}{}{}{}{}
+{251}{Â¡Yo encontrar para ti! Â¡Mirar!}{}{-4}{}{252}{}
 {252}{Esto es una vieja y mohosa piel de oso que lleva adherida una cornamenta.}{Esto es una vieja y mohosa piel de oso que lleva adherida una cornamenta..}{}{}{}{}
 {253}{No. Yo coger de muus.. ee.. oo, ser reaaal.}{}{-4}{}{254}{re +40}
-{254}{[Se dobla sobre sí mismo, riéndose a carcajadas.]}{[Se dobla sobre sí mismo, riéndose a carcajadas.]}{}{}{}{}
-{255}{¿¿¿Qué reír tú???}{}{-4}{}{257}{}
-{256}{¡¡¡Tú no reír de mí!!! [Le atacas.]}{}{-4}{}{0}{co}
-{257}{Eres muy buena persona, amigo tontorrón. [Todavía riéndose] Lo has hecho muy bien, @PCNAME@.}{Eres muy buena persona, amiga tontorrona. [Todavía riéndose] Lo has hecho muy bien, @PCNAME@.}{}{}{}{}
-{258}{Tú contar mí donde estar Kinn.. Tar.. A.}{}{-4}{}{259}{}
-{259}{Claro, claro... Está justo aquí. Y aquí está el paso montañoso que tendrás que tomar para llegar hasta allí. [Señala un punto en tu mapa.] Buena suerte. Puede que no seas tan incapacitado como yo pensaba...}{Claro, claro... Está justo aquí. Y aquí está el paso montañoso que tendrás que tomar para llegar hasta allí. [Señala un punto en tu mapa.] Buena suerte. Puede que no seas tan incapacitada como yo pensaba...}{}{}{}{mm 6,qu1018 4,ss 9, mm17,qu1043 4, gf2681 1}
-{260}{A-diós.}{}{-4}{}{0}{}
-{261}{¿Qué? ¡Esto no es un Gigante! ¡Esto es un conejo, idiota! ¡Y uno azul! ¡Si quieres saber dónde está Qintarra, tráeme la piel del Gigante!}{¿Qué? ¡Esto no es un Gigante! ¡Esto es un conejo, idiota! ¡Y uno azul! ¡Si quieres saber dónde está Qintarra, tráeme la piel del Gigante!}{}{}{}{}
+{254}{[Se dobla sobre sÃ­ mismo, riÃ©ndose a carcajadas.]}{[Se dobla sobre sÃ­ mismo, riÃ©ndose a carcajadas.]}{}{}{}{}
+{255}{Â¿Â¿Â¿QuÃ© reÃ­r tÃº???}{}{-4}{}{257}{}
+{256}{Â¡Â¡Â¡TÃº no reÃ­r de mÃ­!!! [Le atacas.]}{}{-4}{}{0}{co}
+{257}{Eres muy buena persona, amigo tontorrÃ³n. [TodavÃ­a riÃ©ndose] Lo has hecho muy bien, @PCNAME@.}{Eres muy buena persona, amiga tontorrona. [TodavÃ­a riÃ©ndose] Lo has hecho muy bien, @PCNAME@.}{}{}{}{}
+{258}{TÃº contar mÃ­ donde estar Kinn.. Tar.. A.}{}{-4}{}{259}{}
+{259}{Claro, claro... EstÃ¡ justo aquÃ­. Y aquÃ­ estÃ¡ el paso montaÃ±oso que tendrÃ¡s que tomar para llegar hasta allÃ­. [SeÃ±ala un punto en tu mapa.] Buena suerte. Puede que no seas tan incapacitado como yo pensaba...}{Claro, claro... EstÃ¡ justo aquÃ­. Y aquÃ­ estÃ¡ el paso montaÃ±oso que tendrÃ¡s que tomar para llegar hasta allÃ­. [SeÃ±ala un punto en tu mapa.] Buena suerte. Puede que no seas tan incapacitada como yo pensaba...}{}{}{}{mm 6,qu1018 4,ss 9, mm17,qu1043 4, gf2681 1}
+{260}{A-diÃ³s.}{}{-4}{}{0}{}
+{261}{Â¿QuÃ©? Â¡Esto no es un Gigante! Â¡Esto es un conejo, idiota! Â¡Y uno azul! Â¡Si quieres saber dÃ³nde estÃ¡ Qintarra, trÃ¡eme la piel del Gigante!}{Â¿QuÃ©? Â¡Esto no es un Gigante! Â¡Esto es un conejo, idiota! Â¡Y uno azul! Â¡Si quieres saber dÃ³nde estÃ¡ Qintarra, trÃ¡eme la piel del Gigante!}{}{}{}{}
 {262}{Valen-valen...}{}{-4}{}{0}{fl 263}
-{263}{Y tampoco quiero que vuelvas por aquí con la piel de un conejo azul...  }{Y tampoco quiero que vuelvas por aquí con la piel de un conejo azul...  }{}{}{}{}
-{264}{Vuelve mañana...}{Vuelve mañana...}{}{}{}{}
-{265}{Ya te he dicho lo que tienes que hacer. Tú consigue la piel y yo te daré la situación de Qintarra.}{Ya te he dicho lo que tienes que hacer. Tú consigue la piel y yo te daré la situación de Qintarra.}{}{}{}{}
-{267}{¿Qintarra? ¡Pero si eres un elfo! ¿Acaso has perdido la memoria?}{¿Qintarra? ¡Pero si eres una elfa! ¿Acaso has perdido la memoria?}{}{}{}{}
-{268}{¡No, no! Lo que pasa es que yo no soy de por aquí.}{}{5}{}{272}{}
-{269}{En absoluto, Burl'on. Verás, es que yo no soy de este continente.}{1}{5}{re 60, ch 19}{279}{}
-{270}{[Pestañeas] No, yo no soy de por aquí, Burl'on.}{0}{5}{re 60, ch 10, lf8 0}{279}{}
+{263}{Y tampoco quiero que vuelvas por aquÃ­ con la piel de un conejo azul...  }{Y tampoco quiero que vuelvas por aquÃ­ con la piel de un conejo azul...  }{}{}{}{}
+{264}{Vuelve maÃ±ana...}{Vuelve maÃ±ana...}{}{}{}{}
+{265}{Ya te he dicho lo que tienes que hacer. TÃº consigue la piel y yo te darÃ© la situaciÃ³n de Qintarra.}{Ya te he dicho lo que tienes que hacer. TÃº consigue la piel y yo te darÃ© la situaciÃ³n de Qintarra.}{}{}{}{}
+{267}{Â¿Qintarra? Â¡Pero si eres un elfo! Â¿Acaso has perdido la memoria?}{Â¿Qintarra? Â¡Pero si eres una elfa! Â¿Acaso has perdido la memoria?}{}{}{}{}
+{268}{Â¡No, no! Lo que pasa es que yo no soy de por aquÃ­.}{}{5}{}{272}{}
+{269}{En absoluto, Burl'on. VerÃ¡s, es que yo no soy de este continente.}{1}{5}{re 60, ch 19}{279}{}
+{270}{[PestaÃ±eas] No, yo no soy de por aquÃ­, Burl'on.}{0}{5}{re 60, ch 10, lf8 0}{279}{}
 {271}{E:}{}{1}{}{0}{}
-{272}{¡No me lo puedo creer! ¿Un elfo que no conoce la situación de Qintarra? ¡Eso es imposible!}{¡No me lo puedo creer! ¿Una elfa que no conoce la situación de Qintarra? ¡Eso es imposible!}{}{}{}{}
-{273}{Pues yo no conozco su ubicación, de verdad. No pertenezco a este continente.}{}{5}{}{276}{}
-{274}{¿Sería sencillo decirme su localización?}{}{5}{}{155}{re-2}
+{272}{Â¡No me lo puedo creer! Â¿Un elfo que no conoce la situaciÃ³n de Qintarra? Â¡Eso es imposible!}{Â¡No me lo puedo creer! Â¿Una elfa que no conoce la situaciÃ³n de Qintarra? Â¡Eso es imposible!}{}{}{}{}
+{273}{Pues yo no conozco su ubicaciÃ³n, de verdad. No pertenezco a este continente.}{}{5}{}{276}{}
+{274}{Â¿SerÃ­a sencillo decirme su localizaciÃ³n?}{}{5}{}{155}{re-2}
 {275}{E:}{}{1}{}{0}{}
-{276}{[Está muy claro que no te cree]  [Sarcásticamente] Por supuesto. Un elfo procedente de lejanas tierras ha llegado hasta mi puerta y está buscando indicaciones sobre Qintarra... Pasa cada día. }{[Está muy claro que no te cree]  [Sarcásticamente] Por supuesto. Un elfo procedente de lejanas tierras ha llegado hasta mi puerta y está buscando indicaciones sobre Qintarra... Pasa cada día. }{}{}{}{}
-{277}{¡Es verdad! ¡Por favor, necesito saber su situación!}{}{5}{}{155}{}
+{276}{[EstÃ¡ muy claro que no te cree]  [SarcÃ¡sticamente] Por supuesto. Un elfo procedente de lejanas tierras ha llegado hasta mi puerta y estÃ¡ buscando indicaciones sobre Qintarra... Pasa cada dÃ­a. }{[EstÃ¡ muy claro que no te cree]  [SarcÃ¡sticamente] Por supuesto. Un elfo procedente de lejanas tierras ha llegado hasta mi puerta y estÃ¡ buscando indicaciones sobre Qintarra... Pasa cada dÃ­a. }{}{}{}{}
+{277}{Â¡Es verdad! Â¡Por favor, necesito saber su situaciÃ³n!}{}{5}{}{155}{}
 {278}{E:}{}{1}{}{0}{}
-{279}{Ah... Eso explica mucha cosas, permíteme entonces que te ayude en tu aventura. [Señala un punto en tu mapa] Aquí es donde se ubica Qintarra. Pero ten cuidado. El camino a Qintarra transcurre por el Paso de Hardin, un lugar peligroso lleno de bestias feroces y traicioneras placas de hielo. Te deseo un buen viaje. Sé precavido en tus aventuras, hermano. }{[Se ruboriza ligeramente]  Ah... Eso explica mucha cosas, permíteme entonces que te ayude en tu aventura. [Señala un punto en tu mapa] Aquí es donde se ubica Qintarra. Pero ten cuidado. El camino a Qintarra transcurre por el Paso de Hardin, un lugar peligroso lleno de bestias feroces y traicioneras placas de hielo. Te deseo un buen viaje. Sé precavido en tus aventuras, @pcname@.}{}{}{}{mm17,mm 6,qu1018 4,ss 9}
+{279}{Ah... Eso explica mucha cosas, permÃ­teme entonces que te ayude en tu aventura. [SeÃ±ala un punto en tu mapa] AquÃ­ es donde se ubica Qintarra. Pero ten cuidado. El camino a Qintarra transcurre por el Paso de Hardin, un lugar peligroso lleno de bestias feroces y traicioneras placas de hielo. Te deseo un buen viaje. SÃ© precavido en tus aventuras, hermano. }{[Se ruboriza ligeramente]  Ah... Eso explica mucha cosas, permÃ­teme entonces que te ayude en tu aventura. [SeÃ±ala un punto en tu mapa] AquÃ­ es donde se ubica Qintarra. Pero ten cuidado. El camino a Qintarra transcurre por el Paso de Hardin, un lugar peligroso lleno de bestias feroces y traicioneras placas de hielo. Te deseo un buen viaje. SÃ© precavido en tus aventuras, @pcname@.}{}{}{}{mm17,mm 6,qu1018 4,ss 9}
 {280}{Gracias.}{}{5}{}{0}{}
 {281}{E:}{}{1}{}{0}{}
-{372}{Todo está taaan oscuro... tan frío... ¿Por qué...?}{Todo está taaan oscuro... tan frío... ¿Por qué...?}{}{}{}{}
-{373}{Porque lamentablemente estás muerto.}{}{5}{}{382}{}
-{374}{Sólo necesito que contestes a una pregunta y te dejaré en paz...}{}{5}{ss 8.ss -8}{385}{}
-{375}{¿Dónde se encuentra el Gigante de Aguastranquilas que me pediste que buscara?}{}{5}{qu1043 2}{376}{}
+{372}{Todo estÃ¡ taaan oscuro... tan frÃ­o... Â¿Por quÃ©...?}{Todo estÃ¡ taaan oscuro... tan frÃ­o... Â¿Por quÃ©...?}{}{}{}{}
+{373}{Porque lamentablemente estÃ¡s muerto.}{}{5}{}{382}{}
+{374}{SÃ³lo necesito que contestes a una pregunta y te dejarÃ© en paz...}{}{5}{ss 8.ss -8}{385}{}
+{375}{Â¿DÃ³nde se encuentra el Gigante de Aguastranquilas que me pediste que buscara?}{}{5}{qu1043 2}{376}{}
 {376}{No hay...}{No hay...}{}{}{}{}
-{377}{¿Qué quieres decir? ¿Que no hay nada que encontrar?}{}{5}{}{378}{}
-{378}{Sí...}{Sí...}{}{}{}{}
-{379}{¿Entonces, nunca hubiera podido encontrar al Gigante de Aguastranquilas?}{}{5}{}{380}{}
+{377}{Â¿QuÃ© quieres decir? Â¿Que no hay nada que encontrar?}{}{5}{}{378}{}
+{378}{SÃ­...}{SÃ­...}{}{}{}{}
+{379}{Â¿Entonces, nunca hubiera podido encontrar al Gigante de Aguastranquilas?}{}{5}{}{380}{}
 {380}{No...}{No...}{}{}{}{}
-{381}{Contéstame entonces a esto. ¿Dónde está Qintarra?}{}{5}{}{387}{}
-{382}{¿¿Muerte...??}{¿¿Muerte...??}{}{}{}{}
-{383}{Sólo necesito que contestes a una pregunta y te dejaré en paz...}{}{5}{ss 8.ss -8}{385}{}
+{381}{ContÃ©stame entonces a esto. Â¿DÃ³nde estÃ¡ Qintarra?}{}{5}{}{387}{}
+{382}{Â¿Â¿Muerte...??}{Â¿Â¿Muerte...??}{}{}{}{}
+{383}{SÃ³lo necesito que contestes a una pregunta y te dejarÃ© en paz...}{}{5}{ss 8.ss -8}{385}{}
 {384}{Descansa en paz.}{}{5}{}{}{}
-{385}{Ayúdame... Por favor...}{Ayúdame... Por favor...}{}{}{}{}
-{386}{¿Dónde está Qintarra?}{}{5}{}{387}{}
-{387}{¿Qintarra?...}{¿Qintarra?...}{}{}{}{}
-{388}{Sí, Qintarra.}{}{5}{}{389}{}
+{385}{AyÃºdame... Por favor...}{AyÃºdame... Por favor...}{}{}{}{}
+{386}{Â¿DÃ³nde estÃ¡ Qintarra?}{}{5}{}{387}{}
+{387}{Â¿Qintarra?...}{Â¿Qintarra?...}{}{}{}{}
+{388}{SÃ­, Qintarra.}{}{5}{}{389}{}
 {389}{En el bosque...}{En el bosque...}{}{}{}{}
-{390}{¿En qué parte del bosque?}{}{5}{}{391}{}
-{391}{Árboles...}{Árboles...}{}{}{}{}
-{392}{¿Dónde viven los elfos de Quintarra?}{}{5}{}{393}{}
+{390}{Â¿En quÃ© parte del bosque?}{}{5}{}{391}{}
+{391}{Ãrboles...}{Ãrboles...}{}{}{}{}
+{392}{Â¿DÃ³nde viven los elfos de Quintarra?}{}{5}{}{393}{}
 {393}{Talans...}{Talans...}{}{}{}{}
-{394}{Muéstramelo aquí. [Le entregas tu mapa al espíritu]}{}{5}{}{395}{}
-{395}{Aquí... [La aparición señala un punto en lo más profundo del Bosque Trémulo] ...y aquí está el paso montañoso que tendrás que tomar para llegar hasta allí...}{Aquí... [La aparición señala un punto en lo más profundo del Bosque Trémulo] ...y aquí está el paso montañoso que tendrás que tomar para llegar hasta allí...}{}{}{}{mm 6,qu1018 4,ss 9, mm17}
+{394}{MuÃ©stramelo aquÃ­. [Le entregas tu mapa al espÃ­ritu]}{}{5}{}{395}{}
+{395}{AquÃ­... [La apariciÃ³n seÃ±ala un punto en lo mÃ¡s profundo del Bosque TrÃ©mulo] ...y aquÃ­ estÃ¡ el paso montaÃ±oso que tendrÃ¡s que tomar para llegar hasta allÃ­...}{AquÃ­... [La apariciÃ³n seÃ±ala un punto en lo mÃ¡s profundo del Bosque TrÃ©mulo] ...y aquÃ­ estÃ¡ el paso montaÃ±oso que tendrÃ¡s que tomar para llegar hasta allÃ­...}{}{}{}{mm 6,qu1018 4,ss 9, mm17}
 {396}{Descansa en paz.}{}{5}{}{0}{}
-{397}{Sí. Yo soy de Qintarra.}{Sí. Yo soy de Qintarra.}{}{}{}{}
-{398}{¿Por qué vives aquí y no en Qintarra?}{}{5}{lf1 1, lf2 0,lf3 1,ra 3}{402}{lf2 1}
-{399}{¿Por qué vives aquí y no en Qintarra?}{}{5}{lf1 1, lf2 0,lf3 1,ra -3}{405}{lf2 1}
+{397}{SÃ­. Yo soy de Qintarra.}{SÃ­. Yo soy de Qintarra.}{}{}{}{}
+{398}{Â¿Por quÃ© vives aquÃ­ y no en Qintarra?}{}{5}{lf1 1, lf2 0,lf3 1,ra 3}{402}{lf2 1}
+{399}{Â¿Por quÃ© vives aquÃ­ y no en Qintarra?}{}{5}{lf1 1, lf2 0,lf3 1,ra -3}{405}{lf2 1}
 {400}{K:}{}{5}{}{91}{}
 {401}{E:}{}{5}{}{0}{}
-{402}{Ya sabes... a veces ser un elfo es ser así. Tendemos a ponernos inquietos, a buscar nuevas experiencias. Cada cien años o así, nos trasladamos, asumimos una nueva identidad, intentamos algo diferente...}{Ya sabes... a veces ser un elfo es ser así. Tendemos a ponernos inquietos, a buscar nuevas experiencias. Cada cien años o así, nos trasladamos, asumimos una nueva identidad, intentamos algo diferente...}{}{}{}{}
+{402}{Ya sabes... a veces ser un elfo es ser asÃ­. Tendemos a ponernos inquietos, a buscar nuevas experiencias. Cada cien aÃ±os o asÃ­, nos trasladamos, asumimos una nueva identidad, intentamos algo diferente...}{Ya sabes... a veces ser un elfo es ser asÃ­. Tendemos a ponernos inquietos, a buscar nuevas experiencias. Cada cien aÃ±os o asÃ­, nos trasladamos, asumimos una nueva identidad, intentamos algo diferente...}{}{}{}{}
 {403}{K:}{}{5}{}{91}{}
 {404}{E:}{}{1}{}{0}{}
-{405}{Puede que no sepas esto. Sólo un grupo muy pequeño de elfos se asienta en un lugar por mucho tiempo. La mayoría de los elfos comienzan nuevas vidas cada 100 años. Es simplemente nuestra forma de ser...}{No tendría que contar esto. Sólo un grupo muy pequeño de elfos se asienta en un lugar por mucho tiempo. La mayoría de los elfos comienzan nuevas vidas cada 100 años. Es simplemente nuestra forma de ser...}{}{}{}{}
+{405}{Puede que no sepas esto. SÃ³lo un grupo muy pequeÃ±o de elfos se asienta en un lugar por mucho tiempo. La mayorÃ­a de los elfos comienzan nuevas vidas cada 100 aÃ±os. Es simplemente nuestra forma de ser...}{No tendrÃ­a que contar esto. SÃ³lo un grupo muy pequeÃ±o de elfos se asienta en un lugar por mucho tiempo. La mayorÃ­a de los elfos comienzan nuevas vidas cada 100 aÃ±os. Es simplemente nuestra forma de ser...}{}{}{}{}
 {406}{K:}{}{5}{}{91}{}
 {407}{E:}{}{1}{}{0}{}
 {408}{G:}{G:}{}{}{}{}
-{409}{¿¿Dónde vivir elfos??}{}{-4}{ss 8,ss-8,qu1043 0}{237}{}
-{410}{¡Yo encontrar cosita peluda! ¡Para ti!}{}{-4}{qu1043 2,in 5612}{250}{}
-{411}{¿Dónde el Gigante?}{}{-4}{qu1043 2,ni 5612}{246}{}
-{412}{¡Tomar! Enorme gigante. [Le enseñas la jaula.]}{}{-4}{qu1043 2,in 5610,lf7 0}{261}{lf7 1}
-{413}{¡Hola Burrón!}{}{-4}{qu1043 4}{0}{fl 418}
-{414}{Tú no querer piel gigante.}{}{-4}{qu1043 4,in 5612}{422}{}
-{415}{Tú, trampas conmigo. Tú, no gustar mí.}{}{-4}{qu1043 4}{0}{re -10, fl 421}
-{418}{Espero que no te lo tomes a mal, amigo tontorrón.  Has sido una buena persona.}{Espero que no te lo tomes a mal, amiga tontorrona.  Has sido una buena persona.}{}{}{}{}
-{421}{Eres demasiado lelo para entender un chiste. Espero que no seas demasiado tonto para salir tú solo... Ahora vete.}{Eres demasiado lela para entender un chiste. Espero que no seas demasiado tonta para salir tú sola... Ahora vete.}{}{}{}{}
-{422}{No, no. Está BIEN que puedas quedártela.}{No, no. Está BIEN que puedas quedártela.}{}{}{}{}
-{423}{¿Uhm...? Vale, adiós.}{}{-4}{}{0}{}
-{424}{Tú no ser bueno, ¡tú engañar mí! Yo no querer tú.}{}{-4}{}{0}{re -10, fl 421}
+{409}{Â¿Â¿DÃ³nde vivir elfos??}{}{-4}{ss 8,ss-8,qu1043 0}{237}{}
+{410}{Â¡Yo encontrar cosita peluda! Â¡Para ti!}{}{-4}{qu1043 2,in 5612}{250}{}
+{411}{Â¿DÃ³nde el Gigante?}{}{-4}{qu1043 2,ni 5612}{246}{}
+{412}{Â¡Tomar! Enorme gigante. [Le enseÃ±as la jaula.]}{}{-4}{qu1043 2,in 5610,lf7 0}{261}{lf7 1}
+{413}{Â¡Hola BurrÃ³n!}{}{-4}{qu1043 4}{0}{fl 418}
+{414}{TÃº no querer piel gigante.}{}{-4}{qu1043 4,in 5612}{422}{}
+{415}{TÃº, trampas conmigo. TÃº, no gustar mÃ­.}{}{-4}{qu1043 4}{0}{re -10, fl 421}
+{418}{Espero que no te lo tomes a mal, amigo tontorrÃ³n.  Has sido una buena persona.}{Espero que no te lo tomes a mal, amiga tontorrona.  Has sido una buena persona.}{}{}{}{}
+{421}{Eres demasiado lelo para entender un chiste. Espero que no seas demasiado tonto para salir tÃº solo... Ahora vete.}{Eres demasiado lela para entender un chiste. Espero que no seas demasiado tonta para salir tÃº sola... Ahora vete.}{}{}{}{}
+{422}{No, no. EstÃ¡ BIEN que puedas quedÃ¡rtela.}{No, no. EstÃ¡ BIEN que puedas quedÃ¡rtela.}{}{}{}{}
+{423}{Â¿Uhm...? Vale, adiÃ³s.}{}{-4}{}{0}{}
+{424}{TÃº no ser bueno, Â¡tÃº engaÃ±ar mÃ­! Yo no querer tÃº.}{}{-4}{}{0}{re -10, fl 421}
 

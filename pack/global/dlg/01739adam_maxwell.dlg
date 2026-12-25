@@ -1,217 +1,217 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{Saludos señor.  ¿Puedo preguntaros vuestro nombre?}{}{5}{lf1 0, re 41}{34}{}
-{3}{Eso ha sido muy descortés.}{}{5}{lf1 0, re -40}{47}{}
-{4}{¿Os he ofendido, Adam?}{}{5}{lf1 1, lf2 0}{58}{}
-{5}{Hola otra vez, Adam.  ¿Puedo haceros una pregunta?}{}{5}{lf1 1, lf2 1,re 41}{64}{}
-{6}{¿Os he ofendido, Adam?}{}{5}{lf1 1, lf2 1, re -40}{54}{}
-{7}{Creo que conseguiré ese libro para vos Adam.  ¿Cuál es el pago?}{}{5}{qu1122 1}{102}{}
+{2}{Saludos seÃ±or.  Â¿Puedo preguntaros vuestro nombre?}{}{5}{lf1 0, re 41}{34}{}
+{3}{Eso ha sido muy descortÃ©s.}{}{5}{lf1 0, re -40}{47}{}
+{4}{Â¿Os he ofendido, Adam?}{}{5}{lf1 1, lf2 0}{58}{}
+{5}{Hola otra vez, Adam.  Â¿Puedo haceros una pregunta?}{}{5}{lf1 1, lf2 1,re 41}{64}{}
+{6}{Â¿Os he ofendido, Adam?}{}{5}{lf1 1, lf2 1, re -40}{54}{}
+{7}{Creo que conseguirÃ© ese libro para vos Adam.  Â¿CuÃ¡l es el pago?}{}{5}{qu1122 1}{102}{}
 {8}{Sigo intentando conseguir el libro...}{}{5}{qu1122 2, ni 5241}{118}{}
 {9}{Tengo el libro.  Tomad.}{}{5}{lf3 0,  in 5241}{121}{re +10, in5241}
 {10}{Tengo el libro.  Tomad.}{}{5}{lf3 1,  in 5241}{126}{re +10, in5241}
-{11}{Quizás consiga ese collar...  ¿Qué me pagaríais?}{}{5}{qu1123 1}{136}{}
-{12}{Estoy teniendo un pequeño problema para recuperar el collar.}{}{5}{qu1123 2, ni 2825}{144}{}
+{11}{QuizÃ¡s consiga ese collar...  Â¿QuÃ© me pagarÃ­ais?}{}{5}{qu1123 1}{136}{}
+{12}{Estoy teniendo un pequeÃ±o problema para recuperar el collar.}{}{5}{qu1123 2, ni 2825}{144}{}
 {13}{Tengo el collar. Tomad, cogedlo.}{}{5}{lf4 0,   in 2825}{155}{re +10, in2825}
 {14}{Tengo el collar. Tomad, cogedlo.}{}{5}{lf4 1,   in 2825}{160}{re +10, in2825}
 {15}{Tengo un paquete para vos...}{}{5}{qu1124 2, in 5666}{168}{lf1 1, lf2 1}
-{16}{Yo tener bolsa para tú...}{}{-4}{qu1124 2, in 5666}{168}{lf1 1, lf2 1}
-{17}{Ehh, señor.  ¿Cuál ser tu nombre?}{}{-4}{lf1 0, re 41}{34}{}
+{16}{Yo tener bolsa para tÃº...}{}{-4}{qu1124 2, in 5666}{168}{lf1 1, lf2 1}
+{17}{Ehh, seÃ±or.  Â¿CuÃ¡l ser tu nombre?}{}{-4}{lf1 0, re 41}{34}{}
 {18}{Eso no estar bien...}{}{-4}{lf1 0, re -40}{47}{}
-{19}{Hola Adam.  ¿Yo preguntar algo?}{}{-4}{lf1 1, lf2 0}{58}{}
-{20}{Hola Adam.  ¿Yo preguntar algo?}{}{-4}{lf1 1, lf2 1}{64}{}
-{21}{Yo conseguir libro para tú.  ¿Qué pagar tú?}{}{-4}{qu1122 1}{102}{}
-{22}{Yo no conseguir libro todavía...}{}{-4}{qu1122 2, ni 5241}{118}{}
-{23}{¡Yo tener el libro!  Toma.  Ser para tú.}{}{-4}{lf3 0,  in 5241}{121}{re +10, in5241}
-{24}{¡Yo tener el libro!  Toma.  Ser para tú.}{}{-4}{lf3 1,  in 5241}{126}{re +10, in5241}
-{25}{Quizás yo conseguir collar.  ¿Qué pagar tú mí?}{}{-4}{qu1123 1}{136}{}
-{26}{¡Ese collar difícil de conseguir!}{}{-4}{qu1123 2, ni 2825}{144}{}
-{27}{¡Yo tener el collar!  Toma.  Tú coger.}{}{-4}{lf4 0,   in 2825}{155}{re +10, in2825}
-{28}{¡Yo tener el collar!  Toma.  Tú coger.}{}{-4}{lf4 1,   in 2825}{160}{re +10, in2825}
-{29}{¿Podéis entrenarme en Hábil de Abrir Cerraduras?}{}{5}{tr14 -1}{0}{et14 174}
-{30}{¿Podéis entrenarme en Hábil de Desarmar Trampas?}{}{5}{tr15 -1}{0}{et15 197}
-{31}{Uh... Yo querer entrenar ser Já-bil con Arbir Cerraduraz...}{}{-4}{tr14 -1}{0}{et14 174}
-{32}{Uh... Yo querer entrenar ser Já-bil con Dezastivar Tampas desas.}{}{-4}{tr15 -1}{0}{et15 197}
+{19}{Hola Adam.  Â¿Yo preguntar algo?}{}{-4}{lf1 1, lf2 0}{58}{}
+{20}{Hola Adam.  Â¿Yo preguntar algo?}{}{-4}{lf1 1, lf2 1}{64}{}
+{21}{Yo conseguir libro para tÃº.  Â¿QuÃ© pagar tÃº?}{}{-4}{qu1122 1}{102}{}
+{22}{Yo no conseguir libro todavÃ­a...}{}{-4}{qu1122 2, ni 5241}{118}{}
+{23}{Â¡Yo tener el libro!  Toma.  Ser para tÃº.}{}{-4}{lf3 0,  in 5241}{121}{re +10, in5241}
+{24}{Â¡Yo tener el libro!  Toma.  Ser para tÃº.}{}{-4}{lf3 1,  in 5241}{126}{re +10, in5241}
+{25}{QuizÃ¡s yo conseguir collar.  Â¿QuÃ© pagar tÃº mÃ­?}{}{-4}{qu1123 1}{136}{}
+{26}{Â¡Ese collar difÃ­cil de conseguir!}{}{-4}{qu1123 2, ni 2825}{144}{}
+{27}{Â¡Yo tener el collar!  Toma.  TÃº coger.}{}{-4}{lf4 0,   in 2825}{155}{re +10, in2825}
+{28}{Â¡Yo tener el collar!  Toma.  TÃº coger.}{}{-4}{lf4 1,   in 2825}{160}{re +10, in2825}
+{29}{Â¿PodÃ©is entrenarme en HÃ¡bil de Abrir Cerraduras?}{}{5}{tr14 -1}{0}{et14 174}
+{30}{Â¿PodÃ©is entrenarme en HÃ¡bil de Desarmar Trampas?}{}{5}{tr15 -1}{0}{et15 197}
+{31}{Uh... Yo querer entrenar ser JÃ¡-bil con Arbir Cerraduraz...}{}{-4}{tr14 -1}{0}{et14 174}
+{32}{Uh... Yo querer entrenar ser JÃ¡-bil con Dezastivar Tampas desas.}{}{-4}{tr15 -1}{0}{et15 197}
 {33}{E:}{}{1}{}{0}{}
-{34}{Mi nombre es Adam Maxwell.  ¿...Y quién sois vos?}{Mi nombre es Adam Maxwell.  ¿...Y quién sois vos?}{}{}{}{lf1 1}
+{34}{Mi nombre es Adam Maxwell.  Â¿...Y quiÃ©n sois vos?}{Mi nombre es Adam Maxwell.  Â¿...Y quiÃ©n sois vos?}{}{}{}{lf1 1}
 {35}{Mi nombre es @pcname@.}{}{5}{}{64}{lf2 1}
 {36}{Eso no es de vuestra incumbencia.}{}{5}{}{41}{re-10}
 {37}{No me gusta conversar con razas inferiores especialmente...}{}{5}{ra-1}{41}{re-15}
 {38}{Yo llamar @pcname@.}{}{-4}{}{64}{lf2 1}
 {39}{No.}{}{-4}{ra-8}{41}{re-10}
-{40}{Yo no como tú, hombre minúsculo.}{}{-4}{ra 8}{41}{re-15}
-{41}{No soporto a los que tienen tan malos modales... adiós.}{No soporto a los que tienen tan malos modales... adiós.}{}{}{}{}
-{42}{Fui muy descortés.  Os pido disculpas.  Mi nombre es @pcname@.}{}{5}{}{64}{re+5, lf2 1}
+{40}{Yo no como tÃº, hombre minÃºsculo.}{}{-4}{ra 8}{41}{re-15}
+{41}{No soporto a los que tienen tan malos modales... adiÃ³s.}{No soporto a los que tienen tan malos modales... adiÃ³s.}{}{}{}{}
+{42}{Fui muy descortÃ©s.  Os pido disculpas.  Mi nombre es @pcname@.}{}{5}{}{64}{re+5, lf2 1}
 {43}{Lo que creo es que no soportas a los vivos. Creo que puedo resolver ese problema...}{}{5}{}{}{co, fl 53}
-{44}{Perdón.  Yo ser descortés.  Yo llamar @pcname@.}{}{-4}{}{64}{re+5, lf2 1}
-{45}{Yo creer tú estar pronto muerto...}{}{-4}{}{}{co, fl 53}
+{44}{PerdÃ³n.  Yo ser descortÃ©s.  Yo llamar @pcname@.}{}{-4}{}{64}{re+5, lf2 1}
+{45}{Yo creer tÃº estar pronto muerto...}{}{-4}{}{}{co, fl 53}
 {46}{E:}{}{1}{}{0}{}
 {47}{I:}{I:}{}{}{}{}
-{48}{Bien...  Supongo que yo seré el educado.  ¿Podría preguntar vuestro nombre, señor?}{}{5}{}{34}{}
-{49}{¡Eso es!  ¡Defiéndete!}{}{5}{}{}{co, fl 53}
-{50}{Mmm...  Uh, vale.  Eh...  ¿Cuál ser tu nombre?}{}{-4}{}{34}{}
-{51}{¡Tú malo!  ¡Yo ir por ti!}{}{-4}{}{}{co, fl 53}
+{48}{Bien...  Supongo que yo serÃ© el educado.  Â¿PodrÃ­a preguntar vuestro nombre, seÃ±or?}{}{5}{}{34}{}
+{49}{Â¡Eso es!  Â¡DefiÃ©ndete!}{}{5}{}{}{co, fl 53}
+{50}{Mmm...  Uh, vale.  Eh...  Â¿CuÃ¡l ser tu nombre?}{}{-4}{}{34}{}
+{51}{Â¡TÃº malo!  Â¡Yo ir por ti!}{}{-4}{}{}{co, fl 53}
 {52}{E:}{}{1}{}{0}{}
-{53}{La muerte llega tan fácilmente a los tontos...}{La muerte llega tan fácilmente a los tontos...}{}{}{}{}
-{54}{Veo que no tenéis ánimos para el sarcasmo.  Muy bien.  Os pido disculpas.  Por favor continuad...}{Veo que no tenéis ánimos para el sarcasmo.  Muy bien.  Os pido disculpas.  Por favor continuad...}{}{}{}{}
+{53}{La muerte llega tan fÃ¡cilmente a los tontos...}{La muerte llega tan fÃ¡cilmente a los tontos...}{}{}{}{}
+{54}{Veo que no tenÃ©is Ã¡nimos para el sarcasmo.  Muy bien.  Os pido disculpas.  Por favor continuad...}{Veo que no tenÃ©is Ã¡nimos para el sarcasmo.  Muy bien.  Os pido disculpas.  Por favor continuad...}{}{}{}{}
 {55}{Errr...  Tengo una pregunta.}{}{5}{}{64}{}
 {56}{Veo que eres burro.  ... Tengo una pregunta.}{}{5}{}{64}{}
 {57}{E:}{}{5}{}{0}{}
-{58}{De buena gana os diría mi nombre.  Si no vais a corresponder, entonces no os hablaré.}{De buena gana os diría mi nombre.  Si no vais a corresponder, entonces no os hablaré.}{}{}{}{}
+{58}{De buena gana os dirÃ­a mi nombre.  Si no vais a corresponder, entonces no os hablarÃ©.}{De buena gana os dirÃ­a mi nombre.  Si no vais a corresponder, entonces no os hablarÃ©.}{}{}{}{}
 {59}{Lo siento.  Mi nombre es @pcname@.}{}{5}{}{64}{lf2 1}
-{60}{¡Entonces lucha conmigo!}{}{5}{}{}{co, fl, re -10 53}
+{60}{Â¡Entonces lucha conmigo!}{}{5}{}{}{co, fl, re -10 53}
 {61}{Yo sentir.  Yo llamar @pcname@.}{}{-4}{}{64}{lf2 1}
-{62}{¡Entonces yo tener que matar tú!}{}{-4}{}{}{co, fl, re -10 53}
+{62}{Â¡Entonces yo tener que matar tÃº!}{}{-4}{}{}{co, fl, re -10 53}
 {63}{E:}{}{1}{}{0}{}
-{64}{Bien...  ¿Qué queréis @pcname@?}{Bien...  ¿Qué queréis @pcname@?}{}{}{}{}
+{64}{Bien...  Â¿QuÃ© querÃ©is @pcname@?}{Bien...  Â¿QuÃ© querÃ©is @pcname@?}{}{}{}{}
 {65}{C:}{}{1}{}{75}{}
 {66}{T:4, 5, 6}{}{1}{}{75}{}
-{67}{¿Tenéis algún trabajo que pudiera realizar?}{}{5}{rp 1001, qu1122 0}{86}{}
-{68}{¿Tú tener algún trabajo para hacer yo?}{}{-4}{rp 1001, qu1122 0}{86}{}
-{69}{¿Hay algo que pudiera hacer por vos?}{}{5}{rp1001, qu1122 4, qu1123 0}{131}{}
-{70}{¿Más trabajo para mí?}{}{-4}{rp1001, qu1122 4, qu1123 0}{131}{}
-{71}{Decidme, ¿por qué me hicisteis recuperar un libro en blanco?}{}{5}{qa1122 3, qb 1122 4, lf0 0}{165}{}
-{72}{¿Por qué no haber palabras en libro?}{}{-4}{qa1122 3, qb 1122 4, lf0 0}{165}{}
+{67}{Â¿TenÃ©is algÃºn trabajo que pudiera realizar?}{}{5}{rp 1001, qu1122 0}{86}{}
+{68}{Â¿TÃº tener algÃºn trabajo para hacer yo?}{}{-4}{rp 1001, qu1122 0}{86}{}
+{69}{Â¿Hay algo que pudiera hacer por vos?}{}{5}{rp1001, qu1122 4, qu1123 0}{131}{}
+{70}{Â¿MÃ¡s trabajo para mÃ­?}{}{-4}{rp1001, qu1122 4, qu1123 0}{131}{}
+{71}{Decidme, Â¿por quÃ© me hicisteis recuperar un libro en blanco?}{}{5}{qa1122 3, qb 1122 4, lf0 0}{165}{}
+{72}{Â¿Por quÃ© no haber palabras en libro?}{}{-4}{qa1122 3, qb 1122 4, lf0 0}{165}{}
 {74}{F:}{}{1}{}{0}{}
-{75}{¿Qué más necesitáis, @pcname@?}{¿Qué más necesitáis, @pcname@?}{}{}{}{}
+{75}{Â¿QuÃ© mÃ¡s necesitÃ¡is, @pcname@?}{Â¿QuÃ© mÃ¡s necesitÃ¡is, @pcname@?}{}{}{}{}
 {76}{C:}{}{1}{}{75}{}
 {77}{T:4, 5, 6}{}{1}{}{75}{}
-{78}{¿Tenéis algún trabajo que pudiera realizar?}{}{5}{rp 1001, qu1122 0}{86}{}
-{79}{¿Tú tener algún trabajo para hacer yo?}{}{-4}{rp 1001, qu1122 0}{86}{}
-{80}{¿Hay algo más que pudiera hacer por vos?}{}{5}{rp1001, qu1122 4, qu1123 0}{131}{}
-{81}{¿Más trabajo para mí?}{}{-4}{rp1001, qu1122 4, qu1123 0}{131}{}
-{82}{Decidme, ¿por qué me hicisteis recuperar un libro en blanco?}{}{5}{qa1122 3, qb 1122 4, lf0 0}{165}{}
-{83}{¿Por qué no haber palabras en libro?}{}{-4}{qa1122 3, qb 1122 4, lf0 0}{165}{}
+{78}{Â¿TenÃ©is algÃºn trabajo que pudiera realizar?}{}{5}{rp 1001, qu1122 0}{86}{}
+{79}{Â¿TÃº tener algÃºn trabajo para hacer yo?}{}{-4}{rp 1001, qu1122 0}{86}{}
+{80}{Â¿Hay algo mÃ¡s que pudiera hacer por vos?}{}{5}{rp1001, qu1122 4, qu1123 0}{131}{}
+{81}{Â¿MÃ¡s trabajo para mÃ­?}{}{-4}{rp1001, qu1122 4, qu1123 0}{131}{}
+{82}{Decidme, Â¿por quÃ© me hicisteis recuperar un libro en blanco?}{}{5}{qa1122 3, qb 1122 4, lf0 0}{165}{}
+{83}{Â¿Por quÃ© no haber palabras en libro?}{}{-4}{qa1122 3, qb 1122 4, lf0 0}{165}{}
 {84}{I:}{}{1}{re -40}{75}{re -5}
 {85}{F:}{}{1}{}{0}{}
-{86}{Aah...  Un miembro de los Clandestinos.  Creía haber reconocido vuestro nombre.  De hecho, tenemos un encargo a realizar.  ¿Estáis disponible?}{Aah...  Una miembro de los Clandestinos.  Creía haber reconocido vuestro nombre.  De hecho, tenemos un encargo a realizar.  ¿Estáis disponible?}{}{}{}{}
+{86}{Aah...  Un miembro de los Clandestinos.  CreÃ­a haber reconocido vuestro nombre.  De hecho, tenemos un encargo a realizar.  Â¿EstÃ¡is disponible?}{Aah...  Una miembro de los Clandestinos.  CreÃ­a haber reconocido vuestro nombre.  De hecho, tenemos un encargo a realizar.  Â¿EstÃ¡is disponible?}{}{}{}{}
 {87}{Eso depende del trabajo...}{}{5}{}{90}{}
-{88}{¿Qué querer tú yo hacer?}{}{-4}{}{90}{}
+{88}{Â¿QuÃ© querer tÃº yo hacer?}{}{-4}{}{90}{}
 {89}{E:}{}{1}{}{0}{}
-{90}{La casa de la Viuda Misk, situada aquí en Caladon, contiene una extensa biblioteca de libros raros y excepcionales que pertenecieron a su esposo recientemente muerto.  Uno de nuestros clientes desea obtener un volumen que le es de particular interés.  Es un tomo muy antiguo titulado Magia y Adivinación para el Mago Experto.  ¿Podéis recuperarlo para mí?}{La casa de la Viuda Misk, situada aquí en Caladon, contiene una extensa biblioteca de libros raros y excepcionales que pertenecieron a su esposo recientemente muerto.  Uno de nuestros clientes desea obtener un volumen que le es de particular interés.  Es un tomo muy antiguo titulado Magia y Adivinación para el Mago Experto.  ¿Podéis recuperarlo para mí?}{}{}{}{qu1122 1}
-{91}{Sí puedo.  ¿Cuál es el pago?}{}{5}{}{102}{}
-{92}{No me interesa en este momento.  Quizás más tarde...}{}{5}{}{96}{}
-{93}{Sí.  Yo hacer.  ¿Qué pagar tú mí?}{}{-4}{}{102}{}
-{94}{Yo no saber.  Quizá yo hacer luego.}{}{-4}{}{96}{}
+{90}{La casa de la Viuda Misk, situada aquÃ­ en Caladon, contiene una extensa biblioteca de libros raros y excepcionales que pertenecieron a su esposo recientemente muerto.  Uno de nuestros clientes desea obtener un volumen que le es de particular interÃ©s.  Es un tomo muy antiguo titulado Magia y AdivinaciÃ³n para el Mago Experto.  Â¿PodÃ©is recuperarlo para mÃ­?}{La casa de la Viuda Misk, situada aquÃ­ en Caladon, contiene una extensa biblioteca de libros raros y excepcionales que pertenecieron a su esposo recientemente muerto.  Uno de nuestros clientes desea obtener un volumen que le es de particular interÃ©s.  Es un tomo muy antiguo titulado Magia y AdivinaciÃ³n para el Mago Experto.  Â¿PodÃ©is recuperarlo para mÃ­?}{}{}{}{qu1122 1}
+{91}{SÃ­ puedo.  Â¿CuÃ¡l es el pago?}{}{5}{}{102}{}
+{92}{No me interesa en este momento.  QuizÃ¡s mÃ¡s tarde...}{}{5}{}{96}{}
+{93}{SÃ­.  Yo hacer.  Â¿QuÃ© pagar tÃº mÃ­?}{}{-4}{}{102}{}
+{94}{Yo no saber.  QuizÃ¡ yo hacer luego.}{}{-4}{}{96}{}
 {95}{E:}{}{1}{}{0}{}
-{96}{Bien...  veo que tu entrega a los Clandestinos es más bien poca.  No importa...  Encontraré a alguien más entregado.}{Bien...  veo que tu entrega a los Clandestinos es más bien poca.  No importa...  Encontraré a alguien más entregada.}{}{}{}{}
-{97}{¿Puedo preguntaros algo más?}{}{5}{}{75}{}
-{98}{Ahora que lo pienso...  Lo haré.  ¿Cuál es el pago?}{}{5}{}{102}{}
-{99}{¿Yo preguntar algo más?}{}{-4}{}{75}{}
-{100}{Mmmm...  ¡Yo cogerlo!  ¿Qué pagar tú?}{}{-4}{}{102}{}
+{96}{Bien...  veo que tu entrega a los Clandestinos es mÃ¡s bien poca.  No importa...  EncontrarÃ© a alguien mÃ¡s entregado.}{Bien...  veo que tu entrega a los Clandestinos es mÃ¡s bien poca.  No importa...  EncontrarÃ© a alguien mÃ¡s entregada.}{}{}{}{}
+{97}{Â¿Puedo preguntaros algo mÃ¡s?}{}{5}{}{75}{}
+{98}{Ahora que lo pienso...  Lo harÃ©.  Â¿CuÃ¡l es el pago?}{}{5}{}{102}{}
+{99}{Â¿Yo preguntar algo mÃ¡s?}{}{-4}{}{75}{}
+{100}{Mmmm...  Â¡Yo cogerlo!  Â¿QuÃ© pagar tÃº?}{}{-4}{}{102}{}
 {101}{E:}{}{1}{}{0}{}
-{102}{No es un gran trabajo.  Sin embargo, el cliente lo paga a precio de oro.  ¿Os parece razonable 250 monedas?}{No es un gran trabajo.  Sin embargo, el cliente lo paga a precio de oro.  ¿Os parece razonable 250 monedas?}{}{}{}{}
-{103}{Trato hecho.  Volveré con él en breve.}{}{5}{}{0}{qu1122 2}
-{104}{Lo haré por 350 monedas.  ¿Estamos de acuerdo?}{}{5}{ch -11}{110}{re -5}
-{105}{Lo haré por 350 monedas.  ¿Estamos de acuerdo?}{}{5}{ch 12}{114}{re +5}
+{102}{No es un gran trabajo.  Sin embargo, el cliente lo paga a precio de oro.  Â¿Os parece razonable 250 monedas?}{No es un gran trabajo.  Sin embargo, el cliente lo paga a precio de oro.  Â¿Os parece razonable 250 monedas?}{}{}{}{}
+{103}{Trato hecho.  VolverÃ© con Ã©l en breve.}{}{5}{}{0}{qu1122 2}
+{104}{Lo harÃ© por 350 monedas.  Â¿Estamos de acuerdo?}{}{5}{ch -11}{110}{re -5}
+{105}{Lo harÃ© por 350 monedas.  Â¿Estamos de acuerdo?}{}{5}{ch 12}{114}{re +5}
 {106}{Vale.  Yo conseguirlo.  Volver pronto.}{}{-4}{}{0}{qu1122 2}
-{107}{Yo bueno.  Yo querer 350 monedas.  ¿Vale?}{}{-4}{ch -11}{110}{re -5}
-{108}{Yo bueno.  Yo querer 350 monedas.  ¿Vale?}{}{-4}{ch 12}{114}{re +5}
+{107}{Yo bueno.  Yo querer 350 monedas.  Â¿Vale?}{}{-4}{ch -11}{110}{re -5}
+{108}{Yo bueno.  Yo querer 350 monedas.  Â¿Vale?}{}{-4}{ch 12}{114}{re +5}
 {109}{E:}{}{1}{}{0}{}
-{110}{¡Recuperar un libro difícilmente vale eso!  Las 250 no eran negociables.  O aceptáis, u os vais.}{¡Recuperar un libro difícilmente vale eso!  Las 250 no eran negociables.  O aceptáis, u os vais.}{}{}{}{}
-{111}{Las aceptaré.  Volveré pronto con el libro.}{}{5}{}{0}{qu1122 2}
+{110}{Â¡Recuperar un libro difÃ­cilmente vale eso!  Las 250 no eran negociables.  O aceptÃ¡is, u os vais.}{Â¡Recuperar un libro difÃ­cilmente vale eso!  Las 250 no eran negociables.  O aceptÃ¡is, u os vais.}{}{}{}{}
+{111}{Las aceptarÃ©.  VolverÃ© pronto con el libro.}{}{5}{}{0}{qu1122 2}
 {112}{Vale.  Yo conseguirlo por 250.  Yo volver.}{}{-4}{}{0}{qu1122 2}
 {113}{E:}{}{1}{}{0}{}
-{114}{Bien...  Recuperarlo podría ser difícil.  De acuerdo.  350.  ¿Aceptáis el trabajo?}{Bien...  Recuperarlo podría ser difícil.  De acuerdo.  350.  ¿Aceptáis el trabajo?}{}{}{}{lf3 1}
-{115}{Trato hecho.  Volveré con él en breve.}{}{5}{}{0}{qu1122 2}
+{114}{Bien...  Recuperarlo podrÃ­a ser difÃ­cil.  De acuerdo.  350.  Â¿AceptÃ¡is el trabajo?}{Bien...  Recuperarlo podrÃ­a ser difÃ­cil.  De acuerdo.  350.  Â¿AceptÃ¡is el trabajo?}{}{}{}{lf3 1}
+{115}{Trato hecho.  VolverÃ© con Ã©l en breve.}{}{5}{}{0}{qu1122 2}
 {116}{Vale.  Yo coger.  Yo volver pronto.}{}{-4}{}{0}{qu1122 2}
 {117}{E:}{}{1}{}{0}{}
-{118}{Por favor recuperad el tomo pronto.  Nuestro cliente está empezando a impacientarse.}{Por favor recuperad el tomo pronto.  Nuestro cliente está empezando a impacientarse.}{}{}{}{}
+{118}{Por favor recuperad el tomo pronto.  Nuestro cliente estÃ¡ empezando a impacientarse.}{Por favor recuperad el tomo pronto.  Nuestro cliente estÃ¡ empezando a impacientarse.}{}{}{}{}
 {119}{K:}{}{1}{}{75}{}
 {120}{E:}{}{1}{}{0}{}
-{121}{¡Bien hecho!  Aquí tenéis las 250 monedas que acordamos.  Gracias por la ayuda.  Mencionaré vuestra entrega a los Clandestinos.}{¡Bien hecho!  Aquí tenéis las 250 monedas que acordamos.  Gracias por la ayuda.  Mencionaré vuestra entrega a los Clandestinos.}{}{}{}{$$ 250,  qu1122 4}
-{122}{Gracias @npcname@.  Adiós.}{}{5}{}{0}{}
-{123}{Gracias @npcname@.  ¿Puedo preguntaros algo?}{}{5}{}{75}{}
-{124}{Graszcias @npcname@.  A-diós.}{}{-4}{}{0}{}
-{125}{Graszcias @npcname@.  ¿Yo preguntar algo más?}{}{-4}{}{75}{}
-{126}{¡Bien hecho!  Aquí tenéis las 350 monedas que acordamos.  Gracias por la ayuda.  Mencionaré vuestra entrega a los Clandestinos.}{¡Bien hecho!  Aquí tenéis las 250 monedas que acordamos.  Gracias por la ayuda.  Mencionaré vuestra entrega a los Clandestinos.}{}{}{}{$$ 350, qu1122 4}
-{127}{Gracias @npcname@.  Adiós.}{}{5}{}{0}{}
-{128}{Gracias @npcname@.  ¿Puedo preguntaros algo?}{}{5}{}{75}{}
-{129}{Graszcias @npcname@.  A-diós.}{}{-4}{}{0}{}
-{130}{Graszcias @npcname@.  ¿Yo preguntar algo más?}{}{-4}{}{75}{}
-{131}{Muy bien.  Vuestra entrega es admirable.  Sí.  Hay otro trabajo.  Será más difícil. Hay un collar, el Collar de la Reina K'na S'ea, guardado en una caja fuerte del Museo de Caladon.  Tenemos un cliente que está muy interesado en obtener la pieza.  ¿Os interesa?}{Muy bien.  Vuestra entrega es admirable.  Sí.  Hay otro trabajo.  Será más difícil. Hay un collar, el Collar de la Reina K'na S'ea, guardado en una caja fuerte del Museo de Caladon.  Tenemos un cliente que está muy interesado en obtener la pieza.  ¿Os interesa?}{}{}{}{qu1123 1}
-{132}{Creo que podría conseguirlo.  ¿Cuál es el pago?}{}{5}{}{136}{}
-{133}{No me convence.  Eso parece ser todo un desafío...}{}{5}{}{144}{}
-{134}{¡Yo poder hacer eso!  ¿Qué pagar tú mí?}{}{-4}{}{136}{}
-{135}{Yo no saber.  Eso quizás demasiado difícil conseguir...}{}{-4}{}{144}{}
-{136}{Debo advertiros.  El museo ha contratado algún tipo de sistema de seguridad tecnológico.  No conozco los detalles, pero puede veniros bien que hagáis una visita previa y concienzuda del museo antes de sustraer el collar.  ... Ésta es una misión peligrosa, así que se pagan 550 monedas por ella.  ¿Aceptáis?}{Debo advertiros.  El museo ha contratado algún tipo de sistema de seguridad tecnológico.  No conozco los detalles, pero puede veniros bien que hagáis una visita previa y concienzuda del museo antes de sustraer el collar.  ... Ésta es una misión peligrosa, así que se pagan 550 monedas por ella.  ¿Aceptáis?}{}{}{}{}
-{137}{Sí.  Lo haré por 550.  Gracias por el aviso.}{}{5}{}{0}{qu1123 2}
-{138}{Sí que suena peligroso.  Querría 750 por robar la joya.}{}{5}{ch -11}{151}{re -5}
-{139}{Sí que suena peligroso.  Querría 750 por robar la joya.}{}{5}{ch 12}{148}{}
+{121}{Â¡Bien hecho!  AquÃ­ tenÃ©is las 250 monedas que acordamos.  Gracias por la ayuda.  MencionarÃ© vuestra entrega a los Clandestinos.}{Â¡Bien hecho!  AquÃ­ tenÃ©is las 250 monedas que acordamos.  Gracias por la ayuda.  MencionarÃ© vuestra entrega a los Clandestinos.}{}{}{}{$$ 250,  qu1122 4}
+{122}{Gracias @npcname@.  AdiÃ³s.}{}{5}{}{0}{}
+{123}{Gracias @npcname@.  Â¿Puedo preguntaros algo?}{}{5}{}{75}{}
+{124}{Graszcias @npcname@.  A-diÃ³s.}{}{-4}{}{0}{}
+{125}{Graszcias @npcname@.  Â¿Yo preguntar algo mÃ¡s?}{}{-4}{}{75}{}
+{126}{Â¡Bien hecho!  AquÃ­ tenÃ©is las 350 monedas que acordamos.  Gracias por la ayuda.  MencionarÃ© vuestra entrega a los Clandestinos.}{Â¡Bien hecho!  AquÃ­ tenÃ©is las 250 monedas que acordamos.  Gracias por la ayuda.  MencionarÃ© vuestra entrega a los Clandestinos.}{}{}{}{$$ 350, qu1122 4}
+{127}{Gracias @npcname@.  AdiÃ³s.}{}{5}{}{0}{}
+{128}{Gracias @npcname@.  Â¿Puedo preguntaros algo?}{}{5}{}{75}{}
+{129}{Graszcias @npcname@.  A-diÃ³s.}{}{-4}{}{0}{}
+{130}{Graszcias @npcname@.  Â¿Yo preguntar algo mÃ¡s?}{}{-4}{}{75}{}
+{131}{Muy bien.  Vuestra entrega es admirable.  SÃ­.  Hay otro trabajo.  SerÃ¡ mÃ¡s difÃ­cil. Hay un collar, el Collar de la Reina K'na S'ea, guardado en una caja fuerte del Museo de Caladon.  Tenemos un cliente que estÃ¡ muy interesado en obtener la pieza.  Â¿Os interesa?}{Muy bien.  Vuestra entrega es admirable.  SÃ­.  Hay otro trabajo.  SerÃ¡ mÃ¡s difÃ­cil. Hay un collar, el Collar de la Reina K'na S'ea, guardado en una caja fuerte del Museo de Caladon.  Tenemos un cliente que estÃ¡ muy interesado en obtener la pieza.  Â¿Os interesa?}{}{}{}{qu1123 1}
+{132}{Creo que podrÃ­a conseguirlo.  Â¿CuÃ¡l es el pago?}{}{5}{}{136}{}
+{133}{No me convence.  Eso parece ser todo un desafÃ­o...}{}{5}{}{144}{}
+{134}{Â¡Yo poder hacer eso!  Â¿QuÃ© pagar tÃº mÃ­?}{}{-4}{}{136}{}
+{135}{Yo no saber.  Eso quizÃ¡s demasiado difÃ­cil conseguir...}{}{-4}{}{144}{}
+{136}{Debo advertiros.  El museo ha contratado algÃºn tipo de sistema de seguridad tecnolÃ³gico.  No conozco los detalles, pero puede veniros bien que hagÃ¡is una visita previa y concienzuda del museo antes de sustraer el collar.  ... Ã‰sta es una misiÃ³n peligrosa, asÃ­ que se pagan 550 monedas por ella.  Â¿AceptÃ¡is?}{Debo advertiros.  El museo ha contratado algÃºn tipo de sistema de seguridad tecnolÃ³gico.  No conozco los detalles, pero puede veniros bien que hagÃ¡is una visita previa y concienzuda del museo antes de sustraer el collar.  ... Ã‰sta es una misiÃ³n peligrosa, asÃ­ que se pagan 550 monedas por ella.  Â¿AceptÃ¡is?}{}{}{}{}
+{137}{SÃ­.  Lo harÃ© por 550.  Gracias por el aviso.}{}{5}{}{0}{qu1123 2}
+{138}{SÃ­ que suena peligroso.  QuerrÃ­a 750 por robar la joya.}{}{5}{ch -11}{151}{re -5}
+{139}{SÃ­ que suena peligroso.  QuerrÃ­a 750 por robar la joya.}{}{5}{ch 12}{148}{}
 {140}{Vale.  Yo hacerlo.  Yo volver.}{}{-4}{}{0}{qu1123 2}
 {141}{Eso dar mala espina.  Yo querer 750 monedas.}{}{-4}{ch -11}{151}{re -5}
 {142}{Eso dar mala espina.  Yo querer 750 monedas.}{}{-4}{ch 12}{148}{}
 {143}{E:}{}{1}{}{0}{}
-{144}{Entiendo.  El riesgo que supone ha disuadido a muchos de nuestros socios de intentar sustraer el collar.  Gracias por vuestra ayuda con el libro.  Adiós.}{Entiendo.  El riesgo que supone ha disuadido a muchos de nuestros socios de intentar sustraer el collar.  Gracias por vuestra ayuda con el libro.  Adiós.}{}{}{}{}
-{145}{¡Esperad! Lo intentaré.  ¿Qué me pagaréis?}{}{5}{}{136}{}
-{146}{¡Espera!  ¡Yo intentar y conseguir!  ¿Qué pagar tú mí?}{}{-4}{}{136}{}
+{144}{Entiendo.  El riesgo que supone ha disuadido a muchos de nuestros socios de intentar sustraer el collar.  Gracias por vuestra ayuda con el libro.  AdiÃ³s.}{Entiendo.  El riesgo que supone ha disuadido a muchos de nuestros socios de intentar sustraer el collar.  Gracias por vuestra ayuda con el libro.  AdiÃ³s.}{}{}{}{}
+{145}{Â¡Esperad! Lo intentarÃ©.  Â¿QuÃ© me pagarÃ©is?}{}{5}{}{136}{}
+{146}{Â¡Espera!  Â¡Yo intentar y conseguir!  Â¿QuÃ© pagar tÃº mÃ­?}{}{-4}{}{136}{}
 {147}{E:}{}{1}{}{0}{}
-{148}{Mmm...  Sois el único miembro que he encontrado deseoso de asumir el riesgo.  Así que sí, 750 monedas son aceptables.}{Mmm...  Sois la única miembro que he encontrado deseosa de asumir el riesgo.  Así que sí, 750 monedas son aceptables.}{}{}{}{lf4 1}
-{149}{¡Las sacaré de allí en un santiamén!}{}{5}{}{0}{qu1123 2}
+{148}{Mmm...  Sois el Ãºnico miembro que he encontrado deseoso de asumir el riesgo.  AsÃ­ que sÃ­, 750 monedas son aceptables.}{Mmm...  Sois la Ãºnica miembro que he encontrado deseosa de asumir el riesgo.  AsÃ­ que sÃ­, 750 monedas son aceptables.}{}{}{}{lf4 1}
+{149}{Â¡Las sacarÃ© de allÃ­ en un santiamÃ©n!}{}{5}{}{0}{qu1123 2}
 {150}{Vale.  Yo hacerlo.  Yo volver.}{}{-4}{}{0}{qu1123 2}
-{151}{Eso está por encima de lo razonable.  Creo que 550 monedas es una oferta muy generosa.  Si no os parece bastante, ya encontraré a otro para la tarea.}{Eso está por encima de lo razonable.  Creo que 550 monedas es una oferta muy generosa.  Si no os parece bastante, ya encontraré a otro para la tarea.}{}{}{}{}
-{152}{Vale.  Lo haré por 550.}{}{5}{}{0}{qu1123 2}
+{151}{Eso estÃ¡ por encima de lo razonable.  Creo que 550 monedas es una oferta muy generosa.  Si no os parece bastante, ya encontrarÃ© a otro para la tarea.}{Eso estÃ¡ por encima de lo razonable.  Creo que 550 monedas es una oferta muy generosa.  Si no os parece bastante, ya encontrarÃ© a otro para la tarea.}{}{}{}{}
+{152}{Vale.  Lo harÃ© por 550.}{}{5}{}{0}{qu1123 2}
 {153}{Vale.  Yo hacerlo.}{}{-4}{}{0}{qu1123 2}
 {154}{F:}{}{1}{}{0}{}
-{155}{¡Caramba!  Tenéis un talento increíble.  Buen trabajo.  Aquí están las 550 monedas que os prometí.  Los Clandestinos os dan las gracias.}{¡Caramba!  Tenéis un talento increíble.  Buen trabajo.  Aquí están las 550 monedas que os prometí.  Los Clandestinos os dan las gracias.}{}{}{}{$$ 550, qu1123 4}
-{156}{Gracias @npcname@.  Adiós.}{}{5}{}{0}{}
-{157}{Gracias @npcname@.  ¿Puedo preguntaros algo?}{}{5}{}{75}{}
-{158}{Graszcias @npcname@.  A-diós.}{}{-4}{}{0}{}
-{159}{Graszcias @npcname@.  ¿Yo preguntar algo más?}{}{-4}{}{75}{}
-{160}{¡Caramba!  Tenéis un talento increíble.  Buen trabajo.  Aquí están las 750 monedas que os prometí.  Los Clandestinos os dan las gracias.}{¡Caramba!  Tenéis un talento increíble.  Buen trabajo.  Aquí están las 750 monedas que os prometí.  Los Clandestinos os dan las gracias.}{}{}{}{$$ 750, qu1123 4}
-{161}{Gracias @npcname@.  Adiós.}{}{5}{}{0}{}
-{162}{Gracias @npcname@.  ¿Puedo preguntaros algo?}{}{5}{}{75}{}
-{163}{Graszcias @npcname@.  A-diós.}{}{-4}{}{0}{}
-{164}{Graszcias @npcname@.  ¿Yo preguntar algo más?}{}{-4}{}{75}{}
-{165}{Aah... Una buena observación por vuestra parte.  Ha estado oculto, así que no será apreciado por aquellos que no tienen los adecuados conocimientos.  Aunque no os preocupéis, nuestro cliente está bien versado en cómo utilizarlo.  Estará extremadamente agradecido de que lo hayáis conseguido.  Gracias.}{Aah... Una buena observación por vuestra parte.  Ha estado oculto, así que no será apreciado por aquellos que no tienen los adecuados conocimientos.  Aunque no os preocupéis, nuestro cliente está bien versado en cómo utilizarlo.  Estará extremadamente agradecido de que lo hayáis conseguido.  Gracias.}{}{}{}{lf0 1}
+{155}{Â¡Caramba!  TenÃ©is un talento increÃ­ble.  Buen trabajo.  AquÃ­ estÃ¡n las 550 monedas que os prometÃ­.  Los Clandestinos os dan las gracias.}{Â¡Caramba!  TenÃ©is un talento increÃ­ble.  Buen trabajo.  AquÃ­ estÃ¡n las 550 monedas que os prometÃ­.  Los Clandestinos os dan las gracias.}{}{}{}{$$ 550, qu1123 4}
+{156}{Gracias @npcname@.  AdiÃ³s.}{}{5}{}{0}{}
+{157}{Gracias @npcname@.  Â¿Puedo preguntaros algo?}{}{5}{}{75}{}
+{158}{Graszcias @npcname@.  A-diÃ³s.}{}{-4}{}{0}{}
+{159}{Graszcias @npcname@.  Â¿Yo preguntar algo mÃ¡s?}{}{-4}{}{75}{}
+{160}{Â¡Caramba!  TenÃ©is un talento increÃ­ble.  Buen trabajo.  AquÃ­ estÃ¡n las 750 monedas que os prometÃ­.  Los Clandestinos os dan las gracias.}{Â¡Caramba!  TenÃ©is un talento increÃ­ble.  Buen trabajo.  AquÃ­ estÃ¡n las 750 monedas que os prometÃ­.  Los Clandestinos os dan las gracias.}{}{}{}{$$ 750, qu1123 4}
+{161}{Gracias @npcname@.  AdiÃ³s.}{}{5}{}{0}{}
+{162}{Gracias @npcname@.  Â¿Puedo preguntaros algo?}{}{5}{}{75}{}
+{163}{Graszcias @npcname@.  A-diÃ³s.}{}{-4}{}{0}{}
+{164}{Graszcias @npcname@.  Â¿Yo preguntar algo mÃ¡s?}{}{-4}{}{75}{}
+{165}{Aah... Una buena observaciÃ³n por vuestra parte.  Ha estado oculto, asÃ­ que no serÃ¡ apreciado por aquellos que no tienen los adecuados conocimientos.  Aunque no os preocupÃ©is, nuestro cliente estÃ¡ bien versado en cÃ³mo utilizarlo.  EstarÃ¡ extremadamente agradecido de que lo hayÃ¡is conseguido.  Gracias.}{Aah... Una buena observaciÃ³n por vuestra parte.  Ha estado oculto, asÃ­ que no serÃ¡ apreciado por aquellos que no tienen los adecuados conocimientos.  Aunque no os preocupÃ©is, nuestro cliente estÃ¡ bien versado en cÃ³mo utilizarlo.  EstarÃ¡ extremadamente agradecido de que lo hayÃ¡is conseguido.  Gracias.}{}{}{}{lf0 1}
 {166}{K:}{}{1}{}{75}{}
 {167}{E:}{}{1}{}{0}{}
-{168}{Aah...  Las joyas.  Sí.  Las he estado esperando...   Venid.  Dejadme verlas.  [Te coge la bolsa y mira en su interior]  ...Sí.  Todo parece estar en orden.  Nos habéis hecho un gran servicio, transportándolas por vías alternativas.}{Aah...  Las joyas.  Sí.  Las he estado esperando...   Venid.  Dejadme verlas.  [Te coge la bolsa y mira en su interior]  ...Sí.  Todo parece estar en orden.  Nos habéis hecho un gran servicio, transportándolas por vías alternativas.}{}{}{}{qu1124 4, in 5666}
-{169}{Me alegra haber sido de ayuda.  ¿Se me habló de una compensación?}{}{5}{}{171}{}
-{170}{Yo feliz ayudar.  ¿Él decir yo conseguir algo?}{}{-4}{}{171}{}
-{171}{Sí...  Sí.  Compensación.  Se me dijo que os ofreciera un pequeño extra, ya que la carga que entregabais era de tanta importancia.  Aquí tenéis 350 monedas por las molestias.  Los Clandestinos os dan las gracias.}{Sí...  Sí.  Compensación.  Se me dijo que os ofreciera un pequeño extra, ya que la carga que entregabais era de tanta importancia.  Aquí tenéis 350 monedas por las molestias.  Los Clandestinos os dan las gracias.}{}{}{}{$$ 350}
+{168}{Aah...  Las joyas.  SÃ­.  Las he estado esperando...   Venid.  Dejadme verlas.  [Te coge la bolsa y mira en su interior]  ...SÃ­.  Todo parece estar en orden.  Nos habÃ©is hecho un gran servicio, transportÃ¡ndolas por vÃ­as alternativas.}{Aah...  Las joyas.  SÃ­.  Las he estado esperando...   Venid.  Dejadme verlas.  [Te coge la bolsa y mira en su interior]  ...SÃ­.  Todo parece estar en orden.  Nos habÃ©is hecho un gran servicio, transportÃ¡ndolas por vÃ­as alternativas.}{}{}{}{qu1124 4, in 5666}
+{169}{Me alegra haber sido de ayuda.  Â¿Se me hablÃ³ de una compensaciÃ³n?}{}{5}{}{171}{}
+{170}{Yo feliz ayudar.  Â¿Ã‰l decir yo conseguir algo?}{}{-4}{}{171}{}
+{171}{SÃ­...  SÃ­.  CompensaciÃ³n.  Se me dijo que os ofreciera un pequeÃ±o extra, ya que la carga que entregabais era de tanta importancia.  AquÃ­ tenÃ©is 350 monedas por las molestias.  Los Clandestinos os dan las gracias.}{SÃ­...  SÃ­.  CompensaciÃ³n.  Se me dijo que os ofreciera un pequeÃ±o extra, ya que la carga que entregabais era de tanta importancia.  AquÃ­ tenÃ©is 350 monedas por las molestias.  Los Clandestinos os dan las gracias.}{}{}{}{$$ 350}
 {172}{K:}{}{1}{}{75}{}
 {173}{E:}{}{1}{}{0}{}
-{174}{Sí...  Puedo hacerlo.  Aunque quiero cobrar 500 monedas por el entrenamiento, por adelantado. }{Sí...  Puedo hacerlo.  Aunque quiero cobrar 500 monedas por el entrenamiento, por adelantado. }{}{}{}{}
-{175}{Me parece razonable.  Podemos entrenar cuando queráis.}{}{5}{$$500, sk14 9}{188}{}
-{176}{Bien.  Pongámonos a ello.}{}{5}{$$500, sk14 9}{188}{}
-{177}{Me parece razonable.  Podemos entrenar cuando queráis.}{}{5}{$$500, sk14 -8}{184}{}
-{178}{Bien.  Pongámonos a ello.}{}{5}{$$500, sk14 -8}{184}{}
-{179}{Tendré que volver después con más monedas.  Adiós.}{}{5}{$$-499}{0}{}
+{174}{SÃ­...  Puedo hacerlo.  Aunque quiero cobrar 500 monedas por el entrenamiento, por adelantado. }{SÃ­...  Puedo hacerlo.  Aunque quiero cobrar 500 monedas por el entrenamiento, por adelantado. }{}{}{}{}
+{175}{Me parece razonable.  Podemos entrenar cuando querÃ¡is.}{}{5}{$$500, sk14 9}{188}{}
+{176}{Bien.  PongÃ¡monos a ello.}{}{5}{$$500, sk14 9}{188}{}
+{177}{Me parece razonable.  Podemos entrenar cuando querÃ¡is.}{}{5}{$$500, sk14 -8}{184}{}
+{178}{Bien.  PongÃ¡monos a ello.}{}{5}{$$500, sk14 -8}{184}{}
+{179}{TendrÃ© que volver despuÃ©s con mÃ¡s monedas.  AdiÃ³s.}{}{5}{$$-499}{0}{}
 {180}{Eh...  Vale.  Yo entrenar.}{}{-4}{$$500, sk14 9}{188}{}
 {181}{Eh...  Vale.  Yo entrenar.}{}{-4}{$$500, sk14 -8}{184}{}
-{182}{Eh...  Yo ir conseguir más monedas.  Volver.}{}{-4}{$$-499}{0}{}
+{182}{Eh...  Yo ir conseguir mÃ¡s monedas.  Volver.}{}{-4}{$$-499}{0}{}
 {183}{F:}{}{1}{}{0}{}
-{184}{[Después de trabajar contigo durante un rato se detiene.]  Esperad...  Obviamente tenéis "algo" de tacto con las cerraduras, pero no creo que estéis preparado para avanzar a Hábil todavía.  Id y mejorad vuestra destreza un poco más, entonces hablaremos.}{[Después de trabajar contigo durante un rato se detiene.]  Esperad...  Obviamente tenéis "algo" de tacto con las cerraduras, pero no creo que estéis preparada para avanzar a Hábil todavía.  Id y mejorad vuestra destreza un poco más, entonces hablaremos.}{}{}{}{}
-{185}{De acuerdo.  Volveré pronto.}{}{5}{}{0}{}
+{184}{[DespuÃ©s de trabajar contigo durante un rato se detiene.]  Esperad...  Obviamente tenÃ©is "algo" de tacto con las cerraduras, pero no creo que estÃ©is preparado para avanzar a HÃ¡bil todavÃ­a.  Id y mejorad vuestra destreza un poco mÃ¡s, entonces hablaremos.}{[DespuÃ©s de trabajar contigo durante un rato se detiene.]  Esperad...  Obviamente tenÃ©is "algo" de tacto con las cerraduras, pero no creo que estÃ©is preparada para avanzar a HÃ¡bil todavÃ­a.  Id y mejorad vuestra destreza un poco mÃ¡s, entonces hablaremos.}{}{}{}{}
+{185}{De acuerdo.  VolverÃ© pronto.}{}{5}{}{0}{}
 {186}{Vale.  Yo volver.}{}{-4}{}{0}{}
 {187}{F:}{}{1}{}{0}{}
-{188}{Gracias. [Coge las monedas]  Venid, dejadme que os enseñe algunos trucos [Procede a ampliar con gran profusión de detalles tus conocimientos sobre las variaciones en los mecanismos de cierre.]  ...Muy bien, @pcname@.  Os habéis vuelto Hábil en Abrir Cerraduras. }{Gracias. [Coge las monedas]  Venid, dejadme que os enseñe algunos trucos [Procede a ampliar con gran profusión de detalles tus conocimientos sobre las variaciones en los mecanismos de cierre.]  ...Muy bien, @pcname@.  Os habéis vuelto Hábil en Abrir Cerraduras. }{}{}{}{tr14 2, $$-500, rq2183}
-{189}{Gracias.  Y, ¿dónde encontraría al entrenador de la Maestría en Abrir Cerraduras?}{}{5}{}{191}{}
-{190}{Graszcias.  ¿Dónde poder estar el trenador Mastría Arbir Cerrarduras?}{}{-4}{}{191}{}
-{191}{[Parece algo divertido]  ¡Sé exactamente donde está!  J.T. Morgan es a quien queréis.  Es realmente fácil de encontrar ahora, ya que está cumpliendo cadena perpetua aquí, en la prisión de Caladon.  ¡Buena suerte con lo de convertiros en un Maestro en Cerraduras!  ...¡vais a necesitarla!}{[Parece algo divertido]  ¡Sé exactamente donde está!  J.T. Morgan es a quien queréis.  Es realmente fácil de encontrar ahora, ya que está cumpliendo cadena perpetua aquí, en la prisión de Caladon.  ¡Buena suerte con lo de convertiros en una Maestra en Cerraduras!  ...¡vais a necesitarla!}{}{}{}{ru2173}
-{192}{Bueno...  eso puede ser problemático.  Gracias, de todos modos.  Adiós.}{}{5}{}{0}{}
-{193}{¡Suena como si vaya a necesitarla!  Gracias por mi entrenamiento.  Adiós.}{}{5}{}{0}{}
-{194}{¡Oh!  Eso no bueno.   Uh, graszcias por entrenar mí.  A-diós.}{}{-4}{}{0}{}
-{195}{¡Eh!...  ¡Yo necesitar suerte quizás!  Graszcias por entrenar.  Yo marchar ahora.  A-dios.}{}{-4}{}{0}{}
+{188}{Gracias. [Coge las monedas]  Venid, dejadme que os enseÃ±e algunos trucos [Procede a ampliar con gran profusiÃ³n de detalles tus conocimientos sobre las variaciones en los mecanismos de cierre.]  ...Muy bien, @pcname@.  Os habÃ©is vuelto HÃ¡bil en Abrir Cerraduras. }{Gracias. [Coge las monedas]  Venid, dejadme que os enseÃ±e algunos trucos [Procede a ampliar con gran profusiÃ³n de detalles tus conocimientos sobre las variaciones en los mecanismos de cierre.]  ...Muy bien, @pcname@.  Os habÃ©is vuelto HÃ¡bil en Abrir Cerraduras. }{}{}{}{tr14 2, $$-500, rq2183}
+{189}{Gracias.  Y, Â¿dÃ³nde encontrarÃ­a al entrenador de la MaestrÃ­a en Abrir Cerraduras?}{}{5}{}{191}{}
+{190}{Graszcias.  Â¿DÃ³nde poder estar el trenador MastrÃ­a Arbir Cerrarduras?}{}{-4}{}{191}{}
+{191}{[Parece algo divertido]  Â¡SÃ© exactamente donde estÃ¡!  J.T. Morgan es a quien querÃ©is.  Es realmente fÃ¡cil de encontrar ahora, ya que estÃ¡ cumpliendo cadena perpetua aquÃ­, en la prisiÃ³n de Caladon.  Â¡Buena suerte con lo de convertiros en un Maestro en Cerraduras!  ...Â¡vais a necesitarla!}{[Parece algo divertido]  Â¡SÃ© exactamente donde estÃ¡!  J.T. Morgan es a quien querÃ©is.  Es realmente fÃ¡cil de encontrar ahora, ya que estÃ¡ cumpliendo cadena perpetua aquÃ­, en la prisiÃ³n de Caladon.  Â¡Buena suerte con lo de convertiros en una Maestra en Cerraduras!  ...Â¡vais a necesitarla!}{}{}{}{ru2173}
+{192}{Bueno...  eso puede ser problemÃ¡tico.  Gracias, de todos modos.  AdiÃ³s.}{}{5}{}{0}{}
+{193}{Â¡Suena como si vaya a necesitarla!  Gracias por mi entrenamiento.  AdiÃ³s.}{}{5}{}{0}{}
+{194}{Â¡Oh!  Eso no bueno.   Uh, graszcias por entrenar mÃ­.  A-diÃ³s.}{}{-4}{}{0}{}
+{195}{Â¡Eh!...  Â¡Yo necesitar suerte quizÃ¡s!  Graszcias por entrenar.  Yo marchar ahora.  A-dios.}{}{-4}{}{0}{}
 {196}{E:}{}{1}{}{0}{}
-{197}{Sí...  Puedo hacerlo.  Aunque quiero cobrar 500 monedas por el entrenamiento, por adelantado. }{Sí...  Puedo hacerlo.  Aunque quiero cobrar 500 monedas por el entrenamiento, por adelantado. }{}{}{}{}
-{198}{Me parece razonable.  Podemos entrenar cuando queráis.}{}{5}{$$500, sk15 9}{211}{}
-{199}{Bien.  Pongámonos a ello.}{}{5}{$$500, sk15 9}{211}{}
-{200}{Me parece razonable.  Podemos entrenar cuando queráis.}{}{5}{$$500, sk15 -8}{207}{}
-{201}{Bien.  Pongámonos a ello.}{}{5}{$$500, sk15 -8}{207}{}
-{202}{Tendré que volver después con más monedas.  Adiós.}{}{5}{$$-499}{0}{}
+{197}{SÃ­...  Puedo hacerlo.  Aunque quiero cobrar 500 monedas por el entrenamiento, por adelantado. }{SÃ­...  Puedo hacerlo.  Aunque quiero cobrar 500 monedas por el entrenamiento, por adelantado. }{}{}{}{}
+{198}{Me parece razonable.  Podemos entrenar cuando querÃ¡is.}{}{5}{$$500, sk15 9}{211}{}
+{199}{Bien.  PongÃ¡monos a ello.}{}{5}{$$500, sk15 9}{211}{}
+{200}{Me parece razonable.  Podemos entrenar cuando querÃ¡is.}{}{5}{$$500, sk15 -8}{207}{}
+{201}{Bien.  PongÃ¡monos a ello.}{}{5}{$$500, sk15 -8}{207}{}
+{202}{TendrÃ© que volver despuÃ©s con mÃ¡s monedas.  AdiÃ³s.}{}{5}{$$-499}{0}{}
 {203}{Eh...  Vale.  Yo entrenar.}{}{-4}{$$500, sk15 9}{211}{}
 {204}{Eh...  Vale.  Yo entrenar.}{}{-4}{$$500, sk15 -8}{207}{}
-{205}{Eh...  Yo ir conseguir más monedas.  Volver.}{}{-4}{$$-499}{0}{}
+{205}{Eh...  Yo ir conseguir mÃ¡s monedas.  Volver.}{}{-4}{$$-499}{0}{}
 {206}{F:}{}{1}{}{0}{}
-{207}{[Después de trabajar contigo durante un rato se detiene.]  Esperad...  Obviamente tenéis "algo" de tacto para Desarmar Trampas, pero no creo que estéis preparado para avanzar a Hábil todavía.  Id y mejorad vuestra destreza un poco más, entonces hablaremos.}{[Después de trabajar contigo durante un rato se detiene.]  Esperad...  Obviamente tenéis "algo" de tacto para Desarmar Trampas, pero no creo que estéis preparada para avanzar a Hábil todavía.  Id y mejorad vuestra destreza un poco más, entonces hablaremos.}{}{}{}{}
-{208}{De acuerdo.  Volveré pronto.}{}{5}{}{0}{}
+{207}{[DespuÃ©s de trabajar contigo durante un rato se detiene.]  Esperad...  Obviamente tenÃ©is "algo" de tacto para Desarmar Trampas, pero no creo que estÃ©is preparado para avanzar a HÃ¡bil todavÃ­a.  Id y mejorad vuestra destreza un poco mÃ¡s, entonces hablaremos.}{[DespuÃ©s de trabajar contigo durante un rato se detiene.]  Esperad...  Obviamente tenÃ©is "algo" de tacto para Desarmar Trampas, pero no creo que estÃ©is preparada para avanzar a HÃ¡bil todavÃ­a.  Id y mejorad vuestra destreza un poco mÃ¡s, entonces hablaremos.}{}{}{}{}
+{208}{De acuerdo.  VolverÃ© pronto.}{}{5}{}{0}{}
 {209}{Vale.  Yo volver.}{}{-4}{}{0}{}
 {210}{F:}{}{1}{}{0}{}
-{211}{Gracias. [Coge las monedas]  Venid, dejadme que os enseñe algunos trucos [Procede a ampliar tus conocimientos sobre el desarme de trampas, demostrando varios métodos nuevos.]  ...Muy bien, @pcname@.  Os habéis vuelto Hábil en Desarmar Trampas. }{Gracias. [Coge las monedas]  Venid, dejadme que os enseñe algunos trucos [Procede a ampliar tus conocimientos sobre el desarme de trampas, demostrando varios métodos nuevos.]  ...Muy bien, @pcname@.  Os habéis vuelto Hábil en Desarmar Trampas. }{}{}{}{tr15 2, $$-500, rq2184}
-{212}{Gracias.  Y, ¿dónde encontraría al entrenador en la Maestría?}{}{5}{}{214}{}
-{213}{Graszcias.  ¿Graszcias.  ¿Dónde poder estar el trenador de Mastría?}{}{-4}{}{214}{}
-{214}{[Parece algo divertido]  ¡Sé exactamente donde está!   Daniel McPherson es el hombre que queréis.  Su casa está justo al otro lado de la mía, aquí en Caladon, pero siempre está ocupado.  El rey lo está llamando a todas horas para mejorar las defensas del castillo.  Me sorprendería que ni siquiera tuviera tiempo ya de enseñar.}{[Parece algo divertido]  ¡Sé exactamente donde está!   Daniel McPherson es el hombre que queréis.  Su casa está justo al otro lado de la mía, aquí en Caladon, pero siempre está ocupado.  El rey lo está llamando a todas horas para mejorar las defensas del castillo.  Me sorprendería que ni siquiera tuviera tiempo ya de enseñar.}{}{}{}{ru2174}
-{215}{Bueno...  eso puede ser problemático.  Gracias, de todas formas.  Adiós.}{}{5}{}{0}{}
-{216}{¡Oh!  Eso no bueno.   Eh...  Graszcias por entrenar mí.  A-diós.}{}{-4}{}{0}{}
+{211}{Gracias. [Coge las monedas]  Venid, dejadme que os enseÃ±e algunos trucos [Procede a ampliar tus conocimientos sobre el desarme de trampas, demostrando varios mÃ©todos nuevos.]  ...Muy bien, @pcname@.  Os habÃ©is vuelto HÃ¡bil en Desarmar Trampas. }{Gracias. [Coge las monedas]  Venid, dejadme que os enseÃ±e algunos trucos [Procede a ampliar tus conocimientos sobre el desarme de trampas, demostrando varios mÃ©todos nuevos.]  ...Muy bien, @pcname@.  Os habÃ©is vuelto HÃ¡bil en Desarmar Trampas. }{}{}{}{tr15 2, $$-500, rq2184}
+{212}{Gracias.  Y, Â¿dÃ³nde encontrarÃ­a al entrenador en la MaestrÃ­a?}{}{5}{}{214}{}
+{213}{Graszcias.  Â¿Graszcias.  Â¿DÃ³nde poder estar el trenador de MastrÃ­a?}{}{-4}{}{214}{}
+{214}{[Parece algo divertido]  Â¡SÃ© exactamente donde estÃ¡!   Daniel McPherson es el hombre que querÃ©is.  Su casa estÃ¡ justo al otro lado de la mÃ­a, aquÃ­ en Caladon, pero siempre estÃ¡ ocupado.  El rey lo estÃ¡ llamando a todas horas para mejorar las defensas del castillo.  Me sorprenderÃ­a que ni siquiera tuviera tiempo ya de enseÃ±ar.}{[Parece algo divertido]  Â¡SÃ© exactamente donde estÃ¡!   Daniel McPherson es el hombre que querÃ©is.  Su casa estÃ¡ justo al otro lado de la mÃ­a, aquÃ­ en Caladon, pero siempre estÃ¡ ocupado.  El rey lo estÃ¡ llamando a todas horas para mejorar las defensas del castillo.  Me sorprenderÃ­a que ni siquiera tuviera tiempo ya de enseÃ±ar.}{}{}{}{ru2174}
+{215}{Bueno...  eso puede ser problemÃ¡tico.  Gracias, de todas formas.  AdiÃ³s.}{}{5}{}{0}{}
+{216}{Â¡Oh!  Eso no bueno.   Eh...  Graszcias por entrenar mÃ­.  A-diÃ³s.}{}{-4}{}{0}{}
 {217}{E:}{}{1}{}{0}{}
 

@@ -1,286 +1,286 @@
-{1}{¿Qué trae a un extranjero a mis estancias?}{Ah, una doncella de allende las murallas de mi ciudad. ¿Qué puedo hacer por vos, mi señora?}{}{}{}{}
-	{2}{¿Por qué me tomáis como si viniera de más allá de las murallas de la ciudad?}{}{5}{}{6}{}
-	{3}{¿Rey Praetor? Vuestro hermano os envía sus saludos.}{}{5}{gf2282 1}{330}{}
-	{4}{He venido a ver si había algún trabajo disponible.}{}{5}{}{37}{}
+{1}{Â¿QuÃ© trae a un extranjero a mis estancias?}{Ah, una doncella de allende las murallas de mi ciudad. Â¿QuÃ© puedo hacer por vos, mi seÃ±ora?}{}{}{}{}
+	{2}{Â¿Por quÃ© me tomÃ¡is como si viniera de mÃ¡s allÃ¡ de las murallas de la ciudad?}{}{5}{}{6}{}
+	{3}{Â¿Rey Praetor? Vuestro hermano os envÃ­a sus saludos.}{}{5}{gf2282 1}{330}{}
+	{4}{He venido a ver si habÃ­a algÃºn trabajo disponible.}{}{5}{}{37}{}
 	{5}{E:}{}{5}{}{0}{}
 
-{6}{No tenéis la... "apariencia" de un ciudadano de Cumbria.}{No tenéis la... "apariencia" de un ciudadano de Cumbria.}{}{}{}{}
-	{7}{¿Y qué apariencia debería tener un súbdito de Cumbria?}{1}{5}{}{11}{}
-	{8}{Me halagáis, mi señor, yo no soy diferente de vuestro pueblo.}{0}{5}{}{11}{}
+{6}{No tenÃ©is la... "apariencia" de un ciudadano de Cumbria.}{No tenÃ©is la... "apariencia" de un ciudadano de Cumbria.}{}{}{}{}
+	{7}{Â¿Y quÃ© apariencia deberÃ­a tener un sÃºbdito de Cumbria?}{1}{5}{}{11}{}
+	{8}{Me halagÃ¡is, mi seÃ±or, yo no soy diferente de vuestro pueblo.}{0}{5}{}{11}{}
 	{9}{Oh ... gracias. Realmente, estoy buscando trabajo.}{}{5}{}{37}{}
 	{10}{Parece ser una apariencia desoladora para vuestros ciudadanos.}{}{5}{pe 13}{11}{}
 
-{11}{Ahora somos un pueblo pobre, con recursos limitados, y me temo que mis ciudadanos poco a poco se mueren de hambre. La maldita tecnología ha despojado a mi querida Cumbria de su anterior gloria.}{Ahora somos un pueblo pobre, con recursos limitados, y me temo que mis ciudadanos poco a poco se mueren de hambre. La maldita tecnología ha despojado a mi querida Cumbria de su anterior gloria.}{}{}{}{ru2217}
-	{12}{Sí, sí, es todo un cuadro.}{}{5}{ch 13}{32}{re +10}
-	{13}{La tecnología es el azote de nuestra época, mi buen señor.}{}{5}{ma 30}{20}{}
-	{14}{Siento no estar de acuerdo, señor. La tecnología podría salvar vuestras tierras.}{}{5}{ta 30, ch13}{79}{}
-	{15}{Siento no estar de acuerdo, señor. La tecnología podría salvar vuestras tierras.}{}{5}{ta 30, ch -12, re -75}{74}{re -15}
-	{16}{Siento no estar de acuerdo, señor. La tecnología podría salvar vuestras tierras.}{}{5}{ta 30, ch -12, re 76}{79}{re -15}
-	{17}{¿Podría ser de alguna utilidad para el reino?}{}{5}{}{37}{}
-	{18}{¿Cómo sucedió todo esto?}{}{5}{}{20}{}
+{11}{Ahora somos un pueblo pobre, con recursos limitados, y me temo que mis ciudadanos poco a poco se mueren de hambre. La maldita tecnologÃ­a ha despojado a mi querida Cumbria de su anterior gloria.}{Ahora somos un pueblo pobre, con recursos limitados, y me temo que mis ciudadanos poco a poco se mueren de hambre. La maldita tecnologÃ­a ha despojado a mi querida Cumbria de su anterior gloria.}{}{}{}{ru2217}
+	{12}{SÃ­, sÃ­, es todo un cuadro.}{}{5}{ch 13}{32}{re +10}
+	{13}{La tecnologÃ­a es el azote de nuestra Ã©poca, mi buen seÃ±or.}{}{5}{ma 30}{20}{}
+	{14}{Siento no estar de acuerdo, seÃ±or. La tecnologÃ­a podrÃ­a salvar vuestras tierras.}{}{5}{ta 30, ch13}{79}{}
+	{15}{Siento no estar de acuerdo, seÃ±or. La tecnologÃ­a podrÃ­a salvar vuestras tierras.}{}{5}{ta 30, ch -12, re -75}{74}{re -15}
+	{16}{Siento no estar de acuerdo, seÃ±or. La tecnologÃ­a podrÃ­a salvar vuestras tierras.}{}{5}{ta 30, ch -12, re 76}{79}{re -15}
+	{17}{Â¿PodrÃ­a ser de alguna utilidad para el reino?}{}{5}{}{37}{}
+	{18}{Â¿CÃ³mo sucediÃ³ todo esto?}{}{5}{}{20}{}
 	{19}{E:}{}{5}{}{0}{}
 
-{20}{Reuní a los magos de Tulla en un esfuerzo para derrotar a la tecnología que ha traído la locura a Arland. Juraron que la tecnología era débil comparada con las magias que manejaban, hasta que se hizo lo bastante fuerte como para destrozar nuestra economía.}{Reuní a los magos de Tulla en un esfuerzo para derrotar a la tecnología que ha traído la locura a Arland. Juraron que la tecnología era débil comparada con las magias que manejaban, hasta que se hizo lo bastante fuerte como para destrozar nuestra economía.}{}{}{}{gv 1000 1, ru2218}
-	{21}{¿Hay alguna forma de que yo pudiera ayudaros a invertir vuestra suerte?}{}{5}{}{37}{}
-	{22}{¿Por qué no ayudaron los magos?}{}{5}{}{26}{}
-	{23}{¿Por qué no utilizáis la tecnología para mejorar vuestras tierras?}{}{5}{ch 13}{79}{}
-	{24}{¿Por qué no utilizáis la tecnología para mejorar vuestras tierras?}{}{5}{ch -12}{74}{re -15}
+{20}{ReunÃ­ a los magos de Tulla en un esfuerzo para derrotar a la tecnologÃ­a que ha traÃ­do la locura a Arland. Juraron que la tecnologÃ­a era dÃ©bil comparada con las magias que manejaban, hasta que se hizo lo bastante fuerte como para destrozar nuestra economÃ­a.}{ReunÃ­ a los magos de Tulla en un esfuerzo para derrotar a la tecnologÃ­a que ha traÃ­do la locura a Arland. Juraron que la tecnologÃ­a era dÃ©bil comparada con las magias que manejaban, hasta que se hizo lo bastante fuerte como para destrozar nuestra economÃ­a.}{}{}{}{gv 1000 1, ru2218}
+	{21}{Â¿Hay alguna forma de que yo pudiera ayudaros a invertir vuestra suerte?}{}{5}{}{37}{}
+	{22}{Â¿Por quÃ© no ayudaron los magos?}{}{5}{}{26}{}
+	{23}{Â¿Por quÃ© no utilizÃ¡is la tecnologÃ­a para mejorar vuestras tierras?}{}{5}{ch 13}{79}{}
+	{24}{Â¿Por quÃ© no utilizÃ¡is la tecnologÃ­a para mejorar vuestras tierras?}{}{5}{ch -12}{74}{re -15}
 	{25}{E:}{}{5}{}{0}{}
 
-{26}{Después de que su ignorancia me condenara, no pudieron afrontar la verdad. Al final, todos huyeron.}{Después de que su ignorancia me condenara, no pudieron afrontar la verdad. Al final, todos huyeron.}{}{}{}{}
+{26}{DespuÃ©s de que su ignorancia me condenara, no pudieron afrontar la verdad. Al final, todos huyeron.}{DespuÃ©s de que su ignorancia me condenara, no pudieron afrontar la verdad. Al final, todos huyeron.}{}{}{}{}
 	{27}{No puedo creer que los magos os hayan dado la espalda.}{}{5}{ma 30}{170}{}
 	{28}{No hay honor en la magia.}{}{5}{ta 30}{83}{}
-	{29}{Quizá pudiera seros de ayuda.}{}{5}{}{37}{}
-	{30}{Apuesto a que cansados de oíros.}{}{5}{ch 15}{32}{}
+	{29}{QuizÃ¡ pudiera seros de ayuda.}{}{5}{}{37}{}
+	{30}{Apuesto a que cansados de oÃ­ros.}{}{5}{ch 15}{32}{}
 	{31}{E:}{}{5}{}{0}{}
 
-{32}{¡Ah! ¡Una lengua rápida! Útil, si se sabe cómo usarla.}{¡Ah! ¡Una lengua rápida! Útil, si se sabe cómo usarla.}{}{}{}{}
-	{33}{¿Entonces podría seros útil?}{}{5}{}{37}{}
-	{34}{Entonces la vuestra es inútil, ¿no?}{}{5}{ch 15}{68}{}
-	{35}{Entonces la vuestra es inútil, ¿no?}{}{5}{ch -14}{54}{}
+{32}{Â¡Ah! Â¡Una lengua rÃ¡pida! Ãštil, si se sabe cÃ³mo usarla.}{Â¡Ah! Â¡Una lengua rÃ¡pida! Ãštil, si se sabe cÃ³mo usarla.}{}{}{}{}
+	{33}{Â¿Entonces podrÃ­a seros Ãºtil?}{}{5}{}{37}{}
+	{34}{Entonces la vuestra es inÃºtil, Â¿no?}{}{5}{ch 15}{68}{}
+	{35}{Entonces la vuestra es inÃºtil, Â¿no?}{}{5}{ch -14}{54}{}
 	{36}{E:}{}{5}{}{0}{}
 
-{37}{Necesito un mensajero. Parece haber algún tipo de problema con Raíz Negra, una de nuestras provincias remotas. Podría usar a alguien para que lo investigara.}{Necesito un mensajero. Parece haber algún tipo de problema con Raíz Negra, una de nuestras provincias remotas. Podría usar a alguien para que lo investigara.}{}{}{}{ qu1000 1, mm 3}
-	{38}{¿Cuál es la naturaleza del problema?}{}{5}{}{41}{}
-	{39}{¿Cuál es el salario?}{}{5}{}{50}{}
+{37}{Necesito un mensajero. Parece haber algÃºn tipo de problema con RaÃ­z Negra, una de nuestras provincias remotas. PodrÃ­a usar a alguien para que lo investigara.}{Necesito un mensajero. Parece haber algÃºn tipo de problema con RaÃ­z Negra, una de nuestras provincias remotas. PodrÃ­a usar a alguien para que lo investigara.}{}{}{}{ qu1000 1, mm 3}
+	{38}{Â¿CuÃ¡l es la naturaleza del problema?}{}{5}{}{41}{}
+	{39}{Â¿CuÃ¡l es el salario?}{}{5}{}{50}{}
 	{40}{No me interesa, gracias de todos modos.}{}{5}{}{0}{}
 
-{41}{Hace dos años, Raíz Negra envió un aviso de que no podrían pagar sus impuestos, sus cosechas se habían echado a perder. No he tenido ninguna noticia de ellos desde entonces. Necesito a alguien para que investigue y recaude lo que me deben. 5 lingotes de oro, creo.}{Hace dos años, Raíz Negra envió un aviso de que no podrían pagar sus impuestos, sus cosechas se habían echado a perder. No he tenido ninguna noticia de ellos desde entonces. Necesito a alguien para que investigue y recaude lo que me deben. 5 lingotes de oro, creo.}{}{}{}{}
+{41}{Hace dos aÃ±os, RaÃ­z Negra enviÃ³ un aviso de que no podrÃ­an pagar sus impuestos, sus cosechas se habÃ­an echado a perder. No he tenido ninguna noticia de ellos desde entonces. Necesito a alguien para que investigue y recaude lo que me deben. 5 lingotes de oro, creo.}{Hace dos aÃ±os, RaÃ­z Negra enviÃ³ un aviso de que no podrÃ­an pagar sus impuestos, sus cosechas se habÃ­an echado a perder. No he tenido ninguna noticia de ellos desde entonces. Necesito a alguien para que investigue y recaude lo que me deben. 5 lingotes de oro, creo.}{}{}{}{}
 	{42}{O simplemente decidieron no pagar.}{}{5}{ch 15}{46}{}
-	{43}{¿Podrían haber traicionado a vuestra majestad?}{}{5}{}{46}{}
-	{44}{¿Y cuánto se cobra por este trabajo?}{}{5}{}{50}{}
-	{45}{No me interesa, adiós.}{}{5}{}{0}{}
+	{43}{Â¿PodrÃ­an haber traicionado a vuestra majestad?}{}{5}{}{46}{}
+	{44}{Â¿Y cuÃ¡nto se cobra por este trabajo?}{}{5}{}{50}{}
+	{45}{No me interesa, adiÃ³s.}{}{5}{}{0}{}
 
-{46}{¡Nunca! Son súbditos leales. ¿Os interesaría participar en tal aventura?}{¡Nunca! Son súbditos leales. ¿Os interesaría participar en tal aventura?}{}{}{}{}
-	{47}{¿Qué puedo esperar por mis esfuerzos?}{}{5}{}{50}{}
-	{48}{Haré un intento.}{}{5}{}{0}{qu1000 2}
+{46}{Â¡Nunca! Son sÃºbditos leales. Â¿Os interesarÃ­a participar en tal aventura?}{Â¡Nunca! Son sÃºbditos leales. Â¿Os interesarÃ­a participar en tal aventura?}{}{}{}{}
+	{47}{Â¿QuÃ© puedo esperar por mis esfuerzos?}{}{5}{}{50}{}
+	{48}{HarÃ© un intento.}{}{5}{}{0}{qu1000 2}
 	{49}{N:}{}{5}{}{0}{}
 
-{50}{Si conseguís recaudar mis impuestos, tendréis derecho a 200 monedas, y, por supuesto, mi eterna gratitud.}{Si conseguís recaudar mis impuestos, tendréis derecho a 200 monedas, y, por supuesto, mi eterna gratitud.}{}{}{}{}
-	{51}{¿Y si en vez de eso me quedara con los lingotes a cambio?}{}{5}{ch 15}{65}{}
+{50}{Si conseguÃ­s recaudar mis impuestos, tendrÃ©is derecho a 200 monedas, y, por supuesto, mi eterna gratitud.}{Si conseguÃ­s recaudar mis impuestos, tendrÃ©is derecho a 200 monedas, y, por supuesto, mi eterna gratitud.}{}{}{}{}
+	{51}{Â¿Y si en vez de eso me quedara con los lingotes a cambio?}{}{5}{ch 15}{65}{}
 	{52}{Consideradlo hecho.}{}{5}{}{0}{qu1000 2}
 	{53}{No me interesa, gracias de todos modos.}{}{5}{}{0}{}
 
-{54}{¡Vuestra insolencia me ofende! ¡Fuera de aquí, cretino!}{¡Vuestra insolencia me ofende! ¡Fuera de aquí, ramera!}{}{}{}{}
-	{55}{Pido vuestro perdón, majestad.}{}{5}{}{59}{re +10}
-	{56}{Entonces me iré.}{}{5}{}{0}{}
-	{57}{Será mejor que llaméis a vuestros guardias para que protejan vuestro pellejo sin valor.}{}{5}{}{0}{fl 173, co}
+{54}{Â¡Vuestra insolencia me ofende! Â¡Fuera de aquÃ­, cretino!}{Â¡Vuestra insolencia me ofende! Â¡Fuera de aquÃ­, ramera!}{}{}{}{}
+	{55}{Pido vuestro perdÃ³n, majestad.}{}{5}{}{59}{re +10}
+	{56}{Entonces me irÃ©.}{}{5}{}{0}{}
+	{57}{SerÃ¡ mejor que llamÃ©is a vuestros guardias para que protejan vuestro pellejo sin valor.}{}{5}{}{0}{fl 173, co}
 	
-{59}{¿Aceptaréis el trabajo entonces?}{¿Aceptaréis el trabajo entonces?}{}{}{}{}
-	{60}{A vuestras órdenes, sire.}{}{5}{}{0}{ qu1000 2, re +10}
+{59}{Â¿AceptarÃ©is el trabajo entonces?}{Â¿AceptarÃ©is el trabajo entonces?}{}{}{}{}
+	{60}{A vuestras Ã³rdenes, sire.}{}{5}{}{0}{ qu1000 2, re +10}
 	{61}{Lo lamento pero no puedo.}{}{5}{}{63}{re +5}
-	{62}{Si vuestra hija no fuese tan difícil de contemplar, quizá.}{}{5}{}{0}{fl 173, co}
+	{62}{Si vuestra hija no fuese tan difÃ­cil de contemplar, quizÃ¡.}{}{5}{}{0}{fl 173, co}
 
-{63}{Volved si cambiáis de idea.}{Volved si cambiáis de idea.}{}{}{}{}
+{63}{Volved si cambiÃ¡is de idea.}{Volved si cambiÃ¡is de idea.}{}{}{}{}
 	{64}{E:}{}{5}{}{0}{}
 
-{65}{¡Ja! ¡Una respuesta aguda! Os puedo asegurar que eso sería de lo más... doloroso.}{¡Ja! ¡Una respuesta aguda! Os puedo asegurar que eso sería de lo más... doloroso.}{}{}{}{}
+{65}{Â¡Ja! Â¡Una respuesta aguda! Os puedo asegurar que eso serÃ­a de lo mÃ¡s... doloroso.}{Â¡Ja! Â¡Una respuesta aguda! Os puedo asegurar que eso serÃ­a de lo mÃ¡s... doloroso.}{}{}{}{}
 	{66}{Acepto vuestras condiciones, entonces.}{}{5}{}{0}{qu1000 2}
 	{67}{Debo declinar vuestra oferta.}{}{5}{}{63}{}
 
-{68}{Podría servirme de un hombre con vuestro ingenio, señor.}{Podría servirme de una dama como vos.}{}{}{}{}
+{68}{PodrÃ­a servirme de un hombre con vuestro ingenio, seÃ±or.}{PodrÃ­a servirme de una dama como vos.}{}{}{}{}
 	{69}{Os escucho.}{}{5}{}{37}{}
 	{70}{No me interesa, lo siento.}{}{5}{}{63}{}
 
-{71}{¡Vuestra insolencia me ofende! ¡Salid de aquí, cretino!}{¡Vuestra insolencia me ofende! ¡Salid de aquí, ramera!}{}{}{}{}
-	{72}{Que así sea.}{}{5}{}{0}{}
-	{73}{¿Cómo puedo rectificar mi traspié?}{}{5}{}{37}{}
+{71}{Â¡Vuestra insolencia me ofende! Â¡Salid de aquÃ­, cretino!}{Â¡Vuestra insolencia me ofende! Â¡Salid de aquÃ­, ramera!}{}{}{}{}
+	{72}{Que asÃ­ sea.}{}{5}{}{0}{}
+	{73}{Â¿CÃ³mo puedo rectificar mi traspiÃ©?}{}{5}{}{37}{}
 
-{74}{¡No hablaré de tecnología con alguien como vos! ¡Fuera de aquí, forastero!}{¡No hablaré de tecnología con alguien como vos! ¡Fuera de aquí, forastera!}{}{}{}{}
-	{75}{¿Cómo puedo rectificar mi traspié?}{}{5}{}{37}{}
+{74}{Â¡No hablarÃ© de tecnologÃ­a con alguien como vos! Â¡Fuera de aquÃ­, forastero!}{Â¡No hablarÃ© de tecnologÃ­a con alguien como vos! Â¡Fuera de aquÃ­, forastera!}{}{}{}{}
+	{75}{Â¿CÃ³mo puedo rectificar mi traspiÃ©?}{}{5}{}{37}{}
 	{76}{Vos hablasteis de ello primero, majestad.}{}{5}{ch 15}{32}{re +10}
-	{77}{Que así sea.}{}{5}{}{0}{}
-	{78}{¿Queréis ver más de cerca mi pistola, señor?}{}{5}{}{0}{fl 173, co}
+	{77}{Que asÃ­ sea.}{}{5}{}{0}{}
+	{78}{Â¿QuerÃ©is ver mÃ¡s de cerca mi pistola, seÃ±or?}{}{5}{}{0}{fl 173, co}
 
-{79}{Por favor, no mentéis la soga en casa del ahorcado. La tecnología jamás tendrá un lugar en Cumbria.}{Por favor, no mentéis la soga en casa del ahorcado. La tecnología jamás tendrá un lugar en Cumbria.}{}{}{}{}
-	{80}{Quizá pudiera seros de ayuda.}{}{5}{}{37}{}
-	{81}{Entonces continuaréis sufriendo.}{}{5}{}{74}{re -10}
+{79}{Por favor, no mentÃ©is la soga en casa del ahorcado. La tecnologÃ­a jamÃ¡s tendrÃ¡ un lugar en Cumbria.}{Por favor, no mentÃ©is la soga en casa del ahorcado. La tecnologÃ­a jamÃ¡s tendrÃ¡ un lugar en Cumbria.}{}{}{}{}
+	{80}{QuizÃ¡ pudiera seros de ayuda.}{}{5}{}{37}{}
+	{81}{Entonces continuarÃ©is sufriendo.}{}{5}{}{74}{re -10}
 	{82}{E:}{}{5}{}{0}{}
 
-{83}{¡Sí, y en la tecnología aún menos!}{¡Sí, y en la tecnología aún menos!}{}{}{}{}
-	{84}{¿Podría seros de alguna ayuda?}{}{5}{}{37}{}
-	{85}{¡La tecnología es la salvación de la humanidad!}{}{5}{ta 30}{79}{}
-	{86}{¿Hay algo inferior a nada?}{}{5}{ch 15 }{32}{}
-	{87}{¿Hay algo inferior a nada?}{}{5}{ch -14}{71}{re -10 }
+{83}{Â¡SÃ­, y en la tecnologÃ­a aÃºn menos!}{Â¡SÃ­, y en la tecnologÃ­a aÃºn menos!}{}{}{}{}
+	{84}{Â¿PodrÃ­a seros de alguna ayuda?}{}{5}{}{37}{}
+	{85}{Â¡La tecnologÃ­a es la salvaciÃ³n de la humanidad!}{}{5}{ta 30}{79}{}
+	{86}{Â¿Hay algo inferior a nada?}{}{5}{ch 15 }{32}{}
+	{87}{Â¿Hay algo inferior a nada?}{}{5}{ch -14}{71}{re -10 }
 	{88}{E:}{}{5}{}{0}{}
 
-{89}{Os estoy eternamente agradecido, amigo. Nuestra economía muestra signos de recuperación desde que Xavier Silonus llegó aquí desde Tulla.}{Os estoy eternamente agradecido, amigo. Nuestra economía muestra signos de recuperación desde que Xavier Silonus llegó aquí desde Tulla.}{}{}{}{}
+{89}{Os estoy eternamente agradecido, amigo. Nuestra economÃ­a muestra signos de recuperaciÃ³n desde que Xavier Silonus llegÃ³ aquÃ­ desde Tulla.}{Os estoy eternamente agradecido, amigo. Nuestra economÃ­a muestra signos de recuperaciÃ³n desde que Xavier Silonus llegÃ³ aquÃ­ desde Tulla.}{}{}{}{}
 	{90}{De nada.}{}{5}{}{91}{}
-	{91}{Considerad que la magia de Xavier está a vuestra disposición, yo pagaré los gastos.}{Considerad que la magia de Xavier está a vuestra disposición, yo pagaré los gastos.}{}{}{}{}
+	{91}{Considerad que la magia de Xavier estÃ¡ a vuestra disposiciÃ³n, yo pagarÃ© los gastos.}{Considerad que la magia de Xavier estÃ¡ a vuestra disposiciÃ³n, yo pagarÃ© los gastos.}{}{}{}{}
 	{92}{Gracias.}{}{5}{}{0}{}
 
-{93}{¡Ah! ¡El forastero ha regresado!}{¡Ah! ¡La forastera ha regresado!}{}{}{}{}
+{93}{Â¡Ah! Â¡El forastero ha regresado!}{Â¡Ah! Â¡La forastera ha regresado!}{}{}{}{}
 	{94}{Q:1000}{}{1}{}{1}{}
-        {95}{Vuestro hermano os envía sus saludos.}{}{5}{gf2282 1}{330}{}
+        {95}{Vuestro hermano os envÃ­a sus saludos.}{}{5}{gf2282 1}{330}{}
 	{108}{Por favor, disculpadme.}{}{5}{}{0}{}
 
-{109}{¡¡Excelente!! Gracias por recuperar los impuestos, aquí está vuestra parte.}{¡¡Excelente!! Gracias por recuperar los impuestos, aquí está vuestra parte.}{}{}{}{qu 1000 4, $$ 200}
-	{110}{Esto valía más de 200 monedas.}{}{5}{pa-6408, ps 8}{114}{$$ 75}
-	{111}{Dante fue decisivo en la recuperación de los impuestos.}{}{5}{pa6408}{380}{}
-	{112}{¿Algo más, mi señor?}{}{5}{pa-6408}{410}{}
-	{113}{Esto valía más de 200 monedas.}{}{5}{pa6408, ps 8}{390}{$$ 75}
+{109}{Â¡Â¡Excelente!! Gracias por recuperar los impuestos, aquÃ­ estÃ¡ vuestra parte.}{Â¡Â¡Excelente!! Gracias por recuperar los impuestos, aquÃ­ estÃ¡ vuestra parte.}{}{}{}{qu 1000 4, $$ 200}
+	{110}{Esto valÃ­a mÃ¡s de 200 monedas.}{}{5}{pa-6408, ps 8}{114}{$$ 75}
+	{111}{Dante fue decisivo en la recuperaciÃ³n de los impuestos.}{}{5}{pa6408}{380}{}
+	{112}{Â¿Algo mÃ¡s, mi seÃ±or?}{}{5}{pa-6408}{410}{}
+	{113}{Esto valÃ­a mÃ¡s de 200 monedas.}{}{5}{pa6408, ps 8}{390}{$$ 75}
 
-{114}{En condiciones normales, jamás renegociaría un acuerdo salarial. En vuestro caso, sin embargo, me siento inclinado a hacer una excepción. Aquí tenéis un pago adicional de 75 monedas por vuestras molestias.}{En condiciones normales, jamás renegociaría un acuerdo salarial. En vuestro caso, sin embargo, me siento inclinado a hacer una excepción. Aquí tenéis un pago adicional de 75 monedas por vuestras molestias.}{}{}{}{}
-	{115}{¿Tenéis alguna otra tarea para quien humildemente está a vuestro servicio?}{}{5}{}{410}{}
-	{116}{Gracias. Adiós.}{}{5}{}{0}{}
+{114}{En condiciones normales, jamÃ¡s renegociarÃ­a un acuerdo salarial. En vuestro caso, sin embargo, me siento inclinado a hacer una excepciÃ³n. AquÃ­ tenÃ©is un pago adicional de 75 monedas por vuestras molestias.}{En condiciones normales, jamÃ¡s renegociarÃ­a un acuerdo salarial. En vuestro caso, sin embargo, me siento inclinado a hacer una excepciÃ³n. AquÃ­ tenÃ©is un pago adicional de 75 monedas por vuestras molestias.}{}{}{}{}
+	{115}{Â¿TenÃ©is alguna otra tarea para quien humildemente estÃ¡ a vuestro servicio?}{}{5}{}{410}{}
+	{116}{Gracias. AdiÃ³s.}{}{5}{}{0}{}
 
 
-{120}{Mi hija ha decidido irse a vivir con Auguste Farad, príncipe de Arland, en contra de mis deseos.}{Mi hija ha decidido irse a vivir con Auguste Farad, príncipe de Arland, en contra de mis deseos.}{}{}{}{qu1001 1}
-	{121}{Contadme más, por favor.}{}{5}{}{123}{}
+{120}{Mi hija ha decidido irse a vivir con Auguste Farad, prÃ­ncipe de Arland, en contra de mis deseos.}{Mi hija ha decidido irse a vivir con Auguste Farad, prÃ­ncipe de Arland, en contra de mis deseos.}{}{}{}{qu1001 1}
+	{121}{Contadme mÃ¡s, por favor.}{}{5}{}{123}{}
 	{122}{Debo irme, sire.}{}{5}{}{0}{}
 
-{123}{Me temo que mi severidad la ha alejado de mí. Y rechaza comunicarse conmigo.}{Me temo que mi severidad la ha alejado de mí. Y rechaza comunicarse conmigo.}{}{}{}{}
-	{124}{¿Deseáis que yo tenga unas palabras con ella?}{}{5}{}{126}{}
+{123}{Me temo que mi severidad la ha alejado de mÃ­. Y rechaza comunicarse conmigo.}{Me temo que mi severidad la ha alejado de mÃ­. Y rechaza comunicarse conmigo.}{}{}{}{}
+	{124}{Â¿DeseÃ¡is que yo tenga unas palabras con ella?}{}{5}{}{126}{}
 	{125}{Lo siento, debo irme.}{}{5}{}{0}{}
 
-{126}{Sí, creo que está viviendo en Caladon, la capital de Arland, con el príncipe. ¿Me ayudaréis?}{Sí, creo que está viviendo en Caladon, la capital de Arland, con el príncipe. ¿Me ayudaréis?}{}{}{}{ mm 4}
-	{127}{Por supuesto.  ¿Por qué no iba a hacerlo?}{}{5}{}{130}{re +10, qu1001 2}
-	{128}{¿Cuánto dinero ganaré con esto?}{}{5}{ch 15 }{134}{}
+{126}{SÃ­, creo que estÃ¡ viviendo en Caladon, la capital de Arland, con el prÃ­ncipe. Â¿Me ayudarÃ©is?}{SÃ­, creo que estÃ¡ viviendo en Caladon, la capital de Arland, con el prÃ­ncipe. Â¿Me ayudarÃ©is?}{}{}{}{ mm 4}
+	{127}{Por supuesto.  Â¿Por quÃ© no iba a hacerlo?}{}{5}{}{130}{re +10, qu1001 2}
+	{128}{Â¿CuÃ¡nto dinero ganarÃ© con esto?}{}{5}{ch 15 }{134}{}
 	{129}{Lo lamento, pero no puedo.}{}{5}{}{0}{re -5}
 
-{130}{Que los dioses os bendigan, hijo mío. [Piensa un momento.] Creo que ella debe haber tomado uno de mis barcos para llegar a Caladon. Quizá deberíais empezar por hablar con alguno de mis trabajadores del puerto, tal vez tengan alguna información para vos.}{Que los dioses os bendigan, señora. [Piensa un momento.] Creo que ella debe haber tomado uno de mis barcos para llegar a Caladon. Quizá deberíais empezar por hablar con alguno de mis trabajadores del puerto, tal vez tengan alguna información para vos.}{}{}{}{}
-	{131}{Volveré con noticias de ella dentro de poco.}{}{5}{}{0}{}
-	{132}{Uh...  ¿Y qué ganaré yo con esto?}{}{5}{ch 15 }{134}{}
-	{133}{Uh...  ¿Y qué ganaré yo con esto?}{}{5}{ch -14 }{137}{re -10 }
+{130}{Que los dioses os bendigan, hijo mÃ­o. [Piensa un momento.] Creo que ella debe haber tomado uno de mis barcos para llegar a Caladon. QuizÃ¡ deberÃ­ais empezar por hablar con alguno de mis trabajadores del puerto, tal vez tengan alguna informaciÃ³n para vos.}{Que los dioses os bendigan, seÃ±ora. [Piensa un momento.] Creo que ella debe haber tomado uno de mis barcos para llegar a Caladon. QuizÃ¡ deberÃ­ais empezar por hablar con alguno de mis trabajadores del puerto, tal vez tengan alguna informaciÃ³n para vos.}{}{}{}{}
+	{131}{VolverÃ© con noticias de ella dentro de poco.}{}{5}{}{0}{}
+	{132}{Uh...  Â¿Y quÃ© ganarÃ© yo con esto?}{}{5}{ch 15 }{134}{}
+	{133}{Uh...  Â¿Y quÃ© ganarÃ© yo con esto?}{}{5}{ch -14 }{137}{re -10 }
 
-{134}{Lamento no tener otra cosa que ofreceros más que mi gratitud, y tal vez algunas chucherías.}{Lamento no tener otra cosa que ofreceros más que mi gratitud, y tal vez algunas chucherías.}{}{}{}{}
+{134}{Lamento no tener otra cosa que ofreceros mÃ¡s que mi gratitud, y tal vez algunas chucherÃ­as.}{Lamento no tener otra cosa que ofreceros mÃ¡s que mi gratitud, y tal vez algunas chucherÃ­as.}{}{}{}{}
 	{135}{Lo siento, con eso no tengo bastante.}{}{5}{}{0}{fl  188, co}
 	{136}{Con vuestra gratitud es suficiente.}{}{5}{}{0}{}
 
-{137}{¿Qué, miserable traidor? ¡Debería haberos hecho encadenar!}{¡Ramera! ¡Debería haberos hecho encadenar!}{}{}{}{}
-	{138}{Mil perdones, volveré con noticias de ella dentro de poco.}{}{5}{}{0}{qu1001 2}
+{137}{Â¿QuÃ©, miserable traidor? Â¡DeberÃ­a haberos hecho encadenar!}{Â¡Ramera! Â¡DeberÃ­a haberos hecho encadenar!}{}{}{}{}
+	{138}{Mil perdones, volverÃ© con noticias de ella dentro de poco.}{}{5}{}{0}{qu1001 2}
 	{139}{Me he enterado de que sus "servicios" son bastante caros.}{}{5}{}{0}{fl 173, co}
-	{140}{Lamento la ofensa. Adiós.}{}{5}{}{0}{}
+	{140}{Lamento la ofensa. AdiÃ³s.}{}{5}{}{0}{}
 
-{141}{¿Qué queréis decir exactamente con dificultades?}{¿Qué queréis decir exactamente con dificultades?}{}{}{}{}
-	{142}{Maté a los traidores de Raíz Negra.}{}{5}{ch -14 }{145}{re -20}
-	{143}{Raíz Negra os traicionó, así que tuve que darles una lección.}{}{5}{ch 15}{151}{}
+{141}{Â¿QuÃ© querÃ©is decir exactamente con dificultades?}{Â¿QuÃ© querÃ©is decir exactamente con dificultades?}{}{}{}{}
+	{142}{MatÃ© a los traidores de RaÃ­z Negra.}{}{5}{ch -14 }{145}{re -20}
+	{143}{RaÃ­z Negra os traicionÃ³, asÃ­ que tuve que darles una lecciÃ³n.}{}{5}{ch 15}{151}{}
 	{144}{E:}{}{5}{}{0}{}
 
-{145}{Dadme los impuestos. ¡No vais a conseguir nada por vuestra traición, salvo que os perdone la vida!}{Dadme los impuestos. ¡No vais a conseguir nada por vuestra traición, salvo que os perdone la vida!}{}{}{}{}
-	{146}{Por vuestra grosería, me los quedaré.}{}{5}{}{0}{fl 173, co}
-	{147}{Aquí están, pero no creáis que esto se ha acabado.}{}{5}{in 5601}{0}{in 5601, re -10}
+{145}{Dadme los impuestos. Â¡No vais a conseguir nada por vuestra traiciÃ³n, salvo que os perdone la vida!}{Dadme los impuestos. Â¡No vais a conseguir nada por vuestra traiciÃ³n, salvo que os perdone la vida!}{}{}{}{}
+	{146}{Por vuestra groserÃ­a, me los quedarÃ©.}{}{5}{}{0}{fl 173, co}
+	{147}{AquÃ­ estÃ¡n, pero no creÃ¡is que esto se ha acabado.}{}{5}{in 5601}{0}{in 5601, re -10}
 	{148}{No los tengo.}{}{5}{}{149}{}
 
-{149}{¡Salid y no volváis nunca o me cobraré vuestra vida!}{¡Salid y no volváis nunca o me cobraré vuestra vida!}{}{}{}{}
+{149}{Â¡Salid y no volvÃ¡is nunca o me cobrarÃ© vuestra vida!}{Â¡Salid y no volvÃ¡is nunca o me cobrarÃ© vuestra vida!}{}{}{}{}
 	{150}{E:}{}{5}{}{0}{}
 
-{151}{No puedo decir que apruebe vuestros métodos, pero había que hacerlo. Los impuestos, por favor.}{No puedo decir que apruebe vuestros métodos, pero había que hacerlo. Los impuestos, por favor.}{}{}{}{}
-	{152}{Aquí están vuestros impuestos. ¿Hay algún otro uso para mis "métodos"?}{}{5}{in 5601}{410}{in 5601}
-	{153}{Aquí están vuestros impuestos. Buenos días.}{}{5}{in 5601}{0}{in 5601}
+{151}{No puedo decir que apruebe vuestros mÃ©todos, pero habÃ­a que hacerlo. Los impuestos, por favor.}{No puedo decir que apruebe vuestros mÃ©todos, pero habÃ­a que hacerlo. Los impuestos, por favor.}{}{}{}{}
+	{152}{AquÃ­ estÃ¡n vuestros impuestos. Â¿Hay algÃºn otro uso para mis "mÃ©todos"?}{}{5}{in 5601}{410}{in 5601}
+	{153}{AquÃ­ estÃ¡n vuestros impuestos. Buenos dÃ­as.}{}{5}{in 5601}{0}{in 5601}
 	{154}{Desgraciadamente, no los tengo.}{}{5}{ch 15}{157}{}
 	{155}{Desgraciadamente, no los tengo.}{}{5}{ch -14}{287}{re -15}
 
-{156}{¡¡Perro!! ¡Ya os enseñaré yo a mentir al rey! ¡Guardias!}{¡¡Perra!! ¡Ya os enseñaré yo a mentir al rey! ¡Guardias!}{}{}{}{}
+{156}{Â¡Â¡Perro!! Â¡Ya os enseÃ±arÃ© yo a mentir al rey! Â¡Guardias!}{Â¡Â¡Perra!! Â¡Ya os enseÃ±arÃ© yo a mentir al rey! Â¡Guardias!}{}{}{}{}
 
-{157}{Siento oír eso, quizá podríais enmendarlo de alguna manera.}{Siento oír eso, quizá podríais enmendarlo de alguna manera.}{}{}{}{}
+{157}{Siento oÃ­r eso, quizÃ¡ podrÃ­ais enmendarlo de alguna manera.}{Siento oÃ­r eso, quizÃ¡ podrÃ­ais enmendarlo de alguna manera.}{}{}{}{}
 	{158}{No me interesa, lo siento.}{}{5}{}{0}{}
-	{159}{¿Qué sugerís?}{}{5}{}{410}{}
+	{159}{Â¿QuÃ© sugerÃ­s?}{}{5}{}{410}{}
 
-{160}{Siento oír esto, quizá podrías ser útil de otra forma.}{Siento oír esto, quizá podrías ser útil de otra forma.}{}{}{}{}
-	{161}{¿Y cuál sería?}{}{5}{}{410}{}
+{160}{Siento oÃ­r esto, quizÃ¡ podrÃ­as ser Ãºtil de otra forma.}{Siento oÃ­r esto, quizÃ¡ podrÃ­as ser Ãºtil de otra forma.}{}{}{}{}
+	{161}{Â¿Y cuÃ¡l serÃ­a?}{}{5}{}{410}{}
 	{162}{E:}{}{5}{}{0}{}
 
-{163}{¡Al infierno con vos y vuestras impías monstruosidades!}{¡Al infierno con vos y vuestras impías monstruosidades!}{}{}{}{}
+{163}{Â¡Al infierno con vos y vuestras impÃ­as monstruosidades!}{Â¡Al infierno con vos y vuestras impÃ­as monstruosidades!}{}{}{}{}
 
-{164}{Los granjeros necesitan más vigilancia para sus ovejas.}{Los granjeros necesitan más vigilancia para sus ovejas.}{}{}{}{}
+{164}{Los granjeros necesitan mÃ¡s vigilancia para sus ovejas.}{Los granjeros necesitan mÃ¡s vigilancia para sus ovejas.}{}{}{}{}
 
-{165}{Llevaos vuestros trucos de charlatán a alguna otra parte, mago.}{Llevaos vuestros trucos de charlatana a alguna otra parte, maga.}{}{}{}{}
+{165}{Llevaos vuestros trucos de charlatÃ¡n a alguna otra parte, mago.}{Llevaos vuestros trucos de charlatana a alguna otra parte, maga.}{}{}{}{}
 
-{166}{¡Cómo os atrevéis a dirigiros al rey en este estado!}{¡Cómo os atrevéis a dirigiros al rey en este estado!}{}{}{}{}
+{166}{Â¡CÃ³mo os atrevÃ©is a dirigiros al rey en este estado!}{Â¡CÃ³mo os atrevÃ©is a dirigiros al rey en este estado!}{}{}{}{}
 
-{167}{¡Cómo os atrevéis a darle la espalda al rey!}{¡Cómo os atrevéis a darle la espalda al rey!}{}{}{}{}
+{167}{Â¡CÃ³mo os atrevÃ©is a darle la espalda al rey!}{Â¡CÃ³mo os atrevÃ©is a darle la espalda al rey!}{}{}{}{}
 
 {168}{Muchas gracias por vuestra ayuda.}{Muchas gracias por vuestra ayuda.}{}{}{}{}
 
-{169}{Me alegro de veros, amigo mío.}{Me alegro de veros, amiga mía.}{}{}{}{}
+{169}{Me alegro de veros, amigo mÃ­o.}{Me alegro de veros, amiga mÃ­a.}{}{}{}{}
 
-{170}{Bueno, puede ser, podría utilizar a alguien de vuestras... Características para ayudarme en este momento.}{Bueno, puede ser, podría utilizar a alguien de vuestras... Características para ayudarme en este momento.}{}{}{}{}
+{170}{Bueno, puede ser, podrÃ­a utilizar a alguien de vuestras... CaracterÃ­sticas para ayudarme en este momento.}{Bueno, puede ser, podrÃ­a utilizar a alguien de vuestras... CaracterÃ­sticas para ayudarme en este momento.}{}{}{}{}
 	{171}{A vuestro servicio, majestad.}{}{5}{}{37}{}
 	{172}{E:}{}{5}{}{0}{}
 
-{173}{¡¡Guardias!!}{¡¡Guardias!!}{}{}{}{}
+{173}{Â¡Â¡Guardias!!}{Â¡Â¡Guardias!!}{}{}{}{}
 
-{174}{Salid de aquí antes de que llame a mis guardias.}{Salid de aquí antes de que llame a mis guardias.}{}{}{}{}
+{174}{Salid de aquÃ­ antes de que llame a mis guardias.}{Salid de aquÃ­ antes de que llame a mis guardias.}{}{}{}{}
 
-{175}{¡Cómo os atrevéis a atacar a mis súbditos! ¡Guardias!}{¡Cómo os atrevéis a atacar a mis súbditos! ¡Guardias!}{}{}{}{}
+{175}{Â¡CÃ³mo os atrevÃ©is a atacar a mis sÃºbditos! Â¡Guardias!}{Â¡CÃ³mo os atrevÃ©is a atacar a mis sÃºbditos! Â¡Guardias!}{}{}{}{}
 
-{176}{¡Perro mentiroso! ¡Guardias!}{¡Perra mentirosa! ¡Guardias!}{}{}{}{}
+{176}{Â¡Perro mentiroso! Â¡Guardias!}{Â¡Perra mentirosa! Â¡Guardias!}{}{}{}{}
 
 {177}{Apresuraos, por favor, estoy ansioso por resolver este asunto.}{Apresuraos, por favor, estoy ansioso por resolver este asunto.}{}{}{}{}
 	{178}{E:}{}{5}{}{0}{}
 
 {179}{Apresuraos, por favor, estoy ansioso por resolver este asunto.}{Apresuraos, por favor, estoy ansioso por resolver este asunto.}{}{}{}{}
-	{180}{Oh, tal vez os interese que Raíz Negra se ha unido a Tarant.}{}{5}{}{182}{}
+	{180}{Oh, tal vez os interese que RaÃ­z Negra se ha unido a Tarant.}{}{5}{}{182}{}
 	{181}{E:}{}{5}{}{0}{}
 
-{182}{Yo también había oído este rumor. Afortunadamente, mis súbditos nunca me serían desleales.}{Yo también había oído este rumor. Afortunadamente, mis súbditos nunca me serían desleales.}{}{}{}{}
-	{183}{Hay guardias de Tarant emplazados allí.}{}{5}{}{185}{re -10}
-	{184}{Por supuesto, buenos días entonces.}{}{5}{}{0}{}
+{182}{Yo tambiÃ©n habÃ­a oÃ­do este rumor. Afortunadamente, mis sÃºbditos nunca me serÃ­an desleales.}{Yo tambiÃ©n habÃ­a oÃ­do este rumor. Afortunadamente, mis sÃºbditos nunca me serÃ­an desleales.}{}{}{}{}
+	{183}{Hay guardias de Tarant emplazados allÃ­.}{}{5}{}{185}{re -10}
+	{184}{Por supuesto, buenos dÃ­as entonces.}{}{5}{}{0}{}
 
-{185}{Puede que no me hayáis oído. Mis súbditos jamás harían tal cosa. No volváis a mencionarlo.}{Puede que no me hayáis oído. Mis súbditos jamás harían tal cosa. No volváis a mencionarlo.}{}{}{}{}
-	{186}{¿Estáis loco?}{}{5}{}{0}{fl 188, co}
-	{187}{Por supuesto, buenos días entonces.}{}{5}{}{0}{}
+{185}{Puede que no me hayÃ¡is oÃ­do. Mis sÃºbditos jamÃ¡s harÃ­an tal cosa. No volvÃ¡is a mencionarlo.}{Puede que no me hayÃ¡is oÃ­do. Mis sÃºbditos jamÃ¡s harÃ­an tal cosa. No volvÃ¡is a mencionarlo.}{}{}{}{}
+	{186}{Â¿EstÃ¡is loco?}{}{5}{}{0}{fl 188, co}
+	{187}{Por supuesto, buenos dÃ­as entonces.}{}{5}{}{0}{}
 
-{188}{Salid de aquí antes de que llame a mis guardias.}{Salid de aquí antes de que llame a mis guardias.}{}{}{}{}
+{188}{Salid de aquÃ­ antes de que llame a mis guardias.}{Salid de aquÃ­ antes de que llame a mis guardias.}{}{}{}{}
 
-{189}{La muerte de mi hija pesa mucho sobre mí.}{La muerte de mi hija pesa mucho sobre mí.}{}{}{}{}
-	{190}{Lamento oír eso.}{}{5}{}{0}{}
+{189}{La muerte de mi hija pesa mucho sobre mÃ­.}{La muerte de mi hija pesa mucho sobre mÃ­.}{}{}{}{}
+	{190}{Lamento oÃ­r eso.}{}{5}{}{0}{}
 	{191}{Vos la condujisteis a su horroroso final.}{}{5}{}{0}{fl 176, co}
 
 {192}{Decidlas entonces.}{Decidlas entonces.}{}{}{}{}
-	{193}{Vuestra hija murió durante el viaje para reunirse con el príncipe. Encontré su... amuleto.}{}{5}{}{197}{al +100, qu1001 4}
-	{194}{El príncipe la mató.}{}{5}{}{204}{al -100, qu1001 4}
+	{193}{Vuestra hija muriÃ³ durante el viaje para reunirse con el prÃ­ncipe. EncontrÃ© su... amuleto.}{}{5}{}{197}{al +100, qu1001 4}
+	{194}{El prÃ­ncipe la matÃ³.}{}{5}{}{204}{al -100, qu1001 4}
 
-{195}{¿Dónde está?}{¿Dónde está?}{}{}{}{}
-	{196}{Lo lamento, murió durante el viaje para reunirse con el príncipe.}{}{5}{}{197}{al +100, qu1001 4}
+{195}{Â¿DÃ³nde estÃ¡?}{Â¿DÃ³nde estÃ¡?}{}{}{}{}
+	{196}{Lo lamento, muriÃ³ durante el viaje para reunirse con el prÃ­ncipe.}{}{5}{}{197}{al +100, qu1001 4}
 
-{197}{Quedaos su amuleto, no lo quiero. Mi hija, mi única heredera.  ¿Cómo ha podido pasar?}{Quedaos su amuleto, no lo quiero. Mi hija, mi única heredera.  ¿Cómo ha podido pasar?}{}{}{}{}
-	{198}{El barco chocó, todos perecieron.}{}{5}{}{199}{}
+{197}{Quedaos su amuleto, no lo quiero. Mi hija, mi Ãºnica heredera.  Â¿CÃ³mo ha podido pasar?}{Quedaos su amuleto, no lo quiero. Mi hija, mi Ãºnica heredera.  Â¿CÃ³mo ha podido pasar?}{}{}{}{}
+	{198}{El barco chocÃ³, todos perecieron.}{}{5}{}{199}{}
 
-{199}{Aquí tenéis unas cuantas monedas. Os agradeceré que me dejéis con mi dolor, señor.}{Aquí tenéis unas cuantas monedas. Os agradeceré que me dejéis con mi dolor, señora.}{}{}{}{$$250}
+{199}{AquÃ­ tenÃ©is unas cuantas monedas. Os agradecerÃ© que me dejÃ©is con mi dolor, seÃ±or.}{AquÃ­ tenÃ©is unas cuantas monedas. Os agradecerÃ© que me dejÃ©is con mi dolor, seÃ±ora.}{}{}{}{$$250}
 	{200}{E:}{}{5}{}{0}{}
 
-{201}{¿Dónde está?}{¿Dónde está?}{}{}{}{}
-	{202}{Lo lamento, murió durante el viaje para reunirse con el príncipe.}{}{5}{}{197}{al +100, qu1001 4}
+{201}{Â¿DÃ³nde estÃ¡?}{Â¿DÃ³nde estÃ¡?}{}{}{}{}
+	{202}{Lo lamento, muriÃ³ durante el viaje para reunirse con el prÃ­ncipe.}{}{5}{}{197}{al +100, qu1001 4}
 
-{204}{¡Ese bastardo! ¡Os daré 500 monedas por matarle!}{¡Ese bastardo! ¡Os daré 500 monedas por matarle!}{}{}{}{}
+{204}{Â¡Ese bastardo! Â¡Os darÃ© 500 monedas por matarle!}{Â¡Ese bastardo! Â¡Os darÃ© 500 monedas por matarle!}{}{}{}{}
 	{205}{Consideradlo hecho.}{}{5}{}{0}{qu1002 2}
 	{206}{Lo siento, no puedo.}{}{5}{}{211}{}
 
-{207}{¿Lo habéis hecho? ¿Lo habéis hecho?}{¿Lo habéis hecho? ¿Lo habéis hecho?}{}{}{}{}
-	{208}{Aún no.}{}{5}{}{177}{}
-	{209}{He cambiado de opinión. No puedo matarlo.}{}{5}{}{0}{fl 211, qu1002 6}
-	{210}{Cometí un error, ella murió en un naufragio.}{}{5}{}{0}{fl 211, qu1002 6}
+{207}{Â¿Lo habÃ©is hecho? Â¿Lo habÃ©is hecho?}{Â¿Lo habÃ©is hecho? Â¿Lo habÃ©is hecho?}{}{}{}{}
+	{208}{AÃºn no.}{}{5}{}{177}{}
+	{209}{He cambiado de opiniÃ³n. No puedo matarlo.}{}{5}{}{0}{fl 211, qu1002 6}
+	{210}{CometÃ­ un error, ella muriÃ³ en un naufragio.}{}{5}{}{0}{fl 211, qu1002 6}
 
-{211}{No hablaremos de esto nunca más.}{No hablaremos de esto nunca más.}{}{}{}{}
+{211}{No hablaremos de esto nunca mÃ¡s.}{No hablaremos de esto nunca mÃ¡s.}{}{}{}{}
 
-{212}{¿Y bien? ¿Se ha vengado mi pérdida?}{¿Y bien? ¿Se ha vengado mi pérdida?}{}{}{}{}
-	{213}{Sí, y puedo añadir que fue particularmente doloroso.}{}{5}{}{214}{}
+{212}{Â¿Y bien? Â¿Se ha vengado mi pÃ©rdida?}{Â¿Y bien? Â¿Se ha vengado mi pÃ©rdida?}{}{}{}{}
+	{213}{SÃ­, y puedo aÃ±adir que fue particularmente doloroso.}{}{5}{}{214}{}
 
-{214}{Espléndido. Aquí tenéis vuestro dinero. Ya no hablaremos más de esto.}{Espléndido. Aquí tenéis vuestro dinero. Ya no hablaremos más de esto.}{}{}{}{qu1002 4, $$ 500}
-	{215}{Por supuesto, que paséis un buen día.}{}{5}{}{0}{}
-	{216}{A propósito, el príncipe no mató a vuestra hija.}{}{5}{}{0}{fl 176, co}
+{214}{EsplÃ©ndido. AquÃ­ tenÃ©is vuestro dinero. Ya no hablaremos mÃ¡s de esto.}{EsplÃ©ndido. AquÃ­ tenÃ©is vuestro dinero. Ya no hablaremos mÃ¡s de esto.}{}{}{}{qu1002 4, $$ 500}
+	{215}{Por supuesto, que pasÃ©is un buen dÃ­a.}{}{5}{}{0}{}
+	{216}{A propÃ³sito, el prÃ­ncipe no matÃ³ a vuestra hija.}{}{5}{}{0}{fl 176, co}
 
-{217}{¿Qué trae a un extranjero a mis estancias?}{Ah, una doncella de allende las murallas de mi ciudad. ¿Qué puedo hacer por vos, mi señora?}{}{}{}{}
+{217}{Â¿QuÃ© trae a un extranjero a mis estancias?}{Ah, una doncella de allende las murallas de mi ciudad. Â¿QuÃ© puedo hacer por vos, mi seÃ±ora?}{}{}{}{}
 	{218}{Uhhh...}{}{1}{}{220}{}
-	{219}{Adiós.}{}{1}{}{0}{}
+	{219}{AdiÃ³s.}{}{1}{}{0}{}
 
-{220}{Mi atontado amigo, podría tener una tarea para alguien con vuestras limitadas habilidades.}{Mi atontada amiga, podría tener una tarea para alguien con vuestras limitadas habilidades.}{}{}{}{}
-	{221}{¿Huh?}{}{1}{}{223}{}
-	{222}{¿Buen ... día?}{}{1}{}{0}{}
+{220}{Mi atontado amigo, podrÃ­a tener una tarea para alguien con vuestras limitadas habilidades.}{Mi atontada amiga, podrÃ­a tener una tarea para alguien con vuestras limitadas habilidades.}{}{}{}{}
+	{221}{Â¿Huh?}{}{1}{}{223}{}
+	{222}{Â¿Buen ... dÃ­a?}{}{1}{}{0}{}
 
-{223}{Sí, ya veo. ¿Trabajas para mí?}{Sí, ya veo. ¿Trabajas para mí?}{}{}{}{}
+{223}{SÃ­, ya veo. Â¿Trabajas para mÃ­?}{SÃ­, ya veo. Â¿Trabajas para mÃ­?}{}{}{}{}
 	{224}{Ekk.}{}{1}{}{226}{qu1000 1}
 	{225}{No.}{}{1}{}{0}{}
 
-{226}{Tomaré eso como un sí. Vete a Raíz Negra, consigue el dinero de los impuestos. Trae 5 lingotes de oro para mí.}{Tomaré eso como un sí. Vete a Raíz Negra, consigue el dinero de los impuestos. Trae 5 lingotes de oro para mí.}{}{}{}{}
-	{227}{¿Dónde estar raíz?}{}{1}{}{0}{qu1000 2, mm 3, fl 229}
-	{228}{No, siñora.}{}{1}{}{0}{}
+{226}{TomarÃ© eso como un sÃ­. Vete a RaÃ­z Negra, consigue el dinero de los impuestos. Trae 5 lingotes de oro para mÃ­.}{TomarÃ© eso como un sÃ­. Vete a RaÃ­z Negra, consigue el dinero de los impuestos. Trae 5 lingotes de oro para mÃ­.}{}{}{}{}
+	{227}{Â¿DÃ³nde estar raÃ­z?}{}{1}{}{0}{qu1000 2, mm 3, fl 229}
+	{228}{No, siÃ±ora.}{}{1}{}{0}{}
 
-{229}{Toma, lo he marcado en tu mapa. Adiós.}{Toma, lo he marcado en tu mapa. Adiós.}{}{}{}{}
+{229}{Toma, lo he marcado en tu mapa. AdiÃ³s.}{Toma, lo he marcado en tu mapa. AdiÃ³s.}{}{}{}{}
 
-{230}{¡Ah, vuelve el idiota!}{¡Ah, vuelve la idiota!}{}{}{}{}
+{230}{Â¡Ah, vuelve el idiota!}{Â¡Ah, vuelve la idiota!}{}{}{}{}
 	{231}{Oh.}{}{1}{qu 1000 0}{220}{}
 	{232}{Oh.}{}{1}{qu 1000 1}{223}{}
 	{233}{Humf.}{}{1}{qu 1000 2}{0}{fl 243}
@@ -291,129 +291,129 @@
 {237}{Toma el dinero. Buen chico.}{Toma el dinero. Buena chica.}{}{}{}{}
 
 {238}{No puedo creerlo, realmente lo hiciste.}{No puedo creerlo, realmente lo hiciste.}{}{}{}{}
-	{239}{Aquí impuestos.}{}{1}{in 5601}{0}{qu 1000 4, in 5601, fl 241}
-	{240}{Yo olvidé.}{}{1}{}{0}{}
+	{239}{AquÃ­ impuestos.}{}{1}{in 5601}{0}{qu 1000 4, in 5601, fl 241}
+	{240}{Yo olvidÃ©.}{}{1}{}{0}{}
 
-{241}{Aquí tienes 100 monedas por las molestias. Adiós.}{Aquí tienes 100 monedas por las molestias. Adiós.}{}{}{}{}
+{241}{AquÃ­ tienes 100 monedas por las molestias. AdiÃ³s.}{AquÃ­ tienes 100 monedas por las molestias. AdiÃ³s.}{}{}{}{}
 
-{242}{¡Estúpido zoquete! Sal de aquí.}{¡Estúpida zoquete! Sal de aquí.}{}{}{}{}
+{242}{Â¡EstÃºpido zoquete! Sal de aquÃ­.}{Â¡EstÃºpida zoquete! Sal de aquÃ­.}{}{}{}{}
 
-{243}{No tengo más tiempo para idioteces tuyas. Adiós.}{No tengo más tiempo para idioteces tuyas. Adiós.}{}{}{}{}
+{243}{No tengo mÃ¡s tiempo para idioteces tuyas. AdiÃ³s.}{No tengo mÃ¡s tiempo para idioteces tuyas. AdiÃ³s.}{}{}{}{}
 
-{244}{¿Cómo osa alguien de vuestro, vuestra... ralea dirigirse a alguien como yo?}{¿Cómo osa alguien de vuestro, vuestra... ralea dirigirse a alguien como yo?}{}{}{}{}
-	{245}{Solicito vuestro perdón, yo sólo deseo serviros.}{}{5}{}{248}{}
-	{246}{Supongo entonces que debería haberos escupido en el ojo.}{}{5}{}{0}{fl 173, co}
+{244}{Â¿CÃ³mo osa alguien de vuestro, vuestra... ralea dirigirse a alguien como yo?}{Â¿CÃ³mo osa alguien de vuestro, vuestra... ralea dirigirse a alguien como yo?}{}{}{}{}
+	{245}{Solicito vuestro perdÃ³n, yo sÃ³lo deseo serviros.}{}{5}{}{248}{}
+	{246}{Supongo entonces que deberÃ­a haberos escupido en el ojo.}{}{5}{}{0}{fl 173, co}
 	{247}{E:}{}{5}{}{0}{}
 
 {248}{Creo que no, marchaos.}{Creo que no, marchaos.}{}{}{}{}
-	{249}{Por favor, honradme con una tarea para probar mi valía.}{}{5}{}{252}{re +5}
+	{249}{Por favor, honradme con una tarea para probar mi valÃ­a.}{}{5}{}{252}{re +5}
 	{250}{Por favor, dejad afilar mi espada en vuestro torpe ingenio.}{}{5}{}{0}{fl 173, co}
 	{251}{E:}{}{5}{}{0}{}
 
-{252}{Necesito un mensajero, pero supongo que podréis hacerlo. Raíz Negra me debe el dinero de los impuestos. 5 lingotes de oro. Traédmelos.}{Necesito un mensajero, pero supongo que podréis hacerlo. Raíz Negra me debe el dinero de los impuestos. 5 lingotes de oro. Traédmelos.}{}{}{}{qu 1000 1, mm 3}
-	{253}{¿Qué me pagaréis?}{}{5}{}{256}{re -10}
+{252}{Necesito un mensajero, pero supongo que podrÃ©is hacerlo. RaÃ­z Negra me debe el dinero de los impuestos. 5 lingotes de oro. TraÃ©dmelos.}{Necesito un mensajero, pero supongo que podrÃ©is hacerlo. RaÃ­z Negra me debe el dinero de los impuestos. 5 lingotes de oro. TraÃ©dmelos.}{}{}{}{qu 1000 1, mm 3}
+	{253}{Â¿QuÃ© me pagarÃ©is?}{}{5}{}{256}{re -10}
 	{254}{Consideradlo hecho.}{}{5}{}{0}{qu1000 2}
 	{255}{E:}{}{5}{}{0}{}
 
-{256}{¡Os atrevéis a pedir que os pague! ¡Canalla, vuestro pago será la tolerancia en vez de la tortura!}{¡Os atrevéis a pedir que os pague! ¡Canalla, vuestro pago será la tolerancia en vez de la tortura!}{}{}{}{}
-	{257}{No me gustan vuestros términos.}{}{5}{}{0}{fl 174, co}
-	{258}{Entiendo vuestro punto de vista. Así se hará.}{}{5}{}{0}{qu 1000 2, fl 188}
+{256}{Â¡Os atrevÃ©is a pedir que os pague! Â¡Canalla, vuestro pago serÃ¡ la tolerancia en vez de la tortura!}{Â¡Os atrevÃ©is a pedir que os pague! Â¡Canalla, vuestro pago serÃ¡ la tolerancia en vez de la tortura!}{}{}{}{}
+	{257}{No me gustan vuestros tÃ©rminos.}{}{5}{}{0}{fl 174, co}
+	{258}{Entiendo vuestro punto de vista. AsÃ­ se harÃ¡.}{}{5}{}{0}{qu 1000 2, fl 188}
 	{259}{E:}{}{5}{}{0}{}
 
-{260}{Será mejor que tengáis algo bueno que decirme, cretino.}{Será mejor que tengáis algo bueno que decirme, ramera.}{}{}{}{}
-	{261}{La reina no es tan mala después de una jarra de cerveza, ¿eh?}{}{5}{}{0}{fl 173, co}
+{260}{SerÃ¡ mejor que tengÃ¡is algo bueno que decirme, cretino.}{SerÃ¡ mejor que tengÃ¡is algo bueno que decirme, ramera.}{}{}{}{}
+	{261}{La reina no es tan mala despuÃ©s de una jarra de cerveza, Â¿eh?}{}{5}{}{0}{fl 173, co}
 	{262}{Q:1000}{}{5}{}{0}{}
-	{263}{Vuestro hermano os envía sus saludos.}{}{5}{}{330}{}
+	{263}{Vuestro hermano os envÃ­a sus saludos.}{}{5}{}{330}{}
 	{269}{E:}{}{5}{}{0}{}
 
 {270}{Al parecer estaba equivocado con vos. Por favor, tomad 100 monedas por vuestras molestias.}{Al parecer estaba equivocado con vos. Por favor, tomad 100 monedas por vuestras molestias.}{}{}{}{$$ 100}
-	{271}{¿Algo más, majestad?}{}{5}{}{410}{}
-	{272}{¡100 monedas! ¿Por quién me tomáis?}{}{5}{}{0}{fl 188, co}
+	{271}{Â¿Algo mÃ¡s, majestad?}{}{5}{}{410}{}
+	{272}{Â¡100 monedas! Â¿Por quiÃ©n me tomÃ¡is?}{}{5}{}{0}{fl 188, co}
 	{273}{A:}{}{5}{}{0}{}
 
 {274}{Muy bien, campesino. Pero daos prisa..}{Muy bien, campesina. Pero daos prisa..}{}{}{}{}
 	{275}{E:}{}{5}{}{0}{}
 
 {276}{No para los de vuestra ralea. Marchaos antes de que haga que mis guardias os saquen a rastras.}{No para los de vuestra ralea. Marchaos antes de que haga que mis guardias os saquen a rastras.}{}{}{}{}
-	{277}{Me arrastrarán por encima de tu cadáver inerme, estúpido.}{}{5}{}{0}{fl 173, co}
+	{277}{Me arrastrarÃ¡n por encima de tu cadÃ¡ver inerme, estÃºpido.}{}{5}{}{0}{fl 173, co}
 	{278}{E:}{}{5}{}{0}{}
 
-{279}{¡Me halaga que alguien de vuestro distinguido linaje nos honre con vuestra presencia!}{¡Me halaga que alguien de vuestro distinguido linaje nos honre con vuestra presencia!}{}{}{}{}
-	{280}{¿Qué ha pasado en vuestras tierras?}{}{5}{}{11}{}
-	{281}{¿Podría seros útil en algo?}{}{5}{}{37}{}
+{279}{Â¡Me halaga que alguien de vuestro distinguido linaje nos honre con vuestra presencia!}{Â¡Me halaga que alguien de vuestro distinguido linaje nos honre con vuestra presencia!}{}{}{}{}
+	{280}{Â¿QuÃ© ha pasado en vuestras tierras?}{}{5}{}{11}{}
+	{281}{Â¿PodrÃ­a seros Ãºtil en algo?}{}{5}{}{37}{}
 	{282}{E:}{}{5}{}{0}{}
 
-{283}{¡Espléndido! ¡Habéis regresado!}{¡Espléndido! ¡Habéis regresado!}{}{}{}{}
+{283}{Â¡EsplÃ©ndido! Â¡HabÃ©is regresado!}{Â¡EsplÃ©ndido! Â¡HabÃ©is regresado!}{}{}{}{}
 	{284}{Q:1000}{}{5}{}{0}{}
 
-{285}{No parece que tengáis el dinero de los impuestos. Un error honesto, estoy seguro.}{No parece que tengáis el dinero de los impuestos. Un error honesto, estoy seguro.}{}{}{}{}
-	{286}{¿Cómo pudo ocurrir? Volveré.}{}{5}{}{0}{}
+{285}{No parece que tengÃ¡is el dinero de los impuestos. Un error honesto, estoy seguro.}{No parece que tengÃ¡is el dinero de los impuestos. Un error honesto, estoy seguro.}{}{}{}{}
+	{286}{Â¿CÃ³mo pudo ocurrir? VolverÃ©.}{}{5}{}{0}{}
 
-{287}{Estoy muy disgustado. Será mejor que hagáis alguna cosa para enmendarlo.}{Estoy muy disgustado. Será mejor que hagáis alguna cosa para enmendarlo.}{}{}{}{}
+{287}{Estoy muy disgustado. SerÃ¡ mejor que hagÃ¡is alguna cosa para enmendarlo.}{Estoy muy disgustado. SerÃ¡ mejor que hagÃ¡is alguna cosa para enmendarlo.}{}{}{}{}
 	{288}{No me interesa, lo siento.}{}{5}{}{0}{re -15}
-	{289}{¿Qué sugerís?}{}{5}{}{410}{}
+	{289}{Â¿QuÃ© sugerÃ­s?}{}{5}{}{410}{}
 
-{300}{Vías de búsqueda}{Vías de búsqueda}{}{}{}{}
-{301}{He venido a ver si había algún trabajo disponible.}{}{5}{}{37}{}
+{300}{VÃ­as de bÃºsqueda}{VÃ­as de bÃºsqueda}{}{}{}{}
+{301}{He venido a ver si habÃ­a algÃºn trabajo disponible.}{}{5}{}{37}{}
 {302}{Me interesa vuestra oferta.}{}{5}{}{41}{}
-{303}{La tarea aún no está terminada.}{}{5}{}{-58}{}
-{304}{Os he traído los impuestos.}{}{5}{}{430}{}
+{303}{La tarea aÃºn no estÃ¡ terminada.}{}{5}{}{-58}{}
+{304}{Os he traÃ­do los impuestos.}{}{5}{}{430}{}
 {305}{Q:1001}{}{5}{}{1}{}
-{306}{¿Hay alguna otra tarea para una humilde persona de fuera?}{}{5}{}{410}{}
+{306}{Â¿Hay alguna otra tarea para una humilde persona de fuera?}{}{5}{}{410}{}
 {307}{Ha habido algunas dificultades...}{}{5}{}{141}{}
-{309}{Me gustaría oír algo más sobre vuestro problema.}{}{5}{}{120}{}
-{310}{Todavía no he hablado con vuestra hija.}{}{5}{}{177}{}
+{309}{Me gustarÃ­a oÃ­r algo mÃ¡s sobre vuestro problema.}{}{5}{}{120}{}
+{310}{TodavÃ­a no he hablado con vuestra hija.}{}{5}{}{177}{}
 {311}{Traigo malas noticias.}{}{5}{}{192}{}
-{312}{¿Cómo estáis?}{}{5}{}{189}{}
-{314}{Por favor, honradme con una tarea para probar mi valía.}{}{5}{}{252}{re +10}
+{312}{Â¿CÃ³mo estÃ¡is?}{}{5}{}{189}{}
+{314}{Por favor, honradme con una tarea para probar mi valÃ­a.}{}{5}{}{252}{re +10}
 {315}{Por favor, permitidme aceptar vuestra tarea.}{}{5}{}{274}{re +10}
 {316}{Lo siento, no hay nada que informar.}{}{5}{}{0}{re -15, fl  188}
 {317}{Lo siento, no hay nada que informar.}{}{5}{}{-75}{}
-{318}{¿Puedo seros útil de alguna otra manera?}{}{5}{}{276}{}
-{319}{He matado a los traidores de Raíz Negra.}{}{5}{}{0}{fl 175, co}
+{318}{Â¿Puedo seros Ãºtil de alguna otra manera?}{}{5}{}{276}{}
+{319}{He matado a los traidores de RaÃ­z Negra.}{}{5}{}{0}{fl 175, co}
 
-{330}{[Se queda visiblemente conmocionado por un momento antes de que una mirada de pura furia lo consuma.] ¡¿Habéis hablado con mi hermano?! ¡Habéis sellado vuestro destino, señor! ¿Tenéis algo más que decir antes de morir?}{[Se queda visiblemente conmocionado por un momento antes de que una mirada de pura furia lo consuma.] ¡¿Habéis hablado con mi hermano?! ¡Habéis sellado vuestro destino, señora! ¿Tenéis algo más que decir antes de morir?}{}{}{}{}
-{331}{Os rogaría que reconsideréis esta decisión precipitada.}{}{5}{}{0}{fl 340, co}
-{332}{Estoy esperando acabar con vuestra inútil vida.}{}{5}{}{-83}{}
+{330}{[Se queda visiblemente conmocionado por un momento antes de que una mirada de pura furia lo consuma.] Â¡Â¿HabÃ©is hablado con mi hermano?! Â¡HabÃ©is sellado vuestro destino, seÃ±or! Â¿TenÃ©is algo mÃ¡s que decir antes de morir?}{[Se queda visiblemente conmocionado por un momento antes de que una mirada de pura furia lo consuma.] Â¡Â¿HabÃ©is hablado con mi hermano?! Â¡HabÃ©is sellado vuestro destino, seÃ±ora! Â¿TenÃ©is algo mÃ¡s que decir antes de morir?}{}{}{}{}
+{331}{Os rogarÃ­a que reconsiderÃ©is esta decisiÃ³n precipitada.}{}{5}{}{0}{fl 340, co}
+{332}{Estoy esperando acabar con vuestra inÃºtil vida.}{}{5}{}{-83}{}
 
-{340}{Lo siento en el alma, pero debéis morir. ¡Guardias!}{Lo siento en el alma, pero debéis morir. ¡Guardias!}{}{}{}{}
+{340}{Lo siento en el alma, pero debÃ©is morir. Â¡Guardias!}{Lo siento en el alma, pero debÃ©is morir. Â¡Guardias!}{}{}{}{}
 
-{350}{¿Cómo osáis traer a este... a este "revolucionario" nuevamente de vuelta a mis tierras? [Señala a Dante.] ¡Guardias, arrestad a este hombre!}{¿Cómo osáis traer a este... a este "revolucionario" nuevamente de vuelta a mis tierras? [Señala a Dante.] ¡Guardias, arrestad a este hombre!}{}{}{}{gv1004 1}
-	{351}{Él solamente desea serviros de nuevo, majestad.}{}{5}{}{-89}{}
-	{352}{Tocadle y moriréis.}{}{5}{}{0}{fl 176, co}
+{350}{Â¿CÃ³mo osÃ¡is traer a este... a este "revolucionario" nuevamente de vuelta a mis tierras? [SeÃ±ala a Dante.] Â¡Guardias, arrestad a este hombre!}{Â¿CÃ³mo osÃ¡is traer a este... a este "revolucionario" nuevamente de vuelta a mis tierras? [SeÃ±ala a Dante.] Â¡Guardias, arrestad a este hombre!}{}{}{}{gv1004 1}
+	{351}{Ã‰l solamente desea serviros de nuevo, majestad.}{}{5}{}{-89}{}
+	{352}{Tocadle y morirÃ©is.}{}{5}{}{0}{fl 176, co}
 
-{360}{Él dice la verdad, mi señor. Sólo estoy aquí como el humilde servidor de @pcname@. Por favor, excusad mi presencia, mi único deseo es probar mi devoción, ojalá pueda algún día volver a serviros.}{Él dice la verdad, mi señor. Sólo estoy aquí como el humilde servidor de @pcname@. Por favor, excusad mi presencia, mi único deseo es probar mi devoción, ojalá pueda algún día volver a serviros.}{}{}{}{}
+{360}{Ã‰l dice la verdad, mi seÃ±or. SÃ³lo estoy aquÃ­ como el humilde servidor de @pcname@. Por favor, excusad mi presencia, mi Ãºnico deseo es probar mi devociÃ³n, ojalÃ¡ pueda algÃºn dÃ­a volver a serviros.}{Ã‰l dice la verdad, mi seÃ±or. SÃ³lo estoy aquÃ­ como el humilde servidor de @pcname@. Por favor, excusad mi presencia, mi Ãºnico deseo es probar mi devociÃ³n, ojalÃ¡ pueda algÃºn dÃ­a volver a serviros.}{}{}{}{}
 
-{370}{¡Perro sumiso! Voy a tolerar tu presencia sólo mientras tu "amo" esté aquí para hablar por ti. [Se vuelve hacia ti.] Y bien, ¿qué tienes que decirme?}{¡Perro sumiso! Voy a tolerar tu presencia sólo mientras tu "ama" esté aquí para hablar por ti. [Se vuelve hacia ti.] Y bien, ¿qué tienes que decirme?}{}{}{}{}
+{370}{Â¡Perro sumiso! Voy a tolerar tu presencia sÃ³lo mientras tu "amo" estÃ© aquÃ­ para hablar por ti. [Se vuelve hacia ti.] Y bien, Â¿quÃ© tienes que decirme?}{Â¡Perro sumiso! Voy a tolerar tu presencia sÃ³lo mientras tu "ama" estÃ© aquÃ­ para hablar por ti. [Se vuelve hacia ti.] Y bien, Â¿quÃ© tienes que decirme?}{}{}{}{}
 	{371}{Q:1000}{}{1}{}{1}{}
-	{372}{Nada por el momento. Ya volveré.}{}{5}{}{0}{}
+	{372}{Nada por el momento. Ya volverÃ©.}{}{5}{}{0}{}
 
-{380}{Fue él, ¿no? Humm. Supongo que estaba equivocado contigo, Dante. Te doy la bienvenida para que vuelvas a mi servicio, si aún lo deseas.}{Fue él, ¿no? Humm. Supongo que estaba equivocado contigo, Dante. Te doy la bienvenida para que vuelvas a mi servicio, si aún lo deseas.}{}{}{}{}
-	{381}{¿Dante? Esto es lo que querías, ¿verdad?}{}{5}{}{-99}{}
+{380}{Fue Ã©l, Â¿no? Humm. Supongo que estaba equivocado contigo, Dante. Te doy la bienvenida para que vuelvas a mi servicio, si aÃºn lo deseas.}{Fue Ã©l, Â¿no? Humm. Supongo que estaba equivocado contigo, Dante. Te doy la bienvenida para que vuelvas a mi servicio, si aÃºn lo deseas.}{}{}{}{}
+	{381}{Â¿Dante? Esto es lo que querÃ­as, Â¿verdad?}{}{5}{}{-99}{}
 
-{390}{En condiciones normales, jamás renegociaría un acuerdo salarial. En vuestro caso, sin embargo, me siento inclinado a hacer una excepción. Aquí tenéis un pago adicional de 75 monedas por vuestras molestias.}{En condiciones normales, jamás renegociaría un acuerdo salarial. En vuestro caso, sin embargo, me siento inclinado a hacer una excepción. Aquí tenéis un pago adicional de 75 monedas por vuestras molestias.}{}{}{}{}
-	{391}{Dante fue decisivo en la recuperación de los impuestos.}{}{5}{}{380}{}
+{390}{En condiciones normales, jamÃ¡s renegociarÃ­a un acuerdo salarial. En vuestro caso, sin embargo, me siento inclinado a hacer una excepciÃ³n. AquÃ­ tenÃ©is un pago adicional de 75 monedas por vuestras molestias.}{En condiciones normales, jamÃ¡s renegociarÃ­a un acuerdo salarial. En vuestro caso, sin embargo, me siento inclinado a hacer una excepciÃ³n. AquÃ­ tenÃ©is un pago adicional de 75 monedas por vuestras molestias.}{}{}{}{}
+	{391}{Dante fue decisivo en la recuperaciÃ³n de los impuestos.}{}{5}{}{380}{}
 
-{400}{Si eso es todo, debo volver con mis obligaciones. Tengo un reino que dirigir, después de todo.}{Si eso es todo, debo volver con mis obligaciones. Tengo un reino que dirigir, después de todo.}{}{}{}{}
-	{401}{Seguramente deben haber otras tareas para alguien que quiere humildemente serviros, ¿no?}{}{5}{}{410}{}
+{400}{Si eso es todo, debo volver con mis obligaciones. Tengo un reino que dirigir, despuÃ©s de todo.}{Si eso es todo, debo volver con mis obligaciones. Tengo un reino que dirigir, despuÃ©s de todo.}{}{}{}{}
+	{401}{Seguramente deben haber otras tareas para alguien que quiere humildemente serviros, Â¿no?}{}{5}{}{410}{}
 	{402}{E:}{}{5}{}{0}{}
 
 {410}{Hay algo de... tipo personal. [Se queda dormido, como sumido en sus pensamientos.]}{Hay algo de... tipo personal. [Se queda dormido, como sumido en sus pensamientos.]}{}{}{}{}
-	{411}{¿Cómo qué?}{}{5}{ss-11}{420}{}
-	{412}{¿Cómo qué?}{}{5}{ss12}{120}{}
+	{411}{Â¿CÃ³mo quÃ©?}{}{5}{ss-11}{420}{}
+	{412}{Â¿CÃ³mo quÃ©?}{}{5}{ss12}{120}{}
 
-{420}{Sacude lentamente la cabeza.] No, no. Es un problema interno. Ya encontraré otra manera. [Piensa por un momento.] Quizá podría usar vuestros servicios en un futuro, después de todo.}{Sacude lentamente la cabeza.] No, no. Es un problema interno. Ya encontraré otra manera. [Piensa por un momento.] Quizá podría usar vuestros servicios en un futuro, después de todo.}{}{}{}{}
-	{421}{Hasta más tarde, entonces.}{}{5}{}{0}{}
+{420}{Sacude lentamente la cabeza.] No, no. Es un problema interno. Ya encontrarÃ© otra manera. [Piensa por un momento.] QuizÃ¡ podrÃ­a usar vuestros servicios en un futuro, despuÃ©s de todo.}{Sacude lentamente la cabeza.] No, no. Es un problema interno. Ya encontrarÃ© otra manera. [Piensa por un momento.] QuizÃ¡ podrÃ­a usar vuestros servicios en un futuro, despuÃ©s de todo.}{}{}{}{}
+	{421}{Hasta mÃ¡s tarde, entonces.}{}{5}{}{0}{}
 
-{430}{Dádmelos, por favor.}{Dádmelos, por favor.}{}{}{}{}
-	{431}{Aquí tenéis.}{}{5}{in5601, re-49}{109}{re50, in5601}
-      {432}{Aquí tenéis.}{}{5}{in5601, re50}{109}{re+10, in5601}
-	{433}{¡Vale!}{}{-4}{in5601, re-49}{109}{re50, in5601}
-      {434}{¡Vale!}{}{-4}{in5601, re50}{109}{re+10, in5601}
+{430}{DÃ¡dmelos, por favor.}{DÃ¡dmelos, por favor.}{}{}{}{}
+	{431}{AquÃ­ tenÃ©is.}{}{5}{in5601, re-49}{109}{re50, in5601}
+      {432}{AquÃ­ tenÃ©is.}{}{5}{in5601, re50}{109}{re+10, in5601}
+	{433}{Â¡Vale!}{}{-4}{in5601, re-49}{109}{re50, in5601}
+      {434}{Â¡Vale!}{}{-4}{in5601, re50}{109}{re+10, in5601}
 	{435}{Je, je, yo err, debo haberlos extraviado.}{}{5}{ni5601, re-41}{0}{co, fl 156}
-	{436}{¡Yo no tener!}{}{-4}{ni5601, re-41}{0}{co, fl 156}
+	{436}{Â¡Yo no tener!}{}{-4}{ni5601, re-41}{0}{co, fl 156}
 	{437}{Je, je, yo, humm...}{}{5}{ni5601, re50}{285}{re-10}
-	{438}{¿Ein?}{}{-4}{ni5601, re50}{285}{re-10}
+	{438}{Â¿Ein?}{}{-4}{ni5601, re50}{285}{re-10}
 
 
 

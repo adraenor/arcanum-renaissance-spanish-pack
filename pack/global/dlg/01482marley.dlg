@@ -1,96 +1,96 @@
-{1}{[Hay algo curioso en el aspecto de este individuo. Posee una belleza extraña y extraordinaria pero algo, de alguna forma, no encaja.] Muy buenos días, señor.}{[Hay algo curioso en el aspecto de este individuo. Posee una belleza extraña y extraordinaria pero algo, de alguna forma, no encaja.] Muy buenos días, señora.}{}{}{}{ }
-{2}{Sólo estaba admirando tu ídolo. ¿Puedes decirme algo sobre él?}{}{5}{gf2200 1, qa1095 1}{10}{re -10, lf0 0 }
-{3}{He venido a llevarme el ídolo.}{}{5}{gf2200 1, qa1095 1}{20}{re -10, lf0 0 }
-{4}{¿Es posible encontrar algo de trabajo por aquí?}{}{5}{gf2200 0}{0}{fl 320}
-{5}{¿Es posible encontrar algo de trabajo por aquí?}{}{5}{gf2200 1, qu1095 0}{0}{fl 320}
-{6}{Sólo con mirarte es obvio que tú tienes el ídolo robado.}{}{10}{qa1095 1}{10}{re -10, lf0 0 }
-{7}{He venido a llevarme el ídolo.}{}{10}{qa1095 1}{20}{re -10, lf0 0 }
+{1}{[Hay algo curioso en el aspecto de este individuo. Posee una belleza extraÃ±a y extraordinaria pero algo, de alguna forma, no encaja.] Muy buenos dÃ­as, seÃ±or.}{[Hay algo curioso en el aspecto de este individuo. Posee una belleza extraÃ±a y extraordinaria pero algo, de alguna forma, no encaja.] Muy buenos dÃ­as, seÃ±ora.}{}{}{}{ }
+{2}{SÃ³lo estaba admirando tu Ã­dolo. Â¿Puedes decirme algo sobre Ã©l?}{}{5}{gf2200 1, qa1095 1}{10}{re -10, lf0 0 }
+{3}{He venido a llevarme el Ã­dolo.}{}{5}{gf2200 1, qa1095 1}{20}{re -10, lf0 0 }
+{4}{Â¿Es posible encontrar algo de trabajo por aquÃ­?}{}{5}{gf2200 0}{0}{fl 320}
+{5}{Â¿Es posible encontrar algo de trabajo por aquÃ­?}{}{5}{gf2200 1, qu1095 0}{0}{fl 320}
+{6}{SÃ³lo con mirarte es obvio que tÃº tienes el Ã­dolo robado.}{}{10}{qa1095 1}{10}{re -10, lf0 0 }
+{7}{He venido a llevarme el Ã­dolo.}{}{10}{qa1095 1}{20}{re -10, lf0 0 }
 {9}{E:}{}{5}{}{0}{lf0 1 }
-{10}{[Él comienza a sudar y mira a su alrededor suspicazmente.] ¿Qué... qué intentas decir?}{[Él comienza a sudar y mira a su alrededor suspicazmente.] ¿Qué... qué intentas decir?}{}{}{}{ }
-{11}{Sé que tú robaste el ídolo. He venido a llevármelo de vuelta.}{}{5}{}{20}{re-10 }
-{12}{¿Por qué robaste el ídolo?}{}{5}{}{60}{ }
-{20}{¡No permitiré que te lo lleves! ¡No debes cogerlo! ¡Te mataré!}{¡No permitiré que te lo lleves! ¡No debes cogerlo! ¡Te mataré!}{}{}{}{ }
-{21}{La violencia no es necesaria. Podemos hablar, ¿verdad?}{}{5}{}{30}{ }
-{23}{Necesito los nombres de tus parientes más cercanos para comunicarles tu muerte.}{}{5}{}{80}{re-10 }
-{29}{De acuerdo, cálmate. Volveré más tarde.}{}{5}{}{70}{ }
-{30}{[Parece calmarse un poco.] Supongo que podemos hablar. ¡Pero no te lo llevarás!}{[Parece calmarse un poco.] Supongo que podemos hablar. ¡Pero no te lo llevarás!}{}{}{}{ }
-{31}{¿Por qué tienes tanto apego a esa cosa? Sólo es una estatua.}{}{5}{}{40}{ }
-{40}{No, no lo es. No sé cómo, pero tiene... poderes. No es mágico, y sin embargo transforma a quien lo posee. Yo era una persona fea, odiada. ¡En un pueblo donde todo el mundo es querido y bienvenido, a mí me rechazaban! Pero ahora que poseo el ídolo, la gente me trata con amor y respeto.}{No, no lo es. No sé cómo, pero tiene... poderes. No es mágico, y sin embargo transforma a quien lo posee. Yo era una persona fea, odiada. ¡En un pueblo donde todo el mundo es querido y bienvenido, a mí me rechazaban! Pero ahora que poseo el ídolo, la gente me trata con amor y respeto.}{}{}{}{gf2201 1 }
-{41}{¿Cómo te rechazaban?}{}{5}{}{50}{ }
-{42}{Pero el ídolo no es tuyo. Pertenece a la ciudad.}{}{5}{}{90}{ }
-{43}{Tus problemas no me preocupan. Me llevo el ídolo de vuelta.}{}{5}{}{100}{ }
-{44}{Quizás pueda persuadirte para que renuncies a la estatua.}{}{5}{ps8, gf2205 1}{110}{ }
-{50}{Pues, se comportaban como si yo fuera bienvenido a sus festivales y a sus reuniones, pero nadie quería estar conmigo, ni siquiera hablarme. ¡Nunca me había tocado una mujer! [Empieza a sollozar incontrolablemente.]}{Pues, se comportaban como si yo fuera bienvenido a sus festivales y a sus reuniones, pero nadie quería estar conmigo, ni siquiera hablarme. ¡Nunca me había tocado una mujer! [Empieza a sollozar incontrolablemente.]}{}{}{}{gf2201 1 }
-{52}{Entiendo. En tal caso, deberías quedarte con el ídolo. Buenos días.}{}{5}{}{0}{lf1 1 }
-{53}{Eres tan patético que es mejor que te mate, por tu bien.}{}{5}{}{0}{fl 158 ,co}
-{54}{Siento tu dolor, pero el ídolo debe ser devuelto.}{}{5}{}{100}{re-10 }
-{55}{Quizás pueda persuadirte para que renuncies a la estatua.}{}{5}{ps8, gf2205 1}{110}{ }
-{60}{No sé cómo, pero tiene... poderes. No es mágico, y sin embargo transforma a quien lo posee. Yo era una persona fea, odiada. ¡En un pueblo donde todo el mundo es querido y bienvenido, a mí me rechazaban! Pero ahora que poseo el ídolo, la gente me trata con amor y respeto.}{No sé cómo, pero tiene... poderes. No es mágico, y sin embargo transforma a quien lo posee. Yo era una persona fea, odiada. ¡En un pueblo donde todo el mundo es querido y bienvenido, a mí me rechazaban! Pero ahora que poseo el ídolo, la gente me trata con amor y respeto.}{}{}{}{gf2201 1 }
+{10}{[Ã‰l comienza a sudar y mira a su alrededor suspicazmente.] Â¿QuÃ©... quÃ© intentas decir?}{[Ã‰l comienza a sudar y mira a su alrededor suspicazmente.] Â¿QuÃ©... quÃ© intentas decir?}{}{}{}{ }
+{11}{SÃ© que tÃº robaste el Ã­dolo. He venido a llevÃ¡rmelo de vuelta.}{}{5}{}{20}{re-10 }
+{12}{Â¿Por quÃ© robaste el Ã­dolo?}{}{5}{}{60}{ }
+{20}{Â¡No permitirÃ© que te lo lleves! Â¡No debes cogerlo! Â¡Te matarÃ©!}{Â¡No permitirÃ© que te lo lleves! Â¡No debes cogerlo! Â¡Te matarÃ©!}{}{}{}{ }
+{21}{La violencia no es necesaria. Podemos hablar, Â¿verdad?}{}{5}{}{30}{ }
+{23}{Necesito los nombres de tus parientes mÃ¡s cercanos para comunicarles tu muerte.}{}{5}{}{80}{re-10 }
+{29}{De acuerdo, cÃ¡lmate. VolverÃ© mÃ¡s tarde.}{}{5}{}{70}{ }
+{30}{[Parece calmarse un poco.] Supongo que podemos hablar. Â¡Pero no te lo llevarÃ¡s!}{[Parece calmarse un poco.] Supongo que podemos hablar. Â¡Pero no te lo llevarÃ¡s!}{}{}{}{ }
+{31}{Â¿Por quÃ© tienes tanto apego a esa cosa? SÃ³lo es una estatua.}{}{5}{}{40}{ }
+{40}{No, no lo es. No sÃ© cÃ³mo, pero tiene... poderes. No es mÃ¡gico, y sin embargo transforma a quien lo posee. Yo era una persona fea, odiada. Â¡En un pueblo donde todo el mundo es querido y bienvenido, a mÃ­ me rechazaban! Pero ahora que poseo el Ã­dolo, la gente me trata con amor y respeto.}{No, no lo es. No sÃ© cÃ³mo, pero tiene... poderes. No es mÃ¡gico, y sin embargo transforma a quien lo posee. Yo era una persona fea, odiada. Â¡En un pueblo donde todo el mundo es querido y bienvenido, a mÃ­ me rechazaban! Pero ahora que poseo el Ã­dolo, la gente me trata con amor y respeto.}{}{}{}{gf2201 1 }
+{41}{Â¿CÃ³mo te rechazaban?}{}{5}{}{50}{ }
+{42}{Pero el Ã­dolo no es tuyo. Pertenece a la ciudad.}{}{5}{}{90}{ }
+{43}{Tus problemas no me preocupan. Me llevo el Ã­dolo de vuelta.}{}{5}{}{100}{ }
+{44}{QuizÃ¡s pueda persuadirte para que renuncies a la estatua.}{}{5}{ps8, gf2205 1}{110}{ }
+{50}{Pues, se comportaban como si yo fuera bienvenido a sus festivales y a sus reuniones, pero nadie querÃ­a estar conmigo, ni siquiera hablarme. Â¡Nunca me habÃ­a tocado una mujer! [Empieza a sollozar incontrolablemente.]}{Pues, se comportaban como si yo fuera bienvenido a sus festivales y a sus reuniones, pero nadie querÃ­a estar conmigo, ni siquiera hablarme. Â¡Nunca me habÃ­a tocado una mujer! [Empieza a sollozar incontrolablemente.]}{}{}{}{gf2201 1 }
+{52}{Entiendo. En tal caso, deberÃ­as quedarte con el Ã­dolo. Buenos dÃ­as.}{}{5}{}{0}{lf1 1 }
+{53}{Eres tan patÃ©tico que es mejor que te mate, por tu bien.}{}{5}{}{0}{fl 158 ,co}
+{54}{Siento tu dolor, pero el Ã­dolo debe ser devuelto.}{}{5}{}{100}{re-10 }
+{55}{QuizÃ¡s pueda persuadirte para que renuncies a la estatua.}{}{5}{ps8, gf2205 1}{110}{ }
+{60}{No sÃ© cÃ³mo, pero tiene... poderes. No es mÃ¡gico, y sin embargo transforma a quien lo posee. Yo era una persona fea, odiada. Â¡En un pueblo donde todo el mundo es querido y bienvenido, a mÃ­ me rechazaban! Pero ahora que poseo el Ã­dolo, la gente me trata con amor y respeto.}{No sÃ© cÃ³mo, pero tiene... poderes. No es mÃ¡gico, y sin embargo transforma a quien lo posee. Yo era una persona fea, odiada. Â¡En un pueblo donde todo el mundo es querido y bienvenido, a mÃ­ me rechazaban! Pero ahora que poseo el Ã­dolo, la gente me trata con amor y respeto.}{}{}{}{gf2201 1 }
 {61}{Ese no es mi problema. Me lo llevo de vuelta.}{}{5}{}{100}{ }
-{62}{Entiendo. En tal caso, deberías quedarte con el ídolo. Buenos días.}{}{5}{}{0}{lf1 1 }
-{63}{Eres tan patético que es mejor que te mate, por tu bien.}{}{5}{}{0}{fl 158 ,co}
-{64}{Quizás pueda persuadirte para que renuncies a la estatua.}{}{5}{ps8, gf2205 1}{110}{ }
-{70}{No puedo dejarte marchar. Le dirás a todo el mundo que lo tengo. No puedo permitir que nadie me quite el ídolo, es lo único que hace mi vida soportable.}{No puedo dejarte marchar. Le dirás a todo el mundo que lo tengo. No puedo permitir que nadie me quite el ídolo, es lo único que hace mi vida soportable.}{}{}{}{ }
-{71}{¿Qué quieres decir? Es sólo una estatua.}{}{5}{}{40}{ }
-{72}{No te preocupes, te mataré antes de irme.}{}{5}{}{80}{re-10 }
-{80}{¡No te burles! ¡Lo digo en serio, mataré para conservar esa estatua!}{¡No te burles! ¡Lo digo en serio, mataré para conservar esa estatua!}{}{}{}{ }
-{81}{¿Qué te pasa con esa cosa? ¡Sólo es una estatua!}{}{5}{}{40}{ }
-{82}{Te mataré sólo por el gusto que me va a dar.}{}{5}{}{0}{fl 158 ,co}
-{90}{¡Ellos no lo merecen! Son gente estúpida, hermosa, ¿qué saben ellos del dolor?}{¡Ellos no lo merecen! Son gente estúpida, hermosa, ¿qué saben ellos del dolor?}{}{}{}{ }
-{91}{Siento tu dolor, pero el ídolo debe ser devuelto.}{}{5}{}{100}{ }
-{92}{¡Si tratas de detenerme, yo te enseñaré lo que es el dolor!}{}{5}{}{0}{fl 158 ,co}
-{100}{¡No te burles! ¡Lo digo en serio, mataré para conservar esa estatua!}{¡No te burles! ¡Lo digo en serio, mataré para conservar esa estatua!}{}{}{}{ }
-{101}{Entiendo. En ese caso, te dejaré que conserves el ídolo. Buenos días.}{}{5}{}{0}{lf1 1 }
-{102}{Te mataré sólo por el gusto que me va a dar.}{}{5}{}{0}{fl 158 ,co}
-{103}{Quizás pueda persuadirte para que renuncies a la estatua.}{}{5}{ps8, gf2205 1}{110}{ }
-{110}{No veo qué puedes ofrecerme para convencerme de que cambie de idea.}{No veo qué puedes ofrecerme para convencerme de que cambie de idea.}{}{}{}{ }
-{111}{Conseguiré que la sacerdotisa te bendiga.}{}{5}{lf5 0}{280}{gf2203 1 }
-{112}{Conseguiré que la sacerdotisa te bendiga.}{}{5}{lf5 1}{290}{gf2203 1 }
-{120}{¡Me has arruinado la vida llevándote el ídolo! ¡Te mataré!}{¡Me has arruinado la vida llevándote el ídolo! ¡Te mataré!}{}{}{}{ }
-{158}{¡Haré que el mundo entero sienta mi dolor, empezando por ti!}{¡Haré que el mundo entero sienta mi dolor, empezando por ti!}{}{}{}{ }
-{170}{Buenos días, viajero.}{Buenos días, viajera.}{}{}{}{ }
-{171}{Tengo malas noticias. He de llevarme el ídolo.}{}{5}{gf2206 1}{180}{re-10 }
-{172}{Me llevo el ídolo. ¿Voy a tener que matarte?}{}{5}{}{190}{re-20 }
+{62}{Entiendo. En tal caso, deberÃ­as quedarte con el Ã­dolo. Buenos dÃ­as.}{}{5}{}{0}{lf1 1 }
+{63}{Eres tan patÃ©tico que es mejor que te mate, por tu bien.}{}{5}{}{0}{fl 158 ,co}
+{64}{QuizÃ¡s pueda persuadirte para que renuncies a la estatua.}{}{5}{ps8, gf2205 1}{110}{ }
+{70}{No puedo dejarte marchar. Le dirÃ¡s a todo el mundo que lo tengo. No puedo permitir que nadie me quite el Ã­dolo, es lo Ãºnico que hace mi vida soportable.}{No puedo dejarte marchar. Le dirÃ¡s a todo el mundo que lo tengo. No puedo permitir que nadie me quite el Ã­dolo, es lo Ãºnico que hace mi vida soportable.}{}{}{}{ }
+{71}{Â¿QuÃ© quieres decir? Es sÃ³lo una estatua.}{}{5}{}{40}{ }
+{72}{No te preocupes, te matarÃ© antes de irme.}{}{5}{}{80}{re-10 }
+{80}{Â¡No te burles! Â¡Lo digo en serio, matarÃ© para conservar esa estatua!}{Â¡No te burles! Â¡Lo digo en serio, matarÃ© para conservar esa estatua!}{}{}{}{ }
+{81}{Â¿QuÃ© te pasa con esa cosa? Â¡SÃ³lo es una estatua!}{}{5}{}{40}{ }
+{82}{Te matarÃ© sÃ³lo por el gusto que me va a dar.}{}{5}{}{0}{fl 158 ,co}
+{90}{Â¡Ellos no lo merecen! Son gente estÃºpida, hermosa, Â¿quÃ© saben ellos del dolor?}{Â¡Ellos no lo merecen! Son gente estÃºpida, hermosa, Â¿quÃ© saben ellos del dolor?}{}{}{}{ }
+{91}{Siento tu dolor, pero el Ã­dolo debe ser devuelto.}{}{5}{}{100}{ }
+{92}{Â¡Si tratas de detenerme, yo te enseÃ±arÃ© lo que es el dolor!}{}{5}{}{0}{fl 158 ,co}
+{100}{Â¡No te burles! Â¡Lo digo en serio, matarÃ© para conservar esa estatua!}{Â¡No te burles! Â¡Lo digo en serio, matarÃ© para conservar esa estatua!}{}{}{}{ }
+{101}{Entiendo. En ese caso, te dejarÃ© que conserves el Ã­dolo. Buenos dÃ­as.}{}{5}{}{0}{lf1 1 }
+{102}{Te matarÃ© sÃ³lo por el gusto que me va a dar.}{}{5}{}{0}{fl 158 ,co}
+{103}{QuizÃ¡s pueda persuadirte para que renuncies a la estatua.}{}{5}{ps8, gf2205 1}{110}{ }
+{110}{No veo quÃ© puedes ofrecerme para convencerme de que cambie de idea.}{No veo quÃ© puedes ofrecerme para convencerme de que cambie de idea.}{}{}{}{ }
+{111}{ConseguirÃ© que la sacerdotisa te bendiga.}{}{5}{lf5 0}{280}{gf2203 1 }
+{112}{ConseguirÃ© que la sacerdotisa te bendiga.}{}{5}{lf5 1}{290}{gf2203 1 }
+{120}{Â¡Me has arruinado la vida llevÃ¡ndote el Ã­dolo! Â¡Te matarÃ©!}{Â¡Me has arruinado la vida llevÃ¡ndote el Ã­dolo! Â¡Te matarÃ©!}{}{}{}{ }
+{158}{Â¡HarÃ© que el mundo entero sienta mi dolor, empezando por ti!}{Â¡HarÃ© que el mundo entero sienta mi dolor, empezando por ti!}{}{}{}{ }
+{170}{Buenos dÃ­as, viajero.}{Buenos dÃ­as, viajera.}{}{}{}{ }
+{171}{Tengo malas noticias. He de llevarme el Ã­dolo.}{}{5}{gf2206 1}{180}{re-10 }
+{172}{Me llevo el Ã­dolo. Â¿Voy a tener que matarte?}{}{5}{}{190}{re-20 }
 {179}{E:}{}{5}{}{0}{ }
-{180}{¡Pero dijiste que podía quedármelo!}{¡Pero dijiste que podía quedármelo!}{}{}{}{ }
+{180}{Â¡Pero dijiste que podÃ­a quedÃ¡rmelo!}{Â¡Pero dijiste que podÃ­a quedÃ¡rmelo!}{}{}{}{ }
 {181}{No pude convencer a la sacerdotisa.}{}{5}{}{190}{re-10 }
-{182}{Lo que dije da igual. ¡Apártate o muere!}{}{5}{}{0}{fl 158 ,co}
-{183}{Vamos, tiene que haber alguna forma de convencerte para que renuncies a él.}{}{5}{ps8, gf2205 1}{110}{ }
-{190}{[Comienza a temblar de furia.] ¡NADIE VA A QUITARME EL ÍDOLO! ¡ANTES TE MATARÉ!}{[Comienza a temblar de furia.] ¡NADIE VA A QUITARME EL ÍDOLO! ¡ANTES TE MATARÉ!}{}{}{}{ }
-{191}{Vale, cálmate. Puedes quedártelo.}{}{5}{}{0}{lf3 1, lf6 1, lf1 1 }
+{182}{Lo que dije da igual. Â¡ApÃ¡rtate o muere!}{}{5}{}{0}{fl 158 ,co}
+{183}{Vamos, tiene que haber alguna forma de convencerte para que renuncies a Ã©l.}{}{5}{ps8, gf2205 1}{110}{ }
+{190}{[Comienza a temblar de furia.] Â¡NADIE VA A QUITARME EL ÃDOLO! Â¡ANTES TE MATARÃ‰!}{[Comienza a temblar de furia.] Â¡NADIE VA A QUITARME EL ÃDOLO! Â¡ANTES TE MATARÃ‰!}{}{}{}{ }
+{191}{Vale, cÃ¡lmate. Puedes quedÃ¡rtelo.}{}{5}{}{0}{lf3 1, lf6 1, lf1 1 }
 {192}{Entonces es hora de que mueras.}{}{5}{}{0}{fl 158 ,co}
-{201}{Más vale que no hayas venido a intentar robarme el ídolo.}{Más vale que no hayas venido a intentar robarme el ídolo.}{}{}{}{ }
-{210}{Buenos días... [Te mira con suspicacia]... ¡Eh! ¡Has cogido el ídolo! ¡Devuélvelo, o me veré obligado a matarte!}{Buenos días... [Te mira con suspicacia]... ¡Eh! ¡Has cogido el ídolo! ¡Devuélvelo, o me veré obligado a matarte!}{}{}{}{ }
-{211}{¿Cómo lo has sabido?}{}{5}{}{270}{ }
-{212}{¡No voy a devolverte nada, idiota!}{}{5}{}{220}{re-20 }
-{213}{Vale, me has pillado. [Le das el ídolo.]}{}{5}{}{0}{lf1 1, in5657, fl 310 ,lf6 1, lf15 1}
-{220}{¡No te burles! ¡Lo digo en serio, mataré para recuperar la estatua!}{¡No te burles! ¡Lo digo en serio, mataré para recuperar la estatua!}{}{}{}{ }
-{221}{Cálmate, aquí la tienes.}{}{5}{}{0}{lf6 1, lf15 1, lf1 1, in5657, fl 310}
-{222}{Te mataré sólo por el gusto que me va a dar.}{}{5}{}{0}{fl 158 ,co}
-{223}{No puedes quedártelo. Debo devolvérselo a la sacerdotisa.}{}{5}{qa1095 1}{230}{ }
-{230}{¡No pueden quedárselo! ¡Ellos no lo necesitan como yo, son todos hermosos!}{¡No pueden quedárselo! ¡Ellos no lo necesitan como yo, son todos hermosos!}{}{}{}{ }
-{231}{¿De qué estás hablando? ¡Sólo es una estatua!}{}{5}{}{240}{ }
-{232}{No me gustan los simplones lloricas como tú. Creo que te mataré.}{}{5}{}{0}{fl 158 ,co}
-{240}{No, no lo es. No sé cómo, pero tiene... poderes. No es mágico, y sin embargo transforma a quien lo posee. Yo era una persona fea, odiada. ¡En un pueblo donde todo el mundo es querido y bienvenido, a mí me rechazaban! Pero ahora que poseo el ídolo, la gente me trata con amor y respeto.}{No, no lo es. No sé cómo, pero tiene... poderes. No es mágico, y sin embargo transforma a quien lo posee. Yo era una persona fea, odiada. ¡En un pueblo donde todo el mundo es querido y bienvenido, a mí me rechazaban! Pero ahora que poseo el ídolo, la gente me trata con amor y respeto.}{}{}{}{gf2201 1 }
-{241}{¿Cómo te rechazaban?}{}{5}{}{250}{ }
-{243}{No me importan tus problemas. Me llevo el ídolo de vuelta.}{}{5}{}{260}{re-20 }
-{244}{Quizás pueda persuadirte para que dejes que me lleve la estatua.}{}{5}{ps8, gf2205 1}{110}{lf5 1 }
-{250}{Pues, se comportaban como si yo fuera bienvenido a sus festivales y a sus reuniones, pero nadie quería estar conmigo, ni siquiera hablarme. ¡Nunca me había tocado una mujer! [Empieza a sollozar incontrolablemente.]}{Pues, se comportaban como si yo fuera bienvenido a sus festivales y a sus reuniones, pero nadie quería estar conmigo, ni siquiera hablarme. ¡Nunca me había tocado una mujer! [Empieza a sollozar incontrolablemente.]}{}{}{}{gf2201 1 }
-{252}{Entiendo. En tal caso, deberías quedarte con el ídolo. Buenos días.}{}{5}{}{0}{lf15 1, lf1 1, in5657 }
-{253}{Eres tan patético que tengo que matarte, por tu bien.}{}{5}{}{0}{fl 158 ,co}
-{254}{Siento tu dolor, pero el ídolo debe ser devuelto.}{}{5}{}{260}{re-10 }
-{260}{¡No te burles! ¡Lo digo en serio, mataré para conservar esa estatua!}{¡No te burles! ¡Lo digo en serio, mataré para conservar esa estatua!}{}{}{}{ }
-{261}{Entiendo. Aquí tienes otra vez el ídolo, puedes quedártelo.}{}{5}{}{0}{lf15 1, lf1 1, in5657 }
-{262}{Te mataré sólo por el gusto que me va a dar.}{}{5}{}{0}{fl 158 ,co}
-{270}{¡La estatua te ha bendecido, lo noto!}{¡La estatua te ha bendecido, lo noto!}{}{}{}{ }
-{271}{¿De qué estás hablando? ¡Es sólo una estatua!}{}{5}{}{240}{ }
-{280}{¿Harías eso? ¡Sería realmente maravilloso! ¡Por fin me aceptarán! Aquí está la llave de la habitación donde he guardado el ídolo.}{¿Harías eso? ¡Sería realmente maravilloso! ¡Por fin me aceptarán! Aquí está la llave de la habitación donde he guardado el ídolo.}{}{}{}{in-4412 }
+{201}{MÃ¡s vale que no hayas venido a intentar robarme el Ã­dolo.}{MÃ¡s vale que no hayas venido a intentar robarme el Ã­dolo.}{}{}{}{ }
+{210}{Buenos dÃ­as... [Te mira con suspicacia]... Â¡Eh! Â¡Has cogido el Ã­dolo! Â¡DevuÃ©lvelo, o me verÃ© obligado a matarte!}{Buenos dÃ­as... [Te mira con suspicacia]... Â¡Eh! Â¡Has cogido el Ã­dolo! Â¡DevuÃ©lvelo, o me verÃ© obligado a matarte!}{}{}{}{ }
+{211}{Â¿CÃ³mo lo has sabido?}{}{5}{}{270}{ }
+{212}{Â¡No voy a devolverte nada, idiota!}{}{5}{}{220}{re-20 }
+{213}{Vale, me has pillado. [Le das el Ã­dolo.]}{}{5}{}{0}{lf1 1, in5657, fl 310 ,lf6 1, lf15 1}
+{220}{Â¡No te burles! Â¡Lo digo en serio, matarÃ© para recuperar la estatua!}{Â¡No te burles! Â¡Lo digo en serio, matarÃ© para recuperar la estatua!}{}{}{}{ }
+{221}{CÃ¡lmate, aquÃ­ la tienes.}{}{5}{}{0}{lf6 1, lf15 1, lf1 1, in5657, fl 310}
+{222}{Te matarÃ© sÃ³lo por el gusto que me va a dar.}{}{5}{}{0}{fl 158 ,co}
+{223}{No puedes quedÃ¡rtelo. Debo devolvÃ©rselo a la sacerdotisa.}{}{5}{qa1095 1}{230}{ }
+{230}{Â¡No pueden quedÃ¡rselo! Â¡Ellos no lo necesitan como yo, son todos hermosos!}{Â¡No pueden quedÃ¡rselo! Â¡Ellos no lo necesitan como yo, son todos hermosos!}{}{}{}{ }
+{231}{Â¿De quÃ© estÃ¡s hablando? Â¡SÃ³lo es una estatua!}{}{5}{}{240}{ }
+{232}{No me gustan los simplones lloricas como tÃº. Creo que te matarÃ©.}{}{5}{}{0}{fl 158 ,co}
+{240}{No, no lo es. No sÃ© cÃ³mo, pero tiene... poderes. No es mÃ¡gico, y sin embargo transforma a quien lo posee. Yo era una persona fea, odiada. Â¡En un pueblo donde todo el mundo es querido y bienvenido, a mÃ­ me rechazaban! Pero ahora que poseo el Ã­dolo, la gente me trata con amor y respeto.}{No, no lo es. No sÃ© cÃ³mo, pero tiene... poderes. No es mÃ¡gico, y sin embargo transforma a quien lo posee. Yo era una persona fea, odiada. Â¡En un pueblo donde todo el mundo es querido y bienvenido, a mÃ­ me rechazaban! Pero ahora que poseo el Ã­dolo, la gente me trata con amor y respeto.}{}{}{}{gf2201 1 }
+{241}{Â¿CÃ³mo te rechazaban?}{}{5}{}{250}{ }
+{243}{No me importan tus problemas. Me llevo el Ã­dolo de vuelta.}{}{5}{}{260}{re-20 }
+{244}{QuizÃ¡s pueda persuadirte para que dejes que me lleve la estatua.}{}{5}{ps8, gf2205 1}{110}{lf5 1 }
+{250}{Pues, se comportaban como si yo fuera bienvenido a sus festivales y a sus reuniones, pero nadie querÃ­a estar conmigo, ni siquiera hablarme. Â¡Nunca me habÃ­a tocado una mujer! [Empieza a sollozar incontrolablemente.]}{Pues, se comportaban como si yo fuera bienvenido a sus festivales y a sus reuniones, pero nadie querÃ­a estar conmigo, ni siquiera hablarme. Â¡Nunca me habÃ­a tocado una mujer! [Empieza a sollozar incontrolablemente.]}{}{}{}{gf2201 1 }
+{252}{Entiendo. En tal caso, deberÃ­as quedarte con el Ã­dolo. Buenos dÃ­as.}{}{5}{}{0}{lf15 1, lf1 1, in5657 }
+{253}{Eres tan patÃ©tico que tengo que matarte, por tu bien.}{}{5}{}{0}{fl 158 ,co}
+{254}{Siento tu dolor, pero el Ã­dolo debe ser devuelto.}{}{5}{}{260}{re-10 }
+{260}{Â¡No te burles! Â¡Lo digo en serio, matarÃ© para conservar esa estatua!}{Â¡No te burles! Â¡Lo digo en serio, matarÃ© para conservar esa estatua!}{}{}{}{ }
+{261}{Entiendo. AquÃ­ tienes otra vez el Ã­dolo, puedes quedÃ¡rtelo.}{}{5}{}{0}{lf15 1, lf1 1, in5657 }
+{262}{Te matarÃ© sÃ³lo por el gusto que me va a dar.}{}{5}{}{0}{fl 158 ,co}
+{270}{Â¡La estatua te ha bendecido, lo noto!}{Â¡La estatua te ha bendecido, lo noto!}{}{}{}{ }
+{271}{Â¿De quÃ© estÃ¡s hablando? Â¡Es sÃ³lo una estatua!}{}{5}{}{240}{ }
+{280}{Â¿HarÃ­as eso? Â¡SerÃ­a realmente maravilloso! Â¡Por fin me aceptarÃ¡n! AquÃ­ estÃ¡ la llave de la habitaciÃ³n donde he guardado el Ã­dolo.}{Â¿HarÃ­as eso? Â¡SerÃ­a realmente maravilloso! Â¡Por fin me aceptarÃ¡n! AquÃ­ estÃ¡ la llave de la habitaciÃ³n donde he guardado el Ã­dolo.}{}{}{}{in-4412 }
 {281}{Gracias.}{}{5}{}{0}{lf4 1 }
-{290}{¿Harías eso? ¡Sería realmente maravilloso! ¡Por fin me aceptarán!}{¿Harías eso? ¡Sería realmente maravilloso! ¡Por fin me aceptarán!}{}{}{}{ }
-{291}{Debo irme, señor.}{}{5}{}{0}{lf4 1 }
-{299}{Gracias por cambiarme la vida, amable señor.}{Gracias por cambiarme la vida, señora.}{}{}{}{ }
+{290}{Â¿HarÃ­as eso? Â¡SerÃ­a realmente maravilloso! Â¡Por fin me aceptarÃ¡n!}{Â¿HarÃ­as eso? Â¡SerÃ­a realmente maravilloso! Â¡Por fin me aceptarÃ¡n!}{}{}{}{ }
+{291}{Debo irme, seÃ±or.}{}{5}{}{0}{lf4 1 }
+{299}{Gracias por cambiarme la vida, amable seÃ±or.}{Gracias por cambiarme la vida, seÃ±ora.}{}{}{}{ }
 {300}{Mucho gusto, viajero.}{Mucho gusto, viajera.}{}{}{}{ }
-{310}{Más vale que no vuelvas por aquí a intentar robar el ídolo.}{Más vale que no vuelvas por aquí a intentar robar el ídolo.}{}{}{}{ }
-{311}{¡Te mataré por robar mi precioso ídolo!}{¡Te mataré por robar mi precioso ídolo!}{}{}{}{ }
-{320}{Humm. No que yo sepa. Bueno, gracias por pasar por aquí, nos vemos. [Señala la puerta.]}{Humm. No que yo sepa. Bueno, gracias por pasar por aquí, nos vemos. [Señala la puerta.]}{}{}{}{ }
+{310}{MÃ¡s vale que no vuelvas por aquÃ­ a intentar robar el Ã­dolo.}{MÃ¡s vale que no vuelvas por aquÃ­ a intentar robar el Ã­dolo.}{}{}{}{ }
+{311}{Â¡Te matarÃ© por robar mi precioso Ã­dolo!}{Â¡Te matarÃ© por robar mi precioso Ã­dolo!}{}{}{}{ }
+{320}{Humm. No que yo sepa. Bueno, gracias por pasar por aquÃ­, nos vemos. [SeÃ±ala la puerta.]}{Humm. No que yo sepa. Bueno, gracias por pasar por aquÃ­, nos vemos. [SeÃ±ala la puerta.]}{}{}{}{ }
 

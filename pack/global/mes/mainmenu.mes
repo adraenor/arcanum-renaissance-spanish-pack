@@ -15,7 +15,7 @@
 {10}{Un Jugador}
 {11}{Multijugador}
 {12}{Opciones}
-{13}{CrÈditos}
+{13}{Cr√©ditos}
 {14}{Salir del Juego}
 // Main Menu -- Hotkeys
 {20}{U}
@@ -41,7 +41,7 @@
 // Single Player Menu
 {50}{Nueva Partida}
 {51}{Cargar Partida}
-{52}{⁄ltima Partida}
+{52}{√öltima Partida}
 {53}{Ver Intro}
 {54}{Anular}
 // Single Player Menu -- Hotkeys
@@ -75,7 +75,7 @@
 // Multiplayer Main Menu
 {200}{Red}
 {201}{Internet}
-{202}{ConfiguraciÛn}
+{202}{Configuraci√≥n}
 {203}{Anular}
 // Multiplayer Main Menu -- Hotkeys
 {210}{R}
@@ -91,9 +91,9 @@
 {231}{S}
 
 // Multiplayer HUB
-{240}{Men˙ Principal}
+{240}{Men√∫ Principal}
 {241}{Encontrar Partida}
-{242}{Partida como AnfitriÛn}
+{242}{Partida como Anfitri√≥n}
 {243}{Chat}
 {244}{Personaje}
 {245}{Noticias}
@@ -145,9 +145,9 @@
 {432}{A}
 
 // Multiplayer Chat
-{440}{Men˙ Principal}
+{440}{Men√∫ Principal}
 {441}{Encontrar Partida}
-{442}{Partida como AnfitriÛn}
+{442}{Partida como Anfitri√≥n}
 {450}{M}
 {451}{E}
 {452}{A}
@@ -157,7 +157,7 @@
 // Main Menu
 {460}{Un Jugador}
 {461}{Opciones}
-{462}{CrÈditos}
+{462}{Cr√©ditos}
 {463}{Salir del Juego}
 // Main Menu -- Hotkeys
 {470}{U}
@@ -229,65 +229,65 @@
 {729}{Ogro}
 {730}{Orco}
 
-{739}{EstadÌsticas Iniciales}
+{739}{Estad√≠sticas Iniciales}
 
 {740}{Mujer}
 {741}{Hombre}
-{742}{Eres del sexo femenino. Puedes soportar el dolor, el agotamiento y las toxinas mejor que los hombres y recibes un +1 para ConstituciÛn, pero eres algo m·s dÈbil y recibes un -1 para Fuerza. }
-{743}{Eres del sexo masculino. Tiendes a ser m·s fuerte que una mujer, aunque con una ConstituciÛn menor.}
+{742}{Eres del sexo femenino. Puedes soportar el dolor, el agotamiento y las toxinas mejor que los hombres y recibes un +1 para Constituci√≥n, pero eres algo m√°s d√©bil y recibes un -1 para Fuerza. }
+{743}{Eres del sexo masculino. Tiendes a ser m√°s fuerte que una mujer, aunque con una Constituci√≥n menor.}
 
 {745}{Raza}
 
 
 // NO LONGER IN USE!  -- SEE BELOW!!!
 // Race/Gender Combo Descriptions
-{750}{Los Humanos no tienen modificadores especiales para sus estadÌsticas y habilidades. Los Humanos son con mucho la raza con mayor poblaciÛn y difusiÛn, teniendo numerosas ciudades y reinos por todo el mundo. A semejanza de los Gnomos, se relacionan bien con las dem·s razas y se han cruzado con todas (de ahÌ los Semielfos, Medio-Ogros y Semiorcos). No est·n intrÌnsicamente predispuestos para la magia o la tecnologÌa, pero van a la cabeza en la reciente carrera tecnolÛgica. Dado que tienen una menor esperanza de vida que las otras razas y son bastante ingeniosos, se sienten atraÌdos probablemente por los r·pidos beneficios que promete la tecnologÌa.}
-{751}{Los Humanos no tienen modificadores especiales para sus estadÌsticas y habilidades. Los Humanos son con mucho la raza con mayor poblaciÛn y difusiÛn, teniendo numerosas ciudades y reinos por todo el mundo. A semejanza de los Gnomos, se relacionan bien con las dem·s razas y se han cruzado con todas (de ahÌ los Semielfos, Medio-Ogros y Semiorcos). No est·n intrÌnsicamente predispuestos para la magia o la tecnologÌa, pero van a la cabeza en la reciente carrera tecnolÛgica. Dado que tienen una menor esperanza de vida que las otras razas y son bastante ingeniosos, se sienten atraÌdos probablemente por los r·pidos beneficios que promete la tecnologÌa.}
-{752}{El personaje obtiene +1 en Destreza y Belleza.  Sufre una penalizaciÛn de -2 grados para todas las habilidades tÈcnicas y tiene una elevada probabilidad de que los objetos tecnolÛgicos no funcionen.  Los Elfos son esbeltos y p·lidos, y poseen una exÛtica belleza natural que es la envidia de las otras razas.   Los Elfos son una raza filosÛfica, los poetas y soÒadores de Arcanum. Prefieren vivir cerca de bosques y rÌos y pasar la mayor parte de su tiempo festejando, cantando y hablando. Los Elfos pueden ser bastante arrogantes con todas las dem·s razas, pero desprecian especialmente a los Enanos.}
-{753}{El personaje obtiene +1 en Destreza y Belleza.  Sufre -2 grados para todas las habilidades tÈcnicas y tiene una elevada probabilidad de que los objetos tecnolÛgicos no funcionen.  Los Elfos son esbeltos y p·lidos, y poseen una exÛtica belleza natural que es la envidia de las otras razas.   Los Elfos son una raza filosÛfica, los poetas y soÒadores de Arcanum. Prefieren vivir cerca de bosques y rÌos y pasar la mayor parte de su tiempo festejando, cantando y hablando. Los Elfos pueden ser bastante arrogantes con todas las dem·s razas, pero desprecian especialmente a los Enanos.}
-{754}{El personaje obtiene +2 en Fuerza y +1 en ConstituciÛn y +2 grados en todas las habilidades tÈcnicas.  Los Enanos no suelen recurrir a lanzar hechizos ya que eso suele suponerles el doble de esfuerzo, teniendo adem·s una elevada probabilidad de que los objetos m·gicos no funcionen.  Los hombres Enanos son de corta talla, barbudos y fornidos. Aunque son anchos y robustos para su estatura, los Enanos no suelen ser obesos sino musculosos. Son trabajadores, orgullosos y concentrados al extremo de tener mal genio, aunque muchos Enanos disfrutan con una buena comida. Los Enanos tienden a juzgar con rapidez y a perder tambiÈn los estribos con la misma facilidad. A los Enanos no les gustan los Elfos, pero son respetuosos con Gnomos y Humanos.}
-{755}{El personaje obtiene +2 en Voluntad, + 2 en Regatear y +10 ante cualquier mala reacciÛn, pero sufre una penalizaciÛn de -2 puntos de ConstituciÛn.  Los Gnomos son de corta talla pero con narices muy grandes y aunque no suelen ser gordos, tienden a echar barriga con los aÒos.  Los Gnomos suelen ser gente muy trabajadora.  Se acomodan f·cilmente en cualquier sitio ya sea en ciudades, subterr·neos o bosques.  Como se llevan bien con la mayorÌa de las otras razas y les gusta el dinero, tienden a ser mercaderes y comerciantes. A semejanza de los Humanos, tienen poca predisposiciÛn para la magia o la tecnologÌa. Incluso  evitan utilizarlas habitualmente, aunque pueden usar cualquiera de las dos.}
-{756}{El personaje obtiene +2 en Destreza,  +2 en Sigilo, +1 en Esquivar y una posibilidad de +5% para Golpe CrÌtico, pero luego sufre -3 puntos de Fuerza.  Los Medianos son de baja estatura, m·s pequeÒos incluso que Gnomos y Enanos. Disfrutan cocinando y comiendo y suelen tener sobrepeso. Sus pies son peludos y con un considerable engrosamiento plantar y no llevan zapatos. Eso tambiÈn significa que los medianos pueden ser muy silenciosos cuando quieren.  Los Medianos son gente r˙stica y pacÌfica a quienes no les interesa ni la magia ni la tecnologÌa, aunque no tienen nada en particular que les impida practicar una u otra. Son percibidos por las otras razas como perezosos, pero a pesar de su reputaciÛn, en general todas los aprecian.}
-{757}{El personaje obtiene +1 en Destreza pero pierde 1 grado en todas las habilidades tÈcnicas. En apariencia, los Semielfos se parecen m·s a sus primos humanos, pero algunos Semielfos tienen la tez p·lida y orejas puntiagudas, rasgos delicados que se asocian con sus antecedentes Èlficos. La personalidad de los Semielfos abarca toda la gama disponible entre humanos y elfos, aunque la mayorÌa tiene una inclinaciÛn natural para anteponer su personalidad y disfrutar pasando el tiempo al aire libre. Los Semielfos no son tan arrogantes con las dem·s razas como los Elfos y gustan a todos en general.}
-{758}{El personaje obtiene +1 en Destreza pero pierde 1 grado en todas las habilidades tÈcnicas. En apariencia, los Semielfos se parecen m·s a sus primos humanos, pero algunos Semielfos tienen la tez p·lida y orejas puntiagudas, rasgos delicados que se asocian con sus antecedentes Èlficos. La personalidad de los Semielfos abarca toda la gama disponible entre humanos y elfos, aunque la mayorÌa tiene una inclinaciÛn natural para anteponer su personalidad y disfrutar pasando el tiempo al aire libre. Los Semielfos no son tan arrogantes con las dem·s razas como los Elfos y gustan a todos en general.}
-{759}{El personaje obtiene +1 en ConstituciÛn, +1 en Fuerza y un 10% en resistencia al veneno, pero pierde 2 puntos de Belleza y 2 puntos de Carisma. Producto del acoplamiento de Orcos y Humanos, generalmente entre un hombre orco y una humana forzada. Estos antecedentes hacen que los Semiorcos sean un segmento despreciado de la poblaciÛn. Muchos Semiorcos pueden pasar por humanos, pero normalmente tienen alg˙n rasgo que hace identificable su sangre para un observador experto(nariz respingona, vellosidad, mal genio) y la gente los discrimina en cuanto descubren su raza. De genio vivo, son tan violentos como sus progenitores orcos. Algunos han aprendido a controlar su temperamento, pero a menudo significa que en lugar de atacar inmediatamente, tramar·n su venganza.}
-{760}{El personaje obtiene +1 en ConstituciÛn, +1 en Fuerza y un 10% en resistencia al veneno, pero pierde 2 puntos de Belleza y 2 puntos de Carisma. Producto del acoplamiento de Orcos y Humanos, generalmente entre un hombre orco y una humana forzada. Estos antecedentes hacen que los Semiorcos sean un segmento despreciado de la poblaciÛn. Muchos Semiorcos pueden pasar por humanos, pero normalmente tienen alg˙n rasgo que hace identificable su sangre para un observador experto(nariz respingona, vellosidad, mal genio) y la gente los discrimina en cuanto descubren su raza. De genio vivo, son tan violentos como sus progenitores orcos. Algunos han aprendido a controlar su temperamento, pero a menudo significa que en lugar de atacar inmediatamente, tramar·n su venganza.}
-{761}{El personaje obtiene +4 en Fuerza y un 10% adicional a la resistencia al daÒo pero luego pierde 1 punto de Belleza, 4 puntos de Inteligencia y 2 grados de Sigilo.  Los Medio-Ogros son individuos mitad humanos, mitad ogros, una combinaciÛn aparentemente rara. Suelen ser grandes y fuertes y por eso no pueden llevar muchas armaduras o usar determinados objetos tecnolÛgicos. En apariencia, se parecen a sus progenitores ogros, pero no son tan violentos. No suelen enfurecerse con facilidad y tienden a ser amables con la gente menuda y si trabajan como guardaespaldas, defender·n a sus amos hasta la muerte. Debido a su gran tamaÒo, raras veces se enfrentan a la discriminaciÛn en las ciudades humanas.}
+{750}{Los Humanos no tienen modificadores especiales para sus estad√≠sticas y habilidades. Los Humanos son con mucho la raza con mayor poblaci√≥n y difusi√≥n, teniendo numerosas ciudades y reinos por todo el mundo. A semejanza de los Gnomos, se relacionan bien con las dem√°s razas y se han cruzado con todas (de ah√≠ los Semielfos, Medio-Ogros y Semiorcos). No est√°n intr√≠nsicamente predispuestos para la magia o la tecnolog√≠a, pero van a la cabeza en la reciente carrera tecnol√≥gica. Dado que tienen una menor esperanza de vida que las otras razas y son bastante ingeniosos, se sienten atra√≠dos probablemente por los r√°pidos beneficios que promete la tecnolog√≠a.}
+{751}{Los Humanos no tienen modificadores especiales para sus estad√≠sticas y habilidades. Los Humanos son con mucho la raza con mayor poblaci√≥n y difusi√≥n, teniendo numerosas ciudades y reinos por todo el mundo. A semejanza de los Gnomos, se relacionan bien con las dem√°s razas y se han cruzado con todas (de ah√≠ los Semielfos, Medio-Ogros y Semiorcos). No est√°n intr√≠nsicamente predispuestos para la magia o la tecnolog√≠a, pero van a la cabeza en la reciente carrera tecnol√≥gica. Dado que tienen una menor esperanza de vida que las otras razas y son bastante ingeniosos, se sienten atra√≠dos probablemente por los r√°pidos beneficios que promete la tecnolog√≠a.}
+{752}{El personaje obtiene +1 en Destreza y Belleza.  Sufre una penalizaci√≥n de -2 grados para todas las habilidades t√©cnicas y tiene una elevada probabilidad de que los objetos tecnol√≥gicos no funcionen.  Los Elfos son esbeltos y p√°lidos, y poseen una ex√≥tica belleza natural que es la envidia de las otras razas.   Los Elfos son una raza filos√≥fica, los poetas y so√±adores de Arcanum. Prefieren vivir cerca de bosques y r√≠os y pasar la mayor parte de su tiempo festejando, cantando y hablando. Los Elfos pueden ser bastante arrogantes con todas las dem√°s razas, pero desprecian especialmente a los Enanos.}
+{753}{El personaje obtiene +1 en Destreza y Belleza.  Sufre -2 grados para todas las habilidades t√©cnicas y tiene una elevada probabilidad de que los objetos tecnol√≥gicos no funcionen.  Los Elfos son esbeltos y p√°lidos, y poseen una ex√≥tica belleza natural que es la envidia de las otras razas.   Los Elfos son una raza filos√≥fica, los poetas y so√±adores de Arcanum. Prefieren vivir cerca de bosques y r√≠os y pasar la mayor parte de su tiempo festejando, cantando y hablando. Los Elfos pueden ser bastante arrogantes con todas las dem√°s razas, pero desprecian especialmente a los Enanos.}
+{754}{El personaje obtiene +2 en Fuerza y +1 en Constituci√≥n y +2 grados en todas las habilidades t√©cnicas.  Los Enanos no suelen recurrir a lanzar hechizos ya que eso suele suponerles el doble de esfuerzo, teniendo adem√°s una elevada probabilidad de que los objetos m√°gicos no funcionen.  Los hombres Enanos son de corta talla, barbudos y fornidos. Aunque son anchos y robustos para su estatura, los Enanos no suelen ser obesos sino musculosos. Son trabajadores, orgullosos y concentrados al extremo de tener mal genio, aunque muchos Enanos disfrutan con una buena comida. Los Enanos tienden a juzgar con rapidez y a perder tambi√©n los estribos con la misma facilidad. A los Enanos no les gustan los Elfos, pero son respetuosos con Gnomos y Humanos.}
+{755}{El personaje obtiene +2 en Voluntad, + 2 en Regatear y +10 ante cualquier mala reacci√≥n, pero sufre una penalizaci√≥n de -2 puntos de Constituci√≥n.  Los Gnomos son de corta talla pero con narices muy grandes y aunque no suelen ser gordos, tienden a echar barriga con los a√±os.  Los Gnomos suelen ser gente muy trabajadora.  Se acomodan f√°cilmente en cualquier sitio ya sea en ciudades, subterr√°neos o bosques.  Como se llevan bien con la mayor√≠a de las otras razas y les gusta el dinero, tienden a ser mercaderes y comerciantes. A semejanza de los Humanos, tienen poca predisposici√≥n para la magia o la tecnolog√≠a. Incluso  evitan utilizarlas habitualmente, aunque pueden usar cualquiera de las dos.}
+{756}{El personaje obtiene +2 en Destreza,  +2 en Sigilo, +1 en Esquivar y una posibilidad de +5% para Golpe Cr√≠tico, pero luego sufre -3 puntos de Fuerza.  Los Medianos son de baja estatura, m√°s peque√±os incluso que Gnomos y Enanos. Disfrutan cocinando y comiendo y suelen tener sobrepeso. Sus pies son peludos y con un considerable engrosamiento plantar y no llevan zapatos. Eso tambi√©n significa que los medianos pueden ser muy silenciosos cuando quieren.  Los Medianos son gente r√∫stica y pac√≠fica a quienes no les interesa ni la magia ni la tecnolog√≠a, aunque no tienen nada en particular que les impida practicar una u otra. Son percibidos por las otras razas como perezosos, pero a pesar de su reputaci√≥n, en general todas los aprecian.}
+{757}{El personaje obtiene +1 en Destreza pero pierde 1 grado en todas las habilidades t√©cnicas. En apariencia, los Semielfos se parecen m√°s a sus primos humanos, pero algunos Semielfos tienen la tez p√°lida y orejas puntiagudas, rasgos delicados que se asocian con sus antecedentes √©lficos. La personalidad de los Semielfos abarca toda la gama disponible entre humanos y elfos, aunque la mayor√≠a tiene una inclinaci√≥n natural para anteponer su personalidad y disfrutar pasando el tiempo al aire libre. Los Semielfos no son tan arrogantes con las dem√°s razas como los Elfos y gustan a todos en general.}
+{758}{El personaje obtiene +1 en Destreza pero pierde 1 grado en todas las habilidades t√©cnicas. En apariencia, los Semielfos se parecen m√°s a sus primos humanos, pero algunos Semielfos tienen la tez p√°lida y orejas puntiagudas, rasgos delicados que se asocian con sus antecedentes √©lficos. La personalidad de los Semielfos abarca toda la gama disponible entre humanos y elfos, aunque la mayor√≠a tiene una inclinaci√≥n natural para anteponer su personalidad y disfrutar pasando el tiempo al aire libre. Los Semielfos no son tan arrogantes con las dem√°s razas como los Elfos y gustan a todos en general.}
+{759}{El personaje obtiene +1 en Constituci√≥n, +1 en Fuerza y un 10% en resistencia al veneno, pero pierde 2 puntos de Belleza y 2 puntos de Carisma. Producto del acoplamiento de Orcos y Humanos, generalmente entre un hombre orco y una humana forzada. Estos antecedentes hacen que los Semiorcos sean un segmento despreciado de la poblaci√≥n. Muchos Semiorcos pueden pasar por humanos, pero normalmente tienen alg√∫n rasgo que hace identificable su sangre para un observador experto(nariz respingona, vellosidad, mal genio) y la gente los discrimina en cuanto descubren su raza. De genio vivo, son tan violentos como sus progenitores orcos. Algunos han aprendido a controlar su temperamento, pero a menudo significa que en lugar de atacar inmediatamente, tramar√°n su venganza.}
+{760}{El personaje obtiene +1 en Constituci√≥n, +1 en Fuerza y un 10% en resistencia al veneno, pero pierde 2 puntos de Belleza y 2 puntos de Carisma. Producto del acoplamiento de Orcos y Humanos, generalmente entre un hombre orco y una humana forzada. Estos antecedentes hacen que los Semiorcos sean un segmento despreciado de la poblaci√≥n. Muchos Semiorcos pueden pasar por humanos, pero normalmente tienen alg√∫n rasgo que hace identificable su sangre para un observador experto(nariz respingona, vellosidad, mal genio) y la gente los discrimina en cuanto descubren su raza. De genio vivo, son tan violentos como sus progenitores orcos. Algunos han aprendido a controlar su temperamento, pero a menudo significa que en lugar de atacar inmediatamente, tramar√°n su venganza.}
+{761}{El personaje obtiene +4 en Fuerza y un 10% adicional a la resistencia al da√±o pero luego pierde 1 punto de Belleza, 4 puntos de Inteligencia y 2 grados de Sigilo.  Los Medio-Ogros son individuos mitad humanos, mitad ogros, una combinaci√≥n aparentemente rara. Suelen ser grandes y fuertes y por eso no pueden llevar muchas armaduras o usar determinados objetos tecnol√≥gicos. En apariencia, se parecen a sus progenitores ogros, pero no son tan violentos. No suelen enfurecerse con facilidad y tienden a ser amables con la gente menuda y si trabajan como guardaespaldas, defender√°n a sus amos hasta la muerte. Debido a su gran tama√±o, raras veces se enfrentan a la discriminaci√≥n en las ciudades humanas.}
 
 
 // Human
-{770}{Los Humanos no tienen modificadores especiales para sus estadÌsticas y habilidades. Los Humanos son con mucho, la raza con mayor poblaciÛn y difusiÛn, teniendo numerosas ciudades y reinos por todo el mundo. A semejanza de los Gnomos, se relacionan bien con las dem·s razas y se han cruzado con todas (de ahÌ los Semielfos, Medio-Ogros y Semiorcos). No est·n intrÌnsicamente predispuestos para la magia o la tecnologÌa, pero van a la cabeza en la reciente carrera tecnolÛgica. Dado que tienen una menor esperanza de vida que las otras razas y son bastante ingeniosos, se sienten atraÌdos probablemente por los r·pidos beneficios que promete la tecnologÌa.}
-{771}{Los Humanos no tienen modificadores especiales para sus estadÌsticas y habilidades. Los Humanos son con mucho, la raza con mayor poblaciÛn y difusiÛn, teniendo numerosas ciudades y reinos por todo el mundo. A semejanza de los Gnomos, se relacionan bien con las dem·s razas y se han cruzado con todas (de ahÌ los Semielfos, Medio-Ogros y Semiorcos). No est·n intrÌnsicamente predispuestos para la magia o la tecnologÌa, pero van a la cabeza en la reciente carrera tecnolÛgica. Dado que tienen una menor esperanza de vida que las otras razas y son bastante ingeniosos, se sienten atraÌdos probablemente por los r·pidos beneficios que promete la tecnologÌa.}
+{770}{Los Humanos no tienen modificadores especiales para sus estad√≠sticas y habilidades. Los Humanos son con mucho, la raza con mayor poblaci√≥n y difusi√≥n, teniendo numerosas ciudades y reinos por todo el mundo. A semejanza de los Gnomos, se relacionan bien con las dem√°s razas y se han cruzado con todas (de ah√≠ los Semielfos, Medio-Ogros y Semiorcos). No est√°n intr√≠nsicamente predispuestos para la magia o la tecnolog√≠a, pero van a la cabeza en la reciente carrera tecnol√≥gica. Dado que tienen una menor esperanza de vida que las otras razas y son bastante ingeniosos, se sienten atra√≠dos probablemente por los r√°pidos beneficios que promete la tecnolog√≠a.}
+{771}{Los Humanos no tienen modificadores especiales para sus estad√≠sticas y habilidades. Los Humanos son con mucho, la raza con mayor poblaci√≥n y difusi√≥n, teniendo numerosas ciudades y reinos por todo el mundo. A semejanza de los Gnomos, se relacionan bien con las dem√°s razas y se han cruzado con todas (de ah√≠ los Semielfos, Medio-Ogros y Semiorcos). No est√°n intr√≠nsicamente predispuestos para la magia o la tecnolog√≠a, pero van a la cabeza en la reciente carrera tecnol√≥gica. Dado que tienen una menor esperanza de vida que las otras razas y son bastante ingeniosos, se sienten atra√≠dos probablemente por los r√°pidos beneficios que promete la tecnolog√≠a.}
 // Dwarves
 {772}{}
-{773}{El personaje obtiene +1 en Fuerza y +1 en ConstituciÛn y un +15% en Aptitud TecnolÛgica en todas las habilidades tÈcnicas.  El personaje sufre una penalizaciÛn de -1 en Carisma y Destreza y suele ser torpe lanzando hechizos ya que eso le supone el doble de esfuerzo.  Los hombres Enanos son de corta talla, barbudos y fornidos. Aunque muy anchos y robustos para su estatura, los Enanos no suelen ser obesos sino musculosos. Son trabajadores, orgullosos y concentrados al extremo de tener mal genio, aunque muchos Enanos disfrutan con una buena comida. Los Enanos tienden a juzgar con rapidez y a perder tambiÈn los estribos con la misma facilidad. A los Enanos no les gustan los Elfos, pero son respetuosos con Gnomos y Humanos.}
+{773}{El personaje obtiene +1 en Fuerza y +1 en Constituci√≥n y un +15% en Aptitud Tecnol√≥gica en todas las habilidades t√©cnicas.  El personaje sufre una penalizaci√≥n de -1 en Carisma y Destreza y suele ser torpe lanzando hechizos ya que eso le supone el doble de esfuerzo.  Los hombres Enanos son de corta talla, barbudos y fornidos. Aunque muy anchos y robustos para su estatura, los Enanos no suelen ser obesos sino musculosos. Son trabajadores, orgullosos y concentrados al extremo de tener mal genio, aunque muchos Enanos disfrutan con una buena comida. Los Enanos tienden a juzgar con rapidez y a perder tambi√©n los estribos con la misma facilidad. A los Enanos no les gustan los Elfos, pero son respetuosos con Gnomos y Humanos.}
 // Elves
-{774}{El personaje obtiene +1 en Destreza, Voluntad y Belleza y un +15% adicional en las Aptitudes M·gicas pero sufre una penalizaciÛn de -2 en ConstituciÛn, -1 en Fuerza y -2 grados en todas las habilidades tÈcnicas.  Los Elfos son esbeltos y p·lidos, y poseen una exÛtica belleza natural que es la envidia de las otras razas.  Los Elfos son una raza filosÛfica, los poetas y soÒadores de Arcanum. Prefieren vivir cerca de bosques y rÌos y pasar la mayor parte de su tiempo festejando, cantando y hablando. Los Elfos pueden ser bastante arrogantes con todas las dem·s razas, pero desprecian especialmente a los Enanos.}
-{775}{El personaje obtiene +1 en Destreza, Voluntad y Belleza y +15% adicional a las Aptitudes M·gicas pero sufre -2 en ConstituciÛn -1 en Fuerza y -2 grados a todas las habilidades tÈcnicas.  Los Elfos son esbeltos y p·lidos, y poseen una exÛtica belleza natural que es la envidia de las otras razas.   Los Elfos son una raza filosÛfica, los poetas y soÒadores de Arcanum. Prefieren vivir cerca de bosques y rÌos y pasar la mayor parte de su tiempo festejando, cantando y hablando. Los Elfos pueden ser bastante arrogantes con todas las dem·s razas, pero desprecian especialmente a los Enanos.}
+{774}{El personaje obtiene +1 en Destreza, Voluntad y Belleza y un +15% adicional en las Aptitudes M√°gicas pero sufre una penalizaci√≥n de -2 en Constituci√≥n, -1 en Fuerza y -2 grados en todas las habilidades t√©cnicas.  Los Elfos son esbeltos y p√°lidos, y poseen una ex√≥tica belleza natural que es la envidia de las otras razas.  Los Elfos son una raza filos√≥fica, los poetas y so√±adores de Arcanum. Prefieren vivir cerca de bosques y r√≠os y pasar la mayor parte de su tiempo festejando, cantando y hablando. Los Elfos pueden ser bastante arrogantes con todas las dem√°s razas, pero desprecian especialmente a los Enanos.}
+{775}{El personaje obtiene +1 en Destreza, Voluntad y Belleza y +15% adicional a las Aptitudes M√°gicas pero sufre -2 en Constituci√≥n -1 en Fuerza y -2 grados a todas las habilidades t√©cnicas.  Los Elfos son esbeltos y p√°lidos, y poseen una ex√≥tica belleza natural que es la envidia de las otras razas.   Los Elfos son una raza filos√≥fica, los poetas y so√±adores de Arcanum. Prefieren vivir cerca de bosques y r√≠os y pasar la mayor parte de su tiempo festejando, cantando y hablando. Los Elfos pueden ser bastante arrogantes con todas las dem√°s razas, pero desprecian especialmente a los Enanos.}
 // Half-Elves
-{776}{El personaje obtiene +1 en Destreza y Belleza y +5% a las Aptitudes M·gicas pero pierde 1 punto de ConstituciÛn y 1 grado en todas las habilidades tÈcnicas. En fÌsico y apariencia, los Semielfos se parecen m·s a sus primos humanos, pero algunos Semielfos tienen la tez p·lida y orejas puntiagudas, rasgos delicados que se asocian con sus antecedentes Èlficos. La personalidad de los Semielfos abarca toda la gama disponible entre humanos y elfos, aunque la mayorÌa tiene una inclinaciÛn natural a anteponer su personalidad y disfruta pasando el tiempo al aire libre. Los Semielfos no son tan arrogantes con las dem·s razas como los Elfos y gustan a todos en general.}
-{777}{El personaje obtiene +1 en Destreza y Belleza y +5% a las Aptitudes M·gicas pero pierde 1 punto de ConstituciÛn y 1 grado en todas las habilidades tÈcnicas. En fÌsico y apariencia, los Semielfos se parecen m·s a sus primos humanos, pero algunos Semielfos tienen la tez p·lida y orejas puntiagudas, rasgos delicados que se asocian con sus antecedentes Èlficos. La personalidad de los Semielfos abarca toda la gama disponible entre humanos y elfos, aunque la mayorÌa tiene una inclinaciÛn natural a anteponer su personalidad y disfruta pasando el tiempo al aire libre. Los Semielfos no son tan arrogantes con las dem·s razas como los Elfos y gustan a todos en general.}
+{776}{El personaje obtiene +1 en Destreza y Belleza y +5% a las Aptitudes M√°gicas pero pierde 1 punto de Constituci√≥n y 1 grado en todas las habilidades t√©cnicas. En f√≠sico y apariencia, los Semielfos se parecen m√°s a sus primos humanos, pero algunos Semielfos tienen la tez p√°lida y orejas puntiagudas, rasgos delicados que se asocian con sus antecedentes √©lficos. La personalidad de los Semielfos abarca toda la gama disponible entre humanos y elfos, aunque la mayor√≠a tiene una inclinaci√≥n natural a anteponer su personalidad y disfruta pasando el tiempo al aire libre. Los Semielfos no son tan arrogantes con las dem√°s razas como los Elfos y gustan a todos en general.}
+{777}{El personaje obtiene +1 en Destreza y Belleza y +5% a las Aptitudes M√°gicas pero pierde 1 punto de Constituci√≥n y 1 grado en todas las habilidades t√©cnicas. En f√≠sico y apariencia, los Semielfos se parecen m√°s a sus primos humanos, pero algunos Semielfos tienen la tez p√°lida y orejas puntiagudas, rasgos delicados que se asocian con sus antecedentes √©lficos. La personalidad de los Semielfos abarca toda la gama disponible entre humanos y elfos, aunque la mayor√≠a tiene una inclinaci√≥n natural a anteponer su personalidad y disfruta pasando el tiempo al aire libre. Los Semielfos no son tan arrogantes con las dem√°s razas como los Elfos y gustan a todos en general.}
 // Gnomes
-{778}{El personaje obtiene +2 en Voluntad, + 2 en Regatear y +10 ante cualquier mala reacciÛn, pero sufre una penalizaciÛn de -2 puntos de ConstituciÛn.  Los Gnomos son de corta talla pero con narices muy grandes y aunque no suelen ser gordos, tienden a echar barriga con los aÒos.  Los Gnomos suelen ser gente muy trabajadora.  Se acomodan f·cilmente en cualquier sitio ya sea en ciudades, subterr·neos o bosques.  Como se llevan bien con la mayorÌa de las otras razas y les gusta el dinero, tienden a ser mercaderes y comerciantes. A semejanza de los Humanos, tienen poca predisposiciÛn para la magia o la tecnologÌa. Incluso  evitan utilizarlas habitualmente, aunque pueden usar cualquiera de las dos.}
-{779}{El personaje obtiene +2 en Voluntad, 2 grados en Regatear y +10 ante cualquier mala reacciÛn, pero sufre una penalizaciÛn de -2 puntos de ConstituciÛn.  Los Gnomos son de corta talla pero con narices muy grandes y aunque no suelen ser gordos, tienden a echar barriga con los aÒos.  Los Gnomos suelen ser gente muy trabajadora.  Se acomodan f·cilmente en cualquier sitio ya sea en ciudades, subterr·neos o bosques.  Como se llevan bien con la mayorÌa de las otras razas y les gusta el dinero, tienden a ser mercaderes y comerciantes. A semejanza de los Humanos, tienen poca predisposiciÛn para la magia o la tecnologÌa. Incluso  evitan utilizarlas habitualmente, aunque pueden usar cualquiera de las dos.}
+{778}{El personaje obtiene +2 en Voluntad, + 2 en Regatear y +10 ante cualquier mala reacci√≥n, pero sufre una penalizaci√≥n de -2 puntos de Constituci√≥n.  Los Gnomos son de corta talla pero con narices muy grandes y aunque no suelen ser gordos, tienden a echar barriga con los a√±os.  Los Gnomos suelen ser gente muy trabajadora.  Se acomodan f√°cilmente en cualquier sitio ya sea en ciudades, subterr√°neos o bosques.  Como se llevan bien con la mayor√≠a de las otras razas y les gusta el dinero, tienden a ser mercaderes y comerciantes. A semejanza de los Humanos, tienen poca predisposici√≥n para la magia o la tecnolog√≠a. Incluso  evitan utilizarlas habitualmente, aunque pueden usar cualquiera de las dos.}
+{779}{El personaje obtiene +2 en Voluntad, 2 grados en Regatear y +10 ante cualquier mala reacci√≥n, pero sufre una penalizaci√≥n de -2 puntos de Constituci√≥n.  Los Gnomos son de corta talla pero con narices muy grandes y aunque no suelen ser gordos, tienden a echar barriga con los a√±os.  Los Gnomos suelen ser gente muy trabajadora.  Se acomodan f√°cilmente en cualquier sitio ya sea en ciudades, subterr√°neos o bosques.  Como se llevan bien con la mayor√≠a de las otras razas y les gusta el dinero, tienden a ser mercaderes y comerciantes. A semejanza de los Humanos, tienen poca predisposici√≥n para la magia o la tecnolog√≠a. Incluso  evitan utilizarlas habitualmente, aunque pueden usar cualquiera de las dos.}
 // Halflings
-{780}{El personaje obtiene +2 en Destreza,  +2 en Sigilo, +1 en Esquivar y una posibilidad de +5% para Golpe CrÌtico, pero luego sufre -3 puntos de Fuerza.  Los Medianos son de baja estatura, m·s pequeÒos incluso que Gnomos y Enanos. Disfrutan cocinando y comiendo y suelen tener sobrepeso. Sus pies son peludos y con un considerable engrosamiento plantar y no llevan zapatos. Eso tambiÈn significa que los medianos pueden ser muy silenciosos cuando quieren.  Los Medianos son gente r˙stica y pacÌfica a quienes no les interesa ni la magia ni la tecnologÌa, aunque no tienen nada en particular que les impida practicar una u otra. Son percibidos por las otras razas como perezosos, pero a pesar de su reputaciÛn, en general todas los aprecian.}
-{781}{El personaje obtiene +2 en Destreza, 2 grados de Sigilo, 1 grado de Esquivar y una posibilidad de +5% para Golpe CrÌtico, pero luego sufre -3 puntos de Fuerza.  Los Medianos son de baja estatura, m·s pequeÒos incluso que Gnomos y Enanos. Disfrutan cocinando y comiendo y suelen tener sobrepeso. Sus pies son peludos y con un considerable engrosamiento plantar y no llevan zapatos. Eso tambiÈn significa que los medianos pueden ser muy silenciosos cuando quieren.  Los Medianos son gente r˙stica y pacÌfica a quienes no les interesa ni la magia ni la tecnologÌa, aunque no tienen nada en particular que les impida practicar una u otra. Son percibidos por las otras razas como perezosos, pero a pesar de su reputaciÛn, en general todas los aprecian.}
+{780}{El personaje obtiene +2 en Destreza,  +2 en Sigilo, +1 en Esquivar y una posibilidad de +5% para Golpe Cr√≠tico, pero luego sufre -3 puntos de Fuerza.  Los Medianos son de baja estatura, m√°s peque√±os incluso que Gnomos y Enanos. Disfrutan cocinando y comiendo y suelen tener sobrepeso. Sus pies son peludos y con un considerable engrosamiento plantar y no llevan zapatos. Eso tambi√©n significa que los medianos pueden ser muy silenciosos cuando quieren.  Los Medianos son gente r√∫stica y pac√≠fica a quienes no les interesa ni la magia ni la tecnolog√≠a, aunque no tienen nada en particular que les impida practicar una u otra. Son percibidos por las otras razas como perezosos, pero a pesar de su reputaci√≥n, en general todas los aprecian.}
+{781}{El personaje obtiene +2 en Destreza, 2 grados de Sigilo, 1 grado de Esquivar y una posibilidad de +5% para Golpe Cr√≠tico, pero luego sufre -3 puntos de Fuerza.  Los Medianos son de baja estatura, m√°s peque√±os incluso que Gnomos y Enanos. Disfrutan cocinando y comiendo y suelen tener sobrepeso. Sus pies son peludos y con un considerable engrosamiento plantar y no llevan zapatos. Eso tambi√©n significa que los medianos pueden ser muy silenciosos cuando quieren.  Los Medianos son gente r√∫stica y pac√≠fica a quienes no les interesa ni la magia ni la tecnolog√≠a, aunque no tienen nada en particular que les impida practicar una u otra. Son percibidos por las otras razas como perezosos, pero a pesar de su reputaci√≥n, en general todas los aprecian.}
 // Half-Orcs
-{782}{El personaje obtiene +1 en ConstituciÛn, +1 en Fuerza y un 10% en resistencia al veneno, pero pierde 2 puntos de Belleza y 2 puntos de Carisma. Producto del acoplamiento de Orcos y Humanos, generalmente entre un hombre orco y una humana forzada. Estos antecedentes hacen que los Semiorcos sean un segmento despreciado de la poblaciÛn. Muchos Semiorcos pueden pasar por humanos, pero normalmente tienen alg˙n rasgo que hace identificable su sangre para un observador experto(nariz respingona, vellosidad, mal genio) y la gente los discrimina en cuanto descubren su raza. De genio vivo, son tan violentos como sus progenitores orcos. Algunos han aprendido a controlar su temperamento, pero a menudo significa que en lugar de atacar inmediatamente, tramar·n su venganza.}
-{783}{El personaje obtiene +1 en ConstituciÛn, +1 en Fuerza y un 10% en resistencia al veneno, pero pierde 2 puntos de Belleza y 2 puntos de Carisma. Producto del acoplamiento de Orcos y Humanos, generalmente entre un hombre orco y una humana forzada. Estos antecedentes hacen que los Semiorcos sean un segmento despreciado de la poblaciÛn. Muchos Semiorcos pueden pasar por humanos, pero normalmente tienen alg˙n rasgo que hace identificable su sangre para un observador experto(nariz respingona, vellosidad, mal genio) y la gente los discrimina en cuanto descubren su raza. De genio vivo, son tan violentos como sus progenitores orcos. Algunos han aprendido a controlar su temperamento, pero a menudo significa que en lugar de atacar inmediatamente, tramar·n su venganza.}
+{782}{El personaje obtiene +1 en Constituci√≥n, +1 en Fuerza y un 10% en resistencia al veneno, pero pierde 2 puntos de Belleza y 2 puntos de Carisma. Producto del acoplamiento de Orcos y Humanos, generalmente entre un hombre orco y una humana forzada. Estos antecedentes hacen que los Semiorcos sean un segmento despreciado de la poblaci√≥n. Muchos Semiorcos pueden pasar por humanos, pero normalmente tienen alg√∫n rasgo que hace identificable su sangre para un observador experto(nariz respingona, vellosidad, mal genio) y la gente los discrimina en cuanto descubren su raza. De genio vivo, son tan violentos como sus progenitores orcos. Algunos han aprendido a controlar su temperamento, pero a menudo significa que en lugar de atacar inmediatamente, tramar√°n su venganza.}
+{783}{El personaje obtiene +1 en Constituci√≥n, +1 en Fuerza y un 10% en resistencia al veneno, pero pierde 2 puntos de Belleza y 2 puntos de Carisma. Producto del acoplamiento de Orcos y Humanos, generalmente entre un hombre orco y una humana forzada. Estos antecedentes hacen que los Semiorcos sean un segmento despreciado de la poblaci√≥n. Muchos Semiorcos pueden pasar por humanos, pero normalmente tienen alg√∫n rasgo que hace identificable su sangre para un observador experto(nariz respingona, vellosidad, mal genio) y la gente los discrimina en cuanto descubren su raza. De genio vivo, son tan violentos como sus progenitores orcos. Algunos han aprendido a controlar su temperamento, pero a menudo significa que en lugar de atacar inmediatamente, tramar√°n su venganza.}
 // Half-Ogres
 {784}{}
-{785}{El personaje obtiene +4 en Fuerza y un 10% adicional a la resistencia al daÒo pero luego pierde 1 punto de Belleza, 4 puntos de Inteligencia y 2 grados de Sigilo.  Los Medio-Ogros son individuos mitad humanos, mitad ogros, una combinaciÛn aparentemente rara. Suelen ser grandes y fuertes y por eso no pueden llevar muchas armaduras o usar determinados objetos tecnolÛgicos. En apariencia, se parecen a sus progenitores ogros, pero no son tan violentos. No suelen enfurecerse con facilidad y tienden a ser amables con la gente menuda y si trabajan como guardaespaldas, defender·n a sus amos hasta la muerte. Debido a su gran tamaÒo, raras veces se enfrentan a la discriminaciÛn en las ciudades humanas.}
+{785}{El personaje obtiene +4 en Fuerza y un 10% adicional a la resistencia al da√±o pero luego pierde 1 punto de Belleza, 4 puntos de Inteligencia y 2 grados de Sigilo.  Los Medio-Ogros son individuos mitad humanos, mitad ogros, una combinaci√≥n aparentemente rara. Suelen ser grandes y fuertes y por eso no pueden llevar muchas armaduras o usar determinados objetos tecnol√≥gicos. En apariencia, se parecen a sus progenitores ogros, pero no son tan violentos. No suelen enfurecerse con facilidad y tienden a ser amables con la gente menuda y si trabajan como guardaespaldas, defender√°n a sus amos hasta la muerte. Debido a su gran tama√±o, raras veces se enfrentan a la discriminaci√≥n en las ciudades humanas.}
 // Dark Elves
-{786}{El personaje gana +1 a Destreza, Voluntad y Belleza y +15% a la aptitud m·gica, pero pierde 2 rangos en todas las habilidades tecnolÛgicas. Los elfos oscuros son los elfos salvajes de Arcanum. Viven en lo m·s profundo de los bosques Èlficos y rara vez salen para participar en los asuntos del mundo. Su aspecto y complexiÛn se asemejan a los de los elfos comunes, aunque no sufren sus debilidades fÌsicas. Debido a sus ideas extremas, su alineamiento nunca puede superar -10.}
-{787}{El personaje gana +1 a Destreza, Voluntad y Belleza y +15% a la aptitud m·gica, pero pierde 2 rangos en todas las habilidades tecnolÛgicas. Los elfos oscuros son los elfos salvajes de Arcanum. Viven en lo m·s profundo de los bosques Èlficos y rara vez salen para participar en los asuntos del mundo. Su aspecto y complexiÛn se asemejan a los de los elfos comunes, aunque no sufren sus debilidades fÌsicas. Debido a sus ideas extremas, su alineamiento nunca puede superar -10.}
+{786}{El personaje gana +1 a Destreza, Voluntad y Belleza y +15% a la aptitud m√°gica, pero pierde 2 rangos en todas las habilidades tecnol√≥gicas. Los elfos oscuros son los elfos salvajes de Arcanum. Viven en lo m√°s profundo de los bosques √©lficos y rara vez salen para participar en los asuntos del mundo. Su aspecto y complexi√≥n se asemejan a los de los elfos comunes, aunque no sufren sus debilidades f√≠sicas. Debido a sus ideas extremas, su alineamiento nunca puede superar -10.}
+{787}{El personaje gana +1 a Destreza, Voluntad y Belleza y +15% a la aptitud m√°gica, pero pierde 2 rangos en todas las habilidades tecnol√≥gicas. Los elfos oscuros son los elfos salvajes de Arcanum. Viven en lo m√°s profundo de los bosques √©lficos y rara vez salen para participar en los asuntos del mundo. Su aspecto y complexi√≥n se asemejan a los de los elfos comunes, aunque no sufren sus debilidades f√≠sicas. Debido a sus ideas extremas, su alineamiento nunca puede superar -10.}
 // Ogres
 {788}{}
-{789}{El personaje gana +6 a Fuerza y +20% de resistencia al daÒo, pero pierde 6 puntos de Belleza, 6 de Inteligencia y 3 rangos de Sigilo. Los ogros son humanoides enormes y fuertes, descendientes de los antiguos gigantes. No son muy inteligentes ni especialmente civilizados, aunque suelen hablar al menos unas palabras de la lengua com˙n. Su lentitud mental les impide manifestar la aptitud m·gica de sus antepasados gigantes. En estado salvaje son criaturas solitarias. Prefieren vivir en las montaÒas y son muy territoriales, lo que a menudo los enfrenta a los enanos, que tambiÈn viven allÌ. Se sabe de ogros renegados que han llegado a dominar alguna tribu de orcos gracias a su fuerza superior.}
+{789}{El personaje gana +6 a Fuerza y +20% de resistencia al da√±o, pero pierde 6 puntos de Belleza, 6 de Inteligencia y 3 rangos de Sigilo. Los ogros son humanoides enormes y fuertes, descendientes de los antiguos gigantes. No son muy inteligentes ni especialmente civilizados, aunque suelen hablar al menos unas palabras de la lengua com√∫n. Su lentitud mental les impide manifestar la aptitud m√°gica de sus antepasados gigantes. En estado salvaje son criaturas solitarias. Prefieren vivir en las monta√±as y son muy territoriales, lo que a menudo los enfrenta a los enanos, que tambi√©n viven all√≠. Se sabe de ogros renegados que han llegado a dominar alguna tribu de orcos gracias a su fuerza superior.}
 // Orcs
 {790}{}
-{791}{El personaje gana +2 a ConstituciÛn y Fuerza, 2 rangos en Cuerpo a cuerpo y Esquiva y +20% de resistencia al veneno, pero pierde 4 puntos de Belleza, 4 de Carisma y 1 de Inteligencia. Los orcos son una raza mestiza, prolÌfica y malintencionada. Pueden cruzarse con cualquier raza salvo los elfos, aunque solo con los humanos producen hÌbridos reconocibles. Los dem·s parecen orcos. Son algo m·s bajos que los humanos, velludos y de frente estrecha. A menudo tienen rasgos porcinos, como un hocico en vez de nariz o colmillos que sobresalen de la boca. Son nÛmadas por naturaleza y se desplazan sin cesar. Les encanta la tecnologÌa, sobre todo las armas de fuego, aunque rara vez tienen el ingenio necesario para sacarle mayor provecho.}
+{791}{El personaje gana +2 a Constituci√≥n y Fuerza, 2 rangos en Cuerpo a cuerpo y Esquiva y +20% de resistencia al veneno, pero pierde 4 puntos de Belleza, 4 de Carisma y 1 de Inteligencia. Los orcos son una raza mestiza, prol√≠fica y malintencionada. Pueden cruzarse con cualquier raza salvo los elfos, aunque solo con los humanos producen h√≠bridos reconocibles. Los dem√°s parecen orcos. Son algo m√°s bajos que los humanos, velludos y de frente estrecha. A menudo tienen rasgos porcinos, como un hocico en vez de nariz o colmillos que sobresalen de la boca. Son n√≥madas por naturaleza y se desplazan sin cesar. Les encanta la tecnolog√≠a, sobre todo las armas de fuego, aunque rara vez tienen el ingenio necesario para sacarle mayor provecho.}
 
 
 // Background title
@@ -296,16 +296,16 @@
 
 // 2000-2999 Multiplayer MainMenu
 {2000}{Nombre de Usuario}
-{2001}{ContraseÒa}
-{2002}{Comprobar ContraseÒa}
-{2003}{Introduce tu direcciÛn de correo electrÛnico debajo si deseas obtener informaciÛn y actualizaciones de Arcanum y otros juegos (Debes ser mayor de 13 aÒos para introducir una direcciÛn de correo electrÛnico).}
-{2004}{ConexiÛn}
+{2001}{Contrase√±a}
+{2002}{Comprobar Contrase√±a}
+{2003}{Introduce tu direcci√≥n de correo electr√≥nico debajo si deseas obtener informaci√≥n y actualizaciones de Arcanum y otros juegos (Debes ser mayor de 13 a√±os para introducir una direcci√≥n de correo electr√≥nico).}
+{2004}{Conexi√≥n}
 {2005}{Nueva Cuenta WON}
 {2006}{Nivel}
-{2007}{Las contraseÒas no coinciden.}
-{2008}{CreaciÛn de cuenta imposible, esta cuenta ya existe.}
+{2007}{Las contrase√±as no coinciden.}
+{2008}{Creaci√≥n de cuenta imposible, esta cuenta ya existe.}
 {2010}{Todo correcto}
-{2011}{ContraseÒa no v·lida}
+{2011}{Contrase√±a no v√°lida}
 {2012}{No es una Cuenta}
 {2020}{FU : %02d}
 {2021}{DZ : %02d}
@@ -321,17 +321,17 @@
 {2031}{Total de Ataque : %d}
 {2032}{Total de Defensa : %d}
 {2033}{Magia}
-{2034}{TecnologÌa}
+{2034}{Tecnolog√≠a}
 {2035}{ }
-{2040}{Mensaje del DÌa}
-{2050}{øSeguro que quieres borrar %s?}
-{2051}{°ERROR! °Los datos relativos al personaje seleccionado no est·n disponibles! SupresiÛn imposible.}
-{2052}{No se ha podido establecer conexiÛn con los Servidores de Internet.}
+{2040}{Mensaje del D√≠a}
+{2050}{¬øSeguro que quieres borrar %s?}
+{2051}{¬°ERROR! ¬°Los datos relativos al personaje seleccionado no est√°n disponibles! Supresi√≥n imposible.}
+{2052}{No se ha podido establecer conexi√≥n con los Servidores de Internet.}
 
-{2100}{El servidor ha rechazado la conexiÛn.  Puede estar lleno.}
+{2100}{El servidor ha rechazado la conexi√≥n.  Puede estar lleno.}
 {2110}{Principal}
 {2111}{Chat}
-{2112}{Partida como AnfitriÛn}
+{2112}{Partida como Anfitri√≥n}
 {2120}{P}
 {2121}{C}
 {2122}{A}
@@ -339,18 +339,18 @@
 // 2200-2299 - ServerList strings
 {2200}{Principal}
 {2201}{Chat}
-{2202}{Partida como AnfitriÛn}
+{2202}{Partida como Anfitri√≥n}
 {2205}{Clic para Unir a Partida}
-{2206}{MÛdulo Perdido}
-{2207}{Introducir ContraseÒa}
-{2208}{Esperando ConexiÛn}
-{2209}{ConexiÛn Fallida}
+{2206}{M√≥dulo Perdido}
+{2207}{Introducir Contrase√±a}
+{2208}{Esperando Conexi√≥n}
+{2209}{Conexi√≥n Fallida}
 
 {2210}{Nombre}
 {2211}{Tipo}
 {2212}{Ping}
 {2213}{Jugadores}
-{2214}{ConexiÛn}
+{2214}{Conexi√≥n}
 
 {2220}{Todos}
 {2221}{FFA}
@@ -360,63 +360,63 @@
 
 {2230}{Modulo: %s}
 {2231}{Nivel: %d-%d}
-{2232}{DaÒos en Otros Jugadores: %s}
-{2233}{DaÒos en los Aliados: %s}
+{2232}{Da√±os en Otros Jugadores: %s}
+{2233}{Da√±os en los Aliados: %s}
 {2234}{Chat Privado: %s}
 {2235}{Jugadores: %d(%d)}
-{2236}{M·s...}
+{2236}{M√°s...}
 {2237}{Tipo: %s}
-{2238}{SÕ}
+{2238}{S√ç}
 {2239}{NO}
 {2240}{Conectando al servidor...}
-{2241}{Esperando autorizaciÛn del servidor...}
+{2241}{Esperando autorizaci√≥n del servidor...}
 {2242}{No se ha podido conectar con el servidor.
-Abortando intento de conexiÛn.}
+Abortando intento de conexi√≥n.}
 
 // this really should be 2210 but 2210 was already taken so, I'm
 // jumping around a little bit here
-{2250}{ContraseÒa Incorrecta.}
-{2290}{La contraseÒa suministrada no es v·lida.}
+{2250}{Contrase√±a Incorrecta.}
+{2290}{La contrase√±a suministrada no es v√°lida.}
 {2291}{Has sido baneado de este servidor, no se te permite unirte.}
-{2292}{Tu versiÛn de protocolo no coincide con los servidores.}
+{2292}{Tu versi√≥n de protocolo no coincide con los servidores.}
 {2293}{No puedes unirte a la partida por no reunir los requisitos necesarios o bien hay un jugador duplicado.}
 
 // 2300 - 2399 : Start Server Strings
 {2300}{Nombre de la partida}
-{2301}{MÛdulo}
+{2301}{M√≥dulo}
 {2302}{Tipo}
-{2303}{M·x. de Jugadores}
-{2304}{MÌn. de Jugadores}
-{2305}{Nivel MÌn.}
-{2306}{Nivel M·x.}
-{2307}{ContraseÒa}
+{2303}{M√°x. de Jugadores}
+{2304}{M√≠n. de Jugadores}
+{2305}{Nivel M√≠n.}
+{2306}{Nivel M√°x.}
+{2307}{Contrase√±a}
 {2308}{Chat}
-{2309}{M·x. Jugadores registrados}
-{2310}{DaÒos en Otros Jugadores}
-{2311}{DaÒos en los Aliados}
-{2312}{ConexiÛn autom·tica}
-{2313}{Equipamiento autom·tico}
+{2309}{M√°x. Jugadores registrados}
+{2310}{Da√±os en Otros Jugadores}
+{2311}{Da√±os en los Aliados}
+{2312}{Conexi√≥n autom√°tica}
+{2313}{Equipamiento autom√°tico}
 {2314}{Claves compartidas}
 {2320}{Libre acceso}
 {2321}{Cooperativo}
 {2322}{Juego de rol}
 {2330}{No}
-{2331}{SÌ}
+{2331}{S√≠}
 {2332}{No hay Mods activados}
 {2333}{Clic para Iniciar Servidor}
 {2334}{Proximidad}
 
-{2350}{SÌ}
+{2350}{S√≠}
 {2351}{No}
 
 // 2400-2499 : Chat Strings
 {2400}{Crear Sala}
 {2401}{Nombre de Sala}
-{2402}{ContraseÒa}
+{2402}{Contrase√±a}
 
 // Options Buttons
 {4000}{Partida}
-{4001}{VÌdeo}
+{4001}{V√≠deo}
 {4002}{Sonido}
 {4003}{Hecho}
 // Options Buttons -- Hotkeys
@@ -427,43 +427,43 @@ Abortando intento de conexiÛn.}
 
 // Combat Options Buttons
 {4100}{Combate por turnos}
-{4101}{Combate autom·tico}
+{4101}{Combate autom√°tico}
 {4102}{Correr siempre}
 {4103}{Mensajes flotantes}
-{4104}{Combate PT R·pido}
+{4104}{Combate PT R√°pido}
 {4105}{Filtro antiviolencia}
 
 
 // Load/Save Game Messages
 {5000}{Partida cargada satisfactoriamente.}
-{5001}{°Partida guardada corrupta! °Fallo al cargar!}
+{5001}{¬°Partida guardada corrupta! ¬°Fallo al cargar!}
 {5002}{Partida guardada satisfactoriamente}
-{5003}{°Partida guardada corrupta! °Fallo al guardar!}
+{5003}{¬°Partida guardada corrupta! ¬°Fallo al guardar!}
 
-{5004}{°La versiÛn no coincide!}
-{5005}{VacÌa}
+{5004}{¬°La versi√≥n no coincide!}
+{5005}{Vac√≠a}
 
 {5010}{Crear Nueva Partida Guardada}
 // Load/Save Info
-{5050}{¡rea desconocida.}  // An area unknown
+{5050}{√Årea desconocida.}  // An area unknown
 {5051}{Nivel %d}  // Player's Level
 {5055}{Nuevo}  // Create a New Save Game Slot
 {5056}{Auto-Guardar}  // Auto-Save Save Game Slot
-{5057}{Guardado R·pido}  // Quick-Save Save Game Slot
+{5057}{Guardado R√°pido}  // Quick-Save Save Game Slot
 {5058}{Espacio}  // Auto-Save Save Game Slot
 
 {5060}{Guardando...}
 {5061}{Cargando...}
 {5062}{Guardado completo.}
 {5063}{Carga completada.}
-{5064}{øQuieres sobreescribir realmente esta partida guardada?}
-{5065}{No se puede guardar durante el combate por turnos cuando no est·s en tu turno.}
+{5064}{¬øQuieres sobreescribir realmente esta partida guardada?}
+{5065}{No se puede guardar durante el combate por turnos cuando no est√°s en tu turno.}
 
 // Quit Dialog Text
-{5100}{øQuieres realmente abandonar el juego?}
+{5100}{¬øQuieres realmente abandonar el juego?}
 
 // Delete Save game Text
-{5150}{øRealmente quieres borrar la partida guardada?}
+{5150}{¬øRealmente quieres borrar la partida guardada?}
 
 
 // Misc Messages
@@ -471,10 +471,10 @@ Abortando intento de conexiÛn.}
 
 
 // Hover-Help Messages:
-{6999}{AcciÛn:}
+{6999}{Acci√≥n:}
 // PickPregen
 {7000}{Ver Imagen}
-{7001}{Ver DescripciÛn}
+{7001}{Ver Descripci√≥n}
 {7002}{Pantalla Anterior}
 {7003}{Siguiente Pantalla}
 
@@ -494,19 +494,19 @@ Abortando intento de conexiÛn.}
 {10000}{Archivo de Ayuda para Arcanum y los Chats de WON.net}
 {10001}{COMANDOS DE CHAT:}
 {10002}{/AFK - Para indicar que te ausentas.}
-{10003}{/BAN <nombre> <tiempo> - Banea a un cliente, el tiempo debe ser un n˙mero positivo }
-{10004}{                     seguido de D para dÌas, H para horas, M para minutos.}
-{10005}{/JOIN <nombre o n˙mero> - Permite unirse al canal especificado.}
+{10003}{/BAN <nombre> <tiempo> - Banea a un cliente, el tiempo debe ser un n√∫mero positivo }
+{10004}{                     seguido de D para d√≠as, H para horas, M para minutos.}
+{10005}{/JOIN <nombre o n√∫mero> - Permite unirse al canal especificado.}
 {10006}{/HELP - Permite imprimir un mensaje.}
 {10007}{/I <nombre> - Permite ignorar o reintegrar a un cliente.}
-{10008}{/ME <mensaje> - EnvÌa un mensaje.}
+{10008}{/ME <mensaje> - Env√≠a un mensaje.}
 {10009}{: <mensaje> - Parecido al comando /ME.}
 {10010}{/MOD - Modifica el estado de un moderador.}
 {10011}{/MUTE <nombre> <tiempo> - Silencia a un cliente. El tiempo sigue el mismo formato que el baneo.}
 {10012}{/UNMUTE <nombre> - Anula el comando /MUTE.}
-{10013}{/W <nombre> <msj> - Susurra. EnvÌa un mensaje privado a este cliente.}
+{10013}{/W <nombre> <msj> - Susurra. Env√≠a un mensaje privado a este cliente.}
 {10014}{/WHO - Lista a todos los clientes actualmente conectados en la sala de chat.}
-{10015}{En todos los dem·s casos, el texto se envÌa al canal en el que te encuentras.}
+{10015}{En todos los dem√°s casos, el texto se env√≠a al canal en el que te encuentras.}
 
 {10050}{No se pudo unir al chat %d.}
 {10051}{No se pudo unir al chat %s.}
@@ -516,13 +516,13 @@ Abortando intento de conexiÛn.}
 {10055}{%s se ha ido.}
 {10056}{Conectado al servidor de Chat %s (%s)}
 {10057}{No se pudo conectar al servidor de Chat %s (%s)}
-{10058}{No hay servidores de chat disponibles, por favor intenta conectar m·s tarde.}
-{10059}{No hay servidores de chat disponibles, por favor intenta conectar m·s tarde.}
-{10060}{ConexiÛn al chat %s (%d) establecida}
-{10061}{Fallo de conexiÛn al chat %s (%d)}
-{10062}{øNo hay nadie en este chat? Curioso, °y T⁄ quÈ!}
+{10058}{No hay servidores de chat disponibles, por favor intenta conectar m√°s tarde.}
+{10059}{No hay servidores de chat disponibles, por favor intenta conectar m√°s tarde.}
+{10060}{Conexi√≥n al chat %s (%d) establecida}
+{10061}{Fallo de conexi√≥n al chat %s (%d)}
+{10062}{¬øNo hay nadie en este chat? Curioso, ¬°y T√ö qu√©!}
 {10063}{No se ha podido obtener una lista de las personas presentes en el chat.}
-{10064}{CreaciÛn del chat imposible.}
+{10064}{Creaci√≥n del chat imposible.}
 
 // Local (non-WON) chat commands
 {10100}{JOIN}
@@ -569,9 +569,9 @@ Abortando intento de conexiÛn.}
 // are the toggle on/off of the flags listed above
 
 {10232}{%s es desde ahora moderador.}
-{10233}{%s ya no es m·s moderador.}
+{10233}{%s ya no es m√°s moderador.}
 {10234}{%s ha sido silenciado.}
-{10235}{%s pueden hablar libremente, ya no est·n silenciados.}
+{10235}{%s pueden hablar libremente, ya no est√°n silenciados.}
 {10236}{}// dirty word filter on
 {10237}{}// dirty word filter off
 {10238}{%s se ha ausentado.}

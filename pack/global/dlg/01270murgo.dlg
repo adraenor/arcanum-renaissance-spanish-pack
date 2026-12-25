@@ -1,96 +1,96 @@
-{1}{Uh... ¡Hula! ¡Yo Murgo!}{Uh... ¡Hola!  ¡Yo Murgo!}{}{}{}{}
-{2}{Ah, sí... Hola, Murgo. ¿Podría hablar contigo un momento?}{}{5}{}{18}{}
-{3}{¡Hula Murgo! Yo @PCNAME@.}{}{-4}{me 0}{7}{}
-{4}{¡Hula Murgo! ¿Poder hacer algunas preguntas?}{}{-4}{me 1}{18}{}
+{1}{Uh... Â¡Hula! Â¡Yo Murgo!}{Uh... Â¡Hola!  Â¡Yo Murgo!}{}{}{}{}
+{2}{Ah, sÃ­... Hola, Murgo. Â¿PodrÃ­a hablar contigo un momento?}{}{5}{}{18}{}
+{3}{Â¡Hula Murgo! Yo @PCNAME@.}{}{-4}{me 0}{7}{}
+{4}{Â¡Hula Murgo! Â¿Poder hacer algunas preguntas?}{}{-4}{me 1}{18}{}
 {5}{E:}{}{1}{}{0}{}
-{7}{¡Eh! ¡Tú idiota como yo! ¡Tú gustarme, @PCNAME@!}{0}{}{}{}{}
-{8}{¡Tú gustar a mí también Murgo! ¿Poder realizar algunas preguntas?}{}{-4}{}{18}{}
-{9}{Mí no gustar tontos como tú...}{}{-4}{}{12}{}
+{7}{Â¡Eh! Â¡TÃº idiota como yo! Â¡TÃº gustarme, @PCNAME@!}{0}{}{}{}{}
+{8}{Â¡TÃº gustar a mÃ­ tambiÃ©n Murgo! Â¿Poder realizar algunas preguntas?}{}{-4}{}{18}{}
+{9}{MÃ­ no gustar tontos como tÃº...}{}{-4}{}{12}{}
 {10}{E:}{}{-4}{}{0}{}
-{12}{¿Qué? ¡Tú decir cosas malas a Murgo! ¡Sentimientos de Murgo heridos!}{¿Qué? ¡Tú decir cosas malas a Murgo! ¡Sentimientos de Murgo heridos!}{}{}{}{}
-{13}{¡Sólo bromear, Murgo! ¿Poder hacer preguntas?}{}{-4}{}{18}{}
-{14}{¡Tú REALMENTE estúpido! ¡Llorar como bebé grande, también!}{}{-4}{}{}{lf2 1, re -5, fl 16}
-{16}{[Llorando.] ¡Murgo no hablar contigo nunca más, @PCNAME@! ¡Dejar solo!}{[Llorando.] ¡Murgo no hablar contigo nunca más, @PCNAME@! ¡Dejar solo!}{}{}{}{}
-{18}{¡Claro! ¡Murgo gustar hablar!}{¡Claro! ¡Murgo gustar hablar!}{}{}{}{}
-{19}{¿Qué haces aquí, Murgo?}{}{5}{}{27}{}
-{20}{Estuve hablando con el Señor Wallows... dijo que tal vez podrías ayudarme.}{}{5}{gf2434 1, gf2435 0, lf1 0}{31}{}
-{21}{¿Querrías unirte a mí para ayudar a cargar el altar de piedra, Murgo?}{}{5}{lf1 1, gf2435 0}{39}{jo 1 42}
-{22}{¿Qué hacer tú aquí, Murgo?}{}{-4}{}{27}{}
-{23}{Uh... ¿Wallows decir que tú poder ayudar a mí?}{}{-4}{gf2434 1, gf2435 0, lf1 0}{31}{}
-{24}{¿Quizá tú querer venir conmigo y traer alt-tar de piedra, Murgo?}{}{-4}{lf1 1, gf2435 0}{39}{jo 1 42}
+{12}{Â¿QuÃ©? Â¡TÃº decir cosas malas a Murgo! Â¡Sentimientos de Murgo heridos!}{Â¿QuÃ©? Â¡TÃº decir cosas malas a Murgo! Â¡Sentimientos de Murgo heridos!}{}{}{}{}
+{13}{Â¡SÃ³lo bromear, Murgo! Â¿Poder hacer preguntas?}{}{-4}{}{18}{}
+{14}{Â¡TÃº REALMENTE estÃºpido! Â¡Llorar como bebÃ© grande, tambiÃ©n!}{}{-4}{}{}{lf2 1, re -5, fl 16}
+{16}{[Llorando.] Â¡Murgo no hablar contigo nunca mÃ¡s, @PCNAME@! Â¡Dejar solo!}{[Llorando.] Â¡Murgo no hablar contigo nunca mÃ¡s, @PCNAME@! Â¡Dejar solo!}{}{}{}{}
+{18}{Â¡Claro! Â¡Murgo gustar hablar!}{Â¡Claro! Â¡Murgo gustar hablar!}{}{}{}{}
+{19}{Â¿QuÃ© haces aquÃ­, Murgo?}{}{5}{}{27}{}
+{20}{Estuve hablando con el SeÃ±or Wallows... dijo que tal vez podrÃ­as ayudarme.}{}{5}{gf2434 1, gf2435 0, lf1 0}{31}{}
+{21}{Â¿QuerrÃ­as unirte a mÃ­ para ayudar a cargar el altar de piedra, Murgo?}{}{5}{lf1 1, gf2435 0}{39}{jo 1 42}
+{22}{Â¿QuÃ© hacer tÃº aquÃ­, Murgo?}{}{-4}{}{27}{}
+{23}{Uh... Â¿Wallows decir que tÃº poder ayudar a mÃ­?}{}{-4}{gf2434 1, gf2435 0, lf1 0}{31}{}
+{24}{Â¿QuizÃ¡ tÃº querer venir conmigo y traer alt-tar de piedra, Murgo?}{}{-4}{lf1 1, gf2435 0}{39}{jo 1 42}
 {25}{E:}{}{1}{}{0}{}
-{27}{Uh... ¡Yo ayudar sacerdotes! ¡Si ellos necesitar que Murgo hacer algo, entonces yo hacer! ¡Como levantar cosas pesadas, y romper cosas y eso! ¡Y ellos darme comida y buena cama! ¡Sacerdotes buenos!}{Uh... ¡Yo ayudar sacerdotes! ¡Si ellos necesitar que Murgo hacer algo, entonces yo hacer! ¡Como levantar cosas pesadas, y romper cosas y eso! ¡Y ellos darme comida y buena cama! ¡Sacerdotes buenos!}{}{}{}{}
-{28}{Entiendo. ¿Podría hacerte algunas preguntas más?}{}{5}{}{18}{}
-{29}{Uh... bien. ¿Más preguntas?}{}{-4}{}{18}{}
-{31}{Si el Señor Wallows decir que sí, entonces quizá yo ayudar a ti... ¿Qué tipo de ayuda necesitar?}{Si el Señor Wallows decir que sí, entonces quizá yo ayudar a ti... ¿Qué tipo de ayuda necesitar?}{}{}{}{}
-{32}{Necesito que transportes algo para mí... [Se lo cuentas.]}{}{5}{}{35}{}
-{33}{¡Yo necesitar tú llevar algo!  [Se lo cuentas.]}{}{-4}{}{35}{}
+{27}{Uh... Â¡Yo ayudar sacerdotes! Â¡Si ellos necesitar que Murgo hacer algo, entonces yo hacer! Â¡Como levantar cosas pesadas, y romper cosas y eso! Â¡Y ellos darme comida y buena cama! Â¡Sacerdotes buenos!}{Uh... Â¡Yo ayudar sacerdotes! Â¡Si ellos necesitar que Murgo hacer algo, entonces yo hacer! Â¡Como levantar cosas pesadas, y romper cosas y eso! Â¡Y ellos darme comida y buena cama! Â¡Sacerdotes buenos!}{}{}{}{}
+{28}{Entiendo. Â¿PodrÃ­a hacerte algunas preguntas mÃ¡s?}{}{5}{}{18}{}
+{29}{Uh... bien. Â¿MÃ¡s preguntas?}{}{-4}{}{18}{}
+{31}{Si el SeÃ±or Wallows decir que sÃ­, entonces quizÃ¡ yo ayudar a ti... Â¿QuÃ© tipo de ayuda necesitar?}{Si el SeÃ±or Wallows decir que sÃ­, entonces quizÃ¡ yo ayudar a ti... Â¿QuÃ© tipo de ayuda necesitar?}{}{}{}{}
+{32}{Necesito que transportes algo para mÃ­... [Se lo cuentas.]}{}{5}{}{35}{}
+{33}{Â¡Yo necesitar tÃº llevar algo!  [Se lo cuentas.]}{}{-4}{}{35}{}
 {35}{Uh... bien. Creo que yo entender...}{Uh... bien. Creo que yo entender...}{}{}{}{}
-{36}{Así que, ¿te unirás a mí?}{}{5}{}{39}{lf1 1, jo 1 42}
-{37}{¿Así que tú venir conmigo?}{}{-4}{}{39}{lf1 1, jo 1 42}
-{39}{Uh... ¿Tú necesitar alguna otra cosa?}{Uh... ¿Tú necesitar alguna otra cosa?}{}{}{}{}
+{36}{AsÃ­ que, Â¿te unirÃ¡s a mÃ­?}{}{5}{}{39}{lf1 1, jo 1 42}
+{37}{Â¿AsÃ­ que tÃº venir conmigo?}{}{-4}{}{39}{lf1 1, jo 1 42}
+{39}{Uh... Â¿TÃº necesitar alguna otra cosa?}{Uh... Â¿TÃº necesitar alguna otra cosa?}{}{}{}{}
 {40}{E:}{}{1}{}{0}{}
-{42}{¡Bien! ¡Yo ayudar a ti! ¡Pero necesitar ir ahora mismo! ¡Yo tener que volver aquí y ayudar sacerdotes otra vez!}{¡Bien! ¡Yo ayudar a ti! ¡Pero necesitar ir ahora mismo! ¡Yo tener que volver aquí y ayudar sacerdotes otra vez!}{}{}{}{gf2745 1}
+{42}{Â¡Bien! Â¡Yo ayudar a ti! Â¡Pero necesitar ir ahora mismo! Â¡Yo tener que volver aquÃ­ y ayudar sacerdotes otra vez!}{Â¡Bien! Â¡Yo ayudar a ti! Â¡Pero necesitar ir ahora mismo! Â¡Yo tener que volver aquÃ­ y ayudar sacerdotes otra vez!}{}{}{}{gf2745 1}
 {43}{De acuerdo. Iremos directamente a la cantera...}{}{5}{}{0}{}
-{44}{Tengo que hacer unas pocas cosas antes. Quizás podría venir por ti más tarde...}{}{5}{}{0}{lv}
-{45}{¡Bien! ¡Nosotros ir a cans-teira ahora mesmo!}{}{-4}{}{0}{}
-{46}{Uff... Yo necesitar hacer algunas cosas primero. Yo venir más tarde...}{}{-4}{}{0}{lv}
-{48}{Uff... ¿Qué necesitar tú?}{Uff... ¿Qué necesitar tú?}{}{}{}{}
+{44}{Tengo que hacer unas pocas cosas antes. QuizÃ¡s podrÃ­a venir por ti mÃ¡s tarde...}{}{5}{}{0}{lv}
+{45}{Â¡Bien! Â¡Nosotros ir a cans-teira ahora mesmo!}{}{-4}{}{0}{}
+{46}{Uff... Yo necesitar hacer algunas cosas primero. Yo venir mÃ¡s tarde...}{}{-4}{}{0}{lv}
+{48}{Uff... Â¿QuÃ© necesitar tÃº?}{Uff... Â¿QuÃ© necesitar tÃº?}{}{}{}{}
 {49}{B:}{}{1}{wa 0}{}{}
 {50}{K:}{}{1}{wa 0}{58}{}
-{51}{Me gustaría que hicieras algo para mí, Murgo...}{}{5}{wa 0}{70}{}
+{51}{Me gustarÃ­a que hicieras algo para mÃ­, Murgo...}{}{5}{wa 0}{70}{}
 {52}{Yo necesitar algo de ti, Murgo.}{}{-4}{wa 0}{70}{}
 {53}{Ya puedes dejar de esperar, Murgo.}{}{5}{wa 1}{97}{uw 1 84}
-{54}{¡Continuar, Murgo!}{}{-4}{wa 1}{97}{uw 1 84}
+{54}{Â¡Continuar, Murgo!}{}{-4}{wa 1}{97}{uw 1 84}
 {55}{E:}{}{1}{}{0}{}
-{58}{¿Qué necesitar saber?}{¿Qué necesitar saber?}{}{}{}{}
-{59}{Me gustaría saber algunas cosas sobre ti, Murgo...}{}{5}{}{}{ce}
-{60}{¿Qué vamos a hacer ahora?}{}{5}{}{107}{}
-{61}{¿Qué sabes de este lugar?}{}{5}{ia 28}{114}{}
-{62}{¿Qué sabes de este lugar?}{}{5}{ia -28}{111}{}
-{63}{¡Yo querer saber cosas sobre ti, Murgo!}{}{-4}{}{}{ce}
-{64}{¿Qué creer que deber hacer ahora, Murgo?}{}{-4}{}{107}{}
-{65}{¿Qué saber de este lugar?}{}{-4}{ia 28}{114}{}
-{66}{¿Qué saber de este lugar?}{}{-4}{ia -28}{111}{}
+{58}{Â¿QuÃ© necesitar saber?}{Â¿QuÃ© necesitar saber?}{}{}{}{}
+{59}{Me gustarÃ­a saber algunas cosas sobre ti, Murgo...}{}{5}{}{}{ce}
+{60}{Â¿QuÃ© vamos a hacer ahora?}{}{5}{}{107}{}
+{61}{Â¿QuÃ© sabes de este lugar?}{}{5}{ia 28}{114}{}
+{62}{Â¿QuÃ© sabes de este lugar?}{}{5}{ia -28}{111}{}
+{63}{Â¡Yo querer saber cosas sobre ti, Murgo!}{}{-4}{}{}{ce}
+{64}{Â¿QuÃ© creer que deber hacer ahora, Murgo?}{}{-4}{}{107}{}
+{65}{Â¿QuÃ© saber de este lugar?}{}{-4}{ia 28}{114}{}
+{66}{Â¿QuÃ© saber de este lugar?}{}{-4}{ia -28}{111}{}
 {67}{[Volver.]}{}{1}{}{48}{}
 {68}{E:}{}{1}{}{0}{}
-{70}{Uff... ¿Qué tú querer que yo haga?}{Uff... ¿Qué tu querer que yo haga?}{}{}{}{}
-{71}{Muévete, Murgo.}{}{5}{}{0}{so}
-{72}{¡Moverte Murgo!}{}{-4}{}{0}{so}
-{73}{Acércate un poco, Murgo.}{}{5}{}{0}{sc}
-{74}{¡Venir aquí, Murgo!}{}{-4}{}{0}{sc}
-{75}{Espera aquí un momento...}{}{5}{}{86}{wa}
-{76}{Uh... Esperar aquí un minuto...}{}{-4}{}{86}{wa}
+{70}{Uff... Â¿QuÃ© tÃº querer que yo haga?}{Uff... Â¿QuÃ© tu querer que yo haga?}{}{}{}{}
+{71}{MuÃ©vete, Murgo.}{}{5}{}{0}{so}
+{72}{Â¡Moverte Murgo!}{}{-4}{}{0}{so}
+{73}{AcÃ©rcate un poco, Murgo.}{}{5}{}{0}{sc}
+{74}{Â¡Venir aquÃ­, Murgo!}{}{-4}{}{0}{sc}
+{75}{Espera aquÃ­ un momento...}{}{5}{}{86}{wa}
+{76}{Uh... Esperar aquÃ­ un minuto...}{}{-4}{}{86}{wa}
 {81}{Creo que es mejor que dejes el grupo.}{}{5}{}{89}{lv}
-{82}{No querer a ti en el grupo más...}{}{-4}{}{89}{lv}
+{82}{No querer a ti en el grupo mÃ¡s...}{}{-4}{}{89}{lv}
 {83}{[Volver]}{}{1}{}{48}{}
-{84}{¡Entendido! ¡Yo listo cuando tú estar...!}{¡Entendido! ¡Yo listo cuando tú estar...!}{}{}{}{}
+{84}{Â¡Entendido! Â¡Yo listo cuando tÃº estar...!}{Â¡Entendido! Â¡Yo listo cuando tÃº estar...!}{}{}{}{}
 {85}{E:}{}{1}{}{0}{}
-{86}{Bien... ¡Yo esperar aquí!}{Bien... ¡Yo esperar aquí!}{}{}{}{}
+{86}{Bien... Â¡Yo esperar aquÃ­!}{Bien... Â¡Yo esperar aquÃ­!}{}{}{}{}
 {87}{E:}{}{1}{}{0}{}
-{89}{Uh... bien. ¡Adiós!}{Uh... bien. ¡Adiós!}{}{}{}{lf31 1}
+{89}{Uh... bien. Â¡AdiÃ³s!}{Uh... bien. Â¡AdiÃ³s!}{}{}{}{lf31 1}
 {90}{E:}{}{1}{}{0}{}
-{92}{¡Hola otra vez! ¿Qué necesitar?}{¡Hola otra vez! ¿Qué necesitar?}{}{}{}{}
-{93}{¿Sería maravilloso si pudieras unirte a mí otra vez, Murgo?}{}{5}{}{97}{jo 1 100}
-{94}{¿Tú querer unir a mi otra vez, Murgo?}{}{-4}{}{97}{jo 1 100}
+{92}{Â¡Hola otra vez! Â¿QuÃ© necesitar?}{Â¡Hola otra vez! Â¿QuÃ© necesitar?}{}{}{}{}
+{93}{Â¿SerÃ­a maravilloso si pudieras unirte a mÃ­ otra vez, Murgo?}{}{5}{}{97}{jo 1 100}
+{94}{Â¿TÃº querer unir a mi otra vez, Murgo?}{}{-4}{}{97}{jo 1 100}
 {95}{E:}{}{1}{}{0}{}
-{97}{Uh... ¿Necesitar alguna cosa más?}{Uh... ¿Necesitar alguna cosa más?}{}{}{}{}
+{97}{Uh... Â¿Necesitar alguna cosa mÃ¡s?}{Uh... Â¿Necesitar alguna cosa mÃ¡s?}{}{}{}{}
 {98}{E:}{}{1}{}{0}{}
-{100}{¡Claro que yo volver! ¡Pero necesitar ir ahora mismo y coger roca grande!}{¡Claro que yo volver! ¡Pero necesitar ir ahora mismo y coger roca grande!}{}{}{}{lf31 0}
+{100}{Â¡Claro que yo volver! Â¡Pero necesitar ir ahora mismo y coger roca grande!}{Â¡Claro que yo volver! Â¡Pero necesitar ir ahora mismo y coger roca grande!}{}{}{}{lf31 0}
 {101}{E:}{}{1}{}{0}{}
-{103}{¡Eh! ¡Tú hacerme esperar mucho tiempo!}{¡Eh! ¡Tú hacerme esperar mucho tiempo!}{}{}{}{}
-{104}{¿Te gustaría unirte de nuevo, Murgo?}{}{5}{}{97}{jo 1 100}
-{105}{¡Unirte a mí otra vez!}{}{-4}{}{97}{jo 1 100}
-{107}{Uh... ¡Creer que deber ir coger roca grande ahora mismo! ¡Necesitar volver y ayudar sacerdotes pronto!}{Uh... ¡Creer que deber ir coger roca grande ahora mismo! ¡Necesitar volver y ayudar sacerdotes pronto!}{}{}{}{}
+{103}{Â¡Eh! Â¡TÃº hacerme esperar mucho tiempo!}{Â¡Eh! Â¡TÃº hacerme esperar mucho tiempo!}{}{}{}{}
+{104}{Â¿Te gustarÃ­a unirte de nuevo, Murgo?}{}{5}{}{97}{jo 1 100}
+{105}{Â¡Unirte a mÃ­ otra vez!}{}{-4}{}{97}{jo 1 100}
+{107}{Uh... Â¡Creer que deber ir coger roca grande ahora mismo! Â¡Necesitar volver y ayudar sacerdotes pronto!}{Uh... Â¡Creer que deber ir coger roca grande ahora mismo! Â¡Necesitar volver y ayudar sacerdotes pronto!}{}{}{}{}
 {108}{K:}{}{1}{}{48}{}
 {109}{E:}{}{1}{}{0}{}
-{111}{Uh... ¡Yo no saber nada excepto donde suponer nosotros no ir! ¡Nosotros necesitar ir allí de una vez!}{Uh... ¡Yo no saber nada excepto donde suponer nosotros no ir! ¡Nosotros necesitar ir allí de una vez!}{}{}{}{}
+{111}{Uh... Â¡Yo no saber nada excepto donde suponer nosotros no ir! Â¡Nosotros necesitar ir allÃ­ de una vez!}{Uh... Â¡Yo no saber nada excepto donde suponer nosotros no ir! Â¡Nosotros necesitar ir allÃ­ de una vez!}{}{}{}{}
 {112}{K:}{}{1}{}{48}{}
 {113}{E:}{}{1}{}{0}{}
-{114}{¡Este lugar tener roca grande! ¡Ahora nosotros cogerla y volver a casa!}{¡Este lugar tener roca grande! ¡Ahora nosotros cogerla y volver a casa!}{}{}{}{}
+{114}{Â¡Este lugar tener roca grande! Â¡Ahora nosotros cogerla y volver a casa!}{Â¡Este lugar tener roca grande! Â¡Ahora nosotros cogerla y volver a casa!}{}{}{}{}
 {115}{K:}{}{1}{}{48}{}
 {116}{E:}{}{1}{}{0}{}
-{120}{¡El trabajo de Murgo estar hecho! ¡Ahora ir y ayudar sacerdotes! ¡A-diós!}{¡El trabajo de Murgo estar hecho! ¡Ahora ir y ayudar sacerdotes! ¡A-diós!}{}{}{}{}
-{121}{¡Tú tardar demasiado! ¡Yo sentir! ¡Murgo ir trabajar ahora!}{¡Tú tardar demasiado! ¡Yo sentir! ¡Murgo ir trabajar ahora!}{}{}{}{}
-{122}{¡Hola! ¡Yo Murgo! ¡Yo ayudar sacerdotes!}{¡Hola! ¡Yo Murgo! ¡Yo ayudar sacerdotes!}{}{}{}{}
+{120}{Â¡El trabajo de Murgo estar hecho! Â¡Ahora ir y ayudar sacerdotes! Â¡A-diÃ³s!}{Â¡El trabajo de Murgo estar hecho! Â¡Ahora ir y ayudar sacerdotes! Â¡A-diÃ³s!}{}{}{}{}
+{121}{Â¡TÃº tardar demasiado! Â¡Yo sentir! Â¡Murgo ir trabajar ahora!}{Â¡TÃº tardar demasiado! Â¡Yo sentir! Â¡Murgo ir trabajar ahora!}{}{}{}{}
+{122}{Â¡Hola! Â¡Yo Murgo! Â¡Yo ayudar sacerdotes!}{Â¡Hola! Â¡Yo Murgo! Â¡Yo ayudar sacerdotes!}{}{}{}{}
 

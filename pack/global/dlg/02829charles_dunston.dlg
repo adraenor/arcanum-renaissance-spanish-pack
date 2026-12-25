@@ -1,62 +1,62 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{Hola, señor. ¿Podría saber quién sois?}{}{5}{me 0, re 41}{35}{}
-{3}{Hola, Sr. Dunston. ¿Podría molestaros un momento?}{}{5}{me 1, re 41}{39}{}
-{4}{¡Señor! ¡Nos acabamos de conocer! ¿Dónde están vuestros modales?}{}{5}{me 0, re -40}{11}{}
-{5}{¡Sr. Dunston! ¿He hecho algo para ofenderos?}{}{5}{me 1, re -40}{11}{}
-{6}{¡Hola! ¿Quién ser tú?}{}{-4}{me 0}{35}{}
-{7}{¡Hola, Charlie! ¿Yo hacer preguntas?}{}{-4}{me 1}{39}{}
+{2}{Hola, seÃ±or. Â¿PodrÃ­a saber quiÃ©n sois?}{}{5}{me 0, re 41}{35}{}
+{3}{Hola, Sr. Dunston. Â¿PodrÃ­a molestaros un momento?}{}{5}{me 1, re 41}{39}{}
+{4}{Â¡SeÃ±or! Â¡Nos acabamos de conocer! Â¿DÃ³nde estÃ¡n vuestros modales?}{}{5}{me 0, re -40}{11}{}
+{5}{Â¡Sr. Dunston! Â¿He hecho algo para ofenderos?}{}{5}{me 1, re -40}{11}{}
+{6}{Â¡Hola! Â¿QuiÃ©n ser tÃº?}{}{-4}{me 0}{35}{}
+{7}{Â¡Hola, Charlie! Â¿Yo hacer preguntas?}{}{-4}{me 1}{39}{}
 {8}{E:}{}{-4}{}{0}{}
-{11}{Normalmente este tipo de opiniones me las guardo para mí, pero no puedo evitarlo... Sois uno de los individuos más desagradables que he visto nunca. ¡Por favor! ¡Creo que sería mejor que me dejarais en paz!}{Normalmente este tipo de opiniones me las guardo para mí, pero no puedo evitarlo... Sois una de las personas más desagradables que he visto nunca. ¡Por favor! ¡Creo que sería mejor que me dejarais en paz!}{}{}{}{}
-{12}{¿Cómo decís? Tal vez deberíais reconsiderar vuestras palabras, señor...}{}{5}{ch 12}{30}{}
-{13}{¡Señor! Seguro que podemos encontrar la forma de arreglar esto...}{}{5}{me 0}{25}{re +15}
-{14}{¡Señor Dunston! ¿No hay forma de que podáis olvidar nuestras diferencias...?}{}{5}{me 1}{25}{re +15}
-{15}{Una palabra más, y besarás el suelo, cretino...}{}{5}{}{}{co, fl 23}
+{11}{Normalmente este tipo de opiniones me las guardo para mÃ­, pero no puedo evitarlo... Sois uno de los individuos mÃ¡s desagradables que he visto nunca. Â¡Por favor! Â¡Creo que serÃ­a mejor que me dejarais en paz!}{Normalmente este tipo de opiniones me las guardo para mÃ­, pero no puedo evitarlo... Sois una de las personas mÃ¡s desagradables que he visto nunca. Â¡Por favor! Â¡Creo que serÃ­a mejor que me dejarais en paz!}{}{}{}{}
+{12}{Â¿CÃ³mo decÃ­s? Tal vez deberÃ­ais reconsiderar vuestras palabras, seÃ±or...}{}{5}{ch 12}{30}{}
+{13}{Â¡SeÃ±or! Seguro que podemos encontrar la forma de arreglar esto...}{}{5}{me 0}{25}{re +15}
+{14}{Â¡SeÃ±or Dunston! Â¿No hay forma de que podÃ¡is olvidar nuestras diferencias...?}{}{5}{me 1}{25}{re +15}
+{15}{Una palabra mÃ¡s, y besarÃ¡s el suelo, cretino...}{}{5}{}{}{co, fl 23}
 {16}{E:}{}{5}{}{0}{}
-{18}{Disculpad... ¿Os he entendido bien, señor? Amigo, no creo que vayáis a disfrutar especialmente con los problemas que podéis encontrar aquí. Os sugiero que contengáis vuestra lengua...}{Disculpad... ¿Os he entendido bien? No creo que vayáis a disfrutar especialmente con los problemas que podéis encontrar aquí, señora. Os sugiero que contengáis vuestra lengua...}{}{}{}{}
+{18}{Disculpad... Â¿Os he entendido bien, seÃ±or? Amigo, no creo que vayÃ¡is a disfrutar especialmente con los problemas que podÃ©is encontrar aquÃ­. Os sugiero que contengÃ¡is vuestra lengua...}{Disculpad... Â¿Os he entendido bien? No creo que vayÃ¡is a disfrutar especialmente con los problemas que podÃ©is encontrar aquÃ­, seÃ±ora. Os sugiero que contengÃ¡is vuestra lengua...}{}{}{}{}
 {19}{A lo mejor me he pasado un poco de la raya. Aceptad mis disculpas...}{}{5}{}{25}{re +15}
-{20}{El único problema que preveo es el de encontrar un sitio para tirar tu cadáver...}{}{5}{}{}{co, fl 23}
+{20}{El Ãºnico problema que preveo es el de encontrar un sitio para tirar tu cadÃ¡ver...}{}{5}{}{}{co, fl 23}
 {21}{E:}{}{5}{}{0}{}
-{23}{Muy bien. Tú te lo has buscado...}{Muy bien. Tú te lo has buscado...}{}{}{}{}
-{25}{[El hombre te mira duramente, considerando tus palabras.]  Quizás pueda dedicaros un minuto o dos de mi tiempo. Que sea rápido, de todas formas...}{[El hombre te mira duramente, considerando tus palabras.]  Quizás pueda dedicaros un minuto o dos de mi tiempo. Que sea rápido, de todas formas...}{}{}{}{}
-{26}{Gracias señor. ¿Podría saber quién sois?}{}{5}{me 0}{35}{re +5}
-{27}{Os lo agradezco, Sr. Dunston. ¿Tenéis un momento?}{}{5}{me 1}{39}{}
+{23}{Muy bien. TÃº te lo has buscado...}{Muy bien. TÃº te lo has buscado...}{}{}{}{}
+{25}{[El hombre te mira duramente, considerando tus palabras.]  QuizÃ¡s pueda dedicaros un minuto o dos de mi tiempo. Que sea rÃ¡pido, de todas formas...}{[El hombre te mira duramente, considerando tus palabras.]  QuizÃ¡s pueda dedicaros un minuto o dos de mi tiempo. Que sea rÃ¡pido, de todas formas...}{}{}{}{}
+{26}{Gracias seÃ±or. Â¿PodrÃ­a saber quiÃ©n sois?}{}{5}{me 0}{35}{re +5}
+{27}{Os lo agradezco, Sr. Dunston. Â¿TenÃ©is un momento?}{}{5}{me 1}{39}{}
 {28}{E:}{}{5}{}{0}{}
-{30}{[El hombre parece desconcertado por tus modales civilizados, y luego hace una leve inclinación.] Veo que he dado rienda suelta a mi lengua olvidando mis modales, buen señor.  Por favor, aceptad mis más humildes disculpas. ¿Cómo podría ayudaros?}{[El hombre parece desconcertado por tus modales civilizados, y luego hace una leve inclinación.] Veo que he dado rienda suelta a mi lengua olvidando mis modales, señora.  Por favor, aceptad mis más humildes disculpas. ¿Cómo podría ayudaros?}{}{}{}{}
-{31}{Disculpas aceptadas, señor. ¿Podría saber vuestro nombre?}{}{5}{me 0}{35}{}
-{32}{Está olvidado. ¿Podría haceros unas preguntas?}{}{5}{me 1}{39}{}
+{30}{[El hombre parece desconcertado por tus modales civilizados, y luego hace una leve inclinaciÃ³n.] Veo que he dado rienda suelta a mi lengua olvidando mis modales, buen seÃ±or.  Por favor, aceptad mis mÃ¡s humildes disculpas. Â¿CÃ³mo podrÃ­a ayudaros?}{[El hombre parece desconcertado por tus modales civilizados, y luego hace una leve inclinaciÃ³n.] Veo que he dado rienda suelta a mi lengua olvidando mis modales, seÃ±ora.  Por favor, aceptad mis mÃ¡s humildes disculpas. Â¿CÃ³mo podrÃ­a ayudaros?}{}{}{}{}
+{31}{Disculpas aceptadas, seÃ±or. Â¿PodrÃ­a saber vuestro nombre?}{}{5}{me 0}{35}{}
+{32}{EstÃ¡ olvidado. Â¿PodrÃ­a haceros unas preguntas?}{}{5}{me 1}{39}{}
 {33}{E:}{}{5}{}{0}{}
-{35}{¡Sí, por supuesto!  Me llamo Charles Dunston...  Director de la Compañía de Agua y Electricidad de Tarant. Encantado de conoceros...}{¡Sí, por supuesto!  Me llamo Charles Dunston...  Director de la Compañía de Agua y Electricidad de Tarant. Encantado de conoceros...}{}{}{}{}
-{36}{Igualmente, señor. ¿Tenéis un momento?}{}{5}{}{39}{}
-{37}{¡Hola! ¡Yo @PCNAME@!  ¿Yo hacer preguntas?}{}{-4}{}{39}{}
+{35}{Â¡SÃ­, por supuesto!  Me llamo Charles Dunston...  Director de la CompaÃ±Ã­a de Agua y Electricidad de Tarant. Encantado de conoceros...}{Â¡SÃ­, por supuesto!  Me llamo Charles Dunston...  Director de la CompaÃ±Ã­a de Agua y Electricidad de Tarant. Encantado de conoceros...}{}{}{}{}
+{36}{Igualmente, seÃ±or. Â¿TenÃ©is un momento?}{}{5}{}{39}{}
+{37}{Â¡Hola! Â¡Yo @PCNAME@!  Â¿Yo hacer preguntas?}{}{-4}{}{39}{}
 {39}{Naturalmente...}{Naturalmente...}{}{}{}{}
-{40}{¿A qué os dedicáis aquí, Sr. Dunston?}{}{5}{}{50}{}
-{41}{Me he percatado de que habéis sellado una parte de las cloacas. ¿A qué es debido?}{}{5}{gf2655 1}{55}{}
-{42}{¿Hay alguna forma de acceder a las cloacas para echarles un vistazo?}{}{5}{}{65}{}
-{43}{¿Qué hacer tú aquí, Charlie?}{}{-4}{}{50}{}
-{44}{Uh... Yo ver cartel que tú cerrar cluecas. ¿Por qué hacer eso?}{}{-4}{gf2655 1}{55}{}
-{45}{¿Igual yo ir a ver cluecas, Charli? ¿Puedo? ¿Puedo?}{}{-4}{}{65}{}
+{40}{Â¿A quÃ© os dedicÃ¡is aquÃ­, Sr. Dunston?}{}{5}{}{50}{}
+{41}{Me he percatado de que habÃ©is sellado una parte de las cloacas. Â¿A quÃ© es debido?}{}{5}{gf2655 1}{55}{}
+{42}{Â¿Hay alguna forma de acceder a las cloacas para echarles un vistazo?}{}{5}{}{65}{}
+{43}{Â¿QuÃ© hacer tÃº aquÃ­, Charlie?}{}{-4}{}{50}{}
+{44}{Uh... Yo ver cartel que tÃº cerrar cluecas. Â¿Por quÃ© hacer eso?}{}{-4}{gf2655 1}{55}{}
+{45}{Â¿Igual yo ir a ver cluecas, Charli? Â¿Puedo? Â¿Puedo?}{}{-4}{}{65}{}
 {46}{E:}{}{1}{}{0}{}
-{50}{¿Aquí, en la central? Oh, regulamos el uso de energía de la ciudad, y nos aseguramos que los sistemas de alcantarillado funcionen correctamente. Tarant es una ciudad tecnológicamente avanzada, señor, y lleva tiempo mantener todo en perfecto funcionamiento. Y, por supuesto, siempre hay algún problema, como últimamente con las antiguas cloacas...}{¿Aquí, en la central? Oh, regulamos el uso de energía de la ciudad, y nos aseguramos que los sistemas de alcantarillado funcionen correctamente. Tarant es una ciudad tecnológicamente avanzada, señora, y lleva tiempo mantener todo en perfecto funcionamiento. Y, por supuesto, siempre hay algún problema, como últimamente con las antiguas cloacas...}{}{}{}{}
-{51}{¿Qué problemas son esos, Sr. Dunston?}{}{5}{}{55}{}
-{52}{¿Qué problemas, Charlie?}{}{-4}{}{55}{}
+{50}{Â¿AquÃ­, en la central? Oh, regulamos el uso de energÃ­a de la ciudad, y nos aseguramos que los sistemas de alcantarillado funcionen correctamente. Tarant es una ciudad tecnolÃ³gicamente avanzada, seÃ±or, y lleva tiempo mantener todo en perfecto funcionamiento. Y, por supuesto, siempre hay algÃºn problema, como Ãºltimamente con las antiguas cloacas...}{Â¿AquÃ­, en la central? Oh, regulamos el uso de energÃ­a de la ciudad, y nos aseguramos que los sistemas de alcantarillado funcionen correctamente. Tarant es una ciudad tecnolÃ³gicamente avanzada, seÃ±ora, y lleva tiempo mantener todo en perfecto funcionamiento. Y, por supuesto, siempre hay algÃºn problema, como Ãºltimamente con las antiguas cloacas...}{}{}{}{}
+{51}{Â¿QuÃ© problemas son esos, Sr. Dunston?}{}{5}{}{55}{}
+{52}{Â¿QuÃ© problemas, Charlie?}{}{-4}{}{55}{}
 {53}{E:}{}{1}{}{0}{}
-{55}{Bueno, como podéis imaginar, nunca ha habido lugar más adecuado para alimañas y criaturas malignas que un sistema de alcantarillado. Por desgracia, es casi imposible mantener a esos bichos DENTRO de las cloacas, una vez que ya se han instalado allí.  [Sacude la cabeza.]  Han ocurrido algunas desgracias...}{Bueno, como podéis imaginar, nunca ha habido lugar más adecuado para alimañas y criaturas malignas que un sistema de alcantarillado. Por desgracia, es casi imposible mantener a esos bichos DENTRO de las cloacas, una vez que ya se han instalado allí.  [Sacude la cabeza.]  Han ocurrido algunas desgracias...}{}{}{}{}
-{56}{Lamento oír eso. ¿Entonces, habéis decidido sellar todas las cloacas?}{}{5}{}{60}{}
-{57}{Eso no bueno. ¿Por eso tú cerrar todas?}{}{-4}{}{60}{}
+{55}{Bueno, como podÃ©is imaginar, nunca ha habido lugar mÃ¡s adecuado para alimaÃ±as y criaturas malignas que un sistema de alcantarillado. Por desgracia, es casi imposible mantener a esos bichos DENTRO de las cloacas, una vez que ya se han instalado allÃ­.  [Sacude la cabeza.]  Han ocurrido algunas desgracias...}{Bueno, como podÃ©is imaginar, nunca ha habido lugar mÃ¡s adecuado para alimaÃ±as y criaturas malignas que un sistema de alcantarillado. Por desgracia, es casi imposible mantener a esos bichos DENTRO de las cloacas, una vez que ya se han instalado allÃ­.  [Sacude la cabeza.]  Han ocurrido algunas desgracias...}{}{}{}{}
+{56}{Lamento oÃ­r eso. Â¿Entonces, habÃ©is decidido sellar todas las cloacas?}{}{5}{}{60}{}
+{57}{Eso no bueno. Â¿Por eso tÃº cerrar todas?}{}{-4}{}{60}{}
 {58}{E:}{}{1}{}{0}{}
-{60}{No... Sólo las peores zonas. Algunas cloacas aún siguen abiertas a la calle, aunque no recomiendo vagar por ninguna de ellas. Allí abajo os encontraríais algo más que alimañas...}{No... Sólo las peores zonas. Algunas cloacas aún siguen abiertas a la calle, aunque no recomiendo vagar por ninguna de ellas. Allí abajo os encontraríais algo más que alimañas...}{}{}{}{}
-{61}{Entiendo. ¿Hay alguna forma de que yo pueda entrar en las ANTIGUAS cloacas?}{}{5}{}{65}{}
-{62}{Uh... ¿Igual yo bajar a cloacas viejas?}{}{-4}{}{65}{}
+{60}{No... SÃ³lo las peores zonas. Algunas cloacas aÃºn siguen abiertas a la calle, aunque no recomiendo vagar por ninguna de ellas. AllÃ­ abajo os encontrarÃ­ais algo mÃ¡s que alimaÃ±as...}{No... SÃ³lo las peores zonas. Algunas cloacas aÃºn siguen abiertas a la calle, aunque no recomiendo vagar por ninguna de ellas. AllÃ­ abajo os encontrarÃ­ais algo mÃ¡s que alimaÃ±as...}{}{}{}{}
+{61}{Entiendo. Â¿Hay alguna forma de que yo pueda entrar en las ANTIGUAS cloacas?}{}{5}{}{65}{}
+{62}{Uh... Â¿Igual yo bajar a cloacas viejas?}{}{-4}{}{65}{}
 {63}{E:}{}{1}{}{0}{}
-{65}{[Aprieta firmemente la mandíbula.] NO.  Nadie puede bajar allí excepto con mi permiso. Y ya os lo anticipo, NADIE va a tener mi permiso. Ésa es mi última palabra al respecto. Sólo hay una forma de llegar allí, y tendréis que pasar por encima de mí para hacerlo.}{[Aprieta firmemente la mandíbula.] NO.  Nadie puede bajar allí excepto con mi permiso. Y ya os lo anticipo, NADIE va a tener mi permiso. Ésa es mi última palabra al respecto. Sólo hay una forma de llegar allí, y tendréis que pasar por encima de mí para hacerlo.}{}{}{}{}
-{66}{Entiendo. ¿Entonces, la única forma de bajar hasta allí es por aquí?}{}{5}{}{75}{}
-{67}{Pues no veo el problema. Te mato y sigo mi camino hasta ahí abajo...}{}{5}{}{}{co,fl 23}
-{68}{¿Tú seguro que no haber otro camino que por aquí?}{}{-4}{}{75}{}
-{69}{¡Bien! !Pues yo matar tú y bajar allí!}{}{-4}{}{}{co,fl 23}
+{65}{[Aprieta firmemente la mandÃ­bula.] NO.  Nadie puede bajar allÃ­ excepto con mi permiso. Y ya os lo anticipo, NADIE va a tener mi permiso. Ã‰sa es mi Ãºltima palabra al respecto. SÃ³lo hay una forma de llegar allÃ­, y tendrÃ©is que pasar por encima de mÃ­ para hacerlo.}{[Aprieta firmemente la mandÃ­bula.] NO.  Nadie puede bajar allÃ­ excepto con mi permiso. Y ya os lo anticipo, NADIE va a tener mi permiso. Ã‰sa es mi Ãºltima palabra al respecto. SÃ³lo hay una forma de llegar allÃ­, y tendrÃ©is que pasar por encima de mÃ­ para hacerlo.}{}{}{}{}
+{66}{Entiendo. Â¿Entonces, la Ãºnica forma de bajar hasta allÃ­ es por aquÃ­?}{}{5}{}{75}{}
+{67}{Pues no veo el problema. Te mato y sigo mi camino hasta ahÃ­ abajo...}{}{5}{}{}{co,fl 23}
+{68}{Â¿TÃº seguro que no haber otro camino que por aquÃ­?}{}{-4}{}{75}{}
+{69}{Â¡Bien! !Pues yo matar tÃº y bajar allÃ­!}{}{-4}{}{}{co,fl 23}
 {70}{E:}{}{1}{}{0}{}
-{75}{No. Como ya os he dicho, hasta lo que yo sé sellamos todas las entradas hacia las antiguas cloacas, cuando lo consideré necesario. Puede que haya otra forma de entrar, pero si la hay, yo no la conozco.}{No. Como ya os he dicho, hasta lo que yo sé sellamos todas las entradas hacia las antiguas cloacas, cuando lo consideré necesario. Puede que haya otra forma de entrar, pero si la hay, yo no la conozco.}{}{}{}{}
-{76}{Ya veo. Bueno, entonces supongo que pasaré por encima de ti y bajaré hasta allí...}{}{5}{}{}{co,fl 23}
-{77}{Ser pena. ¡Parecer que yo matar tú ahora y luego bajar!}{}{-4}{}{}{co,fl 23}
+{75}{No. Como ya os he dicho, hasta lo que yo sÃ© sellamos todas las entradas hacia las antiguas cloacas, cuando lo considerÃ© necesario. Puede que haya otra forma de entrar, pero si la hay, yo no la conozco.}{No. Como ya os he dicho, hasta lo que yo sÃ© sellamos todas las entradas hacia las antiguas cloacas, cuando lo considerÃ© necesario. Puede que haya otra forma de entrar, pero si la hay, yo no la conozco.}{}{}{}{}
+{76}{Ya veo. Bueno, entonces supongo que pasarÃ© por encima de ti y bajarÃ© hasta allÃ­...}{}{5}{}{}{co,fl 23}
+{77}{Ser pena. Â¡Parecer que yo matar tÃº ahora y luego bajar!}{}{-4}{}{}{co,fl 23}
 {78}{K:}{}{1}{}{39}{}
 {79}{E:}{}{1}{}{0}{}
 
