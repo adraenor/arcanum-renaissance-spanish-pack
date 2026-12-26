@@ -1,126 +1,126 @@
 {1}{G:}{}{}{}{}{}
-{2}{Saludos Maestro. ¿Puedo preguntar en qué escuela tenéis Maestría?}{}{5}{lf1 0, re 41}{28}{}
-{3}{¿En qué escuela tenéis Maestría, gran mago?}{}{5}{lf1 0, re 41}{28}{}
-{4}{¿Así que sois Maestro de qué, mago?}{}{5}{lf1 0, re 41}{28}{}
-{5}{Perdonadme por cualquier ofensa gran mago. ¿Puedo preguntar cómo os llamáis?}{}{5}{lf1 0, re -40}{28}{re+5}
-{6}{Uh... ¿Puedo preguntar cómo os llamáis, señor?}{}{5}{lf1 0, re -40}{28}{re+2}
-{7}{Bastante descortés para un "Maestro". De todos modos, ¿quién sois?}{}{5}{lf1 0, re -40}{28}{}
+{2}{Saludos Maestro. Â¿Puedo preguntar en quÃ© escuela tenÃ©is MaestrÃ­a?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Â¿En quÃ© escuela tenÃ©is MaestrÃ­a, gran mago?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Â¿AsÃ­ que sois Maestro de quÃ©, mago?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonadme por cualquier ofensa gran mago. Â¿Puedo preguntar cÃ³mo os llamÃ¡is?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Uh... Â¿Puedo preguntar cÃ³mo os llamÃ¡is, seÃ±or?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Bastante descortÃ©s para un "Maestro". De todos modos, Â¿quiÃ©n sois?}{}{5}{lf1 0, re -40}{28}{}
 {8}{Tengo una pregunta.}{}{5}{lf1 1, re 41}{36}{}
-{9}{¿Maestro Yoinvoco? ¿Puedo haceros una pregunta?}{}{5}{lf1 1, re 41}{36}{}
-{10}{¿Puedo robaros un poco de vuestro tiempo, señor Yoinvoco?}{}{5}{lf1 1, re 41}{36}{}
-{11}{¡Humph! ...Tengo una pregunta... "Maestro".}{}{5}{lf1 1, re -40}{36}{}
-{12}{Por favor, perdonadme por la intrusión, señor Yoinvoco.  ¿Puedo preguntaros algo?}{}{5}{lf1 1, re -40}{36}{re+2}
-{13}{Por favor, ¿puedo robaros un poco de vuestro tiempo, señor Yoinvoco?}{}{5}{lf1 1, re -40}{36}{re+1}
-{14}{Uh...  ¿Cuálo ser tu nombre?}{}{-4}{lf1 0, re 41}{28}{}
-{15}{Uh...  ¿Cuálo ser tu nombre, antipático?}{}{-4}{lf1 0, re -40}{28}{}
-{16}{Uh...  ¿Yo poder preguntar?}{}{-4}{lf1 1, re 41}{36}{}
-{17}{Uh...  ¿Yo poder preguntar, antipático?}{}{-4}{lf1 1, re -40}{36}{}
-{18}{He mejorado mis habilidades de invocación, Maestro Yoinvoco.}{}{5}{lf4 1, sc14 5, lf5 0}{78}{}
-{19}{He aumentado mi aura mágica, Maestro Yoinvoco.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{94}{}
-{20}{Me interesaría alcanzar la Maestría en magia de invocación.}{}{5}{gf2411 0, ma30, lf1 1, sc14 5}{100}{}
-{21}{Aún no he completado la prueba para alcanzar la maestría, señor Yoinvoco.}{}{5}{LF7 1, gf2426 0}{114}{}
-{22}{¡He completado la prueba y he alcanzado la Maestría en magia de invocación!}{}{5}{gf2426 1, lf9 0}{118}{}
+{9}{Â¿Maestro Yoinvoco? Â¿Puedo haceros una pregunta?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Â¿Puedo robaros un poco de vuestro tiempo, seÃ±or Yoinvoco?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Â¡Humph! ...Tengo una pregunta... "Maestro".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Por favor, perdonadme por la intrusiÃ³n, seÃ±or Yoinvoco.  Â¿Puedo preguntaros algo?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Por favor, Â¿puedo robaros un poco de vuestro tiempo, seÃ±or Yoinvoco?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Uh...  Â¿CuÃ¡lo ser tu nombre?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Uh...  Â¿CuÃ¡lo ser tu nombre, antipÃ¡tico?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh...  Â¿Yo poder preguntar?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Uh...  Â¿Yo poder preguntar, antipÃ¡tico?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{He mejorado mis habilidades de invocaciÃ³n, Maestro Yoinvoco.}{}{5}{lf4 1, sc14 5, lf5 0}{78}{}
+{19}{He aumentado mi aura mÃ¡gica, Maestro Yoinvoco.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{94}{}
+{20}{Me interesarÃ­a alcanzar la MaestrÃ­a en magia de invocaciÃ³n.}{}{5}{gf2411 0, ma30, lf1 1, sc14 5}{100}{}
+{21}{AÃºn no he completado la prueba para alcanzar la maestrÃ­a, seÃ±or Yoinvoco.}{}{5}{LF7 1, gf2426 0}{114}{}
+{22}{Â¡He completado la prueba y he alcanzado la MaestrÃ­a en magia de invocaciÃ³n!}{}{5}{gf2426 1, lf9 0}{118}{}
 {27}{E:}{}{1}{}{0}{}
-{28}{Soy el señor Harold Yoinvoco, Maestro de la escuela de Invocación.}{Soy el señor Harold Yoinvoco, Maestro de la escuela de Invocación.}{}{}{}{lf1 1}
-{29}{Es un honor conoceros, señor.}{}{5}{sc14 1, sc14 -4, lf4 0}{73}{}
-{30}{Es un honor conoceros, señor.}{}{5}{sc14 5, lf5 0}{78}{}
-{31}{¡Yoinvoco! ¡No es posible que ése sea vuestro nombre real!, ¿verdad?}{}{5}{sc14 0, lf3 0}{65}{}
-{32}{Por favor, explicadme qué es la invocación.}{}{5}{sc14 0, lf2 0}{57}{}
-{33}{¿Qué ser embocación?}{}{-4}{sc14 0, lf2 0}{57}{}
-{34}{¿"Eze" ser tuyo nombre?}{}{-4}{sc14 0, lf3 0}{65}{}
+{28}{Soy el seÃ±or Harold Yoinvoco, Maestro de la escuela de InvocaciÃ³n.}{Soy el seÃ±or Harold Yoinvoco, Maestro de la escuela de InvocaciÃ³n.}{}{}{}{lf1 1}
+{29}{Es un honor conoceros, seÃ±or.}{}{5}{sc14 1, sc14 -4, lf4 0}{73}{}
+{30}{Es un honor conoceros, seÃ±or.}{}{5}{sc14 5, lf5 0}{78}{}
+{31}{Â¡Yoinvoco! Â¡No es posible que Ã©se sea vuestro nombre real!, Â¿verdad?}{}{5}{sc14 0, lf3 0}{65}{}
+{32}{Por favor, explicadme quÃ© es la invocaciÃ³n.}{}{5}{sc14 0, lf2 0}{57}{}
+{33}{Â¿QuÃ© ser embocaciÃ³n?}{}{-4}{sc14 0, lf2 0}{57}{}
+{34}{Â¿"Eze" ser tuyo nombre?}{}{-4}{sc14 0, lf3 0}{65}{}
 {35}{E:}{}{1}{sc14 0}{0}{}
-{36}{¿Cómo puedo ayudaros, @pcname@?}{¿Cómo puedo ayudaros, @pcname@?}{}{}{}{}
-{37}{He mejorado mis habilidades de invocación, Maestro Yoinvoco.}{}{5}{lf4 1, sc14 5, lf5 0}{78}{}
-{38}{He aumentado mi aura mágica, Maestro Yoinvoco.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{94}{}
-{39}{Me interesaría alcanzar la Maestría en magia de invocación.}{}{5}{gf2411 0, ma30, sc14 5}{100}{}
-{40}{¡Yoinvoco! ¡No es posible que ése sea vuestro nombre real!... ¿Verdad?}{}{5}{lf3 0}{65}{}
-{41}{Por favor, explicadme qué es la invocación.}{}{5}{lf2 0}{57}{}
-{42}{¿Qué ser embocación?}{}{-4}{lf2 0}{57}{}
-{43}{¿"Eze" ser tuyo nombre?}{}{-4}{lf3 0}{65}{}
+{36}{Â¿CÃ³mo puedo ayudaros, @pcname@?}{Â¿CÃ³mo puedo ayudaros, @pcname@?}{}{}{}{}
+{37}{He mejorado mis habilidades de invocaciÃ³n, Maestro Yoinvoco.}{}{5}{lf4 1, sc14 5, lf5 0}{78}{}
+{38}{He aumentado mi aura mÃ¡gica, Maestro Yoinvoco.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{94}{}
+{39}{Me interesarÃ­a alcanzar la MaestrÃ­a en magia de invocaciÃ³n.}{}{5}{gf2411 0, ma30, sc14 5}{100}{}
+{40}{Â¡Yoinvoco! Â¡No es posible que Ã©se sea vuestro nombre real!... Â¿Verdad?}{}{5}{lf3 0}{65}{}
+{41}{Por favor, explicadme quÃ© es la invocaciÃ³n.}{}{5}{lf2 0}{57}{}
+{42}{Â¿QuÃ© ser embocaciÃ³n?}{}{-4}{lf2 0}{57}{}
+{43}{Â¿"Eze" ser tuyo nombre?}{}{-4}{lf3 0}{65}{}
 {44}{F:}{}{1}{}{0}{}
 {45}{E:}{}{1}{}{0}{}
-{46}{¿Hay algo más que pueda hacer por vos?}{¿Hay algo más que pueda hacer por vos?}{}{}{}{}
-{47}{He mejorado mis habilidades de invocación, Maestro Yoinvoco.}{}{5}{lf4 1, sc14 5, lf5 0}{78}{}
-{48}{He aumentado mi aura mágica, Maestro Yoinvoco.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{94}{}
-{49}{Me interesaría alcanzar la Maestría en magia de invocación.}{}{5}{gf2411 0, ma30, sc14 5}{100}{}
-{50}{¡Yoinvoco! ¡No es posible que ése sea vuestro nombre real!... ¿Verdad?}{}{5}{lf3 0}{65}{}
-{51}{Por favor, explicadme qué es la invocación.}{}{5}{lf2 0}{57}{}
+{46}{Â¿Hay algo mÃ¡s que pueda hacer por vos?}{Â¿Hay algo mÃ¡s que pueda hacer por vos?}{}{}{}{}
+{47}{He mejorado mis habilidades de invocaciÃ³n, Maestro Yoinvoco.}{}{5}{lf4 1, sc14 5, lf5 0}{78}{}
+{48}{He aumentado mi aura mÃ¡gica, Maestro Yoinvoco.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{94}{}
+{49}{Me interesarÃ­a alcanzar la MaestrÃ­a en magia de invocaciÃ³n.}{}{5}{gf2411 0, ma30, sc14 5}{100}{}
+{50}{Â¡Yoinvoco! Â¡No es posible que Ã©se sea vuestro nombre real!... Â¿Verdad?}{}{5}{lf3 0}{65}{}
+{51}{Por favor, explicadme quÃ© es la invocaciÃ³n.}{}{5}{lf2 0}{57}{}
 {52}{No. Gracias por vuestro tiempo.}{}{5}{}{0}{}
-{53}{¿Qué ser embocación?}{}{-4}{lf2 0}{57}{}
-{54}{¿"Eze" ser tuyo nombre?}{}{-4}{lf3 0}{65}{}
+{53}{Â¿QuÃ© ser embocaciÃ³n?}{}{-4}{lf2 0}{57}{}
+{54}{Â¿"Eze" ser tuyo nombre?}{}{-4}{lf3 0}{65}{}
 {55}{No. Gacias.}{}{-4}{}{0}{}
 {56}{E:}{}{1}{}{0}{}
-{57}{Ah... ¡La invocación es la más maravillosa de las magias! ¡Se obtiene la habilidad de crear materia donde previamente no había nada! No hay nada parecido en todo el mundo... Si vais a aprender una escuela de magia, os la recomendaría encarecidamente. ¡Puede ser muy divertida!}{Ah... ¡La invocación es la más maravillosa de las magias! ¡Se obtiene la habilidad de crear materia donde previamente no había nada! No hay nada parecido en todo el mundo... Si vais a aprender una escuela de magia, os la recomendaría encarecidamente. ¡Puede ser muy divertida!}{}{}{}{lf2 1}
-{58}{¡Estoy de acuerdo con vos señor, y me entusiasma!}{}{5}{}{46}{re+2}
+{57}{Ah... Â¡La invocaciÃ³n es la mÃ¡s maravillosa de las magias! Â¡Se obtiene la habilidad de crear materia donde previamente no habÃ­a nada! No hay nada parecido en todo el mundo... Si vais a aprender una escuela de magia, os la recomendarÃ­a encarecidamente. Â¡Puede ser muy divertida!}{Ah... Â¡La invocaciÃ³n es la mÃ¡s maravillosa de las magias! Â¡Se obtiene la habilidad de crear materia donde previamente no habÃ­a nada! No hay nada parecido en todo el mundo... Si vais a aprender una escuela de magia, os la recomendarÃ­a encarecidamente. Â¡Puede ser muy divertida!}{}{}{}{lf2 1}
+{58}{Â¡Estoy de acuerdo con vos seÃ±or, y me entusiasma!}{}{5}{}{46}{re+2}
 {59}{Muy interesante...}{}{5}{}{46}{}
-{60}{Diversión...  Por "eso" estudio yo las cosas, ¿verdad?}{}{5}{ma-29}{}{re-3, fl 122}
-{61}{¡Yoinvoco! ¡No es posible que ése sea vuestro nombre real!... ¿verdad?}{}{5}{lf3 0}{65}{}
-{62}{¿"Eze" ser tuyo nombre?}{}{-4}{lf3 0}{65}{}
+{60}{DiversiÃ³n...  Por "eso" estudio yo las cosas, Â¿verdad?}{}{5}{ma-29}{}{re-3, fl 122}
+{61}{Â¡Yoinvoco! Â¡No es posible que Ã©se sea vuestro nombre real!... Â¿verdad?}{}{5}{lf3 0}{65}{}
+{62}{Â¿"Eze" ser tuyo nombre?}{}{-4}{lf3 0}{65}{}
 {63}{Eh... de acuerdo. Gacias.}{}{-4}{}{0}{}
 {64}{E:}{}{1}{}{0}{}
-{65}{[Riendo entre dientes] No... ¡Por supuesto que no! De todas formas, un Mago que ha alcanzado la Maestría puede llamarse como desee, ¿no estáis de acuerdo? Además, me divierte la reacción que causa mi nombre, mucho más que cuando digo mi nombre de pila, Tom Smith.}{[Riendo entre dientes] No... ¡Por supuesto que no! De todas formas, un Mago que ha alcanzado la Maestría puede llamarse como desee, ¿no estáis de acuerdo? Además, me divierte la reacción que causa mi nombre, mucho más que cuando digo mi nombre de pila, Tom Smith.}{}{}{}{lf3 1}
-{66}{¡Os entiendo! Creo que habéis hecho una excelente elección, señor Yoinvoco.}{}{5}{}{46}{re+3}
+{65}{[Riendo entre dientes] No... Â¡Por supuesto que no! De todas formas, un Mago que ha alcanzado la MaestrÃ­a puede llamarse como desee, Â¿no estÃ¡is de acuerdo? AdemÃ¡s, me divierte la reacciÃ³n que causa mi nombre, mucho mÃ¡s que cuando digo mi nombre de pila, Tom Smith.}{[Riendo entre dientes] No... Â¡Por supuesto que no! De todas formas, un Mago que ha alcanzado la MaestrÃ­a puede llamarse como desee, Â¿no estÃ¡is de acuerdo? AdemÃ¡s, me divierte la reacciÃ³n que causa mi nombre, mucho mÃ¡s que cuando digo mi nombre de pila, Tom Smith.}{}{}{}{lf3 1}
+{66}{Â¡Os entiendo! Creo que habÃ©is hecho una excelente elecciÃ³n, seÃ±or Yoinvoco.}{}{5}{}{46}{re+3}
 {67}{Ugh... Un juego de palabras ...Que curioso.}{}{5}{ma-29}{}{re-3, fl 122}
-{68}{Hmm... Que interesante. ¿Puedo preguntaros algo más?}{}{5}{}{46}{}
-{69}{Por favor, explicadme qué es la invocación.}{}{5}{lf2 0}{57}{}
-{70}{¿Qué ser embocación?}{}{-4}{lf2 0}{57}{}
+{68}{Hmm... Que interesante. Â¿Puedo preguntaros algo mÃ¡s?}{}{5}{}{46}{}
+{69}{Por favor, explicadme quÃ© es la invocaciÃ³n.}{}{5}{lf2 0}{57}{}
+{70}{Â¿QuÃ© ser embocaciÃ³n?}{}{-4}{lf2 0}{57}{}
 {71}{Eh... de acuerdo. Gacias.}{}{-4}{}{0}{}
 {72}{E:}{}{1}{}{0}{}
-{73}{¡Percibo a un estudiante de magia de invocación ante mí! ¡Os aplaudo por la elección de vuestros estudios, señor! ¡Oh!... Y también es un honor conoceros @pcname@.}{¡Percibo a una estudiante de magia de invocación ante mí! ¡Os aplaudo por la elección de vuestros estudios, señora! ¡Oh!... Y también es un honor conoceros @pcname@.}{}{}{}{lf4 1}
-{74}{Gracias. Eh... Yoinvoco no es vuestro nombre de pila, ¿verdad?}{}{5}{lf3 0}{65}{}
-{75}{Gracias señor. ¿Podéis explicarme algo más acerca de la magia de invocación?}{}{5}{lf2 0}{57}{}
+{73}{Â¡Percibo a un estudiante de magia de invocaciÃ³n ante mÃ­! Â¡Os aplaudo por la elecciÃ³n de vuestros estudios, seÃ±or! Â¡Oh!... Y tambiÃ©n es un honor conoceros @pcname@.}{Â¡Percibo a una estudiante de magia de invocaciÃ³n ante mÃ­! Â¡Os aplaudo por la elecciÃ³n de vuestros estudios, seÃ±ora! Â¡Oh!... Y tambiÃ©n es un honor conoceros @pcname@.}{}{}{}{lf4 1}
+{74}{Gracias. Eh... Yoinvoco no es vuestro nombre de pila, Â¿verdad?}{}{5}{lf3 0}{65}{}
+{75}{Gracias seÃ±or. Â¿PodÃ©is explicarme algo mÃ¡s acerca de la magia de invocaciÃ³n?}{}{5}{lf2 0}{57}{}
 {76}{Gracias Maestro.}{}{5}{}{0}{}
 {77}{E:}{}{1}{}{0}{}
-{78}{Veo que os habéis adquirido una gran experiencia en la Escuela de Invocación. ¡Bien hecho! ¡Os felicito! Decidme, ¿encontrasteis difícil dominar el hechizo de Invocar Familiar?}{Veo que os habéis adquirido una gran experiencia en la Escuela de Invocación. ¡Bien hecho! ¡Os felicito! Decidme, ¿encontrasteis difícil dominar el hechizo de Invocar Familiar?}{}{}{}{lf5 1}
-{79}{Fue algo innato señor.}{}{5}{gf2411 0, ma 30}{94}{}
-{80}{Me llevó algún tiempo, pero el esfuerzo mereció la pena.}{}{5}{gf2411 0, ma 30}{94}{}
-{81}{Muchísimo, señor. Sin embargo mi constitución ha resistido.}{}{5}{gf2411 0, ma 30}{94}{}
-{82}{Fue algo innato señor.}{}{5}{gf2411 0, ma -29}{89}{}
-{83}{Me llevó algún tiempo, pero el esfuerzo mereció la pena.}{}{5}{gf2411 0, ma -29}{89}{}
-{84}{Muchísimo, señor. Sin embargo mi constitución ha resistido.}{}{5}{gf2411 0, ma -29}{89}{}
-{85}{Fue algo innato señor.}{}{5}{gf2411 1}{46}{}
-{86}{Me llevó algún tiempo, pero el esfuerzo mereció la pena.}{}{5}{gf2411 1}{46}{}
-{87}{Muchísimo, señor. Sin embargo mi constitución ha resistido.}{}{5}{gf2411 1}{46}{}
+{78}{Veo que os habÃ©is adquirido una gran experiencia en la Escuela de InvocaciÃ³n. Â¡Bien hecho! Â¡Os felicito! Decidme, Â¿encontrasteis difÃ­cil dominar el hechizo de Invocar Familiar?}{Veo que os habÃ©is adquirido una gran experiencia en la Escuela de InvocaciÃ³n. Â¡Bien hecho! Â¡Os felicito! Decidme, Â¿encontrasteis difÃ­cil dominar el hechizo de Invocar Familiar?}{}{}{}{lf5 1}
+{79}{Fue algo innato seÃ±or.}{}{5}{gf2411 0, ma 30}{94}{}
+{80}{Me llevÃ³ algÃºn tiempo, pero el esfuerzo mereciÃ³ la pena.}{}{5}{gf2411 0, ma 30}{94}{}
+{81}{MuchÃ­simo, seÃ±or. Sin embargo mi constituciÃ³n ha resistido.}{}{5}{gf2411 0, ma 30}{94}{}
+{82}{Fue algo innato seÃ±or.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Me llevÃ³ algÃºn tiempo, pero el esfuerzo mereciÃ³ la pena.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{MuchÃ­simo, seÃ±or. Sin embargo mi constituciÃ³n ha resistido.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Fue algo innato seÃ±or.}{}{5}{gf2411 1}{46}{}
+{86}{Me llevÃ³ algÃºn tiempo, pero el esfuerzo mereciÃ³ la pena.}{}{5}{gf2411 1}{46}{}
+{87}{MuchÃ­simo, seÃ±or. Sin embargo mi constituciÃ³n ha resistido.}{}{5}{gf2411 1}{46}{}
 {88}{E:}{}{1}{}{0}{}
-{89}{Conocéis todos los hechizos de la escuela de Invocación, aunque vuestra aura mágica es débil. Es desconcertante. Si os esforzáis, estoy seguro de que conseguiréis elevarla hasta un nivel aceptable. Si lo hacéis, seré capaz de enseñaros más, @pcname@.}{Conocéis todos los hechizos de la escuela de Invocación, aunque vuestra aura mágica es débil. Es desconcertante. Si os esforzáis, estoy seguro de que conseguiréis elevarla hasta un nivel aceptable. Si lo hacéis, seré capaz de enseñaros más, @pcname@.}{}{}{}{lf8 1}
-{90}{Estoy intentando mantenerme equilibrado con respecto a la tecnología.}{}{5}{}{123}{re-2}
-{91}{He decidido hacer de la tecnología mi principal dedicación.}{}{5}{}{123}{re-5}
-{92}{Estoy trabajando para mejorar mis habilidades mágicas, señor.}{}{5}{}{46}{re+5}
+{89}{ConocÃ©is todos los hechizos de la escuela de InvocaciÃ³n, aunque vuestra aura mÃ¡gica es dÃ©bil. Es desconcertante. Si os esforzÃ¡is, estoy seguro de que conseguirÃ©is elevarla hasta un nivel aceptable. Si lo hacÃ©is, serÃ© capaz de enseÃ±aros mÃ¡s, @pcname@.}{ConocÃ©is todos los hechizos de la escuela de InvocaciÃ³n, aunque vuestra aura mÃ¡gica es dÃ©bil. Es desconcertante. Si os esforzÃ¡is, estoy seguro de que conseguirÃ©is elevarla hasta un nivel aceptable. Si lo hacÃ©is, serÃ© capaz de enseÃ±aros mÃ¡s, @pcname@.}{}{}{}{lf8 1}
+{90}{Estoy intentando mantenerme equilibrado con respecto a la tecnologÃ­a.}{}{5}{}{123}{re-2}
+{91}{He decidido hacer de la tecnologÃ­a mi principal dedicaciÃ³n.}{}{5}{}{123}{re-5}
+{92}{Estoy trabajando para mejorar mis habilidades mÃ¡gicas, seÃ±or.}{}{5}{}{46}{re+5}
 {93}{E:}{}{1}{}{0}{}
-{94}{Hmm... Tenéis un fuerte aura de magia en torno a vos... ¿Me pregunto si estaríais interesado en alcanzar la Maestría en Invocación?}{Hmm... Tenéis un fuerte aura de magia en torno a vos... ¿Me pregunto si estaríais interesada en alcanzar la Maestría en Invocación?}{}{}{}{lf6 1}
-{95}{¿Alcanzar la Maestría? ¿Y qué conlleva alcanzar ese título?}{}{5}{}{100}{}
-{96}{¿Qué necesito hacer?}{}{5}{}{100}{}
+{94}{Hmm... TenÃ©is un fuerte aura de magia en torno a vos... Â¿Me pregunto si estarÃ­ais interesado en alcanzar la MaestrÃ­a en InvocaciÃ³n?}{Hmm... TenÃ©is un fuerte aura de magia en torno a vos... Â¿Me pregunto si estarÃ­ais interesada en alcanzar la MaestrÃ­a en InvocaciÃ³n?}{}{}{}{lf6 1}
+{95}{Â¿Alcanzar la MaestrÃ­a? Â¿Y quÃ© conlleva alcanzar ese tÃ­tulo?}{}{5}{}{100}{}
+{96}{Â¿QuÃ© necesito hacer?}{}{5}{}{100}{}
 {97}{En este momento no, gracias.}{}{5}{}{46}{}
 {99}{E:}{}{1}{}{0}{}
-{100}{Alcanzar la Maestría requiere que paséis una difícil y peligrosa prueba. Aquellos que tienen éxito obtienen el título de Maestros, así como la habilidad de lanzar cualquier hechizo de la escuela de Invocación con la mitad del esfuerzo que requiere ahora. ¿Os interesa, @pcname@?}{Alcanzar la Maestría requiere que paséis una difícil y peligrosa prueba. Aquellos que tienen éxito obtienen el título de Maestros, así como la habilidad de lanzar cualquier hechizo de la escuela de Invocación con la mitad del esfuerzo que requiere ahora. ¿Os interesa, @pcname@?}{}{}{}{}
-{101}{Sí, señor.}{}{5}{}{105}{}
-{102}{Sí.}{}{5}{}{105}{}
+{100}{Alcanzar la MaestrÃ­a requiere que pasÃ©is una difÃ­cil y peligrosa prueba. Aquellos que tienen Ã©xito obtienen el tÃ­tulo de Maestros, asÃ­ como la habilidad de lanzar cualquier hechizo de la escuela de InvocaciÃ³n con la mitad del esfuerzo que requiere ahora. Â¿Os interesa, @pcname@?}{Alcanzar la MaestrÃ­a requiere que pasÃ©is una difÃ­cil y peligrosa prueba. Aquellos que tienen Ã©xito obtienen el tÃ­tulo de Maestros, asÃ­ como la habilidad de lanzar cualquier hechizo de la escuela de InvocaciÃ³n con la mitad del esfuerzo que requiere ahora. Â¿Os interesa, @pcname@?}{}{}{}{}
+{101}{SÃ­, seÃ±or.}{}{5}{}{105}{}
+{102}{SÃ­.}{}{5}{}{105}{}
 {103}{En este momento no, gracias.}{}{5}{}{46}{}
 {104}{E:}{}{1}{}{0}{}
-{105}{Sin embargo, debo advertiros...  Sólo podéis ganar la Maestría en una única escuela de magia.  ¿Queréis intentar pasar la prueba y alcanzar la Maestría en la escuela de magia de Invocación sobre todas las demás?}{Sin embargo, debo advertiros...  Sólo podéis ganar la Maestría en una única escuela de magia.  ¿Queréis intentar pasar la prueba y alcanzar la Maestría en la escuela de magia de Invocación sobre todas las demás?}{}{}{}{}
-{106}{Sí, me gustaría.}{}{5}{}{110}{}
-{107}{Lo pensaré.}{}{5}{}{46}{}
+{105}{Sin embargo, debo advertiros...  SÃ³lo podÃ©is ganar la MaestrÃ­a en una Ãºnica escuela de magia.  Â¿QuerÃ©is intentar pasar la prueba y alcanzar la MaestrÃ­a en la escuela de magia de InvocaciÃ³n sobre todas las demÃ¡s?}{Sin embargo, debo advertiros...  SÃ³lo podÃ©is ganar la MaestrÃ­a en una Ãºnica escuela de magia.  Â¿QuerÃ©is intentar pasar la prueba y alcanzar la MaestrÃ­a en la escuela de magia de InvocaciÃ³n sobre todas las demÃ¡s?}{}{}{}{}
+{106}{SÃ­, me gustarÃ­a.}{}{5}{}{110}{}
+{107}{Lo pensarÃ©.}{}{5}{}{46}{}
 {108}{En este momento no, gracias.}{}{5}{}{46}{}
 {109}{E:}{}{1}{}{0}{}
-{110}{Una excelente elección.  Tened.  [Se quita el medallón que tiene colgado del cuello]  Tomad este medallón.  Cuando estéis preparado para afrontar vuestra prueba, ponéoslo y atravesad el portal que está situado en el centro de esta habitación.  Esto supondrá el comienzo de vuestra prueba, os deseo mucha suerte, @pcname@.}{Una excelente elección.  Tened.  [Se quita el medallón que tiene colgado del cuello]  Tomad este medallón.  Cuando estéis preparada para afrontar vuestra prueba, ponéoslo y atravesad el portal que está situado en el centro de esta habitación.  Esto supondrá el comienzo de vuestra prueba, os deseo mucha suerte, @pcname@.}{}{}{}{in-2846, lf7 1, gf2411 1}
+{110}{Una excelente elecciÃ³n.  Tened.  [Se quita el medallÃ³n que tiene colgado del cuello]  Tomad este medallÃ³n.  Cuando estÃ©is preparado para afrontar vuestra prueba, ponÃ©oslo y atravesad el portal que estÃ¡ situado en el centro de esta habitaciÃ³n.  Esto supondrÃ¡ el comienzo de vuestra prueba, os deseo mucha suerte, @pcname@.}{Una excelente elecciÃ³n.  Tened.  [Se quita el medallÃ³n que tiene colgado del cuello]  Tomad este medallÃ³n.  Cuando estÃ©is preparada para afrontar vuestra prueba, ponÃ©oslo y atravesad el portal que estÃ¡ situado en el centro de esta habitaciÃ³n.  Esto supondrÃ¡ el comienzo de vuestra prueba, os deseo mucha suerte, @pcname@.}{}{}{}{in-2846, lf7 1, gf2411 1}
 {111}{Gracias.}{}{5}{}{0}{}
 {112}{A:}{}{5}{}{0}{}
 {113}{E:}{}{5}{}{0}{}
-{114}{Sí... Es difícil, en ocasiones, prepararse uno mismo para semejante reto. Cuando os sintáis adecuadamente preparado, continuad a través de los arcos situados en el corazón de Tulla. Recordad, debéis llevar puesto el medallón que creé para vos. }{Sí... Es difícil, en ocasiones, prepararse uno mismo para semejante reto. Cuando os sintáis adecuadamente preparada, continuad a través de los arcos situados en el corazón de Tulla. Recordad, debéis llevar puesto el medallón que creé para vos. }{}{}{}{}
-{115}{Terminaré de prepararme y llevaré a cabo la prueba. Adiós.}{}{5}{}{0}{}
-{116}{¡Voy a alcanzar la Maestría! Adiós.}{}{5}{}{0}{}
+{114}{SÃ­... Es difÃ­cil, en ocasiones, prepararse uno mismo para semejante reto. Cuando os sintÃ¡is adecuadamente preparado, continuad a travÃ©s de los arcos situados en el corazÃ³n de Tulla. Recordad, debÃ©is llevar puesto el medallÃ³n que creÃ© para vos. }{SÃ­... Es difÃ­cil, en ocasiones, prepararse uno mismo para semejante reto. Cuando os sintÃ¡is adecuadamente preparada, continuad a travÃ©s de los arcos situados en el corazÃ³n de Tulla. Recordad, debÃ©is llevar puesto el medallÃ³n que creÃ© para vos. }{}{}{}{}
+{115}{TerminarÃ© de prepararme y llevarÃ© a cabo la prueba. AdiÃ³s.}{}{5}{}{0}{}
+{116}{Â¡Voy a alcanzar la MaestrÃ­a! AdiÃ³s.}{}{5}{}{0}{}
 {117}{E:}{}{5}{}{0}{}
-{118}{¡Bien hecho! ¡Muy bien hecho @pcname@! Descubriréis que vuestro poder en nuestra escuela se ha duplicado. Notaréis que cuando lanzáis un hechizo, sólo os costará la mitad del esfuerzo, ahora que ya sois un Maestro. De nuevo, os felicito.}{¡Bien hecho! ¡Muy bien hecho @pcname@! Descubriréis que vuestro poder en nuestra escuela se ha duplicado. Notaréis que cuando lanzáis un hechizo, sólo os costará la mitad del esfuerzo, ahora que ya sois una Maestra. De nuevo, os felicito.}{}{}{}{lf9 1}
+{118}{Â¡Bien hecho! Â¡Muy bien hecho @pcname@! DescubrirÃ©is que vuestro poder en nuestra escuela se ha duplicado. NotarÃ©is que cuando lanzÃ¡is un hechizo, sÃ³lo os costarÃ¡ la mitad del esfuerzo, ahora que ya sois un Maestro. De nuevo, os felicito.}{Â¡Bien hecho! Â¡Muy bien hecho @pcname@! DescubrirÃ©is que vuestro poder en nuestra escuela se ha duplicado. NotarÃ©is que cuando lanzÃ¡is un hechizo, sÃ³lo os costarÃ¡ la mitad del esfuerzo, ahora que ya sois una Maestra. De nuevo, os felicito.}{}{}{}{lf9 1}
 {119}{Gracias Maestro.}{}{5}{}{0}{}
-{120}{Gracias señor Yoinvoco. ¿Puedo preguntaros algo más?}{}{5}{}{46}{}
+{120}{Gracias seÃ±or Yoinvoco. Â¿Puedo preguntaros algo mÃ¡s?}{}{5}{}{46}{}
 {121}{E:}{}{5}{}{0}{}
-{122}{[Mirando enfadado] ¡Bien! Veo que hay caballeros sin ningún sentido del humor.  ¡Realmente puedo arreglármelas sin vuestra compañía! ¡Adiós!}{[Mirando enfadado] ¡Bien! Veo que hay damas sin ningún sentido del humor.  ¡Realmente puedo arreglármelas sin vuestra compañía! ¡Adiós!}{}{}{}{}
-{123}{Oh... Comprendo. Siento escuchar que hemos perdido a alguien que, obviamente, tiene mucho talento. ¿Hay algo más que pueda hacer por vos mientras estáis aquí, @pcname@?}{Oh... Comprendo. Siento escuchar que hemos perdido a alguien que, obviamente, tiene mucho talento. ¿Hay algo más que pueda hacer por vos mientras estáis aquí, @pcname@?}{}{}{}{}
-{124}{He mejorado mis habilidades de invocación, Maestro Yoinvoco.}{}{5}{lf4 1, sc14 5, ma 30}{78}{}
-{125}{He aumentado mi aura mágica, Maestro Yoinvoco.}{}{5}{lf5 1, lf6 0, ma 30, gf2411 0}{94}{}
-{126}{Me interesaría alcanzar la Maestría en magia de invocación.}{}{5}{lf6 1, gf2411 0, ma30}{100}{}
-{127}{¡Yoinvoco! ¡No es posible que ése sea vuestro nombre real!, ¿verdad?}{}{5}{lf3 0}{65}{}
-{128}{Por favor, explicadme qué es la invocación.}{}{5}{lf2 0}{57}{}
+{122}{[Mirando enfadado] Â¡Bien! Veo que hay caballeros sin ningÃºn sentido del humor.  Â¡Realmente puedo arreglÃ¡rmelas sin vuestra compaÃ±Ã­a! Â¡AdiÃ³s!}{[Mirando enfadado] Â¡Bien! Veo que hay damas sin ningÃºn sentido del humor.  Â¡Realmente puedo arreglÃ¡rmelas sin vuestra compaÃ±Ã­a! Â¡AdiÃ³s!}{}{}{}{}
+{123}{Oh... Comprendo. Siento escuchar que hemos perdido a alguien que, obviamente, tiene mucho talento. Â¿Hay algo mÃ¡s que pueda hacer por vos mientras estÃ¡is aquÃ­, @pcname@?}{Oh... Comprendo. Siento escuchar que hemos perdido a alguien que, obviamente, tiene mucho talento. Â¿Hay algo mÃ¡s que pueda hacer por vos mientras estÃ¡is aquÃ­, @pcname@?}{}{}{}{}
+{124}{He mejorado mis habilidades de invocaciÃ³n, Maestro Yoinvoco.}{}{5}{lf4 1, sc14 5, ma 30}{78}{}
+{125}{He aumentado mi aura mÃ¡gica, Maestro Yoinvoco.}{}{5}{lf5 1, lf6 0, ma 30, gf2411 0}{94}{}
+{126}{Me interesarÃ­a alcanzar la MaestrÃ­a en magia de invocaciÃ³n.}{}{5}{lf6 1, gf2411 0, ma30}{100}{}
+{127}{Â¡Yoinvoco! Â¡No es posible que Ã©se sea vuestro nombre real!, Â¿verdad?}{}{5}{lf3 0}{65}{}
+{128}{Por favor, explicadme quÃ© es la invocaciÃ³n.}{}{5}{lf2 0}{57}{}
 {129}{No. Gracias por vuestro tiempo.}{}{5}{}{0}{}
 {130}{E:}{}{1}{}{0}{}
 

@@ -1,33 +1,33 @@
-{1}{¿Uh?  ¿Qué quieres tú?}{¿Uh?  ¿Qué quieres tú?}{}{}{}{}
-{2}{Estoy aquí para coger algo de cerveza, guardia.}{}{5}{qu1085 2}{7}{}
-{3}{Nada.  Lamento haberte molestado. Buenos días.}{}{5}{}{0}{}
+{1}{Â¿Uh?  Â¿QuÃ© quieres tÃº?}{Â¿Uh?  Â¿QuÃ© quieres tÃº?}{}{}{}{}
+{2}{Estoy aquÃ­ para coger algo de cerveza, guardia.}{}{5}{qu1085 2}{7}{}
+{3}{Nada.  Lamento haberte molestado. Buenos dÃ­as.}{}{5}{}{0}{}
 {4}{Uh... Yo venir coger cerveza...}{}{-4}{qu1085 2}{7}{}
 {5}{E:}{}{-4}{}{0}{}
-{7}{¿De verdad? [Va dando palmaditas a la pistola que lleva en la cadera.]  ¿Y quién te ha enviado a ti a por esa cerveza exactamente, chico de los recados?}{¿De verdad? [Va dando palmaditas a la pistola que lleva en la cadera.]  ¿Y quién te ha enviado a ti a por esa cerveza exactamente, chica de los recados?}{}{}{}{}
-{8}{La señora Miranda Lágrimas, maldito idiota...}{}{5}{}{}{co, fl 17}
-{9}{¿Quién va a ser?  Yo soy del Clan Maug...}{}{5}{ps 12, lf1 0}{27}{}
-{10}{¿Quién va a ser?  Yo soy del Clan Maug...}{}{5}{ps -11, lf1 0}{19}{}
-{11}{Nadie en particular.  Seguiré mi camino...}{}{5}{}{}{fl 15}
-{12}{Eh...  tú sólo dame cerveza, y yo no aplastaré tu cabeza...}{}{-4}{}{}{co, fl 17}
-{13}{Eh... nadie. Es sólo que tengo sed...}{}{-4}{}{}{fl 15}
-{15}{Bien, largo de aquí.  Y no quiero verte más por aquí tampoco...}{Bien, largo de aquí.  Y no quiero verte más por aquí tampoco...}{}{}{}{}
-{17}{¡Miranda Lágrimas!  ¡Tú eres de la banda de Pollock!  ¡Estás muerto!}{Miranda Lágrimas!  ¡Tú eres de la banda de Pollock!  ¡Estás muerta!}{}{}{}{}
-{19}{[Se te queda mirando.]  Yo no sé quien eres, desconocido.  Pero lo importante es que eres un terrible mentiroso.  Y ser parte del Clan Maug es casi la cosa más estúpida sobre la que un tipo puede mentir. Lárgate de aquí a toda leche, y quizá me olvide de contarle esto a nadie...}{[Se te queda mirando.]  Yo no sé quien eres, desconocida.  Pero lo importante es que eres una terrible mentirosa.  Y ser parte del Clan Maug es casi la cosa más estúpida sobre la que se puede mentir. Lárgate de aquí a toda leche, y quizá me olvide de contarle esto a nadie...}{}{}{}{lf1 1}
-{20}{Si TÚ ERES un miembro del Clan, entonces no hay de que preocuparse.}{}{5}{}{}{co, fl 25}
-{22}{Yo creer matar tú, ahora.}{}{-4}{}{}{co, fl 25}
+{7}{Â¿De verdad? [Va dando palmaditas a la pistola que lleva en la cadera.]  Â¿Y quiÃ©n te ha enviado a ti a por esa cerveza exactamente, chico de los recados?}{Â¿De verdad? [Va dando palmaditas a la pistola que lleva en la cadera.]  Â¿Y quiÃ©n te ha enviado a ti a por esa cerveza exactamente, chica de los recados?}{}{}{}{}
+{8}{La seÃ±ora Miranda LÃ¡grimas, maldito idiota...}{}{5}{}{}{co, fl 17}
+{9}{Â¿QuiÃ©n va a ser?  Yo soy del Clan Maug...}{}{5}{ps 12, lf1 0}{27}{}
+{10}{Â¿QuiÃ©n va a ser?  Yo soy del Clan Maug...}{}{5}{ps -11, lf1 0}{19}{}
+{11}{Nadie en particular.  SeguirÃ© mi camino...}{}{5}{}{}{fl 15}
+{12}{Eh...  tÃº sÃ³lo dame cerveza, y yo no aplastarÃ© tu cabeza...}{}{-4}{}{}{co, fl 17}
+{13}{Eh... nadie. Es sÃ³lo que tengo sed...}{}{-4}{}{}{fl 15}
+{15}{Bien, largo de aquÃ­.  Y no quiero verte mÃ¡s por aquÃ­ tampoco...}{Bien, largo de aquÃ­.  Y no quiero verte mÃ¡s por aquÃ­ tampoco...}{}{}{}{}
+{17}{Â¡Miranda LÃ¡grimas!  Â¡TÃº eres de la banda de Pollock!  Â¡EstÃ¡s muerto!}{Miranda LÃ¡grimas!  Â¡TÃº eres de la banda de Pollock!  Â¡EstÃ¡s muerta!}{}{}{}{}
+{19}{[Se te queda mirando.]  Yo no sÃ© quien eres, desconocido.  Pero lo importante es que eres un terrible mentiroso.  Y ser parte del Clan Maug es casi la cosa mÃ¡s estÃºpida sobre la que un tipo puede mentir. LÃ¡rgate de aquÃ­ a toda leche, y quizÃ¡ me olvide de contarle esto a nadie...}{[Se te queda mirando.]  Yo no sÃ© quien eres, desconocida.  Pero lo importante es que eres una terrible mentirosa.  Y ser parte del Clan Maug es casi la cosa mÃ¡s estÃºpida sobre la que se puede mentir. LÃ¡rgate de aquÃ­ a toda leche, y quizÃ¡ me olvide de contarle esto a nadie...}{}{}{}{lf1 1}
+{20}{Si TÃš ERES un miembro del Clan, entonces no hay de que preocuparse.}{}{5}{}{}{co, fl 25}
+{22}{Yo creer matar tÃº, ahora.}{}{-4}{}{}{co, fl 25}
 {23}{E:}{}{1}{}{0}{}
-{25}{Un estúpido comentario, compañero.  Ahora vas a morir...}{Un estúpido comentario, compañera.  Ahora vas a morir...}{}{}{}{}
-{27}{[Parece vacilar.]  Yo... eh... Tengo que decir que nunca te he visto por aquí, compañero.  ¿Eres nuevo en el Clan?}{[Parece vacilar.]  Yo... eh... Tengo que decir que nunca te he visto por aquí, compañera.  ¿Eres nueva en el Clan?}{}{}{}{}
-{28}{Sí... acabo de terminar los... Uh... ritos de iniciación...}{}{5}{}{19}{}
-{29}{Sí... Vengo directamente de parte del mismísimo Darian Maug...}{}{5}{}{32}{}
-{30}{Ya sabes como va esto... nadie conoce realmente a nadie aquí...}{}{5}{}{19}{}
-{32}{[Parece un poco inseguro.]  ¿De Maug en persona, eh?  Uh... ¿No vino él ya ayer a por una caja de cerveza...?}{[Parece un poco inseguro.]  ¿De Maug en persona, eh?  Uh... ¿No vino él ya ayer a por una caja de cerveza...?}{}{}{}{}
-{33}{Alguien la robó de su casa...}{}{5}{}{19}{}
-{34}{Creo que quería otra más, sólo por si acaso...}{}{5}{}{19}{}
-{35}{¿Es que no crees que Maug pueda beberse una caja de cerveza él solo?}{}{5}{}{37}{}
+{25}{Un estÃºpido comentario, compaÃ±ero.  Ahora vas a morir...}{Un estÃºpido comentario, compaÃ±era.  Ahora vas a morir...}{}{}{}{}
+{27}{[Parece vacilar.]  Yo... eh... Tengo que decir que nunca te he visto por aquÃ­, compaÃ±ero.  Â¿Eres nuevo en el Clan?}{[Parece vacilar.]  Yo... eh... Tengo que decir que nunca te he visto por aquÃ­, compaÃ±era.  Â¿Eres nueva en el Clan?}{}{}{}{}
+{28}{SÃ­... acabo de terminar los... Uh... ritos de iniciaciÃ³n...}{}{5}{}{19}{}
+{29}{SÃ­... Vengo directamente de parte del mismÃ­simo Darian Maug...}{}{5}{}{32}{}
+{30}{Ya sabes como va esto... nadie conoce realmente a nadie aquÃ­...}{}{5}{}{19}{}
+{32}{[Parece un poco inseguro.]  Â¿De Maug en persona, eh?  Uh... Â¿No vino Ã©l ya ayer a por una caja de cerveza...?}{[Parece un poco inseguro.]  Â¿De Maug en persona, eh?  Uh... Â¿No vino Ã©l ya ayer a por una caja de cerveza...?}{}{}{}{}
+{33}{Alguien la robÃ³ de su casa...}{}{5}{}{19}{}
+{34}{Creo que querÃ­a otra mÃ¡s, sÃ³lo por si acaso...}{}{5}{}{19}{}
+{35}{Â¿Es que no crees que Maug pueda beberse una caja de cerveza Ã©l solo?}{}{5}{}{37}{}
 {37}{No... Claro que no... digo...}{No... Claro que no... digo...}{}{}{}{}
-{38}{Mejor déjame entrar ya, guardia...}{}{5}{}{40}{}
-{40}{Vale, aquí esta la llave.  [Te da una llave, inclinándose hacia ti.]  Oye, ¿podemos hacer que esto quede entre tú y yo?  Maug no se toma alegremente que la gente cuestione sus hábitos de bebida, ¿entiendes lo que quiero decir?}{Vale, aquí esta la llave.  [Te da una llave, inclinándose hacia ti.]  Oye, ¿podemos hacer que esto quede entre tú y yo?  Maug no se toma alegremente que la gente cuestione sus hábitos de bebida, ¿entiendes lo que quiero decir?}{}{}{}{in -4411}
-{41}{Por supuesto, buen hombre.  Tus secretos están a salvo conmigo...}{}{5}{}{}{fl 43}
-{43}{Gracias, compañero.  Te lo agradezco...}{Gracias, compañera.  Te lo agradezco...}{}{}{}{}
+{38}{Mejor dÃ©jame entrar ya, guardia...}{}{5}{}{40}{}
+{40}{Vale, aquÃ­ esta la llave.  [Te da una llave, inclinÃ¡ndose hacia ti.]  Oye, Â¿podemos hacer que esto quede entre tÃº y yo?  Maug no se toma alegremente que la gente cuestione sus hÃ¡bitos de bebida, Â¿entiendes lo que quiero decir?}{Vale, aquÃ­ esta la llave.  [Te da una llave, inclinÃ¡ndose hacia ti.]  Oye, Â¿podemos hacer que esto quede entre tÃº y yo?  Maug no se toma alegremente que la gente cuestione sus hÃ¡bitos de bebida, Â¿entiendes lo que quiero decir?}{}{}{}{in -4411}
+{41}{Por supuesto, buen hombre.  Tus secretos estÃ¡n a salvo conmigo...}{}{5}{}{}{fl 43}
+{43}{Gracias, compaÃ±ero.  Te lo agradezco...}{Gracias, compaÃ±era.  Te lo agradezco...}{}{}{}{}
 

@@ -1,33 +1,33 @@
-{1}{Psst...  Ehh...  ven aquí...  Tengo algo para ti.}{Psst...  Ehh señora...  ven aquí...  Tengo algo para ti.}{}{}{}{}
-{2}{¿Sí? ¿Qué es?}{}{5}{}{5}{}
+{1}{Psst...  Ehh...  ven aquÃ­...  Tengo algo para ti.}{Psst...  Ehh seÃ±ora...  ven aquÃ­...  Tengo algo para ti.}{}{}{}{}
+{2}{Â¿SÃ­? Â¿QuÃ© es?}{}{5}{}{5}{}
 {3}{E:}{}{1}{}{-4}{lf 15 1}
-{4}{¿Qué quieres?}{}{-4}{}{5}{}
-{5}{Los Clandestinos tienen un trabajo para ti.  ¿Estás disponible?}{Los Clandestinos tienen un trabajo para ti.  ¿Estás disponible?}{}{}{}{}
-{6}{Lo estoy. ¿Qué quieres que haga?}{}{5}{}{18}{}
-{7}{¿Subterráneo?}{}{5}{}{12}{}
+{4}{Â¿QuÃ© quieres?}{}{-4}{}{5}{}
+{5}{Los Clandestinos tienen un trabajo para ti.  Â¿EstÃ¡s disponible?}{Los Clandestinos tienen un trabajo para ti.  Â¿EstÃ¡s disponible?}{}{}{}{}
+{6}{Lo estoy. Â¿QuÃ© quieres que haga?}{}{5}{}{18}{}
+{7}{Â¿SubterrÃ¡neo?}{}{5}{}{12}{}
 {8}{No.  No lo estoy.}{}{5}{}{-4}{lf 15 1, fl 23}
 {9}{No.  Yo no poder hacer ahora.}{}{-4}{}{-4}{lf 15 1, fl 23}
-{10}{Sí.  Yo estar.  ¿Qué querer que haga?}{}{-4}{}{18}{}
-{11}{¿Con-destinos?}{}{-4}{}{12}{}
+{10}{SÃ­.  Yo estar.  Â¿QuÃ© querer que haga?}{}{-4}{}{18}{}
+{11}{Â¿Con-destinos?}{}{-4}{}{12}{}
 {12}{..."Ladrones"...}{..."Ladrones"...}{}{}{}{}
-{13}{¡Oh!  Perdona...  No me lo suponía.  ¿Qué quieres que haga?}{}{5}{}{18}{}
-{14}{Yo no tener claro seguir tú...}{}{5}{}{-4}{lf 15 1, fl 17}
-{15}{¡Oh sí...! ¿Qué querer tú que yo hacer?}{}{-4}{}{18}{}
-{16}{Uh...  ¿Qué?}{}{-4}{}{-4}{lf 15 1, fl 17}
-{17}{Uh...  No importa.  Adiós.}{Uh...  No importa.  Adiós.}{}{}{}{}
-{18}{Los Clandestinos han conseguido un montón de joyas.  Son verdaderamente especiales.  Han sido talladas de una forma que hace que los tecnos se vuelvan locos por ellas.  El robo a mano armada fue un poco chapuzas...  y ahora son artículos "quemados".  Pedimos tu ayuda para que no tengan que pasar por los conductos normales...  ¿Podrías entregarlas tú?}{Los Clandestinos han conseguido un montón de joyas.  Son verdaderamente especiales.  Han sido talladas de una forma que hace que los tecnos se vuelvan locos por ellas.  El robo a mano armada fue un poco chapuzas...  y ahora son artículos "quemados".  Pedimos tu ayuda para que no tengan que pasar por los conductos normales...  ¿Podrías entregarlas tú?}{}{}{}{qu1124 1}
-{19}{Sí. }{}{5}{}{24}{}
+{13}{Â¡Oh!  Perdona...  No me lo suponÃ­a.  Â¿QuÃ© quieres que haga?}{}{5}{}{18}{}
+{14}{Yo no tener claro seguir tÃº...}{}{5}{}{-4}{lf 15 1, fl 17}
+{15}{Â¡Oh sÃ­...! Â¿QuÃ© querer tÃº que yo hacer?}{}{-4}{}{18}{}
+{16}{Uh...  Â¿QuÃ©?}{}{-4}{}{-4}{lf 15 1, fl 17}
+{17}{Uh...  No importa.  AdiÃ³s.}{Uh...  No importa.  AdiÃ³s.}{}{}{}{}
+{18}{Los Clandestinos han conseguido un montÃ³n de joyas.  Son verdaderamente especiales.  Han sido talladas de una forma que hace que los tecnos se vuelvan locos por ellas.  El robo a mano armada fue un poco chapuzas...  y ahora son artÃ­culos "quemados".  Pedimos tu ayuda para que no tengan que pasar por los conductos normales...  Â¿PodrÃ­as entregarlas tÃº?}{Los Clandestinos han conseguido un montÃ³n de joyas.  Son verdaderamente especiales.  Han sido talladas de una forma que hace que los tecnos se vuelvan locos por ellas.  El robo a mano armada fue un poco chapuzas...  y ahora son artÃ­culos "quemados".  Pedimos tu ayuda para que no tengan que pasar por los conductos normales...  Â¿PodrÃ­as entregarlas tÃº?}{}{}{}{qu1124 1}
+{19}{SÃ­. }{}{5}{}{24}{}
 {20}{Lo siento, debo negarme.}{}{5}{}{-4}{lf 15 1, fl 23}
 {21}{Vale.  Yo hacer.}{}{-4}{}{24}{}
 {22}{No.  Yo no poder hacer ahora.}{}{-4}{}{-4}{lf 15 1, fl 23}
-{23}{Tomamos nota de tu falta de lealtad.  [Mira a todas partes con recelo]  Adiós.}{Tomamos nota de tu falta de lealtad.  [Mira a todas partes con recelo]  Adiós.}{}{}{}{}
+{23}{Tomamos nota de tu falta de lealtad.  [Mira a todas partes con recelo]  AdiÃ³s.}{Tomamos nota de tu falta de lealtad.  [Mira a todas partes con recelo]  AdiÃ³s.}{}{}{}{}
 {24}{Toma.  Lleva esta bolsa a Adam Maxwell.  Vive en Caladon. }{Toma.  Lleva esta bolsa a Adam Maxwell.  Vive en Caladon. }{}{}{}{in -5666, qu1124 2}
 {25}{Puedes contar conmigo.}{}{5}{}{-4}{lf 15 1, fl 29}
-{26}{Uh... ¿En Caladon?}{}{5}{}{-4}{lf 15 1, fl 29}
+{26}{Uh... Â¿En Caladon?}{}{5}{}{-4}{lf 15 1, fl 29}
 {27}{Vale.  Yo llevar.}{}{-4}{}{-4}{lf 15 1, fl 29}
-{28}{Uh...  ¿Cómo yo dar con ella?}{}{-4}{}{-4}{lf 15 1, fl 29}
-{29}{Tú ve simplemente a Caladon.  Ya le encontrarás.  Tengo que irme.  No deberían verme en tu compañía.  Adiós.}{Tú ve simplemente a Caladon.  Ya le encontrarás.  Tengo que irme.  No deberían verme en tu compañía.  Adiós.}{}{}{}{}
-{30}{¡Aguanta el tipo! ¡Actúa como siempre! ¡Deja de fastidiarme!}{¡Aguanta el tipo! ¡Actúa como siempre! ¡Deja de fastidiarme!}{}{}{}{}
+{28}{Uh...  Â¿CÃ³mo yo dar con ella?}{}{-4}{}{-4}{lf 15 1, fl 29}
+{29}{TÃº ve simplemente a Caladon.  Ya le encontrarÃ¡s.  Tengo que irme.  No deberÃ­an verme en tu compaÃ±Ã­a.  AdiÃ³s.}{TÃº ve simplemente a Caladon.  Ya le encontrarÃ¡s.  Tengo que irme.  No deberÃ­an verme en tu compaÃ±Ã­a.  AdiÃ³s.}{}{}{}{}
+{30}{Â¡Aguanta el tipo! Â¡ActÃºa como siempre! Â¡Deja de fastidiarme!}{Â¡Aguanta el tipo! Â¡ActÃºa como siempre! Â¡Deja de fastidiarme!}{}{}{}{}
 {31}{}{}{}{}{}{}
 {32}{}{}{}{}{}{}
 {33}{}{}{}{}{}{}

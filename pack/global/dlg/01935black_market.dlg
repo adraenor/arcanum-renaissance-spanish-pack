@@ -1,4 +1,4 @@
-{1}{¿Sí amigo? ¿Hay algo que pueda hacer por ti?}{¿Sí amiga? ¿Hay algo que pueda hacer por ti?}{}{}{}{}
+{1}{Â¿SÃ­ amigo? Â¿Hay algo que pueda hacer por ti?}{Â¿SÃ­ amiga? Â¿Hay algo que pueda hacer por ti?}{}{}{}{}
 {2}{B:}{}{1}{rp1001}{0}{}
 {3}{B:}{}{1}{lf10 1, rp-1001}{0}{}
 {4}{Comerciemos.}{}{5}{rp-1001, al 51, lf1 0}{}{fl 23}
@@ -15,47 +15,47 @@
 {17}{Nosotros cambiar cosas.}{}{-4}{gf2387 1}{}{co, fl 63}
 {18}{Nosotros hablar.}{}{-4}{rp1001}{48}{}
 {19}{Nosotros hablar.}{}{-4}{lf10 1, rp-1001}{48}{}
-{20}{¿Me entrenaríais para ser Hábil en Puñalada?}{}{5}{tr4-1}{0}{et4 53}
-{21}{Mí querer ser BUEN Trinchador de gente por espalda.}{}{-4}{tr4-1}{0}{et4 53}
+{20}{Â¿Me entrenarÃ­ais para ser HÃ¡bil en PuÃ±alada?}{}{5}{tr4-1}{0}{et4 53}
+{21}{MÃ­ querer ser BUEN Trinchador de gente por espalda.}{}{-4}{tr4-1}{0}{et4 53}
 {22}{E:}{}{1}{}{0}{}
-{23}{Aquí no tengo nada que os interese, señor.  Adiós.}{Aquí no tengo nada que os interese, señora.  Adiós.}{}{}{}{}
-{24}{Yo soy muy selectivo con mi clientela, señor.  Mi inventario es altamente..."especializado".}{Yo soy muy selectivo con mi clientela, señora.  Mi inventario es altamente..."especializado".}{}{}{}{lf2 1}
+{23}{AquÃ­ no tengo nada que os interese, seÃ±or.  AdiÃ³s.}{AquÃ­ no tengo nada que os interese, seÃ±ora.  AdiÃ³s.}{}{}{}{}
+{24}{Yo soy muy selectivo con mi clientela, seÃ±or.  Mi inventario es altamente..."especializado".}{Yo soy muy selectivo con mi clientela, seÃ±ora.  Mi inventario es altamente..."especializado".}{}{}{}{lf2 1}
 {25}{He estado buscando ciertos productos muy... "especializados".}{}{5}{}{30}{}
-{26}{¿Qué queréis decir con especializado?}{}{5}{}{}{fl 47}
-{27}{Uh...  Yo querer cosas de ésas...}{}{-4}{}{30}{}
-{28}{Uh... ¿Qué querer decir tú?}{}{-4}{}{}{fl 47}
+{26}{Â¿QuÃ© querÃ©is decir con especializado?}{}{5}{}{}{fl 47}
+{27}{Uh...  Yo querer cosas de Ã©sas...}{}{-4}{}{30}{}
+{28}{Uh... Â¿QuÃ© querer decir tÃº?}{}{-4}{}{}{fl 47}
 {29}{E:}{}{1}{}{0}{}
-{30}{Tengo muchos artículos que serían difíciles de obtener por los... canales "ordinarios".  La discreción es una cualidad muy preciada para mí.}{Tengo muchos artículos que serían difíciles de obtener por los... canales "ordinarios".  La discreción es una cualidad muy preciada para mí.}{}{}{}{}
+{30}{Tengo muchos artÃ­culos que serÃ­an difÃ­ciles de obtener por los... canales "ordinarios".  La discreciÃ³n es una cualidad muy preciada para mÃ­.}{Tengo muchos artÃ­culos que serÃ­an difÃ­ciles de obtener por los... canales "ordinarios".  La discreciÃ³n es una cualidad muy preciada para mÃ­.}{}{}{}{}
 {31}{Entiendo.}{}{5}{}{36}{}
-{32}{Ah...  ¿Así que vendéis artículos robados?}{}{5}{}{}{fl 47}
-{33}{¡Valen!}{}{-4}{}{36}{}
-{34}{Oh... ¿Tú tener cosas robadas?}{}{-4}{}{}{fl 47}
+{32}{Ah...  Â¿AsÃ­ que vendÃ©is artÃ­culos robados?}{}{5}{}{}{fl 47}
+{33}{Â¡Valen!}{}{-4}{}{36}{}
+{34}{Oh... Â¿TÃº tener cosas robadas?}{}{-4}{}{}{fl 47}
 {35}{E:}{}{1}{}{0}{}
-{36}{Deberíais saber que las consecuencias por divulgar falsos rumores sobre mis mercancías son nefastas...}{Deberíais saber que las consecuencias por divulgar falsos rumores sobre mis mercancías son nefastas...}{}{}{}{}
-{37}{Tendré más discreción, señor.}{}{5}{}{42}{}
-{38}{¿Soléis amenazar a vuestros clientes, señor?}{}{5}{}{}{fl 47}
-{39}{¡Yo no hablar sobre donde yo conseguir cosas!}{}{-4}{}{42}{}
-{40}{Uh...  ¿Cuálo?}{}{-4}{}{}{fl 47}
+{36}{DeberÃ­ais saber que las consecuencias por divulgar falsos rumores sobre mis mercancÃ­as son nefastas...}{DeberÃ­ais saber que las consecuencias por divulgar falsos rumores sobre mis mercancÃ­as son nefastas...}{}{}{}{}
+{37}{TendrÃ© mÃ¡s discreciÃ³n, seÃ±or.}{}{5}{}{42}{}
+{38}{Â¿SolÃ©is amenazar a vuestros clientes, seÃ±or?}{}{5}{}{}{fl 47}
+{39}{Â¡Yo no hablar sobre donde yo conseguir cosas!}{}{-4}{}{42}{}
+{40}{Uh...  Â¿CuÃ¡lo?}{}{-4}{}{}{fl 47}
 {41}{E:}{}{1}{}{0}{}
-{42}{Creo que vamos a trabajar bien juntos @pcname@.  ¿En qué puedo ayudaros?}{Creo que vamos a trabajar bien juntos @pcname@.  ¿En qué puedo ayudaros?}{}{}{}{lf10 1}
+{42}{Creo que vamos a trabajar bien juntos @pcname@.  Â¿En quÃ© puedo ayudaros?}{Creo que vamos a trabajar bien juntos @pcname@.  Â¿En quÃ© puedo ayudaros?}{}{}{}{lf10 1}
 {43}{B:}{}{1}{}{48}{}
-{44}{¿Me entrenaríais para ser Hábil en Puñalada?}{}{5}{tr4 1, tr4-1, sk4 10}{53}{}
-{45}{¡Mí querer ser BUEN Trinchador de gente por la espalda!}{}{-4}{tr4 1, tr4-1, sk4 10}{53}{}
+{44}{Â¿Me entrenarÃ­ais para ser HÃ¡bil en PuÃ±alada?}{}{5}{tr4 1, tr4-1, sk4 10}{53}{}
+{45}{Â¡MÃ­ querer ser BUEN Trinchador de gente por la espalda!}{}{-4}{tr4 1, tr4-1, sk4 10}{53}{}
 {46}{E:}{}{1}{}{0}{}
-{47}{Me temo que no tengo nada que os interese aquí. ¡Adiós!}{Me temo que no tengo nada que os interese aquí. ¡Adiós!}{}{}{}{lf1 1}
-{48}{¿Hay algo que pueda hacer por vos, señor?}{¿Hay algo que pueda hacer por vos, señora?}{}{}{}{}
-{49}{¿Me entrenaríais para ser Hábil en Puñalada?}{}{5}{tr4 1, tr4-1, sk4 10}{53}{}
-{50}{¡Mí querer ser BUEN Trinchador de gente por la espalda!}{}{-4}{tr4 1, tr4-1, sk4 10}{53}{}
+{47}{Me temo que no tengo nada que os interese aquÃ­. Â¡AdiÃ³s!}{Me temo que no tengo nada que os interese aquÃ­. Â¡AdiÃ³s!}{}{}{}{lf1 1}
+{48}{Â¿Hay algo que pueda hacer por vos, seÃ±or?}{Â¿Hay algo que pueda hacer por vos, seÃ±ora?}{}{}{}{}
+{49}{Â¿Me entrenarÃ­ais para ser HÃ¡bil en PuÃ±alada?}{}{5}{tr4 1, tr4-1, sk4 10}{53}{}
+{50}{Â¡MÃ­ querer ser BUEN Trinchador de gente por la espalda!}{}{-4}{tr4 1, tr4-1, sk4 10}{53}{}
 {51}{B:}{}{1}{}{48}{}
 {52}{E:}{}{1}{}{0}{}
-{53}{Sí... Soy capaz de entrenaros para ser Hábil en Puñalada.  Eso os costará 500 monedas.}{Sí... Soy capaz de entrenaros para ser Hábil en Puñalada.  Eso os costará 500 monedas.}{}{}{}{}
+{53}{SÃ­... Soy capaz de entrenaros para ser HÃ¡bil en PuÃ±alada.  Eso os costarÃ¡ 500 monedas.}{SÃ­... Soy capaz de entrenaros para ser HÃ¡bil en PuÃ±alada.  Eso os costarÃ¡ 500 monedas.}{}{}{}{}
 {54}{Eso es aceptable.  [Le das las monedas.]}{}{5}{$$500}{59}{}
-{55}{"Adquiriré" unas cuantas monedas más y volveré.  Adiós.}{}{5}{$$-499}{0}{}
+{55}{"AdquirirÃ©" unas cuantas monedas mÃ¡s y volverÃ©.  AdiÃ³s.}{}{5}{$$-499}{0}{}
 {56}{Eso bien.  [Le das las monedas.]}{}{-4}{$$500}{59}{}
-{57}{Yo necesitar más monedas.  ¡Entonces volver!}{}{-4}{$$-499}{0}{}
+{57}{Yo necesitar mÃ¡s monedas.  Â¡Entonces volver!}{}{-4}{$$-499}{0}{}
 {58}{F:}{}{1}{}{0}{}
-{59}{[Coge las monedas que le ofreces. Durante un rato te explica nuevas formas y técnicas.]  Ahora sois Hábil en Puñalada.  Si deseáis obtener la Maestría, debéis buscar al Dr. Edmund Craig. Desgraciadamente, anda escondiéndose después de, uh, el último "incidente" que salió en la prensa, así que no puedo deciros donde encontrarlo. Buena suerte, señor.}{[Coge las monedas que le ofreces. Durante un rato te explica nuevas formas y técnicas.]  Ahora sois Hábil en Puñalada.  Si deseáis obtener la Maestría, debéis buscar al Dr. Edmund Craig. Desgraciadamente, anda escondiéndose después de, uh, el último "incidente" que salió en la prensa, así que no puedo deciros donde encontrarlo. Buena suerte, señora.}{}{}{}{$$-500, tr4 2, ru2166}
+{59}{[Coge las monedas que le ofreces. Durante un rato te explica nuevas formas y tÃ©cnicas.]  Ahora sois HÃ¡bil en PuÃ±alada.  Si deseÃ¡is obtener la MaestrÃ­a, debÃ©is buscar al Dr. Edmund Craig. Desgraciadamente, anda escondiÃ©ndose despuÃ©s de, uh, el Ãºltimo "incidente" que saliÃ³ en la prensa, asÃ­ que no puedo deciros donde encontrarlo. Buena suerte, seÃ±or.}{[Coge las monedas que le ofreces. Durante un rato te explica nuevas formas y tÃ©cnicas.]  Ahora sois HÃ¡bil en PuÃ±alada.  Si deseÃ¡is obtener la MaestrÃ­a, debÃ©is buscar al Dr. Edmund Craig. Desgraciadamente, anda escondiÃ©ndose despuÃ©s de, uh, el Ãºltimo "incidente" que saliÃ³ en la prensa, asÃ­ que no puedo deciros donde encontrarlo. Buena suerte, seÃ±ora.}{}{}{}{$$-500, tr4 2, ru2166}
 {60}{Gracias.}{}{5}{}{0}{}
-{61}{¡Graszcias!}{}{-4}{}{0}{}
-{63}{Los Clandestinos quieren que te de un "mensaje". ¡Asesino!}{Los Clandestinos quieren que te de un "mensaje". ¡Asesina!}{}{}{}{}
+{61}{Â¡Graszcias!}{}{-4}{}{0}{}
+{63}{Los Clandestinos quieren que te de un "mensaje". Â¡Asesino!}{Los Clandestinos quieren que te de un "mensaje". Â¡Asesina!}{}{}{}{}
 

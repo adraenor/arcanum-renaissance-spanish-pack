@@ -1,188 +1,188 @@
 {1}{G:}{G:}{}{}{}{ }
 {2}{W:}{}{5}{re 41, lf1 0}{21}{lf1 1 }
-{3}{¿Puedo haceros unas preguntas?}{}{5}{lf1 1, re41}{81}{ }
+{3}{Â¿Puedo haceros unas preguntas?}{}{5}{lf1 1, re41}{81}{ }
 {4}{Lo lamento, pero vuestro hermano ha muerto.}{}{5}{gf2193 1, lf3 0, lf1 1}{221}{lf3 1 }
-{6}{Por favor, disculpad mi intromisión, señor.}{}{5}{re-40, ch-13}{330}{re41 }
-{7}{¿Perdón? Creo que no os he entendido bien...}{}{5}{re-40, ch14, lf1 0}{301}{re50, lf1 1 }
-{8}{¿Perdón? Creo que no os he entendido bien...}{}{5}{re-40, ch14, lf1 1}{311}{re50 }
+{6}{Por favor, disculpad mi intromisiÃ³n, seÃ±or.}{}{5}{re-40, ch-13}{330}{re41 }
+{7}{Â¿PerdÃ³n? Creo que no os he entendido bien...}{}{5}{re-40, ch14, lf1 0}{301}{re50, lf1 1 }
+{8}{Â¿PerdÃ³n? Creo que no os he entendido bien...}{}{5}{re-40, ch14, lf1 1}{311}{re50 }
 {9}{He decidido buscar a vuestro hermano.}{}{5}{qu1091 1, lf10 0}{320}{qu1091 2, lf10 1 }
 {10}{Lo lamento, pero vuestro hermano ha muerto.}{}{5}{gf2194 1, lf3 0, lf1 1}{221}{lf3 1 }
-{11}{He matado a hombres sólo por hablarme en ese tono.}{}{5}{re-40, sk2 15, lf1 0}{291}{re+15, lf1 1 }
-{12}{He matado a hombres sólo por hablarme en ese tono.}{}{5}{re-40, sk13 15, sk2 -14, lf1 0}{291}{re+15, lf1 1 }
-{13}{He matado a hombres sólo por hablarme en ese tono.}{}{5}{re-40, sk13 -14, sk2 -14}{201}{re-10 }
-{14}{He averiguado cómo murió Erland.}{}{5}{lf4 1, lf5 0, lf1 1, ru2137}{261}{ }
+{11}{He matado a hombres sÃ³lo por hablarme en ese tono.}{}{5}{re-40, sk2 15, lf1 0}{291}{re+15, lf1 1 }
+{12}{He matado a hombres sÃ³lo por hablarme en ese tono.}{}{5}{re-40, sk13 15, sk2 -14, lf1 0}{291}{re+15, lf1 1 }
+{13}{He matado a hombres sÃ³lo por hablarme en ese tono.}{}{5}{re-40, sk13 -14, sk2 -14}{201}{re-10 }
+{14}{He averiguado cÃ³mo muriÃ³ Erland.}{}{5}{lf4 1, lf5 0, lf1 1, ru2137}{261}{ }
 {15}{He hablado con vuestro hermano.}{}{5}{qu1091 4, gf2193 0, gf2194 0}{350}{ }
-{16}{Todavía no he hablado con vuestro hermano.}{}{5}{qb1091 2, gf2193 0, gf2194 0, lf10 1}{420}{ }
-{17}{¿Podéis entrenarme para ser Hábil en Desarmar Trampas?}{}{5}{tr15 -1, lf1 1}{81}{et15 430 }
+{16}{TodavÃ­a no he hablado con vuestro hermano.}{}{5}{qb1091 2, gf2193 0, gf2194 0, lf10 1}{420}{ }
+{17}{Â¿PodÃ©is entrenarme para ser HÃ¡bil en Desarmar Trampas?}{}{5}{tr15 -1, lf1 1}{81}{et15 430 }
 {20}{E:}{}{1}{}{0}{ }
-{21}{Me conocen como Thrayne Corazón de Hierro. ¿Y vos sois...?}{Me conocen como Thrayne Corazón de Hierro. ¿Y vos sois...?}{}{}{}{ }
+{21}{Me conocen como Thrayne CorazÃ³n de Hierro. Â¿Y vos sois...?}{Me conocen como Thrayne CorazÃ³n de Hierro. Â¿Y vos sois...?}{}{}{}{ }
 {22}{Me llamo @pcname@.}{}{5}{gf1046 1}{31}{re+15 }
 {23}{Me llamo @pcname@.}{}{5}{gf1039 1, gf1046 0}{41}{re+10 }
 {24}{Me llamo @pcname@.}{}{5}{gf1046 0, gf1039 0}{51}{ }
-{31}{Sí, he oído vuestro nombre. Sois el viajero que trajo a Thorvald de vuelta. Estamos en deuda con vos, como sin duda ya sabréis.}{Sí, he oído vuestro nombre. Sois la viajera que trajo a Thorvald de vuelta. Estamos en deuda con vos, como sin duda ya sabréis.}{}{}{}{ }
-{32}{En ese caso, ¿puedo haceros unas preguntas?}{}{5}{}{81}{ }
-{33}{¿Podéis entrenarme para ser Hábil en Desarmar Trampas?}{}{5}{tr15 -1}{81}{et15 430 }
+{31}{SÃ­, he oÃ­do vuestro nombre. Sois el viajero que trajo a Thorvald de vuelta. Estamos en deuda con vos, como sin duda ya sabrÃ©is.}{SÃ­, he oÃ­do vuestro nombre. Sois la viajera que trajo a Thorvald de vuelta. Estamos en deuda con vos, como sin duda ya sabrÃ©is.}{}{}{}{ }
+{32}{En ese caso, Â¿puedo haceros unas preguntas?}{}{5}{}{81}{ }
+{33}{Â¿PodÃ©is entrenarme para ser HÃ¡bil en Desarmar Trampas?}{}{5}{tr15 -1}{81}{et15 430 }
 {40}{Os agradezco el elogio, pero debo seguir mi camino.}{}{5}{}{131}{ }
-{41}{Sí, he oído vuestro nombre. Sois el viajero que nos trajo noticias sobre la situación de Thorvald. Estamos en deuda con vos, como sin duda ya sabréis.}{Sí, he oído vuestro nombre. Sois la viajera que nos trajo noticias sobre la situación de Thorvald. Estamos en deuda con vos, como sin duda ya sabréis.}{}{}{}{ }
-{42}{En ese caso, ¿puedo haceros unas preguntas?}{}{5}{}{81}{ }
+{41}{SÃ­, he oÃ­do vuestro nombre. Sois el viajero que nos trajo noticias sobre la situaciÃ³n de Thorvald. Estamos en deuda con vos, como sin duda ya sabrÃ©is.}{SÃ­, he oÃ­do vuestro nombre. Sois la viajera que nos trajo noticias sobre la situaciÃ³n de Thorvald. Estamos en deuda con vos, como sin duda ya sabrÃ©is.}{}{}{}{ }
+{42}{En ese caso, Â¿puedo haceros unas preguntas?}{}{5}{}{81}{ }
 {50}{Os agradezco el elogio, pero debo seguir mi camino.}{}{5}{}{131}{ }
-{51}{Bueno, @pcname@, ¿qué os trae por nuestro clan? No tenemos muchos visitantes, en los tiempos que corren.}{Bueno, @pcname@, ¿qué os trae por nuestro clan? No tenemos muchos visitantes, en los tiempos que corren.}{}{}{}{ }
-{52}{¿Y eso por qué?}{}{5}{ra-1}{61}{ }
-{53}{¿Puedo haceros unas preguntas?}{}{5}{}{81}{ }
-{54}{¿Y eso por qué?}{}{5}{ra1}{71}{ }
-{60}{Me quedaría a charlar, pero debo seguir mi camino.}{}{5}{}{131}{ }
-{61}{Desde que... [Empieza a decir algo, pero obviamente se lo piensa mejor.] Nosotros nos hemos mantenido apartados desde que los humanos robaron nuestra tecnología. ¡Son como niños con el poder de nuestros dioses en sus manos! Sólo de pensarlo se me hiela la sangre, creedme. Jamás, en toda nuestra historia, hubiéramos imaginado algo así. Y ya que nos han robado nuestro lugar en el mundo, nos hemos aislado de él.}{Desde que... [Empieza a decir algo, pero obviamente se lo piensa mejor.] Nosotros nos hemos mantenido apartados desde que los humanos robaron nuestra tecnología. ¡Son como niños con el poder de nuestros dioses en sus manos! Sólo de pensarlo se me hiela la sangre, creedme. Jamás, en toda nuestra historia, hubiéramos imaginado algo así. Y ya que nos han robado nuestro lugar en el mundo, nos hemos aislado de él.}{}{}{}{ }
+{51}{Bueno, @pcname@, Â¿quÃ© os trae por nuestro clan? No tenemos muchos visitantes, en los tiempos que corren.}{Bueno, @pcname@, Â¿quÃ© os trae por nuestro clan? No tenemos muchos visitantes, en los tiempos que corren.}{}{}{}{ }
+{52}{Â¿Y eso por quÃ©?}{}{5}{ra-1}{61}{ }
+{53}{Â¿Puedo haceros unas preguntas?}{}{5}{}{81}{ }
+{54}{Â¿Y eso por quÃ©?}{}{5}{ra1}{71}{ }
+{60}{Me quedarÃ­a a charlar, pero debo seguir mi camino.}{}{5}{}{131}{ }
+{61}{Desde que... [Empieza a decir algo, pero obviamente se lo piensa mejor.] Nosotros nos hemos mantenido apartados desde que los humanos robaron nuestra tecnologÃ­a. Â¡Son como niÃ±os con el poder de nuestros dioses en sus manos! SÃ³lo de pensarlo se me hiela la sangre, creedme. JamÃ¡s, en toda nuestra historia, hubiÃ©ramos imaginado algo asÃ­. Y ya que nos han robado nuestro lugar en el mundo, nos hemos aislado de Ã©l.}{Desde que... [Empieza a decir algo, pero obviamente se lo piensa mejor.] Nosotros nos hemos mantenido apartados desde que los humanos robaron nuestra tecnologÃ­a. Â¡Son como niÃ±os con el poder de nuestros dioses en sus manos! SÃ³lo de pensarlo se me hiela la sangre, creedme. JamÃ¡s, en toda nuestra historia, hubiÃ©ramos imaginado algo asÃ­. Y ya que nos han robado nuestro lugar en el mundo, nos hemos aislado de Ã©l.}{}{}{}{ }
 {62}{K:}{}{5}{}{81}{ }
 {69}{E:}{}{5}{qa1091 1}{0}{ }
 {70}{E:}{}{5}{qu1091 0}{131}{ }
-{71}{Desde que... [Empieza a decir algo, pero obviamente se lo piensa mejor.] Nosotros nos hemos mantenido apartados desde que vuestra raza robó nuestra tecnología. ¡Son como niños con el poder de nuestros dioses en sus manos! Sólo de pensarlo se me hiela la sangre, creedme. Jamás, en toda nuestra historia, hubiéramos imaginado algo así. Y ya que nos han robado nuestro lugar en el mundo, nos hemos aislado de él.}{Desde que... [Empieza a decir algo, pero obviamente se lo piensa mejor.] Nosotros nos hemos mantenido apartados desde que vuestra raza robó nuestra tecnología. ¡Son como niños con el poder de nuestros dioses en sus manos! Sólo de pensarlo se me hiela la sangre, creedme. Jamás, en toda nuestra historia, hubiéramos imaginado algo así. Y ya que nos han robado nuestro lugar en el mundo, nos hemos aislado de él.}{}{}{}{ }
+{71}{Desde que... [Empieza a decir algo, pero obviamente se lo piensa mejor.] Nosotros nos hemos mantenido apartados desde que vuestra raza robÃ³ nuestra tecnologÃ­a. Â¡Son como niÃ±os con el poder de nuestros dioses en sus manos! SÃ³lo de pensarlo se me hiela la sangre, creedme. JamÃ¡s, en toda nuestra historia, hubiÃ©ramos imaginado algo asÃ­. Y ya que nos han robado nuestro lugar en el mundo, nos hemos aislado de Ã©l.}{Desde que... [Empieza a decir algo, pero obviamente se lo piensa mejor.] Nosotros nos hemos mantenido apartados desde que vuestra raza robÃ³ nuestra tecnologÃ­a. Â¡Son como niÃ±os con el poder de nuestros dioses en sus manos! SÃ³lo de pensarlo se me hiela la sangre, creedme. JamÃ¡s, en toda nuestra historia, hubiÃ©ramos imaginado algo asÃ­. Y ya que nos han robado nuestro lugar en el mundo, nos hemos aislado de Ã©l.}{}{}{}{ }
 {72}{K:}{}{5}{}{81}{ }
-{73}{Admito que mi raza ha cometido errores, pero estáis siendo injusto.}{}{5}{}{191}{ }
-{75}{¡Los enanos merecen vivir bajo tierra, cabrón engreído!}{}{5}{}{201}{re-10 }
+{73}{Admito que mi raza ha cometido errores, pero estÃ¡is siendo injusto.}{}{5}{}{191}{ }
+{75}{Â¡Los enanos merecen vivir bajo tierra, cabrÃ³n engreÃ­do!}{}{5}{}{201}{re-10 }
 {79}{E:}{}{5}{qa1091 1}{0}{ }
 {80}{E:}{}{5}{qu1091 0}{131}{ }
-{81}{Sí, ¿qué preguntas tenéis?}{Sí, ¿qué preguntas tenéis?}{}{}{}{ }
-{82}{¿Qué podéis contarme del Clan Rueda?}{}{5}{}{91}{ }
-{83}{¿Dónde están todas las mujeres enanas?}{}{5}{ra-2, lf2 0}{111}{re-5 }
-{84}{¿Dónde están todas vuestras mujeres?}{}{5}{ra2, lf2 0}{121}{re-5 }
-{85}{¿Por qué vive tan retraído el Clan Rueda?}{}{5}{ ra-1}{61}{ }
-{86}{¿Por qué vive tan retraído el Clan Rueda?}{}{5}{ ra1}{71}{ }
-{87}{¿Podéis entrenarme para ser Hábil en Desarmar Trampas?}{}{5}{tr15 -1}{81}{et15 430 }
+{81}{SÃ­, Â¿quÃ© preguntas tenÃ©is?}{SÃ­, Â¿quÃ© preguntas tenÃ©is?}{}{}{}{ }
+{82}{Â¿QuÃ© podÃ©is contarme del Clan Rueda?}{}{5}{}{91}{ }
+{83}{Â¿DÃ³nde estÃ¡n todas las mujeres enanas?}{}{5}{ra-2, lf2 0}{111}{re-5 }
+{84}{Â¿DÃ³nde estÃ¡n todas vuestras mujeres?}{}{5}{ra2, lf2 0}{121}{re-5 }
+{85}{Â¿Por quÃ© vive tan retraÃ­do el Clan Rueda?}{}{5}{ ra-1}{61}{ }
+{86}{Â¿Por quÃ© vive tan retraÃ­do el Clan Rueda?}{}{5}{ ra1}{71}{ }
+{87}{Â¿PodÃ©is entrenarme para ser HÃ¡bil en Desarmar Trampas?}{}{5}{tr15 -1}{81}{et15 430 }
 {89}{E:}{}{5}{qa1091 1}{0}{ }
 {90}{E:}{}{5}{qu1091 0}{131}{ }
-{91}{El Clan Rueda es el primero y el mayor de todos los clanes, de ahí que seamos el Clan Principal. Hemos gobernado sin oposición desde la gran Guerra de los Clanes.}{El Clan Rueda es el primero y el mayor de todos los clanes, de ahí que seamos el Clan Principal. Hemos gobernado sin oposición desde la gran Guerra de los Clanes.}{}{}{}{ }
-{92}{¿La Guerra de los Clanes?}{}{5}{}{101}{ }
+{91}{El Clan Rueda es el primero y el mayor de todos los clanes, de ahÃ­ que seamos el Clan Principal. Hemos gobernado sin oposiciÃ³n desde la gran Guerra de los Clanes.}{El Clan Rueda es el primero y el mayor de todos los clanes, de ahÃ­ que seamos el Clan Principal. Hemos gobernado sin oposiciÃ³n desde la gran Guerra de los Clanes.}{}{}{}{ }
+{92}{Â¿La Guerra de los Clanes?}{}{5}{}{101}{ }
 {93}{K:}{}{5}{}{81}{ }
-{99}{Me quedaría a charlar, pero debo seguir mi camino.}{}{5}{qa1091 1}{0}{ }
-{100}{Me quedaría a charlar, pero debo seguir mi camino.}{}{5}{qu1091 0}{131}{ }
-{101}{Sí, quizás he hablado demasiado. La gran guerra no es algo de lo que hablemos con forasteros.}{Sí, quizás he hablado demasiado. La gran guerra no es algo de lo que hablemos con forasteros.}{}{}{}{ }
+{99}{Me quedarÃ­a a charlar, pero debo seguir mi camino.}{}{5}{qa1091 1}{0}{ }
+{100}{Me quedarÃ­a a charlar, pero debo seguir mi camino.}{}{5}{qu1091 0}{131}{ }
+{101}{SÃ­, quizÃ¡s he hablado demasiado. La gran guerra no es algo de lo que hablemos con forasteros.}{SÃ­, quizÃ¡s he hablado demasiado. La gran guerra no es algo de lo que hablemos con forasteros.}{}{}{}{ }
 {102}{K:}{}{5}{}{81}{ }
-{109}{Debo irme. Buenos días.}{}{5}{qa1091 1}{0}{ }
-{110}{Debo irme. Buenos días.}{}{5}{qu1091 0}{131}{ }
-{111}{[Por un momento parece ponerse muy furioso, pero luego se calma.] ¡Eso es algo que nunca debéis preguntarle a un enano! Tenéis suerte de que sea una persona comprensiva, otro os hubiera rebanado aquí mismo sólo por mencionar algo así.}{[Por un momento parece ponerse muy furioso, pero luego se calma.] ¡Eso es algo que nunca debéis preguntarle a un enano! Tenéis suerte de que sea una persona comprensiva, otro os hubiera rebanado aquí mismo sólo por mencionar algo así.}{}{}{}{lf2 1 }
+{109}{Debo irme. Buenos dÃ­as.}{}{5}{qa1091 1}{0}{ }
+{110}{Debo irme. Buenos dÃ­as.}{}{5}{qu1091 0}{131}{ }
+{111}{[Por un momento parece ponerse muy furioso, pero luego se calma.] Â¡Eso es algo que nunca debÃ©is preguntarle a un enano! TenÃ©is suerte de que sea una persona comprensiva, otro os hubiera rebanado aquÃ­ mismo sÃ³lo por mencionar algo asÃ­.}{[Por un momento parece ponerse muy furioso, pero luego se calma.] Â¡Eso es algo que nunca debÃ©is preguntarle a un enano! TenÃ©is suerte de que sea una persona comprensiva, otro os hubiera rebanado aquÃ­ mismo sÃ³lo por mencionar algo asÃ­.}{}{}{}{lf2 1 }
 {112}{K:}{}{5}{}{81}{ }
-{113}{¿No es verdad que estén escondidas porque son barbudas y feas?}{}{5}{}{0}{fl 340 ,co}
-{119}{Me quedaría a charlar, pero debo seguir mi camino.}{}{5}{qa1091 1}{0}{ }
-{120}{Me quedaría a charlar, pero debo seguir mi camino.}{}{5}{qu1091 0}{131}{ }
-{121}{[Por un momento parece ponerse muy furioso, pero luego se calma.] ¡Deberíais saber que nunca hablamos de esos temas! No sé de dónde venís, pero más vale que vigiléis vuestras palabras aquí en lo que a esa cuestión se refiere.}{[Por un momento parece ponerse muy furioso, pero luego se calma.] ¡Deberíais saber que nunca hablamos de esos temas! No sé de dónde venís, pero más vale que vigiléis vuestras palabras aquí en lo que a esa cuestión se refiere.}{}{}{}{ }
+{113}{Â¿No es verdad que estÃ©n escondidas porque son barbudas y feas?}{}{5}{}{0}{fl 340 ,co}
+{119}{Me quedarÃ­a a charlar, pero debo seguir mi camino.}{}{5}{qa1091 1}{0}{ }
+{120}{Me quedarÃ­a a charlar, pero debo seguir mi camino.}{}{5}{qu1091 0}{131}{ }
+{121}{[Por un momento parece ponerse muy furioso, pero luego se calma.] Â¡DeberÃ­ais saber que nunca hablamos de esos temas! No sÃ© de dÃ³nde venÃ­s, pero mÃ¡s vale que vigilÃ©is vuestras palabras aquÃ­ en lo que a esa cuestiÃ³n se refiere.}{[Por un momento parece ponerse muy furioso, pero luego se calma.] Â¡DeberÃ­ais saber que nunca hablamos de esos temas! No sÃ© de dÃ³nde venÃ­s, pero mÃ¡s vale que vigilÃ©is vuestras palabras aquÃ­ en lo que a esa cuestiÃ³n se refiere.}{}{}{}{ }
 {122}{K:}{}{5}{}{81}{ }
-{123}{¿No es verdad que estén escondidas porque son barbudas y feas?}{}{5}{}{0}{fl 340 ,co}
-{129}{Me quedaría a charlar, pero debo seguir mi camino.}{}{5}{qa1091 1}{0}{ }
-{130}{Me quedaría a charlar, pero debo seguir mi camino.}{}{5}{qu1091 0}{131}{ }
-{131}{Oh, una cosa más. Sé que sois un viajero... si alguna vez os encontráis con el Clan Cortarroca, ¿podrías darle un mensaje a mi hermano? Se fue hace unos quince años y necesito de nuevo su ayuda. Es un poco holgazán, ya me entendéis.}{Oh, una cosa más. Sé que sois una viajera... si alguna vez os encontráis con el Clan Cortarroca, ¿podrías darle un mensaje a mi hermano? Se fue hace unos quince años y necesito de nuevo su ayuda. Es un poco holgazán, ya me entendéis.}{}{}{}{qu1091 1 }
-{132}{Ya he estado allí. Estaban siendo asaltados por zombis, y yo les rescaté.}{}{5}{gf2192 1}{141}{ }
-{133}{Naturalmente que lo haré. ¿Podríais marcar el lugar en mi mapa?}{}{5}{ar-37}{161}{qu1091 2 }
-{134}{Naturalmente que lo haré.}{}{5}{ar37}{0}{qu1091 2 }
-{135}{¿Por qué no vais a buscarle?}{}{5}{gf2192 0}{410}{ }
-{140}{Creo que no. Buenos días.}{}{5}{}{0}{re-5 }
+{123}{Â¿No es verdad que estÃ©n escondidas porque son barbudas y feas?}{}{5}{}{0}{fl 340 ,co}
+{129}{Me quedarÃ­a a charlar, pero debo seguir mi camino.}{}{5}{qa1091 1}{0}{ }
+{130}{Me quedarÃ­a a charlar, pero debo seguir mi camino.}{}{5}{qu1091 0}{131}{ }
+{131}{Oh, una cosa mÃ¡s. SÃ© que sois un viajero... si alguna vez os encontrÃ¡is con el Clan Cortarroca, Â¿podrÃ­as darle un mensaje a mi hermano? Se fue hace unos quince aÃ±os y necesito de nuevo su ayuda. Es un poco holgazÃ¡n, ya me entendÃ©is.}{Oh, una cosa mÃ¡s. SÃ© que sois una viajera... si alguna vez os encontrÃ¡is con el Clan Cortarroca, Â¿podrÃ­as darle un mensaje a mi hermano? Se fue hace unos quince aÃ±os y necesito de nuevo su ayuda. Es un poco holgazÃ¡n, ya me entendÃ©is.}{}{}{}{qu1091 1 }
+{132}{Ya he estado allÃ­. Estaban siendo asaltados por zombis, y yo les rescatÃ©.}{}{5}{gf2192 1}{141}{ }
+{133}{Naturalmente que lo harÃ©. Â¿PodrÃ­ais marcar el lugar en mi mapa?}{}{5}{ar-37}{161}{qu1091 2 }
+{134}{Naturalmente que lo harÃ©.}{}{5}{ar37}{0}{qu1091 2 }
+{135}{Â¿Por quÃ© no vais a buscarle?}{}{5}{gf2192 0}{410}{ }
+{140}{Creo que no. Buenos dÃ­as.}{}{5}{}{0}{re-5 }
 {141}{Parece que de nuevo os debo mi agradecimiento.}{Parece que de nuevo os debo mi agradecimiento.}{}{}{}{ }
-{142}{No hay de qué. Si vuelvo a pasar por allí, dejaré vuestro mensaje.}{}{5}{}{0}{qu1091 2, lf5 1 }
-{143}{¿Qué tal unas moneditas para demostrar vuestra gratitud?}{}{5}{}{151}{re-5 }
+{142}{No hay de quÃ©. Si vuelvo a pasar por allÃ­, dejarÃ© vuestro mensaje.}{}{5}{}{0}{qu1091 2, lf5 1 }
+{143}{Â¿QuÃ© tal unas moneditas para demostrar vuestra gratitud?}{}{5}{}{151}{re-5 }
 {151}{Ya que sois tan ordinario como para pedirlo, de acuerdo. Tomad, 200 monedas por las molestias.}{Ya que sois tan ordinaria como para pedirlo, de acuerdo. Tomad, 200 monedas por las molestias.}{}{}{}{$$200 }
-{152}{¿No sois muy generoso, eh?}{}{5}{}{171}{re-10 }
-{153}{Gracias. Si vuelvo a pasar por allí, dejaré vuestro mensaje.}{}{5}{lf5 0}{0}{qu1091 2, lf5 1 }
+{152}{Â¿No sois muy generoso, eh?}{}{5}{}{171}{re-10 }
+{153}{Gracias. Si vuelvo a pasar por allÃ­, dejarÃ© vuestro mensaje.}{}{5}{lf5 0}{0}{qu1091 2, lf5 1 }
 {160}{Gracias, ha sido un placer hacer negocios.}{}{5}{lf5 1}{0}{ }
-{161}{[Coge tu mapa y le hace una marca.] Aquí tenéis.}{[Coge tu mapa y le hace una marca.] Aquí tenéis. }{}{}{}{mm37 }
-{162}{Gracias. Buenos días.}{}{5}{}{0}{ }
-{171}{¡Será hijo de perra! ¡Nadie me habla de esa manera! ¡Defiéndete!}{¡Zorra mal nacida! ¡Nadie me habla de esa manera! ¡Defiéndete!}{}{}{}{ }
-{172}{Por favor, calmaos. Sólo estaba bromeando.}{}{5}{}{181}{re+5 }
-{173}{¿Seguro que no queréis llamar a vuestras mujeres para que os defiendan?}{}{5}{}{0}{fl 340 ,co}
+{161}{[Coge tu mapa y le hace una marca.] AquÃ­ tenÃ©is.}{[Coge tu mapa y le hace una marca.] AquÃ­ tenÃ©is. }{}{}{}{mm37 }
+{162}{Gracias. Buenos dÃ­as.}{}{5}{}{0}{ }
+{171}{Â¡SerÃ¡ hijo de perra! Â¡Nadie me habla de esa manera! Â¡DefiÃ©ndete!}{Â¡Zorra mal nacida! Â¡Nadie me habla de esa manera! Â¡DefiÃ©ndete!}{}{}{}{ }
+{172}{Por favor, calmaos. SÃ³lo estaba bromeando.}{}{5}{}{181}{re+5 }
+{173}{Â¿Seguro que no querÃ©is llamar a vuestras mujeres para que os defiendan?}{}{5}{}{0}{fl 340 ,co}
 {181}{No me falta sentido del humor, aunque creo que el vuestro no es de mi agrado. Acepto vuestras disculpas.}{No me falta sentido del humor, aunque creo que el vuestro no es de mi agrado. Acepto vuestras disculpas.}{}{}{}{ }
-{182}{Si vuelvo a pasar por allí, dejaré el mensaje de vuestra parte.}{}{5}{lf5 0}{0}{qu1091 2, re+5 }
-{190}{Me parece bien. Buenos días.}{}{5}{}{0}{ }
-{191}{Tenéis derecho a expresar vuestra opinión, humano, aunque pueda estar equivocada. No os culpo a vos, de hecho, he conocido a muchos humanos buenos. Pero como raza, os falta madurez.}{Tenéis derecho a expresar vuestra opinión, humano, aunque pueda estar equivocada. No os culpo a vos, de hecho, he conocido a muchos humanos buenos. Pero como raza, os falta madurez.}{}{}{}{ }
-{192}{Supongo que tenéis razón. ¿Puedo preguntaros algo?}{}{5}{}{81}{ }
-{193}{Como individuo, a ti pronto te faltará la cabeza.}{}{5}{}{0}{fl 340 ,co}
-{201}{¡Será hijo de perra! ¡Nadie me habla de esa manera! ¡Defiéndete!}{¡Zorra mal nacida! ¡Nadie me habla de esa manera! ¡Defiéndete!}{}{}{}{ }
-{202}{Por favor, calmaos. Sólo estaba bromeando.}{}{5}{}{211}{re+5 }
-{203}{¿Seguro que no queréis llamar a vuestras mujeres para que os defiendan?}{}{5}{}{0}{fl 340 ,co}
+{182}{Si vuelvo a pasar por allÃ­, dejarÃ© el mensaje de vuestra parte.}{}{5}{lf5 0}{0}{qu1091 2, re+5 }
+{190}{Me parece bien. Buenos dÃ­as.}{}{5}{}{0}{ }
+{191}{TenÃ©is derecho a expresar vuestra opiniÃ³n, humano, aunque pueda estar equivocada. No os culpo a vos, de hecho, he conocido a muchos humanos buenos. Pero como raza, os falta madurez.}{TenÃ©is derecho a expresar vuestra opiniÃ³n, humano, aunque pueda estar equivocada. No os culpo a vos, de hecho, he conocido a muchos humanos buenos. Pero como raza, os falta madurez.}{}{}{}{ }
+{192}{Supongo que tenÃ©is razÃ³n. Â¿Puedo preguntaros algo?}{}{5}{}{81}{ }
+{193}{Como individuo, a ti pronto te faltarÃ¡ la cabeza.}{}{5}{}{0}{fl 340 ,co}
+{201}{Â¡SerÃ¡ hijo de perra! Â¡Nadie me habla de esa manera! Â¡DefiÃ©ndete!}{Â¡Zorra mal nacida! Â¡Nadie me habla de esa manera! Â¡DefiÃ©ndete!}{}{}{}{ }
+{202}{Por favor, calmaos. SÃ³lo estaba bromeando.}{}{5}{}{211}{re+5 }
+{203}{Â¿Seguro que no querÃ©is llamar a vuestras mujeres para que os defiendan?}{}{5}{}{0}{fl 340 ,co}
 {211}{No me falta sentido del humor, aunque creo que el vuestro no es de mi agrado. Acepto vuestras disculpas.}{No me falta sentido del humor, aunque creo que el vuestro no es de mi agrado. Acepto vuestras disculpas.}{}{}{}{ }
-{212}{Supongo que tenéis razón. ¿Puedo preguntaros algo?}{}{5}{}{81}{ }
+{212}{Supongo que tenÃ©is razÃ³n. Â¿Puedo preguntaros algo?}{}{5}{}{81}{ }
 {219}{E:}{}{5}{qa1091 1}{0}{ }
 {220}{E:}{}{5}{qu1091 0}{131}{ }
-{221}{¡Por Volgard! ¡Erland no! Por favor, decidme, ¿qué ocurrió?}{¡Por Volgard! ¡Erland no! Por favor, decidme, ¿qué ocurrió?}{}{}{}{ }
+{221}{Â¡Por Volgard! Â¡Erland no! Por favor, decidme, Â¿quÃ© ocurriÃ³?}{Â¡Por Volgard! Â¡Erland no! Por favor, decidme, Â¿quÃ© ocurriÃ³?}{}{}{}{ }
 {222}{Fue asesinado por zombis.}{}{5}{gf2193 1}{231}{ }
 {223}{Fue asesinado por zombis. [Mientes]}{}{5}{gf2194 1}{231}{al-25 }
-{224}{Yo lo maté.}{}{5}{gf2194 1}{0}{fl 341 ,co}
-{231}{¿Zombis? ¿Qué brujería es ésta? ¡Decidme qué mago es el responsable, y yo me encargaré de echar sus tripas a los buitres, lo juro por Alberich!}{¿Zombis? ¿Qué brujería es ésta? ¡Decidme qué mago es el responsable, y yo me encargaré de echar sus tripas a los buitres, lo juro por Alberich!}{}{}{}{ }
-{232}{Erland se condenó a sí mismo con sus experimentos.}{}{5}{ru2137}{241}{ }
-{233}{No lo sé. Intentaré averiguarlo, de todos modos.}{}{5}{ru-2137}{0}{lf4 1 }
-{240}{No lo sé, pero debo irme. Buenos días.}{}{5}{}{0}{lf4 1 }
-{241}{¿Cómo es eso posible?}{¿Cómo es eso posible?}{}{}{}{ }
-{242}{Descubrió cómo crear zombis mediante tecnología.}{}{5}{}{251}{ }
-{251}{¡El muy estúpido! ¡Siempre experimentando, sin pensar en las consecuencias!}{¡El muy estúpido! ¡Siempre experimentando, sin pensar en las consecuencias!}{}{}{}{lf5 1 }
-{252}{Lamento vuestra pérdida. Buenos días.}{}{5}{}{0}{ }
-{253}{Tuvo lo que merecía, por poner al clan en peligro de esa forma.}{}{5}{}{271}{re-5 }
-{261}{¡Decidme qué mago es el responsable, y yo me encargaré de echar sus tripas a los buitres, lo juro por Alberich!}{¡Decidme qué mago es el responsable, y yo me encargaré de echar sus tripas a los buitres, lo juro por Alberich!}{}{}{}{ }
-{262}{Erland se condenó a sí mismo con sus experimentos.}{}{5}{}{241}{ }
-{271}{¡Será hijo de perra! ¡Nadie habla así de mi hermano! ¡Defiéndete!}{¡Zorra mal nacida! ¡Nadie habla así de mi hermano! ¡Defiéndete!}{}{}{}{ }
-{272}{Os pido disculpas. No debería hablar de los muertos tan irrespetuosamente.}{}{5}{}{281}{re+5 }
-{273}{¿Seguro que no queréis llamar a vuestras mujeres para que os defiendan?}{}{5}{}{0}{fl 340 ,co}
-{281}{Supongo que tenéis razón. Podría haberlos matado a todos con su necedad.}{Supongo que tenéis razón. Podría haberlos matado a todos con su necedad.}{}{}{}{ }
-{282}{Exacto. ¿Puedo preguntaros una cosa?}{}{5}{}{81}{ }
+{224}{Yo lo matÃ©.}{}{5}{gf2194 1}{0}{fl 341 ,co}
+{231}{Â¿Zombis? Â¿QuÃ© brujerÃ­a es Ã©sta? Â¡Decidme quÃ© mago es el responsable, y yo me encargarÃ© de echar sus tripas a los buitres, lo juro por Alberich!}{Â¿Zombis? Â¿QuÃ© brujerÃ­a es Ã©sta? Â¡Decidme quÃ© mago es el responsable, y yo me encargarÃ© de echar sus tripas a los buitres, lo juro por Alberich!}{}{}{}{ }
+{232}{Erland se condenÃ³ a sÃ­ mismo con sus experimentos.}{}{5}{ru2137}{241}{ }
+{233}{No lo sÃ©. IntentarÃ© averiguarlo, de todos modos.}{}{5}{ru-2137}{0}{lf4 1 }
+{240}{No lo sÃ©, pero debo irme. Buenos dÃ­as.}{}{5}{}{0}{lf4 1 }
+{241}{Â¿CÃ³mo es eso posible?}{Â¿CÃ³mo es eso posible?}{}{}{}{ }
+{242}{DescubriÃ³ cÃ³mo crear zombis mediante tecnologÃ­a.}{}{5}{}{251}{ }
+{251}{Â¡El muy estÃºpido! Â¡Siempre experimentando, sin pensar en las consecuencias!}{Â¡El muy estÃºpido! Â¡Siempre experimentando, sin pensar en las consecuencias!}{}{}{}{lf5 1 }
+{252}{Lamento vuestra pÃ©rdida. Buenos dÃ­as.}{}{5}{}{0}{ }
+{253}{Tuvo lo que merecÃ­a, por poner al clan en peligro de esa forma.}{}{5}{}{271}{re-5 }
+{261}{Â¡Decidme quÃ© mago es el responsable, y yo me encargarÃ© de echar sus tripas a los buitres, lo juro por Alberich!}{Â¡Decidme quÃ© mago es el responsable, y yo me encargarÃ© de echar sus tripas a los buitres, lo juro por Alberich!}{}{}{}{ }
+{262}{Erland se condenÃ³ a sÃ­ mismo con sus experimentos.}{}{5}{}{241}{ }
+{271}{Â¡SerÃ¡ hijo de perra! Â¡Nadie habla asÃ­ de mi hermano! Â¡DefiÃ©ndete!}{Â¡Zorra mal nacida! Â¡Nadie habla asÃ­ de mi hermano! Â¡DefiÃ©ndete!}{}{}{}{ }
+{272}{Os pido disculpas. No deberÃ­a hablar de los muertos tan irrespetuosamente.}{}{5}{}{281}{re+5 }
+{273}{Â¿Seguro que no querÃ©is llamar a vuestras mujeres para que os defiendan?}{}{5}{}{0}{fl 340 ,co}
+{281}{Supongo que tenÃ©is razÃ³n. PodrÃ­a haberlos matado a todos con su necedad.}{Supongo que tenÃ©is razÃ³n. PodrÃ­a haberlos matado a todos con su necedad.}{}{}{}{ }
+{282}{Exacto. Â¿Puedo preguntaros una cosa?}{}{5}{}{81}{ }
 {289}{E:}{}{5}{qa1091 1}{0}{ }
-{291}{¡Ja! Estáis en lo cierto, ¡no debería hablar de esa manera a otro guerrero! Me conocen como Thrayne Corazón de Hierro. Decidme, ¿quién sois vos, aventurero?}{¡Ja! Estáis en lo cierto, ¡no debería hablar de esa manera a otra guerrera! Me conocen como Thrayne Corazón de Hierro. Decidme, ¿quién sois vos, aventurera?}{}{}{}{ }
+{291}{Â¡Ja! EstÃ¡is en lo cierto, Â¡no deberÃ­a hablar de esa manera a otro guerrero! Me conocen como Thrayne CorazÃ³n de Hierro. Decidme, Â¿quiÃ©n sois vos, aventurero?}{Â¡Ja! EstÃ¡is en lo cierto, Â¡no deberÃ­a hablar de esa manera a otra guerrera! Me conocen como Thrayne CorazÃ³n de Hierro. Decidme, Â¿quiÃ©n sois vos, aventurera?}{}{}{}{ }
 {292}{Me llamo @pcname@.}{}{5}{gf1046 1}{31}{re+15 }
 {293}{Me llamo @pcname@.}{}{5}{gf1039 1, gf1046 0}{41}{re+10 }
 {294}{Me llamo @pcname@.}{}{5}{gf1046 0, gf1039 0}{51}{ }
-{301}{Disculpad mi comportamiento brusco. No me di cuenta que erais una persona de valía. Me conocen como Thrayne Corazón de Hierro. ¿Decidme, quién sois vos, aventurero?}{Disculpad mi comportamiento brusco. No me di cuenta que erais una persona de valía. Me conocen como Thrayne Corazón de Hierro. ¿Decidme, quién sois vos, aventurera?}{}{}{}{ }
+{301}{Disculpad mi comportamiento brusco. No me di cuenta que erais una persona de valÃ­a. Me conocen como Thrayne CorazÃ³n de Hierro. Â¿Decidme, quiÃ©n sois vos, aventurero?}{Disculpad mi comportamiento brusco. No me di cuenta que erais una persona de valÃ­a. Me conocen como Thrayne CorazÃ³n de Hierro. Â¿Decidme, quiÃ©n sois vos, aventurera?}{}{}{}{ }
 {302}{Me llamo @pcname@.}{}{5}{gf1046 1}{31}{re+15 }
 {303}{Me llamo @pcname@.}{}{5}{gf1039 1, gf1046 0}{41}{re+10 }
 {304}{Me llamo @pcname@.}{}{5}{gf1046 0, gf1039 0}{51}{ }
-{311}{Lo siento, no os había reconocido, amigo. ¿Qué puedo hacer por vos?}{Lo siento, no os había reconocido, amiga. ¿Qué puedo hacer por vos?}{}{}{}{ }
+{311}{Lo siento, no os habÃ­a reconocido, amigo. Â¿QuÃ© puedo hacer por vos?}{Lo siento, no os habÃ­a reconocido, amiga. Â¿QuÃ© puedo hacer por vos?}{}{}{}{ }
 {312}{K:}{}{5}{}{81}{ }
 {313}{Lo lamento, pero vuestro hermano ha muerto.}{}{5}{gf2193 1, lf3 0, lf1 1}{221}{lf3 1 }
 {314}{He decidido buscar a vuestro hermano.}{}{5}{qu1091 1}{320}{qu1091 2 }
 {315}{Lo lamento, pero vuestro hermano ha muerto.}{}{5}{gf2194 1, lf3 0, lf1 1}{221}{lf3 1 }
-{316}{He averiguado cómo murió Erland.}{}{5}{lf4 1, lf5 0, lf1 1, ru2137}{261}{ }
+{316}{He averiguado cÃ³mo muriÃ³ Erland.}{}{5}{lf4 1, lf5 0, lf1 1, ru2137}{261}{ }
 {317}{He hablado con vuestro hermano.}{}{5}{qu1091 4}{350}{ }
 {318}{E:}{}{5}{qa1091 1}{0}{ }
 {319}{E:}{}{5}{qu1091 0}{131}{ }
-{320}{Me alegro de oírlo, ya lo creo. Mirad, dejad que marque en vuestro mapa la ubicación del Clan Cortarroca.}{Me alegro de oírlo, ya lo creo. Mirad, dejad que marque en vuestro mapa la ubicación del Clan Cortarroca.}{}{}{}{mm37 }
+{320}{Me alegro de oÃ­rlo, ya lo creo. Mirad, dejad que marque en vuestro mapa la ubicaciÃ³n del Clan Cortarroca.}{Me alegro de oÃ­rlo, ya lo creo. Mirad, dejad que marque en vuestro mapa la ubicaciÃ³n del Clan Cortarroca.}{}{}{}{mm37 }
 {321}{Gracias.}{}{5}{}{0}{ }
-{330}{Supongo que podría concederos un momento. ¿Qué ocurre?}{Supongo que podría concederos un momento. ¿Qué ocurre?}{}{}{}{ }
+{330}{Supongo que podrÃ­a concederos un momento. Â¿QuÃ© ocurre?}{Supongo que podrÃ­a concederos un momento. Â¿QuÃ© ocurre?}{}{}{}{ }
 {331}{W:}{}{5}{ lf1 0}{21}{lf1 1 }
-{332}{¿Puedo haceros unas preguntas?}{}{5}{lf1 1, re41}{81}{ }
+{332}{Â¿Puedo haceros unas preguntas?}{}{5}{lf1 1, re41}{81}{ }
 {333}{Lo lamento, pero vuestro hermano ha muerto.}{}{5}{gf2193 1, lf3 0, lf1 1}{221}{lf3 1 }
 {334}{He decidido buscar a vuestro hermano.}{}{5}{qu1091 1}{320}{qu1091 2 }
 {335}{Lo lamento, pero vuestro hermano ha muerto.}{}{5}{gf2194 1, lf3 0, lf1 1}{221}{lf3 1 }
-{336}{He averiguado cómo murió Erland.}{}{5}{lf4 1, lf5 0, lf1 1, ru2137}{261}{ }
+{336}{He averiguado cÃ³mo muriÃ³ Erland.}{}{5}{lf4 1, lf5 0, lf1 1, ru2137}{261}{ }
 {337}{He hablado con vuestro hermano.}{}{5}{qu1091 4}{350}{ }
 {338}{E:}{}{5}{qa1091 1}{131}{ }
 {339}{E:}{}{5}{qu1091 0}{0}{ }
-{340}{¡Vas a hablar de otra forma con mi hacha clavada en tu barriga!}{¡Vas a hablar de otra forma con mi hacha clavada en tu barriga!}{}{}{}{ }
-{341}{¡Morirás en nombre de mi hermano, entonces!}{¡Morirás en nombre de mi hermano, entonces!}{}{}{}{ }
-{350}{¿Qué tenía que decir mi hermano el vagabundo?}{¿Qué tenía que decir mi hermano el vagabundo?}{}{}{}{ }
-{351}{Que va a volver pronto. Tenía un pequeño contratiempo allí.}{}{5}{}{380}{lf5 1 }
-{352}{Dijo que no volverá nunca, y que os odia.}{}{5}{na-500}{360}{al-50 }
-{360}{¿Que dijo QUÉ? Por Volgard, ¿qué anda diciendo?}{¿Que dijo QUÉ? Por Volgard, ¿qué anda diciendo?}{}{}{}{ }
+{340}{Â¡Vas a hablar de otra forma con mi hacha clavada en tu barriga!}{Â¡Vas a hablar de otra forma con mi hacha clavada en tu barriga!}{}{}{}{ }
+{341}{Â¡MorirÃ¡s en nombre de mi hermano, entonces!}{Â¡MorirÃ¡s en nombre de mi hermano, entonces!}{}{}{}{ }
+{350}{Â¿QuÃ© tenÃ­a que decir mi hermano el vagabundo?}{Â¿QuÃ© tenÃ­a que decir mi hermano el vagabundo?}{}{}{}{ }
+{351}{Que va a volver pronto. TenÃ­a un pequeÃ±o contratiempo allÃ­.}{}{5}{}{380}{lf5 1 }
+{352}{Dijo que no volverÃ¡ nunca, y que os odia.}{}{5}{na-500}{360}{al-50 }
+{360}{Â¿Que dijo QUÃ‰? Por Volgard, Â¿quÃ© anda diciendo?}{Â¿Que dijo QUÃ‰? Por Volgard, Â¿quÃ© anda diciendo?}{}{}{}{ }
 {361}{Va a venir a mataros. Os culpa de la muerte de vuestro padre.}{}{5}{gf2195 1}{370}{al-100 }
-{362}{No lo sé. Decía cosas sin sentido. Debo irme, buenos días.}{}{5}{}{0}{ }
+{362}{No lo sÃ©. DecÃ­a cosas sin sentido. Debo irme, buenos dÃ­as.}{}{5}{}{0}{ }
 {370}{[Todo su cuerpo empieza a temblar de furia.] Por favor, dejadme. Debo prepararme para recibir a mi hermano.}{[Todo su cuerpo empieza a temblar de furia.] Por favor, dejadme. Debo prepararme para recibir a mi hermano.}{}{}{}{ }
-{371}{Como deseéis.}{}{5}{}{0}{lf6 1 }
-{375}{[Thrayne no acusa siquiera tu presencia. Puedes sentir cómo su cuerpo hierve de furia. Parece haber perdido completamente la noción de la realidad.]}{[Thrayne no acusa siquiera tu presencia. Puedes sentir cómo su cuerpo hierve de furia. Parece haber perdido completamente la noción de la realidad.]}{}{}{}{ }
+{371}{Como deseÃ©is.}{}{5}{}{0}{lf6 1 }
+{375}{[Thrayne no acusa siquiera tu presencia. Puedes sentir cÃ³mo su cuerpo hierve de furia. Parece haber perdido completamente la nociÃ³n de la realidad.]}{[Thrayne no acusa siquiera tu presencia. Puedes sentir cÃ³mo su cuerpo hierve de furia. Parece haber perdido completamente la nociÃ³n de la realidad.]}{}{}{}{ }
 {376}{Bienvenido, @pcname@.}{Bienvenida, @pcname@.}{}{}{}{ }
-{380}{¿Un contratiempo? ¿De qué tipo?}{¿Un contratiempo? ¿De qué tipo?}{}{}{}{ }
-{381}{Descubrió cómo crear zombis mediante tecnología.}{}{5}{}{390}{ }
-{390}{[Se sujeta la cabeza con las manos, como si le doliera.] Me da miedo preguntar, conociendo a mi hermano, pero, ¿qué pasó?}{[Se sujeta la cabeza con las manos, como si le doliera.] Me da miedo preguntar, conociendo a mi hermano, pero, ¿qué pasó?}{}{}{}{ }
+{380}{Â¿Un contratiempo? Â¿De quÃ© tipo?}{Â¿Un contratiempo? Â¿De quÃ© tipo?}{}{}{}{ }
+{381}{DescubriÃ³ cÃ³mo crear zombis mediante tecnologÃ­a.}{}{5}{}{390}{ }
+{390}{[Se sujeta la cabeza con las manos, como si le doliera.] Me da miedo preguntar, conociendo a mi hermano, pero, Â¿quÃ© pasÃ³?}{[Se sujeta la cabeza con las manos, como si le doliera.] Me da miedo preguntar, conociendo a mi hermano, pero, Â¿quÃ© pasÃ³?}{}{}{}{ }
 {391}{Tuve que rescatarles, estaban siendo asediados por zombis.}{}{5}{}{400}{ }
-{400}{¡Ese estúpido manazas! ¡Podría haber matado a todo el clan! Parece que os debo las gracias.}{¡Ese estúpido manazas! ¡Podría haber matado a todo el clan! Parece que os debo las gracias.}{}{}{}{ }
-{401}{No hay de qué. Debo irme. Buenos días.}{}{5}{}{0}{lf5 1 }
-{402}{¿Las gracias? ¿Qué tal unas monedas?}{}{5}{}{151}{lf5 1 }
-{410}{Como ya he dicho, mi hermano es un vago redomado, con lo cual yo tengo que hacer aquí el doble de trabajo. Estoy pensando en tomarme unas vacaciones dentro de cinco años, así que si no vuelve para entonces iré a buscarle yo mismo.}{Como ya he dicho, mi hermano es un vago redomado, con lo cual yo tengo que hacer aquí el doble de trabajo. Estoy pensando en tomarme unas vacaciones dentro de cinco años, así que si no vuelve para entonces iré a buscarle yo mismo.}{}{}{}{ }
-{411}{Intentaré hablar con él. ¿Podríais señalarlo en mi mapa?}{}{5}{ar-37}{161}{qu1091 2 }
-{412}{La próxima vez que pase por allí se lo diré sin falta.}{}{5}{ar37}{0}{qu1091 2 }
-{420}{Bueno, si alguna vez os pasáis por allí, decidle que traiga su trasero de vuelta.}{Bueno, si alguna vez os pasáis por allí, decidle que traiga su trasero de vuelta.}{}{}{}{ }
+{400}{Â¡Ese estÃºpido manazas! Â¡PodrÃ­a haber matado a todo el clan! Parece que os debo las gracias.}{Â¡Ese estÃºpido manazas! Â¡PodrÃ­a haber matado a todo el clan! Parece que os debo las gracias.}{}{}{}{ }
+{401}{No hay de quÃ©. Debo irme. Buenos dÃ­as.}{}{5}{}{0}{lf5 1 }
+{402}{Â¿Las gracias? Â¿QuÃ© tal unas monedas?}{}{5}{}{151}{lf5 1 }
+{410}{Como ya he dicho, mi hermano es un vago redomado, con lo cual yo tengo que hacer aquÃ­ el doble de trabajo. Estoy pensando en tomarme unas vacaciones dentro de cinco aÃ±os, asÃ­ que si no vuelve para entonces irÃ© a buscarle yo mismo.}{Como ya he dicho, mi hermano es un vago redomado, con lo cual yo tengo que hacer aquÃ­ el doble de trabajo. Estoy pensando en tomarme unas vacaciones dentro de cinco aÃ±os, asÃ­ que si no vuelve para entonces irÃ© a buscarle yo mismo.}{}{}{}{ }
+{411}{IntentarÃ© hablar con Ã©l. Â¿PodrÃ­ais seÃ±alarlo en mi mapa?}{}{5}{ar-37}{161}{qu1091 2 }
+{412}{La prÃ³xima vez que pase por allÃ­ se lo dirÃ© sin falta.}{}{5}{ar37}{0}{qu1091 2 }
+{420}{Bueno, si alguna vez os pasÃ¡is por allÃ­, decidle que traiga su trasero de vuelta.}{Bueno, si alguna vez os pasÃ¡is por allÃ­, decidle que traiga su trasero de vuelta.}{}{}{}{ }
 {421}{K:}{}{5}{}{81}{ }
-{430}{Sería un placer para mí trasladaros el conocimiento del aprendizaje, pero primero debo pediros las 500 monedas de rigor.}{Sería un placer para mí trasladaros el conocimiento del aprendizaje, pero primero debo pediros las 500 monedas de rigor.}{}{}{}{ }
-{431}{Por supuesto, aquí está el dinero.}{}{5}{$$500}{440}{$$-500, tr15 2, rq2184 }
-{432}{Quizás más tarde. ¿Puedo haceros unas preguntas?}{}{5}{}{81}{ }
-{433}{En este momento no las tengo. ¿Puedo haceros unas preguntas?}{}{5}{$$-500}{81}{ }
+{430}{SerÃ­a un placer para mÃ­ trasladaros el conocimiento del aprendizaje, pero primero debo pediros las 500 monedas de rigor.}{SerÃ­a un placer para mÃ­ trasladaros el conocimiento del aprendizaje, pero primero debo pediros las 500 monedas de rigor.}{}{}{}{ }
+{431}{Por supuesto, aquÃ­ estÃ¡ el dinero.}{}{5}{$$500}{440}{$$-500, tr15 2, rq2184 }
+{432}{QuizÃ¡s mÃ¡s tarde. Â¿Puedo haceros unas preguntas?}{}{5}{}{81}{ }
+{433}{En este momento no las tengo. Â¿Puedo haceros unas preguntas?}{}{5}{$$-500}{81}{ }
 {438}{Creo que no, me tengo que ir.}{}{5}{qa1091 1}{0}{ }
 {439}{Creo que no, me tengo que ir.}{}{5}{qu1091 0}{131}{ }
-{440}{¡Excelente! ¡Ahora sois Hábil en Desarmar Trampas! ¿Hay algo más en lo que os pueda ayudar?}{¡Excelente! ¡Ahora sois Hábil en Desarmar Trampas! ¿Hay algo más en lo que os pueda ayudar?}{}{}{}{ }
-{441}{¿Podríais decirme dónde se encuentra el Maestro de Desarmar Trampas?}{}{5}{}{445}{ }
-{445}{Lo más probable es que le encontréis en su casa de Caladon, supongo. Se llama Daniel McPherson.}{Lo más probable es que le encontréis en su casa de Caladon, supongo. Se llama Daniel McPherson.}{}{}{}{ru2174 }
+{440}{Â¡Excelente! Â¡Ahora sois HÃ¡bil en Desarmar Trampas! Â¿Hay algo mÃ¡s en lo que os pueda ayudar?}{Â¡Excelente! Â¡Ahora sois HÃ¡bil en Desarmar Trampas! Â¿Hay algo mÃ¡s en lo que os pueda ayudar?}{}{}{}{ }
+{441}{Â¿PodrÃ­ais decirme dÃ³nde se encuentra el Maestro de Desarmar Trampas?}{}{5}{}{445}{ }
+{445}{Lo mÃ¡s probable es que le encontrÃ©is en su casa de Caladon, supongo. Se llama Daniel McPherson.}{Lo mÃ¡s probable es que le encontrÃ©is en su casa de Caladon, supongo. Se llama Daniel McPherson.}{}{}{}{ru2174 }
 {446}{W:}{}{1}{lf1 0}{21}{lf1 1 }
 {447}{K:}{}{1}{}{81}{ }
 {448}{Gracias, debo irme.}{}{5}{qa1091 1}{0}{ }

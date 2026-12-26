@@ -1,205 +1,205 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{¿Podría saber quién sois, señor?}{}{5}{me 0}{11}{}
-{3}{Hola, Señor. Es un placer veros de nuevo.}{}{5}{me 1, lf5 0, lf4 0}{34}{}
-{4}{Hola, Señor. Es un placer veros de nuevo.}{}{5}{me 1, lf5 1, lf4 0}{44}{}
-{5}{Quisiera expresaros de nuevo mi más sinceras disculpas.}{}{5}{lf4 1}{}{fl 158}
+{2}{Â¿PodrÃ­a saber quiÃ©n sois, seÃ±or?}{}{5}{me 0}{11}{}
+{3}{Hola, SeÃ±or. Es un placer veros de nuevo.}{}{5}{me 1, lf5 0, lf4 0}{34}{}
+{4}{Hola, SeÃ±or. Es un placer veros de nuevo.}{}{5}{me 1, lf5 1, lf4 0}{44}{}
+{5}{Quisiera expresaros de nuevo mi mÃ¡s sinceras disculpas.}{}{5}{lf4 1}{}{fl 158}
 {6}{E:}{}{5}{lf4 0}{0}{}
-{11}{Soy el Príncipe Auguste Farad, heredero del trono de Arland. Por favor, perdonadme, pero me encontráis en medio de... unos preparativos.}{Soy el Príncipe Auguste Farad, heredero del trono de Arland. Por favor, perdonadme, pero me encontráis en medio de... unos preparativos.}{}{}{}{}
+{11}{Soy el PrÃ­ncipe Auguste Farad, heredero del trono de Arland. Por favor, perdonadme, pero me encontrÃ¡is en medio de... unos preparativos.}{Soy el PrÃ­ncipe Auguste Farad, heredero del trono de Arland. Por favor, perdonadme, pero me encontrÃ¡is en medio de... unos preparativos.}{}{}{}{}
 {12}{Estoy buscando empleo.}{}{5}{qb1001 1}{}{fl 83}
-{13}{Estaba admirando vuestros artilugios tecnológicos.}{}{5}{qb1001 1}{}{fl 83}
-{14}{Sólo estaba echando un vistazo.}{}{5}{qb1001 1}{}{fl 83}
+{13}{Estaba admirando vuestros artilugios tecnolÃ³gicos.}{}{5}{qb1001 1}{}{fl 83}
+{14}{SÃ³lo estaba echando un vistazo.}{}{5}{qb1001 1}{}{fl 83}
 {15}{Me impresiona vuestra abrumadora naturaleza afeminada.}{}{5}{qb1001 1ch -14}{59}{lf5 1, re -10}
 {16}{Me impresiona vuestra abrumadora naturaleza afeminada.}{}{5}{qb1001 1, ch 15}{78}{}
-{17}{¿Para qué os estáis preparando?}{}{5}{qu 1001 2}{90}{}
-{18}{Parecéis muy triste, señor. ¿Puedo ayudaros en algo?}{}{5}{pe 13, qu 1001 2}{102}{}
-{19}{Encontré el amuleto que le disteis a la Princesa Aria de Cumbria.}{}{5}{gf2696 1}{147}{}
+{17}{Â¿Para quÃ© os estÃ¡is preparando?}{}{5}{qu 1001 2}{90}{}
+{18}{ParecÃ©is muy triste, seÃ±or. Â¿Puedo ayudaros en algo?}{}{5}{pe 13, qu 1001 2}{102}{}
+{19}{EncontrÃ© el amuleto que le disteis a la Princesa Aria de Cumbria.}{}{5}{gf2696 1}{147}{}
 {21}{Debo irme ya.}{}{5}{}{0}{}
-{34}{Sí, por supuesto... El forastero. ¿Qué os trae de nuevo por Arland? Como de costumbre, estoy muy ocupado... Er... haciendo preparativos.}{Sí, por supuesto... La forastera. ¿Qué os trae de nuevo por Arland? Como de costumbre, estoy muy ocupado... Er... haciendo preparativos.}{}{}{}{}
-{35}{¿Para qué os estáis preparando?}{}{5}{lf1 0, qu1001 2}{90}{}
-{36}{Parecéis muy triste, Señor. ¿Puedo ayudaros en algo?}{}{5}{pe 13, lf1 0, qu1001 2}{102}{re +10}
-{37}{He venido para continuar nuestra conversación acerca de Aria.}{}{5}{lf1 1, qu1001 2}{185}{}
+{34}{SÃ­, por supuesto... El forastero. Â¿QuÃ© os trae de nuevo por Arland? Como de costumbre, estoy muy ocupado... Er... haciendo preparativos.}{SÃ­, por supuesto... La forastera. Â¿QuÃ© os trae de nuevo por Arland? Como de costumbre, estoy muy ocupado... Er... haciendo preparativos.}{}{}{}{}
+{35}{Â¿Para quÃ© os estÃ¡is preparando?}{}{5}{lf1 0, qu1001 2}{90}{}
+{36}{ParecÃ©is muy triste, SeÃ±or. Â¿Puedo ayudaros en algo?}{}{5}{pe 13, lf1 0, qu1001 2}{102}{re +10}
+{37}{He venido para continuar nuestra conversaciÃ³n acerca de Aria.}{}{5}{lf1 1, qu1001 2}{185}{}
 {38}{Traigo noticias de Aria y de un barco, el Elizabeth Dane.}{}{5}{lf1 1, gf2696 1}{147}{}
-{40}{Encontré un amuleto que le disteis a la Princesa Aria de Cumbria.}{}{5}{lf1 0, gf2696 1}{147}{}
-{42}{Entiendo. Por favor, perdonad mi intrusión.}{}{5}{}{0}{}
-{44}{Ah... El viajero malhablado ha regresado. ¿Habéis aprendido a controlar vuestra lengua?}{Ah... La viajera malhablada ha regresado. ¿Habéis aprendido a controlar vuestra lengua?}{}{}{}{}
-{45}{No, Señor, he aprendido a ser humilde desde la última vez que hablamos.}{}{5}{}{49}{lf5 0, re +10}
-{46}{Qué extraño. Sois aún más afeminado que antes.}{1}{5}{}{}{co, fl 136}
-{47}{Qué raro. Ahora sois aún más femenino que yo.}{0}{5}{}{}{co, fl 136}
-{48}{Quizás ahora no sea el mejor momento para hablar. Adiós.}{}{5}{}{0}{}
-{49}{Mucho mejor así. Desgraciadamente, me encontráis de nuevo en medio de... unos preparativos.}{Mucho mejor así. Desgraciadamente, me encontráis de nuevo en medio de... unos preparativos.}{}{}{}{}
-{50}{¿Para qué os estáis preparando?}{}{5}{lf1 0, qu1001 2}{90}{}
-{51}{Parecéis muy triste, Señor. ¿Puedo ayudaros en algo?}{}{5}{pe 13}{102}{re +10}
-{52}{He venido para continuar nuestra conversación acerca de Aria.}{}{5}{lf1 1, lf2 0, qu1001 2}{185}{}
+{40}{EncontrÃ© un amuleto que le disteis a la Princesa Aria de Cumbria.}{}{5}{lf1 0, gf2696 1}{147}{}
+{42}{Entiendo. Por favor, perdonad mi intrusiÃ³n.}{}{5}{}{0}{}
+{44}{Ah... El viajero malhablado ha regresado. Â¿HabÃ©is aprendido a controlar vuestra lengua?}{Ah... La viajera malhablada ha regresado. Â¿HabÃ©is aprendido a controlar vuestra lengua?}{}{}{}{}
+{45}{No, SeÃ±or, he aprendido a ser humilde desde la Ãºltima vez que hablamos.}{}{5}{}{49}{lf5 0, re +10}
+{46}{QuÃ© extraÃ±o. Sois aÃºn mÃ¡s afeminado que antes.}{1}{5}{}{}{co, fl 136}
+{47}{QuÃ© raro. Ahora sois aÃºn mÃ¡s femenino que yo.}{0}{5}{}{}{co, fl 136}
+{48}{QuizÃ¡s ahora no sea el mejor momento para hablar. AdiÃ³s.}{}{5}{}{0}{}
+{49}{Mucho mejor asÃ­. Desgraciadamente, me encontrÃ¡is de nuevo en medio de... unos preparativos.}{Mucho mejor asÃ­. Desgraciadamente, me encontrÃ¡is de nuevo en medio de... unos preparativos.}{}{}{}{}
+{50}{Â¿Para quÃ© os estÃ¡is preparando?}{}{5}{lf1 0, qu1001 2}{90}{}
+{51}{ParecÃ©is muy triste, SeÃ±or. Â¿Puedo ayudaros en algo?}{}{5}{pe 13}{102}{re +10}
+{52}{He venido para continuar nuestra conversaciÃ³n acerca de Aria.}{}{5}{lf1 1, lf2 0, qu1001 2}{185}{}
 {53}{Traigo noticias de Aria y de un barco, el Elizabeth Dane.}{}{5}{lf1 1, gf2696 1}{147}{}
-{55}{Encontré un amuleto que le disteis a la Princesa Aria de Cumbria.}{}{5}{lf1 0, gf2696 1}{147}{}
-{57}{Entiendo. Por favor, perdonad la intrusión.}{}{5}{}{0}{}
-{59}{¡¿Qué?! ¿Os atrevéis a insultar a un príncipe en su propio reino? ¡Pedid disculpas, y marchaos! O no saldréis vivo de aquí...}{¡¿Qué?! ¿Os atrevéis a insultar a un príncipe en su propio reino? ¡Pedid disculpas, y marchaos! O no saldréis viva de aquí...}{}{}{}{}
-{60}{Solo insultaría a un príncipe tan manifiestamente débil como vos.}{}{5}{}{}{co, fl 75}
+{55}{EncontrÃ© un amuleto que le disteis a la Princesa Aria de Cumbria.}{}{5}{lf1 0, gf2696 1}{147}{}
+{57}{Entiendo. Por favor, perdonad la intrusiÃ³n.}{}{5}{}{0}{}
+{59}{Â¡Â¿QuÃ©?! Â¿Os atrevÃ©is a insultar a un prÃ­ncipe en su propio reino? Â¡Pedid disculpas, y marchaos! O no saldrÃ©is vivo de aquÃ­...}{Â¡Â¿QuÃ©?! Â¿Os atrevÃ©is a insultar a un prÃ­ncipe en su propio reino? Â¡Pedid disculpas, y marchaos! O no saldrÃ©is viva de aquÃ­...}{}{}{}{}
+{60}{Solo insultarÃ­a a un prÃ­ncipe tan manifiestamente dÃ©bil como vos.}{}{5}{}{}{co, fl 75}
 {61}{Veo que hemos empezado con mal pie. Por favor, disculpadme.}{}{5}{}{0}{}
-{70}{¡Estúpido insolente! ¡Os lo haré pagar!  ¡Guardias!}{¡Moza estúpida! ¡Os lo haré pagar! ¡Guardias!}{}{}{}{}
-{71}{Lástima. Y justo cuando empezabais a caerme bien. ¡Guardias!}{Lástima. Y justo cuando empezabais a caerme bien. ¡Guardias!}{}{}{}{}
-{72}{¿Vuestra lengua ha aprendido ya su lección?  Si es así, marchaos. La siguiente vez no os libraréis.}{¿Vuestra lengua ha aprendido ya su lección?  Si es así, marchaos. La siguiente vez no os libraréis.}{}{}{}{}
-{73}{Mis más humildes disculpas, Señor. Adiós.}{}{5}{}{}{fl 75}
-{74}{¿Aceptar misericordia de un bufón de pacotilla? ¡Nunca!}{}{5}{}{}{co, fl 71}
-{75}{Entonces, fuera de aquí.}{Entonces, fuera de aquí.}{}{}{}{}
-{76}{Una pena, una auténtica pena. Guardias, deshaceos de esta chusma.}{Una pena, una auténtica pena. Guardias, deshaceos de esta chusma.}{}{}{}{}
-{78}{Hmmm. A veces la frivolidad y la valentía van de la mano. Pero mi paciencia se está acabando últimamente...}{Hmmm. A veces la frivolidad y la valentía van de la mano. Pero mi paciencia se está acabando últimamente...}{}{}{}{}
-{79}{Me he excedido. ¿Hay algún trabajo para alguien como yo?}{}{5}{}{}{re +5, fl 83}
-{80}{Hmmm. ¿Ha pasado algo interesante por aquí?}{}{5}{}{}{fl 83}
-{81}{He escuchado palabras más sabias de boca de los sabuesos de Cumbria.}{}{5}{}{}{co, fl 76}
-{83}{Lo siento mucho, señor mío, pero hoy no tengo tiempo para cortesías. Quizás otro día.}{Lo siento mucho, estimada señorita, pero hoy no tengo tiempo para cortesías. Quizás otro día.}{}{}{}{}
-{85}{Veo que habéis vuelto. Por favor, perdonadme, pero me encontráis de nuevo en medio de... unos preparativos.}{Veo que habéis vuelto. Por favor, perdonadme, pero me encontráis de nuevo en medio de... unos preparativos.}{}{}{}{}
-{86}{Entiendo. Por favor, perdonad la intrusión.}{}{5}{}{0}{}
-{87}{¿Para qué os estáis preparando?}{}{5}{}{90}{}
-{88}{Parecéis muy triste, Señor. ¿Puedo ayudaros?}{}{5}{pe 13}{102}{re +10}
-{90}{Nada que pueda interesar a un forastero como vos. Sólo estoy intentando encontrar una solución a... un problema político.}{Nada que pueda interesar a una forastera como vos. Sólo estoy intentando encontrar una solución a... un problema político.}{}{}{}{}
-{91}{Probablemente no. Que tengáis buen día.}{}{5}{}{}{}
-{92}{Los entresijos de la política siempre me han intrigado...}{}{5}{}{95}{}
-{93}{Un Príncipe tiene pocos confidentes, pero aquí estoy para prestaros mi atención.}{}{5}{ps 12}{113}{re +10}
-{95}{¿De verdad? Puede que no pensarais lo mismo si hubierais tenido que soportar las tragedias ocasionadas por esta corona...}{¿De verdad? Puede que no pensarais lo mismo si hubierais tenido que soportar las tragedias ocasionadas por esta corona...}{}{}{}{}
-{96}{¿De qué tragedias habláis?}{}{5}{}{119}{}
-{97}{¿Alguna de ellas podría tener su origen en Cumbria?}{}{5}{ch -13}{142}{}
-{98}{¿Alguna de ellas podría tener su origen en Cumbria?}{}{5}{ch 14}{125}{}
-{99}{Vuestra autocompasión roza lo fantástico.}{}{5}{}{131}{}
-{100}{Indudablemente. No os haré perder más el tiempo.}{}{5}{}{0}{}
+{70}{Â¡EstÃºpido insolente! Â¡Os lo harÃ© pagar!  Â¡Guardias!}{Â¡Moza estÃºpida! Â¡Os lo harÃ© pagar! Â¡Guardias!}{}{}{}{}
+{71}{LÃ¡stima. Y justo cuando empezabais a caerme bien. Â¡Guardias!}{LÃ¡stima. Y justo cuando empezabais a caerme bien. Â¡Guardias!}{}{}{}{}
+{72}{Â¿Vuestra lengua ha aprendido ya su lecciÃ³n?  Si es asÃ­, marchaos. La siguiente vez no os librarÃ©is.}{Â¿Vuestra lengua ha aprendido ya su lecciÃ³n?  Si es asÃ­, marchaos. La siguiente vez no os librarÃ©is.}{}{}{}{}
+{73}{Mis mÃ¡s humildes disculpas, SeÃ±or. AdiÃ³s.}{}{5}{}{}{fl 75}
+{74}{Â¿Aceptar misericordia de un bufÃ³n de pacotilla? Â¡Nunca!}{}{5}{}{}{co, fl 71}
+{75}{Entonces, fuera de aquÃ­.}{Entonces, fuera de aquÃ­.}{}{}{}{}
+{76}{Una pena, una autÃ©ntica pena. Guardias, deshaceos de esta chusma.}{Una pena, una autÃ©ntica pena. Guardias, deshaceos de esta chusma.}{}{}{}{}
+{78}{Hmmm. A veces la frivolidad y la valentÃ­a van de la mano. Pero mi paciencia se estÃ¡ acabando Ãºltimamente...}{Hmmm. A veces la frivolidad y la valentÃ­a van de la mano. Pero mi paciencia se estÃ¡ acabando Ãºltimamente...}{}{}{}{}
+{79}{Me he excedido. Â¿Hay algÃºn trabajo para alguien como yo?}{}{5}{}{}{re +5, fl 83}
+{80}{Hmmm. Â¿Ha pasado algo interesante por aquÃ­?}{}{5}{}{}{fl 83}
+{81}{He escuchado palabras mÃ¡s sabias de boca de los sabuesos de Cumbria.}{}{5}{}{}{co, fl 76}
+{83}{Lo siento mucho, seÃ±or mÃ­o, pero hoy no tengo tiempo para cortesÃ­as. QuizÃ¡s otro dÃ­a.}{Lo siento mucho, estimada seÃ±orita, pero hoy no tengo tiempo para cortesÃ­as. QuizÃ¡s otro dÃ­a.}{}{}{}{}
+{85}{Veo que habÃ©is vuelto. Por favor, perdonadme, pero me encontrÃ¡is de nuevo en medio de... unos preparativos.}{Veo que habÃ©is vuelto. Por favor, perdonadme, pero me encontrÃ¡is de nuevo en medio de... unos preparativos.}{}{}{}{}
+{86}{Entiendo. Por favor, perdonad la intrusiÃ³n.}{}{5}{}{0}{}
+{87}{Â¿Para quÃ© os estÃ¡is preparando?}{}{5}{}{90}{}
+{88}{ParecÃ©is muy triste, SeÃ±or. Â¿Puedo ayudaros?}{}{5}{pe 13}{102}{re +10}
+{90}{Nada que pueda interesar a un forastero como vos. SÃ³lo estoy intentando encontrar una soluciÃ³n a... un problema polÃ­tico.}{Nada que pueda interesar a una forastera como vos. SÃ³lo estoy intentando encontrar una soluciÃ³n a... un problema polÃ­tico.}{}{}{}{}
+{91}{Probablemente no. Que tengÃ¡is buen dÃ­a.}{}{5}{}{}{}
+{92}{Los entresijos de la polÃ­tica siempre me han intrigado...}{}{5}{}{95}{}
+{93}{Un PrÃ­ncipe tiene pocos confidentes, pero aquÃ­ estoy para prestaros mi atenciÃ³n.}{}{5}{ps 12}{113}{re +10}
+{95}{Â¿De verdad? Puede que no pensarais lo mismo si hubierais tenido que soportar las tragedias ocasionadas por esta corona...}{Â¿De verdad? Puede que no pensarais lo mismo si hubierais tenido que soportar las tragedias ocasionadas por esta corona...}{}{}{}{}
+{96}{Â¿De quÃ© tragedias hablÃ¡is?}{}{5}{}{119}{}
+{97}{Â¿Alguna de ellas podrÃ­a tener su origen en Cumbria?}{}{5}{ch -13}{142}{}
+{98}{Â¿Alguna de ellas podrÃ­a tener su origen en Cumbria?}{}{5}{ch 14}{125}{}
+{99}{Vuestra autocompasiÃ³n roza lo fantÃ¡stico.}{}{5}{}{131}{}
+{100}{Indudablemente. No os harÃ© perder mÃ¡s el tiempo.}{}{5}{}{0}{}
 {102}{Sois muy perceptivo. Desde luego, hoy no estoy del mejor humor. No he visto a mi amor en varios meses.}{Sois muy perceptiva. Desde luego, hoy no estoy del mejor humor. No he visto a mi amor en varios meses.}{}{}{}{}
-{103}{Ah. Los amores... flores del corazón, espinas del alma.}{}{5}{ch 10}{108}{re +10}
-{104}{Un tipo como vos debería poder encontrar fácilmente una sustituta.}{}{5}{}{168}{re -5}
-{105}{Seguramente ella estará más feliz con quienquiera que se haya fugado.}{}{5}{}{138}{re -10}
-{106}{¿De quién habláis?}{}{5}{}{113}{}
-{108}{¡Un espíritu afín! Habéis aliviado mi pesar, aunque sólo sea porque sé que habéis sufrido de igual forma. Os doy las gracias, amigo mío...}{¡Un espíritu afín!  Habéis aliviado mi pesar, aunque sólo sea porque sé que habéis sufrido de igual forma. Os doy las gracias, amiga mía...}{}{}{}{}
-{109}{No tenéis porqué darlas. ¿Quién es ese amor del que habláis?}{}{5}{}{113}{}
-{110}{Siempre es un placer ayudar. Adiós.}{}{5}{}{0}{}
-{113}{He hablado con muy pocos del aprieto en el que me encuentro, pero vos parecéis muy de fiar. Veréis, estoy enamorado de Aria, princesa de Cumbria.}{He hablado con muy pocos del aprieto en el que me encuentro, pero vos parecéis muy de fiar. Veréis, estoy enamorado de Aria, princesa de Cumbria.}{}{}{}{}
-{114}{Sí, he oído hablar de ella. Me temo que tengo malas noticias.}{}{5}{gf2696 1}{147}{}
-{116}{Sí, lo he oído. Su padre me ha enviado aquí para llevarla de vuelta.}{}{5}{}{213}{}
-{117}{Qué bonito. Por favor, contadme más.}{}{5}{}{172}{re +10}
-{119}{Tragedias del corazón, amigo mío. Hasta los hombres como yo están indefensos ante el amor y sus caminos misteriosos.}{Tragedias del corazón, amiga mía. Seguro que vos conocéis el amor y sus caminos misteriosos.}{}{}{}{}
+{103}{Ah. Los amores... flores del corazÃ³n, espinas del alma.}{}{5}{ch 10}{108}{re +10}
+{104}{Un tipo como vos deberÃ­a poder encontrar fÃ¡cilmente una sustituta.}{}{5}{}{168}{re -5}
+{105}{Seguramente ella estarÃ¡ mÃ¡s feliz con quienquiera que se haya fugado.}{}{5}{}{138}{re -10}
+{106}{Â¿De quiÃ©n hablÃ¡is?}{}{5}{}{113}{}
+{108}{Â¡Un espÃ­ritu afÃ­n! HabÃ©is aliviado mi pesar, aunque sÃ³lo sea porque sÃ© que habÃ©is sufrido de igual forma. Os doy las gracias, amigo mÃ­o...}{Â¡Un espÃ­ritu afÃ­n!  HabÃ©is aliviado mi pesar, aunque sÃ³lo sea porque sÃ© que habÃ©is sufrido de igual forma. Os doy las gracias, amiga mÃ­a...}{}{}{}{}
+{109}{No tenÃ©is porquÃ© darlas. Â¿QuiÃ©n es ese amor del que hablÃ¡is?}{}{5}{}{113}{}
+{110}{Siempre es un placer ayudar. AdiÃ³s.}{}{5}{}{0}{}
+{113}{He hablado con muy pocos del aprieto en el que me encuentro, pero vos parecÃ©is muy de fiar. VerÃ©is, estoy enamorado de Aria, princesa de Cumbria.}{He hablado con muy pocos del aprieto en el que me encuentro, pero vos parecÃ©is muy de fiar. VerÃ©is, estoy enamorado de Aria, princesa de Cumbria.}{}{}{}{}
+{114}{SÃ­, he oÃ­do hablar de ella. Me temo que tengo malas noticias.}{}{5}{gf2696 1}{147}{}
+{116}{SÃ­, lo he oÃ­do. Su padre me ha enviado aquÃ­ para llevarla de vuelta.}{}{5}{}{213}{}
+{117}{QuÃ© bonito. Por favor, contadme mÃ¡s.}{}{5}{}{172}{re +10}
+{119}{Tragedias del corazÃ³n, amigo mÃ­o. Hasta los hombres como yo estÃ¡n indefensos ante el amor y sus caminos misteriosos.}{Tragedias del corazÃ³n, amiga mÃ­a. Seguro que vos conocÃ©is el amor y sus caminos misteriosos.}{}{}{}{}
 {120}{Hablad por vos, debilucho. El amor es para los poetas.}{1}{5}{}{131}{re -10}
-{121}{He tenido criadas con la piel más dura que vos.}{0}{5}{}{131}{re -10}
-{122}{Sí, lamentablemente lo sé. ¿Os gustaría hablar de ello?}{}{5}{}{113}{}
-{123}{No sabría decirlo. Disculpad, debo marcharme.}{}{5}{}{0}{}
-{125}{Sí... Pero, ¿cómo lo habéis sabido? Pocas personas conocen la historia que se esconde tras mi dolor, y ninguna da ellas es un forastero. ¿Sois un espía enviado por el Rey Praetor?}{Sí... Pero, ¿cómo lo habéis sabido? Pocas personas conocen la historia que se esconde tras mi dolor, y ninguna da ellas es una forastera. ¿Sois una espía enviada por el Rey Praetor?}{}{}{}{}
-{126}{No, Señor. Simplemente lo he supuesto, ya que Cumbria es vuestro mortal enemigo.}{}{5}{}{283}{}
-{127}{No soy espía, pero he hablado con el Rey Praetor.}{}{5}{}{213}{re -5}
-{128}{Mis fuentes son asunto mío.}{}{5}{}{142}{re -10}
-{129}{Una persona con recursos mantiene sus ojos y oídos bien abiertos.}{}{5}{ch 15}{198}{}
-{131}{¿Qué? ¡Vuestra insolencia es imperdonable! ¡Marchaos ahora, o haré que os expulsen por la fuerza!}{¿Qué? ¡Vuestra insolencia es imperdonable! ¡Marchaos ahora, o haré que os expulsen por la fuerza!}{}{}{}{}
-{132}{Mis disculpas, Señor. Por favor, contadme vuestros problemas.}{}{5}{}{90}{}
-{133}{Vos tendríais problemas hasta para expulsar por la fuerza vuestra propia basura.}{}{5}{}{}{co, fl 136}
-{134}{Parece que ya he agotado mi tiempo aquí. Buenos días.}{}{5}{}{0}{}
+{121}{He tenido criadas con la piel mÃ¡s dura que vos.}{0}{5}{}{131}{re -10}
+{122}{SÃ­, lamentablemente lo sÃ©. Â¿Os gustarÃ­a hablar de ello?}{}{5}{}{113}{}
+{123}{No sabrÃ­a decirlo. Disculpad, debo marcharme.}{}{5}{}{0}{}
+{125}{SÃ­... Pero, Â¿cÃ³mo lo habÃ©is sabido? Pocas personas conocen la historia que se esconde tras mi dolor, y ninguna da ellas es un forastero. Â¿Sois un espÃ­a enviado por el Rey Praetor?}{SÃ­... Pero, Â¿cÃ³mo lo habÃ©is sabido? Pocas personas conocen la historia que se esconde tras mi dolor, y ninguna da ellas es una forastera. Â¿Sois una espÃ­a enviada por el Rey Praetor?}{}{}{}{}
+{126}{No, SeÃ±or. Simplemente lo he supuesto, ya que Cumbria es vuestro mortal enemigo.}{}{5}{}{283}{}
+{127}{No soy espÃ­a, pero he hablado con el Rey Praetor.}{}{5}{}{213}{re -5}
+{128}{Mis fuentes son asunto mÃ­o.}{}{5}{}{142}{re -10}
+{129}{Una persona con recursos mantiene sus ojos y oÃ­dos bien abiertos.}{}{5}{ch 15}{198}{}
+{131}{Â¿QuÃ©? Â¡Vuestra insolencia es imperdonable! Â¡Marchaos ahora, o harÃ© que os expulsen por la fuerza!}{Â¿QuÃ©? Â¡Vuestra insolencia es imperdonable! Â¡Marchaos ahora, o harÃ© que os expulsen por la fuerza!}{}{}{}{}
+{132}{Mis disculpas, SeÃ±or. Por favor, contadme vuestros problemas.}{}{5}{}{90}{}
+{133}{Vos tendrÃ­ais problemas hasta para expulsar por la fuerza vuestra propia basura.}{}{5}{}{}{co, fl 136}
+{134}{Parece que ya he agotado mi tiempo aquÃ­. Buenos dÃ­as.}{}{5}{}{0}{}
 {136}{Vos no sois un caballero. Me temo que vuestros malos modales os van a costar la vida.}{Vos no sois una dama. Me temo que vuestros malos modales os van a costar la vida.}{}{}{}{}
-{138}{¿Estáis loco? ¡Haré que os corten la cabeza por hablar de ella de esa manera!}{¿Estáis loca? ¡Haré que os corten la cabeza por hablar de ella de esa manera!}{}{}{}{}
-{139}{Perdonad mi torpeza. Por favor, continuad, Señor.}{}{5}{}{172}{}
-{140}{¿Hay alguna otra forma de hablar de una ramera?}{}{5}{}{}{co, fl 136}
-{142}{Un desconocido que viene a mi reino hablando de Cumbria es o muy poco inteligente, o mal recibido. Más vale que os expliquéis adecuadamente, y no os lo pediré de nuevo.}{Una desconocida que viene a mi reino hablando de Cumbria es o muy poco inteligente, o mal recibida. Más vale que os expliquéis adecuadamente, y no os lo pediré de nuevo.}{}{}{}{}
-{143}{Sólo intentaba conversar, Señor.}{}{5}{}{283}{}
-{144}{El Rey Praetor de Cumbria me concedió una audiencia.}{}{5}{}{213}{re -5}
-{145}{Tus amenazas suenan a hueco, Príncipe de pacotilla.}{}{5}{}{}{co, fl 136}
-{147}{¡Santo dios! ¡Hablad, hombre! ¿Se encuentra en dificultades? ¿Dónde está?}{¡Santo dios! ¡Hablad, hombre! ¿Se encuentra en dificultades? ¿Dónde está?}{}{}{}{}
-{148}{Su barco encalló en Punta Afilada. Está muerta.}{}{5}{}{152}{}
-{149}{He oído que la tienen prisionera y que Praetor la está torturando.}{}{5}{al -700}{}{lf6 1, fl 288}
-{150}{Lo sé, pero hoy en día la información tiene un precio.}{}{5}{}{250}{}
-{152}{¡No! ¡Mi querida Aria no! Ay de mí, yo soy el culpable... ¡Envié a un capitán incompetente! Estoy perdido. Si tan sólo tuviera algo para recordarla...}{¡No! ¡Mi querida Aria no!  Ay de mí, yo soy el culpable... ¡Envié a un capitán incompetente! Estoy perdido. Si tan sólo tuviera algo para recordarla...}{}{}{}{lf4 1}
+{138}{Â¿EstÃ¡is loco? Â¡HarÃ© que os corten la cabeza por hablar de ella de esa manera!}{Â¿EstÃ¡is loca? Â¡HarÃ© que os corten la cabeza por hablar de ella de esa manera!}{}{}{}{}
+{139}{Perdonad mi torpeza. Por favor, continuad, SeÃ±or.}{}{5}{}{172}{}
+{140}{Â¿Hay alguna otra forma de hablar de una ramera?}{}{5}{}{}{co, fl 136}
+{142}{Un desconocido que viene a mi reino hablando de Cumbria es o muy poco inteligente, o mal recibido. MÃ¡s vale que os expliquÃ©is adecuadamente, y no os lo pedirÃ© de nuevo.}{Una desconocida que viene a mi reino hablando de Cumbria es o muy poco inteligente, o mal recibida. MÃ¡s vale que os expliquÃ©is adecuadamente, y no os lo pedirÃ© de nuevo.}{}{}{}{}
+{143}{SÃ³lo intentaba conversar, SeÃ±or.}{}{5}{}{283}{}
+{144}{El Rey Praetor de Cumbria me concediÃ³ una audiencia.}{}{5}{}{213}{re -5}
+{145}{Tus amenazas suenan a hueco, PrÃ­ncipe de pacotilla.}{}{5}{}{}{co, fl 136}
+{147}{Â¡Santo dios! Â¡Hablad, hombre! Â¿Se encuentra en dificultades? Â¿DÃ³nde estÃ¡?}{Â¡Santo dios! Â¡Hablad, hombre! Â¿Se encuentra en dificultades? Â¿DÃ³nde estÃ¡?}{}{}{}{}
+{148}{Su barco encallÃ³ en Punta Afilada. EstÃ¡ muerta.}{}{5}{}{152}{}
+{149}{He oÃ­do que la tienen prisionera y que Praetor la estÃ¡ torturando.}{}{5}{al -700}{}{lf6 1, fl 288}
+{150}{Lo sÃ©, pero hoy en dÃ­a la informaciÃ³n tiene un precio.}{}{5}{}{250}{}
+{152}{Â¡No! Â¡Mi querida Aria no! Ay de mÃ­, yo soy el culpable... Â¡EnviÃ© a un capitÃ¡n incompetente! Estoy perdido. Si tan sÃ³lo tuviera algo para recordarla...}{Â¡No! Â¡Mi querida Aria no!  Ay de mÃ­, yo soy el culpable... Â¡EnviÃ© a un capitÃ¡n incompetente! Estoy perdido. Si tan sÃ³lo tuviera algo para recordarla...}{}{}{}{lf4 1}
 {153}{Por favor, aceptad esto, es su amuleto. Comparto vuestro dolor.}{}{5}{in 2802}{}{$$ 500, re +10, in 2802, fl 156}
 {154}{El destino nos juega malas pasadas a todos, en ocasiones.}{}{5}{}{}{fl 158}
-{156}{Señor mío, aceptad por favor mi más profundo agradecimiento así como esta insignificante suma. Nunca sabréis lo que esto significa para mí.}{Señora, aceptad por favor mi más profundo agradecimiento, así como esta insignificante suma. Nunca sabréis lo que esto significa para mí.}{}{}{}{$$ 500}
-{158}{Lloraré su muerte. Ahora debo despedirme de vos.}{Lloraré su muerte. Ahora debo despedirme de vos.}{}{}{}{}
-{160}{Quizás no seáis tan juicioso como había pensado. Más os valdría salir de aquí rápidamente.}{Quizás no seáis tan juiciosa como había pensado. Más os valdría salir de aquí rápidamente.}{}{}{}{}
-{161}{Veo que hemos llegado a un punto muerto. Si me disculpáis...}{}{5}{0}{}{}
-{162}{Os mostraré lo que yo creo que sería mejor para mí...}{}{5}{}{}{co, fl 136}
-{164}{¿Qué? ¿Cómo os atrevéis? ¡Aria es mía y solo mía! ¡Retirad vuestro comentario inmediatamente!}{¿Qué? ¿Cómo os atrevéis? ¡Aria es mía y solo mía! ¡Retirad vuestro comentario inmediatamente!}{}{}{}{}
-{165}{Eso podría ser cierto, si fueras suficientemente hombre.}{}{5}{}{}{co, fl 136}
-{166}{Por supuesto. Sólo estaba elucubrando...}{}{5}{}{160}{}
-{168}{¿Qué?  ¡Nunca!  ¿Cómo podéis siquiera sugerir semejante cosa? ¡Cómo si pudiera amar alguna vez a otra como a mi querida Aria!}{¿Qué?  ¡Nunca!  ¿Cómo podéis siquiera sugerir semejante cosa? ¡Cómo si pudiera amar alguna vez a otra como a mi querida Aria!}{}{}{}{}
-{169}{He visto retratos suyos. No es ningún bombón.}{}{5}{}{138}{}
-{170}{No pretendía ofenderla, buen Príncipe. Por favor, continuad.}{}{5}{}{172}{}
-{172}{Muy bien. Es una triste historia. Hace un año, conocí a la Princesa Aria de Cumbria mientras negociaba la paz entre dos de nuestros más remotos pueblos. Casi de inmediato supe que estábamos destinados a amarnos, y tan sólo unos pocos días más tarde nos habíamos comprometido para siempre.}{Muy bien. Es una triste historia. Hace un año, conocí a la Princesa Aria de Cumbria mientras negociaba la paz entre dos de nuestros más remotos pueblos. Casi de inmediato supe que estábamos destinados a amarnos, y tan sólo unos pocos días más tarde nos habíamos comprometido para siempre.}{}{}{}{}
+{156}{SeÃ±or mÃ­o, aceptad por favor mi mÃ¡s profundo agradecimiento asÃ­ como esta insignificante suma. Nunca sabrÃ©is lo que esto significa para mÃ­.}{SeÃ±ora, aceptad por favor mi mÃ¡s profundo agradecimiento, asÃ­ como esta insignificante suma. Nunca sabrÃ©is lo que esto significa para mÃ­.}{}{}{}{$$ 500}
+{158}{LlorarÃ© su muerte. Ahora debo despedirme de vos.}{LlorarÃ© su muerte. Ahora debo despedirme de vos.}{}{}{}{}
+{160}{QuizÃ¡s no seÃ¡is tan juicioso como habÃ­a pensado. MÃ¡s os valdrÃ­a salir de aquÃ­ rÃ¡pidamente.}{QuizÃ¡s no seÃ¡is tan juiciosa como habÃ­a pensado. MÃ¡s os valdrÃ­a salir de aquÃ­ rÃ¡pidamente.}{}{}{}{}
+{161}{Veo que hemos llegado a un punto muerto. Si me disculpÃ¡is...}{}{5}{0}{}{}
+{162}{Os mostrarÃ© lo que yo creo que serÃ­a mejor para mÃ­...}{}{5}{}{}{co, fl 136}
+{164}{Â¿QuÃ©? Â¿CÃ³mo os atrevÃ©is? Â¡Aria es mÃ­a y solo mÃ­a! Â¡Retirad vuestro comentario inmediatamente!}{Â¿QuÃ©? Â¿CÃ³mo os atrevÃ©is? Â¡Aria es mÃ­a y solo mÃ­a! Â¡Retirad vuestro comentario inmediatamente!}{}{}{}{}
+{165}{Eso podrÃ­a ser cierto, si fueras suficientemente hombre.}{}{5}{}{}{co, fl 136}
+{166}{Por supuesto. SÃ³lo estaba elucubrando...}{}{5}{}{160}{}
+{168}{Â¿QuÃ©?  Â¡Nunca!  Â¿CÃ³mo podÃ©is siquiera sugerir semejante cosa? Â¡CÃ³mo si pudiera amar alguna vez a otra como a mi querida Aria!}{Â¿QuÃ©?  Â¡Nunca!  Â¿CÃ³mo podÃ©is siquiera sugerir semejante cosa? Â¡CÃ³mo si pudiera amar alguna vez a otra como a mi querida Aria!}{}{}{}{}
+{169}{He visto retratos suyos. No es ningÃºn bombÃ³n.}{}{5}{}{138}{}
+{170}{No pretendÃ­a ofenderla, buen PrÃ­ncipe. Por favor, continuad.}{}{5}{}{172}{}
+{172}{Muy bien. Es una triste historia. Hace un aÃ±o, conocÃ­ a la Princesa Aria de Cumbria mientras negociaba la paz entre dos de nuestros mÃ¡s remotos pueblos. Casi de inmediato supe que estÃ¡bamos destinados a amarnos, y tan sÃ³lo unos pocos dÃ­as mÃ¡s tarde nos habÃ­amos comprometido para siempre.}{Muy bien. Es una triste historia. Hace un aÃ±o, conocÃ­ a la Princesa Aria de Cumbria mientras negociaba la paz entre dos de nuestros mÃ¡s remotos pueblos. Casi de inmediato supe que estÃ¡bamos destinados a amarnos, y tan sÃ³lo unos pocos dÃ­as mÃ¡s tarde nos habÃ­amos comprometido para siempre.}{}{}{}{}
 {173}{Continuad, por favor...}{}{5}{}{178}{}
 {174}{E:}{}{5}{}{0}{}
-{178}{Cuando regresé a mi hogar, le hablé a mi padre de nuestro voto, y de cómo estábamos comprometidos el uno con el otro y también con la consecución de una paz duradera entre Arland Y Cumbria. Pero él no quiso oír nada de eso, prohibiéndome verla, y entiendo que el padre de Aria reaccionó de la misma forma.}{Cuando regresé a mi hogar, le hablé a mi padre de nuestro voto, y de cómo estábamos comprometidos el uno con el otro y también con la consecución de una paz duradera entre Arland Y Cumbria. Pero él no quiso oír nada de eso, prohibiéndome verla, y entiendo que el padre de Aria reaccionó de la misma forma.}{}{}{}{lf1 1}
-{179}{Tenéis razón. Praetor estaba furioso cuando hablé con él.}{}{5}{}{213}{re -5}
-{180}{¿Qué creéis que puede haberle ocurrido?}{}{5}{}{193}{}
-{181}{Presiento que tenéis más cosas que contar... Podéis confiar en mí.}{}{5}{ps 12}{198}{}
-{182}{Probablemente es mejor para vos. He oído que no es precisamente casta.}{}{5}{}{164}{re -10}
+{178}{Cuando regresÃ© a mi hogar, le hablÃ© a mi padre de nuestro voto, y de cÃ³mo estÃ¡bamos comprometidos el uno con el otro y tambiÃ©n con la consecuciÃ³n de una paz duradera entre Arland Y Cumbria. Pero Ã©l no quiso oÃ­r nada de eso, prohibiÃ©ndome verla, y entiendo que el padre de Aria reaccionÃ³ de la misma forma.}{Cuando regresÃ© a mi hogar, le hablÃ© a mi padre de nuestro voto, y de cÃ³mo estÃ¡bamos comprometidos el uno con el otro y tambiÃ©n con la consecuciÃ³n de una paz duradera entre Arland Y Cumbria. Pero Ã©l no quiso oÃ­r nada de eso, prohibiÃ©ndome verla, y entiendo que el padre de Aria reaccionÃ³ de la misma forma.}{}{}{}{lf1 1}
+{179}{TenÃ©is razÃ³n. Praetor estaba furioso cuando hablÃ© con Ã©l.}{}{5}{}{213}{re -5}
+{180}{Â¿QuÃ© creÃ©is que puede haberle ocurrido?}{}{5}{}{193}{}
+{181}{Presiento que tenÃ©is mÃ¡s cosas que contar... PodÃ©is confiar en mÃ­.}{}{5}{ps 12}{198}{}
+{182}{Probablemente es mejor para vos. He oÃ­do que no es precisamente casta.}{}{5}{}{164}{re -10}
 {183}{E:}{}{5}{}{0}{}
-{185}{Bueno... Ya sabéis de nuestro amor, de nuestros planes de paz, y que no sé nada de ella desde hace meses. Mi padre estaba enojado, y asumo que Praetor también...}{Bueno... Ya sabéis de nuestro amor, de nuestros planes de paz, y que no sé nada de ella desde hace meses. Mi padre estaba enojado, y asumo que Praetor también...}{}{}{}{}
-{186}{Tenéis razón. Praetor estaba furioso cuando hablé con él.}{}{5}{}{213}{re -5}
-{187}{¿Qué creéis que puede haberle ocurrido?}{}{5}{}{193}{}
-{188}{Presiento que tenéis más cosas que contar... Podéis confiar en mí.}{}{5}{ps 12}{198}{}
-{189}{Probablemente es mejor para vos. He oído que no es precisamente casta.}{}{5}{}{164}{re -10}
+{185}{Bueno... Ya sabÃ©is de nuestro amor, de nuestros planes de paz, y que no sÃ© nada de ella desde hace meses. Mi padre estaba enojado, y asumo que Praetor tambiÃ©n...}{Bueno... Ya sabÃ©is de nuestro amor, de nuestros planes de paz, y que no sÃ© nada de ella desde hace meses. Mi padre estaba enojado, y asumo que Praetor tambiÃ©n...}{}{}{}{}
+{186}{TenÃ©is razÃ³n. Praetor estaba furioso cuando hablÃ© con Ã©l.}{}{5}{}{213}{re -5}
+{187}{Â¿QuÃ© creÃ©is que puede haberle ocurrido?}{}{5}{}{193}{}
+{188}{Presiento que tenÃ©is mÃ¡s cosas que contar... PodÃ©is confiar en mÃ­.}{}{5}{ps 12}{198}{}
+{189}{Probablemente es mejor para vos. He oÃ­do que no es precisamente casta.}{}{5}{}{164}{re -10}
 {190}{E:}{}{5}{}{0}{}
-{193}{¡Sin duda Praetor la tiene encerrada a cal y canto!  El viejo está medio loco... temo por su seguridad.}{¡Sin duda Praetor la tiene encerrada a cal y canto!  El viejo está medio loco... temo por su seguridad.}{}{}{}{}
-{194}{Puede que yo tenga algo de información sobre eso.}{}{5}{}{219}{}
-{195}{Sé que eso no es cierto, ya que actualmente trabajo para él.}{}{5}{}{213}{}
+{193}{Â¡Sin duda Praetor la tiene encerrada a cal y canto!  El viejo estÃ¡ medio loco... temo por su seguridad.}{Â¡Sin duda Praetor la tiene encerrada a cal y canto!  El viejo estÃ¡ medio loco... temo por su seguridad.}{}{}{}{}
+{194}{Puede que yo tenga algo de informaciÃ³n sobre eso.}{}{5}{}{219}{}
+{195}{SÃ© que eso no es cierto, ya que actualmente trabajo para Ã©l.}{}{5}{}{213}{}
 {196}{E:}{}{5}{}{0}{}
-{198}{Veo que sois un hombre al cual se le pueden confiar secretos. ¿Puedo contar con vuestra lealtad, además de con vuestro silencio?}{Veo que sois una mujer a la cual se le pueden confiar secretos. ¿Puedo contar con vuestra lealtad, además de con vuestro silencio?}{}{}{}{}
-{199}{Tenéis mi simpatía, pero me he comprometido con Praetor.}{}{5}{qu1001 2}{213}{}
+{198}{Veo que sois un hombre al cual se le pueden confiar secretos. Â¿Puedo contar con vuestra lealtad, ademÃ¡s de con vuestro silencio?}{Veo que sois una mujer a la cual se le pueden confiar secretos. Â¿Puedo contar con vuestra lealtad, ademÃ¡s de con vuestro silencio?}{}{}{}{}
+{199}{TenÃ©is mi simpatÃ­a, pero me he comprometido con Praetor.}{}{5}{qu1001 2}{213}{}
 {200}{Por supuesto.}{}{5}{}{204}{re +10}
-{201}{Podríais, si Arland fuera un reino más poderoso.}{}{5}{}{160}{}
-{202}{Creo que no debería involucrarme. Adiós.}{}{5}{}{0}{}
-{204}{Muy bien. En contra de los deseos de mi padre, hace tres meses envié a un barco, el Elizabeth Dane, para que rescatara a Aria. Tomó la ruta sur, rodeando a Punta Afilada. No he tenido más noticias desde entonces. Temo que el capitán haya sido capturado por Praetor, y que le haya revelado mis intenciones.}{Muy bien. En contra de los deseos de mi padre, hace tres meses envié a un barco, el Elizabeth Dane, para que rescatara a Aria. Tomó la ruta sur, rodeando a Punta Afilada. No he tenido más noticias desde entonces. Temo que el capitán haya sido capturado por Praetor, y que le haya revelado mis intenciones.}{}{}{}{}
-{205}{Entiendo. Quizás pueda indagar sobre el asunto.}{}{5}{}{209}{re +5}
-{206}{La lógica indica que el capitán se está divirtiendo con ella en estos momentos.}{}{5}{}{164}{re -10}
+{201}{PodrÃ­ais, si Arland fuera un reino mÃ¡s poderoso.}{}{5}{}{160}{}
+{202}{Creo que no deberÃ­a involucrarme. AdiÃ³s.}{}{5}{}{0}{}
+{204}{Muy bien. En contra de los deseos de mi padre, hace tres meses enviÃ© a un barco, el Elizabeth Dane, para que rescatara a Aria. TomÃ³ la ruta sur, rodeando a Punta Afilada. No he tenido mÃ¡s noticias desde entonces. Temo que el capitÃ¡n haya sido capturado por Praetor, y que le haya revelado mis intenciones.}{Muy bien. En contra de los deseos de mi padre, hace tres meses enviÃ© a un barco, el Elizabeth Dane, para que rescatara a Aria. TomÃ³ la ruta sur, rodeando a Punta Afilada. No he tenido mÃ¡s noticias desde entonces. Temo que el capitÃ¡n haya sido capturado por Praetor, y que le haya revelado mis intenciones.}{}{}{}{}
+{205}{Entiendo. QuizÃ¡s pueda indagar sobre el asunto.}{}{5}{}{209}{re +5}
+{206}{La lÃ³gica indica que el capitÃ¡n se estÃ¡ divirtiendo con ella en estos momentos.}{}{5}{}{164}{re -10}
 {207}{Realmente me tengo que ir.}{}{5}{}{0}{}
-{209}{Os agradecería enormemente cualquier ayuda que pudierais darme para resolver este misterio. Os aseguro que lo recompensaría con creces.}{Os agradecería enormemente cualquier ayuda que pudierais darme para resolver este misterio. Os aseguro que lo recompensaría con creces.}{}{}{}{lf2 1}
-{210}{Entiendo. Quizás volvamos a encontrarnos. Adiós.}{}{5}{}{0}{}
-{213}{¡Praetor! Sin duda sabréis que entre nuestros reinos ha existido siempre enemistad. Aprecio vuestra franqueza, pero debéis entender mi posición. Debo insistir en que os vayáis.}{¡Praetor! Sin duda sabréis que entre nuestros reinos ha existido siempre enemistad. Aprecio vuestra franqueza, pero debéis entender mi posición. Debo insistir en que os vayáis.}{}{}{}{}
-{214}{Es una pena. Tengo información que puede seros útil.}{}{5}{ch -14}{275}{}
-{215}{Es una pena. Tengo información que puede seros útil.}{}{5}{ch 15}{219}{}
-{216}{Entiendo vuestra posición. Adiós.}{}{5}{}{0}{}
-{217}{No me supondrá ningún problema abandonar este patético reinucho.}{}{5}{}{160}{re -10}
-{219}{¿Sí? Bien, os escucho.}{¿Sí? Bien, os escucho.}{}{}{}{}
-{220}{Sé que ella no está en Cumbria. Estoy buscándola.}{}{5}{}{246}{}
-{221}{Antes tendréis que pagar.}{}{5}{}{223}{}
-{223}{Naturalmente. ¿Cuál es vuestro precio?}{Naturalmente. ¿Cuál es vuestro precio?}{}{}{}{}
+{209}{Os agradecerÃ­a enormemente cualquier ayuda que pudierais darme para resolver este misterio. Os aseguro que lo recompensarÃ­a con creces.}{Os agradecerÃ­a enormemente cualquier ayuda que pudierais darme para resolver este misterio. Os aseguro que lo recompensarÃ­a con creces.}{}{}{}{lf2 1}
+{210}{Entiendo. QuizÃ¡s volvamos a encontrarnos. AdiÃ³s.}{}{5}{}{0}{}
+{213}{Â¡Praetor! Sin duda sabrÃ©is que entre nuestros reinos ha existido siempre enemistad. Aprecio vuestra franqueza, pero debÃ©is entender mi posiciÃ³n. Debo insistir en que os vayÃ¡is.}{Â¡Praetor! Sin duda sabrÃ©is que entre nuestros reinos ha existido siempre enemistad. Aprecio vuestra franqueza, pero debÃ©is entender mi posiciÃ³n. Debo insistir en que os vayÃ¡is.}{}{}{}{}
+{214}{Es una pena. Tengo informaciÃ³n que puede seros Ãºtil.}{}{5}{ch -14}{275}{}
+{215}{Es una pena. Tengo informaciÃ³n que puede seros Ãºtil.}{}{5}{ch 15}{219}{}
+{216}{Entiendo vuestra posiciÃ³n. AdiÃ³s.}{}{5}{}{0}{}
+{217}{No me supondrÃ¡ ningÃºn problema abandonar este patÃ©tico reinucho.}{}{5}{}{160}{re -10}
+{219}{Â¿SÃ­? Bien, os escucho.}{Â¿SÃ­? Bien, os escucho.}{}{}{}{}
+{220}{SÃ© que ella no estÃ¡ en Cumbria. Estoy buscÃ¡ndola.}{}{5}{}{246}{}
+{221}{Antes tendrÃ©is que pagar.}{}{5}{}{223}{}
+{223}{Naturalmente. Â¿CuÃ¡l es vuestro precio?}{Naturalmente. Â¿CuÃ¡l es vuestro precio?}{}{}{}{}
 {224}{100 monedas de oro.}{}{5}{}{233}{}
 {225}{200 monedas de oro.}{}{5}{ ha -9}{229}{}
 {226}{200 monedas de oro.}{}{5}{ha 10}{237}{}
 {227}{300 monedas de oro.}{}{5}{ha -14}{229}{}
 {228}{300 monedas de oro.}{}{5}{ha 15}{241}{}
-{229}{Debéis estar bromeando. Pagaré 100 piezas de oro, y no más.}{Debéis estar bromeando. Pagaré 100 piezas de oro, y no más.}{}{}{}{}
+{229}{DebÃ©is estar bromeando. PagarÃ© 100 piezas de oro, y no mÃ¡s.}{DebÃ©is estar bromeando. PagarÃ© 100 piezas de oro, y no mÃ¡s.}{}{}{}{}
 {230}{Trato hecho.}{}{5}{}{233}{}
 {231}{He cambiado de parecer. Y con esto, me despido.}{}{5}{}{0}{}
-{233}{100 monedas de oro, entonces. ¿Qué tenéis que decirme?}{100 monedas de oro, entonces. ¿Qué tenéis que decirme?}{}{}{}{}
-{234}{Sé que ella no está en Cumbria. Estoy buscándola.}{}{5}{}{246}{$$ 100, re +10}
+{233}{100 monedas de oro, entonces. Â¿QuÃ© tenÃ©is que decirme?}{100 monedas de oro, entonces. Â¿QuÃ© tenÃ©is que decirme?}{}{}{}{}
+{234}{SÃ© que ella no estÃ¡ en Cumbria. Estoy buscÃ¡ndola.}{}{5}{}{246}{$$ 100, re +10}
 {235}{He cambiado de parecer. Y con esto, me despido.}{}{5}{}{0}{}
-{237}{Sabéis cómo negociar... ¡Hecho! ¿Qué información tenéis?}{Sabéis cómo negociar... ¡Hecho! ¿Qué información tenéis?}{}{}{}{}
-{238}{Sé que ella no está en Cumbria. Estoy buscándola.}{}{5}{}{246}{$$ 200, re +10}
+{237}{SabÃ©is cÃ³mo negociar... Â¡Hecho! Â¿QuÃ© informaciÃ³n tenÃ©is?}{SabÃ©is cÃ³mo negociar... Â¡Hecho! Â¿QuÃ© informaciÃ³n tenÃ©is?}{}{}{}{}
+{238}{SÃ© que ella no estÃ¡ en Cumbria. Estoy buscÃ¡ndola.}{}{5}{}{246}{$$ 200, re +10}
 {239}{He cambiado de parecer. Y con esto, me despido.}{}{5}{}{0}{}
-{241}{No pagaría un precio como ése en la mayoría de los casos, pero me habéis convencido. ¡Hecho! ¿Qué tenéis que ofrecerme?}{No pagaría un precio como ése en la mayoría de los casos, pero me habéis convencido. ¡Hecho! ¿Qué tenéis que ofrecerme?}{}{}{}{}
-{242}{Sé que ella no está en Cumbria. Estoy buscándola.}{}{5}{}{246}{$$ 300, re +10}
+{241}{No pagarÃ­a un precio como Ã©se en la mayorÃ­a de los casos, pero me habÃ©is convencido. Â¡Hecho! Â¿QuÃ© tenÃ©is que ofrecerme?}{No pagarÃ­a un precio como Ã©se en la mayorÃ­a de los casos, pero me habÃ©is convencido. Â¡Hecho! Â¿QuÃ© tenÃ©is que ofrecerme?}{}{}{}{}
+{242}{SÃ© que ella no estÃ¡ en Cumbria. Estoy buscÃ¡ndola.}{}{5}{}{246}{$$ 300, re +10}
 {243}{He cambiado de parecer. Y con esto, me despido.}{}{5}{}{0}{}
-{246}{¡Eso es maravilloso! ¡Quizás se escapase, y esté viajando hacia aquí! ¡Debo intentar encontrarla! ¿Me ayudaréis?}{¡Eso es maravilloso! ¡Quizás se escapase, y esté viajando hacia aquí! ¡Debo intentar encontrarla! ¿Me ayudaréis?}{}{}{}{lf3 1}
-{247}{Quizás pueda indagar en el asunto.}{}{5}{}{209}{}
-{248}{Preferiría no involucrarme. Adiós y buena suerte.}{}{5}{}{0}{}
-{250}{Entiendo. Bueno, ¿qué es lo que pedís?}{Entiendo. Bueno, ¿qué es lo que pedís?}{}{}{}{}
+{246}{Â¡Eso es maravilloso! Â¡QuizÃ¡s se escapase, y estÃ© viajando hacia aquÃ­! Â¡Debo intentar encontrarla! Â¿Me ayudarÃ©is?}{Â¡Eso es maravilloso! Â¡QuizÃ¡s se escapase, y estÃ© viajando hacia aquÃ­! Â¡Debo intentar encontrarla! Â¿Me ayudarÃ©is?}{}{}{}{lf3 1}
+{247}{QuizÃ¡s pueda indagar en el asunto.}{}{5}{}{209}{}
+{248}{PreferirÃ­a no involucrarme. AdiÃ³s y buena suerte.}{}{5}{}{0}{}
+{250}{Entiendo. Bueno, Â¿quÃ© es lo que pedÃ­s?}{Entiendo. Bueno, Â¿quÃ© es lo que pedÃ­s?}{}{}{}{}
 {251}{100 monedas de oro.}{}{5}{}{263}{}
 {252}{200 monedas de oro.}{}{5}{ ha -9}{258}{}
 {253}{200 monedas de oro.}{}{5}{ha 10}{267}{}
 {254}{300 monedas de oro.}{}{5}{ha -14}{258}{}
 {255}{300 monedas de oro.}{}{5}{ha 15}{271}{}
-{258}{Debéis estar bromeando. Pagare 100 piezas de oro, y no más.}{Debéis estar bromeando. Pagare 100 piezas de oro, y no más.}{}{}{}{}
+{258}{DebÃ©is estar bromeando. Pagare 100 piezas de oro, y no mÃ¡s.}{DebÃ©is estar bromeando. Pagare 100 piezas de oro, y no mÃ¡s.}{}{}{}{}
 {259}{Trato hecho.}{}{5}{}{263}{}
 {260}{He cambiado de parecer. Y con esto, me despido.}{}{5}{}{0}{}
-{263}{100 monedas de oro, entonces. ¿Qué tenéis que decirme?}{100 monedas de oro, entonces. ¿Qué tenéis que decirme?}{}{}{}{}
-{264}{Su barco encalló en Punta Afilada. Está muerta.}{}{5}{}{152}{$$ 100, re +10}
+{263}{100 monedas de oro, entonces. Â¿QuÃ© tenÃ©is que decirme?}{100 monedas de oro, entonces. Â¿QuÃ© tenÃ©is que decirme?}{}{}{}{}
+{264}{Su barco encallÃ³ en Punta Afilada. EstÃ¡ muerta.}{}{5}{}{152}{$$ 100, re +10}
 {265}{He cambiado de parecer. Y con esto, me despido.}{}{5}{}{0}{}
-{267}{Sabéis cómo negociar... ¡Hecho! ¿Qué información tenéis?}{Sabéis cómo negociar... ¡Hecho! ¿Qué información tenéis?}{}{}{}{}
-{268}{Su barco encalló en Punta Afilada. Está muerta.}{}{5}{}{152}{$$ 200, re +10}
+{267}{SabÃ©is cÃ³mo negociar... Â¡Hecho! Â¿QuÃ© informaciÃ³n tenÃ©is?}{SabÃ©is cÃ³mo negociar... Â¡Hecho! Â¿QuÃ© informaciÃ³n tenÃ©is?}{}{}{}{}
+{268}{Su barco encallÃ³ en Punta Afilada. EstÃ¡ muerta.}{}{5}{}{152}{$$ 200, re +10}
 {269}{He cambiado de parecer. Y con esto, me despido.}{}{5}{}{0}{}
-{271}{En condiciones normales no pagaría un precio como ése, pero me habéis convencido. ¡Hecho! ¿Qué tenéis que ofrecerme?}{En condiciones normales no pagaría un precio como ése, pero me habéis convencido. ¡Hecho! ¿Qué tenéis que ofrecerme?}{}{}{}{}
-{272}{Su barco encalló en Punta Afilada. Está muerta.}{}{5}{}{152}{$$ 300, re +10}
+{271}{En condiciones normales no pagarÃ­a un precio como Ã©se, pero me habÃ©is convencido. Â¡Hecho! Â¿QuÃ© tenÃ©is que ofrecerme?}{En condiciones normales no pagarÃ­a un precio como Ã©se, pero me habÃ©is convencido. Â¡Hecho! Â¿QuÃ© tenÃ©is que ofrecerme?}{}{}{}{}
+{272}{Su barco encallÃ³ en Punta Afilada. EstÃ¡ muerta.}{}{5}{}{152}{$$ 300, re +10}
 {273}{He cambiado de parecer. Y con esto, me despido.}{}{5}{}{0}{}
-{275}{¡Ja! ¡Sin duda os han enviado para decirme mentiras!  ¡No seré el perro faldero de Praetor!  Salid de aquí.}{¡Ja! ¡Sin duda os han enviado para decirme mentiras!  ¡No seré el perro faldero de Praetor!  Salid de aquí.}{}{}{}{}
-{276}{Una desgracia. Adiós.}{}{5}{}{0}{}
-{277}{Me temo que carecéis de temple para echarme.}{}{5}{}{279}{}
-{279}{Hasta habláis como un perro de Cumbria. Os lo advierto, no os lo volveré a pedir de buenas maneras.}{Hasta habláis como una rata de Cumbria. Os lo advierto, no os lo volveré a pedir de buenas maneras.}{}{}{}{}
-{280}{Demuestra lo que sabes hacer, Señorita Príncipe.}{}{5}{}{}{co,fl 136}
-{281}{Veo que lo decís en serio. Me marcharé.}{}{5}{}{0}{}
-{283}{Extraño tema para una conversación de cortesía. No sé si quiero continuar con esta conversación.}{Extraño tema para una conversación de cortesía. No sé si quiero continuar con esta conversación.}{}{}{}{}
-{284}{Por favor, solo ansío ayudaros con vuestro problema.}{}{5}{}{172}{}
-{285}{Sois un pelín demasiado sensible, me parece a mí.}{}{5}{}{275}{}
-{286}{Quizás en otro momento.}{}{5}{}{0}{}
-{288}{¡Sabía que Praetor sería capaz de cualquier cosa!  ¡Ese demente!  ¡Haré que corra su sangre por el daño que le ha hecho a mi pobre Aria!  Parece que mis preparativos de guerra estaban bien fundados. Os lo agradezco, amigo mío, pero ahora debo reunirme con mis generales...}{¡Sabía que Praetor sería capaz de cualquier cosa!  ¡Ese demente!  ¡Haré que corra su sangre por el daño que le ha hecho a mi pobre Aria! Parece que mis preparativos de guerra estaban bien fundados. Os lo agradezco, amiga mía, pero ahora debo reunirme con mis generales...}{}{}{}{}
+{275}{Â¡Ja! Â¡Sin duda os han enviado para decirme mentiras!  Â¡No serÃ© el perro faldero de Praetor!  Salid de aquÃ­.}{Â¡Ja! Â¡Sin duda os han enviado para decirme mentiras!  Â¡No serÃ© el perro faldero de Praetor!  Salid de aquÃ­.}{}{}{}{}
+{276}{Una desgracia. AdiÃ³s.}{}{5}{}{0}{}
+{277}{Me temo que carecÃ©is de temple para echarme.}{}{5}{}{279}{}
+{279}{Hasta hablÃ¡is como un perro de Cumbria. Os lo advierto, no os lo volverÃ© a pedir de buenas maneras.}{Hasta hablÃ¡is como una rata de Cumbria. Os lo advierto, no os lo volverÃ© a pedir de buenas maneras.}{}{}{}{}
+{280}{Demuestra lo que sabes hacer, SeÃ±orita PrÃ­ncipe.}{}{5}{}{}{co,fl 136}
+{281}{Veo que lo decÃ­s en serio. Me marcharÃ©.}{}{5}{}{0}{}
+{283}{ExtraÃ±o tema para una conversaciÃ³n de cortesÃ­a. No sÃ© si quiero continuar con esta conversaciÃ³n.}{ExtraÃ±o tema para una conversaciÃ³n de cortesÃ­a. No sÃ© si quiero continuar con esta conversaciÃ³n.}{}{}{}{}
+{284}{Por favor, solo ansÃ­o ayudaros con vuestro problema.}{}{5}{}{172}{}
+{285}{Sois un pelÃ­n demasiado sensible, me parece a mÃ­.}{}{5}{}{275}{}
+{286}{QuizÃ¡s en otro momento.}{}{5}{}{0}{}
+{288}{Â¡SabÃ­a que Praetor serÃ­a capaz de cualquier cosa!  Â¡Ese demente!  Â¡HarÃ© que corra su sangre por el daÃ±o que le ha hecho a mi pobre Aria!  Parece que mis preparativos de guerra estaban bien fundados. Os lo agradezco, amigo mÃ­o, pero ahora debo reunirme con mis generales...}{Â¡SabÃ­a que Praetor serÃ­a capaz de cualquier cosa!  Â¡Ese demente!  Â¡HarÃ© que corra su sangre por el daÃ±o que le ha hecho a mi pobre Aria! Parece que mis preparativos de guerra estaban bien fundados. Os lo agradezco, amiga mÃ­a, pero ahora debo reunirme con mis generales...}{}{}{}{}
 

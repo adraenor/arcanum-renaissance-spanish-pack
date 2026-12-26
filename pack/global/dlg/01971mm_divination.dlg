@@ -1,118 +1,118 @@
 {1}{G:}{}{}{}{}{}
-{2}{Saludos, Maestra.  ¿Puedo preguntar en qué escuela de magia tenéis Maestría?}{}{5}{lf1 0, re 41}{28}{}
-{3}{¿En qué escuela tenéis Maestría, gran maga?}{}{5}{lf1 0, re 41}{28}{}
-{4}{¿Así que sois Maestra de qué, maga?}{}{5}{lf1 0, re 41}{28}{}
-{5}{Perdonadme por cualquier ofensa, gran maga.  ¿Puedo preguntar como os llamáis?}{}{5}{lf1 0, re -40}{28}{re+5}
-{6}{Uh...  ¿Puedo preguntar vuestro nombre, señora?}{}{5}{lf1 0, re -40}{28}{re+2}
-{7}{Bastante descortés para una "Maestra".  De todos modos, ¿quién sois?}{}{5}{lf1 0, re -40}{28}{}
+{2}{Saludos, Maestra.  Â¿Puedo preguntar en quÃ© escuela de magia tenÃ©is MaestrÃ­a?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Â¿En quÃ© escuela tenÃ©is MaestrÃ­a, gran maga?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Â¿AsÃ­ que sois Maestra de quÃ©, maga?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonadme por cualquier ofensa, gran maga.  Â¿Puedo preguntar como os llamÃ¡is?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Uh...  Â¿Puedo preguntar vuestro nombre, seÃ±ora?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Bastante descortÃ©s para una "Maestra".  De todos modos, Â¿quiÃ©n sois?}{}{5}{lf1 0, re -40}{28}{}
 {8}{Tengo una pregunta.}{}{5}{lf1 1, re 41}{36}{}
-{9}{¿Maestra Johanson?  ¿Puedo preguntaros algo?}{}{5}{lf1 1, re 41}{36}{}
-{10}{¿Puedo robaros un poco de vuestro tiempo, Señora Johanson?}{}{5}{lf1 1, re 41}{36}{}
-{11}{¡Humph! ...Tengo una pregunta, "Maestra".}{}{5}{lf1 1, re -40}{36}{}
-{12}{Por favor, perdonadme por la intrusión Señora Johanson.  ¿Puedo preguntaros algo?}{}{5}{lf1 1, re -40}{36}{re+2}
-{13}{Por favor, ¿puedo robaros un poco de vuestro tiempo, Señora Johanson?}{}{5}{lf1 1, re -40}{36}{re+1}
-{14}{Uh...  ¿Cuálo ser tu nombre?}{}{-4}{lf1 0, re 41}{28}{}
-{15}{Uh...  ¿Cuálo ser tu nombre, antipática?}{}{-4}{lf1 0, re -40}{28}{}
-{16}{Uh...  ¿Yo poder preguntar?}{}{-4}{lf1 1, re 41}{36}{}
-{17}{Uh...  ¿Yo poder preguntar, antipática?}{}{-4}{lf1 1, re -40}{36}{}
-{18}{He mejorado mis habilidades de Adivinación, Maestra Johanson.}{}{5}{lf4 1, sc1 5, lf5 0}{78}{}
-{19}{He aumentado mi aura mágica, Maestra Johanson.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
-{20}{Me interesaría alcanzar la Maestría en Adivinación.}{}{5}{gf2411 0, ma30, lf1 1, sc1 5}{101}{}
-{21}{Aún no he completado la prueba para alcanzar la Maestría, Señora Johanson.}{}{5}{LF7 1, gf2413 0}{115}{}
-{22}{¡He completado la prueba y he alcanzado la Maestría en Adivinación!}{}{5}{gf2413 1, lf9 0}{119}{}
+{9}{Â¿Maestra Johanson?  Â¿Puedo preguntaros algo?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Â¿Puedo robaros un poco de vuestro tiempo, SeÃ±ora Johanson?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Â¡Humph! ...Tengo una pregunta, "Maestra".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Por favor, perdonadme por la intrusiÃ³n SeÃ±ora Johanson.  Â¿Puedo preguntaros algo?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Por favor, Â¿puedo robaros un poco de vuestro tiempo, SeÃ±ora Johanson?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Uh...  Â¿CuÃ¡lo ser tu nombre?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Uh...  Â¿CuÃ¡lo ser tu nombre, antipÃ¡tica?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh...  Â¿Yo poder preguntar?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Uh...  Â¿Yo poder preguntar, antipÃ¡tica?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{He mejorado mis habilidades de AdivinaciÃ³n, Maestra Johanson.}{}{5}{lf4 1, sc1 5, lf5 0}{78}{}
+{19}{He aumentado mi aura mÃ¡gica, Maestra Johanson.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Me interesarÃ­a alcanzar la MaestrÃ­a en AdivinaciÃ³n.}{}{5}{gf2411 0, ma30, lf1 1, sc1 5}{101}{}
+{21}{AÃºn no he completado la prueba para alcanzar la MaestrÃ­a, SeÃ±ora Johanson.}{}{5}{LF7 1, gf2413 0}{115}{}
+{22}{Â¡He completado la prueba y he alcanzado la MaestrÃ­a en AdivinaciÃ³n!}{}{5}{gf2413 1, lf9 0}{119}{}
 {27}{E:}{}{1}{}{0}{}
-{28}{Soy la Señorita Cassandra Johanson, Maestra de Adivinación.  ¿Cómo puedo instruiros?}{Soy la Señorita Cassandra Johanson, Maestra de Adivinación.  ¿Cómo puedo instruiros?}{}{}{}{lf1 1}
-{29}{Es un honor conoceros, señora.}{}{5}{sc1 1, sc1 -4, lf4 0}{73}{}
-{30}{Es un honor conoceros, señora.}{}{5}{sc1 5, lf5 0}{78}{}
-{31}{¿Os sentís amenazada por el avance de la tecnología?}{}{5}{sc1 0, lf3 0}{65}{}
-{32}{Por favor, explicadme qué es la Adivinación.}{}{5}{sc1 0, lf2 0}{57}{}
-{33}{¿Qué ser dibinaszción?}{}{-4}{sc1 0, lf2 0}{57}{}
-{34}{¿Tú creer que tecnulogía dañar tú?}{}{-4}{sc1 0, lf3 0}{65}{}
+{28}{Soy la SeÃ±orita Cassandra Johanson, Maestra de AdivinaciÃ³n.  Â¿CÃ³mo puedo instruiros?}{Soy la SeÃ±orita Cassandra Johanson, Maestra de AdivinaciÃ³n.  Â¿CÃ³mo puedo instruiros?}{}{}{}{lf1 1}
+{29}{Es un honor conoceros, seÃ±ora.}{}{5}{sc1 1, sc1 -4, lf4 0}{73}{}
+{30}{Es un honor conoceros, seÃ±ora.}{}{5}{sc1 5, lf5 0}{78}{}
+{31}{Â¿Os sentÃ­s amenazada por el avance de la tecnologÃ­a?}{}{5}{sc1 0, lf3 0}{65}{}
+{32}{Por favor, explicadme quÃ© es la AdivinaciÃ³n.}{}{5}{sc1 0, lf2 0}{57}{}
+{33}{Â¿QuÃ© ser dibinaszciÃ³n?}{}{-4}{sc1 0, lf2 0}{57}{}
+{34}{Â¿TÃº creer que tecnulogÃ­a daÃ±ar tÃº?}{}{-4}{sc1 0, lf3 0}{65}{}
 {35}{E:}{}{1}{sc1 0}{0}{}
-{36}{Desde luego.  ¿Cómo puedo instruiros?}{Desde luego.  ¿Cómo puedo instruiros?}{}{}{}{}
-{37}{He mejorado mis habilidades de Adivinación, Maestra Johanson.}{}{5}{lf4 1, sc1 5, lf5 0}{78}{}
-{38}{He aumentado mi aura mágica, Maestra Johanson.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
-{39}{Me interesaría alcanzar la Maestría en Adivinación.}{}{5}{gf2411 0, ma30, sc1 5}{101}{}
-{40}{¿Os sentís amenazada por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
-{41}{Por favor, explicadme la Adivinación.}{}{5}{lf2 0}{57}{}
-{42}{¿Qué ser dibinaszción?}{}{-4}{lf2 0}{57}{}
-{43}{¿Tú creer que tecnulogía dañar tú?}{}{-4}{lf3 0}{65}{}
+{36}{Desde luego.  Â¿CÃ³mo puedo instruiros?}{Desde luego.  Â¿CÃ³mo puedo instruiros?}{}{}{}{}
+{37}{He mejorado mis habilidades de AdivinaciÃ³n, Maestra Johanson.}{}{5}{lf4 1, sc1 5, lf5 0}{78}{}
+{38}{He aumentado mi aura mÃ¡gica, Maestra Johanson.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Me interesarÃ­a alcanzar la MaestrÃ­a en AdivinaciÃ³n.}{}{5}{gf2411 0, ma30, sc1 5}{101}{}
+{40}{Â¿Os sentÃ­s amenazada por el avance de la tecnologÃ­a?}{}{5}{lf3 0}{65}{}
+{41}{Por favor, explicadme la AdivinaciÃ³n.}{}{5}{lf2 0}{57}{}
+{42}{Â¿QuÃ© ser dibinaszciÃ³n?}{}{-4}{lf2 0}{57}{}
+{43}{Â¿TÃº creer que tecnulogÃ­a daÃ±ar tÃº?}{}{-4}{lf3 0}{65}{}
 {44}{F:}{}{1}{}{0}{}
 {45}{E:}{}{1}{}{0}{}
-{46}{¿Queréis alguna cosa más?}{¿Queréis alguna cosa más?}{}{}{}{}
-{47}{He mejorado mis habilidades de Adivinación, Maestra Johanson.}{}{5}{lf4 1, sc1 5, lf5 0}{78}{}
-{48}{He aumentado mi aura mágica, Maestra Johanson.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
-{49}{Me interesaría alcanzar la Maestría en Adivinación.}{}{5}{gf2411 0, ma30, sc1 5}{101}{}
-{50}{¿Os sentís amenazada por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
-{51}{Por favor, explicadme la Adivinación.}{}{5}{lf2 0}{57}{}
+{46}{Â¿QuerÃ©is alguna cosa mÃ¡s?}{Â¿QuerÃ©is alguna cosa mÃ¡s?}{}{}{}{}
+{47}{He mejorado mis habilidades de AdivinaciÃ³n, Maestra Johanson.}{}{5}{lf4 1, sc1 5, lf5 0}{78}{}
+{48}{He aumentado mi aura mÃ¡gica, Maestra Johanson.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Me interesarÃ­a alcanzar la MaestrÃ­a en AdivinaciÃ³n.}{}{5}{gf2411 0, ma30, sc1 5}{101}{}
+{50}{Â¿Os sentÃ­s amenazada por el avance de la tecnologÃ­a?}{}{5}{lf3 0}{65}{}
+{51}{Por favor, explicadme la AdivinaciÃ³n.}{}{5}{lf2 0}{57}{}
 {52}{No.  Gracias por vuestro tiempo.}{}{5}{}{0}{}
-{53}{¿Qué ser dibinaszción?}{}{-4}{lf2 0}{57}{}
-{54}{¿Tú creer que tecnulogía dañar tú?}{}{-4}{lf3 0}{65}{}
+{53}{Â¿QuÃ© ser dibinaszciÃ³n?}{}{-4}{lf2 0}{57}{}
+{54}{Â¿TÃº creer que tecnulogÃ­a daÃ±ar tÃº?}{}{-4}{lf3 0}{65}{}
 {55}{No.  Jacias.}{}{-4}{}{0}{}
 {56}{E:}{}{1}{}{0}{}
-{57}{La magia de la Adivinación nos permite observar lo que otros no pueden, para ver más allá de lo que hay tras la representación física, y distinguir la verdad.}{La magia de la Adivinación nos permite observar lo que otros no pueden, para ver más allá de lo que hay tras la representación física, y distinguir la verdad.}{}{}{}{lf2 1}
-{58}{Una de las magias más magníficas que hay, en mi opinión, señora.}{}{5}{}{46}{re+2}
+{57}{La magia de la AdivinaciÃ³n nos permite observar lo que otros no pueden, para ver mÃ¡s allÃ¡ de lo que hay tras la representaciÃ³n fÃ­sica, y distinguir la verdad.}{La magia de la AdivinaciÃ³n nos permite observar lo que otros no pueden, para ver mÃ¡s allÃ¡ de lo que hay tras la representaciÃ³n fÃ­sica, y distinguir la verdad.}{}{}{}{lf2 1}
+{58}{Una de las magias mÃ¡s magnÃ­ficas que hay, en mi opiniÃ³n, seÃ±ora.}{}{5}{}{46}{re+2}
 {59}{Muy interesante...}{}{5}{}{46}{}
-{60}{¡Ja!  ¡Cuándo veo una máquina de vapor, ya veo la verdad con mucha claridad!}{}{5}{ma-29}{46}{re-2}
-{61}{¿Os sentís amenazada por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
-{62}{¿Tú creer que tecnulogía dañar tú?}{}{-4}{lf3 0}{65}{}
+{60}{Â¡Ja!  Â¡CuÃ¡ndo veo una mÃ¡quina de vapor, ya veo la verdad con mucha claridad!}{}{5}{ma-29}{46}{re-2}
+{61}{Â¿Os sentÃ­s amenazada por el avance de la tecnologÃ­a?}{}{5}{lf3 0}{65}{}
+{62}{Â¿TÃº creer que tecnulogÃ­a daÃ±ar tÃº?}{}{-4}{lf3 0}{65}{}
 {63}{Uh...  vale.  Jacias.}{}{-4}{}{0}{}
 {64}{E:}{}{1}{}{0}{}
-{65}{¿Amenazada?  Oh no, oh no...  Por favor, recordad señor, que la inmensurable fuerza a la que llamamos magia ha estado con nosotros desde el amanecer de los tiempos.  Esta nueva "tecnología" es meramente una cuestión secundaria.  En su momento, la historia lo registrará como algo intrascendente.}{¿Amenazada?  Oh no, oh no...  Por favor, recordad señora, que la inmensurable fuerza a la que llamamos magia ha estado con nosotros desde el amanecer de los tiempos.  Esta nueva "tecnología" es meramente una cuestión secundaria.  En su momento, la historia lo registrará como algo intrascendente.}{}{}{}{lf3 1}
-{66}{Sí.  Sois muy sabia, Maestra Johanson, al ver la verdad.}{}{5}{}{46}{re+3}
-{67}{Sois increíblemente ingenua, si "eso" es lo que creéis, maga.}{}{5}{ma-29}{46}{re-3}
-{68}{Hmm...  Una opinión interesante.  Gracias por compartirla conmigo.}{}{5}{}{46}{}
-{69}{Por favor, explicadme la Adivinación.}{}{5}{lf2 0}{57}{}
-{70}{¿Qué ser dibinaszción?}{}{-4}{lf2 0}{57}{}
+{65}{Â¿Amenazada?  Oh no, oh no...  Por favor, recordad seÃ±or, que la inmensurable fuerza a la que llamamos magia ha estado con nosotros desde el amanecer de los tiempos.  Esta nueva "tecnologÃ­a" es meramente una cuestiÃ³n secundaria.  En su momento, la historia lo registrarÃ¡ como algo intrascendente.}{Â¿Amenazada?  Oh no, oh no...  Por favor, recordad seÃ±ora, que la inmensurable fuerza a la que llamamos magia ha estado con nosotros desde el amanecer de los tiempos.  Esta nueva "tecnologÃ­a" es meramente una cuestiÃ³n secundaria.  En su momento, la historia lo registrarÃ¡ como algo intrascendente.}{}{}{}{lf3 1}
+{66}{SÃ­.  Sois muy sabia, Maestra Johanson, al ver la verdad.}{}{5}{}{46}{re+3}
+{67}{Sois increÃ­blemente ingenua, si "eso" es lo que creÃ©is, maga.}{}{5}{ma-29}{46}{re-3}
+{68}{Hmm...  Una opiniÃ³n interesante.  Gracias por compartirla conmigo.}{}{5}{}{46}{}
+{69}{Por favor, explicadme la AdivinaciÃ³n.}{}{5}{lf2 0}{57}{}
+{70}{Â¿QuÃ© ser dibinaszciÃ³n?}{}{-4}{lf2 0}{57}{}
 {71}{Uh...  vale.  Jacias.}{}{-4}{}{0}{}
 {72}{E:}{}{1}{}{0}{}
-{73}{Ahh...  Noto que habéis estudiado Adivinación.  Una elección de estudios excelente, señor.  Yo, me siento también muy honrada al conoceros, @pcname@.}{Ahh...  Noto que habéis estudiado Adivinación.  Una elección de estudios excelente, señora.  Yo, me siento también muy honrada al conoceros, @pcname@.}{}{}{}{lf4 1}
-{74}{Gracias.  ¿Os sentís amenazada por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
-{75}{Gracias, señora.  ¿Podéis explicarme más ampliamente la Adivinación?}{}{5}{lf2 0}{57}{}
+{73}{Ahh...  Noto que habÃ©is estudiado AdivinaciÃ³n.  Una elecciÃ³n de estudios excelente, seÃ±or.  Yo, me siento tambiÃ©n muy honrada al conoceros, @pcname@.}{Ahh...  Noto que habÃ©is estudiado AdivinaciÃ³n.  Una elecciÃ³n de estudios excelente, seÃ±ora.  Yo, me siento tambiÃ©n muy honrada al conoceros, @pcname@.}{}{}{}{lf4 1}
+{74}{Gracias.  Â¿Os sentÃ­s amenazada por el avance de la tecnologÃ­a?}{}{5}{lf3 0}{65}{}
+{75}{Gracias, seÃ±ora.  Â¿PodÃ©is explicarme mÃ¡s ampliamente la AdivinaciÃ³n?}{}{5}{lf2 0}{57}{}
 {76}{Gracias, Maestra.}{}{5}{}{0}{}
 {77}{E:}{}{1}{}{0}{}
-{78}{Veo que os habéis especializado en todos los aspectos de la magia de la Adivinación.  Mis felicitaciones. Estoy segura de que estáis muy orgulloso del poder que controláis.  ¿Os fue difícil llegar a dominar el hechizo de Adivinar la Magia?}{Veo que os habéis especializado en todos los aspectos de la magia de la Adivinación.  Mis felicitaciones. Estoy segura de que estáis muy orgullosa del poder que controláis.  ¿Os fue difícil llegar a dominar el hechizo de Adivinar la Magia?}{}{}{}{lf5 1}
-{79}{Fue algo innato, señora.}{}{5}{gf2411 0, ma 30}{95}{}
-{80}{Me tomó su tiempo, pero mereció la pena.}{}{5}{gf2411 0, ma 30}{95}{}
-{81}{Muchísimo, señora.  De todos modos, mis fuerzas no las perdí.}{}{5}{gf2411 0, ma 30}{95}{}
-{82}{Fue algo innato, señora.}{}{5}{gf2411 0, ma -29}{89}{}
-{83}{Me tomó su tiempo, pero mereció la pena.}{}{5}{gf2411 0, ma -29}{89}{}
-{84}{Muchísimo, señora.  De todos modos, mis fuerzas no las perdí.}{}{5}{gf2411 0, ma -29}{89}{}
-{85}{Fue algo innato, señora.}{}{5}{gf2411 1}{46}{}
-{86}{Me tomó su tiempo, pero mereció la pena.}{}{5}{gf2411 1}{46}{}
-{87}{Muchísimo, señora.  De todos modos, mis fuerzas no las perdí.}{}{5}{gf2411 1}{46}{}
+{78}{Veo que os habÃ©is especializado en todos los aspectos de la magia de la AdivinaciÃ³n.  Mis felicitaciones. Estoy segura de que estÃ¡is muy orgulloso del poder que controlÃ¡is.  Â¿Os fue difÃ­cil llegar a dominar el hechizo de Adivinar la Magia?}{Veo que os habÃ©is especializado en todos los aspectos de la magia de la AdivinaciÃ³n.  Mis felicitaciones. Estoy segura de que estÃ¡is muy orgullosa del poder que controlÃ¡is.  Â¿Os fue difÃ­cil llegar a dominar el hechizo de Adivinar la Magia?}{}{}{}{lf5 1}
+{79}{Fue algo innato, seÃ±ora.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Me tomÃ³ su tiempo, pero mereciÃ³ la pena.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{MuchÃ­simo, seÃ±ora.  De todos modos, mis fuerzas no las perdÃ­.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Fue algo innato, seÃ±ora.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Me tomÃ³ su tiempo, pero mereciÃ³ la pena.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{MuchÃ­simo, seÃ±ora.  De todos modos, mis fuerzas no las perdÃ­.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Fue algo innato, seÃ±ora.}{}{5}{gf2411 1}{46}{}
+{86}{Me tomÃ³ su tiempo, pero mereciÃ³ la pena.}{}{5}{gf2411 1}{46}{}
+{87}{MuchÃ­simo, seÃ±ora.  De todos modos, mis fuerzas no las perdÃ­.}{}{5}{gf2411 1}{46}{}
 {88}{E:}{}{1}{}{0}{}
-{89}{Habéis tenido éxito con todos los aspectos de la magia de la Adivinación, pero vuestra aura mágica parece débil. Temo que hayáis sido tentado por la tecnología.  Una pena. }{Habéis tenido éxito con todos los aspectos de la magia de la Adivinación, pero vuestra aura mágica parece débil. Temo que hayáis sido tentada por la tecnología.  Una pena.}{}{}{}{lf8 1}
-{90}{¿Os sentís amenazada por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
+{89}{HabÃ©is tenido Ã©xito con todos los aspectos de la magia de la AdivinaciÃ³n, pero vuestra aura mÃ¡gica parece dÃ©bil. Temo que hayÃ¡is sido tentado por la tecnologÃ­a.  Una pena. }{HabÃ©is tenido Ã©xito con todos los aspectos de la magia de la AdivinaciÃ³n, pero vuestra aura mÃ¡gica parece dÃ©bil. Temo que hayÃ¡is sido tentada por la tecnologÃ­a.  Una pena.}{}{}{}{lf8 1}
+{90}{Â¿Os sentÃ­s amenazada por el avance de la tecnologÃ­a?}{}{5}{lf3 0}{65}{}
 {91}{Prefiero recorrer un camino equidistante entre las dos.}{}{5}{}{46}{re-2}
-{92}{Creo que la tecnología será la que permanecerá, con el tiempo.}{}{5}{}{46}{re-5}
-{93}{Estoy trabajando en mejorar mis habilidades mágicas, señora.}{}{5}{}{46}{re+5}
+{92}{Creo que la tecnologÃ­a serÃ¡ la que permanecerÃ¡, con el tiempo.}{}{5}{}{46}{re-5}
+{93}{Estoy trabajando en mejorar mis habilidades mÃ¡gicas, seÃ±ora.}{}{5}{}{46}{re+5}
 {94}{E:}{}{1}{}{0}{}
-{95}{Hmm...  Tenéis una intensa aura mágica sobre vos...  ¿Me preguntaba si podríais estar interesado en alcanzar la Maestría en Adivinación?}{Hmm...  Tenéis una intensa aura mágica sobre vos...  ¿Me preguntaba si podríais estar interesada en alcanzar la Maestría en Adivinación?}{}{}{}{lf61}
-{96}{¿Una Maestría?  ¿Y qué comporta lograr ese título?}{}{5}{}{101}{}
-{97}{¿Qué tengo que hacer?}{}{5}{}{101}{}
+{95}{Hmm...  TenÃ©is una intensa aura mÃ¡gica sobre vos...  Â¿Me preguntaba si podrÃ­ais estar interesado en alcanzar la MaestrÃ­a en AdivinaciÃ³n?}{Hmm...  TenÃ©is una intensa aura mÃ¡gica sobre vos...  Â¿Me preguntaba si podrÃ­ais estar interesada en alcanzar la MaestrÃ­a en AdivinaciÃ³n?}{}{}{}{lf61}
+{96}{Â¿Una MaestrÃ­a?  Â¿Y quÃ© comporta lograr ese tÃ­tulo?}{}{5}{}{101}{}
+{97}{Â¿QuÃ© tengo que hacer?}{}{5}{}{101}{}
 {98}{Ahora no, gracias.}{}{5}{}{46}{}
 {100}{E:}{}{1}{}{0}{}
-{101}{Para ser Maestro, debéis pasar una prueba difícil y peligrosa.  Aquellos que la superan son recompensados con un gran regalo...  ¡El coste en fatiga para lanzar cada uno de los 5 hechizos de Adivinación se reduce a la mitad!  ¿Os interesaría convertiros en Maestro?}{Para ser Maestra, debéis pasar una prueba difícil y peligrosa.  Aquellos que la superan son recompensados con un gran regalo...  ¡El coste en fatiga para lanzar cada uno de los 5 hechizos de Adivinación se reduce a la mitad!  ¿Os interesaría convertiros en Maestra?}{}{}{}{}
-{102}{Sí, señora.}{}{5}{}{106}{}
-{103}{Sí.}{}{5}{}{106}{}
+{101}{Para ser Maestro, debÃ©is pasar una prueba difÃ­cil y peligrosa.  Aquellos que la superan son recompensados con un gran regalo...  Â¡El coste en fatiga para lanzar cada uno de los 5 hechizos de AdivinaciÃ³n se reduce a la mitad!  Â¿Os interesarÃ­a convertiros en Maestro?}{Para ser Maestra, debÃ©is pasar una prueba difÃ­cil y peligrosa.  Aquellos que la superan son recompensados con un gran regalo...  Â¡El coste en fatiga para lanzar cada uno de los 5 hechizos de AdivinaciÃ³n se reduce a la mitad!  Â¿Os interesarÃ­a convertiros en Maestra?}{}{}{}{}
+{102}{SÃ­, seÃ±ora.}{}{5}{}{106}{}
+{103}{SÃ­.}{}{5}{}{106}{}
 {104}{Ahora no, gracias.}{}{5}{}{46}{}
 {105}{E:}{}{1}{}{0}{}
-{106}{Sin embargo, debo advertiros...  Sólo podéis ganar la Maestría en una escuela de magia.  ¿Queréis intentar pasar la prueba y alcanzar la Maestría en la escuela de Adivinación sobre todas las demás?}{Sin embargo, debo advertiros...  Sólo podéis ganar la Maestría en una Escuela de Magia. ¿Queréis intentar pasar la prueba y alcanzar la Maestría en la escuela de Adivinación sobre todas las demás?}{}{}{}{}
-{107}{Sí, me gustaría.}{}{5}{}{111}{}
-{108}{Pensaré en ello.}{}{5}{}{46}{}
+{106}{Sin embargo, debo advertiros...  SÃ³lo podÃ©is ganar la MaestrÃ­a en una escuela de magia.  Â¿QuerÃ©is intentar pasar la prueba y alcanzar la MaestrÃ­a en la escuela de AdivinaciÃ³n sobre todas las demÃ¡s?}{Sin embargo, debo advertiros...  SÃ³lo podÃ©is ganar la MaestrÃ­a en una Escuela de Magia. Â¿QuerÃ©is intentar pasar la prueba y alcanzar la MaestrÃ­a en la escuela de AdivinaciÃ³n sobre todas las demÃ¡s?}{}{}{}{}
+{107}{SÃ­, me gustarÃ­a.}{}{5}{}{111}{}
+{108}{PensarÃ© en ello.}{}{5}{}{46}{}
 {109}{Ahora no, gracias.}{}{5}{}{46}{}
 {110}{E:}{}{1}{}{0}{}
-{111}{Una excelente elección.  Tened.  [Se quita el medallón que tiene colgado del cuello]  Tomad este medallón.  Cuando estéis preparado para afrontar vuestra prueba, ponéoslo y atravesad el portal que está situado en el centro de esta habitación.  Esto supondrá el comienzo de vuestra prueba, @pcname@.}{Una excelente elección.  Tened.  [Se quita el medallón que tiene colgado del cuello]  Tomad este medallón.  Cuando estéis preparada para afrontar vuestra prueba, ponéoslo y atravesad el portal que está situado en el centro de esta habitación.  Esto supondrá el comienzo de vuestra prueba, @pcname@.}{}{}{}{in-2833, lf7 1, gf2411 1}
+{111}{Una excelente elecciÃ³n.  Tened.  [Se quita el medallÃ³n que tiene colgado del cuello]  Tomad este medallÃ³n.  Cuando estÃ©is preparado para afrontar vuestra prueba, ponÃ©oslo y atravesad el portal que estÃ¡ situado en el centro de esta habitaciÃ³n.  Esto supondrÃ¡ el comienzo de vuestra prueba, @pcname@.}{Una excelente elecciÃ³n.  Tened.  [Se quita el medallÃ³n que tiene colgado del cuello]  Tomad este medallÃ³n.  Cuando estÃ©is preparada para afrontar vuestra prueba, ponÃ©oslo y atravesad el portal que estÃ¡ situado en el centro de esta habitaciÃ³n.  Esto supondrÃ¡ el comienzo de vuestra prueba, @pcname@.}{}{}{}{in-2833, lf7 1, gf2411 1}
 {112}{Gracias.}{}{5}{}{0}{}
 {113}{A:}{}{5}{}{0}{}
 {114}{E:}{}{5}{}{0}{}
-{115}{Sí...  A veces es difícil prepararse uno mismo para una prueba así.  Cuando os sintáis preparado, pasad a través de los arcos que hay en el centro de Tulla.  Recordad, para que la prueba dé comienzo, debéis llevar puesto el medallón que creé para vos. }{Sí...  A veces es difícil prepararse uno mismo para una prueba así.  Cuando os sintáis preparada, pasad a través de los arcos que hay en el centro de Tulla.  Recordad, para que la prueba dé comienzo, debéis llevar puesto el medallón que creé para vos. }{}{}{}{}
-{116}{Terminaré mi preparación y realizaré la prueba.  Adiós.}{}{5}{}{0}{}
-{117}{¡Voy a ganar la Maestría!  Adiós.}{}{5}{}{0}{}
+{115}{SÃ­...  A veces es difÃ­cil prepararse uno mismo para una prueba asÃ­.  Cuando os sintÃ¡is preparado, pasad a travÃ©s de los arcos que hay en el centro de Tulla.  Recordad, para que la prueba dÃ© comienzo, debÃ©is llevar puesto el medallÃ³n que creÃ© para vos. }{SÃ­...  A veces es difÃ­cil prepararse uno mismo para una prueba asÃ­.  Cuando os sintÃ¡is preparada, pasad a travÃ©s de los arcos que hay en el centro de Tulla.  Recordad, para que la prueba dÃ© comienzo, debÃ©is llevar puesto el medallÃ³n que creÃ© para vos. }{}{}{}{}
+{116}{TerminarÃ© mi preparaciÃ³n y realizarÃ© la prueba.  AdiÃ³s.}{}{5}{}{0}{}
+{117}{Â¡Voy a ganar la MaestrÃ­a!  AdiÃ³s.}{}{5}{}{0}{}
 {118}{E:}{}{5}{}{0}{}
-{119}{¡Bien hecho!  ¡Muy bien hecho @pcname@! He tenido el placer de felicitar a muy pocos por un logro semejante.  Descubriréis que vuestra fuerza en nuestra escuela se ha multiplicado por dos.  Así que acusaréis solamente la mitad del esfuerzo cuando lancéis un hechizo.  Repito, os felicito.}{¡Bien hecho!  ¡Muy bien hecho @pcname@! He tenido el placer de felicitar a muy pocos por un logro semejante.  Descubriréis que vuestra fuerza en nuestra escuela se ha multiplicado por dos.  Así que acusaréis solamente la mitad del esfuerzo cuando lancéis un hechizo.  Repito, os felicito.}{}{}{}{lf9 1}
+{119}{Â¡Bien hecho!  Â¡Muy bien hecho @pcname@! He tenido el placer de felicitar a muy pocos por un logro semejante.  DescubrirÃ©is que vuestra fuerza en nuestra escuela se ha multiplicado por dos.  AsÃ­ que acusarÃ©is solamente la mitad del esfuerzo cuando lancÃ©is un hechizo.  Repito, os felicito.}{Â¡Bien hecho!  Â¡Muy bien hecho @pcname@! He tenido el placer de felicitar a muy pocos por un logro semejante.  DescubrirÃ©is que vuestra fuerza en nuestra escuela se ha multiplicado por dos.  AsÃ­ que acusarÃ©is solamente la mitad del esfuerzo cuando lancÃ©is un hechizo.  Repito, os felicito.}{}{}{}{lf9 1}
 {120}{Muchas gracias Maestra.}{}{5}{}{0}{}
-{121}{Gracias Señora Johanson.  ¿Puedo preguntaros algo más?}{}{5}{}{46}{}
+{121}{Gracias SeÃ±ora Johanson.  Â¿Puedo preguntaros algo mÃ¡s?}{}{5}{}{46}{}
 {122}{E:}{}{5}{}{0}{}
 

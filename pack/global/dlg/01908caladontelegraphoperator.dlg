@@ -1,62 +1,62 @@
-{1}{¿En qué os podemos ayudar en esta Oficina de Telégrafos de Caladon? ¿Queréis enviar un telegrama, tal vez?}{¿En qué os podemos ayudar en esta Oficina de Telégrafos de Caladon? ¿Queréis enviar un telegrama, tal vez?}{}{}{}{ }
+{1}{Â¿En quÃ© os podemos ayudar en esta Oficina de TelÃ©grafos de Caladon? Â¿QuerÃ©is enviar un telegrama, tal vez?}{Â¿En quÃ© os podemos ayudar en esta Oficina de TelÃ©grafos de Caladon? Â¿QuerÃ©is enviar un telegrama, tal vez?}{}{}{}{ }
 {2}{Quiero enviar un telegrama al Prof. Eakins de la Universidad de Tarant.}{}{5}{gf2214 1, gf2385 1, gf2480 0, gf2736 0, qu1103 0}{10}{ }
-{8}{Yo no necesitar ayuda. Adiós.}{}{-4}{}{0}{ }
+{8}{Yo no necesitar ayuda. AdiÃ³s.}{}{-4}{}{0}{ }
 {9}{No, hoy no, gracias.}{}{5}{}{0}{ }
-{10}{[Remueve algunos papeles.] Vamos a ver... Serán 5 monedas. ¿Estáis de acuerdo?}{[Remueve algunos papeles.] Vamos a ver... Serán 5 monedas. ¿Estáis de acuerdo?}{}{}{}{ }
-{11}{Sí. Aquí tenéis. [Le das las monedas.]}{}{5}{$$5}{20}{$$-5 }
+{10}{[Remueve algunos papeles.] Vamos a ver... SerÃ¡n 5 monedas. Â¿EstÃ¡is de acuerdo?}{[Remueve algunos papeles.] Vamos a ver... SerÃ¡n 5 monedas. Â¿EstÃ¡is de acuerdo?}{}{}{}{ }
+{11}{SÃ­. AquÃ­ tenÃ©is. [Le das las monedas.]}{}{5}{$$5}{20}{$$-5 }
 {13}{Me parece que no me llega.}{}{5}{$$-5}{0}{fl 30}
-{19}{Tal vez otro día. Adiós.}{}{5}{}{0}{ }
-{20}{¿Qué queréis que ponga en el telegrama?}{¿Qué queréis que ponga en el telegrama?}{}{}{}{lf1 1 }
-{21}{L'anamelach está libre. Por favor comunicar método para atraparlo.}{}{5}{re41}{110}{gf2378 1 }
-{22}{L'anamelach está libre. Por favor comunicar método para atraparlo.}{}{5}{re-40}{115}{gf2378 1 }
-{30}{Por favor, volved cuando podáis pagar el telegrama. Que tengáis un buen día.}{Por favor, volved cuando podáis pagar el telegrama. Que tengáis un buen día.}{}{}{}{ }
-{40}{¿Qué quieres de la Oficina de Telégrafos? Estoy seguro de que no tenemos nada para alguien de tu... clase.}{¿Qué quieres de la Oficina de Telégrafos? Estoy seguro de que no tenemos nada para alguien de tu... clase.}{}{}{}{ }
+{19}{Tal vez otro dÃ­a. AdiÃ³s.}{}{5}{}{0}{ }
+{20}{Â¿QuÃ© querÃ©is que ponga en el telegrama?}{Â¿QuÃ© querÃ©is que ponga en el telegrama?}{}{}{}{lf1 1 }
+{21}{L'anamelach estÃ¡ libre. Por favor comunicar mÃ©todo para atraparlo.}{}{5}{re41}{110}{gf2378 1 }
+{22}{L'anamelach estÃ¡ libre. Por favor comunicar mÃ©todo para atraparlo.}{}{5}{re-40}{115}{gf2378 1 }
+{30}{Por favor, volved cuando podÃ¡is pagar el telegrama. Que tengÃ¡is un buen dÃ­a.}{Por favor, volved cuando podÃ¡is pagar el telegrama. Que tengÃ¡is un buen dÃ­a.}{}{}{}{ }
+{40}{Â¿QuÃ© quieres de la Oficina de TelÃ©grafos? Estoy seguro de que no tenemos nada para alguien de tu... clase.}{Â¿QuÃ© quieres de la Oficina de TelÃ©grafos? Estoy seguro de que no tenemos nada para alguien de tu... clase.}{}{}{}{ }
 {41}{Necesito enviar un telegrama al Prof. Eakins de la Universidad de Tarant.}{}{5}{gf2214 1, gf2385 1, ch-13, gf2480 0, gf2736 0, qu1103 0}{49}{ }
 {43}{Necesito enviar un telegrama al Prof. Eakins de la Universidad de Tarant.}{}{5}{gf2214 1, gf2385 1, ch14, gf2480 0, gf2736 0, qu1103 0}{70}{re50 }
-{44}{Tengo algo para ti, una patada rápida a tu cabeza.}{}{5}{}{80}{re-10 }
+{44}{Tengo algo para ti, una patada rÃ¡pida a tu cabeza.}{}{5}{}{80}{re-10 }
 {48}{E:}{}{1}{}{0}{ }
-{49}{[Remueve unos papeles y te mira con recelo.] Os costará 15 monedas. Supongo que no estaréis interesado ahora que sabéis el precio.}{[Remueve unos papeles y te mira con recelo.] Os costará 15 monedas. Supongo que no estaréis interesada ahora que sabéis el precio.}{}{}{}{ }
-{50}{De acuerdo, aquí tenéis. [Le das las monedas.]}{}{5}{$$15}{20}{$$-15}
+{49}{[Remueve unos papeles y te mira con recelo.] Os costarÃ¡ 15 monedas. Supongo que no estarÃ©is interesado ahora que sabÃ©is el precio.}{[Remueve unos papeles y te mira con recelo.] Os costarÃ¡ 15 monedas. Supongo que no estarÃ©is interesada ahora que sabÃ©is el precio.}{}{}{}{ }
+{50}{De acuerdo, aquÃ­ tenÃ©is. [Le das las monedas.]}{}{5}{$$15}{20}{$$-15}
 {52}{Me parece que no me llega.}{}{5}{$$-2}{0}{fl 69}
 {58}{E:}{}{1}{}{0}{ }
-{69}{¿Por qué me hacéis perder tiempo, entonces? Sabía que no teníais nada que hacer aquí.}{¿Por qué me hacéis perder tiempo, entonces? Sabía que no teníais nada que hacer aquí.}{}{}{}{ }
-{70}{Oh, por favor disculpadme, señor. Os había confundido con alguien de clase baja. Espero que perdonéis mi impertinencia. [Remueve unos papeles.] Os costará... bueno, considerando mi rudeza, digamos que para vos el telegrama será gratis.}{Oh, por favor disculpadme, señora. Os había confundido con alguien de clase baja. Espero que perdonéis mi impertinencia. [Remueve unos papeles.] Os costará... bueno, considerando mi rudeza, digamos que para vos el telegrama será gratis.}{}{}{}{ }
+{69}{Â¿Por quÃ© me hacÃ©is perder tiempo, entonces? SabÃ­a que no tenÃ­ais nada que hacer aquÃ­.}{Â¿Por quÃ© me hacÃ©is perder tiempo, entonces? SabÃ­a que no tenÃ­ais nada que hacer aquÃ­.}{}{}{}{ }
+{70}{Oh, por favor disculpadme, seÃ±or. Os habÃ­a confundido con alguien de clase baja. Espero que perdonÃ©is mi impertinencia. [Remueve unos papeles.] Os costarÃ¡... bueno, considerando mi rudeza, digamos que para vos el telegrama serÃ¡ gratis.}{Oh, por favor disculpadme, seÃ±ora. Os habÃ­a confundido con alguien de clase baja. Espero que perdonÃ©is mi impertinencia. [Remueve unos papeles.] Os costarÃ¡... bueno, considerando mi rudeza, digamos que para vos el telegrama serÃ¡ gratis.}{}{}{}{ }
 {71}{Gracias.}{}{5}{}{20}{ }
-{75}{Gracias a vos. Por favor, volved otro día.}{Gracias a vos. Por favor, volved otro día.}{}{}{}{ }
-{80}{Eso que pasa por ser "humor" entre vosotros, los rufianes, a mí no me hace ninguna gracia. Te sugiero que te marches.}{Eso que pasa por ser "humor" entre vosotros, los rufianes, a mí no me hace ninguna gracia. Te sugiero que te marches.}{}{}{}{ }
-{81}{Después de que envíe un telegrama al Prof. Eakins de la Universidad de Tarant.}{}{5}{gf2214 1, gf2385 1, gf2480 0, gf2736 0, qu1103 0}{90}{ }
-{82}{Después de que ponga fin a tu miserable vida.}{}{5}{}{0}{fl 85 ,co}
+{75}{Gracias a vos. Por favor, volved otro dÃ­a.}{Gracias a vos. Por favor, volved otro dÃ­a.}{}{}{}{ }
+{80}{Eso que pasa por ser "humor" entre vosotros, los rufianes, a mÃ­ no me hace ninguna gracia. Te sugiero que te marches.}{Eso que pasa por ser "humor" entre vosotros, los rufianes, a mÃ­ no me hace ninguna gracia. Te sugiero que te marches.}{}{}{}{ }
+{81}{DespuÃ©s de que envÃ­e un telegrama al Prof. Eakins de la Universidad de Tarant.}{}{5}{gf2214 1, gf2385 1, gf2480 0, gf2736 0, qu1103 0}{90}{ }
+{82}{DespuÃ©s de que ponga fin a tu miserable vida.}{}{5}{}{0}{fl 85 ,co}
 {84}{E:}{}{5}{}{0}{ }
-{85}{¡Guardias!}{¡Guardias!}{}{}{}{ }
-{90}{[Remueve unos papeles y te mira con recelo.] Os costará 25 monedas. Supongo que no estaréis interesado ahora que sabéis el precio.}{[Remueve unos papeles y te mira con recelo.] Os costará 25 monedas. Supongo que no estaréis interesada ahora que sabéis el precio.}{}{}{}{ }
-{91}{De acuerdo, aquí tenéis. [Le das las monedas.]}{}{5}{$$25}{20}{$$-25 }
+{85}{Â¡Guardias!}{Â¡Guardias!}{}{}{}{ }
+{90}{[Remueve unos papeles y te mira con recelo.] Os costarÃ¡ 25 monedas. Supongo que no estarÃ©is interesado ahora que sabÃ©is el precio.}{[Remueve unos papeles y te mira con recelo.] Os costarÃ¡ 25 monedas. Supongo que no estarÃ©is interesada ahora que sabÃ©is el precio.}{}{}{}{ }
+{91}{De acuerdo, aquÃ­ tenÃ©is. [Le das las monedas.]}{}{5}{$$25}{20}{$$-25 }
 {92}{Me parece que no me llega.}{}{5}{$$-25}{0}{fl 69}
-{93}{¡Eso es ridículo!}{}{5}{}{100}{ }
+{93}{Â¡Eso es ridÃ­culo!}{}{5}{}{100}{ }
 {99}{E:}{}{5}{}{0}{ }
-{100}{A lo mejor cuidaréis más vuestros modales la próxima vez que queráis pagar una cantidad razonable por los telegramas en MI oficina.}{A lo mejor cuidaréis más vuestros modales la próxima vez que queráis pagar una cantidad razonable por los telegramas en MI oficina.}{}{}{}{ }
-{101}{De acuerdo, aquí tenéis. [Le das las monedas.]}{}{5}{$$25}{20}{$$-25 }
+{100}{A lo mejor cuidarÃ©is mÃ¡s vuestros modales la prÃ³xima vez que querÃ¡is pagar una cantidad razonable por los telegramas en MI oficina.}{A lo mejor cuidarÃ©is mÃ¡s vuestros modales la prÃ³xima vez que querÃ¡is pagar una cantidad razonable por los telegramas en MI oficina.}{}{}{}{ }
+{101}{De acuerdo, aquÃ­ tenÃ©is. [Le das las monedas.]}{}{5}{$$25}{20}{$$-25 }
 {102}{Me parece que no me llega.}{}{5}{$$-25}{0}{fl 69}
 {103}{Ya me he hartado de ti. Vas a morir.}{}{5}{}{0}{fl 85 ,co}
 {109}{E:}{}{5}{}{0}{ }
-{110}{Enviaré este mensaje rápidamente, por favor, volved más tarde para ver si hay respuesta. Que tengáis un buen día.}{Enviaré este mensaje rápidamente, por favor, volved más tarde para ver si hay respuesta. Que tengáis un buen día.}{}{}{}{ }
+{110}{EnviarÃ© este mensaje rÃ¡pidamente, por favor, volved mÃ¡s tarde para ver si hay respuesta. Que tengÃ¡is un buen dÃ­a.}{EnviarÃ© este mensaje rÃ¡pidamente, por favor, volved mÃ¡s tarde para ver si hay respuesta. Que tengÃ¡is un buen dÃ­a.}{}{}{}{ }
 {111}{E:}{}{1}{}{-8}{ }
-{115}{Enviaré este mensaje rápidamente. Cualquier cosa para conseguir que salgas de mi oficina. Puedes comprobar más tarde si hay alguna respuesta, pero no puedo imaginarme a un profesor de Tarant recibiendo un mensaje de alguien como tú. Que tengas un buen día.}{Enviaré este mensaje rápidamente. Cualquier cosa para conseguir que salgas de mi oficina. Puedes comprobar más tarde si hay alguna respuesta, pero no puedo imaginarme a un profesor de Tarant recibiendo un mensaje de alguien como tú. Que tengas un buen día.}{}{}{}{ }
+{115}{EnviarÃ© este mensaje rÃ¡pidamente. Cualquier cosa para conseguir que salgas de mi oficina. Puedes comprobar mÃ¡s tarde si hay alguna respuesta, pero no puedo imaginarme a un profesor de Tarant recibiendo un mensaje de alguien como tÃº. Que tengas un buen dÃ­a.}{EnviarÃ© este mensaje rÃ¡pidamente. Cualquier cosa para conseguir que salgas de mi oficina. Puedes comprobar mÃ¡s tarde si hay alguna respuesta, pero no puedo imaginarme a un profesor de Tarant recibiendo un mensaje de alguien como tÃº. Que tengas un buen dÃ­a.}{}{}{}{ }
 {116}{E:}{}{1}{}{-8}{ }
-{120}{¿Sí?, ¿qué podemos hacer por vos en la oficina de telégrafos?}{¿Sí?, ¿qué podemos hacer por vos en la oficina de telégrafos?}{}{}{}{ }
-{121}{¿Aún no habéis recibido respuesta a mi telegrama?}{}{5}{in-5246}{135}{ }
-{122}{¿Aún no habéis recibido respuesta a mi telegrama?}{}{5}{ni-5246, lf2 0}{0}{fl 130}
+{120}{Â¿SÃ­?, Â¿quÃ© podemos hacer por vos en la oficina de telÃ©grafos?}{Â¿SÃ­?, Â¿quÃ© podemos hacer por vos en la oficina de telÃ©grafos?}{}{}{}{ }
+{121}{Â¿AÃºn no habÃ©is recibido respuesta a mi telegrama?}{}{5}{in-5246}{135}{ }
+{122}{Â¿AÃºn no habÃ©is recibido respuesta a mi telegrama?}{}{5}{ni-5246, lf2 0}{0}{fl 130}
 {129}{Nada por hoy.}{}{5}{}{0}{ }
-{130}{Nada por ahora. Pasaos más tarde.}{Nada por ahora. Pasaos más tarde.}{}{}{}{ }
-{135}{Sí, ha llegado respuesta. Y también llegó un libro con ella. Aquí tenéis. [Te da las dos cosas.]}{Sí, ha llegado respuesta. Y también llegó un libro con ella. Aquí tenéis. [Te da las dos cosas.]}{}{}{}{in-5246, in-5229, lf2 1 }
-{149}{Gracias. Que tenga un buen día.}{}{5}{}{0}{ }
-{150}{Oh, ¿qué quieres ahora? [Pone los ojos en blanco.]}{Oh, ¿qué quieres ahora? [Pone los ojos en blanco.]}{}{}{}{ }
-{151}{¿Habéis recibido respuesta a mi telegrama?}{}{5}{in-5246, ch-13}{160}{ }
-{152}{¿Habéis recibido respuesta a mi telegrama?}{}{5}{ni-5246, lf2 0}{0}{fl 130}
-{153}{¿Habéis recibido respuesta a mi telegrama?}{}{5}{in-5246, ch14}{170}{re50 }
+{130}{Nada por ahora. Pasaos mÃ¡s tarde.}{Nada por ahora. Pasaos mÃ¡s tarde.}{}{}{}{ }
+{135}{SÃ­, ha llegado respuesta. Y tambiÃ©n llegÃ³ un libro con ella. AquÃ­ tenÃ©is. [Te da las dos cosas.]}{SÃ­, ha llegado respuesta. Y tambiÃ©n llegÃ³ un libro con ella. AquÃ­ tenÃ©is. [Te da las dos cosas.]}{}{}{}{in-5246, in-5229, lf2 1 }
+{149}{Gracias. Que tenga un buen dÃ­a.}{}{5}{}{0}{ }
+{150}{Oh, Â¿quÃ© quieres ahora? [Pone los ojos en blanco.]}{Oh, Â¿quÃ© quieres ahora? [Pone los ojos en blanco.]}{}{}{}{ }
+{151}{Â¿HabÃ©is recibido respuesta a mi telegrama?}{}{5}{in-5246, ch-13}{160}{ }
+{152}{Â¿HabÃ©is recibido respuesta a mi telegrama?}{}{5}{ni-5246, lf2 0}{0}{fl 130}
+{153}{Â¿HabÃ©is recibido respuesta a mi telegrama?}{}{5}{in-5246, ch14}{170}{re50 }
 {159}{Nada por hoy.}{}{5}{}{0}{ }
-{160}{Estoy atónito, pero hemos recibido una respuesta. Y también llegó un libro con ella, pero no estoy seguro de que va a hacer con eso alguien como tú. [Te da ambas cosas.]}{Estoy atónito, pero hemos recibido una respuesta. Y también llegó un libro con ella, pero no estoy seguro de que va a hacer con eso alguien como tú. [Te da ambas cosas.]}{}{}{}{in-5246, in-5229, lf2 1 }
-{161}{¡Un libro grueso siempre va bien para partir cabezas cómo la tuya!}{}{5}{}{0}{fl 85 ,co}
-{169}{Gracias. Que tenga un buen día.}{}{5}{}{0}{ }
-{170}{Oh, uh, sí señor, ¡ha llegado! Aquí tenéis, y también llegó un libro con ella. Aceptad mis disculpas, por favor, no sé en qué estaría pensando. Os debo haber confundido con otra persona.}{Oh, uh, sí señora, ¡ha llegado! Aquí tenéis, y también llegó un libro con ella. Aceptad mis disculpas, por favor, no sé en qué estaría pensando. Os debo haber confundido con otra persona.}{}{}{}{in-5246, in-5229, lf2 1 }
-{171}{Gracias. Buenos días.}{}{5}{}{0}{ }
+{160}{Estoy atÃ³nito, pero hemos recibido una respuesta. Y tambiÃ©n llegÃ³ un libro con ella, pero no estoy seguro de que va a hacer con eso alguien como tÃº. [Te da ambas cosas.]}{Estoy atÃ³nito, pero hemos recibido una respuesta. Y tambiÃ©n llegÃ³ un libro con ella, pero no estoy seguro de que va a hacer con eso alguien como tÃº. [Te da ambas cosas.]}{}{}{}{in-5246, in-5229, lf2 1 }
+{161}{Â¡Un libro grueso siempre va bien para partir cabezas cÃ³mo la tuya!}{}{5}{}{0}{fl 85 ,co}
+{169}{Gracias. Que tenga un buen dÃ­a.}{}{5}{}{0}{ }
+{170}{Oh, uh, sÃ­ seÃ±or, Â¡ha llegado! AquÃ­ tenÃ©is, y tambiÃ©n llegÃ³ un libro con ella. Aceptad mis disculpas, por favor, no sÃ© en quÃ© estarÃ­a pensando. Os debo haber confundido con otra persona.}{Oh, uh, sÃ­ seÃ±ora, Â¡ha llegado! AquÃ­ tenÃ©is, y tambiÃ©n llegÃ³ un libro con ella. Aceptad mis disculpas, por favor, no sÃ© en quÃ© estarÃ­a pensando. Os debo haber confundido con otra persona.}{}{}{}{in-5246, in-5229, lf2 1 }
+{171}{Gracias. Buenos dÃ­as.}{}{5}{}{0}{ }
 

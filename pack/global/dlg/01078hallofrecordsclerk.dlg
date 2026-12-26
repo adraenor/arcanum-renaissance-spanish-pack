@@ -1,5 +1,5 @@
-{1}{Saludos buen señor. ¿Os puedo servir en algo?}{Saludos señora. ¿Os puedo servir en algo?}{}{}{}{}
-{2}{¿Qué clase de lugar es éste? Os ruego que me lo digáis...}{}{5}{lf14 0}{13}{lf14 1}
+{1}{Saludos buen seÃ±or. Â¿Os puedo servir en algo?}{Saludos seÃ±ora. Â¿Os puedo servir en algo?}{}{}{}{}
+{2}{Â¿QuÃ© clase de lugar es Ã©ste? Os ruego que me lo digÃ¡is...}{}{5}{lf14 0}{13}{lf14 1}
 {3}{K:}{}{5}{lf14 1}{48}{}
 {4}{Yo hambree.}{}{-4}{qu1021 0}{0}{fl 115}
 {5}{Yo buscar T-e-r-w-i-l-l-i-g-e-r.}{}{-4}{qa1021 1,gf1068 1, ss10, ss-10}{116}{lf13 1}
@@ -9,141 +9,141 @@
 {9}{Buscar T-e-r-w-i-l-l-i-g-e-r.  ...por favor.}{}{-4}{qa1021 1,gf1068 1, ss10, ss-10}{116}{}
 {10}{K:}{}{5}{}{48}{}
 {11}{E:}{}{1}{}{0}{}
-{12}{Perdonadme, señor, pero sería mejor si pudierais esperar y hablar conmigo por la mañana.}{Perdonadme, señora, pero sería mejor si pudierais esperar y hablar conmigo por la mañana.}{}{}{}{}
-{13}{Este enorme sitio es conocido como la Sala de Archivos. En este edifico se conservan todo tipo de conocimientos.  Es aquí donde se guardan todos los registros del censo, así como tomos y tomos de archivos.}{Este enorme sitio es conocido como la Sala de Archivos. En este edifico se conservan todo tipo de conocimientos.  Es aquí donde se guardan todos los registros del censo, así como tomos y tomos de archivos.}{}{}{}{}
-{14}{¿Censo?  ¿Qué es un censo?}{}{-9}{lf1 0}{18}{lf1 1,lf7 1}
-{15}{¿Podéis decirme cuantos años del censo se conservan?}{}{10}{lf2 0}{23}{lf2 1,lf7 1}
-{16}{¿Qué tipo de información contienen los archivos?}{}{5}{lf3 0}{36}{}
+{12}{Perdonadme, seÃ±or, pero serÃ­a mejor si pudierais esperar y hablar conmigo por la maÃ±ana.}{Perdonadme, seÃ±ora, pero serÃ­a mejor si pudierais esperar y hablar conmigo por la maÃ±ana.}{}{}{}{}
+{13}{Este enorme sitio es conocido como la Sala de Archivos. En este edifico se conservan todo tipo de conocimientos.  Es aquÃ­ donde se guardan todos los registros del censo, asÃ­ como tomos y tomos de archivos.}{Este enorme sitio es conocido como la Sala de Archivos. En este edifico se conservan todo tipo de conocimientos.  Es aquÃ­ donde se guardan todos los registros del censo, asÃ­ como tomos y tomos de archivos.}{}{}{}{}
+{14}{Â¿Censo?  Â¿QuÃ© es un censo?}{}{-9}{lf1 0}{18}{lf1 1,lf7 1}
+{15}{Â¿PodÃ©is decirme cuantos aÃ±os del censo se conservan?}{}{10}{lf2 0}{23}{lf2 1,lf7 1}
+{16}{Â¿QuÃ© tipo de informaciÃ³n contienen los archivos?}{}{5}{lf3 0}{36}{}
 {17}{E:}{}{1}{}{0}{}
-{18}{Un censo es un recuento oficial del número de personas que hay dentro del continente civilizado, junto con el valor de sus riquezas con fines impositivos.}{Un censo es un recuento oficial del número de personas que hay dentro del continente civilizado, junto con el valor de sus riquezas con fines impositivos.}{}{}{}{}
-{19}{¿Podéis decirme cuantos años del censo se conservan?}{}{10}{lf2 0}{23}{lf2 1,lf7 1}
-{20}{¿Qué tipo de información contienen los archivos?}{}{5}{lf3 0}{36}{}
+{18}{Un censo es un recuento oficial del nÃºmero de personas que hay dentro del continente civilizado, junto con el valor de sus riquezas con fines impositivos.}{Un censo es un recuento oficial del nÃºmero de personas que hay dentro del continente civilizado, junto con el valor de sus riquezas con fines impositivos.}{}{}{}{}
+{19}{Â¿PodÃ©is decirme cuantos aÃ±os del censo se conservan?}{}{10}{lf2 0}{23}{lf2 1,lf7 1}
+{20}{Â¿QuÃ© tipo de informaciÃ³n contienen los archivos?}{}{5}{lf3 0}{36}{}
 {21}{K:}{}{5}{}{48}{}
 {22}{E:}{}{1}{}{0}{}
-{23}{Es una circunstancia bastante lamentable que solamente se conserve un censo preciso del continente civilizado de los últimos veinte años.  No obstante, debería decir que para Tarant, tenemos registros que se remontan incluso a doscientos años atrás.}{Es una circunstancia bastante lamentable que solamente se conserve un censo preciso del continente civilizado de los últimos veinte años.  No obstante, debería decir que para Tarant, tenemos registros que se remontan incluso a doscientos años atrás.}{}{}{}{}
-{24}{¿Censo? ¿Qué es un censo?}{}{-9}{lf1 0}{18}{lf1 1,lf7 1}
-{25}{¿Qué tipo de información contienen los archivos?}{}{5}{lf3 0}{36}{}
-{26}{¿Qué queréis decir con "civilizado"?}{}{5}{ra -1}{30}{}
-{27}{¿Qué queréis decir con "civilizado"?}{}{5}{ra 1}{33}{}
+{23}{Es una circunstancia bastante lamentable que solamente se conserve un censo preciso del continente civilizado de los Ãºltimos veinte aÃ±os.  No obstante, deberÃ­a decir que para Tarant, tenemos registros que se remontan incluso a doscientos aÃ±os atrÃ¡s.}{Es una circunstancia bastante lamentable que solamente se conserve un censo preciso del continente civilizado de los Ãºltimos veinte aÃ±os.  No obstante, deberÃ­a decir que para Tarant, tenemos registros que se remontan incluso a doscientos aÃ±os atrÃ¡s.}{}{}{}{}
+{24}{Â¿Censo? Â¿QuÃ© es un censo?}{}{-9}{lf1 0}{18}{lf1 1,lf7 1}
+{25}{Â¿QuÃ© tipo de informaciÃ³n contienen los archivos?}{}{5}{lf3 0}{36}{}
+{26}{Â¿QuÃ© querÃ©is decir con "civilizado"?}{}{5}{ra -1}{30}{}
+{27}{Â¿QuÃ© querÃ©is decir con "civilizado"?}{}{5}{ra 1}{33}{}
 {28}{K:}{}{5}{}{48}{}
 {29}{E:}{}{1}{}{0}{}
-{30}{¡Oh! Por favor, disculpadme buen señor.  No era mi intención ofender.  Por favor, permitidme que os ofrezca una explicación.  Los registros del censo se conservan exclusivamente para las ciudades y grandes reinos. Hasta la fecha, nadie se ha preocupado en recoger un censo de la periferia, como pueden ser los pueblos élficos, las hordas orcas y los remotos pueblos de los medianos.}{¡Oh! Por favor, disculpadme, señora.  No era mi intención ofender.  Por favor, permitidme que os ofrezca una explicación.  Los registros del censo se conservan exclusivamente para las ciudades y grandes reinos. Hasta la fecha, nadie se ha preocupado en recoger un censo de la periferia, como pueden ser los pueblos élficos, las hordas orcas y los remotos pueblos de los medianos.}{}{}{}{}
+{30}{Â¡Oh! Por favor, disculpadme buen seÃ±or.  No era mi intenciÃ³n ofender.  Por favor, permitidme que os ofrezca una explicaciÃ³n.  Los registros del censo se conservan exclusivamente para las ciudades y grandes reinos. Hasta la fecha, nadie se ha preocupado en recoger un censo de la periferia, como pueden ser los pueblos Ã©lficos, las hordas orcas y los remotos pueblos de los medianos.}{Â¡Oh! Por favor, disculpadme, seÃ±ora.  No era mi intenciÃ³n ofender.  Por favor, permitidme que os ofrezca una explicaciÃ³n.  Los registros del censo se conservan exclusivamente para las ciudades y grandes reinos. Hasta la fecha, nadie se ha preocupado en recoger un censo de la periferia, como pueden ser los pueblos Ã©lficos, las hordas orcas y los remotos pueblos de los medianos.}{}{}{}{}
 {31}{K:}{}{5}{}{48}{}
 {32}{E:}{}{1}{}{0}{}
-{33}{Los registros del censo se conservan exclusivamente para las ciudades y grandes reinos. Hasta la fecha, nadie ha procurado recoger un censo de la periferia.  Como pueden ser los pueblos élficos, las hordas orcas y los remotos pueblos de los medianos.}{Los registros del censo se conservan exclusivamente para las ciudades y grandes reinos. Hasta la fecha, nadie ha procurado recoger un censo de la periferia.  Como pueden ser los pueblos élficos, las hordas orcas y los remotos pueblos de los medianos.}{}{}{}{}
+{33}{Los registros del censo se conservan exclusivamente para las ciudades y grandes reinos. Hasta la fecha, nadie ha procurado recoger un censo de la periferia.  Como pueden ser los pueblos Ã©lficos, las hordas orcas y los remotos pueblos de los medianos.}{Los registros del censo se conservan exclusivamente para las ciudades y grandes reinos. Hasta la fecha, nadie ha procurado recoger un censo de la periferia.  Como pueden ser los pueblos Ã©lficos, las hordas orcas y los remotos pueblos de los medianos.}{}{}{}{}
 {34}{K:}{}{5}{}{48}{}
 {35}{E:}{}{1}{}{0}{}
-{36}{Los archivos contienen enormes cantidades de información.  En su mayor parte están en forma de escrituras y otros documentos legales, pero también hay periódicos.}{Los archivos contienen enormes cantidades de información.  En su mayor parte están en forma de escrituras y otros documentos legales, pero también hay periódicos.}{}{}{}{}
-{37}{¿Censo?  ¿Qué es un censo?}{}{-9}{lf1 0}{18}{lf1 1,lf7 1}
-{38}{¿Podéis decirme cuantos años del censo se conservan?}{}{10}{lf2 0}{23}{lf2 1,lf7 1}
-{39}{¿Periódicos?}{}{5}{}{42}{}
+{36}{Los archivos contienen enormes cantidades de informaciÃ³n.  En su mayor parte estÃ¡n en forma de escrituras y otros documentos legales, pero tambiÃ©n hay periÃ³dicos.}{Los archivos contienen enormes cantidades de informaciÃ³n.  En su mayor parte estÃ¡n en forma de escrituras y otros documentos legales, pero tambiÃ©n hay periÃ³dicos.}{}{}{}{}
+{37}{Â¿Censo?  Â¿QuÃ© es un censo?}{}{-9}{lf1 0}{18}{lf1 1,lf7 1}
+{38}{Â¿PodÃ©is decirme cuantos aÃ±os del censo se conservan?}{}{10}{lf2 0}{23}{lf2 1,lf7 1}
+{39}{Â¿PeriÃ³dicos?}{}{5}{}{42}{}
 {40}{K:}{}{5}{}{48}{}
 {41}{E:}{}{1}{}{0}{}
-{42}{Sí.  Lo que hacemos es una excitante tarea.  Hemos estado archivando cada periódico durante los últimos 120 años.  Han llegado a ser un recurso excepcional en la investigación de muchos asuntos ya que los periódicos contienen una incalculable cantidad de información.  Todo, desde los titulares reclamando atención, hasta las esquelas de los últimos 120 años, está almacenado en nuestros archivos.}{Sí.  Lo que hacemos es una excitante tarea.  Hemos estado archivando cada periódico durante los últimos 120 años.  Han llegado a ser un recurso excepcional en la investigación de muchos asuntos ya que los periódicos contienen una incalculable cantidad de información.  Todo, desde los titulares reclamando atención, hasta las esquelas de los últimos 120 años, está almacenado en nuestros archivos.}{}{}{}{lf3 1}
+{42}{SÃ­.  Lo que hacemos es una excitante tarea.  Hemos estado archivando cada periÃ³dico durante los Ãºltimos 120 aÃ±os.  Han llegado a ser un recurso excepcional en la investigaciÃ³n de muchos asuntos ya que los periÃ³dicos contienen una incalculable cantidad de informaciÃ³n.  Todo, desde los titulares reclamando atenciÃ³n, hasta las esquelas de los Ãºltimos 120 aÃ±os, estÃ¡ almacenado en nuestros archivos.}{SÃ­.  Lo que hacemos es una excitante tarea.  Hemos estado archivando cada periÃ³dico durante los Ãºltimos 120 aÃ±os.  Han llegado a ser un recurso excepcional en la investigaciÃ³n de muchos asuntos ya que los periÃ³dicos contienen una incalculable cantidad de informaciÃ³n.  Todo, desde los titulares reclamando atenciÃ³n, hasta las esquelas de los Ãºltimos 120 aÃ±os, estÃ¡ almacenado en nuestros archivos.}{}{}{}{lf3 1}
 {43}{Asombroso. Vuestras necesidades de espacio deben ser inmensas.}{}{5}{}{45}{}
 {44}{E:}{}{1}{}{0}{}
-{45}{No tanto como podría pensarse.  Antes de que la prensa automática llegara hace treinta años, los periódicos solo se editaban cada uno o dos meses.}{No tanto como podría pensarse.  Antes de que la prensa automática llegara hace treinta años, los periódicos solo se editaban cada uno o dos meses.}{}{}{}{}
+{45}{No tanto como podrÃ­a pensarse.  Antes de que la prensa automÃ¡tica llegara hace treinta aÃ±os, los periÃ³dicos solo se editaban cada uno o dos meses.}{No tanto como podrÃ­a pensarse.  Antes de que la prensa automÃ¡tica llegara hace treinta aÃ±os, los periÃ³dicos solo se editaban cada uno o dos meses.}{}{}{}{}
 {46}{K:}{}{5}{}{48}{}
 {47}{E:}{}{1}{}{0}{}
-{48}{Por supuesto, señor, estoy a vuestro servicio.}{Por supuesto, señora, estoy a vuestro servicio.}{}{}{}{}
-{49}{¿Qué tipo de lugar es este, dígame?}{}{5}{lf14 0}{13}{lf14 1}
-{50}{¿Censo?  ¿Qué es un censo?}{}{-9}{lf1 0,lf14 1}{18}{lf1 1,lf7 1}
-{51}{¿Podéis decirme cuantos años del censo se conservan?}{}{10}{lf2 0,lf14 1}{23}{lf2 1, lf7 1}
-{52}{¿Qué tipo de información contienen los archivos?}{}{5}{lf3 0,lf14 1}{36}{lf3 1}
-{53}{¿Sería posible que buscarais una esquela para mí?}{}{5}{lf12 0,gf1068 1,qa1021 1,lf3 1,lf14 1, ss10, ss-10}{58}{lf12 1}
-{54}{¿Podríais ayudarme a localizar a un individuo?}{}{5}{lf7 1}{68}{}
-{55}{¿Hay algún libro guardado en vuestros archivos?}{}{5}{qa1022 1,lf3 1,lf8 0,lf14 1}{63}{lf8 1}
-{56}{¿Podéis buscar una esquela para mí, por favor?}{}{5}{lf9 1, qb1021 3}{58}{}
+{48}{Por supuesto, seÃ±or, estoy a vuestro servicio.}{Por supuesto, seÃ±ora, estoy a vuestro servicio.}{}{}{}{}
+{49}{Â¿QuÃ© tipo de lugar es este, dÃ­game?}{}{5}{lf14 0}{13}{lf14 1}
+{50}{Â¿Censo?  Â¿QuÃ© es un censo?}{}{-9}{lf1 0,lf14 1}{18}{lf1 1,lf7 1}
+{51}{Â¿PodÃ©is decirme cuantos aÃ±os del censo se conservan?}{}{10}{lf2 0,lf14 1}{23}{lf2 1, lf7 1}
+{52}{Â¿QuÃ© tipo de informaciÃ³n contienen los archivos?}{}{5}{lf3 0,lf14 1}{36}{lf3 1}
+{53}{Â¿SerÃ­a posible que buscarais una esquela para mÃ­?}{}{5}{lf12 0,gf1068 1,qa1021 1,lf3 1,lf14 1, ss10, ss-10}{58}{lf12 1}
+{54}{Â¿PodrÃ­ais ayudarme a localizar a un individuo?}{}{5}{lf7 1}{68}{}
+{55}{Â¿Hay algÃºn libro guardado en vuestros archivos?}{}{5}{qa1022 1,lf3 1,lf8 0,lf14 1}{63}{lf8 1}
+{56}{Â¿PodÃ©is buscar una esquela para mÃ­, por favor?}{}{5}{lf9 1, qb1021 3}{58}{}
 {57}{E:}{}{1}{}{0}{}
-{58}{Eso está dentro de mis posibilidades.  ¿Me podríais facilitar el nombre del difunto y la fecha de su deceso?}{Eso está dentro de mis posibilidades.  ¿Me podríais facilitar el nombre del difunto y la fecha de su fallecimiento?}{}{}{}{}
-{59}{¿Deceso?}{}{-9}{}{61}{}
-{60}{Renford A. Terwilliger.  Murió el 5.11.1804.}{}{10}{}{93}{lf6 1}
-{61}{¿En qué fecha murió el sujeto?}{¿En qué fecha murió el sujeto?}{}{}{}{}
-{62}{Oh.  Renford A. Terwilliger.  Murió el 5.11.1804.}{}{5}{}{93}{lf6 1}
-{63}{Si son libros lo que buscáis, deberíais visitar la Biblioteca de Tarant. Tienen una gran colección.}{Si son libros lo que buscáis, deberíais visitar la Biblioteca de Tarant. Tienen una gran colección.}{}{}{}{}
+{58}{Eso estÃ¡ dentro de mis posibilidades.  Â¿Me podrÃ­ais facilitar el nombre del difunto y la fecha de su deceso?}{Eso estÃ¡ dentro de mis posibilidades.  Â¿Me podrÃ­ais facilitar el nombre del difunto y la fecha de su fallecimiento?}{}{}{}{}
+{59}{Â¿Deceso?}{}{-9}{}{61}{}
+{60}{Renford A. Terwilliger.  MuriÃ³ el 5.11.1804.}{}{10}{}{93}{lf6 1}
+{61}{Â¿En quÃ© fecha muriÃ³ el sujeto?}{Â¿En quÃ© fecha muriÃ³ el sujeto?}{}{}{}{}
+{62}{Oh.  Renford A. Terwilliger.  MuriÃ³ el 5.11.1804.}{}{5}{}{93}{lf6 1}
+{63}{Si son libros lo que buscÃ¡is, deberÃ­ais visitar la Biblioteca de Tarant. Tienen una gran colecciÃ³n.}{Si son libros lo que buscÃ¡is, deberÃ­ais visitar la Biblioteca de Tarant. Tienen una gran colecciÃ³n.}{}{}{}{}
 {64}{K:}{}{5}{}{48}{}
 {65}{E:}{}{5}{}{0}{}
-{66}{Intentaré ser de ayuda.  ¿En qué ciudad reside esta persona?}{Intentaré ser de ayuda.  ¿En qué ciudad reside esta persona?}{}{}{}{}
+{66}{IntentarÃ© ser de ayuda.  Â¿En quÃ© ciudad reside esta persona?}{IntentarÃ© ser de ayuda.  Â¿En quÃ© ciudad reside esta persona?}{}{}{}{}
 {67}{Tarant}{}{5}{}{68}{}
-{68}{¿Podríais darme el nombre del individuo?}{¿Podríais darme el nombre del individuo?}{}{}{}{}
+{68}{Â¿PodrÃ­ais darme el nombre del individuo?}{Â¿PodrÃ­ais darme el nombre del individuo?}{}{}{}{}
 {69}{Renford A. Terwilliger.}{}{5}{qa1021 1, ss10, ss-10}{74}{lf4 1}
 {70}{Gilbert Bates.}{}{5}{lf10 0,ss2, ss-3}{99}{lf10 1}
 {71}{Cedric Appleby.}{}{5}{lf11 0, gf1069 1}{109}{lf11 1}
-{72}{[Más.]}{}{5}{}{134}{}
-{73}{Nadie en particular.  ¿Unas cuantas preguntas más...?}{}{5}{}{48}{}
+{72}{[MÃ¡s.]}{}{5}{}{134}{}
+{73}{Nadie en particular.  Â¿Unas cuantas preguntas mÃ¡s...?}{}{5}{}{48}{}
 {74}{[La empleada empieza a buscar entre los archivos]}{[La empleada empieza a buscar entre los archivos]}{}{}{}{}
 {75}{[Esperas]}{}{5}{lf6 0}{78}{}
 {76}{[Esperas]}{}{5}{lf6 1}{91}{}
 {77}{[Te vas]}{}{5}{}{0}{lf13 0. Lf9 1}
-{78}{Mis disculpas señor, no parece haber ningún individuo con ese nombre en Tarant.}{Mis disculpas señora, no parece haber ningún individuo con ese nombre en Tarant.}{}{}{}{}
-{79}{¿Sería posible comprobar los registros de tiempo atrás?}{}{5}{lf4 1,lf2 1, lf5 0}{85}{}
-{80}{Me dijeron que podría encontrarle en Tarant.}{}{5}{lf4 1}{82}{}
-{81}{¿Podríais buscar algunas otras fechas?}{}{5}{lf5 1}{85}{}
-{82}{Lamentablemente, el censo no es cien por cien exacto.  Quizás sería más acertado comprobar algunas fechas anteriores.}{Lamentablemente, el censo no es cien por cien exacto.  Quizás sería más acertado comprobar algunas fechas anteriores.}{}{}{}{}
+{78}{Mis disculpas seÃ±or, no parece haber ningÃºn individuo con ese nombre en Tarant.}{Mis disculpas seÃ±ora, no parece haber ningÃºn individuo con ese nombre en Tarant.}{}{}{}{}
+{79}{Â¿SerÃ­a posible comprobar los registros de tiempo atrÃ¡s?}{}{5}{lf4 1,lf2 1, lf5 0}{85}{}
+{80}{Me dijeron que podrÃ­a encontrarle en Tarant.}{}{5}{lf4 1}{82}{}
+{81}{Â¿PodrÃ­ais buscar algunas otras fechas?}{}{5}{lf5 1}{85}{}
+{82}{Lamentablemente, el censo no es cien por cien exacto.  QuizÃ¡s serÃ­a mÃ¡s acertado comprobar algunas fechas anteriores.}{Lamentablemente, el censo no es cien por cien exacto.  QuizÃ¡s serÃ­a mÃ¡s acertado comprobar algunas fechas anteriores.}{}{}{}{}
 {83}{K:}{}{5}{}{48}{}
-{84}{Sí.  Quizá deberíamos.}{}{5}{}{85}{}
-{85}{Sí, señor.  ¿Cuánto tiempo atrás deseáis consultar?}{Sí, señora.  ¿Cuánto tiempo atrás deseáis consultar?}{}{}{}{lf5 1}
-{86}{5 años atrás.}{}{5}{}{74}{}
-{87}{De 5 a 10 años atrás.}{}{5}{}{74}{}
-{88}{De 10 a 50 años atrás.}{}{5}{}{74}{}
-{89}{De 50 a 100 años atrás.}{}{5}{}{74}{lf 6 1}
-{90}{De 100 a 200 años atrás.}{}{5}{}{74}{}
-{91}{¡Oh!  ¡Buenas noticias señor!  Renford A. Terwilliger, humano... Nacido: Se desconoce... Fallecido: 1804 ...aquí, en Tarant.  ¡Bien!  Esto explica por que no éramos capaces de encontrarle viviendo en Tarant.  ¿Deseáis recuperar su esquela?}{¡Oh!  ¡Buenas noticias señora!  Renford A. Terwilliger, humano... Nacido: Se desconoce... Fallecido: 1804 ...aquí, en Tarant.  ¡Bien!  Esto explica por que no éramos capaces de encontrarle viviendo en Tarant.  ¿Deseáis recuperar su esquela?}{}{}{}{}
+{84}{SÃ­.  QuizÃ¡ deberÃ­amos.}{}{5}{}{85}{}
+{85}{SÃ­, seÃ±or.  Â¿CuÃ¡nto tiempo atrÃ¡s deseÃ¡is consultar?}{SÃ­, seÃ±ora.  Â¿CuÃ¡nto tiempo atrÃ¡s deseÃ¡is consultar?}{}{}{}{lf5 1}
+{86}{5 aÃ±os atrÃ¡s.}{}{5}{}{74}{}
+{87}{De 5 a 10 aÃ±os atrÃ¡s.}{}{5}{}{74}{}
+{88}{De 10 a 50 aÃ±os atrÃ¡s.}{}{5}{}{74}{}
+{89}{De 50 a 100 aÃ±os atrÃ¡s.}{}{5}{}{74}{lf 6 1}
+{90}{De 100 a 200 aÃ±os atrÃ¡s.}{}{5}{}{74}{}
+{91}{Â¡Oh!  Â¡Buenas noticias seÃ±or!  Renford A. Terwilliger, humano... Nacido: Se desconoce... Fallecido: 1804 ...aquÃ­, en Tarant.  Â¡Bien!  Esto explica por que no Ã©ramos capaces de encontrarle viviendo en Tarant.  Â¿DeseÃ¡is recuperar su esquela?}{Â¡Oh!  Â¡Buenas noticias seÃ±ora!  Renford A. Terwilliger, humano... Nacido: Se desconoce... Fallecido: 1804 ...aquÃ­, en Tarant.  Â¡Bien!  Esto explica por que no Ã©ramos capaces de encontrarle viviendo en Tarant.  Â¿DeseÃ¡is recuperar su esquela?}{}{}{}{}
 {92}{Si, por favor.}{}{5}{}{93}{}
 {93}{[La empleada empieza a buscar entre los archivos]}{[La empleada empieza a buscar entre los archivos]}{}{}{}{}
 {94}{[Esperas]}{}{5}{lf6 1}{96}{}
 {95}{[Te vas]}{}{5}{}{0}{lf13 0. Lf9 1}
-{96}{Ah, sí... Aquí está.  Ejem... 5.11.1804 - Renford A. Terwilliger, autor de "T'sen-Ang: Horror Entre los Elfos Oscuros" fue hallado muerto en su casa hoy.  Su muerte parece estar rodeada de misteriosas circunstancias.  Las autoridades proclaman más investigaciones.  ...Oh cielos, qué terrible suceso.}{Ah, sí... Aquí está.  Ejem... 5.11.1804 - Renford A. Terwilliger, autor de "T'sen-Ang: Horror Entre los Elfos Oscuros" fue hallado muerto en su casa hoy.  Su muerte parece estar rodeada de misteriosas circunstancias.  Las autoridades proclaman más investigaciones.  ...Oh cielos, qué terrible suceso.}{}{}{}{qu1021 4,qu1022 2,lf9 1, ss11}
+{96}{Ah, sÃ­... AquÃ­ estÃ¡.  Ejem... 5.11.1804 - Renford A. Terwilliger, autor de "T'sen-Ang: Horror Entre los Elfos Oscuros" fue hallado muerto en su casa hoy.  Su muerte parece estar rodeada de misteriosas circunstancias.  Las autoridades proclaman mÃ¡s investigaciones.  ...Oh cielos, quÃ© terrible suceso.}{Ah, sÃ­... AquÃ­ estÃ¡.  Ejem... 5.11.1804 - Renford A. Terwilliger, autor de "T'sen-Ang: Horror Entre los Elfos Oscuros" fue hallado muerto en su casa hoy.  Su muerte parece estar rodeada de misteriosas circunstancias.  Las autoridades proclaman mÃ¡s investigaciones.  ...Oh cielos, quÃ© terrible suceso.}{}{}{}{qu1021 4,qu1022 2,lf9 1, ss11}
 {97}{K:}{}{5}{}{48}{}
 {98}{E:}{}{1}{}{0}{}
-{99}{[La empleada te mira como si estuvieras loco]  Pero señor... todo el mundo sabe quien es Gilbert Bates.}{[La empleada te mira como si estuvieras loca]  Pero señora... todo el mundo sabe quien es Gilbert Bates.}{}{}{}{}
-{100}{¿Y quién es?}{}{5}{}{103}{}
+{99}{[La empleada te mira como si estuvieras loco]  Pero seÃ±or... todo el mundo sabe quien es Gilbert Bates.}{[La empleada te mira como si estuvieras loca]  Pero seÃ±ora... todo el mundo sabe quien es Gilbert Bates.}{}{}{}{}
+{100}{Â¿Y quiÃ©n es?}{}{5}{}{103}{}
 {101}{Yo no.}{}{5}{}{103}{}
-{102}{¡No me miréis así!}{}{5}{}{106}{}
-{103}{¡El Sr. Bates es el hombre más rico del mundo!  Él inventó la máquina de vapor...}{¡El Sr. Bates es el hombre más rico del mundo!  Él inventó la máquina de vapor...}{}{}{}{}
+{102}{Â¡No me mirÃ©is asÃ­!}{}{5}{}{106}{}
+{103}{Â¡El Sr. Bates es el hombre mÃ¡s rico del mundo!  Ã‰l inventÃ³ la mÃ¡quina de vapor...}{Â¡El Sr. Bates es el hombre mÃ¡s rico del mundo!  Ã‰l inventÃ³ la mÃ¡quina de vapor...}{}{}{}{}
 {104}{K:}{}{5}{}{48}{}
 {105}{E:}{}{5}{}{0}{}
-{106}{Mis más profundas disculpas.  Es solo que me sorprendió.  ¿De verdad no sabéis quien es Gilbert Bates?}{Mis más profundas disculpas.  Es solo que me sorprendió.  ¿De verdad no sabéis quien es Gilbert Bates?}{}{}{}{}
+{106}{Mis mÃ¡s profundas disculpas.  Es solo que me sorprendiÃ³.  Â¿De verdad no sabÃ©is quien es Gilbert Bates?}{Mis mÃ¡s profundas disculpas.  Es solo que me sorprendiÃ³.  Â¿De verdad no sabÃ©is quien es Gilbert Bates?}{}{}{}{}
 {107}{No.}{}{5}{}{103}{}
 {108}{Olvidadlo.}{}{5}{}{0}{}
 {109}{[La empleada empieza a buscar entre los archivos]}{[La empleada empieza a buscar entre los archivos]}{}{}{}{}
 {110}{[Esperas]}{}{5}{}{112}{}
 {111}{[Te vas]}{}{5}{}{0}{lf11 0}
-{112}{Oh, sí.  Aquí está señor... Estos documentos indican que Cedric Appleby vive actualmente en Tarant.  Al parecer, el Sr. Appleby dirige una pequeña compañía de máquinas de vapor.  Oh cielos, y no parece que le esté yendo demasiado bien con la competencia de Gilbert Bates.  Parece que el Sr. Appleby tiene una considerable cantidad de deudas y unas relaciones comerciales por los suelos.  Que lástima.}{Oh, sí.  Aquí está señora... Estos documentos indican que Cedric Appleby vive actualmente en Tarant.  Al parecer, el Sr. Appleby dirige una pequeña compañía de máquinas de vapor.  Oh cielos, y no parece que le esté yendo demasiado bien con la competencia de Gilbert Bates.  Parece que el Sr. Appleby tiene una considerable cantidad de deudas y unas relaciones comerciales por los suelos.  Que lástima.}{}{}{}{}
+{112}{Oh, sÃ­.  AquÃ­ estÃ¡ seÃ±or... Estos documentos indican que Cedric Appleby vive actualmente en Tarant.  Al parecer, el Sr. Appleby dirige una pequeÃ±a compaÃ±Ã­a de mÃ¡quinas de vapor.  Oh cielos, y no parece que le estÃ© yendo demasiado bien con la competencia de Gilbert Bates.  Parece que el Sr. Appleby tiene una considerable cantidad de deudas y unas relaciones comerciales por los suelos.  Que lÃ¡stima.}{Oh, sÃ­.  AquÃ­ estÃ¡ seÃ±ora... Estos documentos indican que Cedric Appleby vive actualmente en Tarant.  Al parecer, el Sr. Appleby dirige una pequeÃ±a compaÃ±Ã­a de mÃ¡quinas de vapor.  Oh cielos, y no parece que le estÃ© yendo demasiado bien con la competencia de Gilbert Bates.  Parece que el Sr. Appleby tiene una considerable cantidad de deudas y unas relaciones comerciales por los suelos.  Que lÃ¡stima.}{}{}{}{}
 {113}{K:}{}{5}{}{48}{}
 {114}{E:}{}{1}{}{0}{}
-{115}{La Sala de Archivos no es lugar para ti. Márchate.}{La Sala de Archivos no es lugar para ti. Márchate.}{}{}{}{}
-{116}{¿Terwilliger? Me temo que necesito tener más información que ésa para poder hacer una búsqueda.}{¿Terwilliger? Me temo que necesito tener más información que ésa para poder hacer una búsqueda.}{}{}{}{}
+{115}{La Sala de Archivos no es lugar para ti. MÃ¡rchate.}{La Sala de Archivos no es lugar para ti. MÃ¡rchate.}{}{}{}{}
+{116}{Â¿Terwilliger? Me temo que necesito tener mÃ¡s informaciÃ³n que Ã©sa para poder hacer una bÃºsqueda.}{Â¿Terwilliger? Me temo que necesito tener mÃ¡s informaciÃ³n que Ã©sa para poder hacer una bÃºsqueda.}{}{}{}{}
 {117}{El enterrado en suciedad.}{}{-4}{}{118}{}
-{118}{Ah... ¿Conocéis la fecha aproximada de su muerte?}{Ah... ¿Conocéis la fecha aproximada de su muerte?}{}{}{}{}
-{119}{¿Huh?}{}{-4}{}{120}{}
-{120}{[Ella piensa un momento.] ¿Algún número?}{[Ella piensa un momento.] ¿Algún número?}{}{}{}{}
+{118}{Ah... Â¿ConocÃ©is la fecha aproximada de su muerte?}{Ah... Â¿ConocÃ©is la fecha aproximada de su muerte?}{}{}{}{}
+{119}{Â¿Huh?}{}{-4}{}{120}{}
+{120}{[Ella piensa un momento.] Â¿AlgÃºn nÃºmero?}{[Ella piensa un momento.] Â¿AlgÃºn nÃºmero?}{}{}{}{}
 {121}{5-1-1-1-8-0-4}{}{-4}{}{122}{}
-{122}{¿5.11.1804?  Intentaré encontrar información entre las esquelas.}{¿5.11.1804?  Intentaré encontrar información entre las esquelas.}{}{}{}{}
+{122}{Â¿5.11.1804?  IntentarÃ© encontrar informaciÃ³n entre las esquelas.}{Â¿5.11.1804?  IntentarÃ© encontrar informaciÃ³n entre las esquelas.}{}{}{}{}
 {123}{[Esperas]}{}{-4}{}{96}{}
 {132}{[Te vas]}{}{-4}{}{0}{lf13 0}
-{134}{Lo siento, señor.  ¿Qué nombre era?}{Lo siento, señora.  ¿Qué nombre era?}{}{}{}{}
+{134}{Lo siento, seÃ±or.  Â¿QuÃ© nombre era?}{Lo siento, seÃ±ora.  Â¿QuÃ© nombre era?}{}{}{}{}
 {135}{Rorry Limes.}{}{5}{gf2111 1, gf2268 1}{154}{}
 {136}{Rorry Limes.}{}{5}{gf2111 0, gf2268 1}{154}{}
 {137}{Rorry Limes.}{}{5}{gf2111 1, gf2268 0}{154}{}
 {138}{Lawrence Brummond.}{}{5}{gf2318 1, lf15 0}{158}{lf15 1}
 {139}{Elmer Burbottom.}{}{5}{gf2520 1}{161}{}
-{140}{[Más.]}{}{5}{}{146}{}
-{144}{A nadie en especial.  ¿Unas cuántas preguntas más?...}{}{5}{}{48}{}
-{146}{¿Señor?  ¿Queréis encontrar a alguien o no?}{¿Señora?  ¿Queréis encontrar a alguien o no?}{}{}{}{}
+{140}{[MÃ¡s.]}{}{5}{}{146}{}
+{144}{A nadie en especial.  Â¿Unas cuÃ¡ntas preguntas mÃ¡s?...}{}{5}{}{48}{}
+{146}{Â¿SeÃ±or?  Â¿QuerÃ©is encontrar a alguien o no?}{Â¿SeÃ±ora?  Â¿QuerÃ©is encontrar a alguien o no?}{}{}{}{}
 {147}{Wendell Wellington.}{}{5}{gf2649 1}{164}{}
-{148}{A nadie en especial.  ¿Unas cuántas preguntas más?...}{}{5}{}{48}{}
+{148}{A nadie en especial.  Â¿Unas cuÃ¡ntas preguntas mÃ¡s?...}{}{5}{}{48}{}
 {149}{E:}{}{5}{}{0}{}
-{154}{Hmmm.  Dejadme mirar... Sí, hay un individuo con ese nombre, aquí.  No hay una dirección actual... ¡PERO!  Parece que posee un edificio en el distrito de los almacenes.  La dirección es Callejón del Hueso de Menestra, 57.  ¿Algo más?}{Hmmm.  Dejadme mirar... Sí, hay un individuo con ese nombre, aquí.  No hay una dirección actual... ¡PERO!  Parece que posee un edificio en el distrito de los almacenes.  La dirección es Callejón del Hueso de Menestra, 57.  ¿Algo más?}{}{}{}{ru 2148}
-{155}{Sí.  Tengo alguna pregunta más, si no os importa...}{}{5}{}{48}{}
+{154}{Hmmm.  Dejadme mirar... SÃ­, hay un individuo con ese nombre, aquÃ­.  No hay una direcciÃ³n actual... Â¡PERO!  Parece que posee un edificio en el distrito de los almacenes.  La direcciÃ³n es CallejÃ³n del Hueso de Menestra, 57.  Â¿Algo mÃ¡s?}{Hmmm.  Dejadme mirar... SÃ­, hay un individuo con ese nombre, aquÃ­.  No hay una direcciÃ³n actual... Â¡PERO!  Parece que posee un edificio en el distrito de los almacenes.  La direcciÃ³n es CallejÃ³n del Hueso de Menestra, 57.  Â¿Algo mÃ¡s?}{}{}{}{ru 2148}
+{155}{SÃ­.  Tengo alguna pregunta mÃ¡s, si no os importa...}{}{5}{}{48}{}
 {156}{E:}{}{5}{}{0}{}
-{158}{Esperad un momento.  [Mira entre sus ficheros.]  Sí, tengo algo por aquí sobre un tal Lawrence Brummond, aunque no es ciudadano de Tarant.  Es un artículo de periódico... aquí tenéis una copia...}{Esperad un momento.  [Mira entre sus ficheros.]  Sí, tengo algo por aquí sobre un tal Lawrence Brummond, aunque no es ciudadano de Tarant.  Es un artículo de periódico... aquí tenéis una copia...}{}{}{}{in -5250}
-{159}{Gracias, señora.   Tengo alguna pregunta más...}{}{5}{}{48}{}
+{158}{Esperad un momento.  [Mira entre sus ficheros.]  SÃ­, tengo algo por aquÃ­ sobre un tal Lawrence Brummond, aunque no es ciudadano de Tarant.  Es un artÃ­culo de periÃ³dico... aquÃ­ tenÃ©is una copia...}{Esperad un momento.  [Mira entre sus ficheros.]  SÃ­, tengo algo por aquÃ­ sobre un tal Lawrence Brummond, aunque no es ciudadano de Tarant.  Es un artÃ­culo de periÃ³dico... aquÃ­ tenÃ©is una copia...}{}{}{}{in -5250}
+{159}{Gracias, seÃ±ora.   Tengo alguna pregunta mÃ¡s...}{}{5}{}{48}{}
 {160}{E:}{}{5}{}{0}{}
-{161}{¿Burbottom?  Hmmm.  Veamos.  [Mira en sus archivos.]  Tengo la dirección de una calle para el Sr. Burbottom, pero está en Ashbury.  Es en la Calzada Trellis, 14...}{¿Burbottom?  Hmmm.  Veamos.  [Mira en sus archivos.]  Tengo la dirección de una calle para el Sr. Burbottom, pero está en Ashbury.  Es en la Calzada Trellis, 14...}{}{}{}{ru 2193}
-{162}{Gracias, señora.   Tengo alguna pregunta más...}{}{5}{}{48}{}
+{161}{Â¿Burbottom?  Hmmm.  Veamos.  [Mira en sus archivos.]  Tengo la direcciÃ³n de una calle para el Sr. Burbottom, pero estÃ¡ en Ashbury.  Es en la Calzada Trellis, 14...}{Â¿Burbottom?  Hmmm.  Veamos.  [Mira en sus archivos.]  Tengo la direcciÃ³n de una calle para el Sr. Burbottom, pero estÃ¡ en Ashbury.  Es en la Calzada Trellis, 14...}{}{}{}{ru 2193}
+{162}{Gracias, seÃ±ora.   Tengo alguna pregunta mÃ¡s...}{}{5}{}{48}{}
 {163}{E:}{}{5}{}{0}{}
-{164}{[Ella busca en sus archivos.]  Hmmm.  Wendell Wellington... Wellington... ¡Ah!  ¡Aquí está!  El Sr. Wellington vive aquí en Tarant.  Su dirección es Calzada Bermellón, 42...}{[Ella busca en sus archivos.]  Hmmm.  Wendell Wellington... Wellington... ¡Ah!  ¡Aquí está!  El Sr. Wellington vive aquí en Tarant.  Su dirección es Calzada Bermellón, 42...}{}{}{}{ru 2213}
-{165}{Gracias, señora.   Tengo algunas preguntas más...}{}{5}{}{48}{}
+{164}{[Ella busca en sus archivos.]  Hmmm.  Wendell Wellington... Wellington... Â¡Ah!  Â¡AquÃ­ estÃ¡!  El Sr. Wellington vive aquÃ­ en Tarant.  Su direcciÃ³n es Calzada BermellÃ³n, 42...}{[Ella busca en sus archivos.]  Hmmm.  Wendell Wellington... Wellington... Â¡Ah!  Â¡AquÃ­ estÃ¡!  El Sr. Wellington vive aquÃ­ en Tarant.  Su direcciÃ³n es Calzada BermellÃ³n, 42...}{}{}{}{ru 2213}
+{165}{Gracias, seÃ±ora.   Tengo algunas preguntas mÃ¡s...}{}{5}{}{48}{}
 {174}{E:}{}{5}{}{0}{}
 

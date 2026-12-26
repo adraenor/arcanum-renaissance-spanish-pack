@@ -1,74 +1,74 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{Hola, señor. ¿Podría preguntar quién sois?}{}{5}{lf1 0, re 41}{27}{lf1 1}
-{3}{Me alegro de veros, Benjamin. ¿Podría hablar con vos un momento?}{}{5}{lf1 1, re 41}{63}{}
-{4}{¡Perdonadme! ¡Ésa no es forma de hablar antes incluso de conocernos!}{}{5}{lf1 0, re -40}{11}{lf1 1}
+{2}{Hola, seÃ±or. Â¿PodrÃ­a preguntar quiÃ©n sois?}{}{5}{lf1 0, re 41}{27}{lf1 1}
+{3}{Me alegro de veros, Benjamin. Â¿PodrÃ­a hablar con vos un momento?}{}{5}{lf1 1, re 41}{63}{}
+{4}{Â¡Perdonadme! Â¡Ã‰sa no es forma de hablar antes incluso de conocernos!}{}{5}{lf1 0, re -40}{11}{lf1 1}
 {5}{Me disculpo si mi presencia os perturba...}{}{5}{lf1 1, re -40}{11}{}
-{6}{¡Si me habláis otra vez así, os arrancaré la cabeza!}{}{5}{sk2 4, re-40}{135}{re41}
-{7}{Eh... ¿Quién ser tú?}{}{-4}{lf1 0}{27}{lf1 1}
-{8}{¡Benji! ¡Yo tener preguntas!}{}{-4}{lf1 1}{63}{}
-{9}{Os agradecería que os dirigierais a mí con respeto, señor.}{}{5}{sk2 4, re-40}{135}{re45}
+{6}{Â¡Si me hablÃ¡is otra vez asÃ­, os arrancarÃ© la cabeza!}{}{5}{sk2 4, re-40}{135}{re41}
+{7}{Eh... Â¿QuiÃ©n ser tÃº?}{}{-4}{lf1 0}{27}{lf1 1}
+{8}{Â¡Benji! Â¡Yo tener preguntas!}{}{-4}{lf1 1}{63}{}
+{9}{Os agradecerÃ­a que os dirigierais a mÃ­ con respeto, seÃ±or.}{}{5}{sk2 4, re-40}{135}{re45}
 {10}{E:}{}{1}{}{0}{}
-{11}{Me habéis puesto de mal humor... quizá sería mejor que os fuerais...}{Me habéis puesto de mal humor... quizá sería mejor que os fuerais...}{}{}{}{}
-{12}{Lo siento, pero quizá necesitáis prestar un poco más de atención, señor...}{}{5}{ch 10}{20}{re50}
-{13}{Señor... intentemos llegar a un acuerdo, esto...}{}{5}{}{24}{re41}
-{14}{Os vais a molestar más si seguís farfullando...}{}{5}{}{16}{re -5}
+{11}{Me habÃ©is puesto de mal humor... quizÃ¡ serÃ­a mejor que os fuerais...}{Me habÃ©is puesto de mal humor... quizÃ¡ serÃ­a mejor que os fuerais...}{}{}{}{}
+{12}{Lo siento, pero quizÃ¡ necesitÃ¡is prestar un poco mÃ¡s de atenciÃ³n, seÃ±or...}{}{5}{ch 10}{20}{re50}
+{13}{SeÃ±or... intentemos llegar a un acuerdo, esto...}{}{5}{}{24}{re41}
+{14}{Os vais a molestar mÃ¡s si seguÃ­s farfullando...}{}{5}{}{16}{re -5}
 {15}{E:}{}{5}{}{0}{}
-{16}{¿Oh, de veras? No estoy seguro de percibir vuestras amenazas, extranjero. No soy ningún niño, pero todavía puedo buscar camorra cuando es necesario...}{¿Oh, de veras? No estoy seguro de percibir vuestras amenazas, extranjera. No soy ningún niño, pero todavía puedo buscar camorra cuando es necesario...}{}{}{}{}
-{17}{No estoy aquí para causar problemas. ¿Quizá podamos reconciliarnos...?}{}{5}{}{24}{re +15}
-{18}{Averigüémoslo, anciano...}{}{5}{}{}{co, fl 23}
+{16}{Â¿Oh, de veras? No estoy seguro de percibir vuestras amenazas, extranjero. No soy ningÃºn niÃ±o, pero todavÃ­a puedo buscar camorra cuando es necesario...}{Â¿Oh, de veras? No estoy seguro de percibir vuestras amenazas, extranjera. No soy ningÃºn niÃ±o, pero todavÃ­a puedo buscar camorra cuando es necesario...}{}{}{}{}
+{17}{No estoy aquÃ­ para causar problemas. Â¿QuizÃ¡ podamos reconciliarnos...?}{}{5}{}{24}{re +15}
+{18}{AverigÃ¼Ã©moslo, anciano...}{}{5}{}{}{co, fl 23}
 {19}{E:}{}{5}{}{0}{}
-{20}{¿Mmm?  ¡Oh,sí! ¡Por supuesto! ¡Los dioses me libren de no reconocer cuándo me equivoco! ¡Sois obviamente un individuo de carácter excepcional! ¡Lo siento mucho!}{¿Mmm?  ¡Oh, sí! ¡Por supuesto! ¡Los dioses me libren de no reconocer cuándo me equivoco! ¡Sois obviamente una persona de carácter excepcional! ¡Lo siento mucho!}{}{}{}{}
-{21}{Está olvidado. ¿Podría preguntar quién sois, señor?}{}{5}{}{27}{}
-{22}{Es agua pasada, Benjamin. ¿Tenéis un momento?}{}{5}{}{63}{}
-{23}{¡Bien! Y, para vos, ¡una lección duramente aprendida!}{¡Bien! Y, para vos, ¡una lección duramente aprendida!}{}{}{}{}
-{24}{Claro, claro. Perdonadme, señor. Pensaréis que ser un científico le da a un hombre control sobre su lengua y su razón. ¡Encantado! Soy Benjamin Gershwin, doctor en Frenología. ¿En qué puedo ayudaros?}{Claro, claro. Perdonadme, señora. Pensaréis que ser un científico le da a un hombre control sobre su lengua y su razón. ¡Encantado! Soy Benjamin Gershwin, doctor en Frenología. ¿En qué puedo ayudaros?}{}{}{}{}
-{25}{Es un placer, Benjamin. ¿Habéis dicho Frenología?}{}{5}{}{33}{re +5}
+{20}{Â¿Mmm?  Â¡Oh,sÃ­! Â¡Por supuesto! Â¡Los dioses me libren de no reconocer cuÃ¡ndo me equivoco! Â¡Sois obviamente un individuo de carÃ¡cter excepcional! Â¡Lo siento mucho!}{Â¿Mmm?  Â¡Oh, sÃ­! Â¡Por supuesto! Â¡Los dioses me libren de no reconocer cuÃ¡ndo me equivoco! Â¡Sois obviamente una persona de carÃ¡cter excepcional! Â¡Lo siento mucho!}{}{}{}{}
+{21}{EstÃ¡ olvidado. Â¿PodrÃ­a preguntar quiÃ©n sois, seÃ±or?}{}{5}{}{27}{}
+{22}{Es agua pasada, Benjamin. Â¿TenÃ©is un momento?}{}{5}{}{63}{}
+{23}{Â¡Bien! Y, para vos, Â¡una lecciÃ³n duramente aprendida!}{Â¡Bien! Y, para vos, Â¡una lecciÃ³n duramente aprendida!}{}{}{}{}
+{24}{Claro, claro. Perdonadme, seÃ±or. PensarÃ©is que ser un cientÃ­fico le da a un hombre control sobre su lengua y su razÃ³n. Â¡Encantado! Soy Benjamin Gershwin, doctor en FrenologÃ­a. Â¿En quÃ© puedo ayudaros?}{Claro, claro. Perdonadme, seÃ±ora. PensarÃ©is que ser un cientÃ­fico le da a un hombre control sobre su lengua y su razÃ³n. Â¡Encantado! Soy Benjamin Gershwin, doctor en FrenologÃ­a. Â¿En quÃ© puedo ayudaros?}{}{}{}{}
+{25}{Es un placer, Benjamin. Â¿HabÃ©is dicho FrenologÃ­a?}{}{5}{}{33}{re +5}
 {26}{E:}{}{5}{}{0}{}
-{27}{Soy Benjamin Gershwin, doctor en Frenología. ¿En qué puedo ayudaros?}{Soy Benjamin Gershwin, doctor en Frenología. ¿En qué puedo ayudaros?}{}{}{}{}
-{28}{Es un placer, Benjamin. ¿Habéis dicho Frenología?}{}{5}{}{33}{}
+{27}{Soy Benjamin Gershwin, doctor en FrenologÃ­a. Â¿En quÃ© puedo ayudaros?}{Soy Benjamin Gershwin, doctor en FrenologÃ­a. Â¿En quÃ© puedo ayudaros?}{}{}{}{}
+{28}{Es un placer, Benjamin. Â¿HabÃ©is dicho FrenologÃ­a?}{}{5}{}{33}{}
 {29}{E:}{}{5}{}{0}{}
-{30}{¡Hola! ¿Qué ser frimología?}{}{-4}{}{33}{}
+{30}{Â¡Hola! Â¿QuÃ© ser frimologÃ­a?}{}{-4}{}{33}{}
 {31}{E:}{}{-4}{}{0}{}
-{33}{¿La Frenología? ¡Es la ciencia de la cabeza! Veréis, toda cabeza de hombre o mujer está caracterizada por diferentes protuberancias y surcos. A través de su estudio, pretendo extrapolar la personalidad del individuo implicado. Es pavorosamente interesante, y fenomenalmente exacto...}{¿La Frenología? ¡Es la ciencia de la cabeza! Verás, toda cabeza de hombre o mujer está caracterizada por diferentes protuberancias y surcos. A través de su estudio, pretendo extrapolar la personalidad del individuo implicado. Es pavorosamente interesante, y fenomenalmente exacto...}{}{}{}{}
-{34}{Mmm.  ¿Estudiaréis MI cabeza?}{}{5}{}{86}{}
-{35}{¿En qué estáis trabajando actualmente?}{}{5}{qu1154 0}{39}{}
-{36}{Eh... ¡Tocar MI cabeza!}{}{-4}{}{86}{}
-{37}{¿Qué estudiar tú ahora?}{}{-4}{qu1154 0}{39}{}
-{39}{Interesante pregunta... Estoy intentando adquirir para mis estudios los cráneos de Jin y Xin, los famosos gemelos siameses Ren'ar. Eran unos jóvenes elfos presentados en sociedad que estuvieron unidos por la cadera, ¡toda su vida! Personajes escandalosos además... aún se oyen historias de sus hazañas entre los círculos sociales de la élite de Tarant...}{Interesante pregunta... Estoy intentando adquirir para mis estudios los cráneos de Jin y Xin, los famosos gemelos siameses Ren'ar. Eran unos jóvenes elfos presentados en sociedad que estuvieron unidos por la cadera, ¡toda su vida! Personajes escandalosos además... aún se oyen historias de sus hazañas entre los círculos sociales de la élite de Tarant...}{}{}{}{}
-{40}{¿Adquirirlos? ¿Dónde pueden estar esos cráneos?}{}{5}{}{45}{re +5}
-{41}{Bueno. Todo hombre tiene sus aficiones. Os dejaré con las vuestras...}{}{5}{}{0}{}
-{42}{¡Yo querer ver cráneos!}{}{-4}{}{45}{re +5}
-{43}{Qué aburrido. ¡Adióz!}{}{-4}{}{0}{re -5}
-{45}{Bien, eso va a ser un pequeño problema... ¿Quizá podríais ayudarme? Están encerrados en un mausoleo en el cementerio de Tarant. Os pagaré 100 piezas de oro por las molestias...}{Bien, eso va a ser un pequeño problema... ¿Quizá podríais ayudarme? Están encerrados en un mausoleo en el cementerio de Tarant. Os pagaré 100 piezas de oro por las molestias...}{}{}{}{qu1069 1, ru2209}
-{46}{Esperad. ¿Queréis que robe una tumba por vos?}{}{5}{}{140}{}
-{47}{De acuerdo. Lo haré y volveré...}{}{5}{}{53}{qu1069 2}
+{33}{Â¿La FrenologÃ­a? Â¡Es la ciencia de la cabeza! VerÃ©is, toda cabeza de hombre o mujer estÃ¡ caracterizada por diferentes protuberancias y surcos. A travÃ©s de su estudio, pretendo extrapolar la personalidad del individuo implicado. Es pavorosamente interesante, y fenomenalmente exacto...}{Â¿La FrenologÃ­a? Â¡Es la ciencia de la cabeza! VerÃ¡s, toda cabeza de hombre o mujer estÃ¡ caracterizada por diferentes protuberancias y surcos. A travÃ©s de su estudio, pretendo extrapolar la personalidad del individuo implicado. Es pavorosamente interesante, y fenomenalmente exacto...}{}{}{}{}
+{34}{Mmm.  Â¿EstudiarÃ©is MI cabeza?}{}{5}{}{86}{}
+{35}{Â¿En quÃ© estÃ¡is trabajando actualmente?}{}{5}{qu1154 0}{39}{}
+{36}{Eh... Â¡Tocar MI cabeza!}{}{-4}{}{86}{}
+{37}{Â¿QuÃ© estudiar tÃº ahora?}{}{-4}{qu1154 0}{39}{}
+{39}{Interesante pregunta... Estoy intentando adquirir para mis estudios los crÃ¡neos de Jin y Xin, los famosos gemelos siameses Ren'ar. Eran unos jÃ³venes elfos presentados en sociedad que estuvieron unidos por la cadera, Â¡toda su vida! Personajes escandalosos ademÃ¡s... aÃºn se oyen historias de sus hazaÃ±as entre los cÃ­rculos sociales de la Ã©lite de Tarant...}{Interesante pregunta... Estoy intentando adquirir para mis estudios los crÃ¡neos de Jin y Xin, los famosos gemelos siameses Ren'ar. Eran unos jÃ³venes elfos presentados en sociedad que estuvieron unidos por la cadera, Â¡toda su vida! Personajes escandalosos ademÃ¡s... aÃºn se oyen historias de sus hazaÃ±as entre los cÃ­rculos sociales de la Ã©lite de Tarant...}{}{}{}{}
+{40}{Â¿Adquirirlos? Â¿DÃ³nde pueden estar esos crÃ¡neos?}{}{5}{}{45}{re +5}
+{41}{Bueno. Todo hombre tiene sus aficiones. Os dejarÃ© con las vuestras...}{}{5}{}{0}{}
+{42}{Â¡Yo querer ver crÃ¡neos!}{}{-4}{}{45}{re +5}
+{43}{QuÃ© aburrido. Â¡AdiÃ³z!}{}{-4}{}{0}{re -5}
+{45}{Bien, eso va a ser un pequeÃ±o problema... Â¿QuizÃ¡ podrÃ­ais ayudarme? EstÃ¡n encerrados en un mausoleo en el cementerio de Tarant. Os pagarÃ© 100 piezas de oro por las molestias...}{Bien, eso va a ser un pequeÃ±o problema... Â¿QuizÃ¡ podrÃ­ais ayudarme? EstÃ¡n encerrados en un mausoleo en el cementerio de Tarant. Os pagarÃ© 100 piezas de oro por las molestias...}{}{}{}{qu1069 1, ru2209}
+{46}{Esperad. Â¿QuerÃ©is que robe una tumba por vos?}{}{5}{}{140}{}
+{47}{De acuerdo. Lo harÃ© y volverÃ©...}{}{5}{}{53}{qu1069 2}
 {48}{Ya los he recuperado. [Se los das.]}{}{5}{in 5629}{80}{in5629}
-{49}{¡Sí!  ¡Yo recoger cráneos!}{}{-4}{}{53}{qu1069 2}
-{50}{¡Yo ya tener!}{}{-4}{in 5629}{80}{in5629}
-{51}{No zaber. Quizá yo volver después.}{}{-4}{}{0}{}
-{52}{Lo pensaré. Que tengáis un buen día...}{}{5}{}{0}{}
-{53}{Muchísimas gracias. La información de estos cráneos podría muy bien desentrañar los últimos secretos frenológicos... ¡Ayudadnos a comprender los mecanismos de la mente humana!}{Muchísimas gracias. La información de estos cráneos podría muy bien desentrañar los últimos secretos frenológicos... ¡Ayudadnos a comprender los mecanismos de la mente humana!}{}{}{}{}
-{54}{Seguro que lo harán. Adiós...}{}{5}{}{0}{}
+{49}{Â¡SÃ­!  Â¡Yo recoger crÃ¡neos!}{}{-4}{}{53}{qu1069 2}
+{50}{Â¡Yo ya tener!}{}{-4}{in 5629}{80}{in5629}
+{51}{No zaber. QuizÃ¡ yo volver despuÃ©s.}{}{-4}{}{0}{}
+{52}{Lo pensarÃ©. Que tengÃ¡is un buen dÃ­a...}{}{5}{}{0}{}
+{53}{MuchÃ­simas gracias. La informaciÃ³n de estos crÃ¡neos podrÃ­a muy bien desentraÃ±ar los Ãºltimos secretos frenolÃ³gicos... Â¡Ayudadnos a comprender los mecanismos de la mente humana!}{MuchÃ­simas gracias. La informaciÃ³n de estos crÃ¡neos podrÃ­a muy bien desentraÃ±ar los Ãºltimos secretos frenolÃ³gicos... Â¡Ayudadnos a comprender los mecanismos de la mente humana!}{}{}{}{}
+{54}{Seguro que lo harÃ¡n. AdiÃ³s...}{}{5}{}{0}{}
 {55}{E:}{}{-4}{}{0}{}
 {63}{Claro...}{Claro...}{}{}{}{}
-{64}{¿Qué hacéis aquí?}{}{5}{qu1069 0, ni 5629}{33}{}
-{65}{Podría encontrar esos cráneos para vos...}{}{5}{qu1069 1, ni 5629}{53}{qu1069 2}
-{66}{Aún tengo que encontrar los cráneos...}{}{5}{qu1069 2, ni 5629}{76}{}
-{67}{Encontré los cráneos... [Se los das.]}{}{5}{qa1069 1, in 5629, qu1154 0}{80}{in 5629}
-{68}{He de hablar con vos sobre esos cráneos...}{}{5}{qu1069 4, qa1154 1}{150}{}
-{69}{¿Qué hacer tú aquí?}{}{-4}{qu1069 0, ni 5629}{33}{}
-{70}{¿Quizá yo encontrar cráneos?}{}{-4}{qu1069 1, ni 5629}{53}{qu1069 2}
-{71}{¡No encontrar cráneos!}{}{-4}{qu1069 2, ni 5629}{76}{}
-{72}{Yo tener cráneos... [Se los das.]}{}{-4}{qu1069 2, in 5629}{80}{in 5629}
-{73}{Encontré los cráneos, pero he de hablar con vos sobre ellos...}{}{5}{qa1069 1, in 5629, qa1154 1}{195}{}
-{74}{He de hablar con vos sobre esos cráneos...}{}{5}{qu1069 2, ni 5629, qa1154 1}{235}{}
+{64}{Â¿QuÃ© hacÃ©is aquÃ­?}{}{5}{qu1069 0, ni 5629}{33}{}
+{65}{PodrÃ­a encontrar esos crÃ¡neos para vos...}{}{5}{qu1069 1, ni 5629}{53}{qu1069 2}
+{66}{AÃºn tengo que encontrar los crÃ¡neos...}{}{5}{qu1069 2, ni 5629}{76}{}
+{67}{EncontrÃ© los crÃ¡neos... [Se los das.]}{}{5}{qa1069 1, in 5629, qu1154 0}{80}{in 5629}
+{68}{He de hablar con vos sobre esos crÃ¡neos...}{}{5}{qu1069 4, qa1154 1}{150}{}
+{69}{Â¿QuÃ© hacer tÃº aquÃ­?}{}{-4}{qu1069 0, ni 5629}{33}{}
+{70}{Â¿QuizÃ¡ yo encontrar crÃ¡neos?}{}{-4}{qu1069 1, ni 5629}{53}{qu1069 2}
+{71}{Â¡No encontrar crÃ¡neos!}{}{-4}{qu1069 2, ni 5629}{76}{}
+{72}{Yo tener crÃ¡neos... [Se los das.]}{}{-4}{qu1069 2, in 5629}{80}{in 5629}
+{73}{EncontrÃ© los crÃ¡neos, pero he de hablar con vos sobre ellos...}{}{5}{qa1069 1, in 5629, qa1154 1}{195}{}
+{74}{He de hablar con vos sobre esos crÃ¡neos...}{}{5}{qu1069 2, ni 5629, qa1154 1}{235}{}
 {75}{E:}{}{1}{}{0}{}
-{76}{¡Deprisa! ¡Cuanto antes los vea, antes descubriremos los secretos que esconden!}{¡Deprisa! ¡Cuanto antes los vea, antes descubriremos los secretos que esconden!}{}{}{}{}
+{76}{Â¡Deprisa! Â¡Cuanto antes los vea, antes descubriremos los secretos que esconden!}{Â¡Deprisa! Â¡Cuanto antes los vea, antes descubriremos los secretos que esconden!}{}{}{}{}
 {77}{E:}{}{5}{}{0}{}
 {78}{E:}{}{-4}{}{0}{}
-{80}{¡Espléndido! Aquí está vuestra recompensa. ¡Voy a empezar con mi investigación ahora mismo! Muchísimas gracias por vuestra ayuda...}{¡Espléndido! Aquí está vuestra recompensa. ¡Voy a empezar con mi investigación ahora mismo! Muchísimas gracias por vuestra ayuda...}{}{}{}{$$100, qu1069 4}
+{80}{Â¡EsplÃ©ndido! AquÃ­ estÃ¡ vuestra recompensa. Â¡Voy a empezar con mi investigaciÃ³n ahora mismo! MuchÃ­simas gracias por vuestra ayuda...}{Â¡EsplÃ©ndido! AquÃ­ estÃ¡ vuestra recompensa. Â¡Voy a empezar con mi investigaciÃ³n ahora mismo! MuchÃ­simas gracias por vuestra ayuda...}{}{}{}{$$100, qu1069 4}
 {82}{E:}{}{1}{}{0}{}
-{86}{¡Claro! Veamos, si bajáis la cabeza, y la giráis a la derecha...}{¡Claro! Veamos, si bajáis la cabeza, y la giráis a la derecha...}{}{}{}{}
+{86}{Â¡Claro! Veamos, si bajÃ¡is la cabeza, y la girÃ¡is a la derecha...}{Â¡Claro! Veamos, si bajÃ¡is la cabeza, y la girÃ¡is a la derecha...}{}{}{}{}
 {87}{[Lo haces.]}{}{1}{ra 1}{96}{}
 {88}{[Lo haces.]}{}{1}{ra 2}{100}{}
 {89}{[Lo haces.]}{}{1}{ra 3}{104}{}
@@ -77,108 +77,108 @@
 {92}{[Lo haces.]}{}{1}{ra 6}{116}{}
 {93}{[Lo haces.]}{}{1}{ra 7}{120}{}
 {94}{[Lo haces.]}{}{1}{ra 8}{124}{}
-{96}{Eh... ¡Oh! ¡Qué interesante!  Yo diría que, definitivamente, ¡sois un humano!}{Eh... ¡Oh! ¡Qué interesante!  Yo diría que, definitivamente, ¡sois una humana!!}{}{}{}{}
+{96}{Eh... Â¡Oh! Â¡QuÃ© interesante!  Yo dirÃ­a que, definitivamente, Â¡sois un humano!}{Eh... Â¡Oh! Â¡QuÃ© interesante!  Yo dirÃ­a que, definitivamente, Â¡sois una humana!!}{}{}{}{}
 {97}{Vuestros poderes me asombran, Benjamin...}{}{5}{}{128}{}
-{98}{Oh... ¡Sí! ¡Ser verdad! ¡Tú listo!}{}{-4}{}{128}{}
-{100}{Eh... ¡Oh! ¡Qué interesante! Yo diría que, definitivamente, ¡sois un enano!}{Eh... ¡Oh! ¡Qué interesante! Yo diría que, definitivamente, ¡sois una enana!}{}{}{}{}
+{98}{Oh... Â¡SÃ­! Â¡Ser verdad! Â¡TÃº listo!}{}{-4}{}{128}{}
+{100}{Eh... Â¡Oh! Â¡QuÃ© interesante! Yo dirÃ­a que, definitivamente, Â¡sois un enano!}{Eh... Â¡Oh! Â¡QuÃ© interesante! Yo dirÃ­a que, definitivamente, Â¡sois una enana!}{}{}{}{}
 {101}{Vuestros poderes me asombran, Benjamin...}{}{5}{}{128}{}
-{102}{Oh... ¡Sí! ¡Ser verdad! ¡Tú listo!}{}{-4}{}{128}{}
-{104}{Eh... ¡Oh! ¡Qué interesante! Yo diría que, definitivamente, ¡sois un elfo!}{eh... ¡Oh! ¡Qué interesante! Yo diría que, definitivamente, ¡sois una elfa!}{}{}{}{}
+{102}{Oh... Â¡SÃ­! Â¡Ser verdad! Â¡TÃº listo!}{}{-4}{}{128}{}
+{104}{Eh... Â¡Oh! Â¡QuÃ© interesante! Yo dirÃ­a que, definitivamente, Â¡sois un elfo!}{eh... Â¡Oh! Â¡QuÃ© interesante! Yo dirÃ­a que, definitivamente, Â¡sois una elfa!}{}{}{}{}
 {105}{Vuestros poderes me asombran, Benjamin...}{}{5}{}{128}{}
-{106}{Oh... ¡Sí! ¡Ser verdad! ¡Tú listo!}{}{-4}{}{128}{}
-{108}{Eh... ¡Oh! ¡Qué interesante! Yo diría que, definitivamente, ¡sois un semielfo!}{Eh... ¡Oh! ¡Qué interesante! Yo diría que, definitivamente, ¡sois una semielfa!}{}{}{}{}
+{106}{Oh... Â¡SÃ­! Â¡Ser verdad! Â¡TÃº listo!}{}{-4}{}{128}{}
+{108}{Eh... Â¡Oh! Â¡QuÃ© interesante! Yo dirÃ­a que, definitivamente, Â¡sois un semielfo!}{Eh... Â¡Oh! Â¡QuÃ© interesante! Yo dirÃ­a que, definitivamente, Â¡sois una semielfa!}{}{}{}{}
 {109}{Vuestros poderes me asombran, Benjamin...}{}{5}{}{128}{}
-{110}{Oh... ¡Sí! ¡Ser verdad! ¡Tú listo!}{}{-4}{}{128}{}
-{112}{Eh... ¡Oh! ¡Qué interesante! Yo diría que, definitivamente, ¡sois un gnomo!}{Eh... ¡Oh! ¡Qué interesante! Yo diría que, definitivamente, ¡sois una mujer gnomo!}{}{}{}{}
+{110}{Oh... Â¡SÃ­! Â¡Ser verdad! Â¡TÃº listo!}{}{-4}{}{128}{}
+{112}{Eh... Â¡Oh! Â¡QuÃ© interesante! Yo dirÃ­a que, definitivamente, Â¡sois un gnomo!}{Eh... Â¡Oh! Â¡QuÃ© interesante! Yo dirÃ­a que, definitivamente, Â¡sois una mujer gnomo!}{}{}{}{}
 {113}{Vuestros poderes me asombran, Benjamin...}{}{5}{}{128}{}
-{114}{Oh... ¡Sí! ¡Ser verdad! ¡Tú listo!}{}{-4}{}{128}{}
-{116}{Eh... ¡Oh! ¡Qué interesante! Yo diría que, definitivamente, ¡sois un mediano!}{Eh... ¡Oh! ¡Qué interesante! Yo diría que, definitivamente, ¡sois una mediana!}{}{}{}{}
+{114}{Oh... Â¡SÃ­! Â¡Ser verdad! Â¡TÃº listo!}{}{-4}{}{128}{}
+{116}{Eh... Â¡Oh! Â¡QuÃ© interesante! Yo dirÃ­a que, definitivamente, Â¡sois un mediano!}{Eh... Â¡Oh! Â¡QuÃ© interesante! Yo dirÃ­a que, definitivamente, Â¡sois una mediana!}{}{}{}{}
 {117}{Vuestros poderes me asombran, Benjamin...}{}{5}{}{128}{}
-{118}{Oh... ¡Sí! ¡Ser verdad! ¡Tú listo!}{}{-4}{}{128}{}
-{120}{Eh... ¡Oh! ¡Qué interesante! Yo diría que, definitivamente, ¡sois un semiorco!}{Eh... ¡Oh! ¡Qué interesante! Yo diría que, definitivamente, ¡sois una semiorca!}{}{}{}{}
+{118}{Oh... Â¡SÃ­! Â¡Ser verdad! Â¡TÃº listo!}{}{-4}{}{128}{}
+{120}{Eh... Â¡Oh! Â¡QuÃ© interesante! Yo dirÃ­a que, definitivamente, Â¡sois un semiorco!}{Eh... Â¡Oh! Â¡QuÃ© interesante! Yo dirÃ­a que, definitivamente, Â¡sois una semiorca!}{}{}{}{}
 {121}{Vuestros poderes me asombran, Benjamin...}{}{5}{}{128}{}
-{122}{Oh... ¡Sí! ¡Ser verdad! ¡Tú listo!}{}{-4}{}{128}{}
-{124}{Eh... ¡Oh! ¡Qué interesante! Yo diría que, definitivamente, ¡sois un medio-ogro!}{Eh... ¡Oh! ¡Qué interesante! Yo diría que, definitivamente, ¡sois una medio-ogra!}{}{}{}{}
+{122}{Oh... Â¡SÃ­! Â¡Ser verdad! Â¡TÃº listo!}{}{-4}{}{128}{}
+{124}{Eh... Â¡Oh! Â¡QuÃ© interesante! Yo dirÃ­a que, definitivamente, Â¡sois un medio-ogro!}{Eh... Â¡Oh! Â¡QuÃ© interesante! Yo dirÃ­a que, definitivamente, Â¡sois una medio-ogra!}{}{}{}{}
 {125}{Vuestros poderes me asombran, Benjamin...}{}{5}{}{128}{}
-{126}{Oh... ¡Sí! ¡Ser verdad! ¡Tú listo!}{}{-4}{}{128}{}
-{128}{Sí, sí, lo sé. Pero recordad, no soy yo, ¡es ciencia! ¡Y la frenología es la ciencia del futuro...!}{Sí, sí, lo sé. Pero recordad, no soy yo, ¡es ciencia! ¡Y la frenología es la ciencia del futuro...!}{}{}{}{}
-{129}{Por supuesto. ¿En qué estáis trabajando actualmente?}{}{5}{qu1154 0}{39}{}
-{130}{Tengo una pregunta para vos, sobre unos cráneos...}{}{5}{qa1154 1}{350}{}
-{131}{¡Vale! ¿Qué trabajar ahora?}{}{-4}{qu1154 0}{39}{}
+{126}{Oh... Â¡SÃ­! Â¡Ser verdad! Â¡TÃº listo!}{}{-4}{}{128}{}
+{128}{SÃ­, sÃ­, lo sÃ©. Pero recordad, no soy yo, Â¡es ciencia! Â¡Y la frenologÃ­a es la ciencia del futuro...!}{SÃ­, sÃ­, lo sÃ©. Pero recordad, no soy yo, Â¡es ciencia! Â¡Y la frenologÃ­a es la ciencia del futuro...!}{}{}{}{}
+{129}{Por supuesto. Â¿En quÃ© estÃ¡is trabajando actualmente?}{}{5}{qu1154 0}{39}{}
+{130}{Tengo una pregunta para vos, sobre unos crÃ¡neos...}{}{5}{qa1154 1}{350}{}
+{131}{Â¡Vale! Â¿QuÃ© trabajar ahora?}{}{-4}{qu1154 0}{39}{}
 {132}{E:}{}{1}{}{0}{}
-{135}{S...sí...se...señor. Yo, eh, por favor perdonad mi grosería.}{S...sí...se...señora. Yo, eh, por favor perdonad mi grosería.}{}{}{}{}
-{136}{No pasa nada, de verdad. ¿Tenéis un momento?}{}{5}{}{63}{}
-{137}{Creo que no. Necesitáis aprender modales.}{}{5}{}{16}{re-10}
-{140}{Todo por la ciencia, muchacho, todo por la ciencia. Pensad en los adelantos que se podrían conseguir sólo a partir de esta pequeña... "indiscreción".}{Todo por la ciencia, señorita, todo por la ciencia. Pensad en los adelantos que se podrían conseguir sólo a partir de esta pequeña... "indiscreción".}{}{}{}{}
-{141}{Bien, ya que lo habéis expresado tan elocuentemente, lo haré.}{}{5}{}{53}{qu1069 2}
-{149}{Tendré que pensarlo. Adiós.}{}{5}{}{0}{}
-{150}{Sí, ¿qué pasa con ellos?}{Sí, ¿qué pasa con ellos?}{}{}{}{}
+{135}{S...sÃ­...se...seÃ±or. Yo, eh, por favor perdonad mi groserÃ­a.}{S...sÃ­...se...seÃ±ora. Yo, eh, por favor perdonad mi groserÃ­a.}{}{}{}{}
+{136}{No pasa nada, de verdad. Â¿TenÃ©is un momento?}{}{5}{}{63}{}
+{137}{Creo que no. NecesitÃ¡is aprender modales.}{}{5}{}{16}{re-10}
+{140}{Todo por la ciencia, muchacho, todo por la ciencia. Pensad en los adelantos que se podrÃ­an conseguir sÃ³lo a partir de esta pequeÃ±a... "indiscreciÃ³n".}{Todo por la ciencia, seÃ±orita, todo por la ciencia. Pensad en los adelantos que se podrÃ­an conseguir sÃ³lo a partir de esta pequeÃ±a... "indiscreciÃ³n".}{}{}{}{}
+{141}{Bien, ya que lo habÃ©is expresado tan elocuentemente, lo harÃ©.}{}{5}{}{53}{qu1069 2}
+{149}{TendrÃ© que pensarlo. AdiÃ³s.}{}{5}{}{0}{}
+{150}{SÃ­, Â¿quÃ© pasa con ellos?}{SÃ­, Â¿quÃ© pasa con ellos?}{}{}{}{}
 {151}{Son parte de algo que no tengo libertad para tratar...}{}{5}{}{160}{}
-{160}{[Un aire de sospecha cruza su cara.] ¿Qué es todo ésto? ¿Qué estáis diciendo?}{[Un aire de sospecha cruza su cara.] ¿Qué es todo ésto? ¿Qué estáis diciendo?}{}{}{}{}
-{161}{Estoy diciendo que necesito que me devolváis esos cráneos. No puedo deciros por qué.}{}{5}{}{170}{}
-{170}{¿Qué? ¡Nunca! ¡He esperado esta oportunidad durante años! ¡No dejaré que me los arrebaten a punto de que mi apellido se consagre como el mejor frenologista del mundo! ¡Porque sólo con una rápida observación ya se han levantado tantas preguntas fascinantes por aclarar!}{¿Qué? ¡Nunca! ¡He esperado esta oportunidad durante años! ¡No dejaré que me los arrebaten a punto de que mi apellido se consagre como el mejor frenologista del mundo! ¡Porque sólo con una rápida observación ya se han levantado tantas preguntas fascinantes por aclarar!}{}{}{}{}
-{171}{Quizá podría hacer algo para persuadiros...}{}{5}{ps4}{180}{}
-{172}{Mira, viejo, ¡dámelos o te retorceré el pescuezo!}{}{5}{sk2 12}{0}{re-10, in-5629, lf2 1, fl 179}
-{173}{Es peligroso tenerlos. No sabéis en lo que estáis metido.}{}{5}{ps-3}{0}{gf2602 1, lf4 1, fl 190}
-{179}{¡Aquí están! ¡Por favor, no me hagáis daño! ¡Soy un hombre de ciencia, no un bárbaro!}{¡Aquí están! ¡Por favor, no me hagáis daño! ¡Soy un hombre de ciencia, no un bárbaro!}{}{}{}{}
-{180}{[Vacila un momento.] No... no. Es mi vida de lo que estamos hablando. No dejaré que los tengáis, ¡no lo haré!}{[Vacila un momento.] No... no. Es mi vida de lo que estamos hablando. No dejaré que los tengáis, ¡no lo haré!}{}{}{}{}
-{181}{Puedo daros las respuestas que buscáis...}{}{5}{}{250}{lf3 1}
-{182}{Poseer esos cráneos es muy peligroso.}{}{5}{}{260}{}
-{190}{Correré el riesgo, muchas gracias. Que tengáis un buen día, señor.}{Correré el riesgo, muchas gracias. Que tengáis un buen día, señora.}{}{}{}{}
-{191}{No puedo devolveros los cráneos, así que mejor que os vayáis.}{No puedo devolveros los cráneos, así que mejor que os vayáis.}{}{}{}{}
-{195}{¿Pero qué pasa? Por favor, dadme los cráneos, los necesito. ¡Mi reputación podría depender de su estudio!}{¿Pero qué pasa? Por favor, dadme los cráneos, los necesito. ¡Mi reputación podría depender de su estudio!}{}{}{}{}
-{196}{No lo entendéis. Es peligroso tener los cráneos.}{}{5}{}{200}{}
-{200}{¡No me importa! ¡Os pagaré el doble de mi oferta original! ¡200 monedas!}{¡No me importa! ¡Os pagaré el doble de mi oferta original! ¡200 monedas!}{}{}{}{}
-{201}{No puedo dároslos, en serio.}{}{5}{}{210}{}
-{202}{Bien, en ese caso, aquí tenéis.}{}{5}{}{80}{$$100, lf4 1, in 5629}
-{210}{¡300 monedas! ¡Debo tenerlos!}{¡300 monedas! ¡Debo tenerlos!}{}{}{}{}
-{211}{¡Vendidos! [Le das los cráneos.]}{}{5}{}{80}{$$200, lf4 1, in 5629}
-{212}{Lo siento, pero no. Que tengáis un buen día.}{}{5}{}{0}{lf5 1}
-{220}{¿Habéis vuelto para venderme los cráneos?}{¿Habéis vuelto para venderme los cráneos?}{}{}{}{}
-{221}{Sí. El precio es de 400 monedas.}{}{5}{in 5629}{230}{}
+{160}{[Un aire de sospecha cruza su cara.] Â¿QuÃ© es todo Ã©sto? Â¿QuÃ© estÃ¡is diciendo?}{[Un aire de sospecha cruza su cara.] Â¿QuÃ© es todo Ã©sto? Â¿QuÃ© estÃ¡is diciendo?}{}{}{}{}
+{161}{Estoy diciendo que necesito que me devolvÃ¡is esos crÃ¡neos. No puedo deciros por quÃ©.}{}{5}{}{170}{}
+{170}{Â¿QuÃ©? Â¡Nunca! Â¡He esperado esta oportunidad durante aÃ±os! Â¡No dejarÃ© que me los arrebaten a punto de que mi apellido se consagre como el mejor frenologista del mundo! Â¡Porque sÃ³lo con una rÃ¡pida observaciÃ³n ya se han levantado tantas preguntas fascinantes por aclarar!}{Â¿QuÃ©? Â¡Nunca! Â¡He esperado esta oportunidad durante aÃ±os! Â¡No dejarÃ© que me los arrebaten a punto de que mi apellido se consagre como el mejor frenologista del mundo! Â¡Porque sÃ³lo con una rÃ¡pida observaciÃ³n ya se han levantado tantas preguntas fascinantes por aclarar!}{}{}{}{}
+{171}{QuizÃ¡ podrÃ­a hacer algo para persuadiros...}{}{5}{ps4}{180}{}
+{172}{Mira, viejo, Â¡dÃ¡melos o te retorcerÃ© el pescuezo!}{}{5}{sk2 12}{0}{re-10, in-5629, lf2 1, fl 179}
+{173}{Es peligroso tenerlos. No sabÃ©is en lo que estÃ¡is metido.}{}{5}{ps-3}{0}{gf2602 1, lf4 1, fl 190}
+{179}{Â¡AquÃ­ estÃ¡n! Â¡Por favor, no me hagÃ¡is daÃ±o! Â¡Soy un hombre de ciencia, no un bÃ¡rbaro!}{Â¡AquÃ­ estÃ¡n! Â¡Por favor, no me hagÃ¡is daÃ±o! Â¡Soy un hombre de ciencia, no un bÃ¡rbaro!}{}{}{}{}
+{180}{[Vacila un momento.] No... no. Es mi vida de lo que estamos hablando. No dejarÃ© que los tengÃ¡is, Â¡no lo harÃ©!}{[Vacila un momento.] No... no. Es mi vida de lo que estamos hablando. No dejarÃ© que los tengÃ¡is, Â¡no lo harÃ©!}{}{}{}{}
+{181}{Puedo daros las respuestas que buscÃ¡is...}{}{5}{}{250}{lf3 1}
+{182}{Poseer esos crÃ¡neos es muy peligroso.}{}{5}{}{260}{}
+{190}{CorrerÃ© el riesgo, muchas gracias. Que tengÃ¡is un buen dÃ­a, seÃ±or.}{CorrerÃ© el riesgo, muchas gracias. Que tengÃ¡is un buen dÃ­a, seÃ±ora.}{}{}{}{}
+{191}{No puedo devolveros los crÃ¡neos, asÃ­ que mejor que os vayÃ¡is.}{No puedo devolveros los crÃ¡neos, asÃ­ que mejor que os vayÃ¡is.}{}{}{}{}
+{195}{Â¿Pero quÃ© pasa? Por favor, dadme los crÃ¡neos, los necesito. Â¡Mi reputaciÃ³n podrÃ­a depender de su estudio!}{Â¿Pero quÃ© pasa? Por favor, dadme los crÃ¡neos, los necesito. Â¡Mi reputaciÃ³n podrÃ­a depender de su estudio!}{}{}{}{}
+{196}{No lo entendÃ©is. Es peligroso tener los crÃ¡neos.}{}{5}{}{200}{}
+{200}{Â¡No me importa! Â¡Os pagarÃ© el doble de mi oferta original! Â¡200 monedas!}{Â¡No me importa! Â¡Os pagarÃ© el doble de mi oferta original! Â¡200 monedas!}{}{}{}{}
+{201}{No puedo dÃ¡roslos, en serio.}{}{5}{}{210}{}
+{202}{Bien, en ese caso, aquÃ­ tenÃ©is.}{}{5}{}{80}{$$100, lf4 1, in 5629}
+{210}{Â¡300 monedas! Â¡Debo tenerlos!}{Â¡300 monedas! Â¡Debo tenerlos!}{}{}{}{}
+{211}{Â¡Vendidos! [Le das los crÃ¡neos.]}{}{5}{}{80}{$$200, lf4 1, in 5629}
+{212}{Lo siento, pero no. Que tengÃ¡is un buen dÃ­a.}{}{5}{}{0}{lf5 1}
+{220}{Â¿HabÃ©is vuelto para venderme los crÃ¡neos?}{Â¿HabÃ©is vuelto para venderme los crÃ¡neos?}{}{}{}{}
+{221}{SÃ­. El precio es de 400 monedas.}{}{5}{in 5629}{230}{}
 {222}{No.}{}{5}{}{0}{fl 229}
-{229}{Bien, en ese caso, por favor, no sigáis viniendo a atormentarme.}{Bien, en ese caso, por favor, no sigáis viniendo a atormentarme.}{}{}{}{}
-{230}{¡400 monedas! [Se muerde las uñas nerviosamente durante un momento.] ¡Está bien! ¡Dádmelos!}{¡400 monedas! [Se muerde las uñas nerviosamente durante un momento.] ¡Está bien! ¡Dádmelos!}{}{}{}{}
-{231}{Aquí están. [Le das los cráneos.]}{}{5}{}{80}{$$300, lf4 1, in 5629}
-{235}{Sí, ¿qué pasa con ellos? ¿Los habéis encontrado?}{Sí, ¿qué pasa con ellos? ¿Los habéis encontrado?}{}{}{}{}
+{229}{Bien, en ese caso, por favor, no sigÃ¡is viniendo a atormentarme.}{Bien, en ese caso, por favor, no sigÃ¡is viniendo a atormentarme.}{}{}{}{}
+{230}{Â¡400 monedas! [Se muerde las uÃ±as nerviosamente durante un momento.] Â¡EstÃ¡ bien! Â¡DÃ¡dmelos!}{Â¡400 monedas! [Se muerde las uÃ±as nerviosamente durante un momento.] Â¡EstÃ¡ bien! Â¡DÃ¡dmelos!}{}{}{}{}
+{231}{AquÃ­ estÃ¡n. [Le das los crÃ¡neos.]}{}{5}{}{80}{$$300, lf4 1, in 5629}
+{235}{SÃ­, Â¿quÃ© pasa con ellos? Â¿Los habÃ©is encontrado?}{SÃ­, Â¿quÃ© pasa con ellos? Â¿Los habÃ©is encontrado?}{}{}{}{}
 {236}{No, pero he descubierto algo sobre ellos.}{}{5}{}{240}{}
-{240}{¿Qué? ¿Qué es?}{¿Qué? ¿Qué es?}{}{}{}{}
-{241}{Son parte de una gran conspiración, y son peligrosos.}{}{5}{}{0}{fl 249}
-{249}{[Se despide de ti.] ¡Bah, bah! ¡No quiero saber nada de eso! Yo no soy un hombre aficionado a la política, a mí no me importan esas cosas. Todo lo que me interesa, ¡es adquirir esos cráneos!}{[Se despide de ti.] ¡Bah, bah! ¡No quiero saber nada de eso! Yo no soy un hombre aficionado a la política, a mí no me importan esas cosas. Todo lo que me interesa, ¡es adquirir esos cráneos!}{}{}{}{}
-{250}{¿Y qué respuestas podríais darme? ¡Yo soy una autoridad, y vos no sois más que un aficionado!}{¿Qué respuestas podríais darme? ¡Yo soy una autoridad!}{}{}{}{}
-{251}{Los gemelos fueron el resultado de experimentos de reproducción, por lo que...}{}{5}{}{0}{gf2602 1, lf4 1, fl 259}
-{252}{Vuestra propia reputación está en juego aquí.}{}{5}{}{335}{}
-{259}{¡Oh! ¡Qué gracioso! ¡Puedo reconocer un cráneo de pura cepa sólo con tocarlo, y puedo deciros que sólo sangre de elfo corría por sus venas! No sé por qué me molestáis con esta farsa, pero ya me he cansado. Que tengáis un buen día.}{¡Oh! ¡Qué gracioso! ¡Puedo reconocer un cráneo de pura cepa sólo con tocarlo, y puedo deciros que sólo sangre de elfo corría por sus venas! No sé por qué me molestáis con esta farsa, pero ya me he cansado. Que tengáis un buen día.}{}{}{}{}
-{260}{Q... qué queréis de-decir con... ¿¿peligroso??}{Q... qué queréis de-decir con... ¿¿peligroso??}{}{}{}{}
-{261}{¡Hay hombres armados buscándolos en este mismo momento!}{}{5}{}{270}{lf3 1}
-{262}{¡Están infundidos con magia oscura que minará vuestra propia esencia!}{}{5}{}{325}{}
-{270}{¿Os parezco un imbécil? No me asustaréis con vuestras teorías de conspiración.}{¿Os parezco un imbécil? No me asustaréis con vuestras teorías de conspiración.}{}{}{}{}
-{271}{Es sólo que pensé que no creeríais la verdad...}{}{5}{}{280}{}
-{280}{Oh, ¿y qué verdad es ésa?}{Oh, ¿y qué verdad es ésa?}{}{}{}{}
-{281}{Los gemelos fueron el resultado de experimentos de reproducción, por lo que...}{}{5}{}{0}{gf2602 1, lf4 1, fl 259}
+{240}{Â¿QuÃ©? Â¿QuÃ© es?}{Â¿QuÃ©? Â¿QuÃ© es?}{}{}{}{}
+{241}{Son parte de una gran conspiraciÃ³n, y son peligrosos.}{}{5}{}{0}{fl 249}
+{249}{[Se despide de ti.] Â¡Bah, bah! Â¡No quiero saber nada de eso! Yo no soy un hombre aficionado a la polÃ­tica, a mÃ­ no me importan esas cosas. Todo lo que me interesa, Â¡es adquirir esos crÃ¡neos!}{[Se despide de ti.] Â¡Bah, bah! Â¡No quiero saber nada de eso! Yo no soy un hombre aficionado a la polÃ­tica, a mÃ­ no me importan esas cosas. Todo lo que me interesa, Â¡es adquirir esos crÃ¡neos!}{}{}{}{}
+{250}{Â¿Y quÃ© respuestas podrÃ­ais darme? Â¡Yo soy una autoridad, y vos no sois mÃ¡s que un aficionado!}{Â¿QuÃ© respuestas podrÃ­ais darme? Â¡Yo soy una autoridad!}{}{}{}{}
+{251}{Los gemelos fueron el resultado de experimentos de reproducciÃ³n, por lo que...}{}{5}{}{0}{gf2602 1, lf4 1, fl 259}
+{252}{Vuestra propia reputaciÃ³n estÃ¡ en juego aquÃ­.}{}{5}{}{335}{}
+{259}{Â¡Oh! Â¡QuÃ© gracioso! Â¡Puedo reconocer un crÃ¡neo de pura cepa sÃ³lo con tocarlo, y puedo deciros que sÃ³lo sangre de elfo corrÃ­a por sus venas! No sÃ© por quÃ© me molestÃ¡is con esta farsa, pero ya me he cansado. Que tengÃ¡is un buen dÃ­a.}{Â¡Oh! Â¡QuÃ© gracioso! Â¡Puedo reconocer un crÃ¡neo de pura cepa sÃ³lo con tocarlo, y puedo deciros que sÃ³lo sangre de elfo corrÃ­a por sus venas! No sÃ© por quÃ© me molestÃ¡is con esta farsa, pero ya me he cansado. Que tengÃ¡is un buen dÃ­a.}{}{}{}{}
+{260}{Q... quÃ© querÃ©is de-decir con... Â¿Â¿peligroso??}{Q... quÃ© querÃ©is de-decir con... Â¿Â¿peligroso??}{}{}{}{}
+{261}{Â¡Hay hombres armados buscÃ¡ndolos en este mismo momento!}{}{5}{}{270}{lf3 1}
+{262}{Â¡EstÃ¡n infundidos con magia oscura que minarÃ¡ vuestra propia esencia!}{}{5}{}{325}{}
+{270}{Â¿Os parezco un imbÃ©cil? No me asustarÃ©is con vuestras teorÃ­as de conspiraciÃ³n.}{Â¿Os parezco un imbÃ©cil? No me asustarÃ©is con vuestras teorÃ­as de conspiraciÃ³n.}{}{}{}{}
+{271}{Es sÃ³lo que pensÃ© que no creerÃ­ais la verdad...}{}{5}{}{280}{}
+{280}{Oh, Â¿y quÃ© verdad es Ã©sa?}{Oh, Â¿y quÃ© verdad es Ã©sa?}{}{}{}{}
+{281}{Los gemelos fueron el resultado de experimentos de reproducciÃ³n, por lo que...}{}{5}{}{0}{gf2602 1, lf4 1, fl 259}
 {283}{Son falsos, y han sido sustituidos para haceros parecer un idiota.}{}{5}{}{290}{}
-{290}{¿Qué? El Dr. von Felden, ¿verdad? ¿No es así? ¡Ese bastardo siempre está intentando ponerme en evidencia! Está celoso de mi talento, ¡lo está!}{¿Qué? El Dr. von Felden, ¿verdad? ¿No es así? ¡Ese bastardo siempre está intentando ponerme en evidencia! Está celoso de mi talento, ¡lo está!}{}{}{}{}
-{291}{Si me dais los cráneos, encontraré una forma de frustrar sus tortuosos planes...}{}{5}{}{315}{}
-{292}{Sí, me lo confesó todo...}{}{5}{}{300}{}
-{300}{Esperad un momento, ¿cuándo hablasteis con él?}{Esperad un momento, ¿cuándo hablasteis con él?}{}{}{}{}
-{301}{Eh... ¿justo antes de venir a veros?}{}{5}{}{0}{gf2602 1, lf4 1, fl 310}
-{310}{No lo creo. Ya lleva alrededor de seis meses en el lejano continente, intentando probar su última teoría excéntrica. No sé si trabajáis para él de alguna manera, o cual es vuestro juego, pero no quiero seguir hablando con vos. Que tengáis un buen día.}{No lo creo. Ya lleva alrededor de seis meses en el lejano continente, intentando probar su última teoría excéntrica. No sé si trabajáis para él de alguna manera, o cual es vuestro juego, pero no quiero seguir hablando con vos. Que tengáis un buen día.}{}{}{}{}
-{315}{Sí, sí, claro. Aquí están. Gracias por vuestra ayuda, muchacho.}{Sí, sí, claro. Aquí están. Gracias por vuestra ayuda, señorita.}{}{}{}{in-5629, xp2, lf6 1}
-{316}{No hay de qué, de verdad.}{}{5}{}{0}{}
-{325}{¡Por todos los dioses! De quién es obra esta trama cobarde... esperad, del Dr. von Felden, ¡¿verdad?! ¡Ese bastardo siempre está intentando superarme! Está celoso de mi talento, ¡lo está!}{¡Por todos los dioses! De quién es obra esta trama cobarde... esperad, del Dr. von Felden, ¡¿verdad?! ¡Ese bastardo siempre está intentando superarme! Está celoso de mi talento, lo está!}{}{}{}{}
-{326}{Si me dais los cráneos, encontraré una forma de frustrar sus tortuosos planes...}{}{5}{}{315}{}
-{327}{Sí, me lo confesó todo...}{}{5}{}{300}{}
-{335}{¿Mi reputación? ¿Qué queréis decir?}{¿Mi reputación? ¿Qué queréis decir?}{}{}{}{}
+{290}{Â¿QuÃ©? El Dr. von Felden, Â¿verdad? Â¿No es asÃ­? Â¡Ese bastardo siempre estÃ¡ intentando ponerme en evidencia! EstÃ¡ celoso de mi talento, Â¡lo estÃ¡!}{Â¿QuÃ©? El Dr. von Felden, Â¿verdad? Â¿No es asÃ­? Â¡Ese bastardo siempre estÃ¡ intentando ponerme en evidencia! EstÃ¡ celoso de mi talento, Â¡lo estÃ¡!}{}{}{}{}
+{291}{Si me dais los crÃ¡neos, encontrarÃ© una forma de frustrar sus tortuosos planes...}{}{5}{}{315}{}
+{292}{SÃ­, me lo confesÃ³ todo...}{}{5}{}{300}{}
+{300}{Esperad un momento, Â¿cuÃ¡ndo hablasteis con Ã©l?}{Esperad un momento, Â¿cuÃ¡ndo hablasteis con Ã©l?}{}{}{}{}
+{301}{Eh... Â¿justo antes de venir a veros?}{}{5}{}{0}{gf2602 1, lf4 1, fl 310}
+{310}{No lo creo. Ya lleva alrededor de seis meses en el lejano continente, intentando probar su Ãºltima teorÃ­a excÃ©ntrica. No sÃ© si trabajÃ¡is para Ã©l de alguna manera, o cual es vuestro juego, pero no quiero seguir hablando con vos. Que tengÃ¡is un buen dÃ­a.}{No lo creo. Ya lleva alrededor de seis meses en el lejano continente, intentando probar su Ãºltima teorÃ­a excÃ©ntrica. No sÃ© si trabajÃ¡is para Ã©l de alguna manera, o cual es vuestro juego, pero no quiero seguir hablando con vos. Que tengÃ¡is un buen dÃ­a.}{}{}{}{}
+{315}{SÃ­, sÃ­, claro. AquÃ­ estÃ¡n. Gracias por vuestra ayuda, muchacho.}{SÃ­, sÃ­, claro. AquÃ­ estÃ¡n. Gracias por vuestra ayuda, seÃ±orita.}{}{}{}{in-5629, xp2, lf6 1}
+{316}{No hay de quÃ©, de verdad.}{}{5}{}{0}{}
+{325}{Â¡Por todos los dioses! De quiÃ©n es obra esta trama cobarde... esperad, del Dr. von Felden, Â¡Â¿verdad?! Â¡Ese bastardo siempre estÃ¡ intentando superarme! EstÃ¡ celoso de mi talento, Â¡lo estÃ¡!}{Â¡Por todos los dioses! De quiÃ©n es obra esta trama cobarde... esperad, del Dr. von Felden, Â¡Â¿verdad?! Â¡Ese bastardo siempre estÃ¡ intentando superarme! EstÃ¡ celoso de mi talento, lo estÃ¡!}{}{}{}{}
+{326}{Si me dais los crÃ¡neos, encontrarÃ© una forma de frustrar sus tortuosos planes...}{}{5}{}{315}{}
+{327}{SÃ­, me lo confesÃ³ todo...}{}{5}{}{300}{}
+{335}{Â¿Mi reputaciÃ³n? Â¿QuÃ© querÃ©is decir?}{Â¿Mi reputaciÃ³n? Â¿QuÃ© querÃ©is decir?}{}{}{}{}
 {336}{Son falsos, y han sido sustituidos para haceros parecer un idiota.}{}{5}{}{290}{}
 {337}{Fuerzas oscuras trabajan para manteneros lejos de la verdad...}{}{5}{}{0}{gf2602 1, lf4 1, fl 344}
-{344}{¿Os parezco un imbécil? No me asustaréis con vuestras teorías de conspiración. No sé por qué estáis aquí, intentando reclamar los cráneos, pero no me desharé de ellos bajo ninguna circunstancia. Que tengáis un buen día.}{¿Os parezco un imbécil? No me asustaréis con vuestras teorías de conspiración. No sé por qué estáis aquí, intentando reclamar los cráneos, pero no me desharé de ellos bajo ninguna circunstancia. Que tengáis un buen día.}{}{}{}{}
+{344}{Â¿Os parezco un imbÃ©cil? No me asustarÃ©is con vuestras teorÃ­as de conspiraciÃ³n. No sÃ© por quÃ© estÃ¡is aquÃ­, intentando reclamar los crÃ¡neos, pero no me desharÃ© de ellos bajo ninguna circunstancia. Que tengÃ¡is un buen dÃ­a.}{Â¿Os parezco un imbÃ©cil? No me asustarÃ©is con vuestras teorÃ­as de conspiraciÃ³n. No sÃ© por quÃ© estÃ¡is aquÃ­, intentando reclamar los crÃ¡neos, pero no me desharÃ© de ellos bajo ninguna circunstancia. Que tengÃ¡is un buen dÃ­a.}{}{}{}{}
 {345}{Por favor, dejadme ir. No quiero problemas.}{Por favor, dejadme ir. No quiero problemas.}{}{}{}{}
 {346}{Gracias otra vez por vuestra ayuda.}{Gracias otra vez por vuestra ayuda.}{}{}{}{}
-{350}{Sí, ¿qué hay?}{Sí, ¿qué hay?}{}{}{}{}
-{351}{Me interesan los cráneos de los gemelos siameses Ren'ar.}{}{5}{}{360}{}
-{360}{Ehh, sí... un caso interesante ése. Eran unos jóvenes elfos presentados en sociedad que estuvieron unidos por la cadera, ¡toda su vida! Personajes escandalosos además... aún se oyen historias de sus hazañas entre los círculos sociales de la élite de Tarant...}{Ehh, sí... un caso interesante ése. Eran unos jóvenes elfos presentados en sociedad que estuvieron unidos por la cadera, ¡toda su vida! Personajes escandalosos además... aún se oyen historias de sus hazañas entre los círculos sociales de la élite de Tarant...}{}{}{}{}
-{361}{¿Hay algo más que podáis decirme sobre ellos?}{}{5}{}{370}{}
+{350}{SÃ­, Â¿quÃ© hay?}{SÃ­, Â¿quÃ© hay?}{}{}{}{}
+{351}{Me interesan los crÃ¡neos de los gemelos siameses Ren'ar.}{}{5}{}{360}{}
+{360}{Ehh, sÃ­... un caso interesante Ã©se. Eran unos jÃ³venes elfos presentados en sociedad que estuvieron unidos por la cadera, Â¡toda su vida! Personajes escandalosos ademÃ¡s... aÃºn se oyen historias de sus hazaÃ±as entre los cÃ­rculos sociales de la Ã©lite de Tarant...}{Ehh, sÃ­... un caso interesante Ã©se. Eran unos jÃ³venes elfos presentados en sociedad que estuvieron unidos por la cadera, Â¡toda su vida! Personajes escandalosos ademÃ¡s... aÃºn se oyen historias de sus hazaÃ±as entre los cÃ­rculos sociales de la Ã©lite de Tarant...}{}{}{}{}
+{361}{Â¿Hay algo mÃ¡s que podÃ¡is decirme sobre ellos?}{}{5}{}{370}{}
 {369}{E:}{}{1}{}{0}{}
-{370}{Bueno, hay bastantes rumores interesantes en el aire sobre su no tan completa herencia élfica, y extrañas teorías de conspiración centrándose en ellos de alguna manera. Tuve la oportunidad de examinar los cráneos antes de que fueran encerrados, aunque, y puedo decíroslo sin equivocarme, eran elfos de pura raza. Todos los chismes son definitivamente falsos.}{Bueno, hay bastantes rumores interesantes en el aire sobre su no tan completa herencia élfica, y extrañas teorías de conspiración centrándose en ellos de alguna manera. Tuve la oportunidad de examinar los cráneos antes de que fueran encerrados, aunque, y puedo decíroslo sin equivocarme, eran elfos de pura raza. Todos los chismes son definitivamente falsos.}{}{}{}{}
+{370}{Bueno, hay bastantes rumores interesantes en el aire sobre su no tan completa herencia Ã©lfica, y extraÃ±as teorÃ­as de conspiraciÃ³n centrÃ¡ndose en ellos de alguna manera. Tuve la oportunidad de examinar los crÃ¡neos antes de que fueran encerrados, aunque, y puedo decÃ­roslo sin equivocarme, eran elfos de pura raza. Todos los chismes son definitivamente falsos.}{Bueno, hay bastantes rumores interesantes en el aire sobre su no tan completa herencia Ã©lfica, y extraÃ±as teorÃ­as de conspiraciÃ³n centrÃ¡ndose en ellos de alguna manera. Tuve la oportunidad de examinar los crÃ¡neos antes de que fueran encerrados, aunque, y puedo decÃ­roslo sin equivocarme, eran elfos de pura raza. Todos los chismes son definitivamente falsos.}{}{}{}{}
 {371}{Gracias por vuestro tiempo.}{}{5}{}{0}{lf7 1}
 

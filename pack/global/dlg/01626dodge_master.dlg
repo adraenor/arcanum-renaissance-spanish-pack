@@ -1,348 +1,348 @@
-{1}{¡Alto!  ¡¿Es que no sabes que puedo oler tu presencia, idiota?!}{¡Alto!  ¡¿Es que no sabes que puedo oler tu presencia, idiota?!}{}{}{}{re 30 }
-{2}{Oh, saludos, señor.  ¿Puedo preguntaros quién sois?}{}{5}{lf1 0}{16}{re 30 }
-{3}{Saludos, Adkin. ¿Podría hablar con vos un momento?}{}{5}{lf1 1}{154}{re 30 }
-{4}{Os he traído un regalo de Lady Druella.}{}{5}{in 3603, lf 14 0, qa 1115 1, qb 1115 2}{198}{re +50, lf 14 1 }
-{5}{¡Tengo los ojos de Sir Garrick Pechofuerte!}{}{5}{in 5660, lf 15 0, qu1105 3}{162}{re +50, lf 15 1 }
-{6}{¡Tengo los ojos de Sir Garrick Pechofuerte!}{}{5}{in 5660, lf 15 0, qu1116 3}{257}{re +50, lf 15 1 }
+{1}{Â¡Alto!  Â¡Â¿Es que no sabes que puedo oler tu presencia, idiota?!}{Â¡Alto!  Â¡Â¿Es que no sabes que puedo oler tu presencia, idiota?!}{}{}{}{re 30 }
+{2}{Oh, saludos, seÃ±or.  Â¿Puedo preguntaros quiÃ©n sois?}{}{5}{lf1 0}{16}{re 30 }
+{3}{Saludos, Adkin. Â¿PodrÃ­a hablar con vos un momento?}{}{5}{lf1 1}{154}{re 30 }
+{4}{Os he traÃ­do un regalo de Lady Druella.}{}{5}{in 3603, lf 14 0, qa 1115 1, qb 1115 2}{198}{re +50, lf 14 1 }
+{5}{Â¡Tengo los ojos de Sir Garrick Pechofuerte!}{}{5}{in 5660, lf 15 0, qu1105 3}{162}{re +50, lf 15 1 }
+{6}{Â¡Tengo los ojos de Sir Garrick Pechofuerte!}{}{5}{in 5660, lf 15 0, qu1116 3}{257}{re +50, lf 15 1 }
 {7}{He mejorado mis habilidades.  Por favor, entrenadme.}{}{5}{qu1116 4, tr1 2, tr1 -2, sk1 20}{271}{ }
-{8}{Yo mejor ahora.  ¿Tú entrenar yo?}{}{-4}{qu1116 4, tr1 2, tr1 -2, sk1 20}{271}{ }
-{9}{¡Yo tener ojos!  ¡Yo tener ojos!}{}{-4}{in 5660, lf 15 0, qu1105 3}{162}{re +50, lf 15 1 }
-{10}{¡Yo tener ojos!  ¡Yo tener ojos!}{}{-4}{in 5660, lf 15 0, qu1116 3}{257}{re +50, lf 15 1 }
-{11}{Uh... sí...  ¿Yo poder preguntar algo?}{}{-4}{lf1 1}{154}{re 30 }
-{12}{Uh...  ¿Yo oler?}{}{-4}{lf1 0}{16}{re 30 }
-{13}{Yo tener botella bonita de dama simpática.}{}{-4}{in 3603, lf 14 0, qa 1115 1, qb 1115 2}{198}{re +50, lf 14 1 }
+{8}{Yo mejor ahora.  Â¿TÃº entrenar yo?}{}{-4}{qu1116 4, tr1 2, tr1 -2, sk1 20}{271}{ }
+{9}{Â¡Yo tener ojos!  Â¡Yo tener ojos!}{}{-4}{in 5660, lf 15 0, qu1105 3}{162}{re +50, lf 15 1 }
+{10}{Â¡Yo tener ojos!  Â¡Yo tener ojos!}{}{-4}{in 5660, lf 15 0, qu1116 3}{257}{re +50, lf 15 1 }
+{11}{Uh... sÃ­...  Â¿Yo poder preguntar algo?}{}{-4}{lf1 1}{154}{re 30 }
+{12}{Uh...  Â¿Yo oler?}{}{-4}{lf1 0}{16}{re 30 }
+{13}{Yo tener botella bonita de dama simpÃ¡tica.}{}{-4}{in 3603, lf 14 0, qa 1115 1, qb 1115 2}{198}{re +50, lf 14 1 }
 {15}{E:}{}{1}{}{0}{ }
-{16}{Así que creías que serías capaz de cogerme desprevenido, ¿verdad?  ¡¿Quién te envía?!}{Así que creías que serías capaz de cogerme desprevenido, ¿verdad?  ¡¿Quién te envía?!}{}{}{}{ }
-{17}{No pretendo haceros daño. ¿Podríais decirme vuestro nombre, señor?}{}{5}{}{21}{ }
-{19}{Yo no ser enviar... uh... ¿Cuál ser tu nombre?}{}{-4}{}{21}{ }
+{16}{AsÃ­ que creÃ­as que serÃ­as capaz de cogerme desprevenido, Â¿verdad?  Â¡Â¿QuiÃ©n te envÃ­a?!}{AsÃ­ que creÃ­as que serÃ­as capaz de cogerme desprevenido, Â¿verdad?  Â¡Â¿QuiÃ©n te envÃ­a?!}{}{}{}{ }
+{17}{No pretendo haceros daÃ±o. Â¿PodrÃ­ais decirme vuestro nombre, seÃ±or?}{}{5}{}{21}{ }
+{19}{Yo no ser enviar... uh... Â¿CuÃ¡l ser tu nombre?}{}{-4}{}{21}{ }
 {20}{E:}{}{1}{}{0}{ }
-{21}{Nombres... Nombres... ¿Qué importancia tienen?  ¡Son simplemente un instrumento que nuestro enemigo utiliza para destruirnos!  ¿Cuál es el nombre que causará tu propia ruina?}{Nombres... Nombres... ¿Qué importancia tienen?  ¡Son simplemente un instrumento que nuestro enemigo utiliza para destruirnos!  ¿Cuál es el nombre que causará tu propia ruina?}{}{}{}{ }
-{22}{Eh, sí... Me conocen como @pcname@. ¿Puedo preguntaros el vuestro?}{}{5}{}{26}{ }
+{21}{Nombres... Nombres... Â¿QuÃ© importancia tienen?  Â¡Son simplemente un instrumento que nuestro enemigo utiliza para destruirnos!  Â¿CuÃ¡l es el nombre que causarÃ¡ tu propia ruina?}{Nombres... Nombres... Â¿QuÃ© importancia tienen?  Â¡Son simplemente un instrumento que nuestro enemigo utiliza para destruirnos!  Â¿CuÃ¡l es el nombre que causarÃ¡ tu propia ruina?}{}{}{}{ }
+{22}{Eh, sÃ­... Me conocen como @pcname@. Â¿Puedo preguntaros el vuestro?}{}{5}{}{26}{ }
 {23}{Mi nombre tiene tan poca importancia como el vuestro.}{}{5}{}{0}{ }
-{24}{¿Hurgh?}{}{-4}{}{103}{ }
+{24}{Â¿Hurgh?}{}{-4}{}{103}{ }
 {25}{E:}{}{1}{}{0}{ }
-{26}{¿Por qué has venido a molestar a un hombre viejo y ciego, @pcname@?  ¿Te ha enviado él para rematarme?  ¡¿Lo ha hecho?!}{¿Por qué has venido a molestar a un hombre viejo y ciego, @pcname@?  ¿Te ha enviado él para rematarme?  ¡¿Lo ha hecho?!}{}{}{}{ }
-{27}{No sé de qué me habláis. Nadie me ha enviado.}{}{5}{}{46}{ }
-{29}{¡Mirad, sólo he preguntado por vuestro nombre! Me estáis poniendo a prueba...}{}{5}{}{33}{ }
+{26}{Â¿Por quÃ© has venido a molestar a un hombre viejo y ciego, @pcname@?  Â¿Te ha enviado Ã©l para rematarme?  Â¡Â¿Lo ha hecho?!}{Â¿Por quÃ© has venido a molestar a un hombre viejo y ciego, @pcname@?  Â¿Te ha enviado Ã©l para rematarme?  Â¡Â¿Lo ha hecho?!}{}{}{}{ }
+{27}{No sÃ© de quÃ© me hablÃ¡is. Nadie me ha enviado.}{}{5}{}{46}{ }
+{29}{Â¡Mirad, sÃ³lo he preguntado por vuestro nombre! Me estÃ¡is poniendo a prueba...}{}{5}{}{33}{ }
 {30}{Yo no entender.}{}{-4}{}{46}{ }
-{31}{Tú volver yo majara... ¡No contestar pregunta de yo!}{}{-4}{}{33}{ }
-{32}{Es hora de que te dé una lección...}{Es hora de que te dé una lección...}{}{}{}{re -15 }
-{33}{¡Entonces aléjate de mí!  No necesito imbéciles pasmados mirando la grotesca máscara que antaño me otorgara visión.  ¡No me vuelvas a molestar!}{¡Entonces aléjate de mí!  No necesito imbéciles pasmadas mirando la grotesca máscara que antaño me otorgara visión.  ¡No me vuelvas a molestar!}{}{}{}{ }
-{35}{¿Quién es el que está intentando haceros daño?}{}{5}{}{46}{ }
-{36}{¡No tengo ningún interés en un idiota loco!  ¡Me voy!}{}{5}{}{40}{ }
-{37}{¿Necesitar ayuda?  ¿Alguien malo con hombre ciego?}{}{-4}{}{46}{ }
-{38}{¿Quién hacer daño a tú?}{}{-4}{}{46}{ }
-{39}{¡Tú pirado!  ¡Yo marchar!}{}{-4}{}{40}{ }
-{40}{¡Espera un momento!  Ten cuidado... de saberse que hemos estado hablando, encontrarás tu nombre en la lista negra del malvado, junto al mío propio.  [Se ríe como un maníaco.]  Malvado.  ¡MALVADO!  ¡Ladrón de la visión!  ¡Destructor de los inocentes!}{¡Espera un momento!  Ten cuidado... de saberse que hemos estado hablando, encontrarás tu nombre en la lista negra del malvado, junto al mío propio.  [Se ríe como un maníaco.]  Malvado.  ¡MALVADO!  ¡Ladrón de la visión!  ¡Destructor de los inocentes!}{}{}{}{ }
-{41}{Me parece que lleváis aquí solo demasiado tiempo.}{}{5}{}{0}{ }
-{42}{Ciego o no...  ¡Eres demasiado cargante para dejarte con vida!}{}{5}{}{}{co, fl 32}
-{44}{¡Tú tipo loco! Yo marchar ahora.}{}{-4}{}{0}{ }
-{45}{¿¡¿Yo morir?!?  ¡No!  ¡TÚ MORIR!}{}{-4}{}{}{co, fl 32}
-{46}{Él nunca me ha encontrado, sabes... ¡Nunca me encontrará!  ¡No a mí!  ¡El Maestro de Esquivar es demasiado astuto para gente como Pechofuerte! ... jamás, jamás, jamás... }{Él nunca me ha encontrado, sabes... ¡Nunca me encontrará!  ¡No a mí!  ¡El Maestro de Esquivar es demasiado astuto para gente como Pechofuerte! ... jamás, jamás, jamás... }{}{}{}{ }
-{47}{¿Sois Adkin Chambers, el Maestro en Esquivar?}{}{5}{tr1 2, tr1 -2}{64}{lf1 1 }
-{48}{¿Maestro de Esquivar?  ¿¡¿Sois el Maestro en Esquivar?!?}{}{5}{tr1 -1}{55}{ }
-{49}{¿Sois un Maestro?  Ja, ja, ja... contadme otro cuento, lisiado.}{}{5}{tr1 -1}{55}{ }
-{50}{¿Tú Maestro esquivo?  ¿A'ken Chabers?  ¡Yo buscar tú!}{}{-4}{tr1 2, tr1 -2}{64}{lf1 1 }
-{53}{Ja, ja, ja...  ¡Hombre ciego hacer gracia!  ¿Quién ser tú de verdades?}{}{-4}{tr1 -1}{55}{ }
+{31}{TÃº volver yo majara... Â¡No contestar pregunta de yo!}{}{-4}{}{33}{ }
+{32}{Es hora de que te dÃ© una lecciÃ³n...}{Es hora de que te dÃ© una lecciÃ³n...}{}{}{}{re -15 }
+{33}{Â¡Entonces alÃ©jate de mÃ­!  No necesito imbÃ©ciles pasmados mirando la grotesca mÃ¡scara que antaÃ±o me otorgara visiÃ³n.  Â¡No me vuelvas a molestar!}{Â¡Entonces alÃ©jate de mÃ­!  No necesito imbÃ©ciles pasmadas mirando la grotesca mÃ¡scara que antaÃ±o me otorgara visiÃ³n.  Â¡No me vuelvas a molestar!}{}{}{}{ }
+{35}{Â¿QuiÃ©n es el que estÃ¡ intentando haceros daÃ±o?}{}{5}{}{46}{ }
+{36}{Â¡No tengo ningÃºn interÃ©s en un idiota loco!  Â¡Me voy!}{}{5}{}{40}{ }
+{37}{Â¿Necesitar ayuda?  Â¿Alguien malo con hombre ciego?}{}{-4}{}{46}{ }
+{38}{Â¿QuiÃ©n hacer daÃ±o a tÃº?}{}{-4}{}{46}{ }
+{39}{Â¡TÃº pirado!  Â¡Yo marchar!}{}{-4}{}{40}{ }
+{40}{Â¡Espera un momento!  Ten cuidado... de saberse que hemos estado hablando, encontrarÃ¡s tu nombre en la lista negra del malvado, junto al mÃ­o propio.  [Se rÃ­e como un manÃ­aco.]  Malvado.  Â¡MALVADO!  Â¡LadrÃ³n de la visiÃ³n!  Â¡Destructor de los inocentes!}{Â¡Espera un momento!  Ten cuidado... de saberse que hemos estado hablando, encontrarÃ¡s tu nombre en la lista negra del malvado, junto al mÃ­o propio.  [Se rÃ­e como un manÃ­aco.]  Malvado.  Â¡MALVADO!  Â¡LadrÃ³n de la visiÃ³n!  Â¡Destructor de los inocentes!}{}{}{}{ }
+{41}{Me parece que llevÃ¡is aquÃ­ solo demasiado tiempo.}{}{5}{}{0}{ }
+{42}{Ciego o no...  Â¡Eres demasiado cargante para dejarte con vida!}{}{5}{}{}{co, fl 32}
+{44}{Â¡TÃº tipo loco! Yo marchar ahora.}{}{-4}{}{0}{ }
+{45}{Â¿Â¡Â¿Yo morir?!?  Â¡No!  Â¡TÃš MORIR!}{}{-4}{}{}{co, fl 32}
+{46}{Ã‰l nunca me ha encontrado, sabes... Â¡Nunca me encontrarÃ¡!  Â¡No a mÃ­!  Â¡El Maestro de Esquivar es demasiado astuto para gente como Pechofuerte! ... jamÃ¡s, jamÃ¡s, jamÃ¡s... }{Ã‰l nunca me ha encontrado, sabes... Â¡Nunca me encontrarÃ¡!  Â¡No a mÃ­!  Â¡El Maestro de Esquivar es demasiado astuto para gente como Pechofuerte! ... jamÃ¡s, jamÃ¡s, jamÃ¡s... }{}{}{}{ }
+{47}{Â¿Sois Adkin Chambers, el Maestro en Esquivar?}{}{5}{tr1 2, tr1 -2}{64}{lf1 1 }
+{48}{Â¿Maestro de Esquivar?  Â¿Â¡Â¿Sois el Maestro en Esquivar?!?}{}{5}{tr1 -1}{55}{ }
+{49}{Â¿Sois un Maestro?  Ja, ja, ja... contadme otro cuento, lisiado.}{}{5}{tr1 -1}{55}{ }
+{50}{Â¿TÃº Maestro esquivo?  Â¿A'ken Chabers?  Â¡Yo buscar tÃº!}{}{-4}{tr1 2, tr1 -2}{64}{lf1 1 }
+{53}{Ja, ja, ja...  Â¡Hombre ciego hacer gracia!  Â¿QuiÃ©n ser tÃº de verdades?}{}{-4}{tr1 -1}{55}{ }
 {54}{E:}{}{1}{}{0}{ }
-{55}{¿No sabes con quién hablas, idiota?  ¡Soy Adkin Chambers... Maestro de la esquiva!}{¿No sabes con quién hablas, idiota?  ¡Soy Adkin Chambers... Maestro de la esquiva!}{}{}{}{lf1 1, gf2280 1 }
-{56}{Si sois el "Maestro"... ¿Por qué no me entrenáis?}{}{5}{}{81}{ }
-{57}{El Maestro en Esquivar es un hombre ciego y loco...  ¡Demostradlo!}{}{5}{}{}{co, fl 32}
-{58}{¿Puedo haceros una pregunta, Sr. Chambers?}{}{5}{}{139}{ }
-{60}{¿Tú Maestro, eh? ¡Si ser verdad, entonces tú entrenar @pcname@!}{}{-4}{}{81}{ }
-{61}{Vale, tú esquivo gracioso... Tú tan bueno... ¡Esquivar ESTO!}{}{-4}{}{}{co, fl 32}
-{62}{¿Yo preguntar algo?}{}{-4}{}{139}{ }
+{55}{Â¿No sabes con quiÃ©n hablas, idiota?  Â¡Soy Adkin Chambers... Maestro de la esquiva!}{Â¿No sabes con quiÃ©n hablas, idiota?  Â¡Soy Adkin Chambers... Maestro de la esquiva!}{}{}{}{lf1 1, gf2280 1 }
+{56}{Si sois el "Maestro"... Â¿Por quÃ© no me entrenÃ¡is?}{}{5}{}{81}{ }
+{57}{El Maestro en Esquivar es un hombre ciego y loco...  Â¡Demostradlo!}{}{5}{}{}{co, fl 32}
+{58}{Â¿Puedo haceros una pregunta, Sr. Chambers?}{}{5}{}{139}{ }
+{60}{Â¿TÃº Maestro, eh? Â¡Si ser verdad, entonces tÃº entrenar @pcname@!}{}{-4}{}{81}{ }
+{61}{Vale, tÃº esquivo gracioso... TÃº tan bueno... Â¡Esquivar ESTO!}{}{-4}{}{}{co, fl 32}
+{62}{Â¿Yo preguntar algo?}{}{-4}{}{139}{ }
 {63}{E:}{}{1}{}{0}{ }
-{64}{¡¿Quién te contó eso?!  ¿Qué sabes?  Pensaba que no sabías nada... Y ahora tienes mi nombre... ¡Mentiroso!  ¡Aún soy el mejor... no me matarás!}{¡¿Quién te contó eso?!  ¿Qué sabes?  Pensaba que no sabías nada... Y ahora tienes mi nombre... ¡Mentirosa!  ¡Aún soy el mejor... no me matarás!}{}{}{}{ }
-{65}{Os estaba buscando, pero sólo para que me entrenéis, para nada más.}{}{5}{tr1 2, tr1 -2}{69}{ }
-{67}{¡Yo no mentir!  Yo sólo querer entrenar.  ¿Tú entrenar yo?}{}{-4}{tr1 2, tr1 -2}{69}{ }
+{64}{Â¡Â¿QuiÃ©n te contÃ³ eso?!  Â¿QuÃ© sabes?  Pensaba que no sabÃ­as nada... Y ahora tienes mi nombre... Â¡Mentiroso!  Â¡AÃºn soy el mejor... no me matarÃ¡s!}{Â¡Â¿QuiÃ©n te contÃ³ eso?!  Â¿QuÃ© sabes?  Pensaba que no sabÃ­as nada... Y ahora tienes mi nombre... Â¡Mentirosa!  Â¡AÃºn soy el mejor... no me matarÃ¡s!}{}{}{}{ }
+{65}{Os estaba buscando, pero sÃ³lo para que me entrenÃ©is, para nada mÃ¡s.}{}{5}{tr1 2, tr1 -2}{69}{ }
+{67}{Â¡Yo no mentir!  Yo sÃ³lo querer entrenar.  Â¿TÃº entrenar yo?}{}{-4}{tr1 2, tr1 -2}{69}{ }
 {68}{E:}{}{1}{}{0}{ }
-{69}{¡Mentiroso!  ¡Él te ha enviado para rematarme!  ¡¿¡Verdad!?!  ¡¿¡No fue suficiente con robarme a Druella, verdad!?!  ¿O con dejarme ciego y medio muerto?}{¡Mentirosa!  ¡Él te ha enviado para rematarme!  ¡¿¡Verdad!?!  ¡¿¡No fue suficiente con robarme a Druella, verdad!?!  ¿O con dejarme ciego y medio muerto?}{}{}{}{ }
-{70}{No, señor.  Solamente vengo buscando vuestra sabiduría como entrenador.}{}{5}{}{75}{ }
-{73}{¡Yo sólo querer entrenamiento!}{}{-4}{}{75}{ }
+{69}{Â¡Mentiroso!  Â¡Ã‰l te ha enviado para rematarme!  Â¡Â¿Â¡Verdad!?!  Â¡Â¿Â¡No fue suficiente con robarme a Druella, verdad!?!  Â¿O con dejarme ciego y medio muerto?}{Â¡Mentirosa!  Â¡Ã‰l te ha enviado para rematarme!  Â¡Â¿Â¡Verdad!?!  Â¡Â¿Â¡No fue suficiente con robarme a Druella, verdad!?!  Â¿O con dejarme ciego y medio muerto?}{}{}{}{ }
+{70}{No, seÃ±or.  Solamente vengo buscando vuestra sabidurÃ­a como entrenador.}{}{5}{}{75}{ }
+{73}{Â¡Yo sÃ³lo querer entrenamiento!}{}{-4}{}{75}{ }
 {74}{E:}{}{1}{}{0}{ }
-{75}{¿Esperas que crea que vas buscando a un hombre viejo y ciego para completar tu entrenamiento hasta alcanzar la Maestría en Esquivar?  ¡Menudo estúpido debes creer que soy!}{¿Esperas que crea que vas buscando a un hombre viejo y ciego para completar tu entrenamiento hasta alcanzar la Maestría en Esquivar?  ¡Menudo estúpido debes creer que soy!}{}{}{}{ }
-{76}{Es verdad, señor. No hay otra razón, aparte del entrenamiento.}{}{5}{}{81}{ }
-{79}{¿Hombre ciego todavía entrenar?   ¿O demasiado difícil?}{}{-4}{}{81}{ }
+{75}{Â¿Esperas que crea que vas buscando a un hombre viejo y ciego para completar tu entrenamiento hasta alcanzar la MaestrÃ­a en Esquivar?  Â¡Menudo estÃºpido debes creer que soy!}{Â¿Esperas que crea que vas buscando a un hombre viejo y ciego para completar tu entrenamiento hasta alcanzar la MaestrÃ­a en Esquivar?  Â¡Menudo estÃºpido debes creer que soy!}{}{}{}{ }
+{76}{Es verdad, seÃ±or. No hay otra razÃ³n, aparte del entrenamiento.}{}{5}{}{81}{ }
+{79}{Â¿Hombre ciego todavÃ­a entrenar?   Â¿O demasiado difÃ­cil?}{}{-4}{}{81}{ }
 {80}{E:}{}{1}{}{0}{ }
-{81}{[Con sarcasmo]  ¿Cómo voy a averiguar tu nivel de sabiduría en el arte de Esquivar?  Si realmente estás bien versado, serás capaz de anticiparte a ESTO...  [de repente lanza su brazo hacia adelante para golpearte...]}{[Con sarcasmo]  ¿Cómo voy a averiguar tu nivel de sabiduría en el arte de Esquivar?  Sí realmente estás bien versada, serás capaz de anticiparte a ESTO...  [de repente lanza su brazo hacia adelante para golpearte...]}{}{}{}{ }
-{82}{¿Qué... ? [Lo esquivas]}{}{5}{tr1 2, tr1 -2, sk1 20}{179}{ }
-{83}{¿Qué... ? [Lo esquivas]}{}{5}{tr1 2, tr1 -2, sk1 -19}{191}{ }
-{84}{¿Qué... ? [Lo esquivas]}{}{5}{tr1 1, tr1 -1}{186}{ }
-{85}{¡Hey! ¡Viejo loco! [Lo esquivas]}{}{5}{tr1 -1}{186}{ }
-{86}{¿Hurgh? [Lo esquivas]}{}{-4}{tr1 2, tr1 -2, sk1 20}{179}{ }
-{87}{¿Hurgh? [Lo esquivas]}{}{-4}{tr1 2, tr1 -2, sk1 -19}{191}{ }
-{88}{¿Hurgh? [Lo esquivas]}{}{-4}{tr1 1, tr1 -1}{186}{ }
-{89}{¡Hey!  ¡Tú estar loco! [Lo esquivas]}{}{-4}{tr1 -1}{186}{ }
-{90}{¡Ja!  ¡Bien!  Te "creeré".  Si lo que realmente buscas es entrenamiento hasta alcanzar la Maestría, tengo una tarea que debes completar antes de revelarte mis secretos.}{¡Ja!  ¡Bien!  Te "creeré".  Si lo que realmente buscas es entrenamiento hasta alcanzar la Maestría, tengo una tarea que debes completar antes de revelarte mis secretos.}{}{}{}{ }
+{81}{[Con sarcasmo]  Â¿CÃ³mo voy a averiguar tu nivel de sabidurÃ­a en el arte de Esquivar?  Si realmente estÃ¡s bien versado, serÃ¡s capaz de anticiparte a ESTO...  [de repente lanza su brazo hacia adelante para golpearte...]}{[Con sarcasmo]  Â¿CÃ³mo voy a averiguar tu nivel de sabidurÃ­a en el arte de Esquivar?  SÃ­ realmente estÃ¡s bien versada, serÃ¡s capaz de anticiparte a ESTO...  [de repente lanza su brazo hacia adelante para golpearte...]}{}{}{}{ }
+{82}{Â¿QuÃ©... ? [Lo esquivas]}{}{5}{tr1 2, tr1 -2, sk1 20}{179}{ }
+{83}{Â¿QuÃ©... ? [Lo esquivas]}{}{5}{tr1 2, tr1 -2, sk1 -19}{191}{ }
+{84}{Â¿QuÃ©... ? [Lo esquivas]}{}{5}{tr1 1, tr1 -1}{186}{ }
+{85}{Â¡Hey! Â¡Viejo loco! [Lo esquivas]}{}{5}{tr1 -1}{186}{ }
+{86}{Â¿Hurgh? [Lo esquivas]}{}{-4}{tr1 2, tr1 -2, sk1 20}{179}{ }
+{87}{Â¿Hurgh? [Lo esquivas]}{}{-4}{tr1 2, tr1 -2, sk1 -19}{191}{ }
+{88}{Â¿Hurgh? [Lo esquivas]}{}{-4}{tr1 1, tr1 -1}{186}{ }
+{89}{Â¡Hey!  Â¡TÃº estar loco! [Lo esquivas]}{}{-4}{tr1 -1}{186}{ }
+{90}{Â¡Ja!  Â¡Bien!  Te "creerÃ©".  Si lo que realmente buscas es entrenamiento hasta alcanzar la MaestrÃ­a, tengo una tarea que debes completar antes de revelarte mis secretos.}{Â¡Ja!  Â¡Bien!  Te "creerÃ©".  Si lo que realmente buscas es entrenamiento hasta alcanzar la MaestrÃ­a, tengo una tarea que debes completar antes de revelarte mis secretos.}{}{}{}{ }
 {91}{Lo que sea, Maestro.}{}{5}{}{96}{ }
-{92}{¿Qué debo hacer para probar mi capacidad?}{}{5}{}{96}{ }
-{94}{¿Qué yo hacer?}{}{-4}{}{96}{ }
+{92}{Â¿QuÃ© debo hacer para probar mi capacidad?}{}{5}{}{96}{ }
+{94}{Â¿QuÃ© yo hacer?}{}{-4}{}{96}{ }
 {95}{E:}{}{1}{}{0}{ }
-{96}{¡Muerte!  ¡Quiero muerte!  ¡Mata a Sir Garrick Pechofuerte, el Maestro del Cuerpo a Cuerpo!  ¡Ja, ja!  ¡Eso! ¡Prueba que él no es tu amo, y entonces te recompensaré con el entrenamiento!}{¡Muerte!  ¡Quiero muerte!  ¡Mata a Sir Garrick Pechofuerte, el Maestro del Cuerpo a Cuerpo!  ¡Ja, ja!  ¡Eso! ¡Prueba que él no es tu amo, y entonces te recompensaré con el entrenamiento!}{}{}{}{qu1105 1 }
-{97}{¿Queréis que mate al Maestro del Cuerpo a Cuerpo?  ¿Pero, por qué?}{}{5}{gf2291 0}{107}{ }
-{98}{¿De qué os serviría su muerte?}{}{5}{gf2291 0}{107}{ }
-{99}{Ya he matado a ese imbécil arrogante.}{}{5}{gf2291  1}{336}{ }
-{100}{¿Por qué yo matar Maesztro Cueppo a Cueppo?}{}{-4}{gf2291 0}{107}{ }
-{101}{¿Qué hacer él a tú?}{}{-4}{gf2291 0}{107}{ }
+{96}{Â¡Muerte!  Â¡Quiero muerte!  Â¡Mata a Sir Garrick Pechofuerte, el Maestro del Cuerpo a Cuerpo!  Â¡Ja, ja!  Â¡Eso! Â¡Prueba que Ã©l no es tu amo, y entonces te recompensarÃ© con el entrenamiento!}{Â¡Muerte!  Â¡Quiero muerte!  Â¡Mata a Sir Garrick Pechofuerte, el Maestro del Cuerpo a Cuerpo!  Â¡Ja, ja!  Â¡Eso! Â¡Prueba que Ã©l no es tu amo, y entonces te recompensarÃ© con el entrenamiento!}{}{}{}{qu1105 1 }
+{97}{Â¿QuerÃ©is que mate al Maestro del Cuerpo a Cuerpo?  Â¿Pero, por quÃ©?}{}{5}{gf2291 0}{107}{ }
+{98}{Â¿De quÃ© os servirÃ­a su muerte?}{}{5}{gf2291 0}{107}{ }
+{99}{Ya he matado a ese imbÃ©cil arrogante.}{}{5}{gf2291  1}{336}{ }
+{100}{Â¿Por quÃ© yo matar Maesztro Cueppo a Cueppo?}{}{-4}{gf2291 0}{107}{ }
+{101}{Â¿QuÃ© hacer Ã©l a tÃº?}{}{-4}{gf2291 0}{107}{ }
 {102}{Yo matado ya hombre malo.}{}{-4}{gf2291  1}{336}{ }
-{103}{¡Ja!  Veo que envió a un idiota para completar la tarea.  ¡¿No podría haber encontrado alguien mejor?!  ¡Te he preguntado tu nombre, idiota!}{¡Ja!  Veo que envió a una idiota para completar la tarea.  ¡¿No podría haber encontrado alguien mejor?!  ¡Te he preguntado tu nombre, idiota!}{}{}{}{ }
+{103}{Â¡Ja!  Veo que enviÃ³ a un idiota para completar la tarea.  Â¡Â¿No podrÃ­a haber encontrado alguien mejor?!  Â¡Te he preguntado tu nombre, idiota!}{Â¡Ja!  Veo que enviÃ³ a una idiota para completar la tarea.  Â¡Â¿No podrÃ­a haber encontrado alguien mejor?!  Â¡Te he preguntado tu nombre, idiota!}{}{}{}{ }
 {104}{Oh... @pcname@.  Ese ser nombre de yo.}{}{-4}{}{26}{ }
-{105}{¡Yo no idiota!  ¡Eso hacer enfadar!  ¡Ahora yo dar!}{}{-4}{}{}{co, fl 32}
+{105}{Â¡Yo no idiota!  Â¡Eso hacer enfadar!  Â¡Ahora yo dar!}{}{-4}{}{}{co, fl 32}
 {106}{E:}{}{-4}{}{0}{ }
-{107}{¿Por qué debería morir?  ¿¡¿POR QUÉ DEBERÍA MORIR?!?  ¡Por destruir mi vida y dejarme ciego, idiota!  ¡Druella era mía!  ¡Mía, digo!  Él lo sabía, sabía que me amaba...  ¡Por eso la quería para él!}{¿Por qué debería morir?  ¿¡¿POR QUÉ DEBERÍA MORIR?!?  ¡Por destruir mi vida y dejarme ciego, idiota!  ¡Druella era mía!  ¡Mía, digo!  Él lo sabía, sabía que me amaba...  ¡Por eso la quería para él!}{}{}{}{ }
-{108}{¿Te dejó ciego por una mujer?}{}{5}{}{112}{ }
-{110}{¿Vosotros luchar por mujer?}{}{-4}{}{112}{ }
+{107}{Â¿Por quÃ© deberÃ­a morir?  Â¿Â¡Â¿POR QUÃ‰ DEBERÃA MORIR?!?  Â¡Por destruir mi vida y dejarme ciego, idiota!  Â¡Druella era mÃ­a!  Â¡MÃ­a, digo!  Ã‰l lo sabÃ­a, sabÃ­a que me amaba...  Â¡Por eso la querÃ­a para Ã©l!}{Â¿Por quÃ© deberÃ­a morir?  Â¿Â¡Â¿POR QUÃ‰ DEBERÃA MORIR?!?  Â¡Por destruir mi vida y dejarme ciego, idiota!  Â¡Druella era mÃ­a!  Â¡MÃ­a, digo!  Ã‰l lo sabÃ­a, sabÃ­a que me amaba...  Â¡Por eso la querÃ­a para Ã©l!}{}{}{}{ }
+{108}{Â¿Te dejÃ³ ciego por una mujer?}{}{5}{}{112}{ }
+{110}{Â¿Vosotros luchar por mujer?}{}{-4}{}{112}{ }
 {111}{E:}{}{1}{}{0}{ }
-{112}{Él y yo siempre nos llevamos mal.  Pero un día él me retó a un duelo por la mano de ella.  ¡Yo estaba enfurecido!  ¡El muy cerdo pomposo!  Por orgullo, acepté, incluso a pesar de que ella no quería... No me podía imaginar lo realmente obsesionado que estaba él con Druella...}{Él y yo siempre nos llevamos mal.  Pero un día él me retó a un duelo por la mano de ella.  ¡Yo estaba enfurecido!  ¡El muy cerdo pomposo!  Por orgullo, acepté, incluso a pesar de que ella no quería... No me podía imaginar lo realmente obsesionado que estaba él con Druella...}{}{}{}{ }
-{113}{¿Cómo es que quedasteis ciego, pero no moristeis?}{}{5}{}{118}{ }
-{116}{¿Él dejar ciego en duelo?  No parecer justo.}{}{-4}{}{118}{ }
+{112}{Ã‰l y yo siempre nos llevamos mal.  Pero un dÃ­a Ã©l me retÃ³ a un duelo por la mano de ella.  Â¡Yo estaba enfurecido!  Â¡El muy cerdo pomposo!  Por orgullo, aceptÃ©, incluso a pesar de que ella no querÃ­a... No me podÃ­a imaginar lo realmente obsesionado que estaba Ã©l con Druella...}{Ã‰l y yo siempre nos llevamos mal.  Pero un dÃ­a Ã©l me retÃ³ a un duelo por la mano de ella.  Â¡Yo estaba enfurecido!  Â¡El muy cerdo pomposo!  Por orgullo, aceptÃ©, incluso a pesar de que ella no querÃ­a... No me podÃ­a imaginar lo realmente obsesionado que estaba Ã©l con Druella...}{}{}{}{ }
+{113}{Â¿CÃ³mo es que quedasteis ciego, pero no moristeis?}{}{5}{}{118}{ }
+{116}{Â¿Ã‰l dejar ciego en duelo?  No parecer justo.}{}{-4}{}{118}{ }
 {117}{E:}{}{1}{}{0}{ }
-{118}{Tuve un error de cálculo, y me venció.  Yo me rendí, y aun así él siguió... intentó obligarme a reconocer su destreza como luchador.  Cuando me negué, me dijo que se aseguraría de que yo nunca volviera a creerme a su altura.  Entonces me cegó con su espada.  El último sonido que escuché cuando el dolor me dejó inconsciente fue el grito de Druella.}{Tuve un error de cálculo, y me venció.  Yo me rendí, y aun así él siguió... intentó obligarme a reconocer su destreza como luchador.  Cuando me negué, me dijo que se aseguraría de que yo nunca volviera a creerme a su altura.  Entonces me cegó con su espada.  El último sonido que escuché cuando el dolor me dejó inconsciente fue el grito de Druella.}{}{}{}{ }
-{119}{¿Qué ocurrió entonces?}{}{5}{}{124}{ }
-{120}{¡Obtendré vuestra venganza!  ¿Qué queréis que os traiga como prueba?}{}{5}{}{134}{qu1105 2 }
-{121}{¿Entonces qué?}{}{-4}{}{124}{ }
-{122}{¡Yo coger a él por tú!}{}{-4}{}{134}{qu1105 2 }
-{124}{Mientras me curaba en la enfermería, desfigurado y ciego, mi odio hacia Pechofuerte se convirtió en una sed insaciable.  Me consume todos los días desde que me despierto.  Eres el instrumento que se me ha enviado.  ¡Serás mis ojos!}{Mientras me curaba en la enfermería, desfigurado y ciego, mi odio hacia Pechofuerte se convirtió en una sed insaciable.  Me consume todos los días desde que me despierto.  Eres el instrumento que se me ha enviado.  ¡Serás mis ojos!}{}{}{}{ }
-{125}{¡Obtendré la venganza en vuestro nombre! }{}{5}{}{134}{qu1105 2 }
-{126}{¡Yo coger a él por tú!}{}{-4}{}{134}{qu1105 2 }
-{127}{Es un oponente fuerte.  Tendré que pensármelo...}{}{5}{}{0}{ }
-{128}{Él hombre grande.  Yo no saber...  Volver luego.}{}{-4}{}{0}{ }
-{129}{Escuché rumores de que Druella escapó de sus garras.  Es el único pensamiento placentero que hay en mi vida.  Quizás la encuentres en tus viajes.  Agradecería noticias suyas, si las tienes.  [De repente revierte a su estado obsesivo...]  Por fin pagará por destruir nuestras vidas, Druella, mi amor.  ¡¡¡Por fin pagará!!! ¡...VE!  ¡¡¡Diezma a ese demonio llamado Garrick Pechofuerte y tráeme sus ojos!!!}{Escuché rumores de que Druella escapó de sus garras.  Es el único pensamiento placentero que hay en mi vida.  Quizás la encuentres en tus viajes.  Agradecería noticias suyas, si las tienes.  [De repente revierte a su estado obsesivo...]  Por fin pagará por destruir nuestras vidas, Druella, mi amor.  ¡¡¡Por fin pagará!!! ¡...VE!  ¡¡¡Diezma a ese demonio llamado Garrick Pechofuerte y tráeme sus ojos!!!}{}{}{}{ }
-{130}{¡Voy!}{}{5}{}{0}{ }
-{131}{¡Lo haré!  Tengo una pregunta antes de irme...}{}{5}{}{139}{ }
-{132}{¡Yo coger él!}{}{-4}{}{0}{ }
-{133}{¡Sí!  Pero yo preguntar primero...}{}{-4}{}{139}{ }
-{134}{[Riéndose entre dientes perversamente]  Tráeme sus ojos.  Eso será prueba suficiente de su muerte.}{[Riéndose entre dientes perversamente]  Tráeme sus ojos.  Eso será prueba suficiente de su muerte.}{}{}{}{ }
-{135}{Consideradlos vuestros. Sí se me permite, ¿qué le sucedió a Druella?}{}{5}{}{129}{ }
-{137}{¡Yo traer!  ¿Qué suceder a chica?}{}{-4}{}{129}{ }
+{118}{Tuve un error de cÃ¡lculo, y me venciÃ³.  Yo me rendÃ­, y aun asÃ­ Ã©l siguiÃ³... intentÃ³ obligarme a reconocer su destreza como luchador.  Cuando me neguÃ©, me dijo que se asegurarÃ­a de que yo nunca volviera a creerme a su altura.  Entonces me cegÃ³ con su espada.  El Ãºltimo sonido que escuchÃ© cuando el dolor me dejÃ³ inconsciente fue el grito de Druella.}{Tuve un error de cÃ¡lculo, y me venciÃ³.  Yo me rendÃ­, y aun asÃ­ Ã©l siguiÃ³... intentÃ³ obligarme a reconocer su destreza como luchador.  Cuando me neguÃ©, me dijo que se asegurarÃ­a de que yo nunca volviera a creerme a su altura.  Entonces me cegÃ³ con su espada.  El Ãºltimo sonido que escuchÃ© cuando el dolor me dejÃ³ inconsciente fue el grito de Druella.}{}{}{}{ }
+{119}{Â¿QuÃ© ocurriÃ³ entonces?}{}{5}{}{124}{ }
+{120}{Â¡ObtendrÃ© vuestra venganza!  Â¿QuÃ© querÃ©is que os traiga como prueba?}{}{5}{}{134}{qu1105 2 }
+{121}{Â¿Entonces quÃ©?}{}{-4}{}{124}{ }
+{122}{Â¡Yo coger a Ã©l por tÃº!}{}{-4}{}{134}{qu1105 2 }
+{124}{Mientras me curaba en la enfermerÃ­a, desfigurado y ciego, mi odio hacia Pechofuerte se convirtiÃ³ en una sed insaciable.  Me consume todos los dÃ­as desde que me despierto.  Eres el instrumento que se me ha enviado.  Â¡SerÃ¡s mis ojos!}{Mientras me curaba en la enfermerÃ­a, desfigurado y ciego, mi odio hacia Pechofuerte se convirtiÃ³ en una sed insaciable.  Me consume todos los dÃ­as desde que me despierto.  Eres el instrumento que se me ha enviado.  Â¡SerÃ¡s mis ojos!}{}{}{}{ }
+{125}{Â¡ObtendrÃ© la venganza en vuestro nombre! }{}{5}{}{134}{qu1105 2 }
+{126}{Â¡Yo coger a Ã©l por tÃº!}{}{-4}{}{134}{qu1105 2 }
+{127}{Es un oponente fuerte.  TendrÃ© que pensÃ¡rmelo...}{}{5}{}{0}{ }
+{128}{Ã‰l hombre grande.  Yo no saber...  Volver luego.}{}{-4}{}{0}{ }
+{129}{EscuchÃ© rumores de que Druella escapÃ³ de sus garras.  Es el Ãºnico pensamiento placentero que hay en mi vida.  QuizÃ¡s la encuentres en tus viajes.  AgradecerÃ­a noticias suyas, si las tienes.  [De repente revierte a su estado obsesivo...]  Por fin pagarÃ¡ por destruir nuestras vidas, Druella, mi amor.  Â¡Â¡Â¡Por fin pagarÃ¡!!! Â¡...VE!  Â¡Â¡Â¡Diezma a ese demonio llamado Garrick Pechofuerte y trÃ¡eme sus ojos!!!}{EscuchÃ© rumores de que Druella escapÃ³ de sus garras.  Es el Ãºnico pensamiento placentero que hay en mi vida.  QuizÃ¡s la encuentres en tus viajes.  AgradecerÃ­a noticias suyas, si las tienes.  [De repente revierte a su estado obsesivo...]  Por fin pagarÃ¡ por destruir nuestras vidas, Druella, mi amor.  Â¡Â¡Â¡Por fin pagarÃ¡!!! Â¡...VE!  Â¡Â¡Â¡Diezma a ese demonio llamado Garrick Pechofuerte y trÃ¡eme sus ojos!!!}{}{}{}{ }
+{130}{Â¡Voy!}{}{5}{}{0}{ }
+{131}{Â¡Lo harÃ©!  Tengo una pregunta antes de irme...}{}{5}{}{139}{ }
+{132}{Â¡Yo coger Ã©l!}{}{-4}{}{0}{ }
+{133}{Â¡SÃ­!  Pero yo preguntar primero...}{}{-4}{}{139}{ }
+{134}{[RiÃ©ndose entre dientes perversamente]  TrÃ¡eme sus ojos.  Eso serÃ¡ prueba suficiente de su muerte.}{[RiÃ©ndose entre dientes perversamente]  TrÃ¡eme sus ojos.  Eso serÃ¡ prueba suficiente de su muerte.}{}{}{}{ }
+{135}{Consideradlos vuestros. SÃ­ se me permite, Â¿quÃ© le sucediÃ³ a Druella?}{}{5}{}{129}{ }
+{137}{Â¡Yo traer!  Â¿QuÃ© suceder a chica?}{}{-4}{}{129}{ }
 {138}{E:}{}{1}{}{0}{ }
-{139}{¿Qué pasa?}{¿Qué pasa?}{}{}{}{ }
-{140}{¿Me entrenaréis para alcanzar la Maestría en Esquivar?}{}{5}{qb 1105 0, qb 1116 0}{75}{ }
-{143}{Mataré a Pechofuerte por vos. }{}{5}{qu1105 1}{134}{qu1105 2 }
-{144}{¡Tengo los ojos de vuestro enemigo!}{}{5}{qu1105 3, in5660, lf 15 0}{162}{ }
-{145}{Os he traído un regalo de Lady Druella.}{}{5}{in 3603, lf 14 0, qa 1115 1, qb 1115 2}{198}{ }
-{146}{¡Yo tener algo para tú...  de tu señora!}{}{-4}{in 3603, lf 14 0, qa 1115 1, qb 1115 2}{198}{ }
-{147}{¿Entrenar ahora a Maestría de esquivo?}{}{-4}{qb 1105 0, qb 1116 0}{75}{ }
-{149}{¡Yo coger Pechoduro por tú! }{}{-4}{qu1105 1}{134}{qu1105 2 }
-{150}{¡Yo tener ojos!  ¡Yo tener ojos!}{}{-4}{qu1105 3, in5660, lf 15 0}{162}{ }
+{139}{Â¿QuÃ© pasa?}{Â¿QuÃ© pasa?}{}{}{}{ }
+{140}{Â¿Me entrenarÃ©is para alcanzar la MaestrÃ­a en Esquivar?}{}{5}{qb 1105 0, qb 1116 0}{75}{ }
+{143}{MatarÃ© a Pechofuerte por vos. }{}{5}{qu1105 1}{134}{qu1105 2 }
+{144}{Â¡Tengo los ojos de vuestro enemigo!}{}{5}{qu1105 3, in5660, lf 15 0}{162}{ }
+{145}{Os he traÃ­do un regalo de Lady Druella.}{}{5}{in 3603, lf 14 0, qa 1115 1, qb 1115 2}{198}{ }
+{146}{Â¡Yo tener algo para tÃº...  de tu seÃ±ora!}{}{-4}{in 3603, lf 14 0, qa 1115 1, qb 1115 2}{198}{ }
+{147}{Â¿Entrenar ahora a MaestrÃ­a de esquivo?}{}{-4}{qb 1105 0, qb 1116 0}{75}{ }
+{149}{Â¡Yo coger Pechoduro por tÃº! }{}{-4}{qu1105 1}{134}{qu1105 2 }
+{150}{Â¡Yo tener ojos!  Â¡Yo tener ojos!}{}{-4}{qu1105 3, in5660, lf 15 0}{162}{ }
 {151}{E:}{}{1}{}{0}{ }
-{152}{Aún no he conseguido los ojos de Pechofuerte.}{}{5}{qu1105 2, ni5660}{157}{ }
-{153}{Yo no tener ojos todavía.}{}{-4}{qu1105 2, ni5660}{157}{ }
-{154}{Oh, eres tú, @pcname@.  ¡Me parecía haber reconocido tu hedor!}{Oh, eres tú, @pcname@.  ¡Me parecía haber reconocido tu perfume!}{}{}{}{ }
+{152}{AÃºn no he conseguido los ojos de Pechofuerte.}{}{5}{qu1105 2, ni5660}{157}{ }
+{153}{Yo no tener ojos todavÃ­a.}{}{-4}{qu1105 2, ni5660}{157}{ }
+{154}{Oh, eres tÃº, @pcname@.  Â¡Me parecÃ­a haber reconocido tu hedor!}{Oh, eres tÃº, @pcname@.  Â¡Me parecÃ­a haber reconocido tu perfume!}{}{}{}{ }
 {155}{Tengo una pregunta...}{}{5}{}{139}{ }
-{156}{¿Yo preguntar?}{}{-4}{}{139}{ }
-{157}{¡¿¡Entonces por qué estás aquí!?!  ¡No tengo nada para ti hasta que Pechofuerte esté muerto!  ¡¡¡MÁTALE!!!}{¡¿¡Entonces por qué estás aquí!?!  ¡No tengo nada para ti hasta que Pechofuerte esté muerto!  ¡¡¡MÁTALE!!!}{}{}{}{ }
+{156}{Â¿Yo preguntar?}{}{-4}{}{139}{ }
+{157}{Â¡Â¿Â¡Entonces por quÃ© estÃ¡s aquÃ­!?!  Â¡No tengo nada para ti hasta que Pechofuerte estÃ© muerto!  Â¡Â¡Â¡MÃTALE!!!}{Â¡Â¿Â¡Entonces por quÃ© estÃ¡s aquÃ­!?!  Â¡No tengo nada para ti hasta que Pechofuerte estÃ© muerto!  Â¡Â¡Â¡MÃTALE!!!}{}{}{}{ }
 {158}{K:}{}{1}{}{139}{ }
 {159}{E:}{}{1}{}{0}{ }
-{162}{[Empieza a reírse como un maniaco.]  ¡Sí!  ¡¡SÍ!!  ¡Sabía que serías capaz!  ¡Déjame cogerlos!}{[Empieza a reírse como un maniaco.]  ¡Sí!  ¡¡SÍ!!  ¡Sabía que serías capaz!  ¡Déjame cogerlos!}{}{}{}{lf 15 1 }
+{162}{[Empieza a reÃ­rse como un maniaco.]  Â¡SÃ­!  Â¡Â¡SÃ!!  Â¡SabÃ­a que serÃ­as capaz!  Â¡DÃ©jame cogerlos!}{[Empieza a reÃ­rse como un maniaco.]  Â¡SÃ­!  Â¡Â¡SÃ!!  Â¡SabÃ­a que serÃ­as capaz!  Â¡DÃ©jame cogerlos!}{}{}{}{lf 15 1 }
 {163}{Tomad, cogedlos.}{}{5}{}{167}{in 5660 }
-{164}{¡Por favor, llevaos estas inmundicias!}{}{5}{}{167}{in 5660 }
-{165}{Vale.  Aquí tener.}{}{-4}{}{167}{in 5660 }
-{166}{¡Tú coger cosa puaj puaj!}{}{-4}{}{167}{in 5660 }
-{167}{[Comienza a hablarles a los ojos.] ¡Sabía que obtendría mi desquite!  ¡Ahora has pagado por tus crímenes!  ¡La venganza es MÍA!  [Estruja con regocijo los ojos apretando sus puños, mientras ríe sin parar.]}{[Comienza a hablarles a los ojos.] ¡Sabía que obtendría mi desquite!  ¡Ahora has pagado por tus crímenes!  ¡La venganza es MÍA!  [Estruja con regocijo los ojos apretando sus puños, mientras ríe sin parar.]}{}{}{}{ }
-{168}{Ejem.  Sr. Chambers, ¿podríais entrenarme ahora?}{}{5}{}{170}{ }
-{169}{Ummm....  ¿Yo poder entrenar ya?}{}{-4}{}{170}{ }
-{170}{¡Sí, hijo mío!  ¡Lo que quieras por haber librado al mundo de esa vil criatura!  Matando a Pechofuerte, has demostrado tu capacidad en nuestro arte.  Permíteme que te conceda el título de Maestría en Esquivar.  Gracias.  Muchísimas gracias.}{¡Sí, señora!  ¡Lo que quieras por haber librado al mundo de esa vil criatura!  Matando a Pechofuerte, has demostrado tu capacidad en nuestro arte.  Permíteme que te conceda el título de Maestría en Esquivar.  Gracias.  Muchísimas gracias.}{}{}{}{tr1 3, qu1105 4, rq2163, rp1013 }
-{171}{Gracias.  Continuaré con mis aventuras...}{}{5}{}{-15}{ }
+{164}{Â¡Por favor, llevaos estas inmundicias!}{}{5}{}{167}{in 5660 }
+{165}{Vale.  AquÃ­ tener.}{}{-4}{}{167}{in 5660 }
+{166}{Â¡TÃº coger cosa puaj puaj!}{}{-4}{}{167}{in 5660 }
+{167}{[Comienza a hablarles a los ojos.] Â¡SabÃ­a que obtendrÃ­a mi desquite!  Â¡Ahora has pagado por tus crÃ­menes!  Â¡La venganza es MÃA!  [Estruja con regocijo los ojos apretando sus puÃ±os, mientras rÃ­e sin parar.]}{[Comienza a hablarles a los ojos.] Â¡SabÃ­a que obtendrÃ­a mi desquite!  Â¡Ahora has pagado por tus crÃ­menes!  Â¡La venganza es MÃA!  [Estruja con regocijo los ojos apretando sus puÃ±os, mientras rÃ­e sin parar.]}{}{}{}{ }
+{168}{Ejem.  Sr. Chambers, Â¿podrÃ­ais entrenarme ahora?}{}{5}{}{170}{ }
+{169}{Ummm....  Â¿Yo poder entrenar ya?}{}{-4}{}{170}{ }
+{170}{Â¡SÃ­, hijo mÃ­o!  Â¡Lo que quieras por haber librado al mundo de esa vil criatura!  Matando a Pechofuerte, has demostrado tu capacidad en nuestro arte.  PermÃ­teme que te conceda el tÃ­tulo de MaestrÃ­a en Esquivar.  Gracias.  MuchÃ­simas gracias.}{Â¡SÃ­, seÃ±ora!  Â¡Lo que quieras por haber librado al mundo de esa vil criatura!  Matando a Pechofuerte, has demostrado tu capacidad en nuestro arte.  PermÃ­teme que te conceda el tÃ­tulo de MaestrÃ­a en Esquivar.  Gracias.  MuchÃ­simas gracias.}{}{}{}{tr1 3, qu1105 4, rq2163, rp1013 }
+{171}{Gracias.  ContinuarÃ© con mis aventuras...}{}{5}{}{-15}{ }
 {172}{Ahora tengo que despacharte. No puede haber dos maestros.}{}{5}{}{}{co, fl 32}
-{173}{¡Traigo un regalo...  de Lady Druella!}{}{5}{ in3603, lf 14 0, qa1115 1, qb 1115 2}{198}{lf 14 1 }
+{173}{Â¡Traigo un regalo...  de Lady Druella!}{}{5}{ in3603, lf 14 0, qa1115 1, qb 1115 2}{198}{lf 14 1 }
 {175}{Gracias, Maestro.}{}{-4}{}{-15}{ }
-{176}{¡Yo tener algo para tú...  de tu señora!}{}{-4}{ in3603, lf 14 0, qa1115 1, qb 1115 2}{198}{lf 14 1 }
-{177}{Vale. ¡Ahora tú morir! ¡Sólo yo en Maestría!}{}{-4}{}{}{co, fl 32}
+{176}{Â¡Yo tener algo para tÃº...  de tu seÃ±ora!}{}{-4}{ in3603, lf 14 0, qa1115 1, qb 1115 2}{198}{lf 14 1 }
+{177}{Vale. Â¡Ahora tÃº morir! Â¡SÃ³lo yo en MaestrÃ­a!}{}{-4}{}{}{co, fl 32}
 {178}{E:}{}{1}{}{-15}{ }
-{179}{[Consigues esquivar su golpe con éxito.]  Veo que has alcanzado el nivel Hábil en nuestra especialidad...}{[Consigues esquivar su golpe con éxito.]  Veo que has alcanzado el nivel Hábil en nuestra especialidad...}{}{}{}{ }
-{180}{¡Os he dicho que sólo buscaba entrenamiento!}{}{5}{}{90}{ }
-{181}{¡Se acabó, ciego!  ¡Defiéndete!}{}{5}{}{}{co, fl 32}
-{183}{¡Hey!  ¡Hombre loco, yo sólo querer entrenar!}{}{-4}{}{90}{ }
-{184}{¡Tú intentar hacer daño!  ¡Yo dar!}{}{-4}{}{}{co, fl 32}
+{179}{[Consigues esquivar su golpe con Ã©xito.]  Veo que has alcanzado el nivel HÃ¡bil en nuestra especialidad...}{[Consigues esquivar su golpe con Ã©xito.]  Veo que has alcanzado el nivel HÃ¡bil en nuestra especialidad...}{}{}{}{ }
+{180}{Â¡Os he dicho que sÃ³lo buscaba entrenamiento!}{}{5}{}{90}{ }
+{181}{Â¡Se acabÃ³, ciego!  Â¡DefiÃ©ndete!}{}{5}{}{}{co, fl 32}
+{183}{Â¡Hey!  Â¡Hombre loco, yo sÃ³lo querer entrenar!}{}{-4}{}{90}{ }
+{184}{Â¡TÃº intentar hacer daÃ±o!  Â¡Yo dar!}{}{-4}{}{}{co, fl 32}
 {185}{E:}{}{1}{}{0}{ }
-{186}{[Eres alcanzado por el golpe sorprendentemente potente del hombre ciego.]  ¡Ja!  ¡Sabía que mentías!  ¡No tienes ni por asomo la habilidad requerida para entrenar para alcanzar la Maestría, tienes que ser un espía!  ¡Déjame, o afronta las consecuencias!}{[Eres alcanzada por el golpe sorprendentemente potente del hombre ciego.]  ¡Ja!  ¡Sabía que mentías!  ¡No tienes ni por asomo la habilidad requerida para entrenar para alcanzar la Maestría, tienes que ser una espía!  ¡Déjame, o afronta las consecuencias!}{}{}{}{ }
-{187}{¡Se acabó, estáis loco!  ¡Me voy!}{}{5}{}{40}{ }
+{186}{[Eres alcanzado por el golpe sorprendentemente potente del hombre ciego.]  Â¡Ja!  Â¡SabÃ­a que mentÃ­as!  Â¡No tienes ni por asomo la habilidad requerida para entrenar para alcanzar la MaestrÃ­a, tienes que ser un espÃ­a!  Â¡DÃ©jame, o afronta las consecuencias!}{[Eres alcanzada por el golpe sorprendentemente potente del hombre ciego.]  Â¡Ja!  Â¡SabÃ­a que mentÃ­as!  Â¡No tienes ni por asomo la habilidad requerida para entrenar para alcanzar la MaestrÃ­a, tienes que ser una espÃ­a!  Â¡DÃ©jame, o afronta las consecuencias!}{}{}{}{ }
+{187}{Â¡Se acabÃ³, estÃ¡is loco!  Â¡Me voy!}{}{5}{}{40}{ }
 {188}{Vas a pagar por eso, ciego...}{}{5}{}{}{co, fl 32}
-{189}{¡Tú pirado!  ¡Yo marchar!}{}{-4}{}{40}{ }
-{190}{¡Hey!  ¡Tú pegar yo!  ¡Ahora yo pegar tú!}{}{-4}{}{}{co, fl 32}
-{191}{[Intentas esquivar el golpe, fracasas aunque por poco por la rapidez sorprendente del ciego]  Hmmm...  Veo que has alcanzado el nivel Hábil en el arte de Esquivar.  Aunque tu habilidad no es aún la adecuada para la Maestría.  Mejora, y entonces quizás te entrene.}{[Intentas esquivar el golpe, fracasas aunque por poco por la rapidez sorprendente del ciego]  Hmmm...  Veo que has alcanzado el nivel Hábil en el arte de Esquivar.  Aunque tu habilidad no es aún la adecuada para la Maestría.  Mejora, y entonces quizás te entrene.}{}{}{}{ }
-{192}{Mejoraré, y volveré.}{}{5}{}{0}{ }
-{193}{¡Se acabó, ciego!  ¡Defiéndete!}{}{5}{}{}{co, fl 32}
-{195}{Yo mejorar.  Después volver.}{}{-4}{}{0}{ }
-{196}{¡Tu intentar hacer daño!  ¡Yo dar!}{}{-4}{}{}{co, fl 32}
+{189}{Â¡TÃº pirado!  Â¡Yo marchar!}{}{-4}{}{40}{ }
+{190}{Â¡Hey!  Â¡TÃº pegar yo!  Â¡Ahora yo pegar tÃº!}{}{-4}{}{}{co, fl 32}
+{191}{[Intentas esquivar el golpe, fracasas aunque por poco por la rapidez sorprendente del ciego]  Hmmm...  Veo que has alcanzado el nivel HÃ¡bil en el arte de Esquivar.  Aunque tu habilidad no es aÃºn la adecuada para la MaestrÃ­a.  Mejora, y entonces quizÃ¡s te entrene.}{[Intentas esquivar el golpe, fracasas aunque por poco por la rapidez sorprendente del ciego]  Hmmm...  Veo que has alcanzado el nivel HÃ¡bil en el arte de Esquivar.  Aunque tu habilidad no es aÃºn la adecuada para la MaestrÃ­a.  Mejora, y entonces quizÃ¡s te entrene.}{}{}{}{ }
+{192}{MejorarÃ©, y volverÃ©.}{}{5}{}{0}{ }
+{193}{Â¡Se acabÃ³, ciego!  Â¡DefiÃ©ndete!}{}{5}{}{}{co, fl 32}
+{195}{Yo mejorar.  DespuÃ©s volver.}{}{-4}{}{0}{ }
+{196}{Â¡Tu intentar hacer daÃ±o!  Â¡Yo dar!}{}{-4}{}{}{co, fl 32}
 {197}{E:}{}{1}{}{0}{ }
-{198}{¡Lady Druella!  ¡La has visto!  ¿Qué ha enviado?}{¡Lady Druella!  ¡La has visto!  ¿Qué ha enviado?}{}{}{}{ }
-{199}{Una poción.  ¡Me ha dicho que os devolverá la vista!}{}{5}{ gf2291 1}{203}{ }
-{200}{Porción.  ¡Hacer tú ver de nuevo!}{}{-4}{gf2291 1}{203}{ }
-{201}{Una poción.  ¡Me ha dicho que os devolverá la vista!}{}{5}{gf2291 0}{-10}{ }
-{202}{Porción.  ¡Hacer tú ver de nuevo!}{}{-4}{ gf2291 0}{-10}{ }
-{203}{¡¿Recuperar mi vista?!  ¿Cómo la ha conseguido?  ¿Es una tomadura de pelo?}{¡¿Recuperar mi vista?!  ¿Cómo la ha conseguido?  ¿Es una tomadura de pelo?}{}{}{}{ }
-{204}{Garrick intentó chantajearla para que se casase con él.}{}{5}{}{206}{ }
-{205}{Guarrik intentar ella casar así devolver tú ojos.}{}{-4}{}{206}{ }
-{206}{¡Esa bestia malvada y astuta!  ¿Es que no tienen fin las atrocidades de las que era capaz?  Has hecho bien en librar al mundo de su presencia.  ¿A qué esperas?  ¡Dame la poción!}{¡Esa bestia malvada y astuta!  ¿Es que no tienen fin las atrocidades de las que era capaz?  Has hecho bien en librar al mundo de su presencia.  ¿A qué esperas?  ¡Dame la poción!}{}{}{}{ }
-{207}{Tomad.  Bebéosla.}{}{5}{}{-10}{ }
+{198}{Â¡Lady Druella!  Â¡La has visto!  Â¿QuÃ© ha enviado?}{Â¡Lady Druella!  Â¡La has visto!  Â¿QuÃ© ha enviado?}{}{}{}{ }
+{199}{Una pociÃ³n.  Â¡Me ha dicho que os devolverÃ¡ la vista!}{}{5}{ gf2291 1}{203}{ }
+{200}{PorciÃ³n.  Â¡Hacer tÃº ver de nuevo!}{}{-4}{gf2291 1}{203}{ }
+{201}{Una pociÃ³n.  Â¡Me ha dicho que os devolverÃ¡ la vista!}{}{5}{gf2291 0}{-10}{ }
+{202}{PorciÃ³n.  Â¡Hacer tÃº ver de nuevo!}{}{-4}{ gf2291 0}{-10}{ }
+{203}{Â¡Â¿Recuperar mi vista?!  Â¿CÃ³mo la ha conseguido?  Â¿Es una tomadura de pelo?}{Â¡Â¿Recuperar mi vista?!  Â¿CÃ³mo la ha conseguido?  Â¿Es una tomadura de pelo?}{}{}{}{ }
+{204}{Garrick intentÃ³ chantajearla para que se casase con Ã©l.}{}{5}{}{206}{ }
+{205}{Guarrik intentar ella casar asÃ­ devolver tÃº ojos.}{}{-4}{}{206}{ }
+{206}{Â¡Esa bestia malvada y astuta!  Â¿Es que no tienen fin las atrocidades de las que era capaz?  Has hecho bien en librar al mundo de su presencia.  Â¿A quÃ© esperas?  Â¡Dame la pociÃ³n!}{Â¡Esa bestia malvada y astuta!  Â¿Es que no tienen fin las atrocidades de las que era capaz?  Has hecho bien en librar al mundo de su presencia.  Â¿A quÃ© esperas?  Â¡Dame la pociÃ³n!}{}{}{}{ }
+{207}{Tomad.  BebÃ©osla.}{}{5}{}{-10}{ }
 {209}{Tomar.  Beber. }{}{-4}{}{-10}{ }
-{211}{¡Puedo ver!  ¡Puedo ver!  ¡Alabados sean los dioses!  ¡No había oído hablar nunca de semejante magia!  ¡Ese monstruo ha debido de pagar mucho por este trago!  ¡Oh, bendito seas!  Por favor...  ¿Y Druella?}{¡Puedo ver!  ¡Puedo ver!  ¡Alabados sean los dioses!  ¡No había oído hablar nunca de semejante magia!  ¡Ese monstruo ha debido de pagar mucho por este trago!  ¡Oh, bendito seas!  Por favor...  ¿Y Druella?}{}{}{}{gf 2292 1, qu 1115 4, in 3603, al +100, fp }
-{212}{Está en Dernholm... no estaba segura de si todavía la amabais.}{}{5}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
-{213}{Se casó con Sir Garrick a cambio de que él os devolviese la vista.}{}{5}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
-{214}{Me temo que está muerta. Os amó hasta el final.}{}{5}{gf2290 1}{229}{ }
-{215}{Era un fastidio. La maté, como voy a hacer ahora contigo.}{}{5}{gf2290 1}{}{co, fl 234}
-{216}{Ella esperar en Dernholm.  No saber si todavía tú amar.}{}{-4}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
-{217}{Estar en Dernholm, casar con Sir Guarrik, así tú poder ver.}{}{-4}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
-{218}{Yo sentir.  Ella amar tú hasta muerte...}{}{-4}{gf2290 1}{229}{ }
-{219}{Ella molestar.  ¡Yo matar ella, como ahora matar tú!}{}{-4}{gf2290 1}{}{co, fl 234}
-{220}{Mi amor por ella nunca ha vacilado.  ¡Me voy de inmediato!  Gracias por todo lo que has hecho por nosotros.  Eres un guerrero honorable.  ¡Que los dioses te bendigan en tu camino!  ¡Adiós!}{Mi amor por ella nunca ha vacilado.  ¡Me voy de inmediato!  Gracias por todo lo que has hecho por nosotros.  Eres una guerrera honorable.  ¡Que los dioses te bendigan en tu camino!  ¡Adiós!}{}{}{}{ }
-{221}{Adiós.}{}{5}{}{-15}{ }
-{222}{Hay una cosa que podríais hacer por mí.... Maestro en Esquivar...}{}{5}{sk1 18, tr 1 2, tr 1 -2, gf2291 1, qu 1105 0}{350}{ }
-{223}{Debo comunicaros que Sir Garrick está muerto. Tengo sus ojos.}{}{5}{lf 15 0, in 5660, qu 1105 3}{162}{ }
-{224}{Ahora que va a ser un combate justo... ¡Te mataré!}{}{5}{}{}{co, fl 32}
-{225}{¡Guarrik muerto! ¡Yo tener sus oojoooos!}{}{-4}{lf 15 0, in 5660, qu 1105 3}{162}{ }
-{226}{Sí. Yo muchos nervios. Yo querer aprender Maestro de Esquivo.}{}{-4}{sk1 18, tr 1 2, tr 1 -2, gf2291 1, qu 1105 0}{350}{ }
-{227}{A-diós.}{}{-4}{}{-15}{ }
-{228}{¡¡Ahora que tú poder ver yo matar tú!!}{}{-4}{}{}{co, fl 32}
-{229}{¡NOOOOO!  ¡Dime que no es cierto!  ¡Oh!  ¡Qué precio el de esta visión!  ¡Qué precio!  ¡Devolvería mi vista ahora mismo por que ella estuviese viva!  [Su cuerpo se sacude con sollozos de dolor]  Por favor...  déjame llorar mi pérdida en soledad.}{¡NOOOOO!  ¡Dime que no es cierto!  ¡Oh!  ¡Qué precio el de esta visión!  ¡Qué precio!  ¡Devolvería mi vista ahora mismo por que ella estuviese viva!  [Su cuerpo se sacude con sollozos de dolor]  Por favor...  déjame llorar mi pérdida en soledad.}{}{}{}{ }
-{230}{Lo siento, Adkin.  Me voy.  Adiós.}{}{5}{}{0}{ }
-{231}{Veamos si eres tan fácil de matar como ella...}{}{5}{}{}{co, fl 234}
-{232}{Yo sentir A'ken.  A-diós.}{}{-4}{}{0}{ }
-{233}{Yo ver si tú fácil de matar como ella.  ¿Tú gritar como chica?}{}{-4}{}{}{co, fl 234}
-{234}{¡¿¡Qué!?!  ¡Tú!  ¡Cómo te atreves a volver para regodearte!  ¡Obtendré mi venganza contigo!}{¡¿¡Qué!?!  ¡Tú!  ¡Cómo te atreves a volver para regodearte!  ¡Obtendré mi venganza contigo!}{}{}{}{ }
+{211}{Â¡Puedo ver!  Â¡Puedo ver!  Â¡Alabados sean los dioses!  Â¡No habÃ­a oÃ­do hablar nunca de semejante magia!  Â¡Ese monstruo ha debido de pagar mucho por este trago!  Â¡Oh, bendito seas!  Por favor...  Â¿Y Druella?}{Â¡Puedo ver!  Â¡Puedo ver!  Â¡Alabados sean los dioses!  Â¡No habÃ­a oÃ­do hablar nunca de semejante magia!  Â¡Ese monstruo ha debido de pagar mucho por este trago!  Â¡Oh, bendito seas!  Por favor...  Â¿Y Druella?}{}{}{}{gf 2292 1, qu 1115 4, in 3603, al +100, fp }
+{212}{EstÃ¡ en Dernholm... no estaba segura de si todavÃ­a la amabais.}{}{5}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{213}{Se casÃ³ con Sir Garrick a cambio de que Ã©l os devolviese la vista.}{}{5}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{214}{Me temo que estÃ¡ muerta. Os amÃ³ hasta el final.}{}{5}{gf2290 1}{229}{ }
+{215}{Era un fastidio. La matÃ©, como voy a hacer ahora contigo.}{}{5}{gf2290 1}{}{co, fl 234}
+{216}{Ella esperar en Dernholm.  No saber si todavÃ­a tÃº amar.}{}{-4}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{217}{Estar en Dernholm, casar con Sir Guarrik, asÃ­ tÃº poder ver.}{}{-4}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{218}{Yo sentir.  Ella amar tÃº hasta muerte...}{}{-4}{gf2290 1}{229}{ }
+{219}{Ella molestar.  Â¡Yo matar ella, como ahora matar tÃº!}{}{-4}{gf2290 1}{}{co, fl 234}
+{220}{Mi amor por ella nunca ha vacilado.  Â¡Me voy de inmediato!  Gracias por todo lo que has hecho por nosotros.  Eres un guerrero honorable.  Â¡Que los dioses te bendigan en tu camino!  Â¡AdiÃ³s!}{Mi amor por ella nunca ha vacilado.  Â¡Me voy de inmediato!  Gracias por todo lo que has hecho por nosotros.  Eres una guerrera honorable.  Â¡Que los dioses te bendigan en tu camino!  Â¡AdiÃ³s!}{}{}{}{ }
+{221}{AdiÃ³s.}{}{5}{}{-15}{ }
+{222}{Hay una cosa que podrÃ­ais hacer por mÃ­.... Maestro en Esquivar...}{}{5}{sk1 18, tr 1 2, tr 1 -2, gf2291 1, qu 1105 0}{350}{ }
+{223}{Debo comunicaros que Sir Garrick estÃ¡ muerto. Tengo sus ojos.}{}{5}{lf 15 0, in 5660, qu 1105 3}{162}{ }
+{224}{Ahora que va a ser un combate justo... Â¡Te matarÃ©!}{}{5}{}{}{co, fl 32}
+{225}{Â¡Guarrik muerto! Â¡Yo tener sus oojoooos!}{}{-4}{lf 15 0, in 5660, qu 1105 3}{162}{ }
+{226}{SÃ­. Yo muchos nervios. Yo querer aprender Maestro de Esquivo.}{}{-4}{sk1 18, tr 1 2, tr 1 -2, gf2291 1, qu 1105 0}{350}{ }
+{227}{A-diÃ³s.}{}{-4}{}{-15}{ }
+{228}{Â¡Â¡Ahora que tÃº poder ver yo matar tÃº!!}{}{-4}{}{}{co, fl 32}
+{229}{Â¡NOOOOO!  Â¡Dime que no es cierto!  Â¡Oh!  Â¡QuÃ© precio el de esta visiÃ³n!  Â¡QuÃ© precio!  Â¡DevolverÃ­a mi vista ahora mismo por que ella estuviese viva!  [Su cuerpo se sacude con sollozos de dolor]  Por favor...  dÃ©jame llorar mi pÃ©rdida en soledad.}{Â¡NOOOOO!  Â¡Dime que no es cierto!  Â¡Oh!  Â¡QuÃ© precio el de esta visiÃ³n!  Â¡QuÃ© precio!  Â¡DevolverÃ­a mi vista ahora mismo por que ella estuviese viva!  [Su cuerpo se sacude con sollozos de dolor]  Por favor...  dÃ©jame llorar mi pÃ©rdida en soledad.}{}{}{}{ }
+{230}{Lo siento, Adkin.  Me voy.  AdiÃ³s.}{}{5}{}{0}{ }
+{231}{Veamos si eres tan fÃ¡cil de matar como ella...}{}{5}{}{}{co, fl 234}
+{232}{Yo sentir A'ken.  A-diÃ³s.}{}{-4}{}{0}{ }
+{233}{Yo ver si tÃº fÃ¡cil de matar como ella.  Â¿TÃº gritar como chica?}{}{-4}{}{}{co, fl 234}
+{234}{Â¡Â¿Â¡QuÃ©!?!  Â¡TÃº!  Â¡CÃ³mo te atreves a volver para regodearte!  Â¡ObtendrÃ© mi venganza contigo!}{Â¡Â¿Â¡QuÃ©!?!  Â¡TÃº!  Â¡CÃ³mo te atreves a volver para regodearte!  Â¡ObtendrÃ© mi venganza contigo!}{}{}{}{ }
 {235}{}{}{}{}{}{ }
 {236}{}{}{}{}{}{ }
 {237}{}{}{}{}{}{ }
 {238}{}{}{}{}{}{ }
 {239}{}{}{}{}{}{ }
-{240}{¡Lady Druella!  ¡La has visto!  ¿Qué ha enviado?}{¡Lady Druella!  ¡La has visto!  ¿Qué ha enviado?}{}{}{}{ }
-{241}{Una poción.  ¡Me ha dicho que os devolverá la vista!}{}{5}{}{-10}{ }
-{242}{Porción.  ¡Hacer tú ver de nuevo! Tomar. Beber esto.}{}{-4}{}{-10}{ }
+{240}{Â¡Lady Druella!  Â¡La has visto!  Â¿QuÃ© ha enviado?}{Â¡Lady Druella!  Â¡La has visto!  Â¿QuÃ© ha enviado?}{}{}{}{ }
+{241}{Una pociÃ³n.  Â¡Me ha dicho que os devolverÃ¡ la vista!}{}{5}{}{-10}{ }
+{242}{PorciÃ³n.  Â¡Hacer tÃº ver de nuevo! Tomar. Beber esto.}{}{-4}{}{-10}{ }
 {244}{}{}{}{}{}{ }
 {245}{}{}{}{}{}{ }
 {246}{}{}{}{}{}{ }
 {247}{}{}{}{}{}{ }
 {248}{}{}{}{}{}{ }
 {249}{}{}{}{}{}{ }
-{252}{[Piensa un momento.]... Sus ojos.  [Ríe perversamente]  Sí.  ¡Sus ojos!  ¡Esa es la prueba que quiero! Tráeme los ojos de Sir Garrick Pechofuerte, y te enseñaré la Maestría en Esquivar.}{[Piensa un momento.]... Sus ojos.  [Ríe perversamente]  Sí.  ¡Sus ojos!  ¡Esa es la prueba que quiero! Tráeme los ojos de Sir Garrick Pechofuerte, y te enseñaré la Maestría en Esquivar.}{}{}{}{ }
-{253}{Volveré con ellos en breve.}{}{5}{}{0}{qu1116 2 }
-{254}{Lo siento.  No deseo matarle.  Adiós.}{}{5}{}{0}{ }
+{252}{[Piensa un momento.]... Sus ojos.  [RÃ­e perversamente]  SÃ­.  Â¡Sus ojos!  Â¡Esa es la prueba que quiero! TrÃ¡eme los ojos de Sir Garrick Pechofuerte, y te enseÃ±arÃ© la MaestrÃ­a en Esquivar.}{[Piensa un momento.]... Sus ojos.  [RÃ­e perversamente]  SÃ­.  Â¡Sus ojos!  Â¡Esa es la prueba que quiero! TrÃ¡eme los ojos de Sir Garrick Pechofuerte, y te enseÃ±arÃ© la MaestrÃ­a en Esquivar.}{}{}{}{ }
+{253}{VolverÃ© con ellos en breve.}{}{5}{}{0}{qu1116 2 }
+{254}{Lo siento.  No deseo matarle.  AdiÃ³s.}{}{5}{}{0}{ }
 {255}{Yo ir por ellos.  Volver pronto.}{}{-4}{}{0}{qu1116 2 }
-{256}{No.  Yo no querer matar Sir Guarrik.  A-diós.}{}{-4}{}{0}{ }
-{257}{[Empieza a reírse como un maníaco.]  ¡Sí!  ¡¡SÍ!!  ¡Sabía que serías capaz!  ¡Déjame cogerlos!}{[Empieza a reírse como un maníaco.]  ¡Sí!  ¡¡SÍ!!  ¡Sabía que serías capaz!  ¡Déjame cogerlos!}{}{}{}{lf 15 1 }
+{256}{No.  Yo no querer matar Sir Guarrik.  A-diÃ³s.}{}{-4}{}{0}{ }
+{257}{[Empieza a reÃ­rse como un manÃ­aco.]  Â¡SÃ­!  Â¡Â¡SÃ!!  Â¡SabÃ­a que serÃ­as capaz!  Â¡DÃ©jame cogerlos!}{[Empieza a reÃ­rse como un manÃ­aco.]  Â¡SÃ­!  Â¡Â¡SÃ!!  Â¡SabÃ­a que serÃ­as capaz!  Â¡DÃ©jame cogerlos!}{}{}{}{lf 15 1 }
 {258}{Tomad, cogedlos.}{}{5}{}{262}{in 5660 }
-{259}{¡Por favor, llevaos estas inmundicias!}{}{5}{}{262}{in 5660 }
-{260}{Vale.  Aquí tener.}{}{-4}{}{262}{in 5660 }
-{261}{¡Tú coger cosas puaj puaj!}{}{-4}{}{262}{in 5660 }
-{262}{[Comienza a hablarles a los ojos.] ¡Sabía que me desquitaría!  ¡Ahora has pagado por tus crímenes!  ¡La venganza es MÍA!  [Estruja con regocijo los ojos apretando sus puños, sin parar de reír.]}{[Comienza a hablarles a los ojos.] ¡Sabía que me desquitaría!  ¡Ahora has pagado por tus crímenes!  ¡La venganza es MÍA!  [Estruja con regocijo los ojos apretando sus puños, sin parar de reír.]}{}{}{}{ }
-{263}{Ejem.  Adkin, ¿podéis entrenarme ahora?}{}{5}{sk1 18, tr 1 2, tr 1 -2}{271}{ }
-{264}{Hmm....  ¿Tú entrenar yo ahora?}{}{-4}{sk1 18, tr 1 2, tr 1 -2}{271}{ }
-{265}{Ejem.  Adkin, ¿podéis entrenarme ahora?}{}{5}{sk1 -17, tr 1 2, tr 1 -2}{285}{ }
-{266}{Hmm....  ¿Tú entrenar yo ahora?}{}{-4}{sk1 -17, tr 1 2, tr 1 -2}{285}{ }
-{267}{Ejem.  Adkin, ¿podéis entrenarme ahora?}{}{5}{tr 1 -1}{285}{ }
-{268}{Hmm....  ¿Tú entrenar yo ahora?}{}{-4}{tr 1 -1}{285}{ }
-{271}{¡Sí, hijo mío!  ¡Lo que quieras por haber librado al mundo de esa vil criatura!  Matando a Pechofuerte, has probado tu capacidad en nuestro arte.  Permíteme que te conceda el título de Maestría en Esquivar.  Gracias.  Muchísimas gracias...  ¿Y qué hay de mi amada Druella?}{¡Sí, hija mía!  ¡Lo que quieras por haber librado al mundo de esa vil criatura!  Matando a Pechofuerte, has probado tu capacidad en nuestro arte.  Permíteme que te conceda el título de Maestría en Esquivar.  Gracias.  Muchísimas gracias...  ¿Y qué hay de mi amada Druella?}{}{}{}{tr1 3, qu1116 4, Rq2163, rp1013 }
-{272}{Está en Dernholm... no estaba segura de si aún la amabais.}{}{5}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
-{273}{Se casó con Sir Garrick, a cambio de que él os devolviese la vista.}{}{5}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
-{274}{Me temo que está muerta. Os amó hasta el final.}{}{5}{gf2290 1}{229}{ }
-{275}{Era un fastidio. La maté, como voy a hacer contigo.}{}{5}{gf2290 1}{}{co, fl 234}
-{276}{Ella esperar en Dernholm.  No saber si tú amar todavía.}{}{-4}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
-{277}{Estar en Dernholm, casar con Sir Guarrik, así tú poder ver.}{}{-4}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
-{278}{Yo sentir.  Ella amar tú hasta muerte...}{}{-4}{gf2290 1}{229}{ }
-{279}{Ella molestar.  ¡Yo matar ella, como ahora matar tú!}{}{-4}{gf2290 1}{}{co, fl 234}
-{280}{Estoy muy especializado.  No puedo ayudarte hasta que hayas completado tus entrenamientos como Aprendiz y Hábil, y hayas practicado lo suficiente para ser digno del entrenamiento para alcanzar la Maestría.  Lo siento.  Pero eso es todo lo que tengo que ofrecer...}{Estoy muy especializado.  No puedo entrenarte hasta que hayas completado tus entrenamientos como Aprendiz y Hábil, y hayas practicado lo suficiente para ser digna del entrenamiento para alcanzar la Maestría.  Lo siento.  Pero eso es todo lo que tengo que ofrecer...}{}{}{}{ }
-{281}{Desarrollaré mis habilidades. ¿Cuál será la prueba de su muerte?}{}{5}{}{252}{qu1116 2 }
-{283}{Yo volver mejor.  Yo matar él.  ¿Qué prueba querer de muerte?}{}{-4}{}{252}{qu1116 2 }
+{259}{Â¡Por favor, llevaos estas inmundicias!}{}{5}{}{262}{in 5660 }
+{260}{Vale.  AquÃ­ tener.}{}{-4}{}{262}{in 5660 }
+{261}{Â¡TÃº coger cosas puaj puaj!}{}{-4}{}{262}{in 5660 }
+{262}{[Comienza a hablarles a los ojos.] Â¡SabÃ­a que me desquitarÃ­a!  Â¡Ahora has pagado por tus crÃ­menes!  Â¡La venganza es MÃA!  [Estruja con regocijo los ojos apretando sus puÃ±os, sin parar de reÃ­r.]}{[Comienza a hablarles a los ojos.] Â¡SabÃ­a que me desquitarÃ­a!  Â¡Ahora has pagado por tus crÃ­menes!  Â¡La venganza es MÃA!  [Estruja con regocijo los ojos apretando sus puÃ±os, sin parar de reÃ­r.]}{}{}{}{ }
+{263}{Ejem.  Adkin, Â¿podÃ©is entrenarme ahora?}{}{5}{sk1 18, tr 1 2, tr 1 -2}{271}{ }
+{264}{Hmm....  Â¿TÃº entrenar yo ahora?}{}{-4}{sk1 18, tr 1 2, tr 1 -2}{271}{ }
+{265}{Ejem.  Adkin, Â¿podÃ©is entrenarme ahora?}{}{5}{sk1 -17, tr 1 2, tr 1 -2}{285}{ }
+{266}{Hmm....  Â¿TÃº entrenar yo ahora?}{}{-4}{sk1 -17, tr 1 2, tr 1 -2}{285}{ }
+{267}{Ejem.  Adkin, Â¿podÃ©is entrenarme ahora?}{}{5}{tr 1 -1}{285}{ }
+{268}{Hmm....  Â¿TÃº entrenar yo ahora?}{}{-4}{tr 1 -1}{285}{ }
+{271}{Â¡SÃ­, hijo mÃ­o!  Â¡Lo que quieras por haber librado al mundo de esa vil criatura!  Matando a Pechofuerte, has probado tu capacidad en nuestro arte.  PermÃ­teme que te conceda el tÃ­tulo de MaestrÃ­a en Esquivar.  Gracias.  MuchÃ­simas gracias...  Â¿Y quÃ© hay de mi amada Druella?}{Â¡SÃ­, hija mÃ­a!  Â¡Lo que quieras por haber librado al mundo de esa vil criatura!  Matando a Pechofuerte, has probado tu capacidad en nuestro arte.  PermÃ­teme que te conceda el tÃ­tulo de MaestrÃ­a en Esquivar.  Gracias.  MuchÃ­simas gracias...  Â¿Y quÃ© hay de mi amada Druella?}{}{}{}{tr1 3, qu1116 4, Rq2163, rp1013 }
+{272}{EstÃ¡ en Dernholm... no estaba segura de si aÃºn la amabais.}{}{5}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{273}{Se casÃ³ con Sir Garrick, a cambio de que Ã©l os devolviese la vista.}{}{5}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{274}{Me temo que estÃ¡ muerta. Os amÃ³ hasta el final.}{}{5}{gf2290 1}{229}{ }
+{275}{Era un fastidio. La matÃ©, como voy a hacer contigo.}{}{5}{gf2290 1}{}{co, fl 234}
+{276}{Ella esperar en Dernholm.  No saber si tÃº amar todavÃ­a.}{}{-4}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{277}{Estar en Dernholm, casar con Sir Guarrik, asÃ­ tÃº poder ver.}{}{-4}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{278}{Yo sentir.  Ella amar tÃº hasta muerte...}{}{-4}{gf2290 1}{229}{ }
+{279}{Ella molestar.  Â¡Yo matar ella, como ahora matar tÃº!}{}{-4}{gf2290 1}{}{co, fl 234}
+{280}{Estoy muy especializado.  No puedo ayudarte hasta que hayas completado tus entrenamientos como Aprendiz y HÃ¡bil, y hayas practicado lo suficiente para ser digno del entrenamiento para alcanzar la MaestrÃ­a.  Lo siento.  Pero eso es todo lo que tengo que ofrecer...}{Estoy muy especializado.  No puedo entrenarte hasta que hayas completado tus entrenamientos como Aprendiz y HÃ¡bil, y hayas practicado lo suficiente para ser digna del entrenamiento para alcanzar la MaestrÃ­a.  Lo siento.  Pero eso es todo lo que tengo que ofrecer...}{}{}{}{ }
+{281}{DesarrollarÃ© mis habilidades. Â¿CuÃ¡l serÃ¡ la prueba de su muerte?}{}{5}{}{252}{qu1116 2 }
+{283}{Yo volver mejor.  Yo matar Ã©l.  Â¿QuÃ© prueba querer de muerte?}{}{-4}{}{252}{qu1116 2 }
 {284}{E:}{}{1}{}{0}{ }
-{285}{Estoy muy especializado.  No puedo ayudarte hasta que hayas completado tus entrenamientos como Aprendiz y Hábil, y hayas practicado lo suficiente para ser digno del entrenamiento para alcanzar la Maestría.  Lo siento. Vuelve a mí cuando hayas desarrollado tu habilidad.  Te entrenaré.}{Estoy muy especializado.  No puedo entrenarte hasta que hayas completado tus entrenamientos como Aprendiz y Hábil, y hayas practicado lo suficiente para ser digna del entrenamiento para alcanzar la Maestría.  Lo siento. Vuelve a mí cuando hayas desarrollado tu habilidad.  Te entrenaré.}{}{}{}{ }
-{286}{Mejoraré, y volveré.}{}{5}{}{0}{ }
-{288}{Yo hacer mejor.  Después volver.}{}{-4}{}{0}{ }
+{285}{Estoy muy especializado.  No puedo ayudarte hasta que hayas completado tus entrenamientos como Aprendiz y HÃ¡bil, y hayas practicado lo suficiente para ser digno del entrenamiento para alcanzar la MaestrÃ­a.  Lo siento. Vuelve a mÃ­ cuando hayas desarrollado tu habilidad.  Te entrenarÃ©.}{Estoy muy especializado.  No puedo entrenarte hasta que hayas completado tus entrenamientos como Aprendiz y HÃ¡bil, y hayas practicado lo suficiente para ser digna del entrenamiento para alcanzar la MaestrÃ­a.  Lo siento. Vuelve a mÃ­ cuando hayas desarrollado tu habilidad.  Te entrenarÃ©.}{}{}{}{ }
+{286}{MejorarÃ©, y volverÃ©.}{}{5}{}{0}{ }
+{288}{Yo hacer mejor.  DespuÃ©s volver.}{}{-4}{}{0}{ }
 {289}{E:}{}{1}{}{0}{ }
 {292}{}{}{}{}{}{ }
 {293}{}{}{}{}{}{ }
 {294}{}{}{}{}{}{ }
 {295}{}{}{}{}{}{ }
-{296}{¡Sí, hijo mío!  ¡Lo que quieras por haber librado al mundo de esa vil criatura!  Matando a Pechofuerte, has probado tu capacidad como luchador.  Cuando quieras... Espero que pronto...  en cuanto estés listo para aprender, te concederé el título de Maestría en Esquivar.  Gracias.  Muchísimas gracias... ¿Y qué hay de mi amada Druella?}{¡Sí, hija mía!  ¡Lo que quieras por haber librado al mundo de esa vil criatura!  Matando a Pechofuerte, has probado tu capacidad como luchadora.  Cuando quieras... Espero que pronto... en cuanto estés lista para aprender, te concederé el título de Maestría en Esquivar.  Gracias.  Muchísimas gracias... ¿Y qué hay de mi amada Druella?}{}{}{}{ }
-{297}{Está en Dernholm... no estaba segura de si aún la amabais.}{}{5}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
-{298}{Se casó con Sir Garrick a cambio de que él os devolviese la vista.}{}{5}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
-{299}{Me temo que está muerta. Os amó hasta el final.}{}{5}{gf2290 1}{229}{ }
-{300}{Era un fastidio. La maté, como voy a hacer contigo.}{}{5}{gf2290 1}{}{co, fl 260}
-{301}{Ella esperar en Dernholm.  No saber si tú amar todavía.}{}{-4}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
-{302}{Estar en Dernholm, casar con Sir Guarrik, así tú poder ver.}{}{-4}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
-{303}{Yo sentir.  Ella amar tú hasta muerte...}{}{-4}{gf2290 1}{229}{ }
-{304}{Ella molestar.  ¡Yo matar ella, como ahora matar tú!}{}{-4}{gf2290 1}{}{co, fl 260}
-{309}{Por fin has alcanzado la habilidad necesaria. ¡Te concedo el título de Maestría en Esquivar!}{Por fin has alcanzado la habilidad necesaria. ¡Te concedo el título de Maestría en Esquivar!}{}{}{}{tr1 3, qu1116 4, rq2163, rp1013 }
+{296}{Â¡SÃ­, hijo mÃ­o!  Â¡Lo que quieras por haber librado al mundo de esa vil criatura!  Matando a Pechofuerte, has probado tu capacidad como luchador.  Cuando quieras... Espero que pronto...  en cuanto estÃ©s listo para aprender, te concederÃ© el tÃ­tulo de MaestrÃ­a en Esquivar.  Gracias.  MuchÃ­simas gracias... Â¿Y quÃ© hay de mi amada Druella?}{Â¡SÃ­, hija mÃ­a!  Â¡Lo que quieras por haber librado al mundo de esa vil criatura!  Matando a Pechofuerte, has probado tu capacidad como luchadora.  Cuando quieras... Espero que pronto... en cuanto estÃ©s lista para aprender, te concederÃ© el tÃ­tulo de MaestrÃ­a en Esquivar.  Gracias.  MuchÃ­simas gracias... Â¿Y quÃ© hay de mi amada Druella?}{}{}{}{ }
+{297}{EstÃ¡ en Dernholm... no estaba segura de si aÃºn la amabais.}{}{5}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{298}{Se casÃ³ con Sir Garrick a cambio de que Ã©l os devolviese la vista.}{}{5}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{299}{Me temo que estÃ¡ muerta. Os amÃ³ hasta el final.}{}{5}{gf2290 1}{229}{ }
+{300}{Era un fastidio. La matÃ©, como voy a hacer contigo.}{}{5}{gf2290 1}{}{co, fl 260}
+{301}{Ella esperar en Dernholm.  No saber si tÃº amar todavÃ­a.}{}{-4}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{302}{Estar en Dernholm, casar con Sir Guarrik, asÃ­ tÃº poder ver.}{}{-4}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{303}{Yo sentir.  Ella amar tÃº hasta muerte...}{}{-4}{gf2290 1}{229}{ }
+{304}{Ella molestar.  Â¡Yo matar ella, como ahora matar tÃº!}{}{-4}{gf2290 1}{}{co, fl 260}
+{309}{Por fin has alcanzado la habilidad necesaria. Â¡Te concedo el tÃ­tulo de MaestrÃ­a en Esquivar!}{Por fin has alcanzado la habilidad necesaria. Â¡Te concedo el tÃ­tulo de MaestrÃ­a en Esquivar!}{}{}{}{tr1 3, qu1116 4, rq2163, rp1013 }
 {310}{Gracias por vuestra paciencia.}{}{5}{}{0}{ }
-{312}{¡Yo dar grascias a maestro!}{}{-4}{}{0}{ }
+{312}{Â¡Yo dar grascias a maestro!}{}{-4}{}{0}{ }
 {313}{E:}{}{1}{}{0}{ }
 {314}{G:}{G:}{}{}{}{ }
-{315}{¡Tengo los ojos de Garrick Pechofuerte, como pedisteis!}{}{5}{in5660, lf 13 0}{262}{lf 13 1, in 5660 }
-{316}{¡Aún estoy intentando acabar con Pechofuerte y traeros sus ojos!}{}{5}{ni5660, lf 13 0}{0}{ }
-{317}{Ya puedo recibir entrenamiento para alcanzar la Maestría.}{}{5}{lf 13 1, tr 1 2, tr 1 -2, sk1 18}{309}{ }
+{315}{Â¡Tengo los ojos de Garrick Pechofuerte, como pedisteis!}{}{5}{in5660, lf 13 0}{262}{lf 13 1, in 5660 }
+{316}{Â¡AÃºn estoy intentando acabar con Pechofuerte y traeros sus ojos!}{}{5}{ni5660, lf 13 0}{0}{ }
+{317}{Ya puedo recibir entrenamiento para alcanzar la MaestrÃ­a.}{}{5}{lf 13 1, tr 1 2, tr 1 -2, sk1 18}{309}{ }
 {318}{Sigo con mi entrenamiento.}{}{5}{tr 1 -1, tr 1 1}{0}{ }
 {319}{Sigo trabajando en mis habilidades.}{}{5}{sk1 -17, tr 1 1}{0}{ }
-{320}{Todavía no puedo recibir entrenamiento.}{}{5}{}{0}{ }
+{320}{TodavÃ­a no puedo recibir entrenamiento.}{}{5}{}{0}{ }
 {321}{Yo tener ojos de hombre malo.}{}{-4}{in5660, lf 13 0}{262}{lf 13 1, in 5660 }
 {322}{Yo pronto tener ojos de hombre malo.}{}{-4}{ni5660, lf 13 0}{0}{ }
-{323}{Ugh yo entrenar. ¡Ahora!}{}{-4}{lf 13 1, tr 1 2, tr 1 -2, sk1 18}{309}{ }
-{324}{Ugh yo no entrenar. Yo necesitar entrenar. ¡Yo marchar ahora!}{}{-4}{tr 1 -1, tr 13 1}{0}{ }
-{325}{Ugh yo no entrenar. Yo necesitar habilidad. ¡Yo marchar ahora!}{}{-4}{sk1 -17, tr 13 1}{0}{ }
-{326}{Ugh yo no poder aprender todavía.}{}{-4}{}{0}{ }
-{327}{A menos que me traigas los ojos de Sir Garrick Pechofuerte, no cumpliré nuestro acuerdo. ¡Tráeme sus ojos!}{A menos que me traigas los ojos de Sir Garrick Pechofuerte, no cumpliré nuestro acuerdo. ¡Tráeme sus ojos!}{}{}{}{ }
+{323}{Ugh yo entrenar. Â¡Ahora!}{}{-4}{lf 13 1, tr 1 2, tr 1 -2, sk1 18}{309}{ }
+{324}{Ugh yo no entrenar. Yo necesitar entrenar. Â¡Yo marchar ahora!}{}{-4}{tr 1 -1, tr 13 1}{0}{ }
+{325}{Ugh yo no entrenar. Yo necesitar habilidad. Â¡Yo marchar ahora!}{}{-4}{sk1 -17, tr 13 1}{0}{ }
+{326}{Ugh yo no poder aprender todavÃ­a.}{}{-4}{}{0}{ }
+{327}{A menos que me traigas los ojos de Sir Garrick Pechofuerte, no cumplirÃ© nuestro acuerdo. Â¡TrÃ¡eme sus ojos!}{A menos que me traigas los ojos de Sir Garrick Pechofuerte, no cumplirÃ© nuestro acuerdo. Â¡TrÃ¡eme sus ojos!}{}{}{}{ }
 {328}{E:}{}{1}{}{0}{ }
-{330}{[Riéndose] ¡Ya tienes la Maestría! ¡Te deseo suerte en todas tus aventuras!}{[Riéndose] ¡Ya tienes la Maestría! ¡Te deseo suerte en todas tus aventuras!}{}{}{}{qu 1116 4 }
+{330}{[RiÃ©ndose] Â¡Ya tienes la MaestrÃ­a! Â¡Te deseo suerte en todas tus aventuras!}{[RiÃ©ndose] Â¡Ya tienes la MaestrÃ­a! Â¡Te deseo suerte en todas tus aventuras!}{}{}{}{qu 1116 4 }
 {331}{E:}{}{1}{}{0}{ }
-{335}{¡Mata a Pechofuerte! ¡Y tráeme sus ojos!}{¡Mata a Pechofuerte! ¡Y tráeme sus ojos!}{}{}{}{ }
-{336}{[Se queda con la boca abierta de sorpresa.]  ¿Qué dices? ¿Garrick Pechofuerte está muerto?}{[Se queda con la boca abierta de sorpresa.]  ¿Qué dices? ¿Garrick Pechofuerte está muerto?}{}{}{}{ }
-{337}{Sí.}{}{5}{}{339}{ }
-{338}{¡Sí!  Él muerto.}{}{-4}{}{339}{ }
-{339}{¿Qué pruebas tienes?  Él era el Maestro del Cuerpo a Cuerpo.  No puede haber sido vencido tan fácilmente.}{¿Qué pruebas tienes?  Él era el Maestro del Cuerpo a Cuerpo.  No puede haber sido vencido tan fácilmente.}{}{}{}{ }
-{340}{Os digo que está muerto.  Más os vale no dudar de mí.}{}{5}{}{343}{ }
-{341}{No pongáis en duda mi honor, señor.}{}{5}{}{343}{ }
-{342}{El muy muy muerto. ¡Yo saber bien!}{}{-4}{}{343}{ }
-{343}{[Lo acepta como cierto.] ¡Como que hay dioses en Arcanum, sabía que algún día obtendría mi desquite!  ¡La venganza es MÍA, por fin!  ¡Ja, ja, ja, ja!}{[Lo acepta como cierto.] ¡Como que hay dioses en Arcanum, sabía que algún día obtendría mi desquite!  ¡La venganza es MÍA, por fin!  ¡Ja, ja, ja, ja!}{}{}{}{ }
-{344}{Ejem.  Adkin, ¿podemos hablar del entrenamiento?}{}{5}{sk1 18, tr 1 2, tr 1 -2}{271}{ }
-{345}{Hmm....  ¿Yo tener entrenamiento ahora?}{}{-4}{sk1 18, tr 1 2, tr 1 -2}{271}{ }
-{346}{Ejem.  Adkin, ¿podemos hablar del entrenamiento?}{}{5}{sk1 -17, tr 1 2, tr 1 -2}{285}{ }
-{347}{Hmm....  ¿Yo tener entrenamiento ahora?}{}{-4}{sk1 -17, tr 1 2, tr 1 -2}{285}{ }
-{348}{Ejem.  Adkin, ¿podemos hablar del entrenamiento?}{}{5}{tr 1 -1}{285}{ }
-{349}{Hmm....  ¿Yo tener entrenamiento ahora?}{}{-4}{tr 1 -1}{285}{ }
-{350}{Por supuesto que sí... será un honor para mí, después de todo lo que has hecho, @pcname@, mostrarte los secretos de Esquivar.  Necesitamos pasar unas horas entrenando.  Venga, empecemos....}{Por supuesto que sí... será un honor para mí, después de todo lo que has hecho, @pcname@, mostrarte los secretos de Esquivar.  Necesitamos pasar unas horas entrenando.  Venga, empecemos....}{}{}{}{ }
+{335}{Â¡Mata a Pechofuerte! Â¡Y trÃ¡eme sus ojos!}{Â¡Mata a Pechofuerte! Â¡Y trÃ¡eme sus ojos!}{}{}{}{ }
+{336}{[Se queda con la boca abierta de sorpresa.]  Â¿QuÃ© dices? Â¿Garrick Pechofuerte estÃ¡ muerto?}{[Se queda con la boca abierta de sorpresa.]  Â¿QuÃ© dices? Â¿Garrick Pechofuerte estÃ¡ muerto?}{}{}{}{ }
+{337}{SÃ­.}{}{5}{}{339}{ }
+{338}{Â¡SÃ­!  Ã‰l muerto.}{}{-4}{}{339}{ }
+{339}{Â¿QuÃ© pruebas tienes?  Ã‰l era el Maestro del Cuerpo a Cuerpo.  No puede haber sido vencido tan fÃ¡cilmente.}{Â¿QuÃ© pruebas tienes?  Ã‰l era el Maestro del Cuerpo a Cuerpo.  No puede haber sido vencido tan fÃ¡cilmente.}{}{}{}{ }
+{340}{Os digo que estÃ¡ muerto.  MÃ¡s os vale no dudar de mÃ­.}{}{5}{}{343}{ }
+{341}{No pongÃ¡is en duda mi honor, seÃ±or.}{}{5}{}{343}{ }
+{342}{El muy muy muerto. Â¡Yo saber bien!}{}{-4}{}{343}{ }
+{343}{[Lo acepta como cierto.] Â¡Como que hay dioses en Arcanum, sabÃ­a que algÃºn dÃ­a obtendrÃ­a mi desquite!  Â¡La venganza es MÃA, por fin!  Â¡Ja, ja, ja, ja!}{[Lo acepta como cierto.] Â¡Como que hay dioses en Arcanum, sabÃ­a que algÃºn dÃ­a obtendrÃ­a mi desquite!  Â¡La venganza es MÃA, por fin!  Â¡Ja, ja, ja, ja!}{}{}{}{ }
+{344}{Ejem.  Adkin, Â¿podemos hablar del entrenamiento?}{}{5}{sk1 18, tr 1 2, tr 1 -2}{271}{ }
+{345}{Hmm....  Â¿Yo tener entrenamiento ahora?}{}{-4}{sk1 18, tr 1 2, tr 1 -2}{271}{ }
+{346}{Ejem.  Adkin, Â¿podemos hablar del entrenamiento?}{}{5}{sk1 -17, tr 1 2, tr 1 -2}{285}{ }
+{347}{Hmm....  Â¿Yo tener entrenamiento ahora?}{}{-4}{sk1 -17, tr 1 2, tr 1 -2}{285}{ }
+{348}{Ejem.  Adkin, Â¿podemos hablar del entrenamiento?}{}{5}{tr 1 -1}{285}{ }
+{349}{Hmm....  Â¿Yo tener entrenamiento ahora?}{}{-4}{tr 1 -1}{285}{ }
+{350}{Por supuesto que sÃ­... serÃ¡ un honor para mÃ­, despuÃ©s de todo lo que has hecho, @pcname@, mostrarte los secretos de Esquivar.  Necesitamos pasar unas horas entrenando.  Venga, empecemos....}{Por supuesto que sÃ­... serÃ¡ un honor para mÃ­, despuÃ©s de todo lo que has hecho, @pcname@, mostrarte los secretos de Esquivar.  Necesitamos pasar unas horas entrenando.  Venga, empecemos....}{}{}{}{ }
 {351}{[Comienzas el entrenamiento]}{}{1}{}{0}{tr 1 3 , rq2163, rp1013 }
 {352}{}{}{}{}{}{ }
-{353}{Yo no tengo bienes... ¡Espera!  Soy muy habilidoso.  Después de todo, soy el Maestro en Esquivar.  Te ofrezco entrenarte hasta el nivel de Maestría si le matas.}{Yo no tengo bienes... ¡Espera!  Soy muy habilidoso.  Después de todo, soy el Maestro en Esquivar.  Te ofrezco entrenarte hasta el nivel de Maestría si le matas.}{}{}{}{qu1116 1 }
-{354}{Le mataré por vos. }{}{5}{sk1 18, tr 1 2, tr 1 -2}{252}{ }
-{355}{No tengo suficiente habilidad para llegar a Maestría.}{}{5}{sk1 -17, tr 1 2, tr 1 -2}{280}{ }
-{356}{No asesinaré por dinero, me niego.}{}{5}{}{157}{ }
-{357}{¡Oh!  Yo gustar Maestría.  Yo matar él. }{}{-4}{sk1 18, tr 1 2, tr 1 -2}{252}{ }
-{358}{Eso sonar bien.  Pero yo no saber bastante para Maestría.}{}{-4}{sk1 -17, tr 1 2, tr 1 -2}{280}{ }
-{359}{Yo no matar él. Yo decir no.}{}{-4}{}{157}{ }
+{353}{Yo no tengo bienes... Â¡Espera!  Soy muy habilidoso.  DespuÃ©s de todo, soy el Maestro en Esquivar.  Te ofrezco entrenarte hasta el nivel de MaestrÃ­a si le matas.}{Yo no tengo bienes... Â¡Espera!  Soy muy habilidoso.  DespuÃ©s de todo, soy el Maestro en Esquivar.  Te ofrezco entrenarte hasta el nivel de MaestrÃ­a si le matas.}{}{}{}{qu1116 1 }
+{354}{Le matarÃ© por vos. }{}{5}{sk1 18, tr 1 2, tr 1 -2}{252}{ }
+{355}{No tengo suficiente habilidad para llegar a MaestrÃ­a.}{}{5}{sk1 -17, tr 1 2, tr 1 -2}{280}{ }
+{356}{No asesinarÃ© por dinero, me niego.}{}{5}{}{157}{ }
+{357}{Â¡Oh!  Yo gustar MaestrÃ­a.  Yo matar Ã©l. }{}{-4}{sk1 18, tr 1 2, tr 1 -2}{252}{ }
+{358}{Eso sonar bien.  Pero yo no saber bastante para MaestrÃ­a.}{}{-4}{sk1 -17, tr 1 2, tr 1 -2}{280}{ }
+{359}{Yo no matar Ã©l. Yo decir no.}{}{-4}{}{157}{ }
 {360}{}{}{}{}{}{ }
-{361}{Saludos, @pcname@, no te puedo agradecer lo suficiente el devolverme la vista. Siempre estaré en deuda contigo.}{Saludos, @pcname@, no te puedo agradecer lo suficiente el devolverme la vista. Siempre estaré en deuda contigo.}{}{}{}{ }
-{362}{Hay una cosa que podríais hacer por mí... Maestro en Esquivar...}{}{5}{sk1 18, tr 1 2, tr 1 -2, gf2291 1, qu 1105 0}{350}{ }
-{363}{Sí. Yo muchos nervios. Yo querer aprender Maestría de Esquivo.}{}{-4}{sk1 18, tr 1 2, tr 1 -2, gf2291 1, qu 1105 0}{350}{ }
-{364}{¿Me entrenaréis hasta alcanzar la Maestría en Esquivar, entonces?}{}{5}{sk1 18, tr 1 2, tr 1 -2, gf2291 0, qu 1105 0}{373}{ }
-{365}{Yo querer Maestría de esquivo. ¿Tú enseñar?}{}{-4}{sk1 18, tr 1 2, tr 1 -2, gf2291 0, qu 1105 0}{373}{ }
+{361}{Saludos, @pcname@, no te puedo agradecer lo suficiente el devolverme la vista. Siempre estarÃ© en deuda contigo.}{Saludos, @pcname@, no te puedo agradecer lo suficiente el devolverme la vista. Siempre estarÃ© en deuda contigo.}{}{}{}{ }
+{362}{Hay una cosa que podrÃ­ais hacer por mÃ­... Maestro en Esquivar...}{}{5}{sk1 18, tr 1 2, tr 1 -2, gf2291 1, qu 1105 0}{350}{ }
+{363}{SÃ­. Yo muchos nervios. Yo querer aprender MaestrÃ­a de Esquivo.}{}{-4}{sk1 18, tr 1 2, tr 1 -2, gf2291 1, qu 1105 0}{350}{ }
+{364}{Â¿Me entrenarÃ©is hasta alcanzar la MaestrÃ­a en Esquivar, entonces?}{}{5}{sk1 18, tr 1 2, tr 1 -2, gf2291 0, qu 1105 0}{373}{ }
+{365}{Yo querer MaestrÃ­a de esquivo. Â¿TÃº enseÃ±ar?}{}{-4}{sk1 18, tr 1 2, tr 1 -2, gf2291 0, qu 1105 0}{373}{ }
 {366}{He estado pensando sobre vuestra oferta de matar a Pechofuerte.}{}{5}{sk1 18, tr 1 2, tr 1 -2, gf2291 0, qu 1105 1}{392}{ }
 {367}{Yo haber pensar de matar Pechoduro.}{}{-4}{sk1 18, tr 1 2, tr 1 -2, gf2291 0, qu 1105 1}{392}{ }
-{368}{¡Tengo los ojos de Sir Garrick Pechofuerte!}{}{5}{qu1105 3, in5660, lf 15 0}{162}{ }
-{369}{¡Yo tener ojos!  ¡Yo tener ojos!}{}{-4}{qu1105 3, in5660, lf 15 0}{162}{ }
-{370}{No tengo todavía los ojos de Pechofuerte.}{}{5}{qu1105 2, ni5660}{157}{ }
-{371}{Yo no tener ojos todavía.}{}{-4}{qu1105 2, ni5660}{157}{ }
+{368}{Â¡Tengo los ojos de Sir Garrick Pechofuerte!}{}{5}{qu1105 3, in5660, lf 15 0}{162}{ }
+{369}{Â¡Yo tener ojos!  Â¡Yo tener ojos!}{}{-4}{qu1105 3, in5660, lf 15 0}{162}{ }
+{370}{No tengo todavÃ­a los ojos de Pechofuerte.}{}{5}{qu1105 2, ni5660}{157}{ }
+{371}{Yo no tener ojos todavÃ­a.}{}{-4}{qu1105 2, ni5660}{157}{ }
 {372}{E:}{}{1}{}{0}{ }
-{373}{[Pensativamente] Sí, pero con una condición... Garrick Pechofuerte debe morir.  Mátale y te entrenaré.}{[Pensativamente] Sí, pero con una condición... Garrick Pechofuerte debe morir.  Mátale y te entrenaré.}{}{}{}{ }
-{374}{Si le mato, ¿me entrenaréis como pago?}{}{5}{}{383}{ }
-{375}{No.  No tengo ninguna rencilla con él.  No lo haré.}{}{5}{}{0}{ }
-{376}{¿Así es como se lo pagas? ¡Debes morir!}{}{5}{}{}{co, fl 32}
-{377}{¿Yo matar él y tú entrenar yo?}{}{-4}{}{383}{ }
-{378}{No.  Yo no tener enfado con Sir Guarrik.  Yo no matar él.}{}{-4}{}{0}{ }
-{379}{¡Él arreglar tú! ¡Ser tú que deber morir!}{}{-4}{}{}{co, fl 32}
+{373}{[Pensativamente] SÃ­, pero con una condiciÃ³n... Garrick Pechofuerte debe morir.  MÃ¡tale y te entrenarÃ©.}{[Pensativamente] SÃ­, pero con una condiciÃ³n... Garrick Pechofuerte debe morir.  MÃ¡tale y te entrenarÃ©.}{}{}{}{ }
+{374}{Si le mato, Â¿me entrenarÃ©is como pago?}{}{5}{}{383}{ }
+{375}{No.  No tengo ninguna rencilla con Ã©l.  No lo harÃ©.}{}{5}{}{0}{ }
+{376}{Â¿AsÃ­ es como se lo pagas? Â¡Debes morir!}{}{5}{}{}{co, fl 32}
+{377}{Â¿Yo matar Ã©l y tÃº entrenar yo?}{}{-4}{}{383}{ }
+{378}{No.  Yo no tener enfado con Sir Guarrik.  Yo no matar Ã©l.}{}{-4}{}{0}{ }
+{379}{Â¡Ã‰l arreglar tÃº! Â¡Ser tÃº que deber morir!}{}{-4}{}{}{co, fl 32}
 {380}{}{}{}{}{}{ }
 {381}{}{}{}{}{}{ }
 {382}{}{}{}{}{}{ }
-{383}{Sí, ofrezco el entrenamiento para alcanzar la Maestría, si le matas.}{Sí, ofrezco el entrenamiento para alcanzar la Maestría, si le matas.}{}{}{}{qu1116 1 }
-{384}{Le mataré por vos. }{}{5}{sk1 18, tr 1 2, tr 1 -2}{252}{ }
-{385}{No asesinaré por dinero, me niego.}{}{5}{}{157}{ }
-{386}{¡Oh!  Yo gustar Maestría.  Yo matar él. }{}{-4}{sk1 18, tr 1 2, tr 1 -2}{252}{ }
-{387}{Yo no matar él. Yo decir no.}{}{-4}{}{157}{ }
+{383}{SÃ­, ofrezco el entrenamiento para alcanzar la MaestrÃ­a, si le matas.}{SÃ­, ofrezco el entrenamiento para alcanzar la MaestrÃ­a, si le matas.}{}{}{}{qu1116 1 }
+{384}{Le matarÃ© por vos. }{}{5}{sk1 18, tr 1 2, tr 1 -2}{252}{ }
+{385}{No asesinarÃ© por dinero, me niego.}{}{5}{}{157}{ }
+{386}{Â¡Oh!  Yo gustar MaestrÃ­a.  Yo matar Ã©l. }{}{-4}{sk1 18, tr 1 2, tr 1 -2}{252}{ }
+{387}{Yo no matar Ã©l. Yo decir no.}{}{-4}{}{157}{ }
 {388}{}{}{}{}{}{ }
 {389}{}{}{}{}{}{ }
 {390}{}{}{}{}{}{ }
 {391}{}{}{}{}{}{ }
-{392}{[Riéndose entre dientes perversamente]  Tráeme sus ojos.  Eso será prueba suficiente de su muerte.}{[Riéndose entre dientes perversamente]  Tráeme sus ojos.  Eso será prueba suficiente de su muerte.}{}{}{}{ }
+{392}{[RiÃ©ndose entre dientes perversamente]  TrÃ¡eme sus ojos.  Eso serÃ¡ prueba suficiente de su muerte.}{[RiÃ©ndose entre dientes perversamente]  TrÃ¡eme sus ojos.  Eso serÃ¡ prueba suficiente de su muerte.}{}{}{}{ }
 {393}{Consideradlos vuestros.}{}{5}{}{0}{qu 1105 2 }
 {394}{E:}{}{5}{}{0}{ }
 {395}{Yo traer.}{}{-4}{}{0}{qu 1105 2 }
@@ -350,25 +350,25 @@
 {397}{}{}{}{}{}{ }
 {398}{}{}{}{}{}{ }
 {399}{}{}{}{}{}{ }
-{400}{[Horrorizado] ¡No! ¡...Qué precio el de esta visión!  ¡Qué precio!  ¡Yo nunca le habría pedido que se casase con ese monstruo! ¡Él debe morir!  Pero ha demostrado que no soy oponente para él.  Tú pareces fuerte, ¿destruirás a esa bestia inmunda?  ¿Qué dices?}{[Horrorizado] ¡No! ¡...Qué precio el de esta visión! ¡Qué precio!  ¡Yo nunca le habría pedido que se casase con ese monstruo! ¡Él debe morir!  Pero ha demostrado que no soy oponente para él.  Tú pareces fuerte, ¿destruirás a esa bestia inmunda?  ¿Qué dices?}{}{}{}{ }
-{401}{¿Qué pago ofrecéis?}{}{5}{qu 1105 0}{353}{ }
-{402}{Antes habíais sugerido matar a Pechofuerte.}{}{5}{qa 1105 1, qb 1105 2}{414}{ }
-{403}{¡Tengo los ojos de Sir Garrick Pechofuerte!}{}{5}{qu1105 3, in5660, lf 15 0}{162}{ }
-{404}{¡Yo tener ojos!  ¡Yo tener ojos!}{}{-4}{qu1105 3, in5660, lf 15 0}{162}{ }
-{405}{No.  No tengo rencillas con él.  No lo haré.}{}{5}{}{0}{ }
-{406}{¿Así es como se lo pagas? ¡Debes morir!}{}{5}{}{}{co, fl 32}
-{407}{¿Tú qué dar por yo matar él?}{}{-4}{qu 1105 0}{353}{ }
-{408}{Antes tú decir yo matar Pechofuerte.}{}{-4}{qa 1105 1, qb 1105 2}{414}{ }
-{409}{Aún no tengo los ojos de Pechofuerte.}{}{5}{qu1105 2, ni5660}{157}{ }
-{410}{Yo no tener ojos todavía.}{}{-4}{qu1105 2, ni5660}{157}{ }
-{411}{No.  Yo no tener enfado con Sir Guarrik.  Yo no matar él.}{}{-4}{}{0}{ }
-{412}{¡El arrreglar tú! ¡Ser tú que deber morir!}{}{-4}{}{}{co, fl 32}
+{400}{[Horrorizado] Â¡No! Â¡...QuÃ© precio el de esta visiÃ³n!  Â¡QuÃ© precio!  Â¡Yo nunca le habrÃ­a pedido que se casase con ese monstruo! Â¡Ã‰l debe morir!  Pero ha demostrado que no soy oponente para Ã©l.  TÃº pareces fuerte, Â¿destruirÃ¡s a esa bestia inmunda?  Â¿QuÃ© dices?}{[Horrorizado] Â¡No! Â¡...QuÃ© precio el de esta visiÃ³n! Â¡QuÃ© precio!  Â¡Yo nunca le habrÃ­a pedido que se casase con ese monstruo! Â¡Ã‰l debe morir!  Pero ha demostrado que no soy oponente para Ã©l.  TÃº pareces fuerte, Â¿destruirÃ¡s a esa bestia inmunda?  Â¿QuÃ© dices?}{}{}{}{ }
+{401}{Â¿QuÃ© pago ofrecÃ©is?}{}{5}{qu 1105 0}{353}{ }
+{402}{Antes habÃ­ais sugerido matar a Pechofuerte.}{}{5}{qa 1105 1, qb 1105 2}{414}{ }
+{403}{Â¡Tengo los ojos de Sir Garrick Pechofuerte!}{}{5}{qu1105 3, in5660, lf 15 0}{162}{ }
+{404}{Â¡Yo tener ojos!  Â¡Yo tener ojos!}{}{-4}{qu1105 3, in5660, lf 15 0}{162}{ }
+{405}{No.  No tengo rencillas con Ã©l.  No lo harÃ©.}{}{5}{}{0}{ }
+{406}{Â¿AsÃ­ es como se lo pagas? Â¡Debes morir!}{}{5}{}{}{co, fl 32}
+{407}{Â¿TÃº quÃ© dar por yo matar Ã©l?}{}{-4}{qu 1105 0}{353}{ }
+{408}{Antes tÃº decir yo matar Pechofuerte.}{}{-4}{qa 1105 1, qb 1105 2}{414}{ }
+{409}{AÃºn no tengo los ojos de Pechofuerte.}{}{5}{qu1105 2, ni5660}{157}{ }
+{410}{Yo no tener ojos todavÃ­a.}{}{-4}{qu1105 2, ni5660}{157}{ }
+{411}{No.  Yo no tener enfado con Sir Guarrik.  Yo no matar Ã©l.}{}{-4}{}{0}{ }
+{412}{Â¡El arrreglar tÃº! Â¡Ser tÃº que deber morir!}{}{-4}{}{}{co, fl 32}
 {413}{E:}{}{1}{}{0}{ }
-{414}{¡Sí, y mi deseo de venganza no ha cambiado!  ¡Mata a Pechofuerte y tráeme sus ojos como prueba!  ¡Hazlo... y te entrenaré hasta alcanzar la Maestría en Esquivar!}{¡Sí, y mi deseo de venganza no ha cambiado!  ¡Mata a Pechofuerte y tráeme sus ojos como prueba!  ¡Hazlo... y te entrenaré hasta alcanzar la Maestría en Esquivar!}{}{}{}{ }
-{415}{Le mataré por vos, y volveré.}{}{5}{sk1 18, tr 1 2, tr 1 -2}{0}{qu 1105 2 }
-{416}{No asesinaré por dinero, me niego.}{}{5}{}{0}{ }
-{417}{¡Oh!  Yo gustar Maestría.  Yo matar él. }{}{-4}{sk1 18, tr 1 2, tr 1 -2}{0}{qu 1105 2 }
-{418}{Yo no matar él. Yo decir no.}{}{-4}{}{0}{ }
+{414}{Â¡SÃ­, y mi deseo de venganza no ha cambiado!  Â¡Mata a Pechofuerte y trÃ¡eme sus ojos como prueba!  Â¡Hazlo... y te entrenarÃ© hasta alcanzar la MaestrÃ­a en Esquivar!}{Â¡SÃ­, y mi deseo de venganza no ha cambiado!  Â¡Mata a Pechofuerte y trÃ¡eme sus ojos como prueba!  Â¡Hazlo... y te entrenarÃ© hasta alcanzar la MaestrÃ­a en Esquivar!}{}{}{}{ }
+{415}{Le matarÃ© por vos, y volverÃ©.}{}{5}{sk1 18, tr 1 2, tr 1 -2}{0}{qu 1105 2 }
+{416}{No asesinarÃ© por dinero, me niego.}{}{5}{}{0}{ }
+{417}{Â¡Oh!  Yo gustar MaestrÃ­a.  Yo matar Ã©l. }{}{-4}{sk1 18, tr 1 2, tr 1 -2}{0}{qu 1105 2 }
+{418}{Yo no matar Ã©l. Yo decir no.}{}{-4}{}{0}{ }
 {419}{E:}{}{1}{}{0}{ }
 {420}{}{}{}{}{}{ }
 {421}{}{}{}{}{}{ }

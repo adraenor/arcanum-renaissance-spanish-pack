@@ -1,121 +1,121 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{¿Y vos quién sois?}{}{5}{ra -6, me 0, re 41}{26}{}
-{3}{¿Y vos quién sois?}{}{5}{ra 6, me 0, re 41}{30}{}
-{4}{Eso es bastante brusco, señor.  ¿Podemos actuar más civilizadamente, tal vez?}{}{5}{re -40}{12}{re +5}
-{5}{No creo que me guste vuestro tono, señor.}{}{5}{re -40}{19}{re -5}
-{6}{Hola, Jongle Dunne.  ¿Tenéis un momento?}{}{5}{me 1, re 41}{46}{}
-{8}{¡Ho-la!  Yo idiota.  ¿Quién tú?}{}{-4}{me 0, ra 6}{30}{}
-{9}{¡Ho-la!  Yo idiota.  ¿Quién tú?}{}{-4}{me 0, ra -6}{26}{}
-{10}{¡Ho-la, Chungle Dun!  ¡Preguntas!}{}{-4}{me 1}{46}{}
+{2}{Â¿Y vos quiÃ©n sois?}{}{5}{ra -6, me 0, re 41}{26}{}
+{3}{Â¿Y vos quiÃ©n sois?}{}{5}{ra 6, me 0, re 41}{30}{}
+{4}{Eso es bastante brusco, seÃ±or.  Â¿Podemos actuar mÃ¡s civilizadamente, tal vez?}{}{5}{re -40}{12}{re +5}
+{5}{No creo que me guste vuestro tono, seÃ±or.}{}{5}{re -40}{19}{re -5}
+{6}{Hola, Jongle Dunne.  Â¿TenÃ©is un momento?}{}{5}{me 1, re 41}{46}{}
+{8}{Â¡Ho-la!  Yo idiota.  Â¿QuiÃ©n tÃº?}{}{-4}{me 0, ra 6}{30}{}
+{9}{Â¡Ho-la!  Yo idiota.  Â¿QuiÃ©n tÃº?}{}{-4}{me 0, ra -6}{26}{}
+{10}{Â¡Ho-la, Chungle Dun!  Â¡Preguntas!}{}{-4}{me 1}{46}{}
 {11}{E:}{}{1}{}{0}{}
 {12}{[El mediano que hay frente a ti te mira con cara de pocos amigos.  Luego, esboza una leve sonrisa...]  Veo que sois un hombre juicioso.  Puede que me haya precipitado al hablar...}{[El mediano que hay frente a ti te mira con cara de pocos amigos.  Luego, esboza una leve sonrisa...]  Veo que sois una mujer juiciosa.  Puede que me haya precipitado al hablar...}{}{}{}{}
-{13}{Me alegra que penséis eso y... ¿Quién sois vos?}{}{5}{ra 6, me 0}{30}{}
-{14}{Me alegra que penséis eso y... ¿Quién sois vos?}{}{5}{ra -6, me 0}{26}{}
-{15}{Hola, Jongle Dunne.  ¿Tenéis un momento?}{}{5}{me 1}{46}{}
+{13}{Me alegra que pensÃ©is eso y... Â¿QuiÃ©n sois vos?}{}{5}{ra 6, me 0}{30}{}
+{14}{Me alegra que pensÃ©is eso y... Â¿QuiÃ©n sois vos?}{}{5}{ra -6, me 0}{26}{}
+{15}{Hola, Jongle Dunne.  Â¿TenÃ©is un momento?}{}{5}{me 1}{46}{}
 {16}{E:}{}{5}{}{0}{}
-{19}{Eso ha estado realmente muy mal.  Os recomiendo que salgáis de aquí inmediatamente...}{Eso ha estado realmente muy mal.  Os recomiendo que salgáis de aquí inmediatamente...}{}{}{}{}
-{20}{Lo haré.  Justo después de partirte la cabeza.}{}{5}{}{}{co, fl 24}
-{21}{Por favor.  Lo siento MUCHÍSIMO.  ¿No podemos llevarnos bien?}{}{5}{}{12}{re +10}
+{19}{Eso ha estado realmente muy mal.  Os recomiendo que salgÃ¡is de aquÃ­ inmediatamente...}{Eso ha estado realmente muy mal.  Os recomiendo que salgÃ¡is de aquÃ­ inmediatamente...}{}{}{}{}
+{20}{Lo harÃ©.  Justo despuÃ©s de partirte la cabeza.}{}{5}{}{}{co, fl 24}
+{21}{Por favor.  Lo siento MUCHÃSIMO.  Â¿No podemos llevarnos bien?}{}{5}{}{12}{re +10}
 {22}{E:}{}{5}{}{0}{}
-{24}{¿Qué?  ¡Nadie me amenaza en mi propia casa!  ¡Defiéndete!}{¿Qué?  ¡Nadie me amenaza en mi propia casa!  ¡Defiéndete!}{}{}{}{}
-{26}{Soy Jongle Dunne, mago erudito y alquimista.  Si tenéis algún problema de naturaleza mágica en Colinas Cubiertas, es a mí a quien debéis acudir.  Me habéis cogido en un mal momento, amigo.  Puede que podamos hablar más tarde...}{Soy Jongle Dunne, mago erudito y alquimista.  Si tenéis algún problema de naturaleza mágica en Colinas Cubiertas, es a mí a quien debéis acudir.  Me habéis cogido en un mal momento, amiga mía.  Puede que podamos hablar más tarde...}{}{}{}{}
-{27}{Es un placer conoceros.  ¿Puedo ser ayudaros en algo?}{}{5}{}{36}{}
-{28}{Uh... ¡Ho-la!  ¿Tú necesitar ayuda, Chungle?}{}{-4}{}{36}{}
-{30}{Soy Jongle Dunne, mago erudito y alquimista.  Si tenéis algún problema de naturaleza mágica en Colinas Cubiertas, yo soy la persona a quien acudir.  Siempre es un placer ver a un camarada mediano por estos lares, pero me temo que me cogéis en un mal momento, hermano.  Puede que podamos hablar más tarde...}{Soy Jongle Dunne, mago erudito y alquimista.  Si tenéis algún problema de naturaleza mágica en Colinas Cubiertas, yo soy la persona a quien acudir.  Siempre es un placer ver a un camarada mediano por estos lares, pero me temo que me cogéis en un mal momento, hermana.  Puede que podamos hablar más tarde...}{}{}{}{}
-{31}{Es un placer conoceros.  ¿Puedo ayudaros en algo?}{}{5}{}{36}{}
-{32}{Uh... ¡Ho-la!  ¿Tú necesitar ayuda, Chungle?}{}{-4}{}{36}{}
-{36}{Bueno...quizás.  Tengo un problema, aquí, en Colinas Cubiertas de lo más delicado.  Estrictamente confidencial, no sé si me entendéis...}{Bueno...quizás.  Tengo un problema, aquí, en Colinas Cubiertas de lo más delicado.  Estrictamente confidencial, no sé si me entendéis...}{}{}{}{}
-{37}{Desde luego... ¿Podría haceros algunas preguntas al respecto?}{}{5}{}{46}{}
-{38}{Probablemente nada en lo que quiera involucrarme.  Que tengáis un buen día.}{}{5}{}{0}{re -5}
-{39}{¡Yo ayudar tú!}{}{-4}{}{152}{}
+{24}{Â¿QuÃ©?  Â¡Nadie me amenaza en mi propia casa!  Â¡DefiÃ©ndete!}{Â¿QuÃ©?  Â¡Nadie me amenaza en mi propia casa!  Â¡DefiÃ©ndete!}{}{}{}{}
+{26}{Soy Jongle Dunne, mago erudito y alquimista.  Si tenÃ©is algÃºn problema de naturaleza mÃ¡gica en Colinas Cubiertas, es a mÃ­ a quien debÃ©is acudir.  Me habÃ©is cogido en un mal momento, amigo.  Puede que podamos hablar mÃ¡s tarde...}{Soy Jongle Dunne, mago erudito y alquimista.  Si tenÃ©is algÃºn problema de naturaleza mÃ¡gica en Colinas Cubiertas, es a mÃ­ a quien debÃ©is acudir.  Me habÃ©is cogido en un mal momento, amiga mÃ­a.  Puede que podamos hablar mÃ¡s tarde...}{}{}{}{}
+{27}{Es un placer conoceros.  Â¿Puedo ser ayudaros en algo?}{}{5}{}{36}{}
+{28}{Uh... Â¡Ho-la!  Â¿TÃº necesitar ayuda, Chungle?}{}{-4}{}{36}{}
+{30}{Soy Jongle Dunne, mago erudito y alquimista.  Si tenÃ©is algÃºn problema de naturaleza mÃ¡gica en Colinas Cubiertas, yo soy la persona a quien acudir.  Siempre es un placer ver a un camarada mediano por estos lares, pero me temo que me cogÃ©is en un mal momento, hermano.  Puede que podamos hablar mÃ¡s tarde...}{Soy Jongle Dunne, mago erudito y alquimista.  Si tenÃ©is algÃºn problema de naturaleza mÃ¡gica en Colinas Cubiertas, yo soy la persona a quien acudir.  Siempre es un placer ver a un camarada mediano por estos lares, pero me temo que me cogÃ©is en un mal momento, hermana.  Puede que podamos hablar mÃ¡s tarde...}{}{}{}{}
+{31}{Es un placer conoceros.  Â¿Puedo ayudaros en algo?}{}{5}{}{36}{}
+{32}{Uh... Â¡Ho-la!  Â¿TÃº necesitar ayuda, Chungle?}{}{-4}{}{36}{}
+{36}{Bueno...quizÃ¡s.  Tengo un problema, aquÃ­, en Colinas Cubiertas de lo mÃ¡s delicado.  Estrictamente confidencial, no sÃ© si me entendÃ©is...}{Bueno...quizÃ¡s.  Tengo un problema, aquÃ­, en Colinas Cubiertas de lo mÃ¡s delicado.  Estrictamente confidencial, no sÃ© si me entendÃ©is...}{}{}{}{}
+{37}{Desde luego... Â¿PodrÃ­a haceros algunas preguntas al respecto?}{}{5}{}{46}{}
+{38}{Probablemente nada en lo que quiera involucrarme.  Que tengÃ¡is un buen dÃ­a.}{}{5}{}{0}{re -5}
+{39}{Â¡Yo ayudar tÃº!}{}{-4}{}{152}{}
 {40}{E:}{}{-4}{}{0}{}
 {46}{Sin duda...}{Sin duda...}{}{}{}{}
 {47}{T: 10, 11}{}{5}{}{64}{}
-{48}{¿Cuál es la naturaleza de vuestro problema, Sr. Dunne?}{}{5}{qu1034 0}{75}{}
-{49}{Habéis dicho que sois un alquimista... ¿Qué significa eso?}{}{5}{lf3 0}{70}{}
-{50}{Me gustaría hablar con vos sobre la máquina de vapor del Alguacil...}{}{5}{qu1034 1, lf3 0}{104}{}
-{51}{Todavía estoy trabajando en el problema de vuestra máquina de vapor...}{}{5}{qu1034 2, gf1017 0, lf3 0}{115}{}
-{52}{Ya me he ocupado del problema de vuestra máquina de vapor...}{}{5}{qu1034 2, gf1017 1, lf3 0}{121}{}
-{53}{¿Dijisteis que podríais necesitar que se os haga otro favor?}{}{5}{lf5 1, qu1058 0, lf3 0}{125}{}
-{54}{Me gustaría hablar con vos sobre la recuperación de ese paquete...}{}{5}{qu1058 1, lf3 0}{146}{}
-{55}{Todavía tengo que recuperar ese paquete...}{}{5}{qu1058 2, ni 5623, lf3 0}{115}{}
+{48}{Â¿CuÃ¡l es la naturaleza de vuestro problema, Sr. Dunne?}{}{5}{qu1034 0}{75}{}
+{49}{HabÃ©is dicho que sois un alquimista... Â¿QuÃ© significa eso?}{}{5}{lf3 0}{70}{}
+{50}{Me gustarÃ­a hablar con vos sobre la mÃ¡quina de vapor del Alguacil...}{}{5}{qu1034 1, lf3 0}{104}{}
+{51}{TodavÃ­a estoy trabajando en el problema de vuestra mÃ¡quina de vapor...}{}{5}{qu1034 2, gf1017 0, lf3 0}{115}{}
+{52}{Ya me he ocupado del problema de vuestra mÃ¡quina de vapor...}{}{5}{qu1034 2, gf1017 1, lf3 0}{121}{}
+{53}{Â¿Dijisteis que podrÃ­ais necesitar que se os haga otro favor?}{}{5}{lf5 1, qu1058 0, lf3 0}{125}{}
+{54}{Me gustarÃ­a hablar con vos sobre la recuperaciÃ³n de ese paquete...}{}{5}{qu1058 1, lf3 0}{146}{}
+{55}{TodavÃ­a tengo que recuperar ese paquete...}{}{5}{qu1058 2, ni 5623, lf3 0}{115}{}
 {56}{Os devuelvo vuestro paquete.}{}{5}{qu1058 2, in 5623, lf3 0}{139}{in 5623}
 {58}{T: 10, 11}{}{-4}{}{64}{}
-{59}{Uh... ¡Yo nescesitar trabajo, Chungle!}{}{-4}{qu1034 0, lf3 0}{152}{}
-{60}{¿Yo aún poder destrozar máquina, Chungle?}{}{-4}{qu1034 1, lf3 0}{152}{}
-{61}{¡Ho-la Chungle!  ¡Yo seguir intentando romper máquina!}{}{-4}{qu1034 2, gf1017 0, lf3 0}{115}{}
-{62}{¡Yo destrozar máquina, Chungle Dun!}{}{-4}{qu1034 2, gf1017 1, lf3 0}{158}{}
+{59}{Uh... Â¡Yo nescesitar trabajo, Chungle!}{}{-4}{qu1034 0, lf3 0}{152}{}
+{60}{Â¿Yo aÃºn poder destrozar mÃ¡quina, Chungle?}{}{-4}{qu1034 1, lf3 0}{152}{}
+{61}{Â¡Ho-la Chungle!  Â¡Yo seguir intentando romper mÃ¡quina!}{}{-4}{qu1034 2, gf1017 0, lf3 0}{115}{}
+{62}{Â¡Yo destrozar mÃ¡quina, Chungle Dun!}{}{-4}{qu1034 2, gf1017 1, lf3 0}{158}{}
 {63}{E:}{}{1}{}{0}{}
-{64}{¿En qué más puedo ayudaros?}{¿En qué más puedo ayudaros?}{}{}{}{}
+{64}{Â¿En quÃ© mÃ¡s puedo ayudaros?}{Â¿En quÃ© mÃ¡s puedo ayudaros?}{}{}{}{}
 {65}{K:}{}{1}{}{46}{}
 {66}{E:}{}{1}{}{0}{}
-{70}{Un alquimista es alguien que estudia las propiedades de los objetos, y analiza como pueden reaccionar unos con otros.  La verdad es que no es realmente magia ni tampoco ciencia, pero tiene características de ambas.  Algo que tiene un poco de todas las cosas pero que no domina ninguna.  ¿Me vais siguiendo?}{Un alquimista es alguien que estudia las propiedades de los objetos, y analiza como pueden reaccionar unos con otros.  La verdad es que no es realmente magia ni tampoco ciencia, pero tiene características de ambas.  Algo que tiene un poco de todas las cosas pero que no domina ninguna.  ¿Me vais siguiendo?}{}{}{}{}
-{71}{Claro como el agua.  ¿Puedo haceros algunas preguntas más?}{}{5}{}{46}{}
+{70}{Un alquimista es alguien que estudia las propiedades de los objetos, y analiza como pueden reaccionar unos con otros.  La verdad es que no es realmente magia ni tampoco ciencia, pero tiene caracterÃ­sticas de ambas.  Algo que tiene un poco de todas las cosas pero que no domina ninguna.  Â¿Me vais siguiendo?}{Un alquimista es alguien que estudia las propiedades de los objetos, y analiza como pueden reaccionar unos con otros.  La verdad es que no es realmente magia ni tampoco ciencia, pero tiene caracterÃ­sticas de ambas.  Algo que tiene un poco de todas las cosas pero que no domina ninguna.  Â¿Me vais siguiendo?}{}{}{}{}
+{71}{Claro como el agua.  Â¿Puedo haceros algunas preguntas mÃ¡s?}{}{5}{}{46}{}
 {72}{E:}{}{5}{}{0}{}
-{75}{Bien... [Se inclina hacia ti, mirando a todas partes con recelo]... hay una conspiración aquí, en Colinas Cubiertas, un tenebroso plan de misterio e intriga...}{Bien... [Se inclina hacia ti, mirando a todas partes con recelo]... hay una conspiración aquí, en Colinas Cubiertas, un tenebroso plan de misterio e intriga...}{}{}{}{}
-{76}{Qué interesante.  ¿Y qué es exactamente lo que parece que se está gestando...?}{}{5}{}{80}{}
+{75}{Bien... [Se inclina hacia ti, mirando a todas partes con recelo]... hay una conspiraciÃ³n aquÃ­, en Colinas Cubiertas, un tenebroso plan de misterio e intriga...}{Bien... [Se inclina hacia ti, mirando a todas partes con recelo]... hay una conspiraciÃ³n aquÃ­, en Colinas Cubiertas, un tenebroso plan de misterio e intriga...}{}{}{}{}
+{76}{QuÃ© interesante.  Â¿Y quÃ© es exactamente lo que parece que se estÃ¡ gestando...?}{}{5}{}{80}{}
 {77}{E:}{}{5}{}{0}{}
-{80}{Toda la ciudad está decidida a librarse de mí.  Ese Alguacil Owens les ha lavado el cerebro, y ahora es sólo cuestión de tiempo antes de que me obliguen a irme...}{Toda la ciudad está decidida a librarse de mí.  Ese Alguacil Owens les ha lavado el cerebro, y ahora es sólo cuestión de tiempo antes de que me obliguen a irme...}{}{}{}{}
-{81}{Comprendo.  ¿Y qué es lo que os ha hecho el Alguacil a vos?}{}{5}{}{85}{}
+{80}{Toda la ciudad estÃ¡ decidida a librarse de mÃ­.  Ese Alguacil Owens les ha lavado el cerebro, y ahora es sÃ³lo cuestiÃ³n de tiempo antes de que me obliguen a irme...}{Toda la ciudad estÃ¡ decidida a librarse de mÃ­.  Ese Alguacil Owens les ha lavado el cerebro, y ahora es sÃ³lo cuestiÃ³n de tiempo antes de que me obliguen a irme...}{}{}{}{}
+{81}{Comprendo.  Â¿Y quÃ© es lo que os ha hecho el Alguacil a vos?}{}{5}{}{85}{}
 {82}{E:}{}{5}{}{0}{}
-{85}{¿Que qué me ha hecho a mí?  ¡Ese hombre ha puesto en peligro el equilibrio natural que me permite ganarme el pan!  ¿Tenéis idea de lo que esa maldita máquina de vapor le hace a mis habilidades mágicas?}{¿Que qué me ha hecho a mí?  ¡Ese hombre ha puesto en peligro el equilibrio natural que me permite ganarme el pan!  ¿Tenéis idea de lo que esa maldita máquina de vapor le hace a mis habilidades mágicas?}{}{}{}{}
-{86}{No, ¿de qué estáis hablando?}{}{5}{}{92}{}
-{87}{Entiendo.  Estáis hablando de la naturaleza de la magia y de la tecnología...}{}{5}{}{96}{}
+{85}{Â¿Que quÃ© me ha hecho a mÃ­?  Â¡Ese hombre ha puesto en peligro el equilibrio natural que me permite ganarme el pan!  Â¿TenÃ©is idea de lo que esa maldita mÃ¡quina de vapor le hace a mis habilidades mÃ¡gicas?}{Â¿Que quÃ© me ha hecho a mÃ­?  Â¡Ese hombre ha puesto en peligro el equilibrio natural que me permite ganarme el pan!  Â¿TenÃ©is idea de lo que esa maldita mÃ¡quina de vapor le hace a mis habilidades mÃ¡gicas?}{}{}{}{}
+{86}{No, Â¿de quÃ© estÃ¡is hablando?}{}{5}{}{92}{}
+{87}{Entiendo.  EstÃ¡is hablando de la naturaleza de la magia y de la tecnologÃ­a...}{}{5}{}{96}{}
 {88}{E:}{}{5}{}{0}{}
-{92}{¡Esos malditos cachivaches tecnológicos!  ¡Distorsionan los flujos con los que llevo a cabo mis milagros de magia y alquimia!  La magia y la tecnología son muy distintas... La magia funciona en contra de las leyes de la naturaleza, mientras que la tecnología depende mucho de ellas.  ¡POR LO TANTO!  Esa máquina dificulta el lanzamiento de hechizos y la realización de mis experimentos. El negocio va mal.}{¡Esos malditos cachivaches tecnológicos!  ¡Distorsionan los flujos con los que llevo a cabo mis milagros de magia y alquimia!  La magia y la tecnología son muy distintas... La magia funciona en contra de las leyes de la naturaleza, mientras que la tecnología depende mucho de ellas.  ¡POR LO TANTO!  Esa máquina dificulta el lanzamiento de hechizos y la realización de mis experimentos. El negocio va mal.}{}{}{}{}
+{92}{Â¡Esos malditos cachivaches tecnolÃ³gicos!  Â¡Distorsionan los flujos con los que llevo a cabo mis milagros de magia y alquimia!  La magia y la tecnologÃ­a son muy distintas... La magia funciona en contra de las leyes de la naturaleza, mientras que la tecnologÃ­a depende mucho de ellas.  Â¡POR LO TANTO!  Esa mÃ¡quina dificulta el lanzamiento de hechizos y la realizaciÃ³n de mis experimentos. El negocio va mal.}{Â¡Esos malditos cachivaches tecnolÃ³gicos!  Â¡Distorsionan los flujos con los que llevo a cabo mis milagros de magia y alquimia!  La magia y la tecnologÃ­a son muy distintas... La magia funciona en contra de las leyes de la naturaleza, mientras que la tecnologÃ­a depende mucho de ellas.  Â¡POR LO TANTO!  Esa mÃ¡quina dificulta el lanzamiento de hechizos y la realizaciÃ³n de mis experimentos. El negocio va mal.}{}{}{}{}
 {93}{Eso es vergonzoso, especialmente en una ciudad grande como Colinas Cubiertas...}{}{5}{}{100}{re +5}
 {94}{E:}{}{5}{}{0}{}
-{96}{Por supuesto que sí.  Y ese Alguacil Owens está debilitando mis poderes.  Hubo un tiempo en el que yo fui el hombre más poderoso de toda Colinas Cubiertas...}{Por supuesto que sí.  Y ese Alguacil Owens está debilitando mis poderes.  Hubo un tiempo en el que yo fui el hombre más poderoso de toda Colinas Cubiertas...}{}{}{}{}
-{97}{¡Cielosanto!  ¡Un sitio tan grande como este! }{}{5}{}{100}{re +5}
+{96}{Por supuesto que sÃ­.  Y ese Alguacil Owens estÃ¡ debilitando mis poderes.  Hubo un tiempo en el que yo fui el hombre mÃ¡s poderoso de toda Colinas Cubiertas...}{Por supuesto que sÃ­.  Y ese Alguacil Owens estÃ¡ debilitando mis poderes.  Hubo un tiempo en el que yo fui el hombre mÃ¡s poderoso de toda Colinas Cubiertas...}{}{}{}{}
+{97}{Â¡Cielosanto!  Â¡Un sitio tan grande como este! }{}{5}{}{100}{re +5}
 {98}{E:}{}{5}{}{0}{}
-{100}{[No aprecia tu sarcasmo.]  ¡Sí!  Si solamente hubiera alguien que hiciera algo al respecto...[Lanza una mirada encubierta en tu dirección.]}{[No aprecia tu sarcasmo.]  ¡Sí!  Si solamente hubiera alguien que hiciera algo al respecto...[Lanza una mirada encubierta en tu dirección.]}{}{}{}{}
-{101}{¿Qué estáis proponiendo exactamente?}{}{5}{}{104}{}
+{100}{[No aprecia tu sarcasmo.]  Â¡SÃ­!  Si solamente hubiera alguien que hiciera algo al respecto...[Lanza una mirada encubierta en tu direcciÃ³n.]}{[No aprecia tu sarcasmo.]  Â¡SÃ­!  Si solamente hubiera alguien que hiciera algo al respecto...[Lanza una mirada encubierta en tu direcciÃ³n.]}{}{}{}{}
+{101}{Â¿QuÃ© estÃ¡is proponiendo exactamente?}{}{5}{}{104}{}
 {102}{E:}{}{5}{}{0}{}
-{104}{[Baja la voz.]  Si pudierais encontrar una forma de desactivar esa máquina infernal, estaría dispuesto a daros un par de pociones curativas.  ¿Qué me decís?}{[Baja la voz.]  Si pudierais encontrar una forma de desactivar esa máquina infernal, estaría dispuesto a daros un par de pociones curativas.  ¿Qué me decís?}{}{}{}{qu1034 1}
+{104}{[Baja la voz.]  Si pudierais encontrar una forma de desactivar esa mÃ¡quina infernal, estarÃ­a dispuesto a daros un par de pociones curativas.  Â¿QuÃ© me decÃ­s?}{[Baja la voz.]  Si pudierais encontrar una forma de desactivar esa mÃ¡quina infernal, estarÃ­a dispuesto a daros un par de pociones curativas.  Â¿QuÃ© me decÃ­s?}{}{}{}{qu1034 1}
 {105}{Trato hecho.}{}{5}{gf1017 0}{108}{qu1034 2}
 {106}{Ya lo he hecho...}{}{5}{gf1017 1}{121}{re +5, qu1034 2}
-{107}{Lo siento, Sr. Dunne.  Me quedaré en el lado bueno de la ley...}{}{5}{}{111}{re -5}
-{108}{¡Estupendo!  Estaré esperando noticias vuestras...}{¡Estupendo!  Estaré esperando noticias vuestras...}{}{}{}{}
-{109}{Que tengáis un buen día, entonces.}{}{5}{}{0}{}
-{111}{Entiendo.  Bueno, la elección es vuestra.  Quizás en alguna otra ocasión...}{Entiendo.  Bueno, la elección es vuestra.  Quizás en alguna otra ocasión...}{}{}{}{}
-{112}{Quizás.  Os deseo un buen día...}{}{5}{}{0}{}
-{115}{Entonces volved aquí cuando lo hayáis hecho...}{Entonces volved aquí cuando lo hayáis hecho...}{}{}{}{}
+{107}{Lo siento, Sr. Dunne.  Me quedarÃ© en el lado bueno de la ley...}{}{5}{}{111}{re -5}
+{108}{Â¡Estupendo!  EstarÃ© esperando noticias vuestras...}{Â¡Estupendo!  EstarÃ© esperando noticias vuestras...}{}{}{}{}
+{109}{Que tengÃ¡is un buen dÃ­a, entonces.}{}{5}{}{0}{}
+{111}{Entiendo.  Bueno, la elecciÃ³n es vuestra.  QuizÃ¡s en alguna otra ocasiÃ³n...}{Entiendo.  Bueno, la elecciÃ³n es vuestra.  QuizÃ¡s en alguna otra ocasiÃ³n...}{}{}{}{}
+{112}{QuizÃ¡s.  Os deseo un buen dÃ­a...}{}{5}{}{0}{}
+{115}{Entonces volved aquÃ­ cuando lo hayÃ¡is hecho...}{Entonces volved aquÃ­ cuando lo hayÃ¡is hecho...}{}{}{}{}
 {116}{K:}{}{1}{}{46}{}
 {117}{E:}{}{1}{}{0}{}
-{121}{¿De verdad?  ¡Eso es maravilloso!  Aquí tenéis vuestro pago... [Te entrega varias pociones.]  Sois un joven realmente ingenioso... ¿Os gustaría hacer algo más por mí?}{¿De verdad?  ¡Eso es maravilloso!  Aquí tenéis vuestro pago... [Te entrega varias pociones.]  Sois una joven realmente ingeniosa... ¿Os gustaría hacer algo más por mí?}{}{}{}{in -3601, in -3601, qu1034 4, lf5 1}
+{121}{Â¿De verdad?  Â¡Eso es maravilloso!  AquÃ­ tenÃ©is vuestro pago... [Te entrega varias pociones.]  Sois un joven realmente ingenioso... Â¿Os gustarÃ­a hacer algo mÃ¡s por mÃ­?}{Â¿De verdad?  Â¡Eso es maravilloso!  AquÃ­ tenÃ©is vuestro pago... [Te entrega varias pociones.]  Sois una joven realmente ingeniosa... Â¿Os gustarÃ­a hacer algo mÃ¡s por mÃ­?}{}{}{}{in -3601, in -3601, qu1034 4, lf5 1}
 {122}{Desde luego... Estoy a vuestro servicio...}{}{5}{}{125}{}
-{123}{Quizás podamos hablar de eso en otro momento.  Buenos días.}{}{5}{}{0}{}
-{125}{Bueno, como ya os dije, yo soy alquimista.  He estudiado los atributos químicos del plomo y el oro largo y tendido... al parecer por fin he descubierto el secreto de transformar al primero en el último.  Ahora, todo lo que necesito, es el ingrediente secreto y definitivo...}{Bueno, como ya os dije, yo soy alquimista.  He estudiado los atributos químicos del plomo y el oro largo y tendido... al parecer por fin he descubierto el secreto de transformar al primero en el último.  Ahora, todo lo que necesito, es el ingrediente secreto y definitivo...}{}{}{}{}
-{126}{¿Y qué ingrediente es ése?}{}{5}{}{128}{}
-{128}{Ah... Lo siento mucho, pero me temo que eso es asunto mío.  Desgraciadamente, no puedo conseguirlo aquí, en Colinas Cubiertas, y el único hombre que lo vende está en Dernholm, al este.  Mirad, os lo marcaré en vuestro mapa. [Lo hace.]  El hombre se llama Charles Dolan, y es el propietario de una tienda en Dernholm.}{Ah... Lo siento mucho, pero me temo que eso es asunto mío.  Desgraciadamente, no puedo conseguirlo aquí, en Colinas Cubiertas, y el único hombre que lo vende está en Dernholm, al este.  Mirad, os lo marcaré en vuestro mapa. [Lo hace.]  El hombre se llama Charles Dolan, y es el propietario de una tienda en Dernholm.}{}{}{}{mm 5}
-{129}{¿Qué tengo que hacer?}{}{5}{}{132}{}
-{132}{Sólo tenéis que hablar con el Sr. Dolan y decirle que habéis venido a recoger un paquete para Jongle Dunne.  Yo le enviaré un telegrama para que os espere. Os pagaré 70 monedas de oro por vuestros servicios. ¿Qué decís?}{Sólo tenéis que hablar con el Sr. Dolan y decirle que habéis venido a recoger un paquete para Jongle Dunne.  Yo le enviaré un telegrama para que os espere. Os pagaré 70 monedas de oro por vuestros servicios. ¿Qué decís?}{}{}{}{qu1058 1}
-{133}{Suena bien.  Lo haré.}{}{5}{}{136}{qu1058 2}
-{134}{Tal vez. Volveré más tarde.}{}{5}{}{0}{}
-{136}{¡Espléndido!  Avisaré al Sr. Dolan y le diré que os espere... os veré de nuevo cuando regreséis.}{¡Espléndido!  Avisaré al Sr. Dolan y le diré que os espere... os veré de nuevo cuando regreséis.}{}{}{}{}
+{123}{QuizÃ¡s podamos hablar de eso en otro momento.  Buenos dÃ­as.}{}{5}{}{0}{}
+{125}{Bueno, como ya os dije, yo soy alquimista.  He estudiado los atributos quÃ­micos del plomo y el oro largo y tendido... al parecer por fin he descubierto el secreto de transformar al primero en el Ãºltimo.  Ahora, todo lo que necesito, es el ingrediente secreto y definitivo...}{Bueno, como ya os dije, yo soy alquimista.  He estudiado los atributos quÃ­micos del plomo y el oro largo y tendido... al parecer por fin he descubierto el secreto de transformar al primero en el Ãºltimo.  Ahora, todo lo que necesito, es el ingrediente secreto y definitivo...}{}{}{}{}
+{126}{Â¿Y quÃ© ingrediente es Ã©se?}{}{5}{}{128}{}
+{128}{Ah... Lo siento mucho, pero me temo que eso es asunto mÃ­o.  Desgraciadamente, no puedo conseguirlo aquÃ­, en Colinas Cubiertas, y el Ãºnico hombre que lo vende estÃ¡ en Dernholm, al este.  Mirad, os lo marcarÃ© en vuestro mapa. [Lo hace.]  El hombre se llama Charles Dolan, y es el propietario de una tienda en Dernholm.}{Ah... Lo siento mucho, pero me temo que eso es asunto mÃ­o.  Desgraciadamente, no puedo conseguirlo aquÃ­, en Colinas Cubiertas, y el Ãºnico hombre que lo vende estÃ¡ en Dernholm, al este.  Mirad, os lo marcarÃ© en vuestro mapa. [Lo hace.]  El hombre se llama Charles Dolan, y es el propietario de una tienda en Dernholm.}{}{}{}{mm 5}
+{129}{Â¿QuÃ© tengo que hacer?}{}{5}{}{132}{}
+{132}{SÃ³lo tenÃ©is que hablar con el Sr. Dolan y decirle que habÃ©is venido a recoger un paquete para Jongle Dunne.  Yo le enviarÃ© un telegrama para que os espere. Os pagarÃ© 70 monedas de oro por vuestros servicios. Â¿QuÃ© decÃ­s?}{SÃ³lo tenÃ©is que hablar con el Sr. Dolan y decirle que habÃ©is venido a recoger un paquete para Jongle Dunne.  Yo le enviarÃ© un telegrama para que os espere. Os pagarÃ© 70 monedas de oro por vuestros servicios. Â¿QuÃ© decÃ­s?}{}{}{}{qu1058 1}
+{133}{Suena bien.  Lo harÃ©.}{}{5}{}{136}{qu1058 2}
+{134}{Tal vez. VolverÃ© mÃ¡s tarde.}{}{5}{}{0}{}
+{136}{Â¡EsplÃ©ndido!  AvisarÃ© al Sr. Dolan y le dirÃ© que os espere... os verÃ© de nuevo cuando regresÃ©is.}{Â¡EsplÃ©ndido!  AvisarÃ© al Sr. Dolan y le dirÃ© que os espere... os verÃ© de nuevo cuando regresÃ©is.}{}{}{}{}
 {137}{E:}{}{5}{}{0}{}
-{139}{¡Muchísimas gracias!  ¡Os lo agradezco de verdad!  ¡Algún día podréis mirar atrás y decir que ayudasteis al hombre que cambió el curso de la historia humana...!  Aquí está vuestro dinero...}{¡Muchísimas gracias!  ¡Os lo agradezco de verdad!  ¡Algún día podréis mirar atrás y decir que ayudasteis al hombre que cambió el curso de la historia humana...!  Aquí está vuestro dinero...}{}{}{}{$$70, qu1058 4, lf3 1}
-{140}{Fascinante.  ¿A lo mejor podríais compartir conmigo el secreto?}{}{5}{}{143}{}
+{139}{Â¡MuchÃ­simas gracias!  Â¡Os lo agradezco de verdad!  Â¡AlgÃºn dÃ­a podrÃ©is mirar atrÃ¡s y decir que ayudasteis al hombre que cambiÃ³ el curso de la historia humana...!  AquÃ­ estÃ¡ vuestro dinero...}{Â¡MuchÃ­simas gracias!  Â¡Os lo agradezco de verdad!  Â¡AlgÃºn dÃ­a podrÃ©is mirar atrÃ¡s y decir que ayudasteis al hombre que cambiÃ³ el curso de la historia humana...!  AquÃ­ estÃ¡ vuestro dinero...}{}{}{}{$$70, qu1058 4, lf3 1}
+{140}{Fascinante.  Â¿A lo mejor podrÃ­ais compartir conmigo el secreto?}{}{5}{}{143}{}
 {141}{E:}{}{5}{}{0}{}
-{143}{Lo siento, buen hombre, pero este secreto se queda conmigo.  Aunque os lo agradezco, y os deseo la mejor de las suertes en vuestros viajes...}{Lo siento, señora, pero este secreto se queda conmigo.  Aunque os lo agradezco, y os deseo la mejor de las suertes en vuestros viajes...}{}{}{}{}
+{143}{Lo siento, buen hombre, pero este secreto se queda conmigo.  Aunque os lo agradezco, y os deseo la mejor de las suertes en vuestros viajes...}{Lo siento, seÃ±ora, pero este secreto se queda conmigo.  Aunque os lo agradezco, y os deseo la mejor de las suertes en vuestros viajes...}{}{}{}{}
 {144}{E:}{}{5}{}{0}{}
-{146}{Entonces, ¿os habéis decidido a recoger el paquete del Sr. Charles Dolan en Dernholm, y traérmelo a mí?  La oferta era de 70 monedas de oro. ¿Os parece bien?}{Entonces, ¿os habéis decidido a recoger el paquete del Sr. Charles Dolan en Dernholm, y traérmelo a mí?  La oferta era de 70 monedas de oro. ¿Os parece bien?}{}{}{}{}
-{147}{Sí.  Lo haré...}{}{5}{}{136}{}
-{148}{No creo.  Quizás en otro momento...}{}{5}{}{0}{}
+{146}{Entonces, Â¿os habÃ©is decidido a recoger el paquete del Sr. Charles Dolan en Dernholm, y traÃ©rmelo a mÃ­?  La oferta era de 70 monedas de oro. Â¿Os parece bien?}{Entonces, Â¿os habÃ©is decidido a recoger el paquete del Sr. Charles Dolan en Dernholm, y traÃ©rmelo a mÃ­?  La oferta era de 70 monedas de oro. Â¿Os parece bien?}{}{}{}{}
+{147}{SÃ­.  Lo harÃ©...}{}{5}{}{136}{}
+{148}{No creo.  QuizÃ¡s en otro momento...}{}{5}{}{0}{}
 {150}{Es agradable hacer negocios con vos.}{Es agradable hacer negocios con vos.}{}{}{}{}
-{152}{Uh... claro. (¡Este hombre es un auténtico idiota!)  Escúchame, amigo mío.  El alguacil de la ciudad tiene una máquina de vapor.  ¡Máquina de vapor mala!  Y yo necesito a alguien para que... er... ¡la destroce!  ¿Vale?   ¡Te daré una poción curativa entera si lo haces!}{Uh... claro. (¡Este hombre es un auténtico idiota!)  Escúchame, amigo mío.  El alguacil de la ciudad tiene una máquina de vapor.  ¡Máquina de vapor mala!  Y yo necesito a alguien para que...er ...¡la destroce!  ¿Vale?   ¡Te daré una poción curativa entera si lo haces!}{}{}{}{qu1034 1}
-{153}{¡Claro...  ¡Yo destrozar!}{}{-4}{}{156}{qu1034 2}
-{154}{¡Yo ya destrozar máquina!}{}{-4}{gf1017 1}{158}{qu1034 2}
+{152}{Uh... claro. (Â¡Este hombre es un autÃ©ntico idiota!)  EscÃºchame, amigo mÃ­o.  El alguacil de la ciudad tiene una mÃ¡quina de vapor.  Â¡MÃ¡quina de vapor mala!  Y yo necesito a alguien para que... er... Â¡la destroce!  Â¿Vale?   Â¡Te darÃ© una pociÃ³n curativa entera si lo haces!}{Uh... claro. (Â¡Este hombre es un autÃ©ntico idiota!)  EscÃºchame, amigo mÃ­o.  El alguacil de la ciudad tiene una mÃ¡quina de vapor.  Â¡MÃ¡quina de vapor mala!  Y yo necesito a alguien para que...er ...Â¡la destroce!  Â¿Vale?   Â¡Te darÃ© una pociÃ³n curativa entera si lo haces!}{}{}{}{qu1034 1}
+{153}{Â¡Claro...  Â¡Yo destrozar!}{}{-4}{}{156}{qu1034 2}
+{154}{Â¡Yo ya destrozar mÃ¡quina!}{}{-4}{gf1017 1}{158}{qu1034 2}
 {155}{Uh... no.  Yo irme ahora.}{}{-4}{}{0}{}
-{156}{¡Espléndido!  ¡Volved aquí cuando lo hayáis hecho!}{¡Espléndido!  ¡Volved aquí cuando lo hayáis hecho!}{}{}{}{}
-{158}{¡Muy bien, mi palurdo amigo!  Aquí está tu poción.  Muchísimas gracias por tu ayuda...}{¡Muy bien, mi palurda amiga!  Aquí está tu poción.  Muchísimas gracias por tu ayuda...}{}{}{}{in -3601, qu1034 4, lf3 1}
-{159}{¡A-diós, Chungle!}{}{-4}{}{0}{}
-{161}{¡Tú! ¡Tienes la desfachatez de volver después de que se lo contaras a ese alguacil cobarde! ¡Será mejor que te vayas antes de que me vea obligado a utilizar mis considerables poderes!}{¡Tú! ¡Tienes la desfachatez de volver después de que se lo contaras a ese alguacil cobarde! ¡Será mejor que te vayas antes de que me vea obligado a utilizar mis considerables poderes!}{}{}{}{qu1034 6}
-{162}{Lo siento, Jongle.  No tuve otra elección más que la de actuar noblemente en este tema...}{}{5}{}{}{lf4 1, fl 166}
+{156}{Â¡EsplÃ©ndido!  Â¡Volved aquÃ­ cuando lo hayÃ¡is hecho!}{Â¡EsplÃ©ndido!  Â¡Volved aquÃ­ cuando lo hayÃ¡is hecho!}{}{}{}{}
+{158}{Â¡Muy bien, mi palurdo amigo!  AquÃ­ estÃ¡ tu pociÃ³n.  MuchÃ­simas gracias por tu ayuda...}{Â¡Muy bien, mi palurda amiga!  AquÃ­ estÃ¡ tu pociÃ³n.  MuchÃ­simas gracias por tu ayuda...}{}{}{}{in -3601, qu1034 4, lf3 1}
+{159}{Â¡A-diÃ³s, Chungle!}{}{-4}{}{0}{}
+{161}{Â¡TÃº! Â¡Tienes la desfachatez de volver despuÃ©s de que se lo contaras a ese alguacil cobarde! Â¡SerÃ¡ mejor que te vayas antes de que me vea obligado a utilizar mis considerables poderes!}{Â¡TÃº! Â¡Tienes la desfachatez de volver despuÃ©s de que se lo contaras a ese alguacil cobarde! Â¡SerÃ¡ mejor que te vayas antes de que me vea obligado a utilizar mis considerables poderes!}{}{}{}{qu1034 6}
+{162}{Lo siento, Jongle.  No tuve otra elecciÃ³n mÃ¡s que la de actuar noblemente en este tema...}{}{5}{}{}{lf4 1, fl 166}
 {163}{La verdad es que me importa un bledo lo que pienses, Jongle...}{}{5}{}{}{lf4 1, fl 166}
-{164}{Si vuelves a hablarme así otra vez, eres hombre muerto...}{}{5}{}{}{co, fl 24}
-{166}{¡No escucharé ni una palabra más que venga de ti, traidor!  ¡Sal de mi casa!}{¡No escucharé ni una palabra más que venga de ti, traidora!  ¡Sal de mi casa!}{}{}{}{}
-{170}{[Hay dureza en su mirada.  Es evidente que está muy enfadado contigo.]  Tengo entendido que habéis ido a ayudar al alguacil a reparar su máquina de vapor.  Me temo que vos y yo no tenemos más que hablar, amigo.  Muy buenos días.}{[Hay dureza en su mirada.  Es evidente que está muy enfadado contigo.]  Tengo entendido que habéis ido a ayudar al alguacil a reparar su máquina de vapor.  Me temo que vos y yo no tenemos más que hablar, amiga.  Muy buenos días.}{}{}{}{lf6 1, qu1058 6, qu1034 6 }
+{164}{Si vuelves a hablarme asÃ­ otra vez, eres hombre muerto...}{}{5}{}{}{co, fl 24}
+{166}{Â¡No escucharÃ© ni una palabra mÃ¡s que venga de ti, traidor!  Â¡Sal de mi casa!}{Â¡No escucharÃ© ni una palabra mÃ¡s que venga de ti, traidora!  Â¡Sal de mi casa!}{}{}{}{}
+{170}{[Hay dureza en su mirada.  Es evidente que estÃ¡ muy enfadado contigo.]  Tengo entendido que habÃ©is ido a ayudar al alguacil a reparar su mÃ¡quina de vapor.  Me temo que vos y yo no tenemos mÃ¡s que hablar, amigo.  Muy buenos dÃ­as.}{[Hay dureza en su mirada.  Es evidente que estÃ¡ muy enfadado contigo.]  Tengo entendido que habÃ©is ido a ayudar al alguacil a reparar su mÃ¡quina de vapor.  Me temo que vos y yo no tenemos mÃ¡s que hablar, amiga.  Muy buenos dÃ­as.}{}{}{}{lf6 1, qu1058 6, qu1034 6 }
 {171}{E:}{}{1}{}{0}{}
-{175}{Preferiría que me dejarais solo.}{Preferiría que me dejarais solo.}{}{}{}{}
+{175}{PreferirÃ­a que me dejarais solo.}{PreferirÃ­a que me dejarais solo.}{}{}{}{}
 

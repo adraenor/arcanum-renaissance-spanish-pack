@@ -1,92 +1,92 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{Saludos, señor. ¿Puedo saber quién sois?}{}{5}{me 0, re 41, gf2283 0}{34}{}
-{3}{Hola, Profesor Buxington. ¿Podéis atenderme un momento?}{}{5}{me 1, re 41}{38}{}
-{4}{¡Señor! ¡Nos acabamos de conocer! ¿Dónde están vuestros modales?}{}{5}{me 0, re -40}{11}{}
-{5}{¡Profesor Buxington! ¿Hay algo que he hecho que os haya ofendido?}{}{5}{me 1, re -40}{11}{}
-{6}{¡Hola! ¿Quién ser tú?}{}{-4}{me 0, gf2283 0}{34}{}
-{7}{¡Perry! ¡Yo alegrar ver tú!}{}{-4}{gf2283 1, me 0}{38}{}
+{2}{Saludos, seÃ±or. Â¿Puedo saber quiÃ©n sois?}{}{5}{me 0, re 41, gf2283 0}{34}{}
+{3}{Hola, Profesor Buxington. Â¿PodÃ©is atenderme un momento?}{}{5}{me 1, re 41}{38}{}
+{4}{Â¡SeÃ±or! Â¡Nos acabamos de conocer! Â¿DÃ³nde estÃ¡n vuestros modales?}{}{5}{me 0, re -40}{11}{}
+{5}{Â¡Profesor Buxington! Â¿Hay algo que he hecho que os haya ofendido?}{}{5}{me 1, re -40}{11}{}
+{6}{Â¡Hola! Â¿QuiÃ©n ser tÃº?}{}{-4}{me 0, gf2283 0}{34}{}
+{7}{Â¡Perry! Â¡Yo alegrar ver tÃº!}{}{-4}{gf2283 1, me 0}{38}{}
 {8}{E:}{}{1}{}{0}{}
-{11}{Lo siento mucho, pero estáis causándome una gran molestia, señor. Por favor, preferiría que me dejarais solo...}{Lo siento mucho, pero estáis causándome una gran molestia, damisela. Por favor, preferiría que me dejarais solo...}{}{}{}{}
-{12}{¿Disculpad? Tal vez deberíais reconsiderar vuestras palabras, señor...}{}{5}{ch 15}{30}{re +15}
-{13}{¡Señor! Deber haber algo para que podamos hacer para solucionar esto...}{}{5}{me 0}{25}{re +10}
-{14}{¡Profesor Buxington! Seguro que podemos pasar por alto nuestras diferencias...}{}{5}{me 1}{25}{re +10}
-{15}{No me gusta vuestro tono, señor...}{}{5}{}{18}{re -5}
+{11}{Lo siento mucho, pero estÃ¡is causÃ¡ndome una gran molestia, seÃ±or. Por favor, preferirÃ­a que me dejarais solo...}{Lo siento mucho, pero estÃ¡is causÃ¡ndome una gran molestia, damisela. Por favor, preferirÃ­a que me dejarais solo...}{}{}{}{}
+{12}{Â¿Disculpad? Tal vez deberÃ­ais reconsiderar vuestras palabras, seÃ±or...}{}{5}{ch 15}{30}{re +15}
+{13}{Â¡SeÃ±or! Deber haber algo para que podamos hacer para solucionar esto...}{}{5}{me 0}{25}{re +10}
+{14}{Â¡Profesor Buxington! Seguro que podemos pasar por alto nuestras diferencias...}{}{5}{me 1}{25}{re +10}
+{15}{No me gusta vuestro tono, seÃ±or...}{}{5}{}{18}{re -5}
 {16}{E:}{}{1}{}{0}{}
-{18}{Me temo que no me preocupa ni una cosa ni la otra, señor. ¡Y si no os marcháis ahora mismo, me veré forzado a demostraros mis capacidades como pugilista!}{Me temo que no me preocupa ni una cosa ni la otra, madam. ¡Y si no os marcháis ahora mismo, me veré forzado a demostraros mis capacidades como pugilista! Yo no soy hombre que pegue a las mujeres, ¡pero lo haré si me forzáis a ello!}{}{}{}{}
-{19}{No quisiera acabar así. Por favor, aceptad mis disculpas...}{}{5}{}{25}{re +15}
-{20}{Parece que, a pesar de todo lo que habéis aprendido, aún seguís siendo un cabezota...}{}{5}{}{}{co, fl 23}
+{18}{Me temo que no me preocupa ni una cosa ni la otra, seÃ±or. Â¡Y si no os marchÃ¡is ahora mismo, me verÃ© forzado a demostraros mis capacidades como pugilista!}{Me temo que no me preocupa ni una cosa ni la otra, madam. Â¡Y si no os marchÃ¡is ahora mismo, me verÃ© forzado a demostraros mis capacidades como pugilista! Yo no soy hombre que pegue a las mujeres, Â¡pero lo harÃ© si me forzÃ¡is a ello!}{}{}{}{}
+{19}{No quisiera acabar asÃ­. Por favor, aceptad mis disculpas...}{}{5}{}{25}{re +15}
+{20}{Parece que, a pesar de todo lo que habÃ©is aprendido, aÃºn seguÃ­s siendo un cabezota...}{}{5}{}{}{co, fl 23}
 {21}{E:}{}{1}{}{0}{}
-{23}{¡Bien! ¡Entonces a puñetazos será la pelea, señor!}{¡Bien! ¡Entonces a puñetazos será la pelea, madam!}{}{}{}{}
-{25}{Bueno, supongo que puedo ignorar vuestros mayúsculos errores por ahora. Ahora bien, ¿qué es lo que queréis exactamente, señor?}{Bueno, supongo que puedo ignorar vuestros mayúsculos errores por ahora. Ahora bien, ¿qué es lo que queréis exactamente, madam?}{}{}{}{}
-{26}{¿Podría preguntar quién sois?}{}{5}{me 0}{34}{re +5}
-{27}{Aprecio ese gesto, Profesor. ¿Tenéis un momento?}{}{5}{me 1}{38}{}
+{23}{Â¡Bien! Â¡Entonces a puÃ±etazos serÃ¡ la pelea, seÃ±or!}{Â¡Bien! Â¡Entonces a puÃ±etazos serÃ¡ la pelea, madam!}{}{}{}{}
+{25}{Bueno, supongo que puedo ignorar vuestros mayÃºsculos errores por ahora. Ahora bien, Â¿quÃ© es lo que querÃ©is exactamente, seÃ±or?}{Bueno, supongo que puedo ignorar vuestros mayÃºsculos errores por ahora. Ahora bien, Â¿quÃ© es lo que querÃ©is exactamente, madam?}{}{}{}{}
+{26}{Â¿PodrÃ­a preguntar quiÃ©n sois?}{}{5}{me 0}{34}{re +5}
+{27}{Aprecio ese gesto, Profesor. Â¿TenÃ©is un momento?}{}{5}{me 1}{38}{}
 {28}{E:}{}{1}{}{0}{}
-{30}{[El hombre parece sorprendido, luego exhibe una amplia sonrisa.] ¡Bueno! ¡Llamadme viejo cascarrabias! ¡Lo siento mucho, señor! ¡Parece que estaba equivocado en cuanto a vuestro carácter! ¡Por favor, aceptad mis más humildes disculpas!}{[El hombre parece sorprendido, luego exhibe una amplia sonrisa.] ¡Bueno! ¡Llamadme viejo cascarrabias! ¡Lo siento mucho, madam! ¡Parece que estaba equivocado en cuanto a vuestro carácter! ¡Por favor, aceptad mis más humildes disculpas!}{}{}{}{}
-{31}{Está olvidado. ¿Puedo preguntaros vuestro nombre?}{}{5}{me 0}{34}{}
-{32}{Está olvidado. ¿Puedo haceros unas preguntas?}{}{5}{me 1}{38}{}
+{30}{[El hombre parece sorprendido, luego exhibe una amplia sonrisa.] Â¡Bueno! Â¡Llamadme viejo cascarrabias! Â¡Lo siento mucho, seÃ±or! Â¡Parece que estaba equivocado en cuanto a vuestro carÃ¡cter! Â¡Por favor, aceptad mis mÃ¡s humildes disculpas!}{[El hombre parece sorprendido, luego exhibe una amplia sonrisa.] Â¡Bueno! Â¡Llamadme viejo cascarrabias! Â¡Lo siento mucho, madam! Â¡Parece que estaba equivocado en cuanto a vuestro carÃ¡cter! Â¡Por favor, aceptad mis mÃ¡s humildes disculpas!}{}{}{}{}
+{31}{EstÃ¡ olvidado. Â¿Puedo preguntaros vuestro nombre?}{}{5}{me 0}{34}{}
+{32}{EstÃ¡ olvidado. Â¿Puedo haceros unas preguntas?}{}{5}{me 1}{38}{}
 {33}{E:}{}{1}{}{0}{}
-{34}{Soy el Profesor Aldous Buxington, jefe del departamento de Religión aquí, en la Universidad de Tarant. ¿Y vos quién sois?}{Soy el Profesor Aldous Buxington, jefe del departamento de Religión aquí, en la Universidad de Tarant. ¿Y vos quién sois?}{}{}{}{}
-{35}{Me llamo @PCNAME@. ¿Puedo haceros unas preguntas?}{}{5}{}{38}{}
-{36}{¡Yo ser @PCNAME@! ¿Yo poder preguntaros preguntas?}{}{-4}{}{38}{}
+{34}{Soy el Profesor Aldous Buxington, jefe del departamento de ReligiÃ³n aquÃ­, en la Universidad de Tarant. Â¿Y vos quiÃ©n sois?}{Soy el Profesor Aldous Buxington, jefe del departamento de ReligiÃ³n aquÃ­, en la Universidad de Tarant. Â¿Y vos quiÃ©n sois?}{}{}{}{}
+{35}{Me llamo @PCNAME@. Â¿Puedo haceros unas preguntas?}{}{5}{}{38}{}
+{36}{Â¡Yo ser @PCNAME@! Â¿Yo poder preguntaros preguntas?}{}{-4}{}{38}{}
 {37}{E:}{}{1}{}{0}{}
 {38}{Desde luego...}{Desde luego...}{}{}{}{}
-{39}{Contadme cuál es vuestro trabajo aquí...}{}{5}{}{46}{}
-{40}{¿Puedo haceros unas preguntas acerca de las religiones paganas?}{}{5}{lf1 1}{57}{}
-{41}{¿Qué es de nuevo aquel diagrama de la pared?}{}{5}{lf4 1}{105}{}
-{42}{¿Qué hacer tú aquí, Aldust?}{}{-4}{}{46}{}
-{43}{Uh... ¡Tú hablar yo sobre temas paganos!}{}{-4}{lf5 1}{128}{}
+{39}{Contadme cuÃ¡l es vuestro trabajo aquÃ­...}{}{5}{}{46}{}
+{40}{Â¿Puedo haceros unas preguntas acerca de las religiones paganas?}{}{5}{lf1 1}{57}{}
+{41}{Â¿QuÃ© es de nuevo aquel diagrama de la pared?}{}{5}{lf4 1}{105}{}
+{42}{Â¿QuÃ© hacer tÃº aquÃ­, Aldust?}{}{-4}{}{46}{}
+{43}{Uh... Â¡TÃº hablar yo sobre temas paganos!}{}{-4}{lf5 1}{128}{}
 {44}{E:}{}{1}{}{0}{}
-{46}{¿Yo? Oh, he estado aquí, en la Universidad de Tarant, desde hace años. Casi siempre dando clases, pero todavía sigo haciendo algo de investigación cuando encuentro algo de tiempo...}{¿Yo? Oh, he estado aquí, en la Universidad de Tarant, desde hace años. Casi siempre dando clases, pero todavía sigo haciendo algo de investigación cuando encuentro algo de tiempo...}{}{}{}{}
-{47}{¿Qué tipo de investigaciones estáis haciendo ahora?}{}{5}{}{51}{}
-{48}{Uh... ¿Ein?}{}{-4}{}{54}{}
+{46}{Â¿Yo? Oh, he estado aquÃ­, en la Universidad de Tarant, desde hace aÃ±os. Casi siempre dando clases, pero todavÃ­a sigo haciendo algo de investigaciÃ³n cuando encuentro algo de tiempo...}{Â¿Yo? Oh, he estado aquÃ­, en la Universidad de Tarant, desde hace aÃ±os. Casi siempre dando clases, pero todavÃ­a sigo haciendo algo de investigaciÃ³n cuando encuentro algo de tiempo...}{}{}{}{}
+{47}{Â¿QuÃ© tipo de investigaciones estÃ¡is haciendo ahora?}{}{5}{}{51}{}
+{48}{Uh... Â¿Ein?}{}{-4}{}{54}{}
 {49}{E:}{}{1}{}{0}{}
-{51}{Ahora estoy estudiando las más antiguas religiones paganas de Arcanum. Como seguro que ya sabréis, la religión Panarii ha sido la favorita en Arcanum durante los últimos 1500 años, pero en los años anteriores a la Edad de las Leyendas, había muchas religiones con muchos dioses. Cada raza tenía a sus dioses a los que también adoraban, y son estos dioses los que yo he estado estudiando...}{Ahora estoy estudiando las más antiguas religiones paganas de Arcanum. Como seguro que ya sabréis, la religión Panarii ha sido la favorita en Arcanum durante los últimos 1500 años, pero en los años anteriores a la Edad de las Leyendas, había muchas religiones con muchos dioses. Cada raza tenía a sus dioses a los que también adoraban, y son estos dioses los que yo he estado estudiando...}{}{}{}{lf1 1}
-{52}{Ya veo. ¿Puedo haceros unas cuantas preguntas sobre las religiones paganas?}{}{5}{}{57}{}
+{51}{Ahora estoy estudiando las mÃ¡s antiguas religiones paganas de Arcanum. Como seguro que ya sabrÃ©is, la religiÃ³n Panarii ha sido la favorita en Arcanum durante los Ãºltimos 1500 aÃ±os, pero en los aÃ±os anteriores a la Edad de las Leyendas, habÃ­a muchas religiones con muchos dioses. Cada raza tenÃ­a a sus dioses a los que tambiÃ©n adoraban, y son estos dioses los que yo he estado estudiando...}{Ahora estoy estudiando las mÃ¡s antiguas religiones paganas de Arcanum. Como seguro que ya sabrÃ©is, la religiÃ³n Panarii ha sido la favorita en Arcanum durante los Ãºltimos 1500 aÃ±os, pero en los aÃ±os anteriores a la Edad de las Leyendas, habÃ­a muchas religiones con muchos dioses. Cada raza tenÃ­a a sus dioses a los que tambiÃ©n adoraban, y son estos dioses los que yo he estado estudiando...}{}{}{}{lf1 1}
+{52}{Ya veo. Â¿Puedo haceros unas cuantas preguntas sobre las religiones paganas?}{}{5}{}{57}{}
 {53}{E:}{}{1}{}{0}{}
-{54}{[Te mira de forma extraña, como si ahora sólo él se hubiese percatado de que eres mentalmente deficiente.]  Vamos a ver. ¿Cómo puedo decírtelo para que lo entiendas?  ¡YO ESTUDIO RELIGIONES ANTIGUAS! DIOSES PAGANOS. ¿ENTIENDES?}{[Te mira de forma extraña, como si ahora sólo él se hubiese percatado de que eres mentalmente deficiente.]  Vamos a ver. ¿Cómo puedo decírtelo para que lo entiendas?  ¡YO ESTUDIO RELIGIONES ANTIGUAS! DIOSES PAGANOS. ¿ENTIENDES?}{}{}{}{}
-{55}{Uh...  ¡Sí! ¡Tú hablar yo sobre temas paganos!}{}{1}{}{125}{}
+{54}{[Te mira de forma extraÃ±a, como si ahora sÃ³lo Ã©l se hubiese percatado de que eres mentalmente deficiente.]  Vamos a ver. Â¿CÃ³mo puedo decÃ­rtelo para que lo entiendas?  Â¡YO ESTUDIO RELIGIONES ANTIGUAS! DIOSES PAGANOS. Â¿ENTIENDES?}{[Te mira de forma extraÃ±a, como si ahora sÃ³lo Ã©l se hubiese percatado de que eres mentalmente deficiente.]  Vamos a ver. Â¿CÃ³mo puedo decÃ­rtelo para que lo entiendas?  Â¡YO ESTUDIO RELIGIONES ANTIGUAS! DIOSES PAGANOS. Â¿ENTIENDES?}{}{}{}{}
+{55}{Uh...  Â¡SÃ­! Â¡TÃº hablar yo sobre temas paganos!}{}{1}{}{125}{}
 {57}{Por supuesto...}{Por supuesto...}{}{}{}{}
 {58}{Habladme acerca de los dioses paganos...}{}{5}{}{65}{}
-{59}{¿Aún quedan en pie templos paganos?}{}{5}{}{85}{}
-{60}{¿Vos creéis en los dioses paganos, Profesor?}{}{5}{}{95}{}
-{61}{¿Qué es ese diagrama de la pared?}{}{5}{}{105}{}
+{59}{Â¿AÃºn quedan en pie templos paganos?}{}{5}{}{85}{}
+{60}{Â¿Vos creÃ©is en los dioses paganos, Profesor?}{}{5}{}{95}{}
+{61}{Â¿QuÃ© es ese diagrama de la pared?}{}{5}{}{105}{}
 {62}{E:}{}{1}{}{0}{}
-{65}{Hay doce dioses paganos en total. Ocho dioses menores, uno por cada raza, tres grandes dioses, y el Padre-de-Todos. Se hicieron ofrendas a los dioses con la esperanza de conseguir la bendición de todos ellos, y cada dios pedía un tipo de ofrenda diferente. He hecho una pequeña investigación sobre estas ofrendas... Escribí un libro sobre ellas... ¿Queréis una copia?}{Hay doce dioses paganos en total. Ocho dioses menores, uno por cada raza, tres grandes dioses, y el Padre-de-Todos. Se hicieron ofrendas a los dioses con la esperanza de conseguir la bendición de todos ellos, y cada dios pedía un tipo de ofrenda diferente. He hecho una pequeña investigación sobre estas ofrendas... Escribí un libro sobre ellas... ¿Queréis una copia?}{}{}{}{}
+{65}{Hay doce dioses paganos en total. Ocho dioses menores, uno por cada raza, tres grandes dioses, y el Padre-de-Todos. Se hicieron ofrendas a los dioses con la esperanza de conseguir la bendiciÃ³n de todos ellos, y cada dios pedÃ­a un tipo de ofrenda diferente. He hecho una pequeÃ±a investigaciÃ³n sobre estas ofrendas... EscribÃ­ un libro sobre ellas... Â¿QuerÃ©is una copia?}{Hay doce dioses paganos en total. Ocho dioses menores, uno por cada raza, tres grandes dioses, y el Padre-de-Todos. Se hicieron ofrendas a los dioses con la esperanza de conseguir la bendiciÃ³n de todos ellos, y cada dios pedÃ­a un tipo de ofrenda diferente. He hecho una pequeÃ±a investigaciÃ³n sobre estas ofrendas... EscribÃ­ un libro sobre ellas... Â¿QuerÃ©is una copia?}{}{}{}{}
 {66}{Claro.}{}{5}{lf6 0}{75}{lf2 1}
-{67}{No gracias. ¿Puedo haceros más preguntas acerca de los dioses paganos?}{}{5}{lf6 0}{57}{}
-{68}{Ya me habéis dado una. Unas pocas preguntas más...}{}{5}{lf6 1}{57}{}
+{67}{No gracias. Â¿Puedo haceros mÃ¡s preguntas acerca de los dioses paganos?}{}{5}{lf6 0}{57}{}
+{68}{Ya me habÃ©is dado una. Unas pocas preguntas mÃ¡s...}{}{5}{lf6 1}{57}{}
 {69}{E:}{}{1}{}{0}{}
-{75}{Aquí tenéis. [Te da el libro.] ¿Puedo ayudaros con algo más?}{Aquí tenéis. [Te da el libro.] ¿Puedo ayudaros con algo más?}{}{}{}{in -5249, lf6 1}
-{76}{Tengo más preguntas acerca de los dioses paganos...}{}{5}{}{57}{}
-{77}{Quisiera hacer algunas preguntas más generales...}{}{5}{}{38}{}
+{75}{AquÃ­ tenÃ©is. [Te da el libro.] Â¿Puedo ayudaros con algo mÃ¡s?}{AquÃ­ tenÃ©is. [Te da el libro.] Â¿Puedo ayudaros con algo mÃ¡s?}{}{}{}{in -5249, lf6 1}
+{76}{Tengo mÃ¡s preguntas acerca de los dioses paganos...}{}{5}{}{57}{}
+{77}{Quisiera hacer algunas preguntas mÃ¡s generales...}{}{5}{}{38}{}
 {78}{E:}{}{1}{}{0}{}
-{85}{Sí. Aún hay gente que también les rinde culto... tanto la Orden de Halcyon como el culto de Geshtianna son ejemplos de ello. La mayoría de templos paganos están ahora en ruinas. Pero aún los podéis encontrar, repartidos por todo Arcanum, e incluso algunos tienen sus altares intactos...}{Sí. Aún hay gente que también les rinde culto... tanto la Orden de Halcyon como el culto de Geshtianna son ejemplos de ello. La mayoría de templos paganos están ahora en ruinas. Pero aún los podéis encontrar, repartidos por todo Arcanum, e incluso algunos tienen sus altares intactos...}{}{}{}{}
-{86}{Tengo más preguntas acerca de los dioses paganos...}{}{5}{}{57}{}
-{87}{Algunas preguntas más generales...}{}{5}{}{38}{}
+{85}{SÃ­. AÃºn hay gente que tambiÃ©n les rinde culto... tanto la Orden de Halcyon como el culto de Geshtianna son ejemplos de ello. La mayorÃ­a de templos paganos estÃ¡n ahora en ruinas. Pero aÃºn los podÃ©is encontrar, repartidos por todo Arcanum, e incluso algunos tienen sus altares intactos...}{SÃ­. AÃºn hay gente que tambiÃ©n les rinde culto... tanto la Orden de Halcyon como el culto de Geshtianna son ejemplos de ello. La mayorÃ­a de templos paganos estÃ¡n ahora en ruinas. Pero aÃºn los podÃ©is encontrar, repartidos por todo Arcanum, e incluso algunos tienen sus altares intactos...}{}{}{}{}
+{86}{Tengo mÃ¡s preguntas acerca de los dioses paganos...}{}{5}{}{57}{}
+{87}{Algunas preguntas mÃ¡s generales...}{}{5}{}{38}{}
 {88}{E:}{}{1}{}{0}{}
-{95}{[Hay un brillo inteligente en sus ojos cuando te mira.]  ¿Si yo creo en ellos?  Ésa es una pregunta muy interesante.  He estudiado prácticamente todo lo que se conoce sobre los dioses paganos... He visitado algunos de los templos, incluso he hecho una o dos ofrendas.  Solamente diré lo siguiente... He visto lo suficiente como para saber que con estas antiguas creencias no se juega.  Entre los antiguos dioses ándate con pies de plomo, amigo mío.}{[Hay un brillo inteligente en sus ojos cuando te mira.]  ¿Si yo creo en ellos?  Ésa es una pregunta muy interesante.  He estudiado prácticamente todo lo que se conoce sobre los dioses paganos... He visitado algunos de los templos, incluso he hecho una o dos ofrendas.  Solamente diré lo siguiente... He visto lo suficiente como para saber que con estas antiguas creencias no se juega.  Entre los antiguos dioses ándate con pies de plomo, amiga mía.}{}{}{}{}
-{96}{Tengo más preguntas acerca de los dioses paganos...}{}{5}{}{57}{}
-{97}{Quisiera hacer algunas preguntas más generales...}{}{5}{}{38}{}
+{95}{[Hay un brillo inteligente en sus ojos cuando te mira.]  Â¿Si yo creo en ellos?  Ã‰sa es una pregunta muy interesante.  He estudiado prÃ¡cticamente todo lo que se conoce sobre los dioses paganos... He visitado algunos de los templos, incluso he hecho una o dos ofrendas.  Solamente dirÃ© lo siguiente... He visto lo suficiente como para saber que con estas antiguas creencias no se juega.  Entre los antiguos dioses Ã¡ndate con pies de plomo, amigo mÃ­o.}{[Hay un brillo inteligente en sus ojos cuando te mira.]  Â¿Si yo creo en ellos?  Ã‰sa es una pregunta muy interesante.  He estudiado prÃ¡cticamente todo lo que se conoce sobre los dioses paganos... He visitado algunos de los templos, incluso he hecho una o dos ofrendas.  Solamente dirÃ© lo siguiente... He visto lo suficiente como para saber que con estas antiguas creencias no se juega.  Entre los antiguos dioses Ã¡ndate con pies de plomo, amiga mÃ­a.}{}{}{}{}
+{96}{Tengo mÃ¡s preguntas acerca de los dioses paganos...}{}{5}{}{57}{}
+{97}{Quisiera hacer algunas preguntas mÃ¡s generales...}{}{5}{}{38}{}
 {98}{E:}{}{1}{}{0}{}
-{105}{Ah, sí.  Nosotros lo llamamos el Misterio de Mazzerin.}{Ah, sí.  Nosotros lo llamamos el Misterio de Mazzerin.}{}{}{}{lf4 1}
-{106}{¿Quién fue Mazzerin?}{}{5}{}{109}{}
-{107}{Tengo más preguntas acerca de los dioses paganos...}{}{5}{lf3 1}{57}{}
+{105}{Ah, sÃ­.  Nosotros lo llamamos el Misterio de Mazzerin.}{Ah, sÃ­.  Nosotros lo llamamos el Misterio de Mazzerin.}{}{}{}{lf4 1}
+{106}{Â¿QuiÃ©n fue Mazzerin?}{}{5}{}{109}{}
+{107}{Tengo mÃ¡s preguntas acerca de los dioses paganos...}{}{5}{lf3 1}{57}{}
 {108}{E:}{}{5}{lf3 1}{0}{}
-{109}{Mazzerin fue un elfo místico, que dedicó parte de sus investigaciones a las religiones antiguas. Hace 300 años, escribió "El Libro de los Doce Poderes", que era un análisis bastante críptico sobre las religiones paganas. Según Mazzerin, había algún tipo de conexión más profunda entre todas ellas...}{Mazzerin fue un elfo místico, que dedicó parte de sus investigaciones a las religiones antiguas. Hace 300 años, escribió "El Libro de los Doce Poderes", que era un análisis bastante críptico sobre las religiones paganas. Según Mazzerin, había algún tipo de conexión más profunda entre todas ellas...}{}{}{}{}
-{110}{¿Qué queréis decir con 'conexión más profunda'?}{}{5}{}{113}{}
-{111}{Tengo más preguntas acerca de los dioses paganos...}{}{5}{lf3 1}{57}{}
+{109}{Mazzerin fue un elfo mÃ­stico, que dedicÃ³ parte de sus investigaciones a las religiones antiguas. Hace 300 aÃ±os, escribiÃ³ "El Libro de los Doce Poderes", que era un anÃ¡lisis bastante crÃ­ptico sobre las religiones paganas. SegÃºn Mazzerin, habÃ­a algÃºn tipo de conexiÃ³n mÃ¡s profunda entre todas ellas...}{Mazzerin fue un elfo mÃ­stico, que dedicÃ³ parte de sus investigaciones a las religiones antiguas. Hace 300 aÃ±os, escribiÃ³ "El Libro de los Doce Poderes", que era un anÃ¡lisis bastante crÃ­ptico sobre las religiones paganas. SegÃºn Mazzerin, habÃ­a algÃºn tipo de conexiÃ³n mÃ¡s profunda entre todas ellas...}{}{}{}{}
+{110}{Â¿QuÃ© querÃ©is decir con 'conexiÃ³n mÃ¡s profunda'?}{}{5}{}{113}{}
+{111}{Tengo mÃ¡s preguntas acerca de los dioses paganos...}{}{5}{lf3 1}{57}{}
 {112}{E:}{}{5}{lf3 1}{0}{}
-{113}{Bueno, Mazzerin creía que los dioses y sus poderes estaban de alguna manera interconectados, y se supone que este diagrama explica como están relacionados. Algunos dioses no se tratan con otros dioses, fulano engendró a mengano, sed bendecidos por este dios y aquel otro os maldecirá. Ese tipo de cosas...}{Bueno, Mazzerin creía que los dioses y sus poderes estaban de alguna manera interconectados, y se supone que este diagrama explica como están relacionados. Algunos dioses no se tratan con otros dioses, fulano engendró a mengano, sed bendecidos por este dios y aquel otro os maldecirá. Ese tipo de cosas...}{}{}{}{}
-{114}{Ya veo. ¿Podéis explicarme el diagrama?}{}{5}{}{117}{}
-{115}{Tengo más preguntas acerca de los dioses paganos...}{}{5}{lf3 1}{57}{}
+{113}{Bueno, Mazzerin creÃ­a que los dioses y sus poderes estaban de alguna manera interconectados, y se supone que este diagrama explica como estÃ¡n relacionados. Algunos dioses no se tratan con otros dioses, fulano engendrÃ³ a mengano, sed bendecidos por este dios y aquel otro os maldecirÃ¡. Ese tipo de cosas...}{Bueno, Mazzerin creÃ­a que los dioses y sus poderes estaban de alguna manera interconectados, y se supone que este diagrama explica como estÃ¡n relacionados. Algunos dioses no se tratan con otros dioses, fulano engendrÃ³ a mengano, sed bendecidos por este dios y aquel otro os maldecirÃ¡. Ese tipo de cosas...}{}{}{}{}
+{114}{Ya veo. Â¿PodÃ©is explicarme el diagrama?}{}{5}{}{117}{}
+{115}{Tengo mÃ¡s preguntas acerca de los dioses paganos...}{}{5}{lf3 1}{57}{}
 {116}{E:}{}{5}{lf3 1}{0}{}
-{117}{Hay un extracto de "EL Libro de los Doce Poderes" que debería ayudar a explicar qué significa, pero nadie ha sido capaz de resolver el Misterio de Mazzerin. Ese extracto está en el libro que escribí...}{Hay un extracto de "EL Libro de los Doce Poderes" que debería ayudar a explicar qué significa, pero nadie ha sido capaz de resolver el Misterio de Mazzerin. Ese extracto está en el libro que escribí...}{}{}{}{lf3 1}
-{118}{Comprendo. ¿Podéis darme ese libro, por favor?}{}{5}{lf2 0, lf6 0}{75}{}
-{119}{Ya tengo uno. Tengo más preguntas acerca de las religiones paganos...}{}{5}{lf6 1}{57}{}
+{117}{Hay un extracto de "EL Libro de los Doce Poderes" que deberÃ­a ayudar a explicar quÃ© significa, pero nadie ha sido capaz de resolver el Misterio de Mazzerin. Ese extracto estÃ¡ en el libro que escribÃ­...}{Hay un extracto de "EL Libro de los Doce Poderes" que deberÃ­a ayudar a explicar quÃ© significa, pero nadie ha sido capaz de resolver el Misterio de Mazzerin. Ese extracto estÃ¡ en el libro que escribÃ­...}{}{}{}{lf3 1}
+{118}{Comprendo. Â¿PodÃ©is darme ese libro, por favor?}{}{5}{lf2 0, lf6 0}{75}{}
+{119}{Ya tengo uno. Tengo mÃ¡s preguntas acerca de las religiones paganos...}{}{5}{lf6 1}{57}{}
 {120}{E:}{}{1}{}{0}{}
-{125}{[El Profesor te echa una mirada compasiva.] Sí, sí por supuesto, mi simple amigo. Uh... ¡Tal vez te guste este folleto! ¡Estoy seguro de que te los explicará mejor que yo! [Te da el folleto.]}{[El Profesor te echa una mirada compasiva.] Sí, sí por supuesto, mi simple amigo. Uh... ¡Tal vez te guste este folleto! ¡Estoy seguro de que te los explicará mejor que yo! [Te da el folleto.]}{}{}{}{in -5249, lf6 1}
-{126}{Uh... ¡Vale!}{}{5}{}{128}{lf5 1}
-{128}{Disculpa, pero debo volver a mi trabajo. Tengo trabajo que hacer y todo eso. [Te da unas palmaditas en la cabeza.] ¡Hala, vete! ¡Pásate por aquí cuando quieras!}{Disculpa, pero debo volver a mi trabajo. Tengo trabajo que hacer y todo eso. [Te da unas palmaditas en la cabeza.] ¡Hala, vete! ¡Pásate por aquí cuando quieras!}{}{}{}{}
+{125}{[El Profesor te echa una mirada compasiva.] SÃ­, sÃ­ por supuesto, mi simple amigo. Uh... Â¡Tal vez te guste este folleto! Â¡Estoy seguro de que te los explicarÃ¡ mejor que yo! [Te da el folleto.]}{[El Profesor te echa una mirada compasiva.] SÃ­, sÃ­ por supuesto, mi simple amigo. Uh... Â¡Tal vez te guste este folleto! Â¡Estoy seguro de que te los explicarÃ¡ mejor que yo! [Te da el folleto.]}{}{}{}{in -5249, lf6 1}
+{126}{Uh... Â¡Vale!}{}{5}{}{128}{lf5 1}
+{128}{Disculpa, pero debo volver a mi trabajo. Tengo trabajo que hacer y todo eso. [Te da unas palmaditas en la cabeza.] Â¡Hala, vete! Â¡PÃ¡sate por aquÃ­ cuando quieras!}{Disculpa, pero debo volver a mi trabajo. Tengo trabajo que hacer y todo eso. [Te da unas palmaditas en la cabeza.] Â¡Hala, vete! Â¡PÃ¡sate por aquÃ­ cuando quieras!}{}{}{}{}
 {129}{E:}{}{5}{}{0}{}
 {130}{}{}{}{}{}{}
 {131}{}{}{}{}{}{}

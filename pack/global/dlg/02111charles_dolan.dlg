@@ -1,17 +1,17 @@
 {1}{G:}{G:}{}{}{}{}
 {2}{B:}{}{1}{ta -69, ma -69}{69}{}
 {3}{T:9}{}{1}{ta -69, ma -69}{69}{}
-{4}{¿Qué clase de mercancías tenéis aquí?}{}{5}{re 41}{78}{}
-{5}{¿Qué tener tú?}{}{-4}{re 41}{78}{}
+{4}{Â¿QuÃ© clase de mercancÃ­as tenÃ©is aquÃ­?}{}{5}{re 41}{78}{}
+{5}{Â¿QuÃ© tener tÃº?}{}{-4}{re 41}{78}{}
 {6}{Eso ha sido inapropiado.}{}{5}{re -40, ta -69, ma -69}{74}{}
-{7}{¿Podemos comerciar?}{}{5}{re 41, me0, ma 70}{27}{}
-{8}{Eso ha sido de mala educación. ¿...Podemos comerciar?}{}{5}{re -40, me0, ma 70}{38}{}
-{9}{¿Podemos comerciar?}{}{5}{re 41, me1, ma 70}{33}{}
-{10}{Eso ha sido de mala educación. ¿...Podemos comerciar?}{}{5}{re -40, me1, ma 70}{44}{}
-{11}{¿Podemos comerciar?}{}{5}{re 41, me0, ta 70}{48}{}
-{12}{Eso ha sido de mala educación. ¿...Podemos comerciar?}{}{5}{re -40, me0, ta 70}{54}{}
-{13}{¿Podemos comerciar?}{}{5}{re 41, me1, ta 70}{59}{}
-{14}{Eso ha sido de mala educación. ¿...Podemos comerciar?}{}{5}{re -40, me1, ta 70}{65}{}
+{7}{Â¿Podemos comerciar?}{}{5}{re 41, me0, ma 70}{27}{}
+{8}{Eso ha sido de mala educaciÃ³n. Â¿...Podemos comerciar?}{}{5}{re -40, me0, ma 70}{38}{}
+{9}{Â¿Podemos comerciar?}{}{5}{re 41, me1, ma 70}{33}{}
+{10}{Eso ha sido de mala educaciÃ³n. Â¿...Podemos comerciar?}{}{5}{re -40, me1, ma 70}{44}{}
+{11}{Â¿Podemos comerciar?}{}{5}{re 41, me0, ta 70}{48}{}
+{12}{Eso ha sido de mala educaciÃ³n. Â¿...Podemos comerciar?}{}{5}{re -40, me0, ta 70}{54}{}
+{13}{Â¿Podemos comerciar?}{}{5}{re 41, me1, ta 70}{59}{}
+{14}{Eso ha sido de mala educaciÃ³n. Â¿...Podemos comerciar?}{}{5}{re -40, me1, ta 70}{65}{}
 {15}{Eso malo.}{}{-4}{re -40, ta -69, ma -69}{74}{}
 {16}{Nosotros cambiar cosas.}{}{-4}{re 41, me0, ma 70}{27}{}
 {17}{Eso malo.  Uh...  Nosotros cambiar cosas.}{}{-4}{re -40, me0, ma 70}{38}{}
@@ -21,65 +21,65 @@
 {21}{Eso malo.  Uh...  Nosotros cambiar cosas.}{}{-4}{re -40, me0, ta 70}{54}{}
 {22}{Uh...  Nosotros cambiar cosas.}{}{-4}{re 41, me1, ta 70}{59}{}
 {23}{Eso malo.  Uh...  Nosotros cambiar cosas.}{}{-4}{re -40, me1, ta 70}{65}{}
-{24}{Estoy aquí para recoger algo para Jongle Dunne...}{}{1}{qu1058 2, lf1 0}{85}{lf1 1}
+{24}{Estoy aquÃ­ para recoger algo para Jongle Dunne...}{}{1}{qu1058 2, lf1 0}{85}{lf1 1}
 {25}{E:}{}{1}{}{0}{}
-{27}{¡Ehh!  Vos sois un gran mago, ¿no? No hay muchos como vos por aquí. Encantando de conoceros. ¿Qué puedo hacer por vos?}{¡Ehh!  Vos sois una gran maga, ¿no? No hay muchos como vos por aquí. Encantando de conoceros. ¿Qué puedo hacer por vos?}{}{}{}{}
+{27}{Â¡Ehh!  Vos sois un gran mago, Â¿no? No hay muchos como vos por aquÃ­. Encantando de conoceros. Â¿QuÃ© puedo hacer por vos?}{Â¡Ehh!  Vos sois una gran maga, Â¿no? No hay muchos como vos por aquÃ­. Encantando de conoceros. Â¿QuÃ© puedo hacer por vos?}{}{}{}{}
 {28}{T:9}{}{1}{}{69}{}
-{29}{¿Qué clase de mercancías tenéis aquí?}{}{5}{}{78}{}
-{30}{¿Qué tener tú?}{}{-4}{}{78}{}
+{29}{Â¿QuÃ© clase de mercancÃ­as tenÃ©is aquÃ­?}{}{5}{}{78}{}
+{30}{Â¿QuÃ© tener tÃº?}{}{-4}{}{78}{}
 {31}{B:}{}{1}{}{69}{}
 {32}{E:}{}{1}{}{0}{}
-{33}{Encantado de volver a veros @pcname@.  ¿Qué deseáis?}{Encantado de volver a veros @pcname@.  ¿Qué deseáis?}{}{}{}{}
+{33}{Encantado de volver a veros @pcname@.  Â¿QuÃ© deseÃ¡is?}{Encantado de volver a veros @pcname@.  Â¿QuÃ© deseÃ¡is?}{}{}{}{}
 {34}{T:9}{}{1}{}{69}{}
 {35}{B:}{}{1}{}{69}{}
 {36}{C:}{}{1}{}{69}{}
 {37}{E:}{}{1}{}{0}{}
-{38}{¡Ehh!  Vos sois un gran mago, ¿no? No hay muchos como vos por aquí. Encantando de conoceros. ¿Qué puedo hacer por vos?}{¡Ehh!  Vos sois una gran maga, ¿no? No hay muchos como vos por aquí. Encantando de conoceros. ¿Qué puedo hacer por vos?}{}{}{}{}
+{38}{Â¡Ehh!  Vos sois un gran mago, Â¿no? No hay muchos como vos por aquÃ­. Encantando de conoceros. Â¿QuÃ© puedo hacer por vos?}{Â¡Ehh!  Vos sois una gran maga, Â¿no? No hay muchos como vos por aquÃ­. Encantando de conoceros. Â¿QuÃ© puedo hacer por vos?}{}{}{}{}
 {39}{T:9}{}{1}{}{69}{}
-{40}{¿Qué clase de mercancías tenéis aquí?}{}{5}{}{78}{}
-{41}{¿Qué tener tú?}{}{-4}{}{78}{}
+{40}{Â¿QuÃ© clase de mercancÃ­as tenÃ©is aquÃ­?}{}{5}{}{78}{}
+{41}{Â¿QuÃ© tener tÃº?}{}{-4}{}{78}{}
 {42}{B:}{}{1}{}{69}{}
 {43}{E:}{}{1}{}{0}{}
-{44}{¡Oh!  Lo lamento, @pcname@...  Supongo que los prejuicios están demasiado arraigados por aquí, ¿sabéis? ¿Qué puedo hacer por vos?}{¡Oh!  Lo lamento, @pcname@...  Supongo que los prejuicios están demasiado arraigados por aquí, ¿sabéis? ¿Qué puedo hacer por vos?}{}{}{}{}
+{44}{Â¡Oh!  Lo lamento, @pcname@...  Supongo que los prejuicios estÃ¡n demasiado arraigados por aquÃ­, Â¿sabÃ©is? Â¿QuÃ© puedo hacer por vos?}{Â¡Oh!  Lo lamento, @pcname@...  Supongo que los prejuicios estÃ¡n demasiado arraigados por aquÃ­, Â¿sabÃ©is? Â¿QuÃ© puedo hacer por vos?}{}{}{}{}
 {45}{T:9}{}{1}{}{69}{}
 {46}{B:}{}{1}{}{69}{}
 {47}{E:}{}{1}{}{0}{}
-{48}{¡Ehh!  Vos sois uno de esos seguidores de la tecnología realmente inteligentes, ¿no? No tenemos a muchos como vos por aquí. ¿Qué puedo hacer por vos?}{¡Ehh!  Vos sois una de esas seguidoras de la tecnología realmente inteligentes, ¿no? No tenemos a muchas como vos por aquí. ¿Qué puedo hacer por vos?}{}{}{}{}
+{48}{Â¡Ehh!  Vos sois uno de esos seguidores de la tecnologÃ­a realmente inteligentes, Â¿no? No tenemos a muchos como vos por aquÃ­. Â¿QuÃ© puedo hacer por vos?}{Â¡Ehh!  Vos sois una de esas seguidoras de la tecnologÃ­a realmente inteligentes, Â¿no? No tenemos a muchas como vos por aquÃ­. Â¿QuÃ© puedo hacer por vos?}{}{}{}{}
 {49}{T:9}{}{1}{}{69}{}
-{50}{¿Qué clase de mercancías tenéis aquí?}{}{5}{}{78}{}
-{51}{¿Qué tener tú?}{}{-4}{}{78}{}
+{50}{Â¿QuÃ© clase de mercancÃ­as tenÃ©is aquÃ­?}{}{5}{}{78}{}
+{51}{Â¿QuÃ© tener tÃº?}{}{-4}{}{78}{}
 {52}{B:}{}{1}{}{69}{}
 {53}{E:}{}{1}{}{0}{}
-{54}{Me alegro de volver a veros @pcname@.  ¿Qué puedo hacer por vos?}{Me alegro de volver a veros @pcname@.  ¿Qué puedo hacer por vos?}{}{}{}{}
+{54}{Me alegro de volver a veros @pcname@.  Â¿QuÃ© puedo hacer por vos?}{Me alegro de volver a veros @pcname@.  Â¿QuÃ© puedo hacer por vos?}{}{}{}{}
 {55}{T:9}{}{1}{}{69}{}
 {56}{B:}{}{1}{}{69}{}
 {57}{C:}{}{1}{}{69}{}
 {58}{E:}{}{1}{}{0}{}
-{59}{¡Ehh!  Vos sois uno de esos seguidores de la tecnología realmente inteligentes, ¿no? Lamento ese comentario...  No tenemos a muchos como vos por aquí. ¿Qué puedo hacer por vos?}{¡Ehh!  Vos sois una de esas seguidoras de la tecnología realmente inteligentes, ¿no? Lamento ese comentario...  No tenemos a muchas como vos por aquí. ¿Qué puedo hacer por vos?}{}{}{}{}
+{59}{Â¡Ehh!  Vos sois uno de esos seguidores de la tecnologÃ­a realmente inteligentes, Â¿no? Lamento ese comentario...  No tenemos a muchos como vos por aquÃ­. Â¿QuÃ© puedo hacer por vos?}{Â¡Ehh!  Vos sois una de esas seguidoras de la tecnologÃ­a realmente inteligentes, Â¿no? Lamento ese comentario...  No tenemos a muchas como vos por aquÃ­. Â¿QuÃ© puedo hacer por vos?}{}{}{}{}
 {60}{T:9}{}{1}{}{69}{}
-{61}{¿Qué tipo de mercancías trae aquí?}{}{5}{}{78}{}
-{62}{¿Qué tener tú?}{}{-4}{}{78}{}
+{61}{Â¿QuÃ© tipo de mercancÃ­as trae aquÃ­?}{}{5}{}{78}{}
+{62}{Â¿QuÃ© tener tÃº?}{}{-4}{}{78}{}
 {63}{B:}{}{1}{}{69}{}
 {64}{E:}{}{1}{}{0}{}
-{65}{¡Oh!  Lo lamento, @pcname@...  Supongo que los prejuicios están demasiado arraigados por aquí, ¿sabéis? ¿Qué puedo hacer por vos?}{¡Oh!  Lo lamento, @pcname@...  Supongo que los prejuicios están demasiado arraigados por aquí, ¿sabéis? ¿Qué puedo hacer por vos?}{}{}{}{}
+{65}{Â¡Oh!  Lo lamento, @pcname@...  Supongo que los prejuicios estÃ¡n demasiado arraigados por aquÃ­, Â¿sabÃ©is? Â¿QuÃ© puedo hacer por vos?}{Â¡Oh!  Lo lamento, @pcname@...  Supongo que los prejuicios estÃ¡n demasiado arraigados por aquÃ­, Â¿sabÃ©is? Â¿QuÃ© puedo hacer por vos?}{}{}{}{}
 {66}{T:9}{}{1}{}{69}{}
 {67}{B:}{}{1}{}{69}{}
 {68}{E:}{}{1}{}{0}{}
-{69}{¿Queréis algo más?}{¿Queréis algo más?}{}{}{}{}
+{69}{Â¿QuerÃ©is algo mÃ¡s?}{Â¿QuerÃ©is algo mÃ¡s?}{}{}{}{}
 {70}{T:9}{}{1}{}{69}{}
 {71}{C:}{}{1}{}{69}{}
 {72}{B:}{}{1}{}{69}{}
 {73}{E:}{}{1}{}{0}{}
-{74}{¿Qué queréis?}{¿Qué queréis?}{}{}{}{}
+{74}{Â¿QuÃ© querÃ©is?}{Â¿QuÃ© querÃ©is?}{}{}{}{}
 {75}{T:9}{}{1}{}{69}{}
 {76}{B:}{}{1}{}{69}{}
 {77}{E:}{}{1}{}{0}{}
-{78}{Dad un vistazo por aquí Señor... Nuestra especialidad es tener mercancías a precios razonables, de un valor excelente. Tenemos en inventario objetos corrientes, un poco de cada cosa que podáis necesitar. Si puedo ayudaros en algo, hacédmelo saber.}{Dad un vistazo por aquí Señora... Nuestra especialidad es tener mercancías a precios razonables, de un valor excelente. Tenemos en inventario objetos corrientes, un poco de cada cosa que podáis necesitar. Si puedo ayudaros en algo, hacédmelo saber.}{}{}{}{}
+{78}{Dad un vistazo por aquÃ­ SeÃ±or... Nuestra especialidad es tener mercancÃ­as a precios razonables, de un valor excelente. Tenemos en inventario objetos corrientes, un poco de cada cosa que podÃ¡is necesitar. Si puedo ayudaros en algo, hacÃ©dmelo saber.}{Dad un vistazo por aquÃ­ SeÃ±ora... Nuestra especialidad es tener mercancÃ­as a precios razonables, de un valor excelente. Tenemos en inventario objetos corrientes, un poco de cada cosa que podÃ¡is necesitar. Si puedo ayudaros en algo, hacÃ©dmelo saber.}{}{}{}{}
 {79}{T:9}{}{1}{}{69}{}
 {80}{C:}{}{1}{}{69}{}
 {81}{B:}{}{1}{}{69}{}
 {82}{E:}{}{1}{}{0}{}
-{85}{Ah.  El anciano Jongle nos hizo saber que vos vendríais, amigo. Tengo su paquete aquí mismo.  [Te lo da.]  Ese mago es sólo un viejo loco...}{Ah.  El anciano Jongle nos hizo saber que vos vendríais, amiga. Tengo su paquete aquí mismo.  [Te lo da.]  Ese mago es sólo un viejo loco...}{}{}{}{in -5623}
-{86}{Gracias. ¿Qué tipo de mercancías tenéis aquí?}{}{1}{}{78}{}
+{85}{Ah.  El anciano Jongle nos hizo saber que vos vendrÃ­ais, amigo. Tengo su paquete aquÃ­ mismo.  [Te lo da.]  Ese mago es sÃ³lo un viejo loco...}{Ah.  El anciano Jongle nos hizo saber que vos vendrÃ­ais, amiga. Tengo su paquete aquÃ­ mismo.  [Te lo da.]  Ese mago es sÃ³lo un viejo loco...}{}{}{}{in -5623}
+{86}{Gracias. Â¿QuÃ© tipo de mercancÃ­as tenÃ©is aquÃ­?}{}{1}{}{78}{}
 {87}{E:}{}{1}{}{0}{}
 

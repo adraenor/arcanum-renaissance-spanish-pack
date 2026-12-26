@@ -1,121 +1,121 @@
 {1}{G:}{}{}{}{}{}
-{2}{Saludos Maestro. ¿Puedo preguntar en qué escuela tenéis Maestría?}{}{5}{lf1 0, re 41}{28}{}
-{3}{¿De qué escuela sois Maestro, gran mago?}{}{5}{lf1 0, re 41}{28}{}
-{4}{¿Así que sois Maestro de qué, mago?}{}{5}{lf1 0, re 41}{28}{}
-{5}{Perdonadme por cualquier ofensa, gran mago. ¿Puedo preguntar vuestro nombre?}{}{5}{lf1 0, re -40}{28}{re+5}
-{6}{Eh... ¿Puedo preguntar vuestro nombre, señor?}{}{5}{lf1 0, re -40}{28}{re+2}
-{7}{Bastante descortés para un "Maestro". De todos modos, ¿quién sois?}{}{5}{lf1 0, re -40}{28}{}
+{2}{Saludos Maestro. Â¿Puedo preguntar en quÃ© escuela tenÃ©is MaestrÃ­a?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Â¿De quÃ© escuela sois Maestro, gran mago?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Â¿AsÃ­ que sois Maestro de quÃ©, mago?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonadme por cualquier ofensa, gran mago. Â¿Puedo preguntar vuestro nombre?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Eh... Â¿Puedo preguntar vuestro nombre, seÃ±or?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Bastante descortÃ©s para un "Maestro". De todos modos, Â¿quiÃ©n sois?}{}{5}{lf1 0, re -40}{28}{}
 {8}{Tengo una pregunta, Maestro.}{}{5}{lf1 1, re 41}{36}{}
-{9}{¿Maestro Gardi?  ¿Puedo preguntaros algo?}{}{5}{lf1 1, re 41}{36}{}
-{10}{¿Puedo robaros un poco de vuestro tiempo, Señor Gardi?}{}{5}{lf1 1, re 41}{36}{}
-{11}{¡Humph!  ...Tengo una pregunta... "Maestro".}{}{5}{lf1 1, re -40}{36}{}
-{12}{Por favor, perdonadme mi intrusión Maestro Gardi. ¿Puedo haceros una pregunta?}{}{5}{lf1 1, re -40}{36}{re+2}
-{13}{¿Puedo robaros un poco de vuestro tiempo, Maestro Gardi?}{}{5}{lf1 1, re -40}{36}{re+1}
-{14}{Eh...  ¿Cuálo ser tu nombre?}{}{-4}{lf1 0, re 41}{28}{}
-{15}{Eh...  ¿Cuálo ser tu nombre, antipático?}{}{-4}{lf1 0, re -40}{28}{}
-{16}{Eh...  ¿Yo poder preguntar?}{}{-4}{lf1 1, re 41}{36}{}
-{17}{Eh...  ¿Yo poder preguntar, antipático?}{}{-4}{lf1 1, re -40}{36}{}
-{18}{He incrementado mis habilidades en la Magia de Ilusión, Maestro Gardi.}{}{5}{lf4 1, sc13 5, lf5 0}{78}{}
-{19}{He aumentado mi aura mágica, Maestro Gardi.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
-{20}{Me interesaría alcanzar la Maestría en Magia de Ilusión, Maestro Gardi.}{}{5}{gf2411 0, ma30, lf1 1, sc13 5}{101}{}
-{21}{Aún no he completado la prueba para alcanzar la Maestría, señor.}{}{5}{LF7 1, gf2425 0}{115}{}
-{22}{Señor, ¡he completado la prueba y he alcanzado la Maestría en Magia de Ilusión!}{}{5}{gf2425 1, lf9 0}{119}{}
+{9}{Â¿Maestro Gardi?  Â¿Puedo preguntaros algo?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Â¿Puedo robaros un poco de vuestro tiempo, SeÃ±or Gardi?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Â¡Humph!  ...Tengo una pregunta... "Maestro".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Por favor, perdonadme mi intrusiÃ³n Maestro Gardi. Â¿Puedo haceros una pregunta?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Â¿Puedo robaros un poco de vuestro tiempo, Maestro Gardi?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Eh...  Â¿CuÃ¡lo ser tu nombre?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Eh...  Â¿CuÃ¡lo ser tu nombre, antipÃ¡tico?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Eh...  Â¿Yo poder preguntar?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Eh...  Â¿Yo poder preguntar, antipÃ¡tico?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{He incrementado mis habilidades en la Magia de IlusiÃ³n, Maestro Gardi.}{}{5}{lf4 1, sc13 5, lf5 0}{78}{}
+{19}{He aumentado mi aura mÃ¡gica, Maestro Gardi.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Me interesarÃ­a alcanzar la MaestrÃ­a en Magia de IlusiÃ³n, Maestro Gardi.}{}{5}{gf2411 0, ma30, lf1 1, sc13 5}{101}{}
+{21}{AÃºn no he completado la prueba para alcanzar la MaestrÃ­a, seÃ±or.}{}{5}{LF7 1, gf2425 0}{115}{}
+{22}{SeÃ±or, Â¡he completado la prueba y he alcanzado la MaestrÃ­a en Magia de IlusiÃ³n!}{}{5}{gf2425 1, lf9 0}{119}{}
 {27}{E:}{}{1}{}{0}{}
-{28}{Soy el Señor Daemon Gardi, Maestro de la Magia de Ilusión. ¿Puedo resolveros alguna duda?}{Soy el Señor Daemon Gardi, Maestro de la Magia de Ilusión. ¿Puedo resolveros alguna duda?}{}{}{}{lf1 1}
-{29}{Es un honor conoceros, señor.}{}{5}{sc13 1, sc13 -4, lf4 0}{73}{}
-{30}{Es un honor conoceros, señor.}{}{5}{sc13 5, lf5 0}{78}{}
-{31}{Señor, ¿no os sentís amenazado por el avance de la tecnología?}{}{5}{sc13 0, lf3 0}{65}{}
-{32}{Por favor, explicadme en que consiste la Magia de Ilusión, Maestro Gardi.}{}{5}{sc13 0, lf2 0}{57}{}
-{33}{¿Qué ser fan tas goórica?}{}{-4}{sc13 0, lf2 0}{57}{}
-{34}{¿Tú pensar que ticnnología poder herir tú?}{}{-4}{sc13 0, lf3 0}{65}{}
+{28}{Soy el SeÃ±or Daemon Gardi, Maestro de la Magia de IlusiÃ³n. Â¿Puedo resolveros alguna duda?}{Soy el SeÃ±or Daemon Gardi, Maestro de la Magia de IlusiÃ³n. Â¿Puedo resolveros alguna duda?}{}{}{}{lf1 1}
+{29}{Es un honor conoceros, seÃ±or.}{}{5}{sc13 1, sc13 -4, lf4 0}{73}{}
+{30}{Es un honor conoceros, seÃ±or.}{}{5}{sc13 5, lf5 0}{78}{}
+{31}{SeÃ±or, Â¿no os sentÃ­s amenazado por el avance de la tecnologÃ­a?}{}{5}{sc13 0, lf3 0}{65}{}
+{32}{Por favor, explicadme en que consiste la Magia de IlusiÃ³n, Maestro Gardi.}{}{5}{sc13 0, lf2 0}{57}{}
+{33}{Â¿QuÃ© ser fan tas goÃ³rica?}{}{-4}{sc13 0, lf2 0}{57}{}
+{34}{Â¿TÃº pensar que ticnnologÃ­a poder herir tÃº?}{}{-4}{sc13 0, lf3 0}{65}{}
 {35}{E:}{}{1}{sc13 0}{0}{}
-{36}{Desde luego. ¿Qué fantasmas se han levantado en vuestra mente, @pcname@?}{Desde luego. ¿Qué fantasmas se han levantado en vuestra mente, @pcname@?}{}{}{}{}
-{37}{He incrementado mis habilidades en la Magia de Ilusión, Maestro Gardi.}{}{5}{lf4 1, sc13 5, lf5 0}{78}{}
-{38}{He aumentado mi aura mágica, Maestro Gardi.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
-{39}{Me interesaría alcanzar la Maestría en Magia de Ilusión.}{}{5}{gf2411 0, ma30, sc13 5}{101}{}
-{40}{¿Os sentís amenazado por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
-{41}{Por favor, explicadme en que consiste la Magia de Ilusión.}{}{5}{lf2 0}{57}{}
-{42}{¿Qué ser fan tas goórica?}{}{-4}{lf2 0}{57}{}
-{43}{¿Tú pensar que ticnnología poder herir tú?}{}{-4}{lf3 0}{65}{}
+{36}{Desde luego. Â¿QuÃ© fantasmas se han levantado en vuestra mente, @pcname@?}{Desde luego. Â¿QuÃ© fantasmas se han levantado en vuestra mente, @pcname@?}{}{}{}{}
+{37}{He incrementado mis habilidades en la Magia de IlusiÃ³n, Maestro Gardi.}{}{5}{lf4 1, sc13 5, lf5 0}{78}{}
+{38}{He aumentado mi aura mÃ¡gica, Maestro Gardi.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Me interesarÃ­a alcanzar la MaestrÃ­a en Magia de IlusiÃ³n.}{}{5}{gf2411 0, ma30, sc13 5}{101}{}
+{40}{Â¿Os sentÃ­s amenazado por el avance de la tecnologÃ­a?}{}{5}{lf3 0}{65}{}
+{41}{Por favor, explicadme en que consiste la Magia de IlusiÃ³n.}{}{5}{lf2 0}{57}{}
+{42}{Â¿QuÃ© ser fan tas goÃ³rica?}{}{-4}{lf2 0}{57}{}
+{43}{Â¿TÃº pensar que ticnnologÃ­a poder herir tÃº?}{}{-4}{lf3 0}{65}{}
 {44}{F:}{}{1}{}{0}{}
 {45}{E:}{}{1}{}{0}{}
-{46}{¿Necesitáis algo más?}{¿Necesitáis algo más?}{}{}{}{}
-{47}{He incrementado mis habilidades en la Magia de Ilusión, Maestro Gardi.}{}{5}{lf4 1, sc13 5, lf5 0}{78}{}
-{48}{He aumentado mi aura mágica, Maestro Gardi.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
-{49}{Me interesaría alcanzar la Maestría en Magia de Ilusión.}{}{5}{gf2411 0, ma30, sc13 5}{101}{}
-{50}{¿Os sentís amenazado por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
-{51}{Por favor, señor, explicadme en que consiste la Magia de Ilusión.}{}{5}{lf2 0}{57}{}
+{46}{Â¿NecesitÃ¡is algo mÃ¡s?}{Â¿NecesitÃ¡is algo mÃ¡s?}{}{}{}{}
+{47}{He incrementado mis habilidades en la Magia de IlusiÃ³n, Maestro Gardi.}{}{5}{lf4 1, sc13 5, lf5 0}{78}{}
+{48}{He aumentado mi aura mÃ¡gica, Maestro Gardi.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Me interesarÃ­a alcanzar la MaestrÃ­a en Magia de IlusiÃ³n.}{}{5}{gf2411 0, ma30, sc13 5}{101}{}
+{50}{Â¿Os sentÃ­s amenazado por el avance de la tecnologÃ­a?}{}{5}{lf3 0}{65}{}
+{51}{Por favor, seÃ±or, explicadme en que consiste la Magia de IlusiÃ³n.}{}{5}{lf2 0}{57}{}
 {52}{No. Gracias por vuestro tiempo.}{}{5}{}{0}{}
-{53}{¿Qué ser fan tas goórica?}{}{-4}{lf2 0}{57}{}
-{54}{¿Tú pensar que ticnnología poder herir tú?}{}{-4}{lf3 0}{65}{}
+{53}{Â¿QuÃ© ser fan tas goÃ³rica?}{}{-4}{lf2 0}{57}{}
+{54}{Â¿TÃº pensar que ticnnologÃ­a poder herir tÃº?}{}{-4}{lf3 0}{65}{}
 {55}{Nuh-uh.}{}{-4}{}{0}{}
 {56}{E:}{}{1}{}{0}{}
-{57}{La Magia de Ilusión altera las percepciones de los demás mediante vuestra fuerza de voluntad. Es sorprendente cuanta gente es vulnerable a la más leve sugerencia mental...}{La Magia de Ilusión altera las percepciones de los demás mediante vuestra fuerza de voluntad. Es sorprendente cuanta gente es vulnerable a la más leve sugerencia mental...}{}{}{}{lf2 1}
-{58}{Una forma de magia magnífica, señor.}{}{5}{}{46}{re+2}
-{59}{Hmm... Una descripción muy interesante. Gracias.}{}{5}{}{46}{}
-{60}{¡Ja!  Yo no necesito a la magia para desconcertar a la gente. ¡Ya son tontos!}{}{5}{ma-29}{}{re-3, fl 123}
-{61}{¿No os sentís amenazado por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
-{62}{¿Tú pensar que ticnnología poder herir tú?}{}{-4}{lf3 0}{65}{}
+{57}{La Magia de IlusiÃ³n altera las percepciones de los demÃ¡s mediante vuestra fuerza de voluntad. Es sorprendente cuanta gente es vulnerable a la mÃ¡s leve sugerencia mental...}{La Magia de IlusiÃ³n altera las percepciones de los demÃ¡s mediante vuestra fuerza de voluntad. Es sorprendente cuanta gente es vulnerable a la mÃ¡s leve sugerencia mental...}{}{}{}{lf2 1}
+{58}{Una forma de magia magnÃ­fica, seÃ±or.}{}{5}{}{46}{re+2}
+{59}{Hmm... Una descripciÃ³n muy interesante. Gracias.}{}{5}{}{46}{}
+{60}{Â¡Ja!  Yo no necesito a la magia para desconcertar a la gente. Â¡Ya son tontos!}{}{5}{ma-29}{}{re-3, fl 123}
+{61}{Â¿No os sentÃ­s amenazado por el avance de la tecnologÃ­a?}{}{5}{lf3 0}{65}{}
+{62}{Â¿TÃº pensar que ticnnologÃ­a poder herir tÃº?}{}{-4}{lf3 0}{65}{}
 {63}{Uh...  vale. Graszcias.}{}{-4}{}{0}{}
 {64}{E:}{}{1}{}{0}{}
-{65}{¿Amenazado? Difícilmente. Algún día, dentro de poco, las tinieblas que residen en las mentes de los tecnólogos se disiparán. Entonces recordarán que la verdadera fuerza está en la senda de la magia. Como siempre ha sido y siempre será.}{¿Amenazado? Difícilmente. Algún día, dentro de poco, la oscuridad que reside en las mentes de los tecnólogos se disipará. Entonces recordarán que la verdadera fuerza está en la senda de la magia. Como siempre ha sido y siempre será.}{}{}{}{lf3 1}
-{66}{Sí. Vuestra inteligencia es aguda, Maestro Gardi, para ver tal verdad.}{}{5}{}{46}{re+3}
-{67}{Sólo un tonto sin educación podría decir tal cosa.}{}{5}{ma-29}{46}{re-5}
-{68}{Hmm... Una opinión interesante. Gracias por compartirla conmigo.}{}{5}{}{46}{}
-{69}{Por favor, explicadme en que consiste la Magia de Ilusión, señor.}{}{5}{lf2 0}{57}{}
-{70}{¿Qué ser fan tas goórica?}{}{-4}{lf2 0}{57}{}
+{65}{Â¿Amenazado? DifÃ­cilmente. AlgÃºn dÃ­a, dentro de poco, las tinieblas que residen en las mentes de los tecnÃ³logos se disiparÃ¡n. Entonces recordarÃ¡n que la verdadera fuerza estÃ¡ en la senda de la magia. Como siempre ha sido y siempre serÃ¡.}{Â¿Amenazado? DifÃ­cilmente. AlgÃºn dÃ­a, dentro de poco, la oscuridad que reside en las mentes de los tecnÃ³logos se disiparÃ¡. Entonces recordarÃ¡n que la verdadera fuerza estÃ¡ en la senda de la magia. Como siempre ha sido y siempre serÃ¡.}{}{}{}{lf3 1}
+{66}{SÃ­. Vuestra inteligencia es aguda, Maestro Gardi, para ver tal verdad.}{}{5}{}{46}{re+3}
+{67}{SÃ³lo un tonto sin educaciÃ³n podrÃ­a decir tal cosa.}{}{5}{ma-29}{46}{re-5}
+{68}{Hmm... Una opiniÃ³n interesante. Gracias por compartirla conmigo.}{}{5}{}{46}{}
+{69}{Por favor, explicadme en que consiste la Magia de IlusiÃ³n, seÃ±or.}{}{5}{lf2 0}{57}{}
+{70}{Â¿QuÃ© ser fan tas goÃ³rica?}{}{-4}{lf2 0}{57}{}
 {71}{Uh...  vale. Graszcias.}{}{-4}{}{0}{}
 {72}{E:}{}{1}{}{0}{}
-{73}{[Examinándote] Percibo que habéis estudiado Magia de Ilusión. Una forma de magia bastante sorprendente, ¿verdad? También es un honor para mí conoceros, @pcname@.}{[Examinándote] Percibo que habéis estudiado Magia de Ilusión. Una forma de magia bastante sorprendente, ¿verdad? También es un honor para mí conoceros, @pcname@.}{}{}{}{lf4 1}
-{74}{Gracias señor. Pero, ¿no os sentís amenazado por la tecnología?}{}{5}{lf3 0}{65}{}
-{75}{Gracias señor. ¿Podéis explicarme más acerca de la Magia de Ilusión?}{}{5}{lf2 0}{57}{}
+{73}{[ExaminÃ¡ndote] Percibo que habÃ©is estudiado Magia de IlusiÃ³n. Una forma de magia bastante sorprendente, Â¿verdad? TambiÃ©n es un honor para mÃ­ conoceros, @pcname@.}{[ExaminÃ¡ndote] Percibo que habÃ©is estudiado Magia de IlusiÃ³n. Una forma de magia bastante sorprendente, Â¿verdad? TambiÃ©n es un honor para mÃ­ conoceros, @pcname@.}{}{}{}{lf4 1}
+{74}{Gracias seÃ±or. Pero, Â¿no os sentÃ­s amenazado por la tecnologÃ­a?}{}{5}{lf3 0}{65}{}
+{75}{Gracias seÃ±or. Â¿PodÃ©is explicarme mÃ¡s acerca de la Magia de IlusiÃ³n?}{}{5}{lf2 0}{57}{}
 {76}{Gracias Maestro Gardi.}{}{5}{}{0}{}
 {77}{E:}{}{1}{}{0}{}
-{78}{[Examinándote] ¡Es un honor para mí estar en presencia de un estudiante ya formado! Os felicito por vuestra habilidad en la Magia de Ilusión. Decidme, ¿encontrasteis alguna dificultad para dominar el hechizo de Invisibilidad?}{[Examinándote] ¡Es un honor para mí estar en presencia de una estudiante ya formada! Os felicito por vuestra habilidad en la Magia de Ilusión. Decidme, ¿encontrasteis alguna dificultad para dominar el hechizo de Invisibilidad?}{}{}{}{lf5 1}
-{79}{Fue algo innato, señor.}{}{5}{gf2411 0, ma 30}{95}{}
-{80}{Me llevó algún tiempo, pero el esfuerzo mereció la pena.}{}{5}{gf2411 0, ma 30}{95}{}
-{81}{Muchísimo, señor. No obstante, mi inteligencia es aguda, y lo conseguí.}{}{5}{gf2411 0, ma 30}{95}{}
-{82}{Fue algo innato, señor.}{}{5}{gf2411 0, ma -29}{89}{}
-{83}{Me llevó algún tiempo, pero el esfuerzo mereció la pena.}{}{5}{gf2411 0, ma -29}{89}{}
-{84}{Muchísimo, señor. No obstante, mi inteligencia es aguda, y lo conseguí.}{}{5}{gf2411 0, ma -29}{89}{}
-{85}{Fue algo innato, señor.}{}{5}{gf2411 1}{46}{}
-{86}{Me llevó algún tiempo, pero el esfuerzo mereció la pena.}{}{5}{gf2411 1}{46}{}
-{87}{Muchísimo, señor. No obstante, mi inteligencia es aguda, y lo conseguí.}{}{5}{gf2411 1}{46}{}
+{78}{[ExaminÃ¡ndote] Â¡Es un honor para mÃ­ estar en presencia de un estudiante ya formado! Os felicito por vuestra habilidad en la Magia de IlusiÃ³n. Decidme, Â¿encontrasteis alguna dificultad para dominar el hechizo de Invisibilidad?}{[ExaminÃ¡ndote] Â¡Es un honor para mÃ­ estar en presencia de una estudiante ya formada! Os felicito por vuestra habilidad en la Magia de IlusiÃ³n. Decidme, Â¿encontrasteis alguna dificultad para dominar el hechizo de Invisibilidad?}{}{}{}{lf5 1}
+{79}{Fue algo innato, seÃ±or.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Me llevÃ³ algÃºn tiempo, pero el esfuerzo mereciÃ³ la pena.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{MuchÃ­simo, seÃ±or. No obstante, mi inteligencia es aguda, y lo conseguÃ­.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Fue algo innato, seÃ±or.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Me llevÃ³ algÃºn tiempo, pero el esfuerzo mereciÃ³ la pena.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{MuchÃ­simo, seÃ±or. No obstante, mi inteligencia es aguda, y lo conseguÃ­.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Fue algo innato, seÃ±or.}{}{5}{gf2411 1}{46}{}
+{86}{Me llevÃ³ algÃºn tiempo, pero el esfuerzo mereciÃ³ la pena.}{}{5}{gf2411 1}{46}{}
+{87}{MuchÃ­simo, seÃ±or. No obstante, mi inteligencia es aguda, y lo conseguÃ­.}{}{5}{gf2411 1}{46}{}
 {88}{E:}{}{1}{}{0}{}
-{89}{Aunque conozcáis todos los hechizos de la escuela de Magia de Ilusión, percibo tanta debilidad en vuestra aura... Os habéis revolcado en los antros de la tecnología, ¡verdad, @pcname@! [Agita su cabeza] Tch Tch...  Si alguna vez retornáis a los modos de la magia, podría tener más cosas que enseñaros.}{Aunque conozcáis todos los hechizos de la escuela de Magia de Ilusión, percibo tanta debilidad en vuestra aura... Os habéis revolcado en los antros de la tecnología, ¡verdad, @pcname@! [Agita su cabeza] Tch Tch...  Si alguna vez retornáis a los modos de la magia, podría tener más cosas que enseñaros.}{}{}{}{lf8 1}
-{90}{¿Os sentís amenazado por el avance de la tecnología?}{}{5}{lf3 0}{65}{}
+{89}{Aunque conozcÃ¡is todos los hechizos de la escuela de Magia de IlusiÃ³n, percibo tanta debilidad en vuestra aura... Os habÃ©is revolcado en los antros de la tecnologÃ­a, Â¡verdad, @pcname@! [Agita su cabeza] Tch Tch...  Si alguna vez retornÃ¡is a los modos de la magia, podrÃ­a tener mÃ¡s cosas que enseÃ±aros.}{Aunque conozcÃ¡is todos los hechizos de la escuela de Magia de IlusiÃ³n, percibo tanta debilidad en vuestra aura... Os habÃ©is revolcado en los antros de la tecnologÃ­a, Â¡verdad, @pcname@! [Agita su cabeza] Tch Tch...  Si alguna vez retornÃ¡is a los modos de la magia, podrÃ­a tener mÃ¡s cosas que enseÃ±aros.}{}{}{}{lf8 1}
+{90}{Â¿Os sentÃ­s amenazado por el avance de la tecnologÃ­a?}{}{5}{lf3 0}{65}{}
 {91}{Prefiero recorrer un camino limpio y equidistante entre ambas fuerzas.}{}{5}{}{46}{re-2}
-{92}{Mis instintos me dicen que la tecnología se convertirá en el pilar principal, señor.}{}{5}{}{46}{re-5, fl 124}
-{93}{Estoy trabajando en mejorar mis habilidades mágicas, señor.}{}{5}{}{46}{re+5}
+{92}{Mis instintos me dicen que la tecnologÃ­a se convertirÃ¡ en el pilar principal, seÃ±or.}{}{5}{}{46}{re-5, fl 124}
+{93}{Estoy trabajando en mejorar mis habilidades mÃ¡gicas, seÃ±or.}{}{5}{}{46}{re+5}
 {94}{E:}{}{1}{}{0}{}
-{95}{[Estudiándote detenidamente] Hmm... Percibo una magia fuerte en vos... muy fuerte. Me pregunto si... ¿Estaríais interesado en alcanzar la Maestría de la Magia de Ilusión?}{[Estudiándote detenidamente] Hmm... Percibo una magia fuerte en vos... muy fuerte. Me pregunto si... ¿Estaríais interesada en alcanzar la Maestría de la Magia de Ilusión?}{}{}{}{lf6 1}
-{96}{¿Maestría? ¿Y qué comporta lograr ese título?}{}{5}{}{101}{}
-{97}{¿Qué tengo que hacer?}{}{5}{}{101}{}
-{98}{Creo que no, señor.}{}{5}{}{46}{}
+{95}{[EstudiÃ¡ndote detenidamente] Hmm... Percibo una magia fuerte en vos... muy fuerte. Me pregunto si... Â¿EstarÃ­ais interesado en alcanzar la MaestrÃ­a de la Magia de IlusiÃ³n?}{[EstudiÃ¡ndote detenidamente] Hmm... Percibo una magia fuerte en vos... muy fuerte. Me pregunto si... Â¿EstarÃ­ais interesada en alcanzar la MaestrÃ­a de la Magia de IlusiÃ³n?}{}{}{}{lf6 1}
+{96}{Â¿MaestrÃ­a? Â¿Y quÃ© comporta lograr ese tÃ­tulo?}{}{5}{}{101}{}
+{97}{Â¿QuÃ© tengo que hacer?}{}{5}{}{101}{}
+{98}{Creo que no, seÃ±or.}{}{5}{}{46}{}
 {99}{F:}{}{1}{}{0}{re-2}
 {100}{E:}{}{1}{}{0}{}
-{101}{Alcanzar la Maestría requiere que primero paséis una peligrosa y difícil prueba. Aquellos que lo consiguen son capaces de conjurar todos los hechizos de la Magia de Ilusión con la mitad del esfuerzo del que requieren ahora. ¿Queréis intentarlo ,@pcname@?}{Alcanzar la Maestría requiere que primero paséis una peligrosa y difícil prueba. Aquellos que lo consiguen son capaces de conjurar todos los hechizos de la Magia de Ilusión con la mitad del esfuerzo del que requieren ahora. ¿Queréis intentarlo ,@pcname@?}{}{}{}{}
-{102}{Sí, quiero intentarlo señor.}{}{5}{}{106}{}
-{103}{Sí.}{}{5}{}{106}{}
+{101}{Alcanzar la MaestrÃ­a requiere que primero pasÃ©is una peligrosa y difÃ­cil prueba. Aquellos que lo consiguen son capaces de conjurar todos los hechizos de la Magia de IlusiÃ³n con la mitad del esfuerzo del que requieren ahora. Â¿QuerÃ©is intentarlo ,@pcname@?}{Alcanzar la MaestrÃ­a requiere que primero pasÃ©is una peligrosa y difÃ­cil prueba. Aquellos que lo consiguen son capaces de conjurar todos los hechizos de la Magia de IlusiÃ³n con la mitad del esfuerzo del que requieren ahora. Â¿QuerÃ©is intentarlo ,@pcname@?}{}{}{}{}
+{102}{SÃ­, quiero intentarlo seÃ±or.}{}{5}{}{106}{}
+{103}{SÃ­.}{}{5}{}{106}{}
 {104}{Ahora mismo no, gracias.}{}{5}{}{46}{}
 {105}{E:}{}{1}{}{0}{}
-{106}{Debo advertiros que... Sólo podréis alcanzar la Maestría en una escuela de magia. ¿Deseáis la Maestría en la escuela de Magia de Ilusión, sobre todas las demás?}{Debo advertiros que... Sólo podréis alcanzar la Maestría en una escuela de magia. ¿Deseáis la Maestría en la escuela de Magia de Ilusión, sobre todas las demás?}{}{}{}{}
-{107}{Sí señor, lo deseo.}{}{5}{}{111}{}
-{108}{Meditaré sobre ello, señor.}{}{5}{}{46}{}
-{109}{No señor, aunque os lo agradezco.}{}{5}{}{46}{}
+{106}{Debo advertiros que... SÃ³lo podrÃ©is alcanzar la MaestrÃ­a en una escuela de magia. Â¿DeseÃ¡is la MaestrÃ­a en la escuela de Magia de IlusiÃ³n, sobre todas las demÃ¡s?}{Debo advertiros que... SÃ³lo podrÃ©is alcanzar la MaestrÃ­a en una escuela de magia. Â¿DeseÃ¡is la MaestrÃ­a en la escuela de Magia de IlusiÃ³n, sobre todas las demÃ¡s?}{}{}{}{}
+{107}{SÃ­ seÃ±or, lo deseo.}{}{5}{}{111}{}
+{108}{MeditarÃ© sobre ello, seÃ±or.}{}{5}{}{46}{}
+{109}{No seÃ±or, aunque os lo agradezco.}{}{5}{}{46}{}
 {110}{E:}{}{1}{}{0}{}
-{111}{Una elección excelente. Tened. [Se quita el medallón del cuello.] Tomad este medallón. Cuando estéis preparado para enfrentaros a la prueba, ponéoslo y atravesad el portal del centro de esta sala. Eso dará comienzo a vuestra prueba. Os deseo suerte, @pcname@.}{Una elección excelente. Tened. [Se quita el medallón del cuello.] Tomad este medallón. Cuando estéis preparada para enfrentaros a la prueba, ponéoslo y atravesad el portal del centro de esta sala. Eso dará comienzo a vuestra prueba. Os deseo suerte, @pcname@.}{}{}{}{in-2845, lf7 1, gf2411 1}
+{111}{Una elecciÃ³n excelente. Tened. [Se quita el medallÃ³n del cuello.] Tomad este medallÃ³n. Cuando estÃ©is preparado para enfrentaros a la prueba, ponÃ©oslo y atravesad el portal del centro de esta sala. Eso darÃ¡ comienzo a vuestra prueba. Os deseo suerte, @pcname@.}{Una elecciÃ³n excelente. Tened. [Se quita el medallÃ³n del cuello.] Tomad este medallÃ³n. Cuando estÃ©is preparada para enfrentaros a la prueba, ponÃ©oslo y atravesad el portal del centro de esta sala. Eso darÃ¡ comienzo a vuestra prueba. Os deseo suerte, @pcname@.}{}{}{}{in-2845, lf7 1, gf2411 1}
 {112}{Gracias, Maestro Gardi.}{}{5}{}{0}{}
 {113}{A:}{}{5}{}{0}{}
 {114}{E:}{}{5}{}{0}{}
-{115}{Sí...  A veces es difícil prepararse uno mismo para una prueba así.  Cuando os sintáis preparado, pasad a través de los arcos que hay en el centro de Tulla.  Recordad, debéis llevar puesto el medallón que creé para vos. }{Sí... En estos momentos es difícil prepararse uno mismo para tal prueba. Cuando os sentáis adecuadamente preparada, id a través de los arcos situados en el corazón de Tulla. Recordad, debéis llevar puesto el medallón que creé para vos. }{}{}{}{}
-{116}{Completaré mi preparación y realizaré la prueba. Adiós.}{}{5}{}{0}{}
-{117}{¡Iré a alcanzar la Maestría! ¡Adiós!}{}{5}{}{0}{}
+{115}{SÃ­...  A veces es difÃ­cil prepararse uno mismo para una prueba asÃ­.  Cuando os sintÃ¡is preparado, pasad a travÃ©s de los arcos que hay en el centro de Tulla.  Recordad, debÃ©is llevar puesto el medallÃ³n que creÃ© para vos. }{SÃ­... En estos momentos es difÃ­cil prepararse uno mismo para tal prueba. Cuando os sentÃ¡is adecuadamente preparada, id a travÃ©s de los arcos situados en el corazÃ³n de Tulla. Recordad, debÃ©is llevar puesto el medallÃ³n que creÃ© para vos. }{}{}{}{}
+{116}{CompletarÃ© mi preparaciÃ³n y realizarÃ© la prueba. AdiÃ³s.}{}{5}{}{0}{}
+{117}{Â¡IrÃ© a alcanzar la MaestrÃ­a! Â¡AdiÃ³s!}{}{5}{}{0}{}
 {118}{E:}{}{5}{}{0}{}
-{119}{¡Bien hecho! ¡Bien hecho de veras, @pcname@! He tenido el placer de felicitar a muy pocos por un logro semejante. Descubriréis que se ha doblado vuestro poder en nuestra escuela de magia. De nuevo, felicidades. ¡Iluminad al mundo entero mostrándoles el poder de la magia!}{¡Bien hecho! ¡Bien hecho de veras, @pcname@! He tenido el placer de felicitar a muy pocos por un logro semejante. Descubriréis que se ha doblado vuestro poder en nuestra escuela de magia. De nuevo, felicidades. ¡Iluminad al mundo entero mostrándoles el poder de la magia!}{}{}{}{lf9 1}
+{119}{Â¡Bien hecho! Â¡Bien hecho de veras, @pcname@! He tenido el placer de felicitar a muy pocos por un logro semejante. DescubrirÃ©is que se ha doblado vuestro poder en nuestra escuela de magia. De nuevo, felicidades. Â¡Iluminad al mundo entero mostrÃ¡ndoles el poder de la magia!}{Â¡Bien hecho! Â¡Bien hecho de veras, @pcname@! He tenido el placer de felicitar a muy pocos por un logro semejante. DescubrirÃ©is que se ha doblado vuestro poder en nuestra escuela de magia. De nuevo, felicidades. Â¡Iluminad al mundo entero mostrÃ¡ndoles el poder de la magia!}{}{}{}{lf9 1}
 {120}{Gracias, Maestro Gardi.}{}{5}{}{0}{}
-{121}{Gracias Maestro Gardi. ¿Puedo preguntaros algo más?}{}{5}{}{46}{}
+{121}{Gracias Maestro Gardi. Â¿Puedo preguntaros algo mÃ¡s?}{}{5}{}{46}{}
 {122}{E:}{}{5}{}{0}{}
-{123}{Sí. Ya veo a que os referís... Quizás me vaya a conversar con alguien un poco más "estimulante". Adiós.}{Sí. Ya veo a que os referís... Quizás me vaya a conversar con alguien un poco más "estimulante". Adiós.}{}{}{}{}
-{124}{¡Bien! ¡Desde luego, "yo" no confiaría en mis instintos, si fuera vos! ¡Volved con vuestros artilugios entonces, @pcname@!  Adiós.}{¡Bien! ¡Desde luego, "yo" no confiaría en mis instintos, si fuera vos! ¡Volved con vuestros artilugios entonces, @pcname@!  Adiós.}{}{}{}{}
+{123}{SÃ­. Ya veo a que os referÃ­s... QuizÃ¡s me vaya a conversar con alguien un poco mÃ¡s "estimulante". AdiÃ³s.}{SÃ­. Ya veo a que os referÃ­s... QuizÃ¡s me vaya a conversar con alguien un poco mÃ¡s "estimulante". AdiÃ³s.}{}{}{}{}
+{124}{Â¡Bien! Â¡Desde luego, "yo" no confiarÃ­a en mis instintos, si fuera vos! Â¡Volved con vuestros artilugios entonces, @pcname@!  AdiÃ³s.}{Â¡Bien! Â¡Desde luego, "yo" no confiarÃ­a en mis instintos, si fuera vos! Â¡Volved con vuestros artilugios entonces, @pcname@!  AdiÃ³s.}{}{}{}{}
 

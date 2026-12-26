@@ -1,85 +1,85 @@
-{1}{Ehh, ¿qué? ¿Crees que puedes pasar por nuestro tramo del pueblo sin pagar las consecuencias? ¡Suelta las 25 monedas, tramposo de orejas puntiagudas!}{Ehh, ¿qué? ¿Crees que puedes pasar por nuestro tramo del pueblo sin pagar las consecuencias? ¡Suelta las 25 monedas, tramposa de orejas puntiagudas!}{}{}{}{}
-{2}{¿Y si no lo hago?}{}{5}{}{130}{re-10}
-{3}{De acuerdo, aquí tienes. [Le das las monedas.]}{}{5}{$$25}{0}{$$-25, fl 140 ,gf2483 1}
+{1}{Ehh, Â¿quÃ©? Â¿Crees que puedes pasar por nuestro tramo del pueblo sin pagar las consecuencias? Â¡Suelta las 25 monedas, tramposo de orejas puntiagudas!}{Ehh, Â¿quÃ©? Â¿Crees que puedes pasar por nuestro tramo del pueblo sin pagar las consecuencias? Â¡Suelta las 25 monedas, tramposa de orejas puntiagudas!}{}{}{}{}
+{2}{Â¿Y si no lo hago?}{}{5}{}{130}{re-10}
+{3}{De acuerdo, aquÃ­ tienes. [Le das las monedas.]}{}{5}{$$25}{0}{$$-25, fl 140 ,gf2483 1}
 {4}{Pero yo no querer dar mis monedas.}{}{-4}{}{130}{re-10}
 {5}{Valen. [Le das las monedas.]}{}{-4}{$$25}{0}{$$-25, fl 140 ,gf2483 1}
-{9}{Yo no tengo 25 monedas, buen señor.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1, gf2486 1}
+{9}{Yo no tengo 25 monedas, buen seÃ±or.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1, gf2486 1}
 {10}{Yo no tener 25 monedas.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
-{11}{Quizás simplemente me vaya, en vez de pagarte.}{}{5}{}{145}{}
+{11}{QuizÃ¡s simplemente me vaya, en vez de pagarte.}{}{5}{}{145}{}
 {12}{Yo largar ahora.}{}{-4}{}{145}{}
-{13}{¡Preferiría ver desangrarse hasta la muerte a tu feo cadáver!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
-{14}{Yo matar tú ahora. ¿Vale?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
-{20}{Ehh, ¿qué? ¿Crees que puedes pasar por nuestro tramo del pueblo sin pagar las consecuencias? Suelta las 25 monedas, ¡pequeña comadreja gorda!}{Ehh, ¿qué? ¿Crees que puedes pasar por nuestro tramo del pueblo sin pagar las consecuencias? Suelta las 25 monedas, ¡pequeña comadreja gorda!}{}{}{}{}
-{21}{¿Y si no lo hago?}{}{5}{}{130}{re-10}
-{22}{De acuerdo, aquí tienes. [Le das las monedas.]}{}{5}{$$25}{0}{$$-25, fl 140 ,gf2483 1}
+{13}{Â¡PreferirÃ­a ver desangrarse hasta la muerte a tu feo cadÃ¡ver!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{14}{Yo matar tÃº ahora. Â¿Vale?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{20}{Ehh, Â¿quÃ©? Â¿Crees que puedes pasar por nuestro tramo del pueblo sin pagar las consecuencias? Suelta las 25 monedas, Â¡pequeÃ±a comadreja gorda!}{Ehh, Â¿quÃ©? Â¿Crees que puedes pasar por nuestro tramo del pueblo sin pagar las consecuencias? Suelta las 25 monedas, Â¡pequeÃ±a comadreja gorda!}{}{}{}{}
+{21}{Â¿Y si no lo hago?}{}{5}{}{130}{re-10}
+{22}{De acuerdo, aquÃ­ tienes. [Le das las monedas.]}{}{5}{$$25}{0}{$$-25, fl 140 ,gf2483 1}
 {23}{Pero yo no querer dar mis monedas.}{}{-4}{}{130}{re-10}
 {24}{Valen. [Le das las monedas.]}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
-{28}{No tengo 25 monedas, buen señor.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{28}{No tengo 25 monedas, buen seÃ±or.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
 {29}{Yo no tener 25 monedas.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
-{30}{Quizás simplemente me vaya, en vez de pagarte.}{}{5}{}{145}{}
+{30}{QuizÃ¡s simplemente me vaya, en vez de pagarte.}{}{5}{}{145}{}
 {31}{Yo largar ahora.}{}{-4}{}{145}{}
-{32}{¡Preferiría ver desangrarse hasta la muerte a tu feo cadáver!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
-{33}{Yo matar tú ahora. ¿Vale?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
-{40}{Oooh, mirad. Si es uno de la clase gobernante, ¡y tanto! ¡Un asqueroso sapito gnomo! ¿Crees que puedes pasar por nuestro tramo del pueblo sin pagar las consecuencias? Suelta las 25 monedas, ¡pequeño renacuajo repugnante!}{Oooh, mirad. Si es una de la clase gobernante, ¡y tanto! ¡Una asquerosa ranita gnomo! ¿Crees que puedes pasar por nuestro tramo del pueblo sin pagar las consecuencias? Suelta las 25 monedas, ¡pequeña renacuaja repugnante!}{}{}{}{}
-{41}{¿Y si no lo hago?}{}{5}{}{130}{re-10}
-{42}{De acuerdo, aquí tienes. [Le das las monedas.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{32}{Â¡PreferirÃ­a ver desangrarse hasta la muerte a tu feo cadÃ¡ver!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{33}{Yo matar tÃº ahora. Â¿Vale?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{40}{Oooh, mirad. Si es uno de la clase gobernante, Â¡y tanto! Â¡Un asqueroso sapito gnomo! Â¿Crees que puedes pasar por nuestro tramo del pueblo sin pagar las consecuencias? Suelta las 25 monedas, Â¡pequeÃ±o renacuajo repugnante!}{Oooh, mirad. Si es una de la clase gobernante, Â¡y tanto! Â¡Una asquerosa ranita gnomo! Â¿Crees que puedes pasar por nuestro tramo del pueblo sin pagar las consecuencias? Suelta las 25 monedas, Â¡pequeÃ±a renacuaja repugnante!}{}{}{}{}
+{41}{Â¿Y si no lo hago?}{}{5}{}{130}{re-10}
+{42}{De acuerdo, aquÃ­ tienes. [Le das las monedas.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
 {43}{Pero yo no querer dar mis monedas.}{}{-4}{}{130}{re-10}
 {44}{Valen. [Le das las monedas.]}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
-{48}{No tengo 25 monedas, buen señor.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{48}{No tengo 25 monedas, buen seÃ±or.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
 {49}{Yo no tener 25 monedas.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
-{50}{Quizás simplemente me vaya, en vez de pagarte.}{}{5}{}{145}{}
+{50}{QuizÃ¡s simplemente me vaya, en vez de pagarte.}{}{5}{}{145}{}
 {51}{Yo largar ahora.}{}{-4}{}{145}{}
-{52}{¡Preferiría ver desangrarse hasta la muerte a tu feo cadáver!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
-{53}{Yo matar tú ahora. ¿Vale?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
-{60}{Ehh, ¿qué? Si es un cabrón humano rostro pálido, pensando que puede pasar por nuestro tramo del pueblo sin pagar las consecuencias. ¡Suelta las 25 monedas, desgraciao aburrido!}{Ehh, ¿qué? Si es una fulana humana rostro pálido, pensando que puede pasar por nuestro tramo del pueblo sin pagar las consecuencias. ¡Suelta las 25 monedas, desgraciada aburrida!}{}{}{}{}
-{61}{¿Y si no lo hago?}{}{5}{}{130}{re-10}
-{62}{De acuerdo, aquí tienes. [Le das las monedas.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{52}{Â¡PreferirÃ­a ver desangrarse hasta la muerte a tu feo cadÃ¡ver!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{53}{Yo matar tÃº ahora. Â¿Vale?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{60}{Ehh, Â¿quÃ©? Si es un cabrÃ³n humano rostro pÃ¡lido, pensando que puede pasar por nuestro tramo del pueblo sin pagar las consecuencias. Â¡Suelta las 25 monedas, desgraciao aburrido!}{Ehh, Â¿quÃ©? Si es una fulana humana rostro pÃ¡lido, pensando que puede pasar por nuestro tramo del pueblo sin pagar las consecuencias. Â¡Suelta las 25 monedas, desgraciada aburrida!}{}{}{}{}
+{61}{Â¿Y si no lo hago?}{}{5}{}{130}{re-10}
+{62}{De acuerdo, aquÃ­ tienes. [Le das las monedas.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
 {63}{Pero yo no querer dar mis monedas.}{}{-4}{}{130}{re-10}
 {64}{Valen. [Le das las monedas.]}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
-{68}{No tengo 25 monedas, buen señor.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{68}{No tengo 25 monedas, buen seÃ±or.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
 {69}{Yo no tener 25 monedas.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
-{70}{Quizás simplemente me vaya, en vez de pagarte.}{}{5}{}{145}{}
+{70}{QuizÃ¡s simplemente me vaya, en vez de pagarte.}{}{5}{}{145}{}
 {71}{Yo largar ahora.}{}{-4}{}{145}{}
-{72}{¡Preferiría ver desangrarse hasta la muerte a tu feo cadáver!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
-{73}{Yo matar tú ahora. ¿Vale?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
-{80}{Ehh, ¿qué? Si es un sucio y querido bicho enano, pensando que puede pasar por nuestro tramo del pueblo sin pagar las consecuencias. ¡Suelta las 25 monedas, perro barbudo!}{Ehh, ¿qué? Si es una sucia y querida bicha enana, pensando que puede pasar por nuestro tramo del pueblo sin pagar las consecuencias. ¡Suelta las 25 monedas, perra barbuda!}{}{}{}{}
-{81}{¿Y si no lo hago?}{}{5}{}{130}{re-10}
-{82}{De acuerdo, aquí tienes. [Le das las monedas.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{72}{Â¡PreferirÃ­a ver desangrarse hasta la muerte a tu feo cadÃ¡ver!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{73}{Yo matar tÃº ahora. Â¿Vale?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{80}{Ehh, Â¿quÃ©? Si es un sucio y querido bicho enano, pensando que puede pasar por nuestro tramo del pueblo sin pagar las consecuencias. Â¡Suelta las 25 monedas, perro barbudo!}{Ehh, Â¿quÃ©? Si es una sucia y querida bicha enana, pensando que puede pasar por nuestro tramo del pueblo sin pagar las consecuencias. Â¡Suelta las 25 monedas, perra barbuda!}{}{}{}{}
+{81}{Â¿Y si no lo hago?}{}{5}{}{130}{re-10}
+{82}{De acuerdo, aquÃ­ tienes. [Le das las monedas.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
 {83}{Pero yo no querer dar mis monedas.}{}{-4}{}{130}{re-10}
 {84}{Valen. [Le das las monedas.]}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
-{88}{No tengo 25 monedas, buen señor.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{88}{No tengo 25 monedas, buen seÃ±or.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
 {89}{Yo no tener 25 monedas.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
-{90}{Quizás simplemente me vaya, en vez de pagarte.}{}{5}{}{145}{}
+{90}{QuizÃ¡s simplemente me vaya, en vez de pagarte.}{}{5}{}{145}{}
 {91}{Yo largar ahora.}{}{-4}{}{145}{}
-{92}{¡Preferiría ver desangrarse hasta la muerte a tu feo cadáver!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
-{93}{Yo matar tú ahora. ¿Vale?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
-{100}{Ehh, ¿qué? ¿Crees que puedes pasar por nuestro tramo del pueblo sin pagar...? [Se calla para examinarte más de cerca.] Oh, mis disculpas, hermano. No me había dado cuenta de que eras uno de los nuestros. Sólo estafamos a los lugareños, entiendes... Bueno, que pases buena noche.}{Ehh, ¿qué? ¿Crees que puedes pasar por nuestro tramo del pueblo sin pagar...? [Se calla para examinarte más de cerca.] Oh, mis disculpas, hermana. No me había dado cuenta de que eras una de los nuestros. Sólo estafamos a los lugareños, entiendes... Bueno, que pases buena noche.}{}{}{}{, gf2483 1}
-{101}{Espera... ¡Yo no apruebo todo esto! ¡Nos estás dando una mala reputación!}{}{5}{}{110}{re-10}
+{92}{Â¡PreferirÃ­a ver desangrarse hasta la muerte a tu feo cadÃ¡ver!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{93}{Yo matar tÃº ahora. Â¿Vale?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{100}{Ehh, Â¿quÃ©? Â¿Crees que puedes pasar por nuestro tramo del pueblo sin pagar...? [Se calla para examinarte mÃ¡s de cerca.] Oh, mis disculpas, hermano. No me habÃ­a dado cuenta de que eras uno de los nuestros. SÃ³lo estafamos a los lugareÃ±os, entiendes... Bueno, que pases buena noche.}{Ehh, Â¿quÃ©? Â¿Crees que puedes pasar por nuestro tramo del pueblo sin pagar...? [Se calla para examinarte mÃ¡s de cerca.] Oh, mis disculpas, hermana. No me habÃ­a dado cuenta de que eras una de los nuestros. SÃ³lo estafamos a los lugareÃ±os, entiendes... Bueno, que pases buena noche.}{}{}{}{, gf2483 1}
+{101}{Espera... Â¡Yo no apruebo todo esto! Â¡Nos estÃ¡s dando una mala reputaciÃ³n!}{}{5}{}{110}{re-10}
 {102}{Buenas noches.}{}{5}{}{0}{}
 {103}{Vale.}{}{-4}{}{0}{}
-{110}{Oh, entiendo, eres uno de "esos". Sigue tu camino, chupabotas, ¡antes de que decida enseñarte de qué va lo de ser de sangre orca!}{Oh, entiendo, eres una de "esas". Sigue tu camino, chupabotas, ¡antes de que decida enseñarte de qué va lo de ser de sangre orca!}{}{}{}{}
-{111}{¡Estarás chupando mis botas antes de que esto haya terminado, canalla!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{110}{Oh, entiendo, eres uno de "esos". Sigue tu camino, chupabotas, Â¡antes de que decida enseÃ±arte de quÃ© va lo de ser de sangre orca!}{Oh, entiendo, eres una de "esas". Sigue tu camino, chupabotas, Â¡antes de que decida enseÃ±arte de quÃ© va lo de ser de sangre orca!}{}{}{}{}
+{111}{Â¡EstarÃ¡s chupando mis botas antes de que esto haya terminado, canalla!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
 {112}{Buenas noches a ti, entonces.}{}{5}{}{0}{}
-{119}{¡Coged a este perro, chicos!}{¡Enseñémosle unos pocos modales a esta puta, chicos!}{}{}{}{}
-{120}{[Este matón de rasgos orcos se vuelve hacia sus compañeros y susurra.] A éste dejadle tranquilo, chicos. Es un Medio-Ogro. Mejor no provocarlo o podríamos resultar lastimados...}{[Este matón de rasgos orcos se vuelve hacia sus compañeros y susurra.] A ésta dejadla tranquila, chicos. Es una Medio-Ogra. Mejor no provocarla o podríamos resultar lastimados...}{}{}{}{}
-{130}{[Se acerca a ti amenazadoramente.] ¡Entonces probarás el filo de mi espada, perro!}{[Se acerca a ti, amenazadoramente.] ¡Entonces probarás el filo de mi espada, fulana!}{}{}{}{}
-{131}{Tienes razón. Toma. [Le das las monedas.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{119}{Â¡Coged a este perro, chicos!}{Â¡EnseÃ±Ã©mosle unos pocos modales a esta puta, chicos!}{}{}{}{}
+{120}{[Este matÃ³n de rasgos orcos se vuelve hacia sus compaÃ±eros y susurra.] A Ã©ste dejadle tranquilo, chicos. Es un Medio-Ogro. Mejor no provocarlo o podrÃ­amos resultar lastimados...}{[Este matÃ³n de rasgos orcos se vuelve hacia sus compaÃ±eros y susurra.] A Ã©sta dejadla tranquila, chicos. Es una Medio-Ogra. Mejor no provocarla o podrÃ­amos resultar lastimados...}{}{}{}{}
+{130}{[Se acerca a ti amenazadoramente.] Â¡Entonces probarÃ¡s el filo de mi espada, perro!}{[Se acerca a ti, amenazadoramente.] Â¡Entonces probarÃ¡s el filo de mi espada, fulana!}{}{}{}{}
+{131}{Tienes razÃ³n. Toma. [Le das las monedas.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
 {132}{Ando mal de fondos en este momento...}{}{5}{}{0}{fl 139 ,co, gf2484 1, gf2486 1}
 {133}{Vale.}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
 {134}{Yo no tener monedas.}{}{-4}{}{0}{fl 139 ,co, gf2484 1, gf2486 1}
-{135}{¡Preferiría ver desangrarse hasta la muerte a tu feo cadáver!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
-{136}{Yo matar tú ahora. ¿Vale?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
-{139}{Es una pena para ti, estúpido. ¡Tendrás que pagarlo en sangre, entonces!}{Es una pena para ti, estúpida. ¡Tendrás que pagarlo en sangre, entonces!}{}{}{}{}
-{140}{[Te dedica una insultante y a todas luces falsa sonrisa.] Muy agradecido señor, ¡si tuviera un sombrero, me lo quitaría ante vos! Ja ja. Esperamos que tengáis una noche agradable...}{[Te dedica una insultante y a todas luces falsa sonrisa.] Muy agradecido señora, ¡si tuviera un sombrero, me lo quitaría ante vos! Ja ja. Esperamos que tengáis una noche agradable...}{}{}{}{}
-{145}{No, no, esto no funciona así. Mira, tú nos das el dinero o te cortamos el pescuezo. Simple, ¿eh?}{No, no, esto no funciona así. Mira, tú nos das el dinero o te cortamos el pescuezo. Simple, ¿eh?}{}{}{}{}
-{146}{De acuerdo, aquí tienes. [Le das las monedas.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{135}{Â¡PreferirÃ­a ver desangrarse hasta la muerte a tu feo cadÃ¡ver!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{136}{Yo matar tÃº ahora. Â¿Vale?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{139}{Es una pena para ti, estÃºpido. Â¡TendrÃ¡s que pagarlo en sangre, entonces!}{Es una pena para ti, estÃºpida. Â¡TendrÃ¡s que pagarlo en sangre, entonces!}{}{}{}{}
+{140}{[Te dedica una insultante y a todas luces falsa sonrisa.] Muy agradecido seÃ±or, Â¡si tuviera un sombrero, me lo quitarÃ­a ante vos! Ja ja. Esperamos que tengÃ¡is una noche agradable...}{[Te dedica una insultante y a todas luces falsa sonrisa.] Muy agradecido seÃ±ora, Â¡si tuviera un sombrero, me lo quitarÃ­a ante vos! Ja ja. Esperamos que tengÃ¡is una noche agradable...}{}{}{}{}
+{145}{No, no, esto no funciona asÃ­. Mira, tÃº nos das el dinero o te cortamos el pescuezo. Simple, Â¿eh?}{No, no, esto no funciona asÃ­. Mira, tÃº nos das el dinero o te cortamos el pescuezo. Simple, Â¿eh?}{}{}{}{}
+{146}{De acuerdo, aquÃ­ tienes. [Le das las monedas.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
 {147}{Valen. [Le das las monedas.]}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
-{148}{No tengo 25 monedas, buen señor.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{148}{No tengo 25 monedas, buen seÃ±or.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
 {149}{Yo no tener 25 monedas.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
-{150}{¡Preferiría ver desangrarse hasta la muerte a tu feo cadáver!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
-{151}{Yo matar tú ahora. ¿Vale?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
-{160}{[Este brutal semiorco te mira y gruñe.] Argh.}{[Este brutal semiorco te mira y gruñe.] Argh.}{}{}{}{}
-{161}{¿Eh? ¿Quién anda ahí? ¡Déjate ver!}{¿Eh? ¿Quién anda ahí? ¡Déjate ver!}{}{}{}{}
-{162}{¡Ya te pillaremos más tarde, perro!}{¡Ya te pillaremos más tarde, puta!}{}{}{}{}
-{163}{[El matón orco parece asustado.] ¡Es un ogro, muchachos! Atrás, no queremos problemas...}{[El matón orco parece asustado.] ¡Es un ogro, muchachos! Atrás, no queremos problemas...}{}{}{}{}
+{150}{Â¡PreferirÃ­a ver desangrarse hasta la muerte a tu feo cadÃ¡ver!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{151}{Yo matar tÃº ahora. Â¿Vale?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{160}{[Este brutal semiorco te mira y gruÃ±e.] Argh.}{[Este brutal semiorco te mira y gruÃ±e.] Argh.}{}{}{}{}
+{161}{Â¿Eh? Â¿QuiÃ©n anda ahÃ­? Â¡DÃ©jate ver!}{Â¿Eh? Â¿QuiÃ©n anda ahÃ­? Â¡DÃ©jate ver!}{}{}{}{}
+{162}{Â¡Ya te pillaremos mÃ¡s tarde, perro!}{Â¡Ya te pillaremos mÃ¡s tarde, puta!}{}{}{}{}
+{163}{[El matÃ³n orco parece asustado.] Â¡Es un ogro, muchachos! AtrÃ¡s, no queremos problemas...}{[El matÃ³n orco parece asustado.] Â¡Es un ogro, muchachos! AtrÃ¡s, no queremos problemas...}{}{}{}{}
 {164}{Buenas noches, hermano.}{Buenas noches, hermana.}{}{}{}{}

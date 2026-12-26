@@ -1,17 +1,17 @@
-{1}{Bienvenido a la Estación E del Tren a Vapor. Un billete os costará 5 monedas de oro.  ¿Para qué estación os gustaría comprar un billete?}{Bienvenida a la Estación E del Tren a Vapor. Un billete os costará 5 monedas de oro.  ¿Para qué estación os gustaría comprar un billete?}{}{}{}{}
-{2}{Estación A: Puente Oeste de Garrillon}{}{1}{$$5, ma -40}{-4}{$$-5}
-{3}{Estación B: Estación Bermellón}{}{1}{$$5, ma -40}{-8}{$$-5}
-{4}{Estación C: Universidad de Tarant}{}{1}{$$5, ma -40}{-10}{$$-5}
-{5}{Estación D: Distrito de Almacenes}{}{1}{$$5, ma -40}{-14}{$$-5}
-{6}{[Más.]}{}{1}{$$5, ma -40}{10}{}
-{7}{No tengo el dinero. Volveré luego...}{}{1}{$$-4, ma -40}{0}{}
-{8}{¿Qué estaciones hay...?}{}{5}{ma 41}{15}{}
-{9}{Uh... ¿Cuálo istaciones...?}{}{-4}{ma 41}{15}{}
-{10}{Aquí está el resto de las estaciones...}{Aquí está el resto de las estaciones...}{}{}{}{}
-{11}{Estación F: Muelles de Tarant}{}{1}{$$5}{-2}{$$-5}
-{12}{Estación G: Parque Kensington}{}{1}{$$5}{-12}{$$-5}
-{13}{Estación H: El Hervidero (No hay servicio de retorno.)}{}{1}{$$5}{-6}{$$-5}
+{1}{Bienvenido a la EstaciÃ³n E del Tren a Vapor. Un billete os costarÃ¡ 5 monedas de oro.  Â¿Para quÃ© estaciÃ³n os gustarÃ­a comprar un billete?}{Bienvenida a la EstaciÃ³n E del Tren a Vapor. Un billete os costarÃ¡ 5 monedas de oro.  Â¿Para quÃ© estaciÃ³n os gustarÃ­a comprar un billete?}{}{}{}{}
+{2}{EstaciÃ³n A: Puente Oeste de Garrillon}{}{1}{$$5, ma -40}{-4}{$$-5}
+{3}{EstaciÃ³n B: EstaciÃ³n BermellÃ³n}{}{1}{$$5, ma -40}{-8}{$$-5}
+{4}{EstaciÃ³n C: Universidad de Tarant}{}{1}{$$5, ma -40}{-10}{$$-5}
+{5}{EstaciÃ³n D: Distrito de Almacenes}{}{1}{$$5, ma -40}{-14}{$$-5}
+{6}{[MÃ¡s.]}{}{1}{$$5, ma -40}{10}{}
+{7}{No tengo el dinero. VolverÃ© luego...}{}{1}{$$-4, ma -40}{0}{}
+{8}{Â¿QuÃ© estaciones hay...?}{}{5}{ma 41}{15}{}
+{9}{Uh... Â¿CuÃ¡lo istaciones...?}{}{-4}{ma 41}{15}{}
+{10}{AquÃ­ estÃ¡ el resto de las estaciones...}{AquÃ­ estÃ¡ el resto de las estaciones...}{}{}{}{}
+{11}{EstaciÃ³n F: Muelles de Tarant}{}{1}{$$5}{-2}{$$-5}
+{12}{EstaciÃ³n G: Parque Kensington}{}{1}{$$5}{-12}{$$-5}
+{13}{EstaciÃ³n H: El Hervidero (No hay servicio de retorno.)}{}{1}{$$5}{-6}{$$-5}
 {14}{E:}{}{1}{}{0}{}
-{15}{[El encargado agita un pequeño artilugio frente a ti.]  Uh... Lo siento señor, pero me temo que no podéis subir al tren.  Sois un tanto demasiado... err, mágico para eso...}{[El encargado agita un pequeño artilugio frente a ti.]  Uh... Lo siento señora, pero me temo que no podéis subir al tren.  Sois un tanto demasiado... err, mágica para eso...}{}{}{}{}
+{15}{[El encargado agita un pequeÃ±o artilugio frente a ti.]  Uh... Lo siento seÃ±or, pero me temo que no podÃ©is subir al tren.  Sois un tanto demasiado... err, mÃ¡gico para eso...}{[El encargado agita un pequeÃ±o artilugio frente a ti.]  Uh... Lo siento seÃ±ora, pero me temo que no podÃ©is subir al tren.  Sois un tanto demasiado... err, mÃ¡gica para eso...}{}{}{}{}
 {16}{E:}{}{1}{}{0}{}
 

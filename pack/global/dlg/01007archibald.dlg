@@ -1,61 +1,61 @@
-{1}{[Este viejo malhablado mira en tu dirección.] ¿Sí, qué queréis?}{[Este viejo malhablado mira en tu dirección.] ¿Sí, qué queréis?}{}{}{}{ }
-{2}{¿Puedo preguntaros vuestro nombre, buen señor?}{}{5}{lf1 0}{10}{lf1 1 }
+{1}{[Este viejo malhablado mira en tu direcciÃ³n.] Â¿SÃ­, quÃ© querÃ©is?}{[Este viejo malhablado mira en tu direcciÃ³n.] Â¿SÃ­, quÃ© querÃ©is?}{}{}{}{ }
+{2}{Â¿Puedo preguntaros vuestro nombre, buen seÃ±or?}{}{5}{lf1 0}{10}{lf1 1 }
 {3}{No me gusta vuestro tono.}{}{5}{lf1 0}{70}{lf1 1, re-5 }
 {4}{W:}{}{-4}{}{0}{fl 90}
-{5}{¿Archibald? Gladys me envió para preguntar sobre un anillo...}{}{5}{lf1 1, gf2620 1, lf10 0}{60}{lf10 1 }
+{5}{Â¿Archibald? Gladys me enviÃ³ para preguntar sobre un anillo...}{}{5}{lf1 1, gf2620 1, lf10 0}{60}{lf10 1 }
 {9}{E:}{}{1}{}{0}{ }
-{10}{Mi nombre es Archibald. ¿Y qué?}{Mi nombre es Archibald. ¿Y qué?}{}{}{}{ }
-{11}{Me ha enviado Gladys. ¿Ella cree que vos podríais saber algo sobre un anillo?}{}{5}{gf2620 1}{60}{ }
-{19}{Nada. Simple cortesía. Buenos días.}{}{5}{}{0}{ }
-{20}{[Te mira, no muy seguro de si te ha oído bien.] Podría haber creído eso hace algún tiempo, pero ya no. Quiero decir, miradme bien.}{[Te mira, no muy seguro de si te ha oído bien.] Podría haber creído eso hace algún tiempo, pero ya no. Quiero decir, miradme bien.}{}{}{}{ }
-{21}{Ella me confesó que estaba interesada en vos.}{}{5}{}{30}{ }
-{22}{Tenéis razón, contemplaros es bastante desagradable.}{}{5}{}{0}{fl 161 ,co}
-{23}{Venga ya, ¡si todavía sois un tipo bastante atractivo!}{}{5}{}{140}{re-5 }
-{30}{¿En serio? ¿Creéis que ella querría... hablar conmigo si devolviera el anillo?}{¿En serio? ¿Creéis que ella querría... hablar conmigo si devolviera el anillo?}{}{}{}{ }
-{32}{Probablemente no. Sois tan imbécil y asqueroso.}{}{5}{}{0}{fl 161 ,co}
-{33}{Seguro que a ella le encantaría demostraros su..."gratitud".}{}{5}{}{40}{ }
-{40}{¿Querríais llevarle el anillo y decirle que me gustaría hablar con ella?}{¿Querríais llevarle el anillo y decirle que me gustaría hablar con ella?}{}{}{}{ }
-{41}{Se me podría persuadir, por una simbólica paga.}{}{5}{ps8}{50}{ }
-{42}{Sería un placer.}{}{5}{}{0}{in-2801, gf1001 1 }
-{43}{Se me podría persuadir, por una simbólica paga.}{}{5}{ps-7}{170}{re-5 }
-{50}{No tengo demasiado, pero podría daros 50 monedas.}{No tengo demasiado, pero podría daros 50 monedas.}{}{}{}{ }
-{51}{Ya tenéis un trato por vos mismo, amigo mío.}{}{5}{}{0}{$$50, in-2801, gf1001 1 }
-{52}{No podría aceptar vuestro dinero, lo haré gratis.}{}{5}{}{0}{al+50 , in-2801, gf1001 1 }
-{53}{¿50 monedas? ¡Por 50 monedas ni siquiera os escupiría encima!}{}{5}{}{0}{fl 161 ,co}
-{60}{¡¿Gladys?! ¡Decidle a esa vieja bruja que nunca le devolveré el anillo! ¡Nunca! ¡Si volvéis otra vez por aquí, le diré a mi hijo Bernard que os dé una buena paliza!}{¡¿Gladys?! ¡Decidle a esa vieja bruja que nunca le devolveré el anillo! ¡Nunca! ¡Si volvéis otra vez por aquí, le diré a mi hijo Bernard que os dé una buena paliza!}{}{}{}{gf2618 1 }
-{61}{¡No puedo creer que seáis tan cruel con una anciana mujer, señor!}{}{5}{}{80}{re-5 }
-{62}{¡Me daréis el anillo, u os destrozaré!}{}{5}{}{80}{re-10 }
-{70}{¿Sí? Bueno, ¡a Archibald J. Sloane le importa un bledo si a vos os gusta o no!}{¿Sí? Bueno, ¡a Archibald J. Sloane le importa un bledo si a vos os gusta o no!}{}{}{}{ }
-{71}{¿Archibald, sois vos? Me ha enviado Gladys.}{}{5}{gf2620 1}{60}{ }
-{72}{¡Señor! ¡Os exijo una satisfacción por vuestras palabras! [Le abofeteas.]}{}{5}{}{0}{fl 161 ,co}
-{79}{Entiendo, bueno, perdonad mi intrusión.}{}{5}{}{0}{ }
-{80}{¡Os iréis de mi casa inmediatamente, o llamaré a mi hijo Bernard! ¡¿Me oís?!}{¡Os iréis de mi casa inmediatamente, o llamaré a mi hijo Bernard! ¡¿Me oís?!}{}{}{}{ }
-{81}{¡Estaréis muerto antes de que llegue aquí!}{}{5}{}{0}{gf2618 0, fl 161 ,co}
+{10}{Mi nombre es Archibald. Â¿Y quÃ©?}{Mi nombre es Archibald. Â¿Y quÃ©?}{}{}{}{ }
+{11}{Me ha enviado Gladys. Â¿Ella cree que vos podrÃ­ais saber algo sobre un anillo?}{}{5}{gf2620 1}{60}{ }
+{19}{Nada. Simple cortesÃ­a. Buenos dÃ­as.}{}{5}{}{0}{ }
+{20}{[Te mira, no muy seguro de si te ha oÃ­do bien.] PodrÃ­a haber creÃ­do eso hace algÃºn tiempo, pero ya no. Quiero decir, miradme bien.}{[Te mira, no muy seguro de si te ha oÃ­do bien.] PodrÃ­a haber creÃ­do eso hace algÃºn tiempo, pero ya no. Quiero decir, miradme bien.}{}{}{}{ }
+{21}{Ella me confesÃ³ que estaba interesada en vos.}{}{5}{}{30}{ }
+{22}{TenÃ©is razÃ³n, contemplaros es bastante desagradable.}{}{5}{}{0}{fl 161 ,co}
+{23}{Venga ya, Â¡si todavÃ­a sois un tipo bastante atractivo!}{}{5}{}{140}{re-5 }
+{30}{Â¿En serio? Â¿CreÃ©is que ella querrÃ­a... hablar conmigo si devolviera el anillo?}{Â¿En serio? Â¿CreÃ©is que ella querrÃ­a... hablar conmigo si devolviera el anillo?}{}{}{}{ }
+{32}{Probablemente no. Sois tan imbÃ©cil y asqueroso.}{}{5}{}{0}{fl 161 ,co}
+{33}{Seguro que a ella le encantarÃ­a demostraros su..."gratitud".}{}{5}{}{40}{ }
+{40}{Â¿QuerrÃ­ais llevarle el anillo y decirle que me gustarÃ­a hablar con ella?}{Â¿QuerrÃ­ais llevarle el anillo y decirle que me gustarÃ­a hablar con ella?}{}{}{}{ }
+{41}{Se me podrÃ­a persuadir, por una simbÃ³lica paga.}{}{5}{ps8}{50}{ }
+{42}{SerÃ­a un placer.}{}{5}{}{0}{in-2801, gf1001 1 }
+{43}{Se me podrÃ­a persuadir, por una simbÃ³lica paga.}{}{5}{ps-7}{170}{re-5 }
+{50}{No tengo demasiado, pero podrÃ­a daros 50 monedas.}{No tengo demasiado, pero podrÃ­a daros 50 monedas.}{}{}{}{ }
+{51}{Ya tenÃ©is un trato por vos mismo, amigo mÃ­o.}{}{5}{}{0}{$$50, in-2801, gf1001 1 }
+{52}{No podrÃ­a aceptar vuestro dinero, lo harÃ© gratis.}{}{5}{}{0}{al+50 , in-2801, gf1001 1 }
+{53}{Â¿50 monedas? Â¡Por 50 monedas ni siquiera os escupirÃ­a encima!}{}{5}{}{0}{fl 161 ,co}
+{60}{Â¡Â¿Gladys?! Â¡Decidle a esa vieja bruja que nunca le devolverÃ© el anillo! Â¡Nunca! Â¡Si volvÃ©is otra vez por aquÃ­, le dirÃ© a mi hijo Bernard que os dÃ© una buena paliza!}{Â¡Â¿Gladys?! Â¡Decidle a esa vieja bruja que nunca le devolverÃ© el anillo! Â¡Nunca! Â¡Si volvÃ©is otra vez por aquÃ­, le dirÃ© a mi hijo Bernard que os dÃ© una buena paliza!}{}{}{}{gf2618 1 }
+{61}{Â¡No puedo creer que seÃ¡is tan cruel con una anciana mujer, seÃ±or!}{}{5}{}{80}{re-5 }
+{62}{Â¡Me darÃ©is el anillo, u os destrozarÃ©!}{}{5}{}{80}{re-10 }
+{70}{Â¿SÃ­? Bueno, Â¡a Archibald J. Sloane le importa un bledo si a vos os gusta o no!}{Â¿SÃ­? Bueno, Â¡a Archibald J. Sloane le importa un bledo si a vos os gusta o no!}{}{}{}{ }
+{71}{Â¿Archibald, sois vos? Me ha enviado Gladys.}{}{5}{gf2620 1}{60}{ }
+{72}{Â¡SeÃ±or! Â¡Os exijo una satisfacciÃ³n por vuestras palabras! [Le abofeteas.]}{}{5}{}{0}{fl 161 ,co}
+{79}{Entiendo, bueno, perdonad mi intrusiÃ³n.}{}{5}{}{0}{ }
+{80}{Â¡Os irÃ©is de mi casa inmediatamente, o llamarÃ© a mi hijo Bernard! Â¡Â¿Me oÃ­s?!}{Â¡Os irÃ©is de mi casa inmediatamente, o llamarÃ© a mi hijo Bernard! Â¡Â¿Me oÃ­s?!}{}{}{}{ }
+{81}{Â¡EstarÃ©is muerto antes de que llegue aquÃ­!}{}{5}{}{0}{gf2618 0, fl 161 ,co}
 {89}{De acuerdo, me voy.}{}{5}{}{0}{ }
-{90}{¡No necesito tener ningún trato con un imbécil! ¡Dejadme en paz!}{¡No necesito tener ningún trato con una imbécil! ¡Dejadme en paz!}{}{}{}{ }
-{100}{Oh, sois vos. ¿Qué es lo que queréis ahora? ¿Os ha enviado otra vez esa vieja bruja?}{Oh, sois vos. ¿Qué es lo que queréis ahora? ¿Os ha enviado otra vez esa vieja bruja?}{}{}{}{ }
-{101}{No. Tuve una conversación con vuestro hijo...}{}{5}{lf3 0}{110}{ }
+{90}{Â¡No necesito tener ningÃºn trato con un imbÃ©cil! Â¡Dejadme en paz!}{Â¡No necesito tener ningÃºn trato con una imbÃ©cil! Â¡Dejadme en paz!}{}{}{}{ }
+{100}{Oh, sois vos. Â¿QuÃ© es lo que querÃ©is ahora? Â¿Os ha enviado otra vez esa vieja bruja?}{Oh, sois vos. Â¿QuÃ© es lo que querÃ©is ahora? Â¿Os ha enviado otra vez esa vieja bruja?}{}{}{}{ }
+{101}{No. Tuve una conversaciÃ³n con vuestro hijo...}{}{5}{lf3 0}{110}{ }
 {102}{He decidido llevar el anillo a Gladys de vuestra parte, sin coste alguno.}{}{5}{lf3 1}{0}{re+5, in-2801, gf1001 1, fl 180}
 {109}{E:}{}{5}{}{0}{ }
-{110}{[Parece afligido.] ¿Y qué os contó ese joven estúpido? ¡No sabe cuando tener la boca cerrada!}{[Parece afligido.] ¿Y qué os contó ese joven estúpido? ¡No sabe cuando tener la boca cerrada!}{}{}{}{ }
-{111}{Sé lo que está pasando entre vos y Gladys.}{}{5}{}{120}{ }
-{120}{¡¿Q...qué?! ¿Qué queréis dar a entender? ¡Os digo que no quiero tener nada que ver con ella!}{¡¿Q...qué?! ¿Qué queréis dar a entender? ¡Os digo que no quiero tener nada que ver con ella!}{}{}{}{ }
-{121}{Creo que Gladys se siente atraída por vos.}{}{5}{ps4}{20}{re+5 }
-{122}{Creo que Gladys se siente atraída por vos.}{}{5}{ps-3}{0}{re-5, fl 130}
-{123}{Contemplarla es bastante desagradable, ¿no?}{}{5}{}{0}{re-5, fl 160}
-{130}{[Piensa en ello por un momento y luego refunfuña.] ¡Tonterías! ¡No quiero que os burléis de mí en mi propia casa! ¡Fuera de aquí! ¡Y decidle a esa vieja bruja que nunca volverá a tener su anillo! ¡Nunca!}{[Piensa en ello por un momento y luego refunfuña.] ¡Tonterías! ¡No quiero que os burléis de mí en mi propia casa! ¡Fuera de aquí! ¡Y decidle a esa vieja bruja que nunca volverá a tener su anillo! ¡Nunca!}{}{}{}{ }
-{140}{¡Cómo os atrevéis a burlaros de mí! ¡Yo sé qué aspecto tengo! ¡¿Me tomáis por tonto?!}{¡Cómo os atrevéis a burlaros de mí! ¡Yo sé qué aspecto tengo! ¡¿Me tomáis por tonto?!}{}{}{}{ }
-{141}{Sólo estoy repitiendo lo que ella me comentó.}{}{5}{}{0}{re-5, fl 130}
-{142}{Lo siento. Creí que estabais siendo demasiado duro con vos mismo...}{}{5}{}{150}{ }
-{150}{Supongo que mi aceptación del mundo es un tanto brusca. He vivido solo durante tanto tiempo, supongo. Mi hijo trata de que salga y hable con la gente, pero no sé...}{Supongo que mi aceptación del mundo es un tanto brusca. He vivido solo durante tanto tiempo, supongo. Mi hijo trata de que salga y hable con la gente, pero no sé...}{}{}{}{ }
-{151}{Para mí es evidente que Gladys quiere trabar amistad con vos.}{}{5}{}{40}{ }
-{152}{Por favor, señor, me aburrís. No os he pedido que me contéis toda vuestra vida...}{}{5}{}{0}{fl 161 ,co}
-{160}{Cómo os atrevéis a decir eso de esa hermo... uh... ¡Dejadme en paz! ¡Ya no quiero hablar nunca más con vos!}{Cómo os atrevéis a decir eso de esa hermo... uh... ¡Dejadme en paz! ¡Ya no quiero hablar nunca más con vos!}{}{}{}{ }
-{161}{¡Morid incrédulo!}{¡Morid incrédula!}{}{}{}{ }
+{110}{[Parece afligido.] Â¿Y quÃ© os contÃ³ ese joven estÃºpido? Â¡No sabe cuando tener la boca cerrada!}{[Parece afligido.] Â¿Y quÃ© os contÃ³ ese joven estÃºpido? Â¡No sabe cuando tener la boca cerrada!}{}{}{}{ }
+{111}{SÃ© lo que estÃ¡ pasando entre vos y Gladys.}{}{5}{}{120}{ }
+{120}{Â¡Â¿Q...quÃ©?! Â¿QuÃ© querÃ©is dar a entender? Â¡Os digo que no quiero tener nada que ver con ella!}{Â¡Â¿Q...quÃ©?! Â¿QuÃ© querÃ©is dar a entender? Â¡Os digo que no quiero tener nada que ver con ella!}{}{}{}{ }
+{121}{Creo que Gladys se siente atraÃ­da por vos.}{}{5}{ps4}{20}{re+5 }
+{122}{Creo que Gladys se siente atraÃ­da por vos.}{}{5}{ps-3}{0}{re-5, fl 130}
+{123}{Contemplarla es bastante desagradable, Â¿no?}{}{5}{}{0}{re-5, fl 160}
+{130}{[Piensa en ello por un momento y luego refunfuÃ±a.] Â¡TonterÃ­as! Â¡No quiero que os burlÃ©is de mÃ­ en mi propia casa! Â¡Fuera de aquÃ­! Â¡Y decidle a esa vieja bruja que nunca volverÃ¡ a tener su anillo! Â¡Nunca!}{[Piensa en ello por un momento y luego refunfuÃ±a.] Â¡TonterÃ­as! Â¡No quiero que os burlÃ©is de mÃ­ en mi propia casa! Â¡Fuera de aquÃ­! Â¡Y decidle a esa vieja bruja que nunca volverÃ¡ a tener su anillo! Â¡Nunca!}{}{}{}{ }
+{140}{Â¡CÃ³mo os atrevÃ©is a burlaros de mÃ­! Â¡Yo sÃ© quÃ© aspecto tengo! Â¡Â¿Me tomÃ¡is por tonto?!}{Â¡CÃ³mo os atrevÃ©is a burlaros de mÃ­! Â¡Yo sÃ© quÃ© aspecto tengo! Â¡Â¿Me tomÃ¡is por tonto?!}{}{}{}{ }
+{141}{SÃ³lo estoy repitiendo lo que ella me comentÃ³.}{}{5}{}{0}{re-5, fl 130}
+{142}{Lo siento. CreÃ­ que estabais siendo demasiado duro con vos mismo...}{}{5}{}{150}{ }
+{150}{Supongo que mi aceptaciÃ³n del mundo es un tanto brusca. He vivido solo durante tanto tiempo, supongo. Mi hijo trata de que salga y hable con la gente, pero no sÃ©...}{Supongo que mi aceptaciÃ³n del mundo es un tanto brusca. He vivido solo durante tanto tiempo, supongo. Mi hijo trata de que salga y hable con la gente, pero no sÃ©...}{}{}{}{ }
+{151}{Para mÃ­ es evidente que Gladys quiere trabar amistad con vos.}{}{5}{}{40}{ }
+{152}{Por favor, seÃ±or, me aburrÃ­s. No os he pedido que me contÃ©is toda vuestra vida...}{}{5}{}{0}{fl 161 ,co}
+{160}{CÃ³mo os atrevÃ©is a decir eso de esa hermo... uh... Â¡Dejadme en paz! Â¡Ya no quiero hablar nunca mÃ¡s con vos!}{CÃ³mo os atrevÃ©is a decir eso de esa hermo... uh... Â¡Dejadme en paz! Â¡Ya no quiero hablar nunca mÃ¡s con vos!}{}{}{}{ }
+{161}{Â¡Morid incrÃ©dulo!}{Â¡Morid incrÃ©dula!}{}{}{}{ }
 {162}{Gracias por ayudarme con todo ese asunto del anillo.}{Gracias por ayudarme con todo ese asunto del anillo.}{}{}{}{ }
-{170}{¡Fuera de aquí cabrón despiadado! ¡Haciendo suplicar a los pobres y viejos de esa manera!}{Fuera de aquí fulana sin sentimientos! ¡Haciendo suplicar a los pobres y viejos de esa manera!}{}{}{}{ }
-{171}{Lo siento, le llevaré el anillo sin cobrar nada.}{}{5}{}{0}{re+5, in-2801, gf1001 1, fl 180}
-{172}{¡Señor! ¡Os exijo una satisfacción por vuestras palabras! [Le abofeteas.]}{}{5}{}{0}{fl 161 ,co}
-{179}{Si es así como os sentís, me marcharé.}{}{5}{}{0}{lf3 1 }
-{180}{Gracias. Os pido disculpas por haber sido antes tan rudo. Aquí está el anillo y, por favor, saludadla de mi parte...}{Gracias. Os pido disculpas por haber sido antes tan rudo. Aquí está el anillo y, por favor, saludadla de mi parte...}{}{}{}{ }
+{170}{Â¡Fuera de aquÃ­ cabrÃ³n despiadado! Â¡Haciendo suplicar a los pobres y viejos de esa manera!}{Fuera de aquÃ­ fulana sin sentimientos! Â¡Haciendo suplicar a los pobres y viejos de esa manera!}{}{}{}{ }
+{171}{Lo siento, le llevarÃ© el anillo sin cobrar nada.}{}{5}{}{0}{re+5, in-2801, gf1001 1, fl 180}
+{172}{Â¡SeÃ±or! Â¡Os exijo una satisfacciÃ³n por vuestras palabras! [Le abofeteas.]}{}{5}{}{0}{fl 161 ,co}
+{179}{Si es asÃ­ como os sentÃ­s, me marcharÃ©.}{}{5}{}{0}{lf3 1 }
+{180}{Gracias. Os pido disculpas por haber sido antes tan rudo. AquÃ­ estÃ¡ el anillo y, por favor, saludadla de mi parte...}{Gracias. Os pido disculpas por haber sido antes tan rudo. AquÃ­ estÃ¡ el anillo y, por favor, saludadla de mi parte...}{}{}{}{ }
 

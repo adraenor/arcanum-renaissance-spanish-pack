@@ -16,7 +16,7 @@
 {6037}{}
 {6038}{}
 {6039}{}
-{6040}{DE:10-40 Requiere Batería}Tesla Rod 
+{6040}{DE:10-40 Requiere BaterÃ­a}Tesla Rod 
 {6041}{}
 {6042}{}
 {6043}{}
@@ -54,7 +54,7 @@
 {6075}{}
 {6076}{}
 {6077}{}
-{6078}{D:1-8 FT:1-10 (Golpe Crítico +10%)}Crushing Hammer 
+{6078}{D:1-8 FT:1-10 (Golpe CrÃ­tico +10%)}Crushing Hammer 
 {6079}{}
 {6080}{}
 {6081}{}
@@ -75,7 +75,7 @@
 {6096}{}
 {6097}{}
 {6098}{}
-{6099}{D:1-10 FT:2-5 (Golpe Crítico +50% Animales) ALC:15}
+{6099}{D:1-10 FT:2-5 (Golpe CrÃ­tico +50% Animales) ALC:15}
 {6100}{D:1-12 FT:3-9 (Riesgo de Miedo 5%) ALC:20}
 {6101}{}
 {6102}{}
@@ -86,17 +86,17 @@
 {6107}{}
 {6108}{}
 {6109}{}
-{6110}{DE:5-10 Requiere Batería}
+{6110}{DE:5-10 Requiere BaterÃ­a}
 {6111}{}
-{6112}{D:1-8 FT:3-12 Curación Mayor}
-{6113}{D:1-8 FT:3-12 Curac. Mayor, Hech. Animal, Regeneración}
+{6112}{D:1-8 FT:3-12 CuraciÃ³n Mayor}
+{6113}{D:1-8 FT:3-12 Curac. Mayor, Hech. Animal, RegeneraciÃ³n}
 {6114}{D:1-8 FT:3-12 (Mana 50) Iluminar, Escudo Ancestral}
 {6115}{}
 {6116}{}
 {6117}{}
 {6118}{}
 {6119}{}
-{6120}{D:1-8(+12) FT:1-4 Efecto Golpe Crít.:+50%, Fallo Crít.:+20%}
+{6120}{D:1-8(+12) FT:1-4 Efecto Golpe CrÃ­t.:+50%, Fallo CrÃ­t.:+20%}
 {6123}{D:1-4(+6) FT:1-2(+1) (Mana 5)}
 {6124}{D:1-4(+9) FT:1-2(+2) (Mana 10)}
 {6125}{D:1-6(+12) FT:1-2(+4) (Mana 20)}
@@ -114,7 +114,7 @@
 {6143}{D:4-16(+8) FT:3-11(+8) (Mana 12)}
 {6144}{D:4-16(+12) FT:3-11(+12) (Mana 16)}
 {6145}{D:4-16(+16) FT:3-11(+16) (Mana 20)}
-{6154}{DE:10-80 Requiere Batería} Tesla Gun
+{6154}{DE:10-80 Requiere BaterÃ­a} Tesla Gun
 {6160}{D:1-8 FT:3-12(+6) (Mana 20)}
 {6161}{D:1-8 FT:3-12(+12) (Mana 40)}
 {6162}{D:1-8 FT:3-12(+18) (Mana 60)}
@@ -137,7 +137,7 @@
 //Ammo
 {7038}{Flecha}
 {7039}{Bala}
-{7040}{Batería}
+{7040}{BaterÃ­a}
 {7041}{Combustible}
 
 //Armour
@@ -176,7 +176,7 @@
 {8074}{CA:5 RD:7 RF:3 Sigilo +2}
 {8075}{}
 {8076}{}
-{8077}{CA:2 RD:1 Reacción +20}
+{8077}{CA:2 RD:1 ReacciÃ³n +20}
 {8078}{}
 {8079}{CA:9 RD:14 RF:5 RU:+5 Sigilo, Carter., Det. Trampas +1}
 {8080}{}
@@ -184,11 +184,11 @@
 {8082}{CA:5 RD:7 RF:3 Sigilo +2}
 {8083}{}
 {8084}{}
-{8085}{CA:2 RD:1 Reacción +20}
+{8085}{CA:2 RD:1 ReacciÃ³n +20}
 {8086}{}
 {8087}{CA:9 RD:18 RF:5 RU:-5 Sigilo, Carter., Det. Trampas +1} 
 {8088}{}
-{8089}{CA:2 RD:1 Reacción +20}
+{8089}{CA:2 RD:1 ReacciÃ³n +20}
 {8090}{}
 {8091}{}
 {8092}{}
@@ -235,9 +235,9 @@
 {8133}{}
 {8134}{}
 {8135}{}
-{8136}{CA:2 RD:1 Reacción +20}
-{8137}{CA:2 RD:1 Reacción +20}
-{8138}{CA:2 RD:1 Reacción +20}
+{8136}{CA:2 RD:1 ReacciÃ³n +20}
+{8137}{CA:2 RD:1 ReacciÃ³n +20}
+{8138}{CA:2 RD:1 ReacciÃ³n +20}
 {8139}{}
 {8140}{}
 {8141}{}
@@ -247,13 +247,13 @@
 {8145}{}
 {8146}{}
 {8147}{}
-{8148}{CA:8 RD:+14 RF:+5 Acel. Curación, Requiere Batería}
-{8149}{CA:8 RD:+14 RF:+5 Acel. Curación, Requiere Batería}
-{8150}{CA:8 RD:+14 RF:+5 Acel. Curación, Requiere Batería}
+{8148}{CA:8 RD:+14 RF:+5 Acel. CuraciÃ³n, Requiere BaterÃ­a}
+{8149}{CA:8 RD:+14 RF:+5 Acel. CuraciÃ³n, Requiere BaterÃ­a}
+{8150}{CA:8 RD:+14 RF:+5 Acel. CuraciÃ³n, Requiere BaterÃ­a}
 {8151}{}
 {8152}{}
 {8153}{}
-{8154}{CA:10 RD/RF:+5 RU:-10(+15) Puñalada, Sigilo +2}
+{8154}{CA:10 RD/RF:+5 RU:-10(+15) PuÃ±alada, Sigilo +2}
 {8155}{}
 {8156}{}
 {8157}{}
@@ -283,7 +283,7 @@
 {8181}{CA:6 RD:9 PE:-1}
 {8182}{CA:10 RD:12 PE:-1}
 {8183}{PE:+2}Eye Gear 
-{8184}{PE:<8 +1 ó -1}
+{8184}{PE:<8 +1 Ã³ -1}
 {8185}{}
 {8186}{}
 {8187}{RD:+20}
@@ -293,19 +293,19 @@
 {8191}{}
 {8192}{}
 {8193}{} Kite Shield 
-{8194}{Detectar Trampas, Requiere Batería} 
+{8194}{Detectar Trampas, Requiere BaterÃ­a} 
 {8195}{CA:30 DE:1-10 al Atacante}
 {8196}{CA:10 CA = Alineamiento Malvado/10} 
 {8197}{}
 {8198}{}  
 {8199}{CA:3 RD:7 PE:-1}
-{8200}{CA:2 RD:+1 RU:-10 Reacción +20}
+{8200}{CA:2 RD:+1 RU:-10 ReacciÃ³n +20}
 {8201}{} Officer's Uniform 
 {8202}{} Small Officer's Uniform 
-{8203}{Máx. Seguidores +1, Ajuste Reacción Aumentado} 
-{8204}{CA:6 RD:9 PE:-1 Aptitud Mágica:+20 Alineam. -20} 
+{8203}{MÃ¡x. Seguidores +1, Ajuste ReacciÃ³n Aumentado} 
+{8204}{CA:6 RD:9 PE:-1 Aptitud MÃ¡gica:+20 Alineam. -20} 
 {8205}{CA:3, Carga +1000, VO:-2} 
-{8206}{Purgación Veneno x2, Ajuste Mala Reacción -5} 
+{8206}{PurgaciÃ³n Veneno x2, Ajuste Mala ReacciÃ³n -5} 
 {8207}{}
 {8208}{}
 {8209}{}
@@ -477,10 +477,10 @@
 {10136}{Repone hasta 70 puntos de fatiga.}
 {10137}{Cura hasta 120 puntos de veneno.}
 {10138}{Cura hasta 120 puntos de salud, veneno y fatiga.}
-{10139}{Reduce la aparición de fatiga.}
+{10139}{Reduce la apariciÃ³n de fatiga.}
 {10140}{Aumenta la Inteligencia.}
 {10141}{Aumenta la Velocidad.}
-{10142}{Aumenta la Resistencia al Daño.}
+{10142}{Aumenta la Resistencia al DaÃ±o.}
 {10143}{Aumenta la Resistencia al Veneno.}
 {10144}{Devuelve la vida al objetivo.}
 
@@ -493,22 +493,22 @@
 {11063}{Permite teleportarte a lugares conocidos.}
 {11064}{Permite identificar el alineamiento de una criatura.}
 {11065}{Permite ver el contenido de un cofre.}
-{11066}{Permite conocer las características de una criatura.}
+{11066}{Permite conocer las caracterÃ­sticas de una criatura.}
 {11067}{Permite ver trampas ocultas y criaturas invisibles.}
 {11068}{Permite identificar objetos desconocidos.}
-{11069}{Aumenta la constitución del objetivo.}
+{11069}{Aumenta la constituciÃ³n del objetivo.}
 {11070}{Crea una Nube Venenosa.}
-{11071}{Levanta un viento mágico que barre a tus enemigos.}
+{11071}{Levanta un viento mÃ¡gico que barre a tus enemigos.}
 {11072}{Transforma al objetivo en un Elemental de Aire.}
 {11073}{Invoca a un Elemental de Aire.}
 {11074}{Aumenta la fuerza del objetivo.}
-{11075}{Lanza una roca mágica a tus enemigos.}
-{11076}{Crea un muro mágico de piedra.}
+{11075}{Lanza una roca mÃ¡gica a tus enemigos.}
+{11076}{Crea un muro mÃ¡gico de piedra.}
 {11077}{Transforma al objetivo en un Elemental de Tierra.}
 {11078}{Invoca a un Elemental de Tierra.}
 {11079}{Aumenta la destreza del objetivo.}
-{11080}{Crea un muro mágico de fuego.}
-{11081}{Lanza una bola mágica de fuego a tus enemigos.}
+{11080}{Crea un muro mÃ¡gico de fuego.}
+{11081}{Lanza una bola mÃ¡gica de fuego a tus enemigos.}
 {11082}{Transforma al objetivo en un Elemental de Fuego}
 {11083}{Invoca a un Elemental de Fuego.}
 {11084}{Aumenta la belleza del objetivo.}
@@ -516,35 +516,35 @@
 {11086}{Crea una brutal tormenta de hielo.}
 {11087}{Transforma al objetivo en un Elemental de Agua.}
 {11088}{Invoca a un Elemental de Agua.}
-{11089}{Crea a escudo mágico.}
+{11089}{Crea a escudo mÃ¡gico.}
 {11090}{Electrocuta a cualquier oponente a pocos metros del lanzador.}
-{11091}{Crea un muro mágico de fuerza.}
+{11091}{Crea un muro mÃ¡gico de fuerza.}
 {11092}{Lanza un rayo}
 {11093}{Desintegra tanto a objetos como a enemigos.}
-{11094}{Aumenta la reacción de los demás hacia ti.}
+{11094}{Aumenta la reacciÃ³n de los demÃ¡s hacia ti.}
 {11095}{Aturde a tus enemigos por unos minutos.}
 {11096}{Reduce la voluntad de tus enemigos.}
 {11097}{Hace huir de miedo a tus enemigos.}
-{11098}{Transforma a tus enemigos en dóciles esclavos.}
-{11099}{Aumenta la resistencia mágica del objetivo.}
+{11098}{Transforma a tus enemigos en dÃ³ciles esclavos.}
+{11099}{Aumenta la resistencia mÃ¡gica del objetivo.}
 {11100}{Anula todos los hechizos en el objetivo.}
-{11101}{Aumenta significativamente la resistencia mágica del objetivo.}
-{11102}{Prohíbe que el objetivo lance hechizos mágicos.}
-{11103}{Reenvía el hechizo al que lo ha lanzado.}
-{11104}{Aumenta los niveles de daño de los ataques sin armas.}
+{11101}{Aumenta significativamente la resistencia mÃ¡gica del objetivo.}
+{11102}{ProhÃ­be que el objetivo lance hechizos mÃ¡gicos.}
+{11103}{ReenvÃ­a el hechizo al que lo ha lanzado.}
+{11104}{Aumenta los niveles de daÃ±o de los ataques sin armas.}
 {11105}{Reduce la fuerza del objetivo.}
 {11106}{Encoge al objetivo.}
 {11107}{Cambia al objetivo en piedra.}
 {11108}{Transforma al objetivo en un animal.}
 {11109}{Amansa a cualquier animal.}
-{11110}{Invoca a una enredadera mágica para que atrape a los enemigos.}
-{11111}{Invoca un familiar animal mágico.}
-{11113}{Aumenta el ritmo de curación tuyo y de tu grupo.}
-{11114}{Daña al objetivo, reduciendo su vitalidad.}
+{11110}{Invoca a una enredadera mÃ¡gica para que atrape a los enemigos.}
+{11111}{Invoca un familiar animal mÃ¡gico.}
+{11113}{Aumenta el ritmo de curaciÃ³n tuyo y de tu grupo.}
+{11114}{DaÃ±a al objetivo, reduciendo su vitalidad.}
 {11115}{Permite al usuario hablar con los muertos.}
 {11116}{Invoca a un seguidor no muerto desde la ultratumba.}
-{11117}{Cualquier cadáver cercano se convierte en un seguidor no muerto.}
-{11118}{Mata al objetivo, robándole el alma.}
+{11117}{Cualquier cadÃ¡ver cercano se convierte en un seguidor no muerto.}
+{11118}{Mata al objetivo, robÃ¡ndole el alma.}
 {11119}{Aumenta la vitalidad del objetivo.}
 {11120}{Cura los Venenos que contenga el objetivo.}
 {11121}{Aumenta la vitalidad del objetivo.}
@@ -552,15 +552,15 @@
 {11123}{Resucita al objetivo de entre los muertos.}
 {11124}{Proyecta una luz alrededor del objetivo.}
 {11125}{Ciega a tus enemigos.}
-{11126}{Hace que el objetivo sea más difícil de acertar.}
+{11126}{Hace que el objetivo sea mÃ¡s difÃ­cil de acertar.}
 {11127}{Invoca a un monstruo irreal.}
 {11128}{Hace invisible al objetivo.}
-{11129}{Invoca un enjambre de insectos mágicos.}
-{11130}{Invoca a un terrorífico orco para que luche a tu lado.}
+{11129}{Invoca un enjambre de insectos mÃ¡gicos.}
+{11130}{Invoca a un terrorÃ­fico orco para que luche a tu lado.}
 {11131}{Invoca a un ogro colosal para que luche a tu lado..}
 {11132}{Invoca a un terrible demonio para que luche a tu lado..}
 {11133}{Invoca a un familiar poderoso para que luche a tu lado..}
-{11134}{Cierra mágicamente puertas y cofres.}
+{11134}{Cierra mÃ¡gicamente puertas y cofres.}
 {11135}{Ralentiza a tus enemigos.}
 {11136}{Aumenta la velocidad del objetivo.}
 {11137}{Inmoviliza al objetivo.}
@@ -620,7 +620,7 @@
 {15094}{}
 {15095}{}
 {15096}{}
-{15097}{Esta cámara fotográfica algo calcinada parece haber visto ya sus mejores días.}
+{15097}{Esta cÃ¡mara fotogrÃ¡fica algo calcinada parece haber visto ya sus mejores dÃ­as.}
 {15098}{}
 {15099}{}
 {15100}{}
@@ -680,13 +680,13 @@
 {15154}{}
 {15155}{}
 {15156}{}
-{15157}{Primer elemento requerido para crear un Objeto Tecnológico}
-{15158}{Segundo elemento requerido para crear un Objeto Tecnológico}
+{15157}{Primer elemento requerido para crear un Objeto TecnolÃ³gico}
+{15158}{Segundo elemento requerido para crear un Objeto TecnolÃ³gico}
 {15159}{Lanza un hechizo aleatorio}
 {15160}{}
 {15161}{Deja inconsciente al objetivo}Knock Out Gas Grenade
 {15162}{Hace huir al objetivo}Hallucination Grenade
-{15163}{D:1-5 Daño eléctrico:5-30}Electrocution Grenade
+{15163}{D:1-5 DaÃ±o elÃ©ctrico:5-30}Electrocution Grenade
 {15164}{D:25-50 Fatiga:10-20}Concussion Grenade
 {15165}{Paraliza al objetivo}Paralysis Grenade
 {15166}{Crea una cortina de veneno}Mustard Gas Grenade
@@ -711,14 +711,14 @@
 {15185}{}
 {15186}{}
 {15187}{}
-{15188}{Otorga una bonificación de conocimientos igual a la Inteligencia. Acumulable.}
-{15189}{Otorga una bonificación de conocimientos igual a la Inteligencia. Acumulable.}
-{15190}{Otorga una bonificación de conocimientos igual a la Inteligencia. Acumulable.}
-{15191}{Otorga una bonificación de conocimientos igual a la Inteligencia. Acumulable.}
-{15192}{Otorga una bonificación de conocimientos igual a la Inteligencia. Acumulable.}
-{15193}{Otorga una bonificación de conocimientos igual a la Inteligencia. Acumulable.}
-{15194}{Otorga una bonificación de conocimientos igual a la Inteligencia. Acumulable.}
-{15195}{Otorga una bonificación de conocimientos igual a la Inteligencia. Acumulable.}
+{15188}{Otorga una bonificaciÃ³n de conocimientos igual a la Inteligencia. Acumulable.}
+{15189}{Otorga una bonificaciÃ³n de conocimientos igual a la Inteligencia. Acumulable.}
+{15190}{Otorga una bonificaciÃ³n de conocimientos igual a la Inteligencia. Acumulable.}
+{15191}{Otorga una bonificaciÃ³n de conocimientos igual a la Inteligencia. Acumulable.}
+{15192}{Otorga una bonificaciÃ³n de conocimientos igual a la Inteligencia. Acumulable.}
+{15193}{Otorga una bonificaciÃ³n de conocimientos igual a la Inteligencia. Acumulable.}
+{15194}{Otorga una bonificaciÃ³n de conocimientos igual a la Inteligencia. Acumulable.}
+{15195}{Otorga una bonificaciÃ³n de conocimientos igual a la Inteligencia. Acumulable.}
 {15196}{}
 {15197}{}
 {15198}{}

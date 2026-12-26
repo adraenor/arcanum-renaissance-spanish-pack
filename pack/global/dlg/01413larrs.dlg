@@ -1,54 +1,54 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{Estoy aquí por Muggs. Dice que me pagues o estás muerto.}{}{5}{qu1084 2, re41}{21}{}
-{3}{Vigila tu boca. Estoy aquí cobrando para Muggs.}{}{5}{qu1084 2, re-40}{21}{}
+{2}{Estoy aquÃ­ por Muggs. Dice que me pagues o estÃ¡s muerto.}{}{5}{qu1084 2, re41}{21}{}
+{3}{Vigila tu boca. Estoy aquÃ­ cobrando para Muggs.}{}{5}{qu1084 2, re-40}{21}{}
 {4}{W:}{}{5}{qu1084 0, re41}{61}{}
-{5}{Perdonadme, señor. No quisiera molestar.}{}{5}{qu1084 0, re-40, ch-14}{71}{}
-{6}{¿Qué has dicho?}{}{5}{qu1084 0, re-40, ch15}{81}{}
-{7}{Yo conseguir dinero aquí para tipo Mocs.}{}{-4}{qu1084 2}{21}{}
-{8}{No me gustas tú, o tu actitud. Tengo que pegarte, ya.}{}{5}{re-40}{0}{co}
-{9}{Yo pegar tú por diversión.}{}{-4}{re-40}{0}{co}
+{5}{Perdonadme, seÃ±or. No quisiera molestar.}{}{5}{qu1084 0, re-40, ch-14}{71}{}
+{6}{Â¿QuÃ© has dicho?}{}{5}{qu1084 0, re-40, ch15}{81}{}
+{7}{Yo conseguir dinero aquÃ­ para tipo Mocs.}{}{-4}{qu1084 2}{21}{}
+{8}{No me gustas tÃº, o tu actitud. Tengo que pegarte, ya.}{}{5}{re-40}{0}{co}
+{9}{Yo pegar tÃº por diversiÃ³n.}{}{-4}{re-40}{0}{co}
 {10}{E:}{}{1}{}{0}{}
-{21}{¡Dioses! ¡Por favor, compadeceos! Estoy enfermo, y soy pobre. ¡Tengo 25 monedas de oro, y nos estamos muriendo de hambre!}{¡Dioses! ¡Por favor, compadeceos! Estoy enfermo, y soy pobre. ¡Tengo 25 monedas de oro, y nos estamos muriendo de hambre!}{}{}{}{}
-{22}{Que pena. Dame el dinero o tendré que matarte.}{}{5}{}{31}{}
-{23}{Si me das las 25, yo pagaré el resto.}{}{5}{}{41}{re+10}
-{24}{No te preocupes por eso, yo pagaré tu deuda por ti.}{}{5}{}{51}{re+15, al+50}
-{25}{Tú dar dinero o yo matar tú.}{}{-4}{}{31}{}
-{26}{Tú dar yo 25. Yo pagar resto.}{}{-4}{}{41}{re+10}
-{27}{No preocupar. Yo pagar por tú.}{}{-4}{}{51}{re+15, al+50}
+{21}{Â¡Dioses! Â¡Por favor, compadeceos! Estoy enfermo, y soy pobre. Â¡Tengo 25 monedas de oro, y nos estamos muriendo de hambre!}{Â¡Dioses! Â¡Por favor, compadeceos! Estoy enfermo, y soy pobre. Â¡Tengo 25 monedas de oro, y nos estamos muriendo de hambre!}{}{}{}{}
+{22}{Que pena. Dame el dinero o tendrÃ© que matarte.}{}{5}{}{31}{}
+{23}{Si me das las 25, yo pagarÃ© el resto.}{}{5}{}{41}{re+10}
+{24}{No te preocupes por eso, yo pagarÃ© tu deuda por ti.}{}{5}{}{51}{re+15, al+50}
+{25}{TÃº dar dinero o yo matar tÃº.}{}{-4}{}{31}{}
+{26}{TÃº dar yo 25. Yo pagar resto.}{}{-4}{}{41}{re+10}
+{27}{No preocupar. Yo pagar por tÃº.}{}{-4}{}{51}{re+15, al+50}
 {29}{Yo volver.}{}{-4}{}{0}{lf2 1}
-{30}{Volveré a por el dinero más tarde.}{}{5}{}{0}{lf2 1}
-{31}{¡Pero yo no lo tengo!}{¡Pero yo no lo tengo!}{}{}{}{}
+{30}{VolverÃ© a por el dinero mÃ¡s tarde.}{}{5}{}{0}{lf2 1}
+{31}{Â¡Pero yo no lo tengo!}{Â¡Pero yo no lo tengo!}{}{}{}{}
 {32}{Lo siento. Pero tengo que matarte. No es nada personal, es mi trabajo.}{}{5}{}{0}{fl 56 ,co}
-{33}{Si me das las 25, yo pagaré el resto.}{}{5}{}{41}{re+10}
-{34}{No te preocupes por eso, yo pagaré tu deuda por ti.}{}{5}{}{51}{re+15, al+50}
-{35}{Yo sentir. Yo matar tú ahora.}{}{-4}{}{0}{fl 56 ,co}
-{37}{Tú dar yo 25. Yo pagar resto.}{}{-4}{}{41}{re+10}
-{38}{No preocupar. Yo pagar por tú.}{}{-4}{}{51}{re+15, al+50}
+{33}{Si me das las 25, yo pagarÃ© el resto.}{}{5}{}{41}{re+10}
+{34}{No te preocupes por eso, yo pagarÃ© tu deuda por ti.}{}{5}{}{51}{re+15, al+50}
+{35}{Yo sentir. Yo matar tÃº ahora.}{}{-4}{}{0}{fl 56 ,co}
+{37}{TÃº dar yo 25. Yo pagar resto.}{}{-4}{}{41}{re+10}
+{38}{No preocupar. Yo pagar por tÃº.}{}{-4}{}{51}{re+15, al+50}
 {39}{Yo volver.}{}{-4}{}{0}{lf2 1}
-{40}{Volveré a por el dinero más tarde.}{}{5}{}{0}{lf2 1}
-{41}{Oh, ¡bendito seáis señor! Tened, cogedlo. No os preocupéis, ya encontraré la manera de alimentar a mi familia.}{Oh, ¡bendita seáis siñora! Tened, cogedlo. No os preocupéis, ya encontraré la manera de alimentar a mi familia.}{}{}{}{}
-{42}{No dejes que esto vuelva a ocurrir. La próxima vez no tendrás tanta suerte.}{}{5}{}{51}{$$25, al+10}
-{43}{Guárdate tu dinero, yo pagaré por ti.}{}{5}{}{51}{re+10, al+50}
-{44}{Ya me he hartado de tus lloriqueos. He cambiado de idea, estás muerto.}{}{5}{}{0}{fl 56 ,co}
+{40}{VolverÃ© a por el dinero mÃ¡s tarde.}{}{5}{}{0}{lf2 1}
+{41}{Oh, Â¡bendito seÃ¡is seÃ±or! Tened, cogedlo. No os preocupÃ©is, ya encontrarÃ© la manera de alimentar a mi familia.}{Oh, Â¡bendita seÃ¡is siÃ±ora! Tened, cogedlo. No os preocupÃ©is, ya encontrarÃ© la manera de alimentar a mi familia.}{}{}{}{}
+{42}{No dejes que esto vuelva a ocurrir. La prÃ³xima vez no tendrÃ¡s tanta suerte.}{}{5}{}{51}{$$25, al+10}
+{43}{GuÃ¡rdate tu dinero, yo pagarÃ© por ti.}{}{5}{}{51}{re+10, al+50}
+{44}{Ya me he hartado de tus lloriqueos. He cambiado de idea, estÃ¡s muerto.}{}{5}{}{0}{fl 56 ,co}
 {45}{Valen. Chau.}{}{-4}{}{51}{$$25, al+10}
-{46}{Yo pagar todo dinero por tú.}{}{-4}{}{51}{re+10, al+50}
-{47}{Yo cambiar idea. Tú morir.}{}{-4}{}{0}{fl 56 ,co}
-{51}{[Se tira al suelo y empieza a besarte la mano.] ¡Gracias! ¡Gracias!}{[Se tira al suelo y empieza a besarte la mano.] ¡Gracias! ¡Gracias!}{}{}{}{gf2171 1}
+{46}{Yo pagar todo dinero por tÃº.}{}{-4}{}{51}{re+10, al+50}
+{47}{Yo cambiar idea. TÃº morir.}{}{-4}{}{0}{fl 56 ,co}
+{51}{[Se tira al suelo y empieza a besarte la mano.] Â¡Gracias! Â¡Gracias!}{[Se tira al suelo y empieza a besarte la mano.] Â¡Gracias! Â¡Gracias!}{}{}{}{gf2171 1}
 {52}{E:}{}{1}{}{0}{}
-{56}{¡Por favor, no! ¡Perdóname la vida!}{¡Por favor, no! ¡Perdóname la vida!}{}{}{}{}
-{61}{Mi nombre es Larrs. ¿Qué quieres de mí?}{Mi nombre es Larrs. ¿Qué quieres de mí?}{}{}{}{}
-{62}{Nada. Sólo andaba por aquí. Buenos días.}{}{5}{}{0}{}
-{63}{Nada. Adiósz.}{}{-4}{}{0}{}
-{71}{¡Entonces márchate, estúpido!}{¡Entonces márchate, estúpida!}{}{}{}{}
+{56}{Â¡Por favor, no! Â¡PerdÃ³name la vida!}{Â¡Por favor, no! Â¡PerdÃ³name la vida!}{}{}{}{}
+{61}{Mi nombre es Larrs. Â¿QuÃ© quieres de mÃ­?}{Mi nombre es Larrs. Â¿QuÃ© quieres de mÃ­?}{}{}{}{}
+{62}{Nada. SÃ³lo andaba por aquÃ­. Buenos dÃ­as.}{}{5}{}{0}{}
+{63}{Nada. AdiÃ³sz.}{}{-4}{}{0}{}
+{71}{Â¡Entonces mÃ¡rchate, estÃºpido!}{Â¡Entonces mÃ¡rchate, estÃºpida!}{}{}{}{}
 {72}{De acuerdo, ya me voy.}{}{5}{}{0}{}
 {73}{Vale.}{}{-4}{}{0}{}
 {74}{Antes necesito darte una buena paliza.}{}{5}{}{0}{co}
-{75}{Yo matar tú malamente.}{}{-4}{}{0}{co}
-{81}{Oh, uhm, nada, quiero decir, ¿cómo estáis hoy, señor?}{Oh, uhm, nada, quiero decir, ¿cómo estáis hoy, señora?}{}{}{}{}
+{75}{Yo matar tÃº malamente.}{}{-4}{}{0}{co}
+{81}{Oh, uhm, nada, quiero decir, Â¿cÃ³mo estÃ¡is hoy, seÃ±or?}{Oh, uhm, nada, quiero decir, Â¿cÃ³mo estÃ¡is hoy, seÃ±ora?}{}{}{}{}
 {82}{W:}{}{1}{}{61}{}
 {83}{E:}{}{1}{}{0}{}
-{90}{¿Has vuelto por el dinero?}{¿Has vuelto por el dinero?}{}{}{}{}
+{90}{Â¿Has vuelto por el dinero?}{Â¿Has vuelto por el dinero?}{}{}{}{}
 {91}{Y:}{}{1}{}{31}{}
 {99}{E:}{}{1}{}{0}{}
-{100}{Gracias por ayudarme, señor.}{Gracias por ayudarme, señora.}{}{}{}{}
+{100}{Gracias por ayudarme, seÃ±or.}{Gracias por ayudarme, seÃ±ora.}{}{}{}{}
 

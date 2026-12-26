@@ -1,14 +1,14 @@
 {1}{G:}{}{}{}{}{}
 {2}{B:}{}{1}{ta -69, ma -69}{82}{}
 {3}{T:10}{}{1}{ta -69, ma -69}{82}{}
-{7}{¿Podemos negociar?}{}{5}{re 41, me0, ma 70}{34}{}
-{8}{Eso ha sido una grosería. ¿...Podemos negociar?}{}{5}{re -40, me0, ma 70}{46}{}
-{9}{¿Podemos negociar?}{}{5}{re 41, me1, ma 70}{41}{}
-{10}{Eso ha sido una grosería. ¿...Podemos negociar?}{}{5}{re -40, me1, ma 70}{53}{}
-{11}{¿Podemos negociar?}{}{5}{re 41, me0, ta 70}{58}{}
-{12}{Eso ha sido una grosería. ¿...Podemos negociar?}{}{5}{re -40, me0, ta 70}{65}{}
-{13}{¿Podemos negociar?}{}{5}{re 41, me1, ta 70}{70}{}
-{14}{Eso ha sido una grosería. ¿...Podemos negociar?}{}{5}{re -40, me1, ta 70}{77}{}
+{7}{Â¿Podemos negociar?}{}{5}{re 41, me0, ma 70}{34}{}
+{8}{Eso ha sido una groserÃ­a. Â¿...Podemos negociar?}{}{5}{re -40, me0, ma 70}{46}{}
+{9}{Â¿Podemos negociar?}{}{5}{re 41, me1, ma 70}{41}{}
+{10}{Eso ha sido una groserÃ­a. Â¿...Podemos negociar?}{}{5}{re -40, me1, ma 70}{53}{}
+{11}{Â¿Podemos negociar?}{}{5}{re 41, me0, ta 70}{58}{}
+{12}{Eso ha sido una groserÃ­a. Â¿...Podemos negociar?}{}{5}{re -40, me0, ta 70}{65}{}
+{13}{Â¿Podemos negociar?}{}{5}{re 41, me1, ta 70}{70}{}
+{14}{Eso ha sido una groserÃ­a. Â¿...Podemos negociar?}{}{5}{re -40, me1, ta 70}{77}{}
 {16}{Nosotros hacer tratos con cosas.}{}{-4}{re 41, me0, ma 70}{34}{}
 {17}{Eso no estar bien.  Uh...  Nosotros hacer tratos con cosas.}{}{-4}{re -40, me0, ma 70}{46}{}
 {18}{Nosotros hacer tratos con cosas.}{}{-4}{re 41, me1, ma 70}{41}{}
@@ -17,122 +17,122 @@
 {21}{Eso no estar bien.  Uh...  Nosotros hacer tratos con cosas.}{}{-4}{re -40, me0, ta 70}{65}{}
 {22}{Uh...  Nosotros hacer tratos con cosas.}{}{-4}{re 41, me1, ta 70}{70}{}
 {23}{Eso no estar bien.  Uh...  Nosotros hacer tratos con cosas.}{}{-4}{re -40, me1, ta 70}{77}{}
-{24}{¡He localizado vuestro amuleto!}{}{5}{in 2864, qa1160 1}{129}{}
-{25}{¡Yo tener amuleto!}{}{-4}{in 2864, qa1160 1}{129}{}
-{26}{¿Podéis entrenarme para ser Hábil en Curar?}{}{5}{tr10 -1}{82}{et10 102}
-{27}{Yo querer ser Jálbil en Curas...}{}{-4}{tr10 -1}{82}{et10 102}
-{28}{Estoy buscando trabajo. ¿Necesitáis algo de ayuda?}{}{5}{qu1160 0}{113}{}
-{29}{Yo querer trabajar. ¿Tú dar trabajo?}{}{-4}{qu1160 0}{113}{}
+{24}{Â¡He localizado vuestro amuleto!}{}{5}{in 2864, qa1160 1}{129}{}
+{25}{Â¡Yo tener amuleto!}{}{-4}{in 2864, qa1160 1}{129}{}
+{26}{Â¿PodÃ©is entrenarme para ser HÃ¡bil en Curar?}{}{5}{tr10 -1}{82}{et10 102}
+{27}{Yo querer ser JÃ¡lbil en Curas...}{}{-4}{tr10 -1}{82}{et10 102}
+{28}{Estoy buscando trabajo. Â¿NecesitÃ¡is algo de ayuda?}{}{5}{qu1160 0}{113}{}
+{29}{Yo querer trabajar. Â¿TÃº dar trabajo?}{}{-4}{qu1160 0}{113}{}
 {30}{H:}{}{1}{}{82}{}
 {32}{C:}{}{1}{qu1160 4, ss8, ss-8}{82}{}
-{34}{Percibo que sois un gran mago. Me honra estar en vuestra presencia. ¿En qué puedo ayudaros?}{Percibo que sois una gran maga. Me honra estar en vuestra presencia. ¿En qué puedo ayudaros?}{}{}{}{}
+{34}{Percibo que sois un gran mago. Me honra estar en vuestra presencia. Â¿En quÃ© puedo ayudaros?}{Percibo que sois una gran maga. Me honra estar en vuestra presencia. Â¿En quÃ© puedo ayudaros?}{}{}{}{}
 {35}{T:10}{}{1}{}{82}{}
 {36}{H:}{}{1}{}{82}{}
-{37}{¿Qué mercancías tenéis, por favor?}{}{5}{lf1 0}{96}{}
-{38}{¿Qué cosas tener tú?}{}{-4}{lf1 0}{96}{}
+{37}{Â¿QuÃ© mercancÃ­as tenÃ©is, por favor?}{}{5}{lf1 0}{96}{}
+{38}{Â¿QuÃ© cosas tener tÃº?}{}{-4}{lf1 0}{96}{}
 {39}{B:}{}{1}{}{82}{}
 {40}{E:}{}{1}{}{0}{}
-{41}{Nos encontramos una vez más, eminencia.  ¿Qué puedo hacer por vos?}{Nos encontramos una vez más, eminencia.  ¿Qué puedo hacer por vos?}{}{}{}{}
+{41}{Nos encontramos una vez mÃ¡s, eminencia.  Â¿QuÃ© puedo hacer por vos?}{Nos encontramos una vez mÃ¡s, eminencia.  Â¿QuÃ© puedo hacer por vos?}{}{}{}{}
 {42}{T:10}{}{1}{}{82}{}
 {43}{H:}{}{1}{}{82}{}
 {44}{B:}{}{1}{}{82}{}
 {45}{E:}{}{1}{}{0}{}
-{46}{Perdonad mi predisposición... Percibo que sois un gran mago.  Me honra estar en vuestra presencia.  ¿Qué puedo hacer por vos?}{Perdonad mi predisposición... Percibo que sois una gran maga.  Me honra estar en vuestra presencia.  ¿Qué puedo hacer por vos?}{}{}{}{}
+{46}{Perdonad mi predisposiciÃ³n... Percibo que sois un gran mago.  Me honra estar en vuestra presencia.  Â¿QuÃ© puedo hacer por vos?}{Perdonad mi predisposiciÃ³n... Percibo que sois una gran maga.  Me honra estar en vuestra presencia.  Â¿QuÃ© puedo hacer por vos?}{}{}{}{}
 {47}{T:10}{}{1}{}{82}{}
 {48}{H:}{}{1}{}{82}{}
-{49}{¿Qué mercancías tenéis, por favor?}{}{5}{lf1 0}{96}{}
-{50}{¿Qué cosas tener tú?}{}{-4}{lf1 0}{96}{}
+{49}{Â¿QuÃ© mercancÃ­as tenÃ©is, por favor?}{}{5}{lf1 0}{96}{}
+{50}{Â¿QuÃ© cosas tener tÃº?}{}{-4}{lf1 0}{96}{}
 {51}{B:}{}{1}{}{82}{}
 {52}{E:}{}{1}{}{0}{}
-{53}{¡Oh! Sois vos...  Mis disculpas.  ¿En qué puedo ayudaros, eminencia?}{¡Oh! Sois vos...  Mis disculpas.  ¿En qué puedo ayudaros, eminencia?}{}{}{}{}
+{53}{Â¡Oh! Sois vos...  Mis disculpas.  Â¿En quÃ© puedo ayudaros, eminencia?}{Â¡Oh! Sois vos...  Mis disculpas.  Â¿En quÃ© puedo ayudaros, eminencia?}{}{}{}{}
 {54}{T:10}{}{1}{}{82}{}
 {55}{H:}{}{1}{}{82}{}
 {56}{B:}{}{1}{}{82}{}
 {57}{E:}{}{1}{}{0}{}
-{58}{Percibo una increíble aura tecnológica a vuestro alrededor. Me siento honrada de conoceros. ¿En qué puedo ayudaros?}{Percibo una increíble aura tecnológica a vuestro alrededor. Me siento honrada de conoceros. ¿En qué puedo ayudaros?}{}{}{}{}
+{58}{Percibo una increÃ­ble aura tecnolÃ³gica a vuestro alrededor. Me siento honrada de conoceros. Â¿En quÃ© puedo ayudaros?}{Percibo una increÃ­ble aura tecnolÃ³gica a vuestro alrededor. Me siento honrada de conoceros. Â¿En quÃ© puedo ayudaros?}{}{}{}{}
 {59}{T:10}{}{1}{}{82}{}
 {60}{H:}{}{1}{}{82}{}
-{61}{¿Qué mercancías tenéis, por favor?}{}{5}{lf1 0}{96}{}
-{62}{¿Qué cosas tener tú?}{}{-4}{lf1 0}{96}{}
+{61}{Â¿QuÃ© mercancÃ­as tenÃ©is, por favor?}{}{5}{lf1 0}{96}{}
+{62}{Â¿QuÃ© cosas tener tÃº?}{}{-4}{lf1 0}{96}{}
 {63}{B:}{}{1}{}{82}{}
 {64}{E:}{}{1}{}{0}{}
-{65}{Nos encontramos una vez más, eminencia.  ¿Qué puedo hacer por vos?}{Nos encontramos una vez más, eminencia.  ¿Qué puedo hacer por vos?}{}{}{}{}
+{65}{Nos encontramos una vez mÃ¡s, eminencia.  Â¿QuÃ© puedo hacer por vos?}{Nos encontramos una vez mÃ¡s, eminencia.  Â¿QuÃ© puedo hacer por vos?}{}{}{}{}
 {66}{T:10}{}{1}{}{82}{}
 {67}{H:}{}{1}{}{82}{}
 {68}{B:}{}{1}{}{82}{}
 {69}{E:}{}{1}{}{0}{}
-{70}{Perdonad mi predisposición...  Percibo una increíble aura tecnológica a vuestro alrededor. Me siento honrada de conoceros. ¿En qué puedo ayudaros?}{Perdonad mi predisposición...  Percibo una increíble aura tecnológica a vuestro alrededor. Me siento honrada de conoceros. ¿En qué puedo ayudaros?}{}{}{}{}
+{70}{Perdonad mi predisposiciÃ³n...  Percibo una increÃ­ble aura tecnolÃ³gica a vuestro alrededor. Me siento honrada de conoceros. Â¿En quÃ© puedo ayudaros?}{Perdonad mi predisposiciÃ³n...  Percibo una increÃ­ble aura tecnolÃ³gica a vuestro alrededor. Me siento honrada de conoceros. Â¿En quÃ© puedo ayudaros?}{}{}{}{}
 {71}{T:10}{}{1}{}{82}{}
 {72}{H:}{}{1}{}{82}{}
-{73}{¿Qué mercancías tenéis, por favor?}{}{5}{lf1 0}{96}{}
-{74}{¿Qué cosas tener tú?}{}{-4}{lf1 0}{96}{}
+{73}{Â¿QuÃ© mercancÃ­as tenÃ©is, por favor?}{}{5}{lf1 0}{96}{}
+{74}{Â¿QuÃ© cosas tener tÃº?}{}{-4}{lf1 0}{96}{}
 {75}{B:}{}{1}{}{82}{}
 {76}{E:}{}{1}{}{0}{}
-{77}{¡Oh!  Sois vos...  Mis disculpas, @pcname@.  ¿En qué puedo ayudaros?}{¡Oh!  Sois vos...  Mis disculpas, @pcname@.  ¿En qué puedo ayudaros?}{}{}{}{}
+{77}{Â¡Oh!  Sois vos...  Mis disculpas, @pcname@.  Â¿En quÃ© puedo ayudaros?}{Â¡Oh!  Sois vos...  Mis disculpas, @pcname@.  Â¿En quÃ© puedo ayudaros?}{}{}{}{}
 {78}{T:10}{}{1}{}{82}{}
 {79}{H:}{}{1}{}{82}{}
 {80}{B:}{}{1}{}{82}{}
 {81}{E:}{}{1}{}{0}{}
-{82}{¿Necesitáis algo más?}{¿Necesitáis algo más?}{}{}{}{}
+{82}{Â¿NecesitÃ¡is algo mÃ¡s?}{Â¿NecesitÃ¡is algo mÃ¡s?}{}{}{}{}
 {83}{T:10}{}{1}{}{82}{}
 {84}{H:}{}{1}{}{82}{}
-{85}{Estoy buscando trabajo. ¿Necesitáis algo de ayuda?}{}{5}{qu1160 0}{113}{}
-{86}{Yo querer trabajar. ¿Tú dar trabajo?}{}{-4}{qu1160 0}{113}{}
+{85}{Estoy buscando trabajo. Â¿NecesitÃ¡is algo de ayuda?}{}{5}{qu1160 0}{113}{}
+{86}{Yo querer trabajar. Â¿TÃº dar trabajo?}{}{-4}{qu1160 0}{113}{}
 {87}{C:}{}{1}{qa1160 1, qb1160 3}{82}{}
 {88}{C:}{}{1}{qu1160 4, ss8, ss-8}{82}{ss9}
 {89}{B:}{}{1}{}{82}{}
 {90}{E:}{}{1}{}{0}{}
-{91}{¿Qué es lo que quieres, vagabundo?}{¿Qué es lo que quieres, vagabunda?}{}{}{}{}
+{91}{Â¿QuÃ© es lo que quieres, vagabundo?}{Â¿QuÃ© es lo que quieres, vagabunda?}{}{}{}{}
 {92}{T:10}{}{1}{}{82}{}
 {93}{H:}{}{1}{}{82}{}
 {94}{B:}{}{1}{}{82}{}
 {95}{E:}{}{1}{}{0}{}
-{96}{Tengo hierbas curativas poco comunes y pociones preparadas.  Encontraréis mis medicinas muy potentes, ya que están creadas a partir de antiguas recetas familiares que mi madre elfa me transmitió a mí.}{Tengo hierbas curativas poco comunes y pociones preparadas.  Encontraréis mis medicinas muy potentes, ya que están creadas a partir de antiguas recetas familiares que mi madre elfa me transmitió a mí.}{}{}{}{lf1 1}
+{96}{Tengo hierbas curativas poco comunes y pociones preparadas.  EncontrarÃ©is mis medicinas muy potentes, ya que estÃ¡n creadas a partir de antiguas recetas familiares que mi madre elfa me transmitiÃ³ a mÃ­.}{Tengo hierbas curativas poco comunes y pociones preparadas.  EncontrarÃ©is mis medicinas muy potentes, ya que estÃ¡n creadas a partir de antiguas recetas familiares que mi madre elfa me transmitiÃ³ a mÃ­.}{}{}{}{lf1 1}
 {97}{T:10}{}{1}{}{82}{}
-{98}{Estoy buscando trabajo. ¿Necesitáis algo de ayuda?}{}{5}{qu1160 0}{113}{}
-{99}{Yo querer trabajar. ¿Tú dar trabajo?}{}{-4}{qu1160 0}{113}{}
+{98}{Estoy buscando trabajo. Â¿NecesitÃ¡is algo de ayuda?}{}{5}{qu1160 0}{113}{}
+{99}{Yo querer trabajar. Â¿TÃº dar trabajo?}{}{-4}{qu1160 0}{113}{}
 {100}{B:}{}{1}{}{82}{}
 {101}{E:}{}{1}{}{0}{}
-{102}{Puedo entrenaros para ser Hábil en Curar, pero tendréis que pagar...  500 monedas es lo que pido.  ¿Qué decís? ¿Mis conocimientos merecen la pena?}{Puedo entrenaros para ser Hábil en Curar, pero tendréis que pagar...  500 monedas es lo que pido.  ¿Qué decís? ¿Mis conocimientos merecen la pena?}{}{}{}{}
-{103}{Sí, lo merecen.  Tomad.  ¿Podemos empezar inmediatamente?}{}{5}{$$500}{108}{}
-{104}{No ando bien de dinero.  Regresaré cuando tenga más.}{}{5}{$$-499}{82}{}
-{105}{Uh...  sí.  Tomar monedas.  (Le das las 500 monedas.)}{}{-4}{$$500}{108}{}
+{102}{Puedo entrenaros para ser HÃ¡bil en Curar, pero tendrÃ©is que pagar...  500 monedas es lo que pido.  Â¿QuÃ© decÃ­s? Â¿Mis conocimientos merecen la pena?}{Puedo entrenaros para ser HÃ¡bil en Curar, pero tendrÃ©is que pagar...  500 monedas es lo que pido.  Â¿QuÃ© decÃ­s? Â¿Mis conocimientos merecen la pena?}{}{}{}{}
+{103}{SÃ­, lo merecen.  Tomad.  Â¿Podemos empezar inmediatamente?}{}{5}{$$500}{108}{}
+{104}{No ando bien de dinero.  RegresarÃ© cuando tenga mÃ¡s.}{}{5}{$$-499}{82}{}
+{105}{Uh...  sÃ­.  Tomar monedas.  (Le das las 500 monedas.)}{}{-4}{$$500}{108}{}
 {106}{Yo no tener tanto.   No poder hacer ahora.  Yo volver.}{}{-4}{$$-499}{82}{}
 {107}{F:}{}{1}{}{0}{}
-{108}{Os lo agradezco, señor. [Toma las monedas que le das y pasa un tiempo instruyéndote en las prácticas curativas.]  Vuestro conocimiento ha aumentado hasta alcanzar el mío propio, y ahora ya podéis decir que sois Hábil, @pcname@.  ...Si algún día deseáis alcanzar la Maestría en Curar, tendréis que buscar a Ardillah, en Qintarra.  Que los dioses os sonrían en vuestros viajes.}{Os lo agradezco, señora. [Toma las monedas que le das y pasa un tiempo instruyéndote en las prácticas curativas.]  Vuestro conocimiento ha aumentado hasta alcanzar el mío propio, y ahora ya podéis decir que sois Hábil, @pcname@.  ...Si algún días deseáis alcanzar la Maestría en Curar, tendréis que buscar a Ardillah, en Qintarra.  Que los dioses os sonrían en vuestros viajes.}{}{}{}{$$-500, tr10 2, ru2170}
+{108}{Os lo agradezco, seÃ±or. [Toma las monedas que le das y pasa un tiempo instruyÃ©ndote en las prÃ¡cticas curativas.]  Vuestro conocimiento ha aumentado hasta alcanzar el mÃ­o propio, y ahora ya podÃ©is decir que sois HÃ¡bil, @pcname@.  ...Si algÃºn dÃ­a deseÃ¡is alcanzar la MaestrÃ­a en Curar, tendrÃ©is que buscar a Ardillah, en Qintarra.  Que los dioses os sonrÃ­an en vuestros viajes.}{Os lo agradezco, seÃ±ora. [Toma las monedas que le das y pasa un tiempo instruyÃ©ndote en las prÃ¡cticas curativas.]  Vuestro conocimiento ha aumentado hasta alcanzar el mÃ­o propio, y ahora ya podÃ©is decir que sois HÃ¡bil, @pcname@.  ...Si algÃºn dÃ­as deseÃ¡is alcanzar la MaestrÃ­a en Curar, tendrÃ©is que buscar a Ardillah, en Qintarra.  Que los dioses os sonrÃ­an en vuestros viajes.}{}{}{}{$$-500, tr10 2, ru2170}
 {109}{Gracias.}{}{5}{}{82}{}
 {110}{A:}{}{5}{}{82}{}
 {111}{Uh...  Gra-cias.}{}{-4}{}{82}{}
 {112}{E:}{}{-4}{}{0}{}
-{113}{Esta ciudad es pequeña, y mis necesidades son escasas.  No hay nada en lo que un forastero pueda ayudarme.  [Te examina, con aspecto distante y pensativo, durante un momento.]  Parecéis un viajero.  Decidme, ¿habéis llegado muy lejos?}{Esta ciudad es pequeña, y mis necesidades son escasas.  No hay nada en lo que una forastera pueda ayudarme.  [Te examina, con aspecto distante y pensativo, durante un momento.]  Parecéis una viajera.  Decidme, ¿habéis llegado muy lejos?}{}{}{}{}
-{114}{Hace poco que he llegado a estas tierras, pero sospecho que mis viajes me llevarán lejos.}{}{5}{}{119}{}
-{115}{Sólo acabo de empezar mi viaje. No sé lo lejos que voy a llegar.}{}{5}{}{119}{}
-{116}{Sí.}{}{5}{}{119}{}
-{117}{Yo recién llegar aquí.  Yo no saber dónde yo ir.}{}{-4}{}{119}{}
-{118}{Uh...  sí-í.}{}{-4}{}{119}{}
-{119}{Bien, entonces veamos. Si en vuestras andanzas os encontrarais un amuleto élfico con el nombre N'Tala grabado en una de sus caras, os pediría que me lo devolvieseis. Es una antigua herencia familiar, nos fue robada hace una generación.}{Bien, entonces veamos. Si en vuestras andanzas os encontrarais un amuleto élfico con el nombre N'Tala grabado en una de sus caras, os pediría que me lo devolvieseis. Es una antigua herencia familiar, nos fue robada hace una generación.}{}{}{}{qu1160 1}
-{120}{¿Dónde creéis que puede estar?}{}{5}{}{122}{}
-{121}{Uh... ¿Igual tú saber dónde estar?}{}{-4}{}{122}{}
-{122}{No tengo ni la menor idea de su paradero.  [Con aspecto ligeramente perplejo.] Ni siquiera sé por qué os lo he contado.  ...Quizás todos estos años hayan perturbado mi mente.  Bien, no importa.  "Si" lo encontrarais, os recompensaría generosamente.  Y ahora... ¿Hay algo más que pueda hacer por vos?}{No tengo ni la menor idea de su paradero.  [Con aspecto ligeramente perplejo.] Ni siquiera sé por qué os lo he contado.  ...Quizás todos estos años hayan perturbado mi mente.  Bien, no importa.  "Si" lo encontrarais, os recompensaría generosamente.  Y ahora... ¿Hay algo más que pueda hacer por vos?}{}{}{}{}
+{113}{Esta ciudad es pequeÃ±a, y mis necesidades son escasas.  No hay nada en lo que un forastero pueda ayudarme.  [Te examina, con aspecto distante y pensativo, durante un momento.]  ParecÃ©is un viajero.  Decidme, Â¿habÃ©is llegado muy lejos?}{Esta ciudad es pequeÃ±a, y mis necesidades son escasas.  No hay nada en lo que una forastera pueda ayudarme.  [Te examina, con aspecto distante y pensativo, durante un momento.]  ParecÃ©is una viajera.  Decidme, Â¿habÃ©is llegado muy lejos?}{}{}{}{}
+{114}{Hace poco que he llegado a estas tierras, pero sospecho que mis viajes me llevarÃ¡n lejos.}{}{5}{}{119}{}
+{115}{SÃ³lo acabo de empezar mi viaje. No sÃ© lo lejos que voy a llegar.}{}{5}{}{119}{}
+{116}{SÃ­.}{}{5}{}{119}{}
+{117}{Yo reciÃ©n llegar aquÃ­.  Yo no saber dÃ³nde yo ir.}{}{-4}{}{119}{}
+{118}{Uh...  sÃ­-Ã­.}{}{-4}{}{119}{}
+{119}{Bien, entonces veamos. Si en vuestras andanzas os encontrarais un amuleto Ã©lfico con el nombre N'Tala grabado en una de sus caras, os pedirÃ­a que me lo devolvieseis. Es una antigua herencia familiar, nos fue robada hace una generaciÃ³n.}{Bien, entonces veamos. Si en vuestras andanzas os encontrarais un amuleto Ã©lfico con el nombre N'Tala grabado en una de sus caras, os pedirÃ­a que me lo devolvieseis. Es una antigua herencia familiar, nos fue robada hace una generaciÃ³n.}{}{}{}{qu1160 1}
+{120}{Â¿DÃ³nde creÃ©is que puede estar?}{}{5}{}{122}{}
+{121}{Uh... Â¿Igual tÃº saber dÃ³nde estar?}{}{-4}{}{122}{}
+{122}{No tengo ni la menor idea de su paradero.  [Con aspecto ligeramente perplejo.] Ni siquiera sÃ© por quÃ© os lo he contado.  ...QuizÃ¡s todos estos aÃ±os hayan perturbado mi mente.  Bien, no importa.  "Si" lo encontrarais, os recompensarÃ­a generosamente.  Y ahora... Â¿Hay algo mÃ¡s que pueda hacer por vos?}{No tengo ni la menor idea de su paradero.  [Con aspecto ligeramente perplejo.] Ni siquiera sÃ© por quÃ© os lo he contado.  ...QuizÃ¡s todos estos aÃ±os hayan perturbado mi mente.  Bien, no importa.  "Si" lo encontrarais, os recompensarÃ­a generosamente.  Y ahora... Â¿Hay algo mÃ¡s que pueda hacer por vos?}{}{}{}{}
 {123}{T:10}{}{1}{}{82}{}
 {124}{H:}{}{1}{}{82}{}
-{125}{¿Podéis entrenarme para ser Hábil en Curar?}{}{5}{tr10 1, tr10 -1, sk10 9}{102}{}
-{126}{Yo querer ser Jál-bil Curar...}{}{-4}{tr10 1, tr10 -1, sk10 9}{102}{}
+{125}{Â¿PodÃ©is entrenarme para ser HÃ¡bil en Curar?}{}{5}{tr10 1, tr10 -1, sk10 9}{102}{}
+{126}{Yo querer ser JÃ¡l-bil Curar...}{}{-4}{tr10 1, tr10 -1, sk10 9}{102}{}
 {127}{B:}{}{1}{}{82}{}
 {128}{E:}{}{1}{}{0}{}
-{129}{[Parece impresionada y eufórica a la vez]  ¿Tenéis el Amuleto de N'Tala?}{[Parece impresionada y eufórica a la vez]  ¿Tenéis el Amuleto de N'Tala?]}{}{}{}{}
+{129}{[Parece impresionada y eufÃ³rica a la vez]  Â¿TenÃ©is el Amuleto de N'Tala?}{[Parece impresionada y eufÃ³rica a la vez]  Â¿TenÃ©is el Amuleto de N'Tala?]}{}{}{}{}
 {130}{Lo tengo.  Estaba en poder de un elfo de Aguastranquilas.}{}{5}{}{132}{}
-{131}{Sí...  Yo coger de elfo en Ascuas Tranquilas.}{}{-4}{}{132}{}
-{132}{[Coge el amuleto que le entregas, sosteniéndolo con cariño]  ¡Oh muchas gracias!  ¡Creía haberlo perdido para siempre!  Mi madre desciende de una estirpe de sanadores.  ¡Este amuleto había sido transmitido durante generaciones hasta que lo robaron hace casi 70 años!  Aquí tenéis 1.000 monedas... Me doy cuenta de que vale muchísimo más pero es todo lo que tengo.  ¡Muchísimas gracias @pcname@! }{[Coge el amuleto que le entregas, sosteniéndolo con cariño]  ¡Oh muchas gracias!  ¡Creía haberlo perdido para siempre!  Mi madre desciende de una estirpe de sanadores.  ¡Este amuleto había sido transmitido durante generaciones hasta que lo robaron hace casi 70 años!  Aquí tenéis 1.000 monedas... Me doy cuenta de que vale muchísimo más pero es todo lo que tengo.  ¡Muchísimas gracias @pcname@! }{}{}{}{in2864, $$1000, qu1160 4}
-{133}{De nada.  ¿Conocéis por ventura, cuál es la situación de Qintarra?}{}{5}{ss9}{139}{}
-{134}{Uh... Sí.  Um... ¿Tú saber ande estar Kinafarra, quizá?}{}{-4}{ss9}{139}{}
-{135}{De nada.  ¿Conocéis por ventura, cuál es la situación de Qintarra?}{}{5}{ss8, ss-8}{139}{ss9}
-{136}{Uh... Sí.  Um... ¿Tú saber ande estar Kinafarra, quizá?}{}{-4}{ss8, ss-8}{139}{ss9}
-{137}{De nada.  ¿Conocéis por ventura, cuál es la situación de Qintarra?}{}{5}{ss-7}{139}{}
-{138}{Uh... Sí.  Um... ¿Tú saber ande estar Kinafarra, quizá?}{}{-4}{ss-7}{139}{}
-{139}{¿Qintarra?  [Parece pensativa por un instante]  Su situación es un secreto... Pero me habéis prestado un gran servicio al devolverme esto, así que os lo diré.  Aquí.  Ésta es la situación de Qintarra.  [Marca la situación en tu mapa]}{¿Qintarra?  [Parece pensativa por un instante]  Su situación es un secreto... Pero me habéis prestado un gran servicio al devolverme esto, así que os lo diré.  Aquí.  Ésta es la situación de Qintarra.  [marca la situación en tu mapa]}{}{}{}{mm6, mm17}
-{140}{¡Gracias, Gaylin!  Me voy para seguir con mis viajes.  ¡Adiós!}{}{5}{}{0}{}
-{141}{¡Gracias Gayli!  Yo marchar ahora.  A-diós.}{}{-4}{}{0}{}
+{131}{SÃ­...  Yo coger de elfo en Ascuas Tranquilas.}{}{-4}{}{132}{}
+{132}{[Coge el amuleto que le entregas, sosteniÃ©ndolo con cariÃ±o]  Â¡Oh muchas gracias!  Â¡CreÃ­a haberlo perdido para siempre!  Mi madre desciende de una estirpe de sanadores.  Â¡Este amuleto habÃ­a sido transmitido durante generaciones hasta que lo robaron hace casi 70 aÃ±os!  AquÃ­ tenÃ©is 1.000 monedas... Me doy cuenta de que vale muchÃ­simo mÃ¡s pero es todo lo que tengo.  Â¡MuchÃ­simas gracias @pcname@! }{[Coge el amuleto que le entregas, sosteniÃ©ndolo con cariÃ±o]  Â¡Oh muchas gracias!  Â¡CreÃ­a haberlo perdido para siempre!  Mi madre desciende de una estirpe de sanadores.  Â¡Este amuleto habÃ­a sido transmitido durante generaciones hasta que lo robaron hace casi 70 aÃ±os!  AquÃ­ tenÃ©is 1.000 monedas... Me doy cuenta de que vale muchÃ­simo mÃ¡s pero es todo lo que tengo.  Â¡MuchÃ­simas gracias @pcname@! }{}{}{}{in2864, $$1000, qu1160 4}
+{133}{De nada.  Â¿ConocÃ©is por ventura, cuÃ¡l es la situaciÃ³n de Qintarra?}{}{5}{ss9}{139}{}
+{134}{Uh... SÃ­.  Um... Â¿TÃº saber ande estar Kinafarra, quizÃ¡?}{}{-4}{ss9}{139}{}
+{135}{De nada.  Â¿ConocÃ©is por ventura, cuÃ¡l es la situaciÃ³n de Qintarra?}{}{5}{ss8, ss-8}{139}{ss9}
+{136}{Uh... SÃ­.  Um... Â¿TÃº saber ande estar Kinafarra, quizÃ¡?}{}{-4}{ss8, ss-8}{139}{ss9}
+{137}{De nada.  Â¿ConocÃ©is por ventura, cuÃ¡l es la situaciÃ³n de Qintarra?}{}{5}{ss-7}{139}{}
+{138}{Uh... SÃ­.  Um... Â¿TÃº saber ande estar Kinafarra, quizÃ¡?}{}{-4}{ss-7}{139}{}
+{139}{Â¿Qintarra?  [Parece pensativa por un instante]  Su situaciÃ³n es un secreto... Pero me habÃ©is prestado un gran servicio al devolverme esto, asÃ­ que os lo dirÃ©.  AquÃ­.  Ã‰sta es la situaciÃ³n de Qintarra.  [Marca la situaciÃ³n en tu mapa]}{Â¿Qintarra?  [Parece pensativa por un instante]  Su situaciÃ³n es un secreto... Pero me habÃ©is prestado un gran servicio al devolverme esto, asÃ­ que os lo dirÃ©.  AquÃ­.  Ã‰sta es la situaciÃ³n de Qintarra.  [marca la situaciÃ³n en tu mapa]}{}{}{}{mm6, mm17}
+{140}{Â¡Gracias, Gaylin!  Me voy para seguir con mis viajes.  Â¡AdiÃ³s!}{}{5}{}{0}{}
+{141}{Â¡Gracias Gayli!  Yo marchar ahora.  A-diÃ³s.}{}{-4}{}{0}{}
 {142}{E:}{}{1}{}{0}{}
 {143}{}{}{}{}{}{}
 {144}{}{}{}{}{}{}
@@ -140,53 +140,53 @@
 {146}{}{}{}{}{}{}
 {147}{}{}{}{}{}{}
 {148}{G:}{}{}{}{}{}
-{149}{¡Decidme cómo llegar a Qintarra!}{}{5}{ss8, ss-8}{154}{}
-{150}{¡Tú decir ande estar Kinafarra!}{}{-4}{ss8, ss-8}{154}{}
+{149}{Â¡Decidme cÃ³mo llegar a Qintarra!}{}{5}{ss8, ss-8}{154}{}
+{150}{Â¡TÃº decir ande estar Kinafarra!}{}{-4}{ss8, ss-8}{154}{}
 {151}{Es hora de morir...}{}{5}{}{}{co, fl 164}
-{152}{¡Tú morir ahora señora!}{}{-4}{}{}{co, fl 164}
+{152}{Â¡TÃº morir ahora seÃ±ora!}{}{-4}{}{}{co, fl 164}
 {153}{F:}{}{1}{}{0}{}
-{154}{¿Q-Q-Qintarra?  [Sus ojos se abren como platos de miedo.]  Su situación es un secreto...}{¿Q-Q-Qintarra?  [Sus ojos se abren como platos de miedo.]  Su situación es un secreto...}{}{}{}{}
-{155}{¡Dime dónde está, mujer!  ...O lo lamentarás.}{}{5}{}{158}{ss9}
-{156}{¡Decir ahora!  ¡O tú sufrir mucho daño!}{}{-4}{}{158}{ss9}
+{154}{Â¿Q-Q-Qintarra?  [Sus ojos se abren como platos de miedo.]  Su situaciÃ³n es un secreto...}{Â¿Q-Q-Qintarra?  [Sus ojos se abren como platos de miedo.]  Su situaciÃ³n es un secreto...}{}{}{}{}
+{155}{Â¡Dime dÃ³nde estÃ¡, mujer!  ...O lo lamentarÃ¡s.}{}{5}{}{158}{ss9}
+{156}{Â¡Decir ahora!  Â¡O tÃº sufrir mucho daÃ±o!}{}{-4}{}{158}{ss9}
 {157}{F:}{}{1}{}{0}{}
-{158}{Está bien.  [Su mano tiembla de miedo mientras señala la situación en tu mapa.]  Te he dado lo que quieres...  Ahora ten piedad... Te lo ruego...}{Está bien.  [Su mano tiembla de miedo mientras señala la situación en tu mapa.]  Te he dado lo que quieres...  Ahora ten piedad... Te lo ruego...}{}{}{}{mm6, mm17}
-{159}{Puedo tener piedad...  Gracias por la información, Gaylin.}{}{5}{}{0}{}
+{158}{EstÃ¡ bien.  [Su mano tiembla de miedo mientras seÃ±ala la situaciÃ³n en tu mapa.]  Te he dado lo que quieres...  Ahora ten piedad... Te lo ruego...}{EstÃ¡ bien.  [Su mano tiembla de miedo mientras seÃ±ala la situaciÃ³n en tu mapa.]  Te he dado lo que quieres...  Ahora ten piedad... Te lo ruego...}{}{}{}{mm6, mm17}
+{159}{Puedo tener piedad...  Gracias por la informaciÃ³n, Gaylin.}{}{5}{}{0}{}
 {160}{Uh... Bueno.  Asias.}{}{-4}{}{0}{}
 {161}{[La miras con desprecio.]  Creo que voy a matarte de todas formas...}{}{5}{}{}{co, fl 164}
-{162}{[La miras con desprecio.]  ¡Tú ser débil! ¡A mí no gustar débil...}{}{-4}{}{}{co, fl 164}
+{162}{[La miras con desprecio.]  Â¡TÃº ser dÃ©bil! Â¡A mÃ­ no gustar dÃ©bil...}{}{-4}{}{}{co, fl 164}
 {163}{E:}{}{1}{}{0}{}
-{164}{¡Agh!  ¡Noooo!}{¡Agh!  ¡Noooo!}{}{}{}{}
+{164}{Â¡Agh!  Â¡Noooo!}{Â¡Agh!  Â¡Noooo!}{}{}{}{}
 {165}{}{}{}{}{}{}
 {166}{}{}{}{}{}{}
 {167}{}{}{}{}{}{}
 {168}{}{}{}{}{}{}
 {169}{}{}{}{}{}{}
-{170}{¡No!  ¡Ay!  El dolor...  ¿Por qué me has traído de vuelta?   [Gime como si sintiera dolor.]}{¡No!  ¡Ay!  El dolor...  ¿Por qué me has traído de vuelta?   [Gime como si sintiera dolor.]}{}{}{}{}
-{171}{¡Dime cómo llegar a Qintarra!}{}{5}{ss8, ss-8}{178}{}
-{172}{¡Decir ande estar Kinafarra!}{}{-4}{ss8, ss-8}{178}{}
-{173}{¿Qué estás haciendo en Colinas Cubiertas, elfa?}{}{5}{ss-7}{188}{}
-{174}{¿Por qué elfa estar en Cocinas Cabiertas?}{}{-4}{ss-7}{188}{}
-{175}{¡Ajá!  ¡Te he matado una vez más Gaylin!}{}{5}{ss 9}{}{fl 197}
-{176}{¡Ja ja!  ¡Tú morta otra ves Gayli!}{}{-4}{ss 9}{}{fl 197}
+{170}{Â¡No!  Â¡Ay!  El dolor...  Â¿Por quÃ© me has traÃ­do de vuelta?   [Gime como si sintiera dolor.]}{Â¡No!  Â¡Ay!  El dolor...  Â¿Por quÃ© me has traÃ­do de vuelta?   [Gime como si sintiera dolor.]}{}{}{}{}
+{171}{Â¡Dime cÃ³mo llegar a Qintarra!}{}{5}{ss8, ss-8}{178}{}
+{172}{Â¡Decir ande estar Kinafarra!}{}{-4}{ss8, ss-8}{178}{}
+{173}{Â¿QuÃ© estÃ¡s haciendo en Colinas Cubiertas, elfa?}{}{5}{ss-7}{188}{}
+{174}{Â¿Por quÃ© elfa estar en Cocinas Cabiertas?}{}{-4}{ss-7}{188}{}
+{175}{Â¡AjÃ¡!  Â¡Te he matado una vez mÃ¡s Gaylin!}{}{5}{ss 9}{}{fl 197}
+{176}{Â¡Ja ja!  Â¡TÃº morta otra ves Gayli!}{}{-4}{ss 9}{}{fl 197}
 {177}{F:}{}{1}{}{0}{}
-{178}{¡Noooo!  ¡No puedo!  [Vuelve a gemir como si su dolor fuera en aumento.]  Su situación...  Es un secreto...  No debe decirse...}{¡Noooo!  ¡No puedo!  [Vuelve a gemir como si su dolor fuera en aumento.]  Su situación...  Es un secreto...  No debe decirse...}{}{}{}{}
-{179}{¡Dime donde está, mujer!  ¡...o nunca te daré el eterno descanso!}{}{5}{}{182}{ss9}
-{180}{¡Tú decir ahora!  ¡O yo dejar tú ir!}{}{-4}{}{182}{ss9}
+{178}{Â¡Noooo!  Â¡No puedo!  [Vuelve a gemir como si su dolor fuera en aumento.]  Su situaciÃ³n...  Es un secreto...  No debe decirse...}{Â¡Noooo!  Â¡No puedo!  [Vuelve a gemir como si su dolor fuera en aumento.]  Su situaciÃ³n...  Es un secreto...  No debe decirse...}{}{}{}{}
+{179}{Â¡Dime donde estÃ¡, mujer!  Â¡...o nunca te darÃ© el eterno descanso!}{}{5}{}{182}{ss9}
+{180}{Â¡TÃº decir ahora!  Â¡O yo dejar tÃº ir!}{}{-4}{}{182}{ss9}
 {181}{F:}{}{1}{}{0}{}
-{182}{¡No!  ¡No puedes hacer eso!  Tú no deberías...  [Llora y gime durante unos instantes de gran agonía.]  ¡Te lo diré!  [Te explica cómo llegar a Qintarra y marca las instrucciones en tu mapa.]  Ya te he dicho lo que quieres...  Ahora ten piedad... Te lo ruego...  ¡Libérame!}{¡No!  ¡No puedes hacer eso!  Tú no deberías...  [Llora y gime durante unos instantes de gran agonía.]  ¡Te lo diré!  [Te explica cómo llegar a Qintarra y marca las instrucciones en tu mapa.]  Ya te he dicho lo que quieres...  Ahora ten piedad... Te lo ruego...  ¡Libérame!}{}{}{}{mm6, mm17}
-{183}{Puedo tener piedad...  Adiós, Gaylin.}{}{5}{}{0}{}
+{182}{Â¡No!  Â¡No puedes hacer eso!  TÃº no deberÃ­as...  [Llora y gime durante unos instantes de gran agonÃ­a.]  Â¡Te lo dirÃ©!  [Te explica cÃ³mo llegar a Qintarra y marca las instrucciones en tu mapa.]  Ya te he dicho lo que quieres...  Ahora ten piedad... Te lo ruego...  Â¡LibÃ©rame!}{Â¡No!  Â¡No puedes hacer eso!  TÃº no deberÃ­as...  [Llora y gime durante unos instantes de gran agonÃ­a.]  Â¡Te lo dirÃ©!  [Te explica cÃ³mo llegar a Qintarra y marca las instrucciones en tu mapa.]  Ya te he dicho lo que quieres...  Ahora ten piedad... Te lo ruego...  Â¡LibÃ©rame!}{}{}{}{mm6, mm17}
+{183}{Puedo tener piedad...  AdiÃ³s, Gaylin.}{}{5}{}{0}{}
 {184}{Uh, bueno.  Asias.}{}{-4}{}{0}{}
-{185}{[La miras con desprecio.] Sí, ahora puedes morir.}{}{5}{}{0}{}
-{186}{[La miras con desprecio.] ¡Tú débil!   ¡Volver a morir!}{}{-4}{}{0}{}
+{185}{[La miras con desprecio.] SÃ­, ahora puedes morir.}{}{5}{}{0}{}
+{186}{[La miras con desprecio.] Â¡TÃº dÃ©bil!   Â¡Volver a morir!}{}{-4}{}{0}{}
 {187}{E:}{}{1}{}{0}{}
-{188}{[Parece algo confusa por un instante.]  ¿Colinas Cubiertas?  [Deja escapar un doloroso quejido.] No...  Estoy en... Hermosa...  Qintarra.  Mi abuela...  Gran sanadora...  Qintarra...  tan hermosa...}{[Parece algo confusa por un instante.]  ¿Colinas Cubiertas?  [Deja escapar un doloroso quejido.] No...  Estoy en... Hermosa...  Qintarra.  Mi abuela...  Gran sanadora...  Qintarra...  tan hermosa...}{}{}{}{}
-{189}{¿Qintarra?  ¿Dónde queda eso?}{}{5}{}{192}{}
-{190}{¿Kinafarra?  ¿Ande estar?}{}{-4}{}{192}{}
+{188}{[Parece algo confusa por un instante.]  Â¿Colinas Cubiertas?  [Deja escapar un doloroso quejido.] No...  Estoy en... Hermosa...  Qintarra.  Mi abuela...  Gran sanadora...  Qintarra...  tan hermosa...}{[Parece algo confusa por un instante.]  Â¿Colinas Cubiertas?  [Deja escapar un doloroso quejido.] No...  Estoy en... Hermosa...  Qintarra.  Mi abuela...  Gran sanadora...  Qintarra...  tan hermosa...}{}{}{}{}
+{189}{Â¿Qintarra?  Â¿DÃ³nde queda eso?}{}{5}{}{192}{}
+{190}{Â¿Kinafarra?  Â¿Ande estar?}{}{-4}{}{192}{}
 {191}{E:}{}{1}{}{0}{}
-{192}{[Chilla de dolor.]  ¡No!  ¡No te lo revelaré!  [Vuelve a chillar.]  ¡No puede ser revelado a nadie!}{[Chilla de dolor.]  ¡No!  ¡No te lo revelaré!  [Vuelve a chillar.]  ¡No puede ser revelado a nadie!}{}{}{}{}
-{193}{¡Cuéntame!}{}{5}{}{}{fl 196}
-{194}{¡Tú contar!}{}{-4}{}{}{fl 196}
+{192}{[Chilla de dolor.]  Â¡No!  Â¡No te lo revelarÃ©!  [Vuelve a chillar.]  Â¡No puede ser revelado a nadie!}{[Chilla de dolor.]  Â¡No!  Â¡No te lo revelarÃ©!  [Vuelve a chillar.]  Â¡No puede ser revelado a nadie!}{}{}{}{}
+{193}{Â¡CuÃ©ntame!}{}{5}{}{}{fl 196}
+{194}{Â¡TÃº contar!}{}{-4}{}{}{fl 196}
 {195}{F:}{}{1}{}{0}{}
-{196}{[Grita de dolor.]  ¡No!  ¡No te lo revelaré!  [Vuelve a gritar.]  ¡Nunca!  [Su espíritu se desvanece.]}{[Grita de dolor.]  ¡No!  ¡No te lo revelaré!  [Vuelve a gritar.]  ¡Nunca!  [Su espíritu se desvanece.]}{}{}{}{}
-{197}{[Grita de dolor.]  ¡No!  ¡Eres una abominación maléfica!  [Vuelve a gritar en absoluta agonía y su espíritu se desvanece.]}{[Grita de dolor.]  ¡No!  ¡Eres una abominación maléfica!  [Vuelve a gritar en absoluta agonía y su espíritu se desvanece.]}{}{}{}{}
+{196}{[Grita de dolor.]  Â¡No!  Â¡No te lo revelarÃ©!  [Vuelve a gritar.]  Â¡Nunca!  [Su espÃ­ritu se desvanece.]}{[Grita de dolor.]  Â¡No!  Â¡No te lo revelarÃ©!  [Vuelve a gritar.]  Â¡Nunca!  [Su espÃ­ritu se desvanece.]}{}{}{}{}
+{197}{[Grita de dolor.]  Â¡No!  Â¡Eres una abominaciÃ³n malÃ©fica!  [Vuelve a gritar en absoluta agonÃ­a y su espÃ­ritu se desvanece.]}{[Grita de dolor.]  Â¡No!  Â¡Eres una abominaciÃ³n malÃ©fica!  [Vuelve a gritar en absoluta agonÃ­a y su espÃ­ritu se desvanece.]}{}{}{}{}
 

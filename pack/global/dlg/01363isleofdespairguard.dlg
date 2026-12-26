@@ -1,99 +1,99 @@
 {1}{G:}{G:}{}{}{}{ }
-{2}{Disculpadme, señor. ¿Puedo haceros una pregunta?}{}{5}{re-40, ch-14}{17}{re+10 }
-{3}{Estoy buscando al Clan Montaña Negra. ¿Podéis ayudarme?}{}{5}{re41, gf1036 0, lf2 0}{27}{lf2 1 }
+{2}{Disculpadme, seÃ±or. Â¿Puedo haceros una pregunta?}{}{5}{re-40, ch-14}{17}{re+10 }
+{3}{Estoy buscando al Clan MontaÃ±a Negra. Â¿PodÃ©is ayudarme?}{}{5}{re41, gf1036 0, lf2 0}{27}{lf2 1 }
 {4}{Mira, convicto, no aprecio tu actitud.}{}{5}{re-40, gf1036 0, ch-14}{132}{re -10 }
-{5}{Lo siento, ¿estáis hablando conmigo?}{}{5}{re-40, gf1036 0, ch15}{112}{re +15 }
-{6}{¿Hay alguna aventura por estos lugares?}{}{5}{gf1036 1, re 41, qb1071 1, gf2134 0}{102}{ }
-{7}{¿Donde los nanos?}{}{-4}{gf1036 0, lf2 0}{151}{lf2 1 }
-{8}{¿Tenéis trabajo pagado?}{}{-4}{gf1036 1, re 41, qb1071 1, gf2134 0}{102}{ }
-{9}{¿Qué podéis contarme sobre las mujeres nómadas?}{}{5}{gf2135 1}{122}{lf3 1 }
-{10}{¿Puedo entrar para pedir una audiencia con Thorvald?}{0}{5}{re41, gf1058 1, gf2133 0}{42}{gf2133 1 }
-{11}{¿Puedo entrar para pedir una audiencia con Thorvald?}{1}{5}{re41, gf1058 1, gf2133 0}{72}{gf2133 1}
-{12}{¿Puedo entrar para pedir una audiencia con Thorvald?}{}{5}{re-40, gf1058 1, gf2133 0}{92}{ }
-{13}{¿Yo entrar?}{}{-4}{gf1058 1, gf2133 0}{92}{ }
+{5}{Lo siento, Â¿estÃ¡is hablando conmigo?}{}{5}{re-40, gf1036 0, ch15}{112}{re +15 }
+{6}{Â¿Hay alguna aventura por estos lugares?}{}{5}{gf1036 1, re 41, qb1071 1, gf2134 0}{102}{ }
+{7}{Â¿Donde los nanos?}{}{-4}{gf1036 0, lf2 0}{151}{lf2 1 }
+{8}{Â¿TenÃ©is trabajo pagado?}{}{-4}{gf1036 1, re 41, qb1071 1, gf2134 0}{102}{ }
+{9}{Â¿QuÃ© podÃ©is contarme sobre las mujeres nÃ³madas?}{}{5}{gf2135 1}{122}{lf3 1 }
+{10}{Â¿Puedo entrar para pedir una audiencia con Thorvald?}{0}{5}{re41, gf1058 1, gf2133 0}{42}{gf2133 1 }
+{11}{Â¿Puedo entrar para pedir una audiencia con Thorvald?}{1}{5}{re41, gf1058 1, gf2133 0}{72}{gf2133 1}
+{12}{Â¿Puedo entrar para pedir una audiencia con Thorvald?}{}{5}{re-40, gf1058 1, gf2133 0}{92}{ }
+{13}{Â¿Yo entrar?}{}{-4}{gf1058 1, gf2133 0}{92}{ }
 {14}{He acabado con la bestia embrujadora para vos.}{}{5}{qa1071 1, qb1071 3, gf2134 1}{170}{re +10 }
 {15}{Yo matado mostruo malo.}{}{-4}{qa1071 1, qb1071 3, gf2134 1}{170}{re +10 }
 {16}{E:}{}{1}{}{0}{ }
-{17}{No me gustáis, pero mientras no os volváis arrogante, supongo que podría responder a una o dos preguntas.}{No me gustáis, pero mientras no os volváis arrogante, supongo que podría responder a una o dos preguntas.}{}{}{}{ }
-{18}{Estoy buscando el Clan Montaña Negra. ¿Podéis ayudarme?}{}{5}{gf1036 0, lf2 0}{27}{lf2 1 }
-{19}{¿Hay alguna aventura por estos lugares?}{}{5}{gf1036 1, qb1071 1, gf2134 0}{102}{ }
-{20}{¿Considerarías una arrogancia que te partiera la cara, idiota?}{}{5}{}{132}{re-10 }
-{25}{No necesito quedarme aquí a aguantar esto. Buenos días.}{}{5}{}{0}{ }
-{27}{¿Un Clan? Yo no sé nada de ningún clan por aquí. Tendréis que hablar con Thorvald sobre eso.}{¿Un Clan? Yo no sé nada de ningún clan por aquí. Tendréis que hablar con Thorvald sobre eso.}{}{}{}{ }
-{28}{¿Thorvald? ¿Quién es?}{}{5}{}{32}{ }
-{32}{Thorvald es el líder de este territorio. Él soluciona todas las disputas dentro de estos muros. Pero para llegar a verle primero tendréis que hablar con Ogdin, su guardia.}{Thorvald es el líder de este territorio. Él soluciona todas las disputas dentro de estos muros. Pero para llegar a verle primero tendréis que hablar con Ogdin, su guardia.}{}{}{}{gf1058 1 }
-{33}{¿Puedo entrar ahora?}{0}{5}{re41}{42}{gf2133 1 }
-{34}{¿Puedo entrar ahora?}{1}{5}{re41}{72}{gf2133 1 }
-{35}{¿Puedo entrar ahora?}{}{5}{re-40}{92}{ }
-{36}{¿Yo entrar ahora?}{}{-4}{}{72}{ }
+{17}{No me gustÃ¡is, pero mientras no os volvÃ¡is arrogante, supongo que podrÃ­a responder a una o dos preguntas.}{No me gustÃ¡is, pero mientras no os volvÃ¡is arrogante, supongo que podrÃ­a responder a una o dos preguntas.}{}{}{}{ }
+{18}{Estoy buscando el Clan MontaÃ±a Negra. Â¿PodÃ©is ayudarme?}{}{5}{gf1036 0, lf2 0}{27}{lf2 1 }
+{19}{Â¿Hay alguna aventura por estos lugares?}{}{5}{gf1036 1, qb1071 1, gf2134 0}{102}{ }
+{20}{Â¿ConsiderarÃ­as una arrogancia que te partiera la cara, idiota?}{}{5}{}{132}{re-10 }
+{25}{No necesito quedarme aquÃ­ a aguantar esto. Buenos dÃ­as.}{}{5}{}{0}{ }
+{27}{Â¿Un Clan? Yo no sÃ© nada de ningÃºn clan por aquÃ­. TendrÃ©is que hablar con Thorvald sobre eso.}{Â¿Un Clan? Yo no sÃ© nada de ningÃºn clan por aquÃ­. TendrÃ©is que hablar con Thorvald sobre eso.}{}{}{}{ }
+{28}{Â¿Thorvald? Â¿QuiÃ©n es?}{}{5}{}{32}{ }
+{32}{Thorvald es el lÃ­der de este territorio. Ã‰l soluciona todas las disputas dentro de estos muros. Pero para llegar a verle primero tendrÃ©is que hablar con Ogdin, su guardia.}{Thorvald es el lÃ­der de este territorio. Ã‰l soluciona todas las disputas dentro de estos muros. Pero para llegar a verle primero tendrÃ©is que hablar con Ogdin, su guardia.}{}{}{}{gf1058 1 }
+{33}{Â¿Puedo entrar ahora?}{0}{5}{re41}{42}{gf2133 1 }
+{34}{Â¿Puedo entrar ahora?}{1}{5}{re41}{72}{gf2133 1 }
+{35}{Â¿Puedo entrar ahora?}{}{5}{re-40}{92}{ }
+{36}{Â¿Yo entrar ahora?}{}{-4}{}{72}{ }
 {41}{E:}{}{1}{}{0}{ }
-{42}{Las mujeres siempre son bienvenidas aquí. Podéis entrar, pero antes tenéis que escuchar las reglas. Sólo hay dos: podéis hacer todo lo que queráis mientras no interfiráis con nadie más, y en el caso de una disputa, Thorvald tiene la última palabra.}{Las mujeres siempre son bienvenidas aquí. Podéis entrar, pero antes tenéis que escuchar las reglas. Sólo hay dos: podéis hacer todo lo que queráis mientras no interfiráis con nadie más, y en el caso de una disputa, Thorvald tiene la última palabra.}{}{}{}{in-4410, gf2133 1 }
+{42}{Las mujeres siempre son bienvenidas aquÃ­. PodÃ©is entrar, pero antes tenÃ©is que escuchar las reglas. SÃ³lo hay dos: podÃ©is hacer todo lo que querÃ¡is mientras no interfirÃ¡is con nadie mÃ¡s, y en el caso de una disputa, Thorvald tiene la Ãºltima palabra.}{Las mujeres siempre son bienvenidas aquÃ­. PodÃ©is entrar, pero antes tenÃ©is que escuchar las reglas. SÃ³lo hay dos: podÃ©is hacer todo lo que querÃ¡is mientras no interfirÃ¡is con nadie mÃ¡s, y en el caso de una disputa, Thorvald tiene la Ãºltima palabra.}{}{}{}{in-4410, gf2133 1 }
 {43}{A:}{}{5}{}{52}{ }
-{52}{Una cosa más. He de advertiros sobre merodear fuera del campamento.}{Una cosa más. He de advertiros sobre merodear fuera del campamento.}{}{}{}{ }
-{53}{¿Y eso por qué?}{}{5}{}{62}{ }
-{54}{¿Po qué?}{}{-4}{}{62}{ }
-{62}{Hemos perdido a algunas personas con una bestia embrujadora que desafía a nuestros fusiles. Yo mismo he visto como un hombre fue devorado vivo por la bestia cuando su fusil falló.}{Hemos perdido a algunas personas con una bestia embrujadora que desafía a nuestros fusiles. Yo mismo he visto como un hombre fue devorado vivo por la bestia cuando su fusil falló.}{}{}{}{qu1071 1 }
+{52}{Una cosa mÃ¡s. He de advertiros sobre merodear fuera del campamento.}{Una cosa mÃ¡s. He de advertiros sobre merodear fuera del campamento.}{}{}{}{ }
+{53}{Â¿Y eso por quÃ©?}{}{5}{}{62}{ }
+{54}{Â¿Po quÃ©?}{}{-4}{}{62}{ }
+{62}{Hemos perdido a algunas personas con una bestia embrujadora que desafÃ­a a nuestros fusiles. Yo mismo he visto como un hombre fue devorado vivo por la bestia cuando su fusil fallÃ³.}{Hemos perdido a algunas personas con una bestia embrujadora que desafÃ­a a nuestros fusiles. Yo mismo he visto como un hombre fue devorado vivo por la bestia cuando su fusil fallÃ³.}{}{}{}{qu1071 1 }
 {63}{Gracias por el aviso.}{}{5}{gf2134 0}{0}{ }
-{64}{¿Dónde está esa bestia? La mataré para vos, por un precio.}{}{5}{gf2134 0}{82}{ }
-{65}{Ya me he deshecho de esa bestia, señor.}{}{5}{gf2134 1}{170}{re+10 }
+{64}{Â¿DÃ³nde estÃ¡ esa bestia? La matarÃ© para vos, por un precio.}{}{5}{gf2134 0}{82}{ }
+{65}{Ya me he deshecho de esa bestia, seÃ±or.}{}{5}{gf2134 1}{170}{re+10 }
 {66}{Yo matado mostruo malo.}{}{-4}{gf2134 1}{170}{re+10 }
-{67}{¿Dónde estar bestia? Yo matarla. Dinero trabajo.}{}{-4}{gf2134 0}{82}{ }
-{72}{Por supuesto, pero antes tenéis que oír las reglas. Tan sólo hay dos: podéis hacer todo lo que queráis mientras no interfiráis con nadie más, y en el caso de una disputa, Thorvald tiene la última palabra.}{Por supuesto, pero antes necesitáis oír las reglas. Tan sólo hay dos: podéis hacer todo lo que queráis mientras no interfiráis con nadie más, y en el caso de una disputa, Thorvald tiene la última palabra.}{}{}{}{in-4410, gf2133 1 }
+{67}{Â¿DÃ³nde estar bestia? Yo matarla. Dinero trabajo.}{}{-4}{gf2134 0}{82}{ }
+{72}{Por supuesto, pero antes tenÃ©is que oÃ­r las reglas. Tan sÃ³lo hay dos: podÃ©is hacer todo lo que querÃ¡is mientras no interfirÃ¡is con nadie mÃ¡s, y en el caso de una disputa, Thorvald tiene la Ãºltima palabra.}{Por supuesto, pero antes necesitÃ¡is oÃ­r las reglas. Tan sÃ³lo hay dos: podÃ©is hacer todo lo que querÃ¡is mientras no interfirÃ¡is con nadie mÃ¡s, y en el caso de una disputa, Thorvald tiene la Ãºltima palabra.}{}{}{}{in-4410, gf2133 1 }
 {73}{A:}{}{5}{}{52}{ }
-{82}{Creemos que vive al norte de aquí. Eso es todo lo que sabemos, tendréis que rastrearla vos mismo para encontrar su escondite. Tenemos un poderoso amuleto mágico que os daremos por matarla, pero no puedo deciros qué poder guarda, ya que nunca ha sido identificado.}{Creemos que vive al norte de aquí. Eso es todo lo que sabemos, tendréis que rastrearla vos misma para encontrar su escondite. Tenemos un poderoso amuleto mágico que os daremos por matarla, pero no puedo deciros qué poder guarda, ya que nunca ha sido identificado.}{}{}{}{ }
-{83}{Trato hecho, señor.}{}{5}{gf2133 1}{0}{qu1071 2 }
-{84}{Tendré que pensar más en ello.}{}{5}{gf2133 1}{0}{lf1 1 }
-{85}{¡Falen!  ¡Yo hacer!}{}{-4}{gf2133 1}{0}{qu1071 2 }
+{82}{Creemos que vive al norte de aquÃ­. Eso es todo lo que sabemos, tendrÃ©is que rastrearla vos mismo para encontrar su escondite. Tenemos un poderoso amuleto mÃ¡gico que os daremos por matarla, pero no puedo deciros quÃ© poder guarda, ya que nunca ha sido identificado.}{Creemos que vive al norte de aquÃ­. Eso es todo lo que sabemos, tendrÃ©is que rastrearla vos misma para encontrar su escondite. Tenemos un poderoso amuleto mÃ¡gico que os daremos por matarla, pero no puedo deciros quÃ© poder guarda, ya que nunca ha sido identificado.}{}{}{}{ }
+{83}{Trato hecho, seÃ±or.}{}{5}{gf2133 1}{0}{qu1071 2 }
+{84}{TendrÃ© que pensar mÃ¡s en ello.}{}{5}{gf2133 1}{0}{lf1 1 }
+{85}{Â¡Falen!  Â¡Yo hacer!}{}{-4}{gf2133 1}{0}{qu1071 2 }
 {86}{Uh...  Yo pensar.}{}{-4}{gf2133 1}{0}{lf1 1 }
-{92}{Supongo que os puedo dejar entrar, pero andaos con cuidado. Si os pasáis de la raya, me veré forzado a daros una buena. ¿Comprendéis?}{Supongo que os puedo dejar entrar, pero andaos con cuidado. Si os pasáis de la raya, me veré forzado a daros una buena. ¿Comprendéis?}{}{}{}{ }
-{93}{Tendré cuidado, Gracias.}{}{5}{}{0}{in-4410 }
-{94}{Haré lo que me plazca. Ningún convicto dictará mis actos.}{}{5}{}{132}{re-10 }
-{95}{¡Fale!}{}{-4}{}{0}{in-4410 }
-{102}{Sólo si no valoráis vuestra vida. Hay una bestia embrujadora vagando por ahí fuera, en algún lugar. Yo personalmente la vi devorar a un hombre mientras su fusil se encasquillaba. Su magia hace que nuestros fusiles sean inútiles.}{Sólo si no valoráis vuestra vida. Hay una bestia embrujadora vagando por ahí fuera, en algún lugar. Yo personalmente la vi devorar a un hombre mientras su fusil se encasquillaba. Su magia hace que nuestros fusiles sean inútiles.}{}{}{}{qu1071 1 }
-{103}{¿Dónde está esa bestia? Yo la mataré para vos, por un precio.}{}{5}{}{82}{ }
-{104}{Suena muy arriesgado para mí. Buen día.}{}{5}{}{0}{ }
-{105}{Ya me he deshecho de esa bestia, señor.}{}{5}{gf2134 1}{170}{re+10 }
+{92}{Supongo que os puedo dejar entrar, pero andaos con cuidado. Si os pasÃ¡is de la raya, me verÃ© forzado a daros una buena. Â¿ComprendÃ©is?}{Supongo que os puedo dejar entrar, pero andaos con cuidado. Si os pasÃ¡is de la raya, me verÃ© forzado a daros una buena. Â¿ComprendÃ©is?}{}{}{}{ }
+{93}{TendrÃ© cuidado, Gracias.}{}{5}{}{0}{in-4410 }
+{94}{HarÃ© lo que me plazca. NingÃºn convicto dictarÃ¡ mis actos.}{}{5}{}{132}{re-10 }
+{95}{Â¡Fale!}{}{-4}{}{0}{in-4410 }
+{102}{SÃ³lo si no valorÃ¡is vuestra vida. Hay una bestia embrujadora vagando por ahÃ­ fuera, en algÃºn lugar. Yo personalmente la vi devorar a un hombre mientras su fusil se encasquillaba. Su magia hace que nuestros fusiles sean inÃºtiles.}{SÃ³lo si no valorÃ¡is vuestra vida. Hay una bestia embrujadora vagando por ahÃ­ fuera, en algÃºn lugar. Yo personalmente la vi devorar a un hombre mientras su fusil se encasquillaba. Su magia hace que nuestros fusiles sean inÃºtiles.}{}{}{}{qu1071 1 }
+{103}{Â¿DÃ³nde estÃ¡ esa bestia? Yo la matarÃ© para vos, por un precio.}{}{5}{}{82}{ }
+{104}{Suena muy arriesgado para mÃ­. Buen dÃ­a.}{}{5}{}{0}{ }
+{105}{Ya me he deshecho de esa bestia, seÃ±or.}{}{5}{gf2134 1}{170}{re+10 }
 {106}{Yo matado mostruo malo.}{}{-4}{gf2134 1}{170}{re+10 }
-{107}{¿Dónde estar bestia mala? Yo matar. Dinero trabajo.}{}{-4}{}{82}{ }
+{107}{Â¿DÃ³nde estar bestia mala? Yo matar. Dinero trabajo.}{}{-4}{}{82}{ }
 {108}{E:}{}{-4}{}{0}{ }
-{112}{Mis disculpas, señor. No me había fijado en que erais de noble cuna. Os había tomado por la típica gentuza que llega hasta aquí arrojado a la playa por el mar. Perdonadme, por favor.}{Mis disculpas, señora. No me había fijado en que erais de noble cuna. Os había tomado por la típica gentuza que llega hasta aquí arrojado a la playa por el mar. Perdonadme, por favor.}{}{}{}{ }
-{113}{Ya escuché eso. ¿Podéis indicarme dónde está el Clan Montaña Negra?}{}{5}{gf1036 0, lf2 0}{27}{lf2 1 }
-{114}{¿Hay alguna aventura por estos lugares?}{}{5}{gf1036 1, qb1071 1, gf2134 0}{102}{ }
-{115}{¿Qué podéis contarme de las mujeres nómadas?}{}{5}{gf2135 1, lf3 0}{122}{lf3 1 }
-{116}{¡No puedo perdonar una insolencia como ésa, perro! ¡Defendeos!}{}{5}{}{0}{fl 210 ,co}
+{112}{Mis disculpas, seÃ±or. No me habÃ­a fijado en que erais de noble cuna. Os habÃ­a tomado por la tÃ­pica gentuza que llega hasta aquÃ­ arrojado a la playa por el mar. Perdonadme, por favor.}{Mis disculpas, seÃ±ora. No me habÃ­a fijado en que erais de noble cuna. Os habÃ­a tomado por la tÃ­pica gentuza que llega hasta aquÃ­ arrojado a la playa por el mar. Perdonadme, por favor.}{}{}{}{ }
+{113}{Ya escuchÃ© eso. Â¿PodÃ©is indicarme dÃ³nde estÃ¡ el Clan MontaÃ±a Negra?}{}{5}{gf1036 0, lf2 0}{27}{lf2 1 }
+{114}{Â¿Hay alguna aventura por estos lugares?}{}{5}{gf1036 1, qb1071 1, gf2134 0}{102}{ }
+{115}{Â¿QuÃ© podÃ©is contarme de las mujeres nÃ³madas?}{}{5}{gf2135 1, lf3 0}{122}{lf3 1 }
+{116}{Â¡No puedo perdonar una insolencia como Ã©sa, perro! Â¡Defendeos!}{}{5}{}{0}{fl 210 ,co}
 {121}{E:}{}{1}{}{0}{ }
-{122}{Esas zorras arrogantes no quieren tener nada que ver con la poca civilización que hemos logrado construir aquí. Se creen demasiado buenas para servirnos. ¡Ingratas!}{Esas zorras arrogantes no quieren tener nada que ver con la poca civilización que hemos logrado construir aquí. Se creen demasiado buenas para servirnos. Espero que no simpatice con ellas, madam.}{}{}{}{ }
-{123}{¿Como habrían podido rechazar toda esta maravilla...?}{}{5}{}{190}{re-5 }
-{124}{¡Yo no tendría nada que hacer con esas rameras medio desnudas!}{0}{5}{}{200}{re+5 }
-{125}{¡Preferiría ser de los suyas que de las vuestras, cerdo!}{0}{5}{}{132}{re-10 }
+{122}{Esas zorras arrogantes no quieren tener nada que ver con la poca civilizaciÃ³n que hemos logrado construir aquÃ­. Se creen demasiado buenas para servirnos. Â¡Ingratas!}{Esas zorras arrogantes no quieren tener nada que ver con la poca civilizaciÃ³n que hemos logrado construir aquÃ­. Se creen demasiado buenas para servirnos. Espero que no simpatice con ellas, madam.}{}{}{}{ }
+{123}{Â¿Como habrÃ­an podido rechazar toda esta maravilla...?}{}{5}{}{190}{re-5 }
+{124}{Â¡Yo no tendrÃ­a nada que hacer con esas rameras medio desnudas!}{0}{5}{}{200}{re+5 }
+{125}{Â¡PreferirÃ­a ser de los suyas que de las vuestras, cerdo!}{0}{5}{}{132}{re-10 }
 {126}{K:}{}{5}{}{180}{ }
 {127}{E:}{}{1}{}{0}{ }
-{132}{¿Te gustaría que te rajara las tripas, puerco?}{¿Te gustaría que te rajara las tripas, ramera?}{}{}{}{ }
-{133}{Puedes intentarlo, cadáver.}{}{5}{}{0}{fl 210 ,co}
-{134}{Sin pensarlo mucho, quizás hablara más de la cuenta.}{}{5}{}{141}{ }
+{132}{Â¿Te gustarÃ­a que te rajara las tripas, puerco?}{Â¿Te gustarÃ­a que te rajara las tripas, ramera?}{}{}{}{ }
+{133}{Puedes intentarlo, cadÃ¡ver.}{}{5}{}{0}{fl 210 ,co}
+{134}{Sin pensarlo mucho, quizÃ¡s hablara mÃ¡s de la cuenta.}{}{5}{}{141}{ }
 {141}{Espero que no vuelva a suceder, desgraciado.}{Espero que no vuelva a suceder, mujer.}{}{}{}{ }
-{142}{Trataré de controlarme. ¿Puedo haceros unas preguntas?}{}{5}{}{17}{ }
+{142}{TratarÃ© de controlarme. Â¿Puedo haceros unas preguntas?}{}{5}{}{17}{ }
 {146}{E:}{}{1}{}{0}{ }
-{151}{¿Qué estás preguntando, imbécil?}{¿Qué estás preguntando, imbécil?}{}{}{}{ }
-{152}{¡Nanos! ¡Nanos! ¿Dónde los nanos?}{}{-4}{}{160}{ }
+{151}{Â¿QuÃ© estÃ¡s preguntando, imbÃ©cil?}{Â¿QuÃ© estÃ¡s preguntando, imbÃ©cil?}{}{}{}{ }
+{152}{Â¡Nanos! Â¡Nanos! Â¿DÃ³nde los nanos?}{}{-4}{}{160}{ }
 {153}{Na de na.}{}{-4}{}{0}{ }
-{160}{¿Nanos? ¿No será enanos, tonto? Tendrás que hablar con Thorvald sobre cualquier enano.}{¿Nanos? ¿No será enanos, tonto? Tendrás que hablar con Thorvald sobre cualquier enano.}{}{}{}{ }
-{161}{¿Quién Toro Bal?}{}{-4}{}{32}{ }
+{160}{Â¿Nanos? Â¿No serÃ¡ enanos, tonto? TendrÃ¡s que hablar con Thorvald sobre cualquier enano.}{Â¿Nanos? Â¿No serÃ¡ enanos, tonto? TendrÃ¡s que hablar con Thorvald sobre cualquier enano.}{}{}{}{ }
+{161}{Â¿QuiÃ©n Toro Bal?}{}{-4}{}{32}{ }
 {162}{Urgh.}{}{-4}{}{0}{ }
-{170}{Espectacular. Nuestra pequeña comunidad os lo agradece. Aquí tenéis una muestra de nuestro aprecio.}{Espectacular. Nuestra pequeña comunidad os lo agradece. Aquí tenéis una muestra de nuestro aprecio.}{}{}{}{in -2810, qu1071 4 }
-{171}{Gracias. ¿Puedo entrar?}{}{5}{gf2133 0}{72}{ }
+{170}{Espectacular. Nuestra pequeÃ±a comunidad os lo agradece. AquÃ­ tenÃ©is una muestra de nuestro aprecio.}{Espectacular. Nuestra pequeÃ±a comunidad os lo agradece. AquÃ­ tenÃ©is una muestra de nuestro aprecio.}{}{}{}{in -2810, qu1071 4 }
+{171}{Gracias. Â¿Puedo entrar?}{}{5}{gf2133 0}{72}{ }
 {172}{K:}{}{5}{}{180}{ }
 {173}{E:}{}{1}{}{0}{ }
-{180}{¿Cuáles son vuestras preguntas?}{¿Cuáles son vuestras preguntas?}{}{}{}{ }
-{181}{¿Hay alguna aventura por estos lugares?}{}{5}{qb1071 1}{102}{ }
-{182}{Estoy buscando al Clan Montaña Negra. ¿Podéis ayudarme?}{}{5}{gf1036 0, lf2 0}{27}{lf2 1 }
-{183}{¿Qué podéis contarme sobre las mujeres nómadas?}{}{5}{lf3 0, gf2135 1}{122}{lf3 1 }
-{190}{Tu tono sarcástico no me gusta, extranjero.}{Tu tono sarcástico no me gusta, extranjera.}{}{}{}{ }
-{191}{No era mi intención ofender. ¿Puedo haceros una pregunta?}{}{5}{}{180}{ }
-{192}{Y a mí no me gusta tener tu aliento tan cerca de mí, perro.}{}{5}{}{132}{re-10 }
+{180}{Â¿CuÃ¡les son vuestras preguntas?}{Â¿CuÃ¡les son vuestras preguntas?}{}{}{}{ }
+{181}{Â¿Hay alguna aventura por estos lugares?}{}{5}{qb1071 1}{102}{ }
+{182}{Estoy buscando al Clan MontaÃ±a Negra. Â¿PodÃ©is ayudarme?}{}{5}{gf1036 0, lf2 0}{27}{lf2 1 }
+{183}{Â¿QuÃ© podÃ©is contarme sobre las mujeres nÃ³madas?}{}{5}{lf3 0, gf2135 1}{122}{lf3 1 }
+{190}{Tu tono sarcÃ¡stico no me gusta, extranjero.}{Tu tono sarcÃ¡stico no me gusta, extranjera.}{}{}{}{ }
+{191}{No era mi intenciÃ³n ofender. Â¿Puedo haceros una pregunta?}{}{5}{}{180}{ }
+{192}{Y a mÃ­ no me gusta tener tu aliento tan cerca de mÃ­, perro.}{}{5}{}{132}{re-10 }
 {193}{E:}{}{1}{}{0}{ }
-{200}{Ésa es la clase de actitud que apreciamos por aquí.}{Ésa es la clase de actitud que apreciamos por aquí.}{}{}{}{ }
+{200}{Ã‰sa es la clase de actitud que apreciamos por aquÃ­.}{Ã‰sa es la clase de actitud que apreciamos por aquÃ­.}{}{}{}{ }
 {201}{K:}{}{5}{}{180}{ }
 {202}{E:}{}{1}{}{0}{ }
-{210}{¡Tú mismo te lo has buscado, chico!}{¡Tú misma te lo has buscado, mujer!}{}{}{}{ }
+{210}{Â¡TÃº mismo te lo has buscado, chico!}{Â¡TÃº misma te lo has buscado, mujer!}{}{}{}{ }
 

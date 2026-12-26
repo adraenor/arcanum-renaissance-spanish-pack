@@ -1,33 +1,33 @@
-{1}{Hola. Bienvenido al Banco de Colinas Cubiertas.  ¿En qué puedo ayudaros hoy?}{Hola. Bienvenida al Banco de Colinas Cubiertas.  ¿En qué puedo ayudaros hoy?}{}{}{}{}
-{2}{Sólo pasaba por aquí, gracias. Buenos días.}{}{5}{}{0}{}
-{3}{Vengo a retirar fondos. ¡LAS MANOS BIEN ARRIBA!}{}{5}{qa1059 1, qu1060 0}{-7}{}
-{4}{Vengo a retirar fondos. ¡LAS MANOS BIEN ARRIBA!}{}{5}{qa1059 1, qa1060 1}{-7}{}
-{5}{Vengo a retirar fondos. ¡LAS MANOS BIEN ARRIBA!}{}{5}{qu1059 0, qa1060 1}{-7}{}
-{6}{Nada ...a-diós...}{}{-4}{}{0}{}
-{7}{¡Yo ROBAR BANCO!  ¡Arriba manos!}{}{-4}{qa1059 1, qu1060 0}{-7}{}
-{8}{¡Yo ROBAR BANCO!  ¡Arriba manos!}{}{-4}{qa1059 1, qa1060 1}{-7}{}
-{9}{¡Yo ROBAR BANCO!  ¡Arriba manos!}{}{-4}{qu1059 0, qa1060 1}{-7}{}
-{10}{[Se queda boquiabierta cuando ve la pistola.] Vale, lo que digáis. Por favor, coged la llave de la habitación de atrás. ¡La combinación de la caja fuerte es 12-03-70!  [Te entrega una llave, y luego susurra.]  Sólo os pido que no me hagáis daño.}{[Se queda boquiabierta cuando ve la pistola.] Vale, lo que digáis. Por favor, coged la llave de la habitación de atrás. ¡La combinación de la caja fuerte es 12-03-70!  [Te entrega una llave, y luego susurra.]  Sólo os pido que no me hagáis daño...}{}{}{}{rp-1049, rp1050}
-{11}{Una estupenda elección, señora.  Ahora quedaos bien quietecita y todo irá bien para vos...}{}{5}{}{-14}{gf2116 1, in -4409, gf2126 1}
-{12}{¡Graszcias, siñora!  ¡A-diós!}{}{-4}{}{-14}{gf2116 1, in -4409, gf2126 1}
-{13}{[La cajera te mira y sonríe con desdén.]  ¿Cómo vas a robarnos, con una gran espada o tal vez lanzando un hechizo?  Mira, hijo, si sales de aquí ahora mismo, ni siquiera le diré a los guardias la idiotez que estás cometiendo.}{[La cajera te mira y sonríe con desdén.]  ¿Cómo vas a robarnos, con una gran espada o tal vez lanzando un hechizo?  Mira, chica, si sales de aquí ahora mismo, ni siquiera le diré a los guardias la idiotez que estás cometiendo.}{}{}{}{}
-{14}{Comprendo.  Entonces, que pases un buen día.}{}{5}{}{0}{}
-{15}{Te arrepentirás de esto...}{}{5}{}{-25}{}
+{1}{Hola. Bienvenido al Banco de Colinas Cubiertas.  Â¿En quÃ© puedo ayudaros hoy?}{Hola. Bienvenida al Banco de Colinas Cubiertas.  Â¿En quÃ© puedo ayudaros hoy?}{}{}{}{}
+{2}{SÃ³lo pasaba por aquÃ­, gracias. Buenos dÃ­as.}{}{5}{}{0}{}
+{3}{Vengo a retirar fondos. Â¡LAS MANOS BIEN ARRIBA!}{}{5}{qa1059 1, qu1060 0}{-7}{}
+{4}{Vengo a retirar fondos. Â¡LAS MANOS BIEN ARRIBA!}{}{5}{qa1059 1, qa1060 1}{-7}{}
+{5}{Vengo a retirar fondos. Â¡LAS MANOS BIEN ARRIBA!}{}{5}{qu1059 0, qa1060 1}{-7}{}
+{6}{Nada ...a-diÃ³s...}{}{-4}{}{0}{}
+{7}{Â¡Yo ROBAR BANCO!  Â¡Arriba manos!}{}{-4}{qa1059 1, qu1060 0}{-7}{}
+{8}{Â¡Yo ROBAR BANCO!  Â¡Arriba manos!}{}{-4}{qa1059 1, qa1060 1}{-7}{}
+{9}{Â¡Yo ROBAR BANCO!  Â¡Arriba manos!}{}{-4}{qu1059 0, qa1060 1}{-7}{}
+{10}{[Se queda boquiabierta cuando ve la pistola.] Vale, lo que digÃ¡is. Por favor, coged la llave de la habitaciÃ³n de atrÃ¡s. Â¡La combinaciÃ³n de la caja fuerte es 12-03-70!  [Te entrega una llave, y luego susurra.]  SÃ³lo os pido que no me hagÃ¡is daÃ±o.}{[Se queda boquiabierta cuando ve la pistola.] Vale, lo que digÃ¡is. Por favor, coged la llave de la habitaciÃ³n de atrÃ¡s. Â¡La combinaciÃ³n de la caja fuerte es 12-03-70!  [Te entrega una llave, y luego susurra.]  SÃ³lo os pido que no me hagÃ¡is daÃ±o...}{}{}{}{rp-1049, rp1050}
+{11}{Una estupenda elecciÃ³n, seÃ±ora.  Ahora quedaos bien quietecita y todo irÃ¡ bien para vos...}{}{5}{}{-14}{gf2116 1, in -4409, gf2126 1}
+{12}{Â¡Graszcias, siÃ±ora!  Â¡A-diÃ³s!}{}{-4}{}{-14}{gf2116 1, in -4409, gf2126 1}
+{13}{[La cajera te mira y sonrÃ­e con desdÃ©n.]  Â¿CÃ³mo vas a robarnos, con una gran espada o tal vez lanzando un hechizo?  Mira, hijo, si sales de aquÃ­ ahora mismo, ni siquiera le dirÃ© a los guardias la idiotez que estÃ¡s cometiendo.}{[La cajera te mira y sonrÃ­e con desdÃ©n.]  Â¿CÃ³mo vas a robarnos, con una gran espada o tal vez lanzando un hechizo?  Mira, chica, si sales de aquÃ­ ahora mismo, ni siquiera le dirÃ© a los guardias la idiotez que estÃ¡s cometiendo.}{}{}{}{}
+{14}{Comprendo.  Entonces, que pases un buen dÃ­a.}{}{5}{}{0}{}
+{15}{Te arrepentirÃ¡s de esto...}{}{5}{}{-25}{}
 {16}{Uh... vale.  Yo marchar ahora.}{}{-4}{}{0}{}
-{17}{Yo machacar tú por esto...}{}{-4}{}{-25}{}
-{18}{¡Guardias!  ¡Guardias!  ¡Este hombre me está amenazando! }{Siento tener que hacer esto. ¡Guardias!  ¡Ocupaos de esta mujer!}{}{}{}{}
+{17}{Yo machacar tÃº por esto...}{}{-4}{}{-25}{}
+{18}{Â¡Guardias!  Â¡Guardias!  Â¡Este hombre me estÃ¡ amenazando! }{Siento tener que hacer esto. Â¡Guardias!  Â¡Ocupaos de esta mujer!}{}{}{}{}
 {19}{}{}{}{}{}{}
-{20}{¡Tú, cobarde hijo de perra!  ¡NADIE coge mi dinero! }{¡Tú, ramera cobarde!  ¡NADIE coge mi dinero!   ¡NADIE coge mi dinero! }{}{}{}{}
+{20}{Â¡TÃº, cobarde hijo de perra!  Â¡NADIE coge mi dinero! }{Â¡TÃº, ramera cobarde!  Â¡NADIE coge mi dinero!   Â¡NADIE coge mi dinero! }{}{}{}{}
 {21}{}{}{}{}{}{}
-{22}{¡Ladrón!  ¡Es el ladrón!  ¡Socorro!  ¡Auxilio!}{¡Ladrona!  ¡Es la ladrona!  ¡Socorro!  ¡Auxilio!}{}{}{}{}
+{22}{Â¡LadrÃ³n!  Â¡Es el ladrÃ³n!  Â¡Socorro!  Â¡Auxilio!}{Â¡Ladrona!  Â¡Es la ladrona!  Â¡Socorro!  Â¡Auxilio!}{}{}{}{}
 {23}{}{}{}{}{}{}
-{24}{¡MUCHÍSIMAS gracias!  ¡Sois un héroe!  ¿Hay algo más que pueda hacer por vos?}{¡MUCHÍSIMAS gracias!  ¡Sois una heroína!  ¿Hay algo más que pueda hacer por vos?}{}{}{}{lf3 1}
-{25}{Sólo pasaba por aquí, gracias.  Buenos días.}{}{5}{}{0}{}
-{26}{Vengo a retirar fondos. ¡LAS MANOS BIEN ARRIBA!}{}{5}{qa1059 1, qu1060 0}{-7}{}
-{27}{Vengo a retirar fondos. ¡LAS MANOS BIEN ARRIBA!}{}{5}{qa1059 1, qa1060 1}{-7}{}
-{28}{Vengo a retirar fondos. ¡LAS MANOS BIEN ARRIBA!}{}{5}{qu1059 0, qa1060 1}{-7}{}
-{29}{Nada ...a-diós...}{}{-4}{}{0}{}
-{30}{¡Yo ROBAR BANCO!  ¡Arriba manos!}{}{-4}{qa1059 1, qu1060 0}{-7}{}
-{31}{¡Yo ROBAR BANCO!  ¡Arriba manos!}{}{-4}{qa1059 1, qa1060 1}{-7}{}
-{32}{¡Yo ROBAR BANCO!  ¡Arriba manos!}{}{-4}{qu1059 0, qa1060 1}{-7}{}
+{24}{Â¡MUCHÃSIMAS gracias!  Â¡Sois un hÃ©roe!  Â¿Hay algo mÃ¡s que pueda hacer por vos?}{Â¡MUCHÃSIMAS gracias!  Â¡Sois una heroÃ­na!  Â¿Hay algo mÃ¡s que pueda hacer por vos?}{}{}{}{lf3 1}
+{25}{SÃ³lo pasaba por aquÃ­, gracias.  Buenos dÃ­as.}{}{5}{}{0}{}
+{26}{Vengo a retirar fondos. Â¡LAS MANOS BIEN ARRIBA!}{}{5}{qa1059 1, qu1060 0}{-7}{}
+{27}{Vengo a retirar fondos. Â¡LAS MANOS BIEN ARRIBA!}{}{5}{qa1059 1, qa1060 1}{-7}{}
+{28}{Vengo a retirar fondos. Â¡LAS MANOS BIEN ARRIBA!}{}{5}{qu1059 0, qa1060 1}{-7}{}
+{29}{Nada ...a-diÃ³s...}{}{-4}{}{0}{}
+{30}{Â¡Yo ROBAR BANCO!  Â¡Arriba manos!}{}{-4}{qa1059 1, qu1060 0}{-7}{}
+{31}{Â¡Yo ROBAR BANCO!  Â¡Arriba manos!}{}{-4}{qa1059 1, qa1060 1}{-7}{}
+{32}{Â¡Yo ROBAR BANCO!  Â¡Arriba manos!}{}{-4}{qu1059 0, qa1060 1}{-7}{}
 

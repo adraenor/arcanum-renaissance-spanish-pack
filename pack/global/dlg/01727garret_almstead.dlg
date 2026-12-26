@@ -1,236 +1,236 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{Saludos, señor.  ¿Sois el herrero del pueblo?}{}{5}{re 41, lf1 0}{23}{}
-{3}{Saludos, Garret.  ¿Puedes ayudarme en una cosa?}{}{5}{re 41, lf1 1}{33}{}
-{4}{Qué maleducado.  ¿Sois el herrero del pueblo?}{}{5}{re -40, lf1 0}{23}{}
-{5}{Eh... Sí.  ¿Puedo preguntarte algo, Garret?}{}{5}{re -40, lf1 1}{27}{}
-{6}{¿Todavía estás dispuesto a devolver la caja por 50 monedas, Garret?}{}{5}{lf4 1, qb1083 2}{134}{}
-{7}{Aquí están las 80 monedas que pedías por la caja, Garret.}{}{5}{lf5 1, qb1083 2}{154}{$$ -80}
-{8}{¿Lo has pensado mejor?  ¿Bajarás el precio de la caja fuerte?}{}{5}{lf6 1, qb1083 2}{138}{}
-{9}{¿Tú dar todavía caja por 50 monedas, Garret?}{}{-4}{lf4 1, qb1083 2}{134}{}
-{10}{Tomas.  Yo tener 80 monedas.  ¿Yo llevar caja para Sr. Hallaway?}{}{-4}{lf5 1, qb1083 2}{154}{$$ -80}
-{11}{¿Tú pensar más de eso?  ¿Tú bajar precios de caja dura?}{}{-4}{lf6 1, qb1083 2}{138}{}
-{12}{¿Tú herrero?}{}{-4}{re 41, lf1 0}{23}{}
-{13}{Epa, Garret...  ¿Yo preguntar tú algo?}{}{-4}{re 41, lf1 1}{33}{}
-{14}{¿Tú ser herrero, antipático?}{}{-4}{re -40, lf1 0}{23}{}
-{15}{¡Eh!  Ser maludecado, Garret...  ¿Yo poder preguntar algo?}{}{-4}{re -40, lf1 1}{27}{}
+{2}{Saludos, seÃ±or.  Â¿Sois el herrero del pueblo?}{}{5}{re 41, lf1 0}{23}{}
+{3}{Saludos, Garret.  Â¿Puedes ayudarme en una cosa?}{}{5}{re 41, lf1 1}{33}{}
+{4}{QuÃ© maleducado.  Â¿Sois el herrero del pueblo?}{}{5}{re -40, lf1 0}{23}{}
+{5}{Eh... SÃ­.  Â¿Puedo preguntarte algo, Garret?}{}{5}{re -40, lf1 1}{27}{}
+{6}{Â¿TodavÃ­a estÃ¡s dispuesto a devolver la caja por 50 monedas, Garret?}{}{5}{lf4 1, qb1083 2}{134}{}
+{7}{AquÃ­ estÃ¡n las 80 monedas que pedÃ­as por la caja, Garret.}{}{5}{lf5 1, qb1083 2}{154}{$$ -80}
+{8}{Â¿Lo has pensado mejor?  Â¿BajarÃ¡s el precio de la caja fuerte?}{}{5}{lf6 1, qb1083 2}{138}{}
+{9}{Â¿TÃº dar todavÃ­a caja por 50 monedas, Garret?}{}{-4}{lf4 1, qb1083 2}{134}{}
+{10}{Tomas.  Yo tener 80 monedas.  Â¿Yo llevar caja para Sr. Hallaway?}{}{-4}{lf5 1, qb1083 2}{154}{$$ -80}
+{11}{Â¿TÃº pensar mÃ¡s de eso?  Â¿TÃº bajar precios de caja dura?}{}{-4}{lf6 1, qb1083 2}{138}{}
+{12}{Â¿TÃº herrero?}{}{-4}{re 41, lf1 0}{23}{}
+{13}{Epa, Garret...  Â¿Yo preguntar tÃº algo?}{}{-4}{re 41, lf1 1}{33}{}
+{14}{Â¿TÃº ser herrero, antipÃ¡tico?}{}{-4}{re -40, lf1 0}{23}{}
+{15}{Â¡Eh!  Ser maludecado, Garret...  Â¿Yo poder preguntar algo?}{}{-4}{re -40, lf1 1}{27}{}
 {16}{I:}{}{1}{re -40, lf2 0}{0}{lf2 1, re -5}
 {17}{I:}{}{1}{re -40, lf2 1}{0}{co, fl 45}
-{18}{Me gustaría entrenarme como Hábil de Reparar.}{}{5}{tr12-1}{39}{et12 216}
-{19}{Yo querer ser Jábil Reparacosas.}{}{-4}{tr12-1}{39}{et12 216}
-{20}{Me gustaría entrenarme como Hábil en Abrir Cerraduras.}{}{5}{tr14-1}{39}{et14 193}
-{21}{Yo querer ser Jábil en Cerrasduras.}{}{-4}{tr14-1}{39}{et14 193}
+{18}{Me gustarÃ­a entrenarme como HÃ¡bil de Reparar.}{}{5}{tr12-1}{39}{et12 216}
+{19}{Yo querer ser JÃ¡bil Reparacosas.}{}{-4}{tr12-1}{39}{et12 216}
+{20}{Me gustarÃ­a entrenarme como HÃ¡bil en Abrir Cerraduras.}{}{5}{tr14-1}{39}{et14 193}
+{21}{Yo querer ser JÃ¡bil en Cerrasduras.}{}{-4}{tr14-1}{39}{et14 193}
 {22}{E:}{}{1}{}{0}{}
 {23}{Lo soy.  Me llamo Garret Almstead.}{Lo soy.  Me llamo Garret Almstead.}{}{}{}{lf1 1}
-{24}{¿Puedo haceros una pregunta?}{}{5}{}{27}{}
-{25}{¿Yo preguntar algo?}{}{-4}{}{27}{}
+{24}{Â¿Puedo haceros una pregunta?}{}{5}{}{27}{}
+{25}{Â¿Yo preguntar algo?}{}{-4}{}{27}{}
 {26}{E:}{}{1}{}{0}{}
-{27}{¿De qué se trata? Que sea rápido, no tengo todo el día.}{¿De qué se trata? Que sea rápido, no tengo todo el día.}{}{}{}{}
+{27}{Â¿De quÃ© se trata? Que sea rÃ¡pido, no tengo todo el dÃ­a.}{Â¿De quÃ© se trata? Que sea rÃ¡pido, no tengo todo el dÃ­a.}{}{}{}{}
 {28}{T:12, 14, 15}{}{1}{}{39}{}
 {29}{U:12}{}{1}{}{39}{}
-{30}{[Más]}{}{1}{}{46}{}
+{30}{[MÃ¡s]}{}{1}{}{46}{}
 {31}{B:}{}{1}{}{39}{}
 {32}{E:}{}{1}{}{0}{}
-{33}{En qué puedo ayudaros, @pcname@.}{En qué puedo ayudaros, @pcname@.}{}{}{}{}
+{33}{En quÃ© puedo ayudaros, @pcname@.}{En quÃ© puedo ayudaros, @pcname@.}{}{}{}{}
 {34}{T:12, 14, 15}{}{1}{}{39}{}
 {35}{U:12}{}{1}{}{39}{}
 {36}{B:}{}{1}{}{39}{}
-{37}{[Más]}{}{1}{}{46}{}
+{37}{[MÃ¡s]}{}{1}{}{46}{}
 {38}{E:}{}{1}{}{0}{}
-{39}{¿Qué más necesitáis?}{¿Qué más necesitáis?}{}{}{}{}
+{39}{Â¿QuÃ© mÃ¡s necesitÃ¡is?}{Â¿QuÃ© mÃ¡s necesitÃ¡is?}{}{}{}{}
 {40}{T:12, 14, 15}{}{1}{}{39}{}
 {41}{U:12}{}{1}{}{39}{}
-{42}{[Más]}{}{1}{}{46}{}
+{42}{[MÃ¡s]}{}{1}{}{46}{}
 {43}{B:}{}{1}{}{39}{}
 {44}{E:}{}{1}{}{0}{}
 {45}{I:}{I:}{}{}{}{}
-{46}{¿Algo más?}{¿Algo más?}{}{}{}{}
+{46}{Â¿Algo mÃ¡s?}{Â¿Algo mÃ¡s?}{}{}{}{}
 {47}{Acabo de estar en la posada hablando con el Sr. Hallaway...}{}{5}{qa1083 1, qb 1083 2}{70}{}
-{48}{Tengo entendido que vos estáis reteniendo algo propiedad del Sr. Hallaway, el posadero.}{}{5}{qa1083 1, qb 1083 2}{70}{}
-{49}{¿Cómo llegó a ser un semiorco el herrero del pueblo?}{}{5}{lf3 0}{55}{}
+{48}{Tengo entendido que vos estÃ¡is reteniendo algo propiedad del Sr. Hallaway, el posadero.}{}{5}{qa1083 1, qb 1083 2}{70}{}
+{49}{Â¿CÃ³mo llegÃ³ a ser un semiorco el herrero del pueblo?}{}{5}{lf3 0}{55}{}
 {50}{C:}{}{1}{}{39}{}
 {51}{Yo estar hablando con Sr. Hallaway en posada...}{}{-4}{qa1083 1, qb 1083 2}{70}{}
-{52}{¡Sr. Hallaway decir tú quedar con cosa suya!}{}{-4}{qa1083 1, qb 1083 2}{70}{}
-{53}{¿Cómo semiorco llegar a ser herrero?}{}{-4}{lf3 0}{55}{}
+{52}{Â¡Sr. Hallaway decir tÃº quedar con cosa suya!}{}{-4}{qa1083 1, qb 1083 2}{70}{}
+{53}{Â¿CÃ³mo semiorco llegar a ser herrero?}{}{-4}{lf3 0}{55}{}
 {54}{[Volver]}{}{1}{}{39}{}
-{55}{Me lo preguntan muchas veces.  Me abandonaron de niño.  Pasé varios años viviendo en la calle, hurgando en la basura y robando lo que necesitaba para sobrevivir.  Nunca me quedaba mucho tiempo en el mismo sitio... hasta que llegué a Raíz Negra.}{Me lo preguntan muchas veces.  Me abandonaron de niño.  Pasé varios años viviendo en la calle, hurgando en la basura y robando lo que necesitaba para sobrevivir.  Nunca me quedaba mucho tiempo en el mismo sitio... hasta que llegué a Raíz Negra.}{}{}{}{}
-{57}{¿Y qué fue diferente en Raíz Negra?}{}{5}{}{60}{}
-{58}{¿Qué pasar cuando tú llegar aquí?}{}{-4}{}{60}{}
+{55}{Me lo preguntan muchas veces.  Me abandonaron de niÃ±o.  PasÃ© varios aÃ±os viviendo en la calle, hurgando en la basura y robando lo que necesitaba para sobrevivir.  Nunca me quedaba mucho tiempo en el mismo sitio... hasta que lleguÃ© a RaÃ­z Negra.}{Me lo preguntan muchas veces.  Me abandonaron de niÃ±o.  PasÃ© varios aÃ±os viviendo en la calle, hurgando en la basura y robando lo que necesitaba para sobrevivir.  Nunca me quedaba mucho tiempo en el mismo sitio... hasta que lleguÃ© a RaÃ­z Negra.}{}{}{}{}
+{57}{Â¿Y quÃ© fue diferente en RaÃ­z Negra?}{}{5}{}{60}{}
+{58}{Â¿QuÃ© pasar cuando tÃº llegar aquÃ­?}{}{-4}{}{60}{}
 {59}{E:}{}{1}{}{0}{}
-{60}{El antiguo herrero, Gurney, no tenía hijos.  Pero quería que alguien siguiera con el negocio después de él.  Así que le di pena y me hizo su aprendiz.  Me hizo trabajar duro, muchas horas.  Aun así, era un hombre justo.  Murió hace unos años... todavía le echo de menos.}{El antiguo herrero, Gurney, no tenía hijos.  Pero quería que alguien siguiera con el negocio después de él.  Así que le di pena y me hizo su aprendiz.  Me hizo trabajar duro, muchas horas.  Aun así, era un hombre justo.  Murió hace unos años... todavía le echo de menos.}{}{}{}{}
-{61}{Sí, bueno, la gente se muere.  Qué vamos a hacer.  Tengo otra pregunta...}{}{5}{}{39}{re -5, lf3 1}
-{62}{Una historia muy interesante.  ¿Puedo preguntarte algo más?}{}{5}{}{39}{lf3 1}
-{63}{¡Vaya!  Habéis tenido una vida dura. Lamento vuestra pérdida, por cierto.}{}{5}{}{67}{re +10, lf3 1}
-{64}{Eh... Así ser cosas. ¿Yo preguntar otro cosa?}{}{-4}{}{39}{re -5, lf3 1}
-{65}{Eso sonar que vida dura.  Yo sentir él morir.  Yo saber que tú sentir triste...}{}{-4}{}{67}{re +10, lf3 1}
+{60}{El antiguo herrero, Gurney, no tenÃ­a hijos.  Pero querÃ­a que alguien siguiera con el negocio despuÃ©s de Ã©l.  AsÃ­ que le di pena y me hizo su aprendiz.  Me hizo trabajar duro, muchas horas.  Aun asÃ­, era un hombre justo.  MuriÃ³ hace unos aÃ±os... todavÃ­a le echo de menos.}{El antiguo herrero, Gurney, no tenÃ­a hijos.  Pero querÃ­a que alguien siguiera con el negocio despuÃ©s de Ã©l.  AsÃ­ que le di pena y me hizo su aprendiz.  Me hizo trabajar duro, muchas horas.  Aun asÃ­, era un hombre justo.  MuriÃ³ hace unos aÃ±os... todavÃ­a le echo de menos.}{}{}{}{}
+{61}{SÃ­, bueno, la gente se muere.  QuÃ© vamos a hacer.  Tengo otra pregunta...}{}{5}{}{39}{re -5, lf3 1}
+{62}{Una historia muy interesante.  Â¿Puedo preguntarte algo mÃ¡s?}{}{5}{}{39}{lf3 1}
+{63}{Â¡Vaya!  HabÃ©is tenido una vida dura. Lamento vuestra pÃ©rdida, por cierto.}{}{5}{}{67}{re +10, lf3 1}
+{64}{Eh... AsÃ­ ser cosas. Â¿Yo preguntar otro cosa?}{}{-4}{}{39}{re -5, lf3 1}
+{65}{Eso sonar que vida dura.  Yo sentir Ã©l morir.  Yo saber que tÃº sentir triste...}{}{-4}{}{67}{re +10, lf3 1}
 {66}{E:}{}{1}{}{0}{lf3 1}
-{67}{Sabéis una cosa...  A la mayoría de la gente yo les importo un carajo...  Siempre hablando de mí como un mestizo cabrón y cosas así.  Algunos incluso me lo dicen a la cara.  Es insólito que a algunos realmente les importe lo suficiente como para decir alguna palabra amable.  Gracias.  Tened...  Tomad esto.  Es algo que hice.  Un regalo por vuestra gentileza.}{Sabéis una cosa...  A la mayoría de la gente yo les importo un carajo...  Siempre hablando de mí como un mestizo cabrón y cosas así.  Algunos incluso me lo dicen a la cara.  Es insólito que a algunos realmente les importe lo suficiente como para decir alguna palabra amable.  Gracias.  Tened...  Tomad esto.  Es algo que hice.  Un regalo por vuestra gentileza.}{}{}{}{in -2824}
-{68}{Oh...  ¡Gracias!  ¿Puedo preguntaros algo más?}{}{5}{}{39}{}
-{69}{¡Oh!  Graszcias!  ¿Yo preguntar algo más?}{}{-4}{}{39}{}
-{70}{¡Ese despilfarrador!  Apuesto a que os lo ha dicho todo sobre que yo trato de cobrarle de más por su preciosa caja de caudales, ¿verdad?  Tiene el sitio mejor del pueblo y quiere protestar unas cuantas monedas...}{¡Ese despilfarrador!  Apuesto a que os lo ha dicho todo sobre que yo trato de cobrarle de más por su preciosa caja de caudales, ¿verdad?  Tiene el sitio mejor del pueblo y quiere protestar unas cuantas monedas...}{}{}{}{}
-{71}{Sí que mencionó el incidente.  ¿Podéis contarme qué ocurrió?}{}{5}{}{75}{}
-{72}{¿Así que él os trajo la caja fuerte a vos?}{}{5}{}{75}{}
-{73}{Sí.  Él contar yo.  Él decir traer tú caja, y tú quedar.}{}{-4}{}{75}{}
+{67}{SabÃ©is una cosa...  A la mayorÃ­a de la gente yo les importo un carajo...  Siempre hablando de mÃ­ como un mestizo cabrÃ³n y cosas asÃ­.  Algunos incluso me lo dicen a la cara.  Es insÃ³lito que a algunos realmente les importe lo suficiente como para decir alguna palabra amable.  Gracias.  Tened...  Tomad esto.  Es algo que hice.  Un regalo por vuestra gentileza.}{SabÃ©is una cosa...  A la mayorÃ­a de la gente yo les importo un carajo...  Siempre hablando de mÃ­ como un mestizo cabrÃ³n y cosas asÃ­.  Algunos incluso me lo dicen a la cara.  Es insÃ³lito que a algunos realmente les importe lo suficiente como para decir alguna palabra amable.  Gracias.  Tened...  Tomad esto.  Es algo que hice.  Un regalo por vuestra gentileza.}{}{}{}{in -2824}
+{68}{Oh...  Â¡Gracias!  Â¿Puedo preguntaros algo mÃ¡s?}{}{5}{}{39}{}
+{69}{Â¡Oh!  Graszcias!  Â¿Yo preguntar algo mÃ¡s?}{}{-4}{}{39}{}
+{70}{Â¡Ese despilfarrador!  Apuesto a que os lo ha dicho todo sobre que yo trato de cobrarle de mÃ¡s por su preciosa caja de caudales, Â¿verdad?  Tiene el sitio mejor del pueblo y quiere protestar unas cuantas monedas...}{Â¡Ese despilfarrador!  Apuesto a que os lo ha dicho todo sobre que yo trato de cobrarle de mÃ¡s por su preciosa caja de caudales, Â¿verdad?  Tiene el sitio mejor del pueblo y quiere protestar unas cuantas monedas...}{}{}{}{}
+{71}{SÃ­ que mencionÃ³ el incidente.  Â¿PodÃ©is contarme quÃ© ocurriÃ³?}{}{5}{}{75}{}
+{72}{Â¿AsÃ­ que Ã©l os trajo la caja fuerte a vos?}{}{5}{}{75}{}
+{73}{SÃ­.  Ã‰l contar yo.  Ã‰l decir traer tÃº caja, y tÃº quedar.}{}{-4}{}{75}{}
 {74}{E:}{}{1}{}{0}{}
-{75}{Me trajo a reparar su caja.  Me dijo que el pestillo estaba atascado y me pidió que lo arreglara. Le di un presupuesto de 50 monedas.  Mientras la tuve aquí, me di cuenta que las bisagras estaban mal, así que las cambié, y una de las piezas de las esquinas estaba descascarillada, así que la arreglé.  El precio final alcanzó las 137 monedas.}{Me trajo a reparar su caja.  Me dijo que el pestillo estaba atascado y me pidió que lo arreglara. Le di un presupuesto de 50 monedas.  Mientras la tuve aquí, me di cuenta que las bisagras estaban mal, así que las cambié, y una de las piezas de las esquinas estaba descascarillada, así que la arreglé.  El precio final alcanzó las 137 monedas.}{}{}{}{}
-{76}{¿Así que reparasteis cosas que él no os había pedido?}{}{5}{}{82}{}
-{77}{Él no estaba de acuerdo con esos cambios, ¿no?}{}{5}{}{82}{}
-{78}{A mí me suena como si intentarais timarle...}{}{5}{}{82}{}
-{79}{¿Tú arreglar cosas que él no pedir?}{}{-4}{}{82}{}
-{80}{Yo creer tú intentar timo...}{}{-4}{}{82}{}
+{75}{Me trajo a reparar su caja.  Me dijo que el pestillo estaba atascado y me pidiÃ³ que lo arreglara. Le di un presupuesto de 50 monedas.  Mientras la tuve aquÃ­, me di cuenta que las bisagras estaban mal, asÃ­ que las cambiÃ©, y una de las piezas de las esquinas estaba descascarillada, asÃ­ que la arreglÃ©.  El precio final alcanzÃ³ las 137 monedas.}{Me trajo a reparar su caja.  Me dijo que el pestillo estaba atascado y me pidiÃ³ que lo arreglara. Le di un presupuesto de 50 monedas.  Mientras la tuve aquÃ­, me di cuenta que las bisagras estaban mal, asÃ­ que las cambiÃ©, y una de las piezas de las esquinas estaba descascarillada, asÃ­ que la arreglÃ©.  El precio final alcanzÃ³ las 137 monedas.}{}{}{}{}
+{76}{Â¿AsÃ­ que reparasteis cosas que Ã©l no os habÃ­a pedido?}{}{5}{}{82}{}
+{77}{Ã‰l no estaba de acuerdo con esos cambios, Â¿no?}{}{5}{}{82}{}
+{78}{A mÃ­ me suena como si intentarais timarle...}{}{5}{}{82}{}
+{79}{Â¿TÃº arreglar cosas que Ã©l no pedir?}{}{-4}{}{82}{}
+{80}{Yo creer tÃº intentar timo...}{}{-4}{}{82}{}
 {81}{E:}{}{1}{}{0}{}
-{82}{Escuchadme.  Cuando yo hago algo, lo hago bien.  Él conoce la calidad de mi trabajo.  ¡Si me trajera las cosas cuando empiezan a estropearse, no costaría tanto arreglarlas después!  ¡Hasta que pague, esto se va a quedar aquí guardada en mi tienda!}{Escuchadme.  Cuando yo hago algo, lo hago bien.  Él conoce la calidad de mi trabajo.  ¡Si me trajera las cosas cuando empiezan a estropearse, no costaría tanto arreglarlas después!  ¡Hasta que pague, esto se va a quedar aquí guardada en mi tienda!}{}{}{}{}
-{83}{¿El Sr. Hallaway ha sido un buen cliente todos estos años?}{}{5}{ch 7}{94}{}
-{84}{¿El Sr. Hallaway ha sido un buen cliente todos estos años?}{}{5}{ch -6}{157}{}
-{85}{[Intimidando]  Creo que será mejor que le devolváis la caja... ahora.}{}{5}{na -50}{177}{re -5}
-{86}{[Intimidando]  Creo que será mejor que le devolváis la caja... ahora.}{}{5}{na 49}{138}{}
-{87}{Quiero esa caja...  ¿Voy a tener que recurrir a la violencia...?}{}{5}{na -50}{177}{re -5}
-{88}{¿Sr. Hallaway ser cliente bueno mucho tiempo?}{}{-4}{ch 7}{94}{}
-{89}{¿Sr. Hallaway ser cliente bueno mucho tiempo?}{}{-4}{ch -6}{157}{}
-{90}{[Intimidando]  Yo pensar tú mejor devolver caja... ahora.}{}{-4}{na -50}{177}{re -5}
-{91}{[Intimidando]  Yo pensar tú mejor devolver caja... ahora.}{}{-4}{na 49}{138}{}
-{92}{Yo querer esa caja.  ¿Tú dar, o tú querer yo hacer daño?}{}{-4}{na -50}{177}{re -5}
+{82}{Escuchadme.  Cuando yo hago algo, lo hago bien.  Ã‰l conoce la calidad de mi trabajo.  Â¡Si me trajera las cosas cuando empiezan a estropearse, no costarÃ­a tanto arreglarlas despuÃ©s!  Â¡Hasta que pague, esto se va a quedar aquÃ­ guardada en mi tienda!}{Escuchadme.  Cuando yo hago algo, lo hago bien.  Ã‰l conoce la calidad de mi trabajo.  Â¡Si me trajera las cosas cuando empiezan a estropearse, no costarÃ­a tanto arreglarlas despuÃ©s!  Â¡Hasta que pague, esto se va a quedar aquÃ­ guardada en mi tienda!}{}{}{}{}
+{83}{Â¿El Sr. Hallaway ha sido un buen cliente todos estos aÃ±os?}{}{5}{ch 7}{94}{}
+{84}{Â¿El Sr. Hallaway ha sido un buen cliente todos estos aÃ±os?}{}{5}{ch -6}{157}{}
+{85}{[Intimidando]  Creo que serÃ¡ mejor que le devolvÃ¡is la caja... ahora.}{}{5}{na -50}{177}{re -5}
+{86}{[Intimidando]  Creo que serÃ¡ mejor que le devolvÃ¡is la caja... ahora.}{}{5}{na 49}{138}{}
+{87}{Quiero esa caja...  Â¿Voy a tener que recurrir a la violencia...?}{}{5}{na -50}{177}{re -5}
+{88}{Â¿Sr. Hallaway ser cliente bueno mucho tiempo?}{}{-4}{ch 7}{94}{}
+{89}{Â¿Sr. Hallaway ser cliente bueno mucho tiempo?}{}{-4}{ch -6}{157}{}
+{90}{[Intimidando]  Yo pensar tÃº mejor devolver caja... ahora.}{}{-4}{na -50}{177}{re -5}
+{91}{[Intimidando]  Yo pensar tÃº mejor devolver caja... ahora.}{}{-4}{na 49}{138}{}
+{92}{Yo querer esa caja.  Â¿TÃº dar, o tÃº querer yo hacer daÃ±o?}{}{-4}{na -50}{177}{re -5}
 {93}{E:}{}{1}{}{0}{}
-{94}{Bueno.  Sí.  Lo ha sido.  Me trae cosas regularmente.  Siempre paga deprisa.  Tiene bastante dinero, ya sabéis.}{Bueno.  Sí.  Lo ha sido.  Me trae cosas regularmente.  Siempre paga deprisa.  Tiene bastante dinero, ya sabéis.}{}{}{}{}
-{95}{¿Os ha ayudado alguna vez? ¿Os envía otros clientes?}{}{5}{ch 11}{100}{}
-{96}{¿Entonces, tenerle enfadado podría perjudicar realmente a vuestro negocio?}{}{5}{ch -10}{104}{}
-{97}{¿Él ayudar tú?  ¿Dar trabajo de gente de la posada para tú?}{}{-4}{ch 11}{100}{}
-{98}{¿Tonces si él enfadar con tú, eso perjuidiciar, no solo él?}{}{-4}{ch -10}{104}{}
+{94}{Bueno.  SÃ­.  Lo ha sido.  Me trae cosas regularmente.  Siempre paga deprisa.  Tiene bastante dinero, ya sabÃ©is.}{Bueno.  SÃ­.  Lo ha sido.  Me trae cosas regularmente.  Siempre paga deprisa.  Tiene bastante dinero, ya sabÃ©is.}{}{}{}{}
+{95}{Â¿Os ha ayudado alguna vez? Â¿Os envÃ­a otros clientes?}{}{5}{ch 11}{100}{}
+{96}{Â¿Entonces, tenerle enfadado podrÃ­a perjudicar realmente a vuestro negocio?}{}{5}{ch -10}{104}{}
+{97}{Â¿Ã‰l ayudar tÃº?  Â¿Dar trabajo de gente de la posada para tÃº?}{}{-4}{ch 11}{100}{}
+{98}{Â¿Tonces si Ã©l enfadar con tÃº, eso perjuidiciar, no solo Ã©l?}{}{-4}{ch -10}{104}{}
 {99}{E:}{}{1}{}{0}{}
-{100}{Pues ahora que lo mencionáis...  Si sus clientes necesitan que se les arregle algo, siempre me los envía a mí en seguida.}{Pues ahora que lo mencionáis...  Si sus clientes necesitan que se les arregle algo, siempre me los envía a mí en seguida.}{}{}{}{}
-{101}{¿Entonces, tenerle enfadado podría perjudicar realmente a vuestro negocio?}{}{5}{}{104}{}
-{102}{¿Tonces si él enfadar con tú, eso perjuidiciar, no solo él?}{}{-4}{}{104}{}
+{100}{Pues ahora que lo mencionÃ¡is...  Si sus clientes necesitan que se les arregle algo, siempre me los envÃ­a a mÃ­ en seguida.}{Pues ahora que lo mencionÃ¡is...  Si sus clientes necesitan que se les arregle algo, siempre me los envÃ­a a mÃ­ en seguida.}{}{}{}{}
+{101}{Â¿Entonces, tenerle enfadado podrÃ­a perjudicar realmente a vuestro negocio?}{}{5}{}{104}{}
+{102}{Â¿Tonces si Ã©l enfadar con tÃº, eso perjuidiciar, no solo Ã©l?}{}{-4}{}{104}{}
 {103}{E:}{}{1}{}{0}{}
-{104}{Humm.   Supongo que tenéis razón.  Tal vez sería mejor arreglar las cosas con él.  ¿Cómo suponéis que podría hacerlo?}{Humm.   Supongo que tenéis razón.  Tal vez sería mejor arreglar las cosas con él.  ¿Cómo suponéis que podría hacerlo?}{}{}{}{}
-{105}{Bien.  Lo primero, ¿por qué no me dejáis que le devuelva esta caja?}{}{5}{}{108}{}
-{106}{Yo creer que si tú devolver caja, él estar contento otra vez.}{}{-4}{}{108}{}
+{104}{Humm.   Supongo que tenÃ©is razÃ³n.  Tal vez serÃ­a mejor arreglar las cosas con Ã©l.  Â¿CÃ³mo suponÃ©is que podrÃ­a hacerlo?}{Humm.   Supongo que tenÃ©is razÃ³n.  Tal vez serÃ­a mejor arreglar las cosas con Ã©l.  Â¿CÃ³mo suponÃ©is que podrÃ­a hacerlo?}{}{}{}{}
+{105}{Bien.  Lo primero, Â¿por quÃ© no me dejÃ¡is que le devuelva esta caja?}{}{5}{}{108}{}
+{106}{Yo creer que si tÃº devolver caja, Ã©l estar contento otra vez.}{}{-4}{}{108}{}
 {107}{E:}{}{1}{}{0}{}
-{108}{¡¿Gratis?!}{¡¿Gratis?!}{}{}{}{}
-{109}{Sería una muestra de buena voluntad.  Vos no queréis perderle...}{}{5}{ch 15}{146}{re +5}
-{110}{Sería una muestra de buena voluntad.  Vos no queréis perderle...}{}{5}{ch -14}{114}{re -5}
-{111}{Hacer tú quedar bien.  Tú no querer él no volver... ¿No?}{}{-4}{ch 15}{146}{re +5}
-{112}{Hacer tú quedar bien.  Tú no querer él no volver... ¿No?}{}{-4}{ch -14}{114}{re -5}
+{108}{Â¡Â¿Gratis?!}{Â¡Â¿Gratis?!}{}{}{}{}
+{109}{SerÃ­a una muestra de buena voluntad.  Vos no querÃ©is perderle...}{}{5}{ch 15}{146}{re +5}
+{110}{SerÃ­a una muestra de buena voluntad.  Vos no querÃ©is perderle...}{}{5}{ch -14}{114}{re -5}
+{111}{Hacer tÃº quedar bien.  TÃº no querer Ã©l no volver... Â¿No?}{}{-4}{ch 15}{146}{re +5}
+{112}{Hacer tÃº quedar bien.  TÃº no querer Ã©l no volver... Â¿No?}{}{-4}{ch -14}{114}{re -5}
 {113}{E:}{}{1}{}{0}{}
-{114}{¡De ninguna manera voy a dejar sin cobrar todo ese trabajo!  ¡No me importa si le pierdo como cliente!}{¡De ninguna manera voy a dejar sin cobrar todo ese trabajo!  ¡No me importa si le pierdo como cliente!}{}{}{}{}
-{115}{Entiendo.  ¿Y si sólo le cobráis las 50 iniciales?}{}{5}{ch 11}{134}{}
-{116}{Entiendo.  ¿Y si sólo le cobráis las 50 iniciales?}{}{5}{ch 7, ch -10}{122}{re -5}
-{117}{Entiendo.  ¿Y si sólo le cobráis las 50 iniciales?}{}{5}{ch -6}{138}{re -10}
-{118}{Está bien.  ¿Y si tú solo pedir 50 monedas como tú decir primero?}{}{-4}{ch 11}{134}{}
-{119}{Está bien.  ¿Y si tú solo pedir 50 monedas como tú decir primero?}{}{-4}{ch 7, ch -10}{122}{re -5}
-{120}{Está bien.  ¿Y si tú solo pedir 50 monedas como tú decir primero?}{}{-4}{ch -6}{138}{re -10}
+{114}{Â¡De ninguna manera voy a dejar sin cobrar todo ese trabajo!  Â¡No me importa si le pierdo como cliente!}{Â¡De ninguna manera voy a dejar sin cobrar todo ese trabajo!  Â¡No me importa si le pierdo como cliente!}{}{}{}{}
+{115}{Entiendo.  Â¿Y si sÃ³lo le cobrÃ¡is las 50 iniciales?}{}{5}{ch 11}{134}{}
+{116}{Entiendo.  Â¿Y si sÃ³lo le cobrÃ¡is las 50 iniciales?}{}{5}{ch 7, ch -10}{122}{re -5}
+{117}{Entiendo.  Â¿Y si sÃ³lo le cobrÃ¡is las 50 iniciales?}{}{5}{ch -6}{138}{re -10}
+{118}{EstÃ¡ bien.  Â¿Y si tÃº solo pedir 50 monedas como tÃº decir primero?}{}{-4}{ch 11}{134}{}
+{119}{EstÃ¡ bien.  Â¿Y si tÃº solo pedir 50 monedas como tÃº decir primero?}{}{-4}{ch 7, ch -10}{122}{re -5}
+{120}{EstÃ¡ bien.  Â¿Y si tÃº solo pedir 50 monedas como tÃº decir primero?}{}{-4}{ch -6}{138}{re -10}
 {121}{E:}{}{1}{}{0}{}
-{122}{Eso no va a ocurrir.  Me pasé demasiado tiempo trabajando en su caja fuerte.  Incluso perdí un trabajo, reparar el carro del Sr. Werther, sólo para poder acabarla a tiempo...  Desde luego, me disgustaría mucho perderle como cliente.  ¿Qué tal si rebajo el precio a 80 monedas?}{Eso no va a ocurrir.  Me pasé demasiado tiempo trabajando en su caja fuerte.  Incluso perdí un trabajo, reparar el carro del Sr. Werther, sólo para poder acabarlo a tiempo...  Desde luego, me disgustaría mucho perderle como cliente.  ¿Qué tal si rebajo el precio a 80 monedas?}{}{}{}{lf5 1}
-{123}{Eso es más razonable.  Aquí está el dinero.  Le llevaré la caja.}{}{5}{$$80}{154}{$$ -80}
-{124}{¡Eso es muchísimo dinero!  ¡No lo aceptará ni en sueños!}{}{5}{}{128}{}
+{122}{Eso no va a ocurrir.  Me pasÃ© demasiado tiempo trabajando en su caja fuerte.  Incluso perdÃ­ un trabajo, reparar el carro del Sr. Werther, sÃ³lo para poder acabarla a tiempo...  Desde luego, me disgustarÃ­a mucho perderle como cliente.  Â¿QuÃ© tal si rebajo el precio a 80 monedas?}{Eso no va a ocurrir.  Me pasÃ© demasiado tiempo trabajando en su caja fuerte.  Incluso perdÃ­ un trabajo, reparar el carro del Sr. Werther, sÃ³lo para poder acabarlo a tiempo...  Desde luego, me disgustarÃ­a mucho perderle como cliente.  Â¿QuÃ© tal si rebajo el precio a 80 monedas?}{}{}{}{lf5 1}
+{123}{Eso es mÃ¡s razonable.  AquÃ­ estÃ¡ el dinero.  Le llevarÃ© la caja.}{}{5}{$$80}{154}{$$ -80}
+{124}{Â¡Eso es muchÃ­simo dinero!  Â¡No lo aceptarÃ¡ ni en sueÃ±os!}{}{5}{}{128}{}
 {125}{Eso ser mejor precio.  Tomar.  Yo tener monedas.  Yo devolver caja.}{}{-4}{$$80}{154}{$$ -80}
-{126}{¡Ser muy mucho!  ¡Él no pagar eso!}{}{-4}{}{128}{}
+{126}{Â¡Ser muy mucho!  Â¡Ã‰l no pagar eso!}{}{-4}{}{128}{}
 {127}{E:}{}{1}{}{0}{}
-{128}{¡Entonces supongo que he adquirido una caja fuerte antigua!  ¡Adiós!}{¡Entonces supongo que he adquirido una caja fuerte antigua!  ¡Adiós!}{}{}{}{}
-{129}{¡Esperad!  80 estará bien.  Tomad.  Coged el dinero, yo le llevaré la caja.}{}{5}{$$80}{154}{$$ -80}
-{130}{¡Dame esa caja, Garret!}{}{5}{}{138}{}
-{131}{¡Esperar!  Yo dar 80.  Tomar.  Yo llevar caja para él.}{}{-4}{$$80}{154}{$$ -80}
-{132}{¡Tú dar esa caja, Garret!}{}{-4}{}{138}{}
+{128}{Â¡Entonces supongo que he adquirido una caja fuerte antigua!  Â¡AdiÃ³s!}{Â¡Entonces supongo que he adquirido una caja fuerte antigua!  Â¡AdiÃ³s!}{}{}{}{}
+{129}{Â¡Esperad!  80 estarÃ¡ bien.  Tomad.  Coged el dinero, yo le llevarÃ© la caja.}{}{5}{$$80}{154}{$$ -80}
+{130}{Â¡Dame esa caja, Garret!}{}{5}{}{138}{}
+{131}{Â¡Esperar!  Yo dar 80.  Tomar.  Yo llevar caja para Ã©l.}{}{-4}{$$80}{154}{$$ -80}
+{132}{Â¡TÃº dar esa caja, Garret!}{}{-4}{}{138}{}
 {133}{E:}{}{1}{}{0}{}
-{134}{...Supongo que podría dejarla por eso.  Ya perdí un trabajo acabándola...  me fastidiaría mucho perder también este dinero.  Pero me imagino que sería mucho peor perder al Sr. Hallaway como cliente.  Sí.  Se la devolveré si consigo las 50 monedas de las que hablamos al principio.}{...Supongo que podría dejarla por eso.  Ya perdí un trabajo acabándola...  me fastidiaría mucho perder también este dinero.  Pero me imagino que sería mucho peor perder al Sr. Hallaway como cliente.  Sí.  Se la devolveré si consigo las 50 monedas de las que hablamos al principio.}{}{}{}{lf4 1}
-{135}{Seguro que estará de acuerdo.  Tomad.  Tengo el dinero.  Le llevaré la caja.}{}{5}{$$50}{154}{$$ -50}
-{136}{Yo apostar eso hacer él contento.  Yo tener monedas.  Yo devolver caja.}{}{-4}{$$50}{154}{$$ -50}
+{134}{...Supongo que podrÃ­a dejarla por eso.  Ya perdÃ­ un trabajo acabÃ¡ndola...  me fastidiarÃ­a mucho perder tambiÃ©n este dinero.  Pero me imagino que serÃ­a mucho peor perder al Sr. Hallaway como cliente.  SÃ­.  Se la devolverÃ© si consigo las 50 monedas de las que hablamos al principio.}{...Supongo que podrÃ­a dejarla por eso.  Ya perdÃ­ un trabajo acabÃ¡ndola...  me fastidiarÃ­a mucho perder tambiÃ©n este dinero.  Pero me imagino que serÃ­a mucho peor perder al Sr. Hallaway como cliente.  SÃ­.  Se la devolverÃ© si consigo las 50 monedas de las que hablamos al principio.}{}{}{}{lf4 1}
+{135}{Seguro que estarÃ¡ de acuerdo.  Tomad.  Tengo el dinero.  Le llevarÃ© la caja.}{}{5}{$$50}{154}{$$ -50}
+{136}{Yo apostar eso hacer Ã©l contento.  Yo tener monedas.  Yo devolver caja.}{}{-4}{$$50}{154}{$$ -50}
 {137}{E:}{}{1}{}{0}{}
-{138}{¡Ja!  Creo que no.  Decidle a ese agarrado que cuando quiera su caja, puede venir a pagarme las 137 monedas... ¡Más los intereses!  ¡Decídselo!}{¡Ja!  Creo que no.  Decidle a ese agarrado que cuando quiera su caja, puede venir a pagarme las 137 monedas... ¡Más los intereses!  ¡Decídselo!}{}{}{}{lf6 1, lf5 0, lf4 0}
-{139}{Te lo advertí...  ¡Ha llegado tu hora!}{}{5}{}{}{co, fl 45}
-{140}{¡Tomad!  Pagaré.  ¡Esto es ridículo!  ¡Ahí van 140!  [Le pagas.]}{}{5}{$$140}{171}{$$-140}
-{141}{[Intimidando]  Creo que será mejor que le devolváis la caja... ahora.}{}{5}{na -50}{177}{re -5}
-{142}{[Intimidando]  Creo que será mejor que le devolváis la caja... ahora.}{}{5}{na 49}{165}{re -5}
-{143}{¡Ya estar bien!  ¡Ahora yo matar tú y coger caja!  Istúpido Garret...}{}{-4}{}{}{co, fl 45}
-{144}{¡Tomar!  Coger dineros.  Yo devolver.  ¡Aquí haber 140!  [Le pagas.]}{}{-4}{$$140}{171}{$$-140}
+{138}{Â¡Ja!  Creo que no.  Decidle a ese agarrado que cuando quiera su caja, puede venir a pagarme las 137 monedas... Â¡MÃ¡s los intereses!  Â¡DecÃ­dselo!}{Â¡Ja!  Creo que no.  Decidle a ese agarrado que cuando quiera su caja, puede venir a pagarme las 137 monedas... Â¡MÃ¡s los intereses!  Â¡DecÃ­dselo!}{}{}{}{lf6 1, lf5 0, lf4 0}
+{139}{Te lo advertÃ­...  Â¡Ha llegado tu hora!}{}{5}{}{}{co, fl 45}
+{140}{Â¡Tomad!  PagarÃ©.  Â¡Esto es ridÃ­culo!  Â¡AhÃ­ van 140!  [Le pagas.]}{}{5}{$$140}{171}{$$-140}
+{141}{[Intimidando]  Creo que serÃ¡ mejor que le devolvÃ¡is la caja... ahora.}{}{5}{na -50}{177}{re -5}
+{142}{[Intimidando]  Creo que serÃ¡ mejor que le devolvÃ¡is la caja... ahora.}{}{5}{na 49}{165}{re -5}
+{143}{Â¡Ya estar bien!  Â¡Ahora yo matar tÃº y coger caja!  IstÃºpido Garret...}{}{-4}{}{}{co, fl 45}
+{144}{Â¡Tomar!  Coger dineros.  Yo devolver.  Â¡AquÃ­ haber 140!  [Le pagas.]}{}{-4}{$$140}{171}{$$-140}
 {145}{F:}{}{1}{}{0}{}
-{146}{¿De verdad creéis que eso arreglaría las cosas?}{¿De verdad creéis que eso arreglaría las cosas?}{}{}{}{}
-{147}{Sí que lo creo. Dejádmela.  Se la llevaré, con saludos de vuestra parte.}{}{5}{}{151}{}
-{148}{Hará maravillas.  Dejad que se la lleve, como un regalo de vuestra parte.}{}{5}{}{151}{}
-{149}{Sí.  ...Tú dar caja.  Yo llevar a él.  Ser regalo de tú.}{}{-4}{}{151}{}
+{146}{Â¿De verdad creÃ©is que eso arreglarÃ­a las cosas?}{Â¿De verdad creÃ©is que eso arreglarÃ­a las cosas?}{}{}{}{}
+{147}{SÃ­ que lo creo. DejÃ¡dmela.  Se la llevarÃ©, con saludos de vuestra parte.}{}{5}{}{151}{}
+{148}{HarÃ¡ maravillas.  Dejad que se la lleve, como un regalo de vuestra parte.}{}{5}{}{151}{}
+{149}{SÃ­.  ...TÃº dar caja.  Yo llevar a Ã©l.  Ser regalo de tÃº.}{}{-4}{}{151}{}
 {150}{E:}{}{1}{}{0}{}
-{151}{Está bien.  Devolvedle la caja fuerte al Sr. Hallaway.  Decidle que me disculpo por el malentendido.  Está en el baúl, cerca de la puerta de mi dormitorio.  Aquí está la llave.  Gracias, @pcname@.  Habéis sido de gran ayuda.}{Está bien.  Devolvedle la caja fuerte al Sr. Hallaway.  Decidle que me disculpo por el malentendido.  Está en el baúl, cerca de la puerta de mi dormitorio.  Aquí está la llave.  Gracias, @pcname@.  Habéis sido de gran ayuda.}{}{}{}{qu1083 3, gf 2325 1, in-4420}
-{152}{Estará encantado.  No lo lamentareis.}{}{5}{}{0}{}
-{153}{Él poner contento.  Gracias.}{}{-4}{}{0}{}
-{154}{De acuerdo.  Llevad la caja fuerte de vuelta al Sr.Hallaway.  Hacedle saber que me disculpo por el malentendido, y que espero que pronto continuemos con nuestros negocios.  Está en el baúl, cerca de la puerta de mi dormitorio.  Aquí está la llave.}{De acuerdo.  Llevad la caja fuerte de vuelta al Sr.Hallaway.  Hacedle saber que me disculpo por el malentendido, y que espero que pronto continuemos con nuestros negocios.  Está en el baúl, cerca de la puerta de mi dormitorio.  Aquí está la llave.}{}{}{}{qu1083 3, gf 2325 1, in-4420}
-{155}{Se la entregaré.  Gracias.}{}{5}{}{0}{}
-{156}{Gracias.  Yo entregar él.}{}{-4}{}{0}{}
-{157}{Me da igual qué clase de cliente haya sido. Si no me paga, ¡no se le devuelve la caja!}{Me da igual qué clase de cliente haya sido. Si no me paga, ¡no se le devuelve la caja!}{}{}{}{}
-{158}{Venga...  Sed razonable...  ¿Por qué no bajáis el precio un poco?}{}{5}{}{138}{}
-{159}{[Intimidando]  Me parece que más vale que le devuelvas la caja... ahora.}{}{5}{na -50}{177}{re -5}
-{160}{[Intimidando]  Me parece que más vale que le devuelvas la caja... ahora.}{}{5}{na 49}{165}{re -5}
-{161}{Por favos...  Ser bueno...  ¿Hacer precio más menor?}{}{-4}{}{138}{}
-{162}{[Intimidando]  Yo pensar que mejor tú devolver caja... ahora.}{}{-4}{na -50}{177}{re -5}
-{163}{[Intimidando]  Yo pensar que mejor tú devolver caja... ahora.}{}{-4}{na 49}{165}{re -5}
+{151}{EstÃ¡ bien.  Devolvedle la caja fuerte al Sr. Hallaway.  Decidle que me disculpo por el malentendido.  EstÃ¡ en el baÃºl, cerca de la puerta de mi dormitorio.  AquÃ­ estÃ¡ la llave.  Gracias, @pcname@.  HabÃ©is sido de gran ayuda.}{EstÃ¡ bien.  Devolvedle la caja fuerte al Sr. Hallaway.  Decidle que me disculpo por el malentendido.  EstÃ¡ en el baÃºl, cerca de la puerta de mi dormitorio.  AquÃ­ estÃ¡ la llave.  Gracias, @pcname@.  HabÃ©is sido de gran ayuda.}{}{}{}{qu1083 3, gf 2325 1, in-4420}
+{152}{EstarÃ¡ encantado.  No lo lamentareis.}{}{5}{}{0}{}
+{153}{Ã‰l poner contento.  Gracias.}{}{-4}{}{0}{}
+{154}{De acuerdo.  Llevad la caja fuerte de vuelta al Sr.Hallaway.  Hacedle saber que me disculpo por el malentendido, y que espero que pronto continuemos con nuestros negocios.  EstÃ¡ en el baÃºl, cerca de la puerta de mi dormitorio.  AquÃ­ estÃ¡ la llave.}{De acuerdo.  Llevad la caja fuerte de vuelta al Sr.Hallaway.  Hacedle saber que me disculpo por el malentendido, y que espero que pronto continuemos con nuestros negocios.  EstÃ¡ en el baÃºl, cerca de la puerta de mi dormitorio.  AquÃ­ estÃ¡ la llave.}{}{}{}{qu1083 3, gf 2325 1, in-4420}
+{155}{Se la entregarÃ©.  Gracias.}{}{5}{}{0}{}
+{156}{Gracias.  Yo entregar Ã©l.}{}{-4}{}{0}{}
+{157}{Me da igual quÃ© clase de cliente haya sido. Si no me paga, Â¡no se le devuelve la caja!}{Me da igual quÃ© clase de cliente haya sido. Si no me paga, Â¡no se le devuelve la caja!}{}{}{}{}
+{158}{Venga...  Sed razonable...  Â¿Por quÃ© no bajÃ¡is el precio un poco?}{}{5}{}{138}{}
+{159}{[Intimidando]  Me parece que mÃ¡s vale que le devuelvas la caja... ahora.}{}{5}{na -50}{177}{re -5}
+{160}{[Intimidando]  Me parece que mÃ¡s vale que le devuelvas la caja... ahora.}{}{5}{na 49}{165}{re -5}
+{161}{Por favos...  Ser bueno...  Â¿Hacer precio mÃ¡s menor?}{}{-4}{}{138}{}
+{162}{[Intimidando]  Yo pensar que mejor tÃº devolver caja... ahora.}{}{-4}{na -50}{177}{re -5}
+{163}{[Intimidando]  Yo pensar que mejor tÃº devolver caja... ahora.}{}{-4}{na 49}{165}{re -5}
 {164}{E:}{}{1}{}{0}{}
-{165}{Va a pagar el coste completo... ¡Y se acabó!}{Va a pagar el coste completo... ¡Y se acabó!}{}{}{}{}
-{166}{¡Muy bien! Lo arreglaremos por la vía violenta entonces...}{}{5}{}{}{co, fl 45}
-{167}{¡Se acabos!  ¡Yo matar tú y coger, y ya estar!}{}{-4}{}{}{co, fl 45}
-{168}{¡Muy bien!  Aquí tienes 150 monedas.  Con eso debería bastar.  ¡Dame la caja!}{}{5}{$$150}{171}{$$ -150}
-{169}{¡Vale!  Aquí tener 150.  ¡Ser bastante!  ¡Tú dar caja, yo llevar caja!}{}{-4}{$$150}{171}{$$ -150}
+{165}{Va a pagar el coste completo... Â¡Y se acabÃ³!}{Va a pagar el coste completo... Â¡Y se acabÃ³!}{}{}{}{}
+{166}{Â¡Muy bien! Lo arreglaremos por la vÃ­a violenta entonces...}{}{5}{}{}{co, fl 45}
+{167}{Â¡Se acabos!  Â¡Yo matar tÃº y coger, y ya estar!}{}{-4}{}{}{co, fl 45}
+{168}{Â¡Muy bien!  AquÃ­ tienes 150 monedas.  Con eso deberÃ­a bastar.  Â¡Dame la caja!}{}{5}{$$150}{171}{$$ -150}
+{169}{Â¡Vale!  AquÃ­ tener 150.  Â¡Ser bastante!  Â¡TÃº dar caja, yo llevar caja!}{}{-4}{$$150}{171}{$$ -150}
 {170}{F:}{}{1}{}{0}{}
-{171}{¡Eso me gusta más!  Algo de dinero extra por los inconvenientes, ¿no?  Adelante, llevadle la caja fuerte de vuelta al Sr. Hallaway. Está en el baúl, cerca de la puerta de mi dormitorio.  Aquí está la llave.  Decidle que la próxima vez, más vale que venga él mismo a pagar sus deudas, ¡no tengo porqué hablar con un lacayo!}{¡Eso me gusta más!  Algo de dinero extra por los inconvenientes, ¿no?  Adelante, llevadle la caja fuerte de vuelta al Sr. Hallaway. Está en el baúl, cerca de la puerta de mi dormitorio.  Aquí está la llave.  Decidle que la próxima vez, más vale que venga él mismo a pagar sus deudas, ¡no tengo porqué hablar con una lacaya!}{}{}{}{qu1083 3, gf 2325 1, in-4420}
-{172}{¡Adiós!}{}{5}{}{0}{}
-{173}{¡Yo coger caja, aluego marchar!}{}{-4}{}{0}{}
-{174}{¡Se acabó!  Ya me has insultado demasiadas veces...}{}{5}{}{}{co, fl 45}
-{175}{¡Ya estar bien!  ¡Tú insultar demasiado!}{}{-4}{}{}{co, fl 45}
+{171}{Â¡Eso me gusta mÃ¡s!  Algo de dinero extra por los inconvenientes, Â¿no?  Adelante, llevadle la caja fuerte de vuelta al Sr. Hallaway. EstÃ¡ en el baÃºl, cerca de la puerta de mi dormitorio.  AquÃ­ estÃ¡ la llave.  Decidle que la prÃ³xima vez, mÃ¡s vale que venga Ã©l mismo a pagar sus deudas, Â¡no tengo porquÃ© hablar con un lacayo!}{Â¡Eso me gusta mÃ¡s!  Algo de dinero extra por los inconvenientes, Â¿no?  Adelante, llevadle la caja fuerte de vuelta al Sr. Hallaway. EstÃ¡ en el baÃºl, cerca de la puerta de mi dormitorio.  AquÃ­ estÃ¡ la llave.  Decidle que la prÃ³xima vez, mÃ¡s vale que venga Ã©l mismo a pagar sus deudas, Â¡no tengo porquÃ© hablar con una lacaya!}{}{}{}{qu1083 3, gf 2325 1, in-4420}
+{172}{Â¡AdiÃ³s!}{}{5}{}{0}{}
+{173}{Â¡Yo coger caja, aluego marchar!}{}{-4}{}{0}{}
+{174}{Â¡Se acabÃ³!  Ya me has insultado demasiadas veces...}{}{5}{}{}{co, fl 45}
+{175}{Â¡Ya estar bien!  Â¡TÃº insultar demasiado!}{}{-4}{}{}{co, fl 45}
 {176}{E:}{}{1}{}{0}{}
-{177}{¿Me estáis amenazando?}{¿Me estáis amenazando?}{}{}{}{}
-{178}{[Amenazando]  Más vale que creáis que sí... }{}{5}{}{184}{re -10}
-{179}{[Amenazando] Ah, veo que me entendéis.  ¡Ahora dame la caja!}{}{5}{}{184}{re -10}
-{180}{Pensaba que había sido un buen cliente para vos. Ya veo que no.}{}{5}{}{94}{}
-{181}{Yo pensar que él ser cliente bueno.  Parecer que no.}{}{-4}{}{94}{}
-{182}{[Amenazando]  Sí, eso es que yo hacer...}{}{-4}{}{184}{re -10}
+{177}{Â¿Me estÃ¡is amenazando?}{Â¿Me estÃ¡is amenazando?}{}{}{}{}
+{178}{[Amenazando]  MÃ¡s vale que creÃ¡is que sÃ­... }{}{5}{}{184}{re -10}
+{179}{[Amenazando] Ah, veo que me entendÃ©is.  Â¡Ahora dame la caja!}{}{5}{}{184}{re -10}
+{180}{Pensaba que habÃ­a sido un buen cliente para vos. Ya veo que no.}{}{5}{}{94}{}
+{181}{Yo pensar que Ã©l ser cliente bueno.  Parecer que no.}{}{-4}{}{94}{}
+{182}{[Amenazando]  SÃ­, eso es que yo hacer...}{}{-4}{}{184}{re -10}
 {183}{E:}{}{1}{}{184}{}
-{184}{[Con aspecto preocupado]  Mirad.  No quiero problemas.  Lo último que necesito es que los guardas se me echen encima...  Pero no puedo devolverle la caja gratis y ya está...  Me ha costado dinero arreglarla...  Perdí otro trabajo que podía haber hecho porque la caja fuerte todavía no estaba acabada...  No podemos dejar que los ricos nos dominen así...   ¡No debemos dejarles!}{[Con aspecto preocupado]  Mirad.  No quiero problemas.  Lo último que necesito es que los guardas se me echen encima...  Pero no puedo devolverle la caja gratis y ya está...  Me ha costado dinero arreglarla...  Perdí otro trabajo que podía haber hecho porque la caja fuerte todavía no estaba acabada...  No podemos dejar que los ricos nos dominen así...   ¡No debemos dejarles!}{}{}{}{}
+{184}{[Con aspecto preocupado]  Mirad.  No quiero problemas.  Lo Ãºltimo que necesito es que los guardas se me echen encima...  Pero no puedo devolverle la caja gratis y ya estÃ¡...  Me ha costado dinero arreglarla...  PerdÃ­ otro trabajo que podÃ­a haber hecho porque la caja fuerte todavÃ­a no estaba acabada...  No podemos dejar que los ricos nos dominen asÃ­...   Â¡No debemos dejarles!}{[Con aspecto preocupado]  Mirad.  No quiero problemas.  Lo Ãºltimo que necesito es que los guardas se me echen encima...  Pero no puedo devolverle la caja gratis y ya estÃ¡...  Me ha costado dinero arreglarla...  PerdÃ­ otro trabajo que podÃ­a haber hecho porque la caja fuerte todavÃ­a no estaba acabada...  No podemos dejar que los ricos nos dominen asÃ­...   Â¡No debemos dejarles!}{}{}{}{}
 {185}{O me das esa caja, o vas a tener muchos problemas.}{}{5}{}{190}{re -5}
-{186}{No me interesan tus problemillas.  ¡Dame la caja!}{}{5}{}{190}{re -5}
-{187}{Tú dar caja a mí, o haber muchos problemas...}{}{-4}{}{190}{re -5}
-{188}{¡Yo no importar tus problemas!  ¡Dar caja!}{}{-4}{}{190}{re -5}
+{186}{No me interesan tus problemillas.  Â¡Dame la caja!}{}{5}{}{190}{re -5}
+{187}{TÃº dar caja a mÃ­, o haber muchos problemas...}{}{-4}{}{190}{re -5}
+{188}{Â¡Yo no importar tus problemas!  Â¡Dar caja!}{}{-4}{}{190}{re -5}
 {189}{E:}{}{1}{}{0}{}
-{190}{¡Muy bien!  ¡Cogedla!  Está en el baúl, cerca de la puerta de mi dormitorio.  Aquí está la llave.  ¡Cogedla de una vez y marchaos!}{¡Muy bien!  ¡Cogedla!  Está en el baúl, cerca de la puerta de mi dormitorio.  Aquí está la llave.  ¡Cogedla de una vez y marchaos!}{}{}{}{qu1083 3, gf 2325 1, in-4420}
-{191}{Eso está mejor.  Ha sido un placer negociar con vos, Garret.}{}{5}{}{0}{}
-{192}{Eso estar mejor.  Aiós, Garret.}{}{-4}{}{0}{}
-{193}{Sí...  puedo hacerlo.  Quiero 500 monedas por adelantado, como tarifa por el entrenamiento.}{Sí...  puedo hacerlo.  Quiero 500 monedas por adelantado, como tarifa por el entrenamiento.}{}{}{}{}
-{194}{Eso es aceptable.  Estoy en disposición de entrenar.}{}{5}{$$500, sk14 9}{207}{}
-{195}{Muy bien.  Pongámonos a ello.}{}{5}{$$500, sk14 9}{207}{}
-{196}{Me parece razonable.  Estoy en disposición de entrenar.}{}{5}{$$500, sk14 -8}{203}{}
-{197}{Muy bien.  Pongámonos a ello.}{}{5}{$$500, sk14 -8}{203}{}
-{198}{Tendré que volver más tarde con el dinero. Adiós.}{}{5}{$$-499}{0}{}
+{190}{Â¡Muy bien!  Â¡Cogedla!  EstÃ¡ en el baÃºl, cerca de la puerta de mi dormitorio.  AquÃ­ estÃ¡ la llave.  Â¡Cogedla de una vez y marchaos!}{Â¡Muy bien!  Â¡Cogedla!  EstÃ¡ en el baÃºl, cerca de la puerta de mi dormitorio.  AquÃ­ estÃ¡ la llave.  Â¡Cogedla de una vez y marchaos!}{}{}{}{qu1083 3, gf 2325 1, in-4420}
+{191}{Eso estÃ¡ mejor.  Ha sido un placer negociar con vos, Garret.}{}{5}{}{0}{}
+{192}{Eso estar mejor.  AiÃ³s, Garret.}{}{-4}{}{0}{}
+{193}{SÃ­...  puedo hacerlo.  Quiero 500 monedas por adelantado, como tarifa por el entrenamiento.}{SÃ­...  puedo hacerlo.  Quiero 500 monedas por adelantado, como tarifa por el entrenamiento.}{}{}{}{}
+{194}{Eso es aceptable.  Estoy en disposiciÃ³n de entrenar.}{}{5}{$$500, sk14 9}{207}{}
+{195}{Muy bien.  PongÃ¡monos a ello.}{}{5}{$$500, sk14 9}{207}{}
+{196}{Me parece razonable.  Estoy en disposiciÃ³n de entrenar.}{}{5}{$$500, sk14 -8}{203}{}
+{197}{Muy bien.  PongÃ¡monos a ello.}{}{5}{$$500, sk14 -8}{203}{}
+{198}{TendrÃ© que volver mÃ¡s tarde con el dinero. AdiÃ³s.}{}{5}{$$-499}{0}{}
 {199}{Eh...  Vale.  Yo bien.}{}{-4}{$$500, sk14 9}{207}{}
 {200}{Eh...  Vale.  Yo bien.}{}{-4}{$$500, sk14 -8}{203}{}
-{201}{Eh...  Yo ir traer más monedas.  Vuelvo.}{}{-4}{$$-499}{0}{}
+{201}{Eh...  Yo ir traer mÃ¡s monedas.  Vuelvo.}{}{-4}{$$-499}{0}{}
 {202}{F:}{}{1}{}{0}{}
-{203}{Esperad un momento...  [Te examina concienzudamente]  Es indiscutible que ya tenéis "cierto" tacto con las cerraduras, pero no creo que estéis preparado para ser Hábil todavía.  Mejorad vuestra destreza un poco más y entonces hablaremos.}{Esperad un momento...  [Te examina concienzudamente]  Es indiscutible que ya tenéis "cierto" tacto con las cerraduras, pero no creo que estéis preparada para ser Hábil todavía.  Mejorad vuestra destreza un poco más y entonces hablaremos.}{}{}{}{}
-{204}{De acuerdo.  Volveré pronto.}{}{5}{}{0}{}
-{205}{Está bien.  Yo volver.}{}{-4}{}{0}{}
+{203}{Esperad un momento...  [Te examina concienzudamente]  Es indiscutible que ya tenÃ©is "cierto" tacto con las cerraduras, pero no creo que estÃ©is preparado para ser HÃ¡bil todavÃ­a.  Mejorad vuestra destreza un poco mÃ¡s y entonces hablaremos.}{Esperad un momento...  [Te examina concienzudamente]  Es indiscutible que ya tenÃ©is "cierto" tacto con las cerraduras, pero no creo que estÃ©is preparada para ser HÃ¡bil todavÃ­a.  Mejorad vuestra destreza un poco mÃ¡s y entonces hablaremos.}{}{}{}{}
+{204}{De acuerdo.  VolverÃ© pronto.}{}{5}{}{0}{}
+{205}{EstÃ¡ bien.  Yo volver.}{}{-4}{}{0}{}
 {206}{F:}{}{1}{}{0}{}
-{207}{Gracias. [Coge las monedas]  A ver, dejad que os enseñe algunos trucos [Procede a ampliar en detalle tus conocimientos sobre diversos mecanismos de cerrajería.]  ...Muy bien, @pcname@.  Os habéis vuelto Hábil en Abrir Cerraduras.  Gracias por el dinero.}{Gracias. [Coge las monedas]  A ver, dejad que os enseñe algunos trucos [Procede a ampliar en detalle tus conocimientos sobre diversos mecanismos de cerrajería.]  ...Muy bien, @pcname@.  Os habéis vuelto Hábil en Abrir Cerraduras.  Gracias por el dinero.}{}{}{}{tr14 2, $$-500, rq2183}
-{208}{Gracias.  Y ahora, ¿dónde podría encontrar al entrenador de la Maestría en Abrir Cerraduras?}{}{5}{}{210}{}
-{209}{Gracias.  ¿Ande estar quien dar Mastría en Arbir Ferraduras?}{}{-4}{}{210}{}
-{210}{¡Je!  [Con aspecto divertido]  ¡Sé exactamente dónde hay uno!  J.T. Morgan es vuestro hombre.  Ahora mismo es muy fácil de encontrar, ya que está cumpliendo una sentencia de cadena perpetua en la cárcel de Caladon.  ¡Buena suerte en vuestro ascenso a la Maestría de Abrir Cerraduras!}{¡Je!  [Con aspecto divertido]  ¡Sé exactamente dónde hay uno!  J.T. Morgan es vuestro hombre.  Ahora mismo es muy fácil de encontrar, ya que está cumpliendo una sentencia de cadena perpetua en la cárcel de Caladon.  ¡Buena suerte en vuestro ascenso a la Maestría en Abrir Cerraduras!}{}{}{}{ru2173}
-{211}{Bueno...  Eso puede ser problemático.  Gracias, de todas formas.  Adiós.}{}{5}{}{0}{}
-{212}{¡Parece que la voy a necesitar!  Gracias por mi entrenamiento.  Adiós.}{}{5}{}{0}{}
-{213}{¡Oh!  Eso no bueno.  Uh... Gracias por entrenar mí.  Taluego.}{}{-4}{}{0}{}
-{214}{Eh...  ¡Yo necesitar suerte parece!  Gracias por entrenar.  Yo marchar ahora.  Taluego.}{}{-4}{}{0}{}
+{207}{Gracias. [Coge las monedas]  A ver, dejad que os enseÃ±e algunos trucos [Procede a ampliar en detalle tus conocimientos sobre diversos mecanismos de cerrajerÃ­a.]  ...Muy bien, @pcname@.  Os habÃ©is vuelto HÃ¡bil en Abrir Cerraduras.  Gracias por el dinero.}{Gracias. [Coge las monedas]  A ver, dejad que os enseÃ±e algunos trucos [Procede a ampliar en detalle tus conocimientos sobre diversos mecanismos de cerrajerÃ­a.]  ...Muy bien, @pcname@.  Os habÃ©is vuelto HÃ¡bil en Abrir Cerraduras.  Gracias por el dinero.}{}{}{}{tr14 2, $$-500, rq2183}
+{208}{Gracias.  Y ahora, Â¿dÃ³nde podrÃ­a encontrar al entrenador de la MaestrÃ­a en Abrir Cerraduras?}{}{5}{}{210}{}
+{209}{Gracias.  Â¿Ande estar quien dar MastrÃ­a en Arbir Ferraduras?}{}{-4}{}{210}{}
+{210}{Â¡Je!  [Con aspecto divertido]  Â¡SÃ© exactamente dÃ³nde hay uno!  J.T. Morgan es vuestro hombre.  Ahora mismo es muy fÃ¡cil de encontrar, ya que estÃ¡ cumpliendo una sentencia de cadena perpetua en la cÃ¡rcel de Caladon.  Â¡Buena suerte en vuestro ascenso a la MaestrÃ­a de Abrir Cerraduras!}{Â¡Je!  [Con aspecto divertido]  Â¡SÃ© exactamente dÃ³nde hay uno!  J.T. Morgan es vuestro hombre.  Ahora mismo es muy fÃ¡cil de encontrar, ya que estÃ¡ cumpliendo una sentencia de cadena perpetua en la cÃ¡rcel de Caladon.  Â¡Buena suerte en vuestro ascenso a la MaestrÃ­a en Abrir Cerraduras!}{}{}{}{ru2173}
+{211}{Bueno...  Eso puede ser problemÃ¡tico.  Gracias, de todas formas.  AdiÃ³s.}{}{5}{}{0}{}
+{212}{Â¡Parece que la voy a necesitar!  Gracias por mi entrenamiento.  AdiÃ³s.}{}{5}{}{0}{}
+{213}{Â¡Oh!  Eso no bueno.  Uh... Gracias por entrenar mÃ­.  Taluego.}{}{-4}{}{0}{}
+{214}{Eh...  Â¡Yo necesitar suerte parece!  Gracias por entrenar.  Yo marchar ahora.  Taluego.}{}{-4}{}{0}{}
 {215}{E:}{}{1}{}{0}{}
-{216}{Sí...  Puedo hacerlo.  Quiero 500 monedas por adelantado, como tarifa de entrenamiento.}{Sí...  Puedo hacerlo.  Quiero 500 monedas por adelantado, como tarifa de entrenamiento.}{}{}{}{}
-{217}{Eso es aceptable.  Estoy en disposición de entrenar.}{}{5}{$$500, sk12 9}{230}{}
-{218}{Muy bien.  Pongámonos a ello.}{}{5}{$$500, sk12 9}{230}{}
-{219}{Me parece razonable.  Estoy en disposición de entrenar.}{}{5}{$$500, sk12 -8}{226}{}
-{220}{Muy bien.  Pongámonos a ello.}{}{5}{$$500, sk12 -8}{226}{}
-{221}{Tendré que volver más tarde con el dinero.  Adiós.}{}{5}{$$-499}{0}{}
+{216}{SÃ­...  Puedo hacerlo.  Quiero 500 monedas por adelantado, como tarifa de entrenamiento.}{SÃ­...  Puedo hacerlo.  Quiero 500 monedas por adelantado, como tarifa de entrenamiento.}{}{}{}{}
+{217}{Eso es aceptable.  Estoy en disposiciÃ³n de entrenar.}{}{5}{$$500, sk12 9}{230}{}
+{218}{Muy bien.  PongÃ¡monos a ello.}{}{5}{$$500, sk12 9}{230}{}
+{219}{Me parece razonable.  Estoy en disposiciÃ³n de entrenar.}{}{5}{$$500, sk12 -8}{226}{}
+{220}{Muy bien.  PongÃ¡monos a ello.}{}{5}{$$500, sk12 -8}{226}{}
+{221}{TendrÃ© que volver mÃ¡s tarde con el dinero.  AdiÃ³s.}{}{5}{$$-499}{0}{}
 {222}{Eh...  Vale.  Yo bien.}{}{-4}{$$500, sk12 9}{230}{}
 {223}{Eh...  Vale.  Yo bien.}{}{-4}{$$500, sk12 -8}{226}{}
-{224}{Eh...  Yo ir traer más monedas.  Yo volver.}{}{-4}{$$-499}{0}{}
+{224}{Eh...  Yo ir traer mÃ¡s monedas.  Yo volver.}{}{-4}{$$-499}{0}{}
 {225}{F:}{}{1}{}{0}{}
-{226}{[Tras trabajar contigo un rato, se detiene.]  Esperad un poco...  Es indiscutible que ya tenéis "cierto" tacto con las cerraduras, pero no creo que estéis preparado para ser Hábil todavía.  Mejorad vuestra destreza un poco más y entonces hablaremos.}{[Tras trabajar contigo un rato, se detiene.]  Esperad un poco...  Es indiscutible que ya tenéis "cierto" tacto con las cerraduras, pero no creo que estéis preparada para ser Hábil todavía.  Mejorad vuestra destreza un poco más y entonces hablaremos.}{}{}{}{}
-{227}{De acuerdo.  Volveré pronto.}{}{5}{}{0}{}
+{226}{[Tras trabajar contigo un rato, se detiene.]  Esperad un poco...  Es indiscutible que ya tenÃ©is "cierto" tacto con las cerraduras, pero no creo que estÃ©is preparado para ser HÃ¡bil todavÃ­a.  Mejorad vuestra destreza un poco mÃ¡s y entonces hablaremos.}{[Tras trabajar contigo un rato, se detiene.]  Esperad un poco...  Es indiscutible que ya tenÃ©is "cierto" tacto con las cerraduras, pero no creo que estÃ©is preparada para ser HÃ¡bil todavÃ­a.  Mejorad vuestra destreza un poco mÃ¡s y entonces hablaremos.}{}{}{}{}
+{227}{De acuerdo.  VolverÃ© pronto.}{}{5}{}{0}{}
 {228}{Dacuerdo.  Yo volver.}{}{-4}{}{0}{}
 {229}{F:}{}{1}{}{0}{}
-{230}{Gracias. [Coge el dinero]  A ver, dejad que os enseñe algunos trucos.  [Procede a ampliar tus conocimientos de reparación de varios dispositivos.]  ...Muy bien, @pcname@.  Os habéis vuelto Hábil en Reparar.  Gracias por el dinero.}{Gracias. [Coge el dinero]  A ver, dejad que os enseñe algunos trucos.  [Procede a ampliar tus conocimientos de reparación de varios dispositivos.]  ...Muy bien, @pcname@.  Os habéis vuelto Hábil en Reparar.  Gracias por el dinero.}{}{}{}{tr12 2, $$-500}
-{231}{Gracias. Y ahora, ¿dónde podría encontrar a alguien con la Maestría en Reparar?}{}{5}{}{233}{}
-{232}{Gracias.  ¿Quién Mastría en Resparar pa entrenar?}{}{-4}{}{233}{}
+{230}{Gracias. [Coge el dinero]  A ver, dejad que os enseÃ±e algunos trucos.  [Procede a ampliar tus conocimientos de reparaciÃ³n de varios dispositivos.]  ...Muy bien, @pcname@.  Os habÃ©is vuelto HÃ¡bil en Reparar.  Gracias por el dinero.}{Gracias. [Coge el dinero]  A ver, dejad que os enseÃ±e algunos trucos.  [Procede a ampliar tus conocimientos de reparaciÃ³n de varios dispositivos.]  ...Muy bien, @pcname@.  Os habÃ©is vuelto HÃ¡bil en Reparar.  Gracias por el dinero.}{}{}{}{tr12 2, $$-500}
+{231}{Gracias. Y ahora, Â¿dÃ³nde podrÃ­a encontrar a alguien con la MaestrÃ­a en Reparar?}{}{5}{}{233}{}
+{232}{Gracias.  Â¿QuiÃ©n MastrÃ­a en Resparar pa entrenar?}{}{-4}{}{233}{}
 {233}{Buscad a Hieronymous Maxim.  Se ha montado una industria enorme en Caladon.  Es digna de ver.}{Buscad a Hieronymous Maxim.  Se ha montado una industria enorme por Caladon.  Es digna de ver.}{}{}{}{ru2171}
-{234}{Estoy deseando verla.  Gracias, y adiós.}{}{5}{}{0}{}
-{235}{¡Ooo!  ¡Yo querer ver eso!  Gracias. Taluego.}{}{-4}{}{0}{}
+{234}{Estoy deseando verla.  Gracias, y adiÃ³s.}{}{5}{}{0}{}
+{235}{Â¡Ooo!  Â¡Yo querer ver eso!  Gracias. Taluego.}{}{-4}{}{0}{}
 {236}{E:}{}{1}{}{0}{}
 

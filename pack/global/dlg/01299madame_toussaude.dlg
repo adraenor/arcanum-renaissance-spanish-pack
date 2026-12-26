@@ -1,156 +1,156 @@
-{1}{Bienvenido, viajero. ¿Qué puedo ayudaros a ver hoy?}{Bienvenida, viajera. ¿Qué puedo ayudaros a ver hoy?}{}{}{}{}
-{2}{Hmmm.  Antes quizás podríais decirme quién sois...}{}{5}{me 0}{10}{}
-{3}{Saludos, Madame Toussaude. ¿Tenéis un momento?}{}{5}{me 1}{15}{}
+{1}{Bienvenido, viajero. Â¿QuÃ© puedo ayudaros a ver hoy?}{Bienvenida, viajera. Â¿QuÃ© puedo ayudaros a ver hoy?}{}{}{}{}
+{2}{Hmmm.  Antes quizÃ¡s podrÃ­ais decirme quiÃ©n sois...}{}{5}{me 0}{10}{}
+{3}{Saludos, Madame Toussaude. Â¿TenÃ©is un momento?}{}{5}{me 1}{15}{}
 {4}{E:}{}{5}{}{0}{}
-{5}{Uh... ¿Quién tú?}{}{-4}{me 0}{10}{}
-{6}{¡Hula, señora rara!  ¿Yo hablar a tú de algo?}{}{-4}{me 1}{15}{}
+{5}{Uh... Â¿QuiÃ©n tÃº?}{}{-4}{me 0}{10}{}
+{6}{Â¡Hula, seÃ±ora rara!  Â¿Yo hablar a tÃº de algo?}{}{-4}{me 1}{15}{}
 {7}{E:}{}{-4}{}{0}{}
-{10}{[La mujer ante ti tiene la piel oscura, y ojos de color negro.  Está adornada con extrañas joyas y pañuelos.]  Soy Madame Toussaude, vidente del reino espiritual, una guía para aquellos que desean encontrar respuestas del otro lado...}{[La mujer ante ti tiene la piel oscura, y ojos de color negro.  Está adornada con extrañas joyas y pañuelos.]  Soy Madame Toussaude, vidente del reino espiritual, una guía para aquellos que desean encontrar respuestas del otro lado...}{}{}{}{}
-{11}{Ya veo. ¿Puedo haceros algunas preguntas, Madame?}{}{5}{}{15}{}
-{12}{¡Hula, señora rara!  ¿Yo hacer preguntas?}{}{-4}{}{15}{}
-{15}{Por supuesto... Estoy aquí para encontrar respuestas a TODAS vuestras preguntas...}{Por supuesto... Estoy aquí para encontrar respuestas a TODAS vuestras preguntas...}{}{}{}{}
-{16}{¿A qué os dedicáis aquí, Madame?}{}{5}{lf2 0}{63}{lf2 1}
-{17}{¿Podéis vislumbrar MI futuro?}{}{5}{lf2 1}{71}{}
+{10}{[La mujer ante ti tiene la piel oscura, y ojos de color negro.  EstÃ¡ adornada con extraÃ±as joyas y paÃ±uelos.]  Soy Madame Toussaude, vidente del reino espiritual, una guÃ­a para aquellos que desean encontrar respuestas del otro lado...}{[La mujer ante ti tiene la piel oscura, y ojos de color negro.  EstÃ¡ adornada con extraÃ±as joyas y paÃ±uelos.]  Soy Madame Toussaude, vidente del reino espiritual, una guÃ­a para aquellos que desean encontrar respuestas del otro lado...}{}{}{}{}
+{11}{Ya veo. Â¿Puedo haceros algunas preguntas, Madame?}{}{5}{}{15}{}
+{12}{Â¡Hula, seÃ±ora rara!  Â¿Yo hacer preguntas?}{}{-4}{}{15}{}
+{15}{Por supuesto... Estoy aquÃ­ para encontrar respuestas a TODAS vuestras preguntas...}{Por supuesto... Estoy aquÃ­ para encontrar respuestas a TODAS vuestras preguntas...}{}{}{}{}
+{16}{Â¿A quÃ© os dedicÃ¡is aquÃ­, Madame?}{}{5}{lf2 0}{63}{lf2 1}
+{17}{Â¿PodÃ©is vislumbrar MI futuro?}{}{5}{lf2 1}{71}{}
 {18}{Actualmente estoy indagando sobre el robo a los  Garringsburg...}{}{5}{qa1063 1, qb1063 3, lf5 0, qu1065 0}{36}{}
 {19}{He venido a hablar sobre vuestra anterior oferta...}{}{5}{qu1065 1, lf4 0}{51}{}
 {20}{He venido a hablar sobre vuestra anterior oferta...}{}{5}{qu1065 1, lf4 1}{46}{}
-{21}{Aún tengo que entregar la bola de cristal...}{}{5}{qu1065 2}{80}{}
-{22}{Ya entregué la bola de cristal... Un asunto desagradable, la verdad...}{}{5}{qu1065 4, lf3 0, lf4 0}{85}{}
-{23}{Ya entregué la bola de cristal... Un asunto desagradable, la verdad...}{}{5}{qu1065 4, lf3 0, lf4 1}{91}{}
+{21}{AÃºn tengo que entregar la bola de cristal...}{}{5}{qu1065 2}{80}{}
+{22}{Ya entreguÃ© la bola de cristal... Un asunto desagradable, la verdad...}{}{5}{qu1065 4, lf3 0, lf4 0}{85}{}
+{23}{Ya entreguÃ© la bola de cristal... Un asunto desagradable, la verdad...}{}{5}{qu1065 4, lf3 0, lf4 1}{91}{}
 {24}{E:}{}{5}{}{0}{}
-{25}{¿Qué hacer tú aquí, doña?}{}{-4}{lf2 0}{63}{lf2 1}
-{26}{¿Tú ver futuro de YO, doña?}{}{-4}{lf2 1}{71}{}
+{25}{Â¿QuÃ© hacer tÃº aquÃ­, doÃ±a?}{}{-4}{lf2 0}{63}{lf2 1}
+{26}{Â¿TÃº ver futuro de YO, doÃ±a?}{}{-4}{lf2 1}{71}{}
 {27}{Yo necesitar hablar de Ga-ring-s-bur-g-g...}{}{-4}{gf2114 1, lf5 0, qb1063 3, qu1065 0}{36}{}
-{28}{¿Igual yo en-tragar bola cristal por tú?}{}{-4}{qu1065 1, lf4 0}{51}{}
-{29}{¿Igual yo en-tragar bola cristal por tú?}{}{-4}{qu1065 1, lf4 1}{46}{}
-{30}{Yo todavía no en-tragar bola cristal...}{}{-4}{qu1065 2}{80}{}
-{31}{Yo dar bola cristal a doña... ¡Malo! ¡Malo! ¡Malo!}{}{-4}{qu1065 4, lf3 0, lf4 0}{85}{}
-{32}{Yo dar bola cristal a doña... ¡Malo! ¡Malo! ¡Malo!}{}{-4}{qu1065 4, lf3 0, lf4 1}{91}{}
+{28}{Â¿Igual yo en-tragar bola cristal por tÃº?}{}{-4}{qu1065 1, lf4 0}{51}{}
+{29}{Â¿Igual yo en-tragar bola cristal por tÃº?}{}{-4}{qu1065 1, lf4 1}{46}{}
+{30}{Yo todavÃ­a no en-tragar bola cristal...}{}{-4}{qu1065 2}{80}{}
+{31}{Yo dar bola cristal a doÃ±a... Â¡Malo! Â¡Malo! Â¡Malo!}{}{-4}{qu1065 4, lf3 0, lf4 0}{85}{}
+{32}{Yo dar bola cristal a doÃ±a... Â¡Malo! Â¡Malo! Â¡Malo!}{}{-4}{qu1065 4, lf3 0, lf4 1}{91}{}
 {33}{E:}{}{-4}{}{0}{}
-{36}{Sí... También he visto cosas sobre eso.  Cosas extrañas, y ocultas.  ¿Qué es lo que queréis saber?}{Sí... También he visto cosas sobre eso.  Cosas extrañas, y ocultas.  ¿Qué es lo que queréis saber?}{}{}{}{}
-{37}{¿Dónde está el cuadro?}{}{5}{}{40}{}
-{38}{¿Dónde cuadro?}{}{-4}{}{40}{}
-{40}{Ah. Una información muy importante, ¿no?  Hay algo que necesito de VOS, viajero.  Un regalo, que necesito que entreguéis...}{Ah. Una información muy importante, ¿no?  Hay algo que necesito de VOS, viajera.  Un regalo, que necesito que entreguéis...}{}{}{}{}
-{41}{Por supuesto. ¿Qué os gustaría que hiciera?}{}{5}{}{51}{}
-{42}{Preferiría no hacerlo.  ¿Unas preguntas más?}{}{5}{}{15}{}
-{43}{Uh... ¡Vale!  ¿Qué tú querer que yo hacer?}{}{-4}{}{51}{}
-{44}{Yo no gustar eso. ¿Más preguntas?}{}{-4}{}{15}{}
-{46}{Sí... Necesito que entreguéis mi bola de cristal a Delores Beston. Si lo hacéis, os otorgaré un don de mi elección... ¿Lo haréis?}{Sí... Necesito que entreguéis mi bola de cristal a Delores Beston. Si lo hacéis, os otorgaré un don de mi elección... ¿Lo haréis?}{}{}{}{}
-{47}{Sí.}{}{5}{}{-10}{gf2528 1}
-{48}{Quizás. Volveré más tarde.}{}{5}{}{0}{}
-{49}{¡Sí-í! ¡Yo hacer!}{}{-4}{}{-10}{gf2528 1}
+{36}{SÃ­... TambiÃ©n he visto cosas sobre eso.  Cosas extraÃ±as, y ocultas.  Â¿QuÃ© es lo que querÃ©is saber?}{SÃ­... TambiÃ©n he visto cosas sobre eso.  Cosas extraÃ±as, y ocultas.  Â¿QuÃ© es lo que querÃ©is saber?}{}{}{}{}
+{37}{Â¿DÃ³nde estÃ¡ el cuadro?}{}{5}{}{40}{}
+{38}{Â¿DÃ³nde cuadro?}{}{-4}{}{40}{}
+{40}{Ah. Una informaciÃ³n muy importante, Â¿no?  Hay algo que necesito de VOS, viajero.  Un regalo, que necesito que entreguÃ©is...}{Ah. Una informaciÃ³n muy importante, Â¿no?  Hay algo que necesito de VOS, viajera.  Un regalo, que necesito que entreguÃ©is...}{}{}{}{}
+{41}{Por supuesto. Â¿QuÃ© os gustarÃ­a que hiciera?}{}{5}{}{51}{}
+{42}{PreferirÃ­a no hacerlo.  Â¿Unas preguntas mÃ¡s?}{}{5}{}{15}{}
+{43}{Uh... Â¡Vale!  Â¿QuÃ© tÃº querer que yo hacer?}{}{-4}{}{51}{}
+{44}{Yo no gustar eso. Â¿MÃ¡s preguntas?}{}{-4}{}{15}{}
+{46}{SÃ­... Necesito que entreguÃ©is mi bola de cristal a Delores Beston. Si lo hacÃ©is, os otorgarÃ© un don de mi elecciÃ³n... Â¿Lo harÃ©is?}{SÃ­... Necesito que entreguÃ©is mi bola de cristal a Delores Beston. Si lo hacÃ©is, os otorgarÃ© un don de mi elecciÃ³n... Â¿Lo harÃ©is?}{}{}{}{}
+{47}{SÃ­.}{}{5}{}{-10}{gf2528 1}
+{48}{QuizÃ¡s. VolverÃ© mÃ¡s tarde.}{}{5}{}{0}{}
+{49}{Â¡SÃ­-Ã­! Â¡Yo hacer!}{}{-4}{}{-10}{gf2528 1}
 {50}{Igual. Yo volver luego.}{}{-4}{}{0}{}
-{51}{Desearía que entregaseis mi bola de cristal a alguien, un alguien muy especial. Su tienda está en el Cruce Polton.  Se llama Delores Beston, y creo que se alegrará mucho de que se la llevéis. Si hacéis esto, os daré las respuestas que buscáis con respecto al cuadro.}{Desearía que entregaseis mi bola de cristal a alguien, un alguien muy especial. Su tienda está en el Cruce Polton.  Se llama Delores Beston, y creo que se alegrará mucho de que se la llevéis. Si hacéis esto, os daré las respuestas que buscáis con respecto al cuadro.}{}{}{}{qu1065 1}
+{51}{DesearÃ­a que entregaseis mi bola de cristal a alguien, un alguien muy especial. Su tienda estÃ¡ en el Cruce Polton.  Se llama Delores Beston, y creo que se alegrarÃ¡ mucho de que se la llevÃ©is. Si hacÃ©is esto, os darÃ© las respuestas que buscÃ¡is con respecto al cuadro.}{DesearÃ­a que entregaseis mi bola de cristal a alguien, un alguien muy especial. Su tienda estÃ¡ en el Cruce Polton.  Se llama Delores Beston, y creo que se alegrarÃ¡ mucho de que se la llevÃ©is. Si hacÃ©is esto, os darÃ© las respuestas que buscÃ¡is con respecto al cuadro.}{}{}{}{qu1065 1}
 {52}{Hecho.}{}{5}{}{-20}{gf2528 1}
-{53}{Pensaré en ello. ¿Unas preguntas más?}{}{5}{}{15}{}
-{54}{¡Vale!}{}{-4}{}{-20}{gf2528 1}
-{55}{Uh... pueser.  ¿Más preguntas...?}{}{-4}{}{15}{}
-{57}{Sí, eso está muy bien.  [Te entrega la bola de cristal, luego sonríe lentamente extendiendo sus manos.] ¿Hay algo más en lo que pueda ayudaros?}{Sí, eso está muy bien.  [Te entrega la bola de cristal, luego sonríe lentamente extendiendo sus manos.] ¿Hay algo más en lo que pueda ayudaros?}{}{}{}{}
-{58}{Unas preguntas más, si no os importa...}{}{5}{}{15}{}
+{53}{PensarÃ© en ello. Â¿Unas preguntas mÃ¡s?}{}{5}{}{15}{}
+{54}{Â¡Vale!}{}{-4}{}{-20}{gf2528 1}
+{55}{Uh... pueser.  Â¿MÃ¡s preguntas...?}{}{-4}{}{15}{}
+{57}{SÃ­, eso estÃ¡ muy bien.  [Te entrega la bola de cristal, luego sonrÃ­e lentamente extendiendo sus manos.] Â¿Hay algo mÃ¡s en lo que pueda ayudaros?}{SÃ­, eso estÃ¡ muy bien.  [Te entrega la bola de cristal, luego sonrÃ­e lentamente extendiendo sus manos.] Â¿Hay algo mÃ¡s en lo que pueda ayudaros?}{}{}{}{}
+{58}{Unas preguntas mÃ¡s, si no os importa...}{}{5}{}{15}{}
 {59}{E:}{}{5}{}{0}{}
-{60}{¡Más preguntas!}{}{-4}{}{15}{}
+{60}{Â¡MÃ¡s preguntas!}{}{-4}{}{15}{}
 {61}{E:}{}{-4}{}{0}{}
-{63}{[Ella susurra, casi siseando.] Como ya he dicho, soy una vidente.  La gente viene a mí con preguntas, y yo hago lo que puedo para responderles.  A veces [...y ella se inclina hacia ti con énfasis...] tengo que buscar respuestas en las tierras de los muertos.}{[Ella susurra, casi siseando.] Como ya he dicho, soy una vidente.  La gente viene a mí con preguntas, y yo hago lo que puedo para responderles.  A veces [...y ella se inclina hacia ti con énfasis...] tengo que buscar respuestas en las tierras de los muertos.}{}{}{}{}
-{64}{Ya veo. ¿Podéis ver MI futuro?}{}{5}{}{71}{}
-{65}{¿Podría haceros unas preguntas más?}{}{5}{}{15}{}
+{63}{[Ella susurra, casi siseando.] Como ya he dicho, soy una vidente.  La gente viene a mÃ­ con preguntas, y yo hago lo que puedo para responderles.  A veces [...y ella se inclina hacia ti con Ã©nfasis...] tengo que buscar respuestas en las tierras de los muertos.}{[Ella susurra, casi siseando.] Como ya he dicho, soy una vidente.  La gente viene a mÃ­ con preguntas, y yo hago lo que puedo para responderles.  A veces [...y ella se inclina hacia ti con Ã©nfasis...] tengo que buscar respuestas en las tierras de los muertos.}{}{}{}{}
+{64}{Ya veo. Â¿PodÃ©is ver MI futuro?}{}{5}{}{71}{}
+{65}{Â¿PodrÃ­a haceros unas preguntas mÃ¡s?}{}{5}{}{15}{}
 {66}{E:}{}{5}{}{0}{}
-{67}{Uh... ¿Tú ver MI futuro, doña?}{}{-4}{}{71}{}
-{68}{¿Yo hacer preguntas, doña?}{}{-4}{}{15}{}
+{67}{Uh... Â¿TÃº ver MI futuro, doÃ±a?}{}{-4}{}{71}{}
+{68}{Â¿Yo hacer preguntas, doÃ±a?}{}{-4}{}{15}{}
 {69}{E:}{}{-4}{}{0}{}
-{71}{[Ella te mira, sonriendo de forma extraña.] Ya he visto vuestro futuro, viajero. Y bien extraño que es, por cierto... }{[Ella te mira, sonriendo de forma extraña.] Ya he visto vuestro futuro, viajera. Y bien extraño que es, por cierto... }{}{}{}{}
-{72}{¿Qué? ¿Qué queréis decir? }{}{5}{}{75}{}
-{73}{¿Huh?  Yo nunca ver tú antes ...}{}{-4}{}{75}{}
-{75}{[Susurra sombríamente.]  No os preocupéis.  El futuro es desconocido, pero inevitable.  Al final, siempre nos alcanza.}{[Susurra sombríamente.]  No os preocupéis.  El futuro es desconocido, pero inevitable.  Al final, siempre nos alcanza.}{}{}{}{}
-{76}{Si vos lo decís.  Unas preguntas más...}{}{5}{}{15}{}
+{71}{[Ella te mira, sonriendo de forma extraÃ±a.] Ya he visto vuestro futuro, viajero. Y bien extraÃ±o que es, por cierto... }{[Ella te mira, sonriendo de forma extraÃ±a.] Ya he visto vuestro futuro, viajera. Y bien extraÃ±o que es, por cierto... }{}{}{}{}
+{72}{Â¿QuÃ©? Â¿QuÃ© querÃ©is decir? }{}{5}{}{75}{}
+{73}{Â¿Huh?  Yo nunca ver tÃº antes ...}{}{-4}{}{75}{}
+{75}{[Susurra sombrÃ­amente.]  No os preocupÃ©is.  El futuro es desconocido, pero inevitable.  Al final, siempre nos alcanza.}{[Susurra sombrÃ­amente.]  No os preocupÃ©is.  El futuro es desconocido, pero inevitable.  Al final, siempre nos alcanza.}{}{}{}{}
+{76}{Si vos lo decÃ­s.  Unas preguntas mÃ¡s...}{}{5}{}{15}{}
 {77}{E:}{}{5}{}{0}{}
-{78}{Uh... vale.  ¡Más preguntas!}{}{-4}{}{15}{}
+{78}{Uh... vale.  Â¡MÃ¡s preguntas!}{}{-4}{}{15}{}
 {79}{E:}{}{-4}{}{0}{}
-{80}{[Te mira, sus ojos negros penetrantes tras espesas pestañas.] Entonces hacedlo, y volved conmigo.  ¿Alguna cosa más?}{[Te mira, sus ojos negros penetrantes tras espesas pestañas.] Entonces hacedlo, y volved conmigo.  ¿Alguna cosa más?}{}{}{}{}
-{81}{Sí... unas preguntas más...}{}{5}{}{15}{}
+{80}{[Te mira, sus ojos negros penetrantes tras espesas pestaÃ±as.] Entonces hacedlo, y volved conmigo.  Â¿Alguna cosa mÃ¡s?}{[Te mira, sus ojos negros penetrantes tras espesas pestaÃ±as.] Entonces hacedlo, y volved conmigo.  Â¿Alguna cosa mÃ¡s?}{}{}{}{}
+{81}{SÃ­... unas preguntas mÃ¡s...}{}{5}{}{15}{}
 {82}{E:}{}{5}{}{0}{}
-{83}{Uh... ¡Más preguntas!}{}{-4}{}{15}{}
+{83}{Uh... Â¡MÃ¡s preguntas!}{}{-4}{}{15}{}
 {84}{E:}{}{-4}{}{0}{}
-{85}{Sí... Delores Beston trató de huir de su destino.  Es como yo suelo decir, viajero... El futuro es inevitable. Y ahora... ¿No teníamos un trato? Queríais saber algo sobre el robo, ¿verdad?}{Sí... Delores Beston trató de huir de su destino.  Es como yo suelo decir, viajera... El futuro es inevitable. Y ahora... ¿No teníamos un trato? Queríais saber algo sobre el robo, ¿verdad?}{}{}{}{lf3 1}
-{86}{Sí... ¿Podéis decirme donde está el cuadro?}{}{5}{gf2123 0}{95}{}
+{85}{SÃ­... Delores Beston tratÃ³ de huir de su destino.  Es como yo suelo decir, viajero... El futuro es inevitable. Y ahora... Â¿No tenÃ­amos un trato? QuerÃ­ais saber algo sobre el robo, Â¿verdad?}{SÃ­... Delores Beston tratÃ³ de huir de su destino.  Es como yo suelo decir, viajera... El futuro es inevitable. Y ahora... Â¿No tenÃ­amos un trato? QuerÃ­ais saber algo sobre el robo, Â¿verdad?}{}{}{}{lf3 1}
+{86}{SÃ­... Â¿PodÃ©is decirme donde estÃ¡ el cuadro?}{}{5}{gf2123 0}{95}{}
 {87}{En realidad, ya he encontrado el cuadro...}{}{5}{gf2123 1}{103}{}
-{88}{¡Sí-í!  ¿Dónde cuadro?}{}{-4}{gf2123 0}{95}{}
-{89}{Uh... ¡Yo ya encontrar!}{}{-4}{gf2123 1}{103}{}
-{91}{Sí... Delores Beston trató de huir de su destino.  Es como yo suelo decir, viajero... El futuro es inevitable. Y ahora... ¿No teníamos un trato?}{Sí... Delores Beston trató de huir de su destino.  Es como yo suelo decir, viajera... El futuro es inevitable. Y ahora... ¿No teníamos un trato?}{}{}{}{lf3 1}
-{92}{Sí... un pago estaría bien...}{}{5}{}{103}{}
-{93}{Uh... ¡Sí-í!  ¡Yo gustar dinero!}{}{-4}{}{103}{}
+{88}{Â¡SÃ­-Ã­!  Â¿DÃ³nde cuadro?}{}{-4}{gf2123 0}{95}{}
+{89}{Uh... Â¡Yo ya encontrar!}{}{-4}{gf2123 1}{103}{}
+{91}{SÃ­... Delores Beston tratÃ³ de huir de su destino.  Es como yo suelo decir, viajero... El futuro es inevitable. Y ahora... Â¿No tenÃ­amos un trato?}{SÃ­... Delores Beston tratÃ³ de huir de su destino.  Es como yo suelo decir, viajera... El futuro es inevitable. Y ahora... Â¿No tenÃ­amos un trato?}{}{}{}{lf3 1}
+{92}{SÃ­... un pago estarÃ­a bien...}{}{5}{}{103}{}
+{93}{Uh... Â¡SÃ­-Ã­!  Â¡Yo gustar dinero!}{}{-4}{}{103}{}
 {94}{}{}{}{}{}{}
-{95}{[Baja la cabeza, luego la alza. Sus ojos están en blanco, y sus dedos buscan a ciegas, convulsivamente.]  Ahora invoco a los espíritus de los muertos, aquellos que ven todos los secretos de este mundo... por favor, habladme... [De repente grita, un alarido escalofriante que resuena en la pequeña estancia. Luego, permanece en silencio.]}{[Baja la cabeza, luego la alza. Sus ojos están en blanco, y sus dedos buscan a ciegas, convulsivamente.]  Ahora invoco a los espíritus de los muertos, aquellos que ven todos los secretos de este mundo. Por favor, habladme... [De repente grita, un alarido escalofriante que resuena en la pequeña estancia. Luego, permanece en silencio.]}{}{}{}{ru2197}
-{96}{¿Madame? ¿Os encontráis bien?}{}{5}{}{99}{}
-{97}{Uh... ¿Señora rara?  ¿Tú bien?}{}{-4}{}{99}{}
-{99}{Sí, sí, estoy bien.  [Levanta la mirada hacia ti, esbozando una brillante sonrisa.]  Se me ha dado una respuesta.  Callejón del Hueso de Menestra 57.  Eso es lo que dicen los espíritus...}{Sí, sí, estoy bien.  [Levanta la mirada hacia ti, esbozando una brillante sonrisa.]  Se me ha dado una respuesta.  Callejón del Hueso de Menestra 57.  Eso es lo que dicen los espíritus...}{}{}{}{}
-{100}{Os lo agradezco, señora.  Buenos días.}{}{5}{}{0}{}
-{101}{¡Gracias, doña!  A-diós.}{}{-4}{}{0}{}
-{103}{Ya veo. Quizás haya alguna otra cosa que pueda ofreceros... [Cierra los ojos, ondeando su mano frente a tu rostro. Sientes algo extraño en el aire, pero aparte de eso no notas nada en absoluto.] Ya está.}{Ya veo. Quizás haya alguna otra cosa que pueda ofreceros... [Cierra los ojos, ondeando su mano frente a tu rostro. Sientes algo extraño en el aire, pero aparte de eso no notas nada en absoluto.] Ya está.}{}{}{}{}
-{104}{¿Qué? ¿Qué habéis hecho?}{}{5}{}{-7}{}
-{105}{¿Qué pasar?}{}{-4}{}{-7}{}
-{107}{Ya lo descubriréis, con el tiempo. Creedme, os alegrará cuando lo descubráis...}{Ya lo descubriréis, con el tiempo. Creedme, os alegrará cuando lo descubráis...}{}{}{}{}
-{108}{Gracias por adelantado, entonces. Que tengáis un buen día...}{}{5}{}{0}{}
-{109}{¡Vale! ¡A-diós, doña!}{}{-4}{}{0}{}
+{95}{[Baja la cabeza, luego la alza. Sus ojos estÃ¡n en blanco, y sus dedos buscan a ciegas, convulsivamente.]  Ahora invoco a los espÃ­ritus de los muertos, aquellos que ven todos los secretos de este mundo... por favor, habladme... [De repente grita, un alarido escalofriante que resuena en la pequeÃ±a estancia. Luego, permanece en silencio.]}{[Baja la cabeza, luego la alza. Sus ojos estÃ¡n en blanco, y sus dedos buscan a ciegas, convulsivamente.]  Ahora invoco a los espÃ­ritus de los muertos, aquellos que ven todos los secretos de este mundo. Por favor, habladme... [De repente grita, un alarido escalofriante que resuena en la pequeÃ±a estancia. Luego, permanece en silencio.]}{}{}{}{ru2197}
+{96}{Â¿Madame? Â¿Os encontrÃ¡is bien?}{}{5}{}{99}{}
+{97}{Uh... Â¿SeÃ±ora rara?  Â¿TÃº bien?}{}{-4}{}{99}{}
+{99}{SÃ­, sÃ­, estoy bien.  [Levanta la mirada hacia ti, esbozando una brillante sonrisa.]  Se me ha dado una respuesta.  CallejÃ³n del Hueso de Menestra 57.  Eso es lo que dicen los espÃ­ritus...}{SÃ­, sÃ­, estoy bien.  [Levanta la mirada hacia ti, esbozando una brillante sonrisa.]  Se me ha dado una respuesta.  CallejÃ³n del Hueso de Menestra 57.  Eso es lo que dicen los espÃ­ritus...}{}{}{}{}
+{100}{Os lo agradezco, seÃ±ora.  Buenos dÃ­as.}{}{5}{}{0}{}
+{101}{Â¡Gracias, doÃ±a!  A-diÃ³s.}{}{-4}{}{0}{}
+{103}{Ya veo. QuizÃ¡s haya alguna otra cosa que pueda ofreceros... [Cierra los ojos, ondeando su mano frente a tu rostro. Sientes algo extraÃ±o en el aire, pero aparte de eso no notas nada en absoluto.] Ya estÃ¡.}{Ya veo. QuizÃ¡s haya alguna otra cosa que pueda ofreceros... [Cierra los ojos, ondeando su mano frente a tu rostro. Sientes algo extraÃ±o en el aire, pero aparte de eso no notas nada en absoluto.] Ya estÃ¡.}{}{}{}{}
+{104}{Â¿QuÃ©? Â¿QuÃ© habÃ©is hecho?}{}{5}{}{-7}{}
+{105}{Â¿QuÃ© pasar?}{}{-4}{}{-7}{}
+{107}{Ya lo descubrirÃ©is, con el tiempo. Creedme, os alegrarÃ¡ cuando lo descubrÃ¡is...}{Ya lo descubrirÃ©is, con el tiempo. Creedme, os alegrarÃ¡ cuando lo descubrÃ¡is...}{}{}{}{}
+{108}{Gracias por adelantado, entonces. Que tengÃ¡is un buen dÃ­a...}{}{5}{}{0}{}
+{109}{Â¡Vale! Â¡A-diÃ³s, doÃ±a!}{}{-4}{}{0}{}
 {113}{Hola. Os he estado esperando, viajero.}{Hola. Os he estado esperando, viajera.}{}{}{}{}
-{114}{¿En serio? ¿Y eso por qué?}{}{5}{}{123}{}
+{114}{Â¿En serio? Â¿Y eso por quÃ©?}{}{5}{}{123}{}
 {115}{He venido por la bola de cristal, Madame.}{}{5}{}{138}{}
-{116}{Quizás debería marcharme...}{}{5}{}{}{fl 121}
-{117}{Uh... ¿Por qué?}{}{-4}{}{123}{}
-{118}{Yo sólo querer bola...}{}{-4}{}{138}{}
+{116}{QuizÃ¡s deberÃ­a marcharme...}{}{5}{}{}{fl 121}
+{117}{Uh... Â¿Por quÃ©?}{}{-4}{}{123}{}
+{118}{Yo sÃ³lo querer bola...}{}{-4}{}{138}{}
 {119}{Igual mejor yo marchar..}{}{-4}{}{}{fl 121}
 {121}{Muy bien, viajero. Pero tendremos que hablar, pronto. MUY pronto...}{Muy bien, viajera. Pero tendremos que hablar, pronto. MUY pronto...}{}{}{}{}
-{123}{Creo que ya sabéis por qué.  [Te mira, sus ojos oscuros brillantes a la luz de las velas.]  Habéis estado hablando con Delores Beston. Conozco la verdadera razón por la que estáis aquí, pero no creo que VOS la conozcáis...}{Creo que ya sabéis por qué.  [Te mira, sus ojos oscuros brillantes a la luz de las velas.]  Habéis estado hablando con Delores Beston. Conozco la verdadera razón por la que estáis aquí, pero no creo que VOS la conozcáis...}{}{}{}{}
-{124}{Creo que no lo entendéis, Madame... No he tomado ninguna decisión...}{}{5}{qu1064 1}{133}{}
+{123}{Creo que ya sabÃ©is por quÃ©.  [Te mira, sus ojos oscuros brillantes a la luz de las velas.]  HabÃ©is estado hablando con Delores Beston. Conozco la verdadera razÃ³n por la que estÃ¡is aquÃ­, pero no creo que VOS la conozcÃ¡is...}{Creo que ya sabÃ©is por quÃ©.  [Te mira, sus ojos oscuros brillantes a la luz de las velas.]  HabÃ©is estado hablando con Delores Beston. Conozco la verdadera razÃ³n por la que estÃ¡is aquÃ­, pero no creo que VOS la conozcÃ¡is...}{}{}{}{}
+{124}{Creo que no lo entendÃ©is, Madame... No he tomado ninguna decisiÃ³n...}{}{5}{qu1064 1}{133}{}
 {125}{Esto puede ser muy sencillo, si simplemente me dais la bola...}{}{5}{qu1064 2}{138}{}
-{126}{¿Qué queréis decir?  Ella sólo quiere vuestra bola de cristal...}{}{5}{qu1064 2}{138}{}
-{127}{Quizás sea mejor que me vaya...}{}{5}{}{}{fl 121}
-{128}{Uh... Yo no decir yo querer nada de tú...}{}{-4}{}{133}{}
-{129}{Tú sólo dar bola ahora...}{}{-4}{}{138}{}
-{130}{¿De qué tú hablar?}{}{-4}{}{138}{}
+{126}{Â¿QuÃ© querÃ©is decir?  Ella sÃ³lo quiere vuestra bola de cristal...}{}{5}{qu1064 2}{138}{}
+{127}{QuizÃ¡s sea mejor que me vaya...}{}{5}{}{}{fl 121}
+{128}{Uh... Yo no decir yo querer nada de tÃº...}{}{-4}{}{133}{}
+{129}{TÃº sÃ³lo dar bola ahora...}{}{-4}{}{138}{}
+{130}{Â¿De quÃ© tÃº hablar?}{}{-4}{}{138}{}
 {131}{E:}{}{-4}{}{}{fl 121}
-{133}{No, pero debéis elegir.  La elección ha de hacerse aquí y ahora.  [Sisea entre dientes.]  Debéis elegir...}{No, pero debéis elegir.  La elección ha de hacerse aquí y ahora.  [Sisea entre dientes.]  Debéis elegir...}{}{}{}{}
+{133}{No, pero debÃ©is elegir.  La elecciÃ³n ha de hacerse aquÃ­ y ahora.  [Sisea entre dientes.]  DebÃ©is elegir...}{No, pero debÃ©is elegir.  La elecciÃ³n ha de hacerse aquÃ­ y ahora.  [Sisea entre dientes.]  DebÃ©is elegir...}{}{}{}{}
 {134}{Por favor... Explicaos...}{}{5}{}{138}{}
 {135}{Yo no entender...}{}{-4}{}{138}{}
-{138}{[Ella sonríe lúgubremente.]  Escuchadme.  Delores Beston vino a mi tienda no hace ni tres días, preguntando por su fortuna.  Yo se la conté, viajero. Y henos aquí. Todos nosotros somos parte de lo que va a suceder, y sois VOS quien debe elegir.}{[Ella sonríe lúgubremente.]  Escuchadme.  Delores Beston vino a mi tienda no hace ni tres días, preguntando por su fortuna.  Yo se la conté, viajera... Y henos aquí. Todos nosotros somos parte de lo que va a suceder, y sois VOS quien debe elegir.}{}{}{}{}
-{139}{Mi decisión ya está tomada, gitana.  Me llevo la bola...}{}{5}{}{}{co, fl 152}
-{140}{Decidme sólo qué está pasando...}{}{5}{}{144}{}
-{141}{Yo no deber elegir... Yo ya hacer.  ¡¡¡YO COGeR BOLA!!!}{}{-4}{}{}{co, fl 152}
-{142}{¡Esperar! ¿Qué querer decir tú...?}{}{-4}{}{144}{}
-{144}{¡ELEGID, COBARDE, O YO ELEGIRÉ POR VOS!  ¿Por qué lado os decantáis?  ¿Por el mío, o por el de Delores Beston?}{¡ELEGID, COBARDE, O YO ELEGIRÉ POR VOS!  ¿Por qué lado os decantáis?  ¿Por el mío, o por el de Delores Beston?}{}{}{}{}
+{138}{[Ella sonrÃ­e lÃºgubremente.]  Escuchadme.  Delores Beston vino a mi tienda no hace ni tres dÃ­as, preguntando por su fortuna.  Yo se la contÃ©, viajero. Y henos aquÃ­. Todos nosotros somos parte de lo que va a suceder, y sois VOS quien debe elegir.}{[Ella sonrÃ­e lÃºgubremente.]  Escuchadme.  Delores Beston vino a mi tienda no hace ni tres dÃ­as, preguntando por su fortuna.  Yo se la contÃ©, viajera... Y henos aquÃ­. Todos nosotros somos parte de lo que va a suceder, y sois VOS quien debe elegir.}{}{}{}{}
+{139}{Mi decisiÃ³n ya estÃ¡ tomada, gitana.  Me llevo la bola...}{}{5}{}{}{co, fl 152}
+{140}{Decidme sÃ³lo quÃ© estÃ¡ pasando...}{}{5}{}{144}{}
+{141}{Yo no deber elegir... Yo ya hacer.  Â¡Â¡Â¡YO COGeR BOLA!!!}{}{-4}{}{}{co, fl 152}
+{142}{Â¡Esperar! Â¿QuÃ© querer decir tÃº...?}{}{-4}{}{144}{}
+{144}{Â¡ELEGID, COBARDE, O YO ELEGIRÃ‰ POR VOS!  Â¿Por quÃ© lado os decantÃ¡is?  Â¿Por el mÃ­o, o por el de Delores Beston?}{Â¡ELEGID, COBARDE, O YO ELEGIRÃ‰ POR VOS!  Â¿Por quÃ© lado os decantÃ¡is?  Â¿Por el mÃ­o, o por el de Delores Beston?}{}{}{}{}
 {145}{Estoy de lado de la Srta. Beston...}{}{5}{}{}{co, fl 152}
 {146}{Estoy de vuestro lado...}{}{5}{}{155}{lf5 1}
-{147}{¡Y un cuerno!  ¡No elegiré!  ¡No voy a dejar que me obliguéis!}{}{5}{}{}{co, fl 153}
-{148}{Uh... ¡Señiorita Beston!}{}{-4}{}{}{co, fl 152}
-{149}{¡Tú!  ¡Yo lado de tú!}{}{-4}{}{155}{lf5 1}
-{150}{¡Nadie!  ¡Yo no querer elegir!}{}{-4}{}{}{co, fl 153}
-{152}{¡Muy bien!  ¡Qué el destino decida!}{¡Muy bien!  ¡Qué el destino decida!}{}{}{}{}
-{153}{¡Os lo advertí!  ¡¡¡Decidiré por todos nosotros!!!}{¡Os lo advertí!  ¡¡¡Decidiré por todos nosotros!!!}{}{}{}{}
-{155}{[El fuego en sus ojos se disipa.  Susurra...]  Muy bien.  Creo que habéis elegido sabiamente, viajero.  Podéis llevaros la bola de cristal.  Sólo os pido que vayáis donde Delores y se la entreguéis...}{[El fuego en sus ojos se disipa.  Susurra...]  Muy bien.  Creo que habéis elegido sabiamente, viajera.  Podéis llevaros la bola de cristal.  Sólo os pido que vayáis donde Delores y se la entreguéis...}{}{}{}{qu1065 1}
-{156}{¿Qué?  Pero yo creía...}{}{5}{}{161}{}
-{157}{¿HUH?  Ahora yo no entender...}{}{-4}{}{161}{}
-{161}{Las cosas no siempre son lo que parecen, viajero.  Os pido que hagáis esto por mí... ¿Lo haréis?}{Las cosas no siempre son lo que parecen, viajera.  Os pido que hagáis esto por mí... ¿Lo haréis?}{}{}{}{}
-{162}{¿Qué obtendré a cambio?}{}{5}{qb1063 3}{170}{}
-{163}{¿Qué obtendré a cambio?}{}{5}{qa1063 4}{187}{lf4 1}
-{164}{¿Qué tener yo si hacer?}{}{-4}{qb1063 3}{170}{}
-{165}{¿Qué tener yo si hacer?}{}{-4}{qa1063 4}{187}{lf4 1}
-{170}{Si hacéis esto que os pido, os daré alguna información con respecto al robo de los Garringsburg...}{Si hacéis esto que os pido, os daré alguna información con respecto al robo de los Garringsburg...}{}{}{}{}
-{171}{¿Qué?  No he oído nada de un robo...}{}{5}{gf2110 0}{178}{}
-{172}{Hmmm.  Suena bien.  Lo haré.}{}{5}{gf2110 1}{-10}{gf2528 1 }
-{173}{No lo sé.  Volveré más tarde...}{}{5}{}{0}{}
-{174}{¿Qué rabo?  Yo no saber qué tú decir...}{}{-4}{gf2110 0}{178}{}
-{175}{¡Bien!  ¡Yo hacer!}{}{-4}{gf2110 1}{-10}{gf2528 1 }
+{147}{Â¡Y un cuerno!  Â¡No elegirÃ©!  Â¡No voy a dejar que me obliguÃ©is!}{}{5}{}{}{co, fl 153}
+{148}{Uh... Â¡SeÃ±iorita Beston!}{}{-4}{}{}{co, fl 152}
+{149}{Â¡TÃº!  Â¡Yo lado de tÃº!}{}{-4}{}{155}{lf5 1}
+{150}{Â¡Nadie!  Â¡Yo no querer elegir!}{}{-4}{}{}{co, fl 153}
+{152}{Â¡Muy bien!  Â¡QuÃ© el destino decida!}{Â¡Muy bien!  Â¡QuÃ© el destino decida!}{}{}{}{}
+{153}{Â¡Os lo advertÃ­!  Â¡Â¡Â¡DecidirÃ© por todos nosotros!!!}{Â¡Os lo advertÃ­!  Â¡Â¡Â¡DecidirÃ© por todos nosotros!!!}{}{}{}{}
+{155}{[El fuego en sus ojos se disipa.  Susurra...]  Muy bien.  Creo que habÃ©is elegido sabiamente, viajero.  PodÃ©is llevaros la bola de cristal.  SÃ³lo os pido que vayÃ¡is donde Delores y se la entreguÃ©is...}{[El fuego en sus ojos se disipa.  Susurra...]  Muy bien.  Creo que habÃ©is elegido sabiamente, viajera.  PodÃ©is llevaros la bola de cristal.  SÃ³lo os pido que vayÃ¡is donde Delores y se la entreguÃ©is...}{}{}{}{qu1065 1}
+{156}{Â¿QuÃ©?  Pero yo creÃ­a...}{}{5}{}{161}{}
+{157}{Â¿HUH?  Ahora yo no entender...}{}{-4}{}{161}{}
+{161}{Las cosas no siempre son lo que parecen, viajero.  Os pido que hagÃ¡is esto por mÃ­... Â¿Lo harÃ©is?}{Las cosas no siempre son lo que parecen, viajera.  Os pido que hagÃ¡is esto por mÃ­... Â¿Lo harÃ©is?}{}{}{}{}
+{162}{Â¿QuÃ© obtendrÃ© a cambio?}{}{5}{qb1063 3}{170}{}
+{163}{Â¿QuÃ© obtendrÃ© a cambio?}{}{5}{qa1063 4}{187}{lf4 1}
+{164}{Â¿QuÃ© tener yo si hacer?}{}{-4}{qb1063 3}{170}{}
+{165}{Â¿QuÃ© tener yo si hacer?}{}{-4}{qa1063 4}{187}{lf4 1}
+{170}{Si hacÃ©is esto que os pido, os darÃ© alguna informaciÃ³n con respecto al robo de los Garringsburg...}{Si hacÃ©is esto que os pido, os darÃ© alguna informaciÃ³n con respecto al robo de los Garringsburg...}{}{}{}{}
+{171}{Â¿QuÃ©?  No he oÃ­do nada de un robo...}{}{5}{gf2110 0}{178}{}
+{172}{Hmmm.  Suena bien.  Lo harÃ©.}{}{5}{gf2110 1}{-10}{gf2528 1 }
+{173}{No lo sÃ©.  VolverÃ© mÃ¡s tarde...}{}{5}{}{0}{}
+{174}{Â¿QuÃ© rabo?  Yo no saber quÃ© tÃº decir...}{}{-4}{gf2110 0}{178}{}
+{175}{Â¡Bien!  Â¡Yo hacer!}{}{-4}{gf2110 1}{-10}{gf2528 1 }
 {176}{Pueser.  Yo volver luego...}{}{-4}{}{0}{}
-{178}{Lo oiréis, viajero.  Lo oiréis.  ¿Qué decís?  ¿Haréis esto por mí...?}{Lo oiréis, viajera.  Lo oiréis.  ¿Qué decís?  ¿Haréis esto por mí...?}{}{}{}{}
-{179}{Sí.}{}{5}{}{-10}{gf2528 1 }
-{180}{Lo pensaré.  Quizás vuelva más tarde...}{}{5}{}{0}{}
-{181}{¡Bueno!}{}{-4}{}{-10}{gf2528 1 }
+{178}{Lo oirÃ©is, viajero.  Lo oirÃ©is.  Â¿QuÃ© decÃ­s?  Â¿HarÃ©is esto por mÃ­...?}{Lo oirÃ©is, viajera.  Lo oirÃ©is.  Â¿QuÃ© decÃ­s?  Â¿HarÃ©is esto por mÃ­...?}{}{}{}{}
+{179}{SÃ­.}{}{5}{}{-10}{gf2528 1 }
+{180}{Lo pensarÃ©.  QuizÃ¡s vuelva mÃ¡s tarde...}{}{5}{}{0}{}
+{181}{Â¡Bueno!}{}{-4}{}{-10}{gf2528 1 }
 {182}{Pueser.  Yo volver luego...}{}{-4}{}{0}{}
-{184}{Muy bien. [Te entrega la bola.]  Esperaré vuestro regreso...}{Muy bien. [Te entrega la bola.]  Esperaré vuestro regreso...}{}{}{}{}
+{184}{Muy bien. [Te entrega la bola.]  EsperarÃ© vuestro regreso...}{Muy bien. [Te entrega la bola.]  EsperarÃ© vuestro regreso...}{}{}{}{}
 {185}{E:}{}{5}{}{0}{}
 {186}{E:}{}{-4}{}{0}{}
-{187}{[Su voz baja de tono, y susurra, casi inaudiblemente...] Hay dones que puedo otorgar que están más allá del reino material.  Tendréis que creerme, viajero.  Os daré un justo pago...}{[Su voz baja de tono, y susurra, casi inaudiblemente...] Hay dones que puedo otorgar que están más allá del reino material.  Tendréis que creerme, viajera.  Os daré un justo pago...}{}{}{}{}
-{188}{Lo haré.}{}{5}{}{-10}{gf2528 1 }
-{189}{Quizás. Ya os lo diré.}{}{5}{}{0}{}
-{190}{¡Vale!}{}{-4}{}{-10}{gf2528 1 }
+{187}{[Su voz baja de tono, y susurra, casi inaudiblemente...] Hay dones que puedo otorgar que estÃ¡n mÃ¡s allÃ¡ del reino material.  TendrÃ©is que creerme, viajero.  Os darÃ© un justo pago...}{[Su voz baja de tono, y susurra, casi inaudiblemente...] Hay dones que puedo otorgar que estÃ¡n mÃ¡s allÃ¡ del reino material.  TendrÃ©is que creerme, viajera.  Os darÃ© un justo pago...}{}{}{}{}
+{188}{Lo harÃ©.}{}{5}{}{-10}{gf2528 1 }
+{189}{QuizÃ¡s. Ya os lo dirÃ©.}{}{5}{}{0}{}
+{190}{Â¡Vale!}{}{-4}{}{-10}{gf2528 1 }
 {191}{Pueser.  Yo volver luego...}{}{-4}{}{0}{}
 

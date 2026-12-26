@@ -1,389 +1,389 @@
 {1}{G:}{G:}{}{}{}{ }
-{2}{¿A quién tengo el placer de dirigirme?}{}{5}{me 0, re 41}{20}{ }
-{3}{¿A quién tengo el placer de dirigirme?}{}{5}{me 0, re -40, ch 12}{40}{re 41 }
+{2}{Â¿A quiÃ©n tengo el placer de dirigirme?}{}{5}{me 0, re 41}{20}{ }
+{3}{Â¿A quiÃ©n tengo el placer de dirigirme?}{}{5}{me 0, re -40, ch 12}{40}{re 41 }
 {4}{Quisiera hablar con vos de una o dos cosas...}{}{5}{me 1, re 41, lf2 0}{30}{ }
-{5}{¿A quién tengo el placer de dirigirme?}{}{5}{me 0, re -40, ch -11}{60}{ }
-{6}{Sólo busco escuchar vuestra sabiduría en una o dos cuestiones, sabio señor.}{}{5}{me1, re -40, ch -11}{70}{ }
-{7}{Señor, no creo que sea necesaria semejante grosería por vuestra parte.}{}{5}{me1, re -40, ch12}{50}{re 50 }
-{8}{¿Qué sabéis sobre Gilbert Bates?}{}{5}{ lf1 0, re41}{100}{lf1 1 }
-{9}{Necesito hablar con vos acerca de ese... acuerdo que teníamos.}{}{5}{lf2 1}{400}{ }
+{5}{Â¿A quiÃ©n tengo el placer de dirigirme?}{}{5}{me 0, re -40, ch -11}{60}{ }
+{6}{SÃ³lo busco escuchar vuestra sabidurÃ­a en una o dos cuestiones, sabio seÃ±or.}{}{5}{me1, re -40, ch -11}{70}{ }
+{7}{SeÃ±or, no creo que sea necesaria semejante groserÃ­a por vuestra parte.}{}{5}{me1, re -40, ch12}{50}{re 50 }
+{8}{Â¿QuÃ© sabÃ©is sobre Gilbert Bates?}{}{5}{ lf1 0, re41}{100}{lf1 1 }
+{9}{Necesito hablar con vos acerca de ese... acuerdo que tenÃ­amos.}{}{5}{lf2 1}{400}{ }
 {10}{He decidido ocuparme de esos... negocios por vos.}{}{5}{lf2 0, gf1019 1, qu1041 1}{437}{ }
-{11}{Vuestra actitud merecéis una paliza, señor.}{}{5}{re-40}{395}{ }
-{15}{¿Quién sois?}{}{-4}{me 0}{20}{ }
-{16}{¿Vos sois el Sr. Bates, verdad?}{}{-4}{me 1}{415}{ }
+{11}{Vuestra actitud merecÃ©is una paliza, seÃ±or.}{}{5}{re-40}{395}{ }
+{15}{Â¿QuiÃ©n sois?}{}{-4}{me 0}{20}{ }
+{16}{Â¿Vos sois el Sr. Bates, verdad?}{}{-4}{me 1}{415}{ }
 {19}{E:}{}{1}{}{0}{ }
-{20}{Mi disgusto sería inconmensurable si fuera a creer que vos no sabéis del genio de Cedric Appleby. Pocos pueden estar ante mi presencia sin sentirse inferiores.}{Mi disgusto sería inconmensurable si fuera a creer que vos no sabéis del genio de Cedric Appleby. Pocos pueden estar ante mi presencia sin sentirse inferiores.}{}{}{}{ }
-{21}{No tenía idea de que vos fuerais ESE Cedric Appleby.}{}{5}{}{80}{ }
-{22}{Me gustaría hablar con vos de una o dos cosas, si puede ser.}{}{5}{}{30}{ }
-{23}{Vuestra opinión sobre vuestra persona es tan abrumadora como vuestro genio.}{}{5}{ch13}{390}{ }
-{24}{Pocos pueden permanecer en vuestra presencia sin sentir náuseas.}{}{5}{}{395}{ }
-{25}{¿Na pdegunta paa vos?}{}{-4}{}{330}{ }
-{26}{Yo... Encontré el diario de Gilbert Bates. ¿Querríais comprarlo?}{}{5}{in 5202, qb1039 1}{490}{ }
-{27}{Eh... ¿Tú querer libro? [Le enseñas el diario de Bates.]}{}{-4}{in 5202, qb1039 1}{535}{ }
+{20}{Mi disgusto serÃ­a inconmensurable si fuera a creer que vos no sabÃ©is del genio de Cedric Appleby. Pocos pueden estar ante mi presencia sin sentirse inferiores.}{Mi disgusto serÃ­a inconmensurable si fuera a creer que vos no sabÃ©is del genio de Cedric Appleby. Pocos pueden estar ante mi presencia sin sentirse inferiores.}{}{}{}{ }
+{21}{No tenÃ­a idea de que vos fuerais ESE Cedric Appleby.}{}{5}{}{80}{ }
+{22}{Me gustarÃ­a hablar con vos de una o dos cosas, si puede ser.}{}{5}{}{30}{ }
+{23}{Vuestra opiniÃ³n sobre vuestra persona es tan abrumadora como vuestro genio.}{}{5}{ch13}{390}{ }
+{24}{Pocos pueden permanecer en vuestra presencia sin sentir nÃ¡useas.}{}{5}{}{395}{ }
+{25}{Â¿Na pdegunta paa vos?}{}{-4}{}{330}{ }
+{26}{Yo... EncontrÃ© el diario de Gilbert Bates. Â¿QuerrÃ­ais comprarlo?}{}{5}{in 5202, qb1039 1}{490}{ }
+{27}{Eh... Â¿TÃº querer libro? [Le enseÃ±as el diario de Bates.]}{}{-4}{in 5202, qb1039 1}{535}{ }
 {29}{E:}{}{1}{}{0}{ }
-{30}{Estoy seguro de que podría responder a cualquier pregunta que me planteéis. ¿Cuál sería la pregunta...?}{Estoy seguro de que podría responder a cualquier pregunta que me planteéis. ¿Cuál sería la pregunta...?}{}{}{}{ }
-{31}{¿Qué sabéis de Gilbert Bates?}{}{5}{lf1 0}{100}{lf1 1 }
-{32}{Necesito hablar con vos acerca de ese... acuerdo que teníamos.}{}{5}{lf2 1}{400}{ }
-{33}{He oído decir que andabais buscando a una persona con iniciativa...}{}{5}{gf1006 1}{230}{ }
+{30}{Estoy seguro de que podrÃ­a responder a cualquier pregunta que me planteÃ©is. Â¿CuÃ¡l serÃ­a la pregunta...?}{Estoy seguro de que podrÃ­a responder a cualquier pregunta que me planteÃ©is. Â¿CuÃ¡l serÃ­a la pregunta...?}{}{}{}{ }
+{31}{Â¿QuÃ© sabÃ©is de Gilbert Bates?}{}{5}{lf1 0}{100}{lf1 1 }
+{32}{Necesito hablar con vos acerca de ese... acuerdo que tenÃ­amos.}{}{5}{lf2 1}{400}{ }
+{33}{He oÃ­do decir que andabais buscando a una persona con iniciativa...}{}{5}{gf1006 1}{230}{ }
 {34}{Tengo algo que os puede interesar.}{}{5}{in 5202, qb1039 1}{485}{ }
 {35}{No tengo tiempo para rodeos, busco trabajo.}{}{5}{qu1041 0}{130}{ }
-{36}{Tengo que entrar en la casa de Bates para hablar con él. ¿Podéis ayudarme?}{}{5}{qu1041 0}{150}{lf3 1 }
+{36}{Tengo que entrar en la casa de Bates para hablar con Ã©l. Â¿PodÃ©is ayudarme?}{}{5}{qu1041 0}{150}{lf3 1 }
 {37}{He decidido aceptar vuestra "oferta".}{}{5}{qu1041 1, qa1040 1}{210}{qu1041 2, lf2 1, qu1040 6}
 {38}{He decidido aceptar vuestra "oferta".}{}{5}{qu1041 1, qu1040 0}{210}{qu1041 2, lf2 1}
 {39}{F:}{}{5}{}{0}{ }
-{40}{Perdonad mi escandalosa conducta, señor. Os había tomado por... otra persona. Soy Cedric Appleby, seguramente habréis oído hablar de mí y de mi talento.}{Perdonad mi escandalosa conducta, señora. Os había tomado por... otra persona. Soy Cedric Appleby, seguramente habréis oído hablar de mí y de mi talento.}{}{}{}{ }
-{41}{No tenía la menor idea de que fuerais ESE Cedric Appleby.}{}{5}{}{80}{ }
-{42}{Me gustaría hablar con vos de una o dos cosas, si puede ser.}{}{5}{}{30}{ }
-{43}{Yo...  he encontrado el diario de Gilbert Bates. ¿Querríais comprarlo?}{}{5}{in 5202, qb1039 1}{490}{ }
-{44}{Llegar a ser el mayor imbécil de todo Tarant es todo un talento...}{}{5}{}{395}{re -15 }
+{40}{Perdonad mi escandalosa conducta, seÃ±or. Os habÃ­a tomado por... otra persona. Soy Cedric Appleby, seguramente habrÃ©is oÃ­do hablar de mÃ­ y de mi talento.}{Perdonad mi escandalosa conducta, seÃ±ora. Os habÃ­a tomado por... otra persona. Soy Cedric Appleby, seguramente habrÃ©is oÃ­do hablar de mÃ­ y de mi talento.}{}{}{}{ }
+{41}{No tenÃ­a la menor idea de que fuerais ESE Cedric Appleby.}{}{5}{}{80}{ }
+{42}{Me gustarÃ­a hablar con vos de una o dos cosas, si puede ser.}{}{5}{}{30}{ }
+{43}{Yo...  he encontrado el diario de Gilbert Bates. Â¿QuerrÃ­ais comprarlo?}{}{5}{in 5202, qb1039 1}{490}{ }
+{44}{Llegar a ser el mayor imbÃ©cil de todo Tarant es todo un talento...}{}{5}{}{395}{re -15 }
 {45}{E:}{}{5}{}{0}{ }
-{50}{Perdonad mi escandalosa conducta, señor. Os había tomado por... otra persona.}{Perdonad mi escandalosa conducta, señora. Os había tomado por... otra persona.}{}{}{}{ }
-{51}{No os preocupéis. Bien, tengo unas cuantas preguntas...}{}{5}{}{30}{ }
-{60}{Un placer que alguien como vos no merecéis tener, os lo aseguro, bastardo. Estáis en presencia de Cedric Appleby.}{Un placer que alguien como vos no merecéis tener, os lo aseguro, ramera. Estáis en presencia de Cedric Appleby.}{}{}{}{ }
-{61}{No sabía quien erais. No merezco limpiaros los zapatos siquiera, señor.}{}{5}{}{20}{re +5 }
+{50}{Perdonad mi escandalosa conducta, seÃ±or. Os habÃ­a tomado por... otra persona.}{Perdonad mi escandalosa conducta, seÃ±ora. Os habÃ­a tomado por... otra persona.}{}{}{}{ }
+{51}{No os preocupÃ©is. Bien, tengo unas cuantas preguntas...}{}{5}{}{30}{ }
+{60}{Un placer que alguien como vos no merecÃ©is tener, os lo aseguro, bastardo. EstÃ¡is en presencia de Cedric Appleby.}{Un placer que alguien como vos no merecÃ©is tener, os lo aseguro, ramera. EstÃ¡is en presencia de Cedric Appleby.}{}{}{}{ }
+{61}{No sabÃ­a quien erais. No merezco limpiaros los zapatos siquiera, seÃ±or.}{}{5}{}{20}{re +5 }
 {62}{ESTABA en presencia de Cedric Appleby. Ha muerto.}{}{5}{}{0}{fl 660 ,co}
-{63}{He... encontrado el diario de Bates. ¿Os interesaría comprarlo?}{}{5}{in 5202, qb1039 1}{490}{ }
+{63}{He... encontrado el diario de Bates. Â¿Os interesarÃ­a comprarlo?}{}{5}{in 5202, qb1039 1}{490}{ }
 {69}{E:}{}{5}{}{0}{ }
-{70}{Mi vasta reserva de conocimientos no es para oídos de los desgraciados como vos.}{Mi vasta reserva de conocimientos no es para oídos de los desgraciados como vos.}{}{}{}{ }
+{70}{Mi vasta reserva de conocimientos no es para oÃ­dos de los desgraciados como vos.}{Mi vasta reserva de conocimientos no es para oÃ­dos de los desgraciados como vos.}{}{}{}{ }
 {71}{Por favor, complaced a un pobre ignorante como yo con algunas respuestas.}{}{5}{}{30}{re41 }
-{72}{Supongo que tendré que extraer las respuestas de vuestro cerebro a mano...}{}{5}{}{0}{fl 660 ,co}
+{72}{Supongo que tendrÃ© que extraer las respuestas de vuestro cerebro a mano...}{}{5}{}{0}{fl 660 ,co}
 {79}{E:}{}{5}{}{0}{ }
-{80}{Así es, señor. Cedric Appleby. Erudito, caballero, hombre de negocios, y propietario de la segunda compañía de máquinas de vapor más grande de todo Tarant.}{Así es, señor. Cedric Appleby. Erudito, caballero, hombre de negocios, y propietario de la segunda compañía de máquinas de vapor más grande de todo Tarant.}{}{}{}{ }
-{81}{¿Qué sabéis de Gilbert Bates?}{}{5}{lf1 0}{100}{lf1 1 }
-{82}{¿La segunda más grande? ¿Por qué no es la primera?}{}{5}{}{90}{ }
-{83}{Eso no es ningún orgullo, estúpido pretencioso, porque solamente hay dos.}{}{5}{}{395}{re -15 }
+{80}{AsÃ­ es, seÃ±or. Cedric Appleby. Erudito, caballero, hombre de negocios, y propietario de la segunda compaÃ±Ã­a de mÃ¡quinas de vapor mÃ¡s grande de todo Tarant.}{AsÃ­ es, seÃ±or. Cedric Appleby. Erudito, caballero, hombre de negocios, y propietario de la segunda compaÃ±Ã­a de mÃ¡quinas de vapor mÃ¡s grande de todo Tarant.}{}{}{}{ }
+{81}{Â¿QuÃ© sabÃ©is de Gilbert Bates?}{}{5}{lf1 0}{100}{lf1 1 }
+{82}{Â¿La segunda mÃ¡s grande? Â¿Por quÃ© no es la primera?}{}{5}{}{90}{ }
+{83}{Eso no es ningÃºn orgullo, estÃºpido pretencioso, porque solamente hay dos.}{}{5}{}{395}{re -15 }
 {89}{E:}{}{5}{}{0}{ }
-{90}{Eso por ese maldito charlatán de Bates, aclamado como un héroe... ¡Ja! ¡Yo le escupo en su cara! Su inteligencia es como la de un mosquito comparada con la mía!}{Eso por ese maldito charlatán de Bates, aclamado como un héroe... ¡Ja! ¡Yo le escupo en su cara! Su inteligencia es como la de un mosquito comparada con la mía!}{}{}{}{ }
-{91}{¿Qué sabéis de Gilbert Bates?}{}{5}{lf1 0}{100}{lf1 1 }
-{92}{Vuestras ilusiones son aún mayores que vuestra cabeza.}{}{5}{}{395}{re -15 }
-{100}{Gilbert Bates es un ladrón corriente, nada más. Lo conozco desde la infancia, hasta que empezó a relacionarse con los enanos. Ellos le dieron la máquina de vapor, ¡estoy seguro de ello! ¡Y todo el mundo cree que la inventó él!}{Gilbert Bates es un ladrón corriente, nada más. Lo conozco desde la infancia, hasta que empezó a relacionarse con los enanos. Ellos le dieron la máquina de vapor, ¡estoy seguro de ello! ¡Y todo el mundo cree que la inventó él!}{}{}{}{ }
-{101}{¡Qué canalla! ¿Pero cómo ha inventado tanto desde entonces?}{}{5}{}{110}{ }
-{102}{Alguien debería enseñarle a enmendarse.}{}{5}{}{180}{ }
-{103}{¿Sabéis algo acerca del reciente atentado contra su vida?}{}{5}{gf1028 1, lf8 0}{120}{ }
-{110}{¡Él me lo ha robado todo! Y estoy seguro de que ha contratado a magos para que leyesen mis pensamientos en todos sus diseños. Son incontables las veces que he estado imaginando mi invención más novedosa. ¡Y luego es él quien la lleva a cabo!}{¡Él me lo ha robado todo! Y estoy seguro de que ha contratado a magos para que leyesen mis pensamientos en todos sus diseños. Son incontables las veces que he estado imaginando mi invención más novedosa. ¡Y luego es él quien la lleva a cabo!}{}{}{}{ }
-{111}{Mmm... Puedo comprender vuestra frustración. ¿Pero qué puede hacerse?}{}{5}{}{180}{ }
-{112}{¡Decidme tan sólo una palabra y le arrancaré el corazón a ese bastardo!}{}{5}{}{120}{re +10 }
-{113}{Ayudadme a entrar en su casa para así desenmascararle como el mentiroso que es.}{}{5}{}{160}{lf3 1 }
-{119}{Bueno, por lo menos alguien os ha robado vuestra razón.}{}{5}{}{395}{re -10 }
-{120}{Je, je. Yo me he divertido imaginándomelo a menudo, pero la muerte es demasiado fácil... algo que un vulgar asesino no entendería. Él tiene que ser desenmascarado, humillado, hay que hacerle sufrir... ¡Tanto como él me ha hecho a mí durante todos estos años!}{Je, je. Yo me he divertido imaginándomelo a menudo, pero la muerte es demasiado fácil... algo que un vulgar asesino no entendería. Él tiene que ser desenmascarado, humillado, hay que hacerle sufrir... ¡Tanto como él me ha hecho a mí durante todos estos años!}{}{}{}{gf1028 1 }
-{121}{Si la violencia brutal no... ¿Qué entonces?}{}{5}{}{130}{ }
-{122}{La muerte es todo lo que él merece. ¿No tenéis el valor, cobarde?}{}{5}{}{395}{re -10 }
-{123}{¿Asesino? ¿Alguien ha intentado acabar con la vida de Bates?}{}{5}{lf8 0}{676}{ }
-{129}{Os dejaré con vuestras fantasías entonces.}{}{5}{}{0}{ }
-{130}{No estoy seguro de que merezcáis mi confianza. No es tan fácil ganarse la confianza de Cedric Appleby, ya que puedo leer en la mayoría de los hombres como si fueran libros abiertos.}{No estoy seguro de que merezcáis mi confianza. No es tan fácil ganarse la confianza de Cedric Appleby, ya que puedo leer en la mayoría de los hombres como si fueran libros abiertos.}{}{}{}{ }
-{131}{Podéis confiar en mí, os lo aseguro. .}{}{5}{}{140}{ }
-{138}{¿Podéis leer entonces mi profundo disgusto y mi odio hacia vos?}{}{5}{}{0}{fl 660 ,co}
-{139}{Si así es como lo veis, me marcharé.}{}{5}{}{0}{ }
-{140}{Lo veremos, lo veremos... ¿Estaríais interesado en probar que puedo confiar en vos?}{Lo veremos, lo veremos... ¿Estaríais interesada en probar que puedo confiar en vos?}{}{}{}{ }
-{141}{Sí, en tanto podáis introducirme en su casa.}{}{5}{lf3 1}{160}{ }
+{90}{Eso por ese maldito charlatÃ¡n de Bates, aclamado como un hÃ©roe... Â¡Ja! Â¡Yo le escupo en su cara! Su inteligencia es como la de un mosquito comparada con la mÃ­a!}{Eso por ese maldito charlatÃ¡n de Bates, aclamado como un hÃ©roe... Â¡Ja! Â¡Yo le escupo en su cara! Su inteligencia es como la de un mosquito comparada con la mÃ­a!}{}{}{}{ }
+{91}{Â¿QuÃ© sabÃ©is de Gilbert Bates?}{}{5}{lf1 0}{100}{lf1 1 }
+{92}{Vuestras ilusiones son aÃºn mayores que vuestra cabeza.}{}{5}{}{395}{re -15 }
+{100}{Gilbert Bates es un ladrÃ³n corriente, nada mÃ¡s. Lo conozco desde la infancia, hasta que empezÃ³ a relacionarse con los enanos. Ellos le dieron la mÃ¡quina de vapor, Â¡estoy seguro de ello! Â¡Y todo el mundo cree que la inventÃ³ Ã©l!}{Gilbert Bates es un ladrÃ³n corriente, nada mÃ¡s. Lo conozco desde la infancia, hasta que empezÃ³ a relacionarse con los enanos. Ellos le dieron la mÃ¡quina de vapor, Â¡estoy seguro de ello! Â¡Y todo el mundo cree que la inventÃ³ Ã©l!}{}{}{}{ }
+{101}{Â¡QuÃ© canalla! Â¿Pero cÃ³mo ha inventado tanto desde entonces?}{}{5}{}{110}{ }
+{102}{Alguien deberÃ­a enseÃ±arle a enmendarse.}{}{5}{}{180}{ }
+{103}{Â¿SabÃ©is algo acerca del reciente atentado contra su vida?}{}{5}{gf1028 1, lf8 0}{120}{ }
+{110}{Â¡Ã‰l me lo ha robado todo! Y estoy seguro de que ha contratado a magos para que leyesen mis pensamientos en todos sus diseÃ±os. Son incontables las veces que he estado imaginando mi invenciÃ³n mÃ¡s novedosa. Â¡Y luego es Ã©l quien la lleva a cabo!}{Â¡Ã‰l me lo ha robado todo! Y estoy seguro de que ha contratado a magos para que leyesen mis pensamientos en todos sus diseÃ±os. Son incontables las veces que he estado imaginando mi invenciÃ³n mÃ¡s novedosa. Â¡Y luego es Ã©l quien la lleva a cabo!}{}{}{}{ }
+{111}{Mmm... Puedo comprender vuestra frustraciÃ³n. Â¿Pero quÃ© puede hacerse?}{}{5}{}{180}{ }
+{112}{Â¡Decidme tan sÃ³lo una palabra y le arrancarÃ© el corazÃ³n a ese bastardo!}{}{5}{}{120}{re +10 }
+{113}{Ayudadme a entrar en su casa para asÃ­ desenmascararle como el mentiroso que es.}{}{5}{}{160}{lf3 1 }
+{119}{Bueno, por lo menos alguien os ha robado vuestra razÃ³n.}{}{5}{}{395}{re -10 }
+{120}{Je, je. Yo me he divertido imaginÃ¡ndomelo a menudo, pero la muerte es demasiado fÃ¡cil... algo que un vulgar asesino no entenderÃ­a. Ã‰l tiene que ser desenmascarado, humillado, hay que hacerle sufrir... Â¡Tanto como Ã©l me ha hecho a mÃ­ durante todos estos aÃ±os!}{Je, je. Yo me he divertido imaginÃ¡ndomelo a menudo, pero la muerte es demasiado fÃ¡cil... algo que un vulgar asesino no entenderÃ­a. Ã‰l tiene que ser desenmascarado, humillado, hay que hacerle sufrir... Â¡Tanto como Ã©l me ha hecho a mÃ­ durante todos estos aÃ±os!}{}{}{}{gf1028 1 }
+{121}{Si la violencia brutal no... Â¿QuÃ© entonces?}{}{5}{}{130}{ }
+{122}{La muerte es todo lo que Ã©l merece. Â¿No tenÃ©is el valor, cobarde?}{}{5}{}{395}{re -10 }
+{123}{Â¿Asesino? Â¿Alguien ha intentado acabar con la vida de Bates?}{}{5}{lf8 0}{676}{ }
+{129}{Os dejarÃ© con vuestras fantasÃ­as entonces.}{}{5}{}{0}{ }
+{130}{No estoy seguro de que merezcÃ¡is mi confianza. No es tan fÃ¡cil ganarse la confianza de Cedric Appleby, ya que puedo leer en la mayorÃ­a de los hombres como si fueran libros abiertos.}{No estoy seguro de que merezcÃ¡is mi confianza. No es tan fÃ¡cil ganarse la confianza de Cedric Appleby, ya que puedo leer en la mayorÃ­a de los hombres como si fueran libros abiertos.}{}{}{}{ }
+{131}{PodÃ©is confiar en mÃ­, os lo aseguro. .}{}{5}{}{140}{ }
+{138}{Â¿PodÃ©is leer entonces mi profundo disgusto y mi odio hacia vos?}{}{5}{}{0}{fl 660 ,co}
+{139}{Si asÃ­ es como lo veis, me marcharÃ©.}{}{5}{}{0}{ }
+{140}{Lo veremos, lo veremos... Â¿EstarÃ­ais interesado en probar que puedo confiar en vos?}{Lo veremos, lo veremos... Â¿EstarÃ­ais interesada en probar que puedo confiar en vos?}{}{}{}{ }
+{141}{SÃ­, en tanto podÃ¡is introducirme en su casa.}{}{5}{lf3 1}{160}{ }
 {142}{Y:}{}{5}{}{170}{ }
-{149}{Ahora mismo no. Buenos días.}{}{5}{}{0}{ }
-{150}{De acuerdo, puedo conseguir que entréis en la casa de Gilbert Bates. Puedo hacer cualquier cosa que se me antoje. ¿Pero por qué iba a ayudaros a que os encontréis con ese ladrón ignorante?}{De acuerdo, puedo conseguir que entréis en la casa de Gilbert Bates. Puedo hacer cualquier cosa que se me antoje. ¿Pero por qué iba a ayudaros a que os encontréis con ese ladrón ignorante?}{}{}{}{ }
-{151}{¿Gilberto no os gusta?}{}{5}{ lf1 0}{100}{lf1 1 }
-{152}{Yo, err... quiero ir allí para causarle graves daños corporales.}{}{5}{}{120}{ }
-{153}{No tengo ningún afecto por el hombre, sólo quiero preguntarle algo.}{}{5}{}{180}{ }
+{149}{Ahora mismo no. Buenos dÃ­as.}{}{5}{}{0}{ }
+{150}{De acuerdo, puedo conseguir que entrÃ©is en la casa de Gilbert Bates. Puedo hacer cualquier cosa que se me antoje. Â¿Pero por quÃ© iba a ayudaros a que os encontrÃ©is con ese ladrÃ³n ignorante?}{De acuerdo, puedo conseguir que entrÃ©is en la casa de Gilbert Bates. Puedo hacer cualquier cosa que se me antoje. Â¿Pero por quÃ© iba a ayudaros a que os encontrÃ©is con ese ladrÃ³n ignorante?}{}{}{}{ }
+{151}{Â¿Gilberto no os gusta?}{}{5}{ lf1 0}{100}{lf1 1 }
+{152}{Yo, err... quiero ir allÃ­ para causarle graves daÃ±os corporales.}{}{5}{}{120}{ }
+{153}{No tengo ningÃºn afecto por el hombre, sÃ³lo quiero preguntarle algo.}{}{5}{}{180}{ }
 {159}{F:}{}{5}{}{0}{ }
-{160}{Todo en su debido momento. Antes necesito que me hagáis un favor.}{Todo en su debido momento. Antes necesito que me hagáis un favor.}{}{}{}{ }
-{161}{¿De qué se trata?}{}{5}{}{170}{ }
-{169}{Pensaré en ello. Buenos días.}{}{5}{}{0}{ }
-{170}{Bates está trabajando en el diseño de una nueva máquina de vapor, el cual, por supuesto, me robó a mí. Necesito que destruyáis el prototipo.}{Bates está trabajando en el diseño de una nueva máquina de vapor, el cual, por supuesto, me robó a mí. Necesito que destruyáis el prototipo.}{}{}{}{qu1041 1 }
-{172}{Si hago esto por vos, ¿me ayudaréis a entrar en su casa?}{}{5}{lf3 1, gf1019 0}{190}{ }
-{173}{A mí no se me da bien el sabotaje. Mi estilo es más bien el robo.}{}{5}{sk14 8}{260}{ }
-{174}{¿Cómo va esto a humillarle y desenmascararle?}{}{5}{}{190}{ }
-{175}{Si hago esto por vos, ¿me ayudaréis a entrar en su casa?}{}{5}{lf3 0, gf1019 0}{200}{lf3 1 }
+{160}{Todo en su debido momento. Antes necesito que me hagÃ¡is un favor.}{Todo en su debido momento. Antes necesito que me hagÃ¡is un favor.}{}{}{}{ }
+{161}{Â¿De quÃ© se trata?}{}{5}{}{170}{ }
+{169}{PensarÃ© en ello. Buenos dÃ­as.}{}{5}{}{0}{ }
+{170}{Bates estÃ¡ trabajando en el diseÃ±o de una nueva mÃ¡quina de vapor, el cual, por supuesto, me robÃ³ a mÃ­. Necesito que destruyÃ¡is el prototipo.}{Bates estÃ¡ trabajando en el diseÃ±o de una nueva mÃ¡quina de vapor, el cual, por supuesto, me robÃ³ a mÃ­. Necesito que destruyÃ¡is el prototipo.}{}{}{}{qu1041 1 }
+{172}{Si hago esto por vos, Â¿me ayudarÃ©is a entrar en su casa?}{}{5}{lf3 1, gf1019 0}{190}{ }
+{173}{A mÃ­ no se me da bien el sabotaje. Mi estilo es mÃ¡s bien el robo.}{}{5}{sk14 8}{260}{ }
+{174}{Â¿CÃ³mo va esto a humillarle y desenmascararle?}{}{5}{}{190}{ }
+{175}{Si hago esto por vos, Â¿me ayudarÃ©is a entrar en su casa?}{}{5}{lf3 0, gf1019 0}{200}{lf3 1 }
 {176}{Ya he destruido el prototipo.}{}{5}{gf1019 1, lf9 0}{440}{lf9 1 }
-{179}{No me interesa. Adiós.}{}{5}{}{0}{ }
-{180}{¡Tiene que ser humillado! ¡Que se vea que es un fraude!}{¡Tiene que ser humillado! ¡Que se vea que es un fraude!}{}{}{}{ }
-{181}{¿Qué planeáis hacer para ello?}{}{5}{}{130}{ }
-{189}{Yo... err, comprendo. Me iré enseguida.}{}{5}{}{0}{ }
-{190}{Es comprensible para alguien de mi inigualable talento que a vuestro intelecto le cueste seguir mis razonamientos. Consideradlo un preámbulo a la inevitable perdición de Gilbert Bates, así como una prueba de vuestra fiabilidad.}{Es comprensible para alguien de mi inigualable talento que a vuestro intelecto le cueste seguir mis razonamientos. Consideradlo un preámbulo a la inevitable perdición de Gilbert Bates, así como una prueba de vuestra fiabilidad.}{}{}{}{ }
+{179}{No me interesa. AdiÃ³s.}{}{5}{}{0}{ }
+{180}{Â¡Tiene que ser humillado! Â¡Que se vea que es un fraude!}{Â¡Tiene que ser humillado! Â¡Que se vea que es un fraude!}{}{}{}{ }
+{181}{Â¿QuÃ© planeÃ¡is hacer para ello?}{}{5}{}{130}{ }
+{189}{Yo... err, comprendo. Me irÃ© enseguida.}{}{5}{}{0}{ }
+{190}{Es comprensible para alguien de mi inigualable talento que a vuestro intelecto le cueste seguir mis razonamientos. Consideradlo un preÃ¡mbulo a la inevitable perdiciÃ³n de Gilbert Bates, asÃ­ como una prueba de vuestra fiabilidad.}{Es comprensible para alguien de mi inigualable talento que a vuestro intelecto le cueste seguir mis razonamientos. Consideradlo un preÃ¡mbulo a la inevitable perdiciÃ³n de Gilbert Bates, asÃ­ como una prueba de vuestra fiabilidad.}{}{}{}{ }
 {191}{Acepto vuestra propuesta. [Mentira]}{}{5}{}{210}{lf2 1 }
 {192}{Acepto vuestra propuesta. [Verdad]}{}{5}{}{210}{qu1041 2, lf2 1, qu1040 6 }
-{198}{Veamos si vos podéis seguir mi razonamiento. Yo os atravieso, vos sangráis.}{}{5}{}{0}{fl 660 ,co}
-{199}{Tendré que considerar esto más adelante. Buenos días.}{}{5}{}{0}{ }
-{200}{De acuerdo, puedo conseguir que entréis en la casa de Gilbert Bates. Puedo hacer cualquier cosa que se me antoje. ¿Pero por qué iba a ayudaros a que os encontréis con ese ladrón ignorante?}{De acuerdo, puedo conseguir que entréis en la casa de Gilbert Bates. Puedo hacer cualquier cosa que se me antoje. ¿Pero por qué iba a ayudaros a que os encontréis con ese ladrón ignorante?}{}{}{}{ }
-{201}{Tengo mis razones. ¿Cómo vamos a desenmascararle?}{}{5}{}{190}{ }
-{202}{Para contarle que tratáis de destruirle, por supuesto.}{}{5}{ch 13}{220}{ }
-{210}{¡Estupendo! Aquí tenéis algo de dinamita para llevar a cabo vuestra misión de destrucción. Su fábrica está cerca de esta casa, al final del callejón de las Diez Manos, para ser exactos, no tiene perdida.}{¡Estupendo! Aquí tenéis algo de dinamita para llevar a cabo vuestra misión de destrucción. Su fábrica está cerca de esta casa, al final del callejón de las Diez Manos, para ser exactos, no tiene perdida.}{}{}{}{in -5668 }
-{211}{Volveré cuando el trabajo se haya hecho.}{}{5}{}{0}{ }
-{220}{¡Ja! ¡Mirad por dónde! Tenéis suerte de que mi sentido del humor esté tan bien desarrollado como el resto de mis facultades. ¡Un hombre inferior bien podría haberse sentido ofendido por una declaración semejante! Pero, ¿haréis lo que os propuse?}{¡Ja! ¡Mirad por dónde! Tenéis suerte de que mi sentido del humor esté tan bien desarrollado como el resto de mis facultades. ¡Un hombre inferior bien podría haberse sentido ofendido por una declaración semejante! Pero, ¿haréis lo que os propuse?}{}{}{}{ }
+{198}{Veamos si vos podÃ©is seguir mi razonamiento. Yo os atravieso, vos sangrÃ¡is.}{}{5}{}{0}{fl 660 ,co}
+{199}{TendrÃ© que considerar esto mÃ¡s adelante. Buenos dÃ­as.}{}{5}{}{0}{ }
+{200}{De acuerdo, puedo conseguir que entrÃ©is en la casa de Gilbert Bates. Puedo hacer cualquier cosa que se me antoje. Â¿Pero por quÃ© iba a ayudaros a que os encontrÃ©is con ese ladrÃ³n ignorante?}{De acuerdo, puedo conseguir que entrÃ©is en la casa de Gilbert Bates. Puedo hacer cualquier cosa que se me antoje. Â¿Pero por quÃ© iba a ayudaros a que os encontrÃ©is con ese ladrÃ³n ignorante?}{}{}{}{ }
+{201}{Tengo mis razones. Â¿CÃ³mo vamos a desenmascararle?}{}{5}{}{190}{ }
+{202}{Para contarle que tratÃ¡is de destruirle, por supuesto.}{}{5}{ch 13}{220}{ }
+{210}{Â¡Estupendo! AquÃ­ tenÃ©is algo de dinamita para llevar a cabo vuestra misiÃ³n de destrucciÃ³n. Su fÃ¡brica estÃ¡ cerca de esta casa, al final del callejÃ³n de las Diez Manos, para ser exactos, no tiene perdida.}{Â¡Estupendo! AquÃ­ tenÃ©is algo de dinamita para llevar a cabo vuestra misiÃ³n de destrucciÃ³n. Su fÃ¡brica estÃ¡ cerca de esta casa, al final del callejÃ³n de las Diez Manos, para ser exactos, no tiene perdida.}{}{}{}{in -5668 }
+{211}{VolverÃ© cuando el trabajo se haya hecho.}{}{5}{}{0}{ }
+{220}{Â¡Ja! Â¡Mirad por dÃ³nde! TenÃ©is suerte de que mi sentido del humor estÃ© tan bien desarrollado como el resto de mis facultades. Â¡Un hombre inferior bien podrÃ­a haberse sentido ofendido por una declaraciÃ³n semejante! Pero, Â¿harÃ©is lo que os propuse?}{Â¡Ja! Â¡Mirad por dÃ³nde! TenÃ©is suerte de que mi sentido del humor estÃ© tan bien desarrollado como el resto de mis facultades. Â¡Un hombre inferior bien podrÃ­a haberse sentido ofendido por una declaraciÃ³n semejante! Pero, Â¿harÃ©is lo que os propuse?}{}{}{}{ }
 {221}{Acepto vuestra propuesta. [Mentira]}{}{5}{}{210}{lf2 1 }
 {222}{Acepto vuestra propuesta. [Verdad]}{}{5}{}{210}{qu1041 2, lf2 1, qu1040 6 }
-{229}{Tendré que considerar esto más adelante. Buenos días.}{}{5}{}{0}{ }
-{230}{La certeza de vuestra información depende de la fuente, ¿no? Cedric Appleby tiene muchos enemigos. Afortunadamente, mi intelecto los mantiene a raya.}{La certeza de tu información depende de la fuente, ¿no? Cedric Appleby tiene muchos enemigos. Afortunadamente, mi intelecto los mantiene a raya.}{}{}{}{ }
-{231}{El Mausoleo de Bates guarda algunas cosas interesantes, ¿eh?}{}{5}{}{240}{ }
+{229}{TendrÃ© que considerar esto mÃ¡s adelante. Buenos dÃ­as.}{}{5}{}{0}{ }
+{230}{La certeza de vuestra informaciÃ³n depende de la fuente, Â¿no? Cedric Appleby tiene muchos enemigos. Afortunadamente, mi intelecto los mantiene a raya.}{La certeza de tu informaciÃ³n depende de la fuente, Â¿no? Cedric Appleby tiene muchos enemigos. Afortunadamente, mi intelecto los mantiene a raya.}{}{}{}{ }
+{231}{El Mausoleo de Bates guarda algunas cosas interesantes, Â¿eh?}{}{5}{}{240}{ }
 {239}{F:}{}{5}{}{0}{ }
-{240}{¡Indudablemente, indudablemente! Pero esos secretos seguirán sin manifestarse excepto al más diestro de los ladrones.}{¡Indudablemente, indudablemente! Pero esos secretos seguirán sin manifestarse excepto al más diestro de los ladrones.}{}{}{}{ }
+{240}{Â¡Indudablemente, indudablemente! Pero esos secretos seguirÃ¡n sin manifestarse excepto al mÃ¡s diestro de los ladrones.}{Â¡Indudablemente, indudablemente! Pero esos secretos seguirÃ¡n sin manifestarse excepto al mÃ¡s diestro de los ladrones.}{}{}{}{ }
 {241}{Bien, yo soy el hombre adecuado para ese trabajo, si os interesa.}{1}{5}{}{250}{ }
 {242}{Bien, yo soy la mujer adecuada para este trabajo, si os interesa.}{0}{5}{}{250}{ }
-{243}{Sí, debería estar de acuerdo. ¿Puedo preguntaros algo?}{}{5}{}{30}{ }
-{249}{Bueno, eso me excluye. Buenos días.}{}{5}{}{0}{ }
-{250}{Me interesaría mucho. ¿Os dais cuenta de lo que ese trabajo conlleva?}{Me interesaría mucho. ¿Os dais cuenta de lo que ese trabajo conlleva?}{}{}{}{ }
-{251}{Tengo una vaga idea. Quiza podríais darme más información.}{}{5}{}{290}{ }
+{243}{SÃ­, deberÃ­a estar de acuerdo. Â¿Puedo preguntaros algo?}{}{5}{}{30}{ }
+{249}{Bueno, eso me excluye. Buenos dÃ­as.}{}{5}{}{0}{ }
+{250}{Me interesarÃ­a mucho. Â¿Os dais cuenta de lo que ese trabajo conlleva?}{Me interesarÃ­a mucho. Â¿Os dais cuenta de lo que ese trabajo conlleva?}{}{}{}{ }
+{251}{Tengo una vaga idea. Quiza podrÃ­ais darme mÃ¡s informaciÃ³n.}{}{5}{}{290}{ }
 {252}{Y:}{}{5}{}{310}{ }
-{260}{¿Ah sí?  ¿De veras? Entonces creo que tengo un trabajo perfecto para vos.}{¿Ah sí?  ¿De veras? Entonces creo que tengo un trabajo perfecto para vos.}{}{}{}{ }
-{261}{¿De qué se trata?}{}{5}{}{270}{ }
-{270}{Hay un pasadizo que Bates solía utilizar para salir de su casa para evitar a la prensa y los chismes, antes de que se convirtiera en un recluso. Yo tengo la llave de ese pasadizo.}{Hay un pasadizo que Bates solía utilizar para salir de su casa para evitar a la prensa y los chismes, antes de que se convirtiera en un recluso. Yo tengo la llave de ese pasadizo.}{}{}{}{ }
+{260}{Â¿Ah sÃ­?  Â¿De veras? Entonces creo que tengo un trabajo perfecto para vos.}{Â¿Ah sÃ­?  Â¿De veras? Entonces creo que tengo un trabajo perfecto para vos.}{}{}{}{ }
+{261}{Â¿De quÃ© se trata?}{}{5}{}{270}{ }
+{270}{Hay un pasadizo que Bates solÃ­a utilizar para salir de su casa para evitar a la prensa y los chismes, antes de que se convirtiera en un recluso. Yo tengo la llave de ese pasadizo.}{Hay un pasadizo que Bates solÃ­a utilizar para salir de su casa para evitar a la prensa y los chismes, antes de que se convirtiera en un recluso. Yo tengo la llave de ese pasadizo.}{}{}{}{ }
 {271}{Continuad.}{}{5}{}{280}{ }
-{280}{El problema es que el pasadizo está bloqueado por varias puertas cerradas con llave. Algunas de ellas incluso con trampas. Necesito a alguien que se haga cargo de esta difícil tarea por mí.}{El problema es que el pasadizo está bloqueado por varias puertas cerradas con llave. Algunas de ellas incluso con trampas. Necesito a alguien que se haga cargo de esta difícil tarea por mí.}{}{}{}{ }
-{281}{¿Dónde está el pasadizo?}{}{5}{}{290}{ }
-{282}{Parece demasiado difícil para mí. Haré el sabotaje. [Verdad]}{}{5}{}{210}{qu1041 2, lf2 1, qu1040 6 }
-{283}{Parece demasiado difícil para mí. Haré el sabotaje. [Mentira]}{}{5}{}{210}{lf2 1 }
-{289}{Tendré que considerar esto más adelante. Buenos días.}{}{5}{}{0}{ }
-{290}{La entrada al pasadizo de la casa de Bates está oculta en la cripta de Bates, en el centro del cementerio de Tarant. Necesito que me traigáis cualquier evidencia incriminatoria que encontréis.}{La entrada al pasadizo de la casa de Bates está oculta en la cripta de Bates, en el centro del cementerio de Tarant. Necesito que me traigáis cualquier evidencia incriminatoria que encontréis.}{}{}{}{ }
-{291}{Lo haré. [Mentira]}{}{5}{}{310}{lf2 1 }
-{292}{Lo haré. [Verdad]}{}{5}{}{310}{qu1039 2, lf2 1 }
-{293}{¿Qué queréis decir con evidencia incriminatoria?}{}{5}{}{300}{ }
-{294}{Oh, ¿os referís a algo como su diario personal? [Le enseñas el diario.]}{}{5}{in 5202, qb1039 1}{490}{ }
-{299}{Tendré que considerar esto más adelante. Buenos días.}{}{5}{}{0}{ }
-{300}{Un diario, una nota, cualquier cosa que pruebe que él no invento la máquina de vapor. ¡Ja!,ahora ya casi puedo saborear las lágrimas de su derrota.}{Un diario, una nota, cualquier cosa que pruebe que él no invento la máquina de vapor. ¡Ja!,ahora ya casi puedo saborear las lágrimas de su derrota.}{}{}{}{ }
-{301}{Lo haré. [Mentira]}{}{5}{}{310}{lf2 1 }
-{302}{Lo haré. [Verdad]}{}{5}{}{310}{qu1039 2, lf2 1 }
-{303}{¿Diario? ¿Su diario personal? Resulta que lo tengo aquí mismo.}{}{5}{in 5202, qb1039 1}{490}{ }
-{309}{Tendré que considerar esto más adelante. Buenos días.}{}{5}{}{312}{re -10 }
-{310}{¡Excelente! Aqui está la llave que se supone que abre la puerta del mausoleo. Ni tan siquiera la he probado yo, ya sabéis, por las trampas y todo eso.}{¡Excelente! Aqui está la llave que se supone que abre la puerta del mausoleo. Ni tan siquiera la he probado yo, ya sabéis, por las trampas y todo eso.}{}{}{}{in -4401 }
-{311}{Volveré cuando se haya hecho el trabajo.}{}{5}{}{680}{ }
-{312}{¡No! ¡Vos no podéis negármelo depuse de todo esto! ¡Exijo una compensación! Tenéis que hacerlo por mí... ¡Gilberto Bates ha de pagar por mi sufrimiento!}{¡No! ¡Vos no podéis negármelo después de todo esto! ¡Exijo una compensación! Tenéis que hacerlo por mí... ¡Gilberto Bates ha de pagar por mi sufrimiento!}{}{}{}{ }
-{320}{Vale, vale. Lo haré. [Mentira]}{}{5}{}{310}{lf2 1 }
-{321}{Vale, vale. Lo haré. [Verdad]}{}{5}{}{310}{qu1039 2, lf2 1 }
-{322}{Estáis enfermo, muy enfermo. Tendré que poner fin a vuestra agonía.}{}{5}{}{0}{fl 660 ,co}
-{330}{Oh, querido. Pareces un poco más duro de mollera que los tontos habituales con los que trato. Aunque no por mucho, de todos modos.}{Oh, querida. Pareces un poco más dura de mollera que los tontos habituales con los que trato. Aunque no por mucho, de todos modos.}{}{}{}{ }
+{280}{El problema es que el pasadizo estÃ¡ bloqueado por varias puertas cerradas con llave. Algunas de ellas incluso con trampas. Necesito a alguien que se haga cargo de esta difÃ­cil tarea por mÃ­.}{El problema es que el pasadizo estÃ¡ bloqueado por varias puertas cerradas con llave. Algunas de ellas incluso con trampas. Necesito a alguien que se haga cargo de esta difÃ­cil tarea por mÃ­.}{}{}{}{ }
+{281}{Â¿DÃ³nde estÃ¡ el pasadizo?}{}{5}{}{290}{ }
+{282}{Parece demasiado difÃ­cil para mÃ­. HarÃ© el sabotaje. [Verdad]}{}{5}{}{210}{qu1041 2, lf2 1, qu1040 6 }
+{283}{Parece demasiado difÃ­cil para mÃ­. HarÃ© el sabotaje. [Mentira]}{}{5}{}{210}{lf2 1 }
+{289}{TendrÃ© que considerar esto mÃ¡s adelante. Buenos dÃ­as.}{}{5}{}{0}{ }
+{290}{La entrada al pasadizo de la casa de Bates estÃ¡ oculta en la cripta de Bates, en el centro del cementerio de Tarant. Necesito que me traigÃ¡is cualquier evidencia incriminatoria que encontrÃ©is.}{La entrada al pasadizo de la casa de Bates estÃ¡ oculta en la cripta de Bates, en el centro del cementerio de Tarant. Necesito que me traigÃ¡is cualquier evidencia incriminatoria que encontrÃ©is.}{}{}{}{ }
+{291}{Lo harÃ©. [Mentira]}{}{5}{}{310}{lf2 1 }
+{292}{Lo harÃ©. [Verdad]}{}{5}{}{310}{qu1039 2, lf2 1 }
+{293}{Â¿QuÃ© querÃ©is decir con evidencia incriminatoria?}{}{5}{}{300}{ }
+{294}{Oh, Â¿os referÃ­s a algo como su diario personal? [Le enseÃ±as el diario.]}{}{5}{in 5202, qb1039 1}{490}{ }
+{299}{TendrÃ© que considerar esto mÃ¡s adelante. Buenos dÃ­as.}{}{5}{}{0}{ }
+{300}{Un diario, una nota, cualquier cosa que pruebe que Ã©l no invento la mÃ¡quina de vapor. Â¡Ja!,ahora ya casi puedo saborear las lÃ¡grimas de su derrota.}{Un diario, una nota, cualquier cosa que pruebe que Ã©l no invento la mÃ¡quina de vapor. Â¡Ja!,ahora ya casi puedo saborear las lÃ¡grimas de su derrota.}{}{}{}{ }
+{301}{Lo harÃ©. [Mentira]}{}{5}{}{310}{lf2 1 }
+{302}{Lo harÃ©. [Verdad]}{}{5}{}{310}{qu1039 2, lf2 1 }
+{303}{Â¿Diario? Â¿Su diario personal? Resulta que lo tengo aquÃ­ mismo.}{}{5}{in 5202, qb1039 1}{490}{ }
+{309}{TendrÃ© que considerar esto mÃ¡s adelante. Buenos dÃ­as.}{}{5}{}{312}{re -10 }
+{310}{Â¡Excelente! Aqui estÃ¡ la llave que se supone que abre la puerta del mausoleo. Ni tan siquiera la he probado yo, ya sabÃ©is, por las trampas y todo eso.}{Â¡Excelente! Aqui estÃ¡ la llave que se supone que abre la puerta del mausoleo. Ni tan siquiera la he probado yo, ya sabÃ©is, por las trampas y todo eso.}{}{}{}{in -4401 }
+{311}{VolverÃ© cuando se haya hecho el trabajo.}{}{5}{}{680}{ }
+{312}{Â¡No! Â¡Vos no podÃ©is negÃ¡rmelo depuse de todo esto! Â¡Exijo una compensaciÃ³n! TenÃ©is que hacerlo por mÃ­... Â¡Gilberto Bates ha de pagar por mi sufrimiento!}{Â¡No! Â¡Vos no podÃ©is negÃ¡rmelo despuÃ©s de todo esto! Â¡Exijo una compensaciÃ³n! TenÃ©is que hacerlo por mÃ­... Â¡Gilberto Bates ha de pagar por mi sufrimiento!}{}{}{}{ }
+{320}{Vale, vale. Lo harÃ©. [Mentira]}{}{5}{}{310}{lf2 1 }
+{321}{Vale, vale. Lo harÃ©. [Verdad]}{}{5}{}{310}{qu1039 2, lf2 1 }
+{322}{EstÃ¡is enfermo, muy enfermo. TendrÃ© que poner fin a vuestra agonÃ­a.}{}{5}{}{0}{fl 660 ,co}
+{330}{Oh, querido. Pareces un poco mÃ¡s duro de mollera que los tontos habituales con los que trato. Aunque no por mucho, de todos modos.}{Oh, querida. Pareces un poco mÃ¡s dura de mollera que los tontos habituales con los que trato. Aunque no por mucho, de todos modos.}{}{}{}{ }
 {331}{Yo necesitar hablar a Bates.}{}{-4}{gf1009 0}{340}{ }
-{332}{¿Euh?}{}{-4}{}{340}{ }
-{339}{¿Yo irme?}{}{-4}{}{0}{ }
-{340}{Hmm. Hacer entender mis complejos pensamientos a alguien como tú requerirá una considerable cantidad de intelecto. Afortunadamente lo tengo, estoy más que capacitado para la tarea.}{Hmm. Hacer entender mis complejos pensamientos a alguien como tú requerirá una considerable cantidad de intelecto. Afortunadamente lo tengo, estoy más que capacitado para la tarea.}{}{}{}{ }
-{341}{¿Necesitar hablar con Bates? ¿Ayuda?}{}{-4}{gf1009 0}{350}{ }
-{343}{Tú estúpido como yo. Bates listo.}{}{-4}{}{423}{ }
+{332}{Â¿Euh?}{}{-4}{}{340}{ }
+{339}{Â¿Yo irme?}{}{-4}{}{0}{ }
+{340}{Hmm. Hacer entender mis complejos pensamientos a alguien como tÃº requerirÃ¡ una considerable cantidad de intelecto. Afortunadamente lo tengo, estoy mÃ¡s que capacitado para la tarea.}{Hmm. Hacer entender mis complejos pensamientos a alguien como tÃº requerirÃ¡ una considerable cantidad de intelecto. Afortunadamente lo tengo, estoy mÃ¡s que capacitado para la tarea.}{}{}{}{ }
+{341}{Â¿Necesitar hablar con Bates? Â¿Ayuda?}{}{-4}{gf1009 0}{350}{ }
+{343}{TÃº estÃºpido como yo. Bates listo.}{}{-4}{}{423}{ }
 {349}{E:}{}{-4}{}{0}{ }
-{350}{Podría ser capaz de conseguir que accedieras a la poco humilde morada de Bates, pero antes, tienes que llevar a cabo un pequeño trabajito para mí.}{Podría ser capaz de conseguir que accedieras a la poco humilde morada de Bates, pero antes, tienes que llevar a cabo un pequeño trabajito para mí.}{}{}{}{ }
-{351}{¿Tú ayudar? ¿Hablar Bates?}{}{-4}{gf1009 0}{360}{ }
-{353}{Estúpido y ridículo hombre feo. Bates listo.}{}{-4}{}{430}{ }
+{350}{PodrÃ­a ser capaz de conseguir que accedieras a la poco humilde morada de Bates, pero antes, tienes que llevar a cabo un pequeÃ±o trabajito para mÃ­.}{PodrÃ­a ser capaz de conseguir que accedieras a la poco humilde morada de Bates, pero antes, tienes que llevar a cabo un pequeÃ±o trabajito para mÃ­.}{}{}{}{ }
+{351}{Â¿TÃº ayudar? Â¿Hablar Bates?}{}{-4}{gf1009 0}{360}{ }
+{353}{EstÃºpido y ridÃ­culo hombre feo. Bates listo.}{}{-4}{}{430}{ }
 {359}{Pasar.}{}{-4}{}{0}{ }
-{360}{Si destruyes el nuevo prototipo de máquina de vapor de Bates, te haré entrar.}{Si destruyes el nuevo prototipo de máquina de vapor de Bates, te haré entrar.}{}{}{}{ }
-{361}{¿Necesitar hablar Bates? ¿Ayuda?}{}{-4}{gf1009 0}{370}{ }
-{369}{A-diós.}{}{-4}{}{0}{ }
-{370}{¡DESTRUYES MÁQUINA,Y YO TE METO DENTRO!}{¡DESTRUYES MÁQUINA,Y YO TE METO DENTRO!}{}{}{}{qu1041 1, lf2 1 }
+{360}{Si destruyes el nuevo prototipo de mÃ¡quina de vapor de Bates, te harÃ© entrar.}{Si destruyes el nuevo prototipo de mÃ¡quina de vapor de Bates, te harÃ© entrar.}{}{}{}{ }
+{361}{Â¿Necesitar hablar Bates? Â¿Ayuda?}{}{-4}{gf1009 0}{370}{ }
+{369}{A-diÃ³s.}{}{-4}{}{0}{ }
+{370}{Â¡DESTRUYES MÃQUINA,Y YO TE METO DENTRO!}{Â¡DESTRUYES MÃQUINA,Y YO TE METO DENTRO!}{}{}{}{qu1041 1, lf2 1 }
 {371}{Valen. [Mentira]}{}{-4}{gf1019 0}{380}{lf2 1}
 {372}{Valen. [Verdad]}{}{-4}{gf1019 0}{380}{qu1041 2, lf2 1, qu1040 6}
 {373}{Lo hice.}{}{-4}{gf1019 1}{440}{ }
-{378}{Tú tipo tonto y ridículo. Bates listo.}{}{-4}{}{0}{fl 660 ,co}
+{378}{TÃº tipo tonto y ridÃ­culo. Bates listo.}{}{-4}{}{0}{fl 660 ,co}
 {379}{E:}{}{-4}{}{0}{ }
-{380}{Aquí tienes dinami ... Palo que hace PUUM. Ponlo en la máquina de la fábrica de Bates, err, sitio con muchas máquinas. La fábrica está al final del Callejón de las Diez Manos, para ser exactos.}{Aquí tienes dinami ... Palo que hace PUUM. Ponlo en la máquina de la fábrica de Bates, err, sitio con muchas máquinas. La fábrica está al final del Callejón de las Diez Manos, para ser exactos.}{}{}{}{in -5668 }
+{380}{AquÃ­ tienes dinami ... Palo que hace PUUM. Ponlo en la mÃ¡quina de la fÃ¡brica de Bates, err, sitio con muchas mÃ¡quinas. La fÃ¡brica estÃ¡ al final del CallejÃ³n de las Diez Manos, para ser exactos.}{AquÃ­ tienes dinami ... Palo que hace PUUM. Ponlo en la mÃ¡quina de la fÃ¡brica de Bates, err, sitio con muchas mÃ¡quinas. La fÃ¡brica estÃ¡ al final del CallejÃ³n de las Diez Manos, para ser exactos.}{}{}{}{in -5668 }
 {381}{Chumpa.}{}{-4}{}{0}{ }
-{390}{Sois muy valiente por intercambiar respuestas ingeniosas con un gigante mental como yo. ¿En qué puedo ayudaros?}{Sois muy valiente por intercambiar respuestas ingeniosas con un gigante mental como yo. ¿En qué puedo ayudaros?}{}{}{}{ }
+{390}{Sois muy valiente por intercambiar respuestas ingeniosas con un gigante mental como yo. Â¿En quÃ© puedo ayudaros?}{Sois muy valiente por intercambiar respuestas ingeniosas con un gigante mental como yo. Â¿En quÃ© puedo ayudaros?}{}{}{}{ }
 {391}{Quisiera hablar de una o dos cosas, si puede ser.}{}{5}{}{30}{ }
-{392}{Vos sois Cedric Appleby, ¿verdad?}{}{5}{}{80}{ }
-{393}{El vacío entre vuestras orejas absorbe la vida de los demás, ¿no?}{}{5}{}{0}{fl 660 ,co}
-{395}{No aprecio vuestros ignorantes intentos humorísticos, están muy por debajo de mí.}{No aprecio vuestros ignorantes intentos humorísticos, están muy por debajo de mí.}{}{}{}{ }
-{396}{Mis disculpas, señor. ¿A quién tengo el placer de dirigirme?}{}{5}{me0}{60}{ }
-{397}{Mis disculpas, señor. Me gustaría preguntaros sobre una o dos cosas.}{}{5}{me1}{70}{ }
-{398}{¿Qué hay de una estupenda y vieja bota en vuestra cabeza? ¿Está eso muy por debajo de vos?}{}{5}{}{0}{fl 660 ,co}
+{392}{Vos sois Cedric Appleby, Â¿verdad?}{}{5}{}{80}{ }
+{393}{El vacÃ­o entre vuestras orejas absorbe la vida de los demÃ¡s, Â¿no?}{}{5}{}{0}{fl 660 ,co}
+{395}{No aprecio vuestros ignorantes intentos humorÃ­sticos, estÃ¡n muy por debajo de mÃ­.}{No aprecio vuestros ignorantes intentos humorÃ­sticos, estÃ¡n muy por debajo de mÃ­.}{}{}{}{ }
+{396}{Mis disculpas, seÃ±or. Â¿A quiÃ©n tengo el placer de dirigirme?}{}{5}{me0}{60}{ }
+{397}{Mis disculpas, seÃ±or. Me gustarÃ­a preguntaros sobre una o dos cosas.}{}{5}{me1}{70}{ }
+{398}{Â¿QuÃ© hay de una estupenda y vieja bota en vuestra cabeza? Â¿EstÃ¡ eso muy por debajo de vos?}{}{5}{}{0}{fl 660 ,co}
 {399}{E:}{}{5}{}{0}{ }
-{400}{¿Y qué es exactamente lo que tenéis que decirme respecto a lo acordado?}{¿Y qué es exactamente lo que tenéis que decirme respecto a lo acordado?}{}{}{}{ }
+{400}{Â¿Y quÃ© es exactamente lo que tenÃ©is que decirme respecto a lo acordado?}{Â¿Y quÃ© es exactamente lo que tenÃ©is que decirme respecto a lo acordado?}{}{}{}{ }
 {401}{He destruido el prototipo para vos.}{}{5}{gf1019 1, qb1041 2}{440}{qu1041 4 }
-{402}{Aún no he destruido el prototipo.}{}{5}{gf1019 0}{460}{ }
-{403}{Aún no he conseguido ninguna evidencia.}{}{5}{ni 5202, qu1039 2}{460}{ }
-{404}{¿Podéis introducirme en la casa de Bates ahora?}{}{5}{lf4 0, qu1041 4}{450}{ }
-{405}{He encontrado algo en lo que estaréis muy interesado.}{}{5}{in 5202, lf5 0}{485}{ }
+{402}{AÃºn no he destruido el prototipo.}{}{5}{gf1019 0}{460}{ }
+{403}{AÃºn no he conseguido ninguna evidencia.}{}{5}{ni 5202, qu1039 2}{460}{ }
+{404}{Â¿PodÃ©is introducirme en la casa de Bates ahora?}{}{5}{lf4 0, qu1041 4}{450}{ }
+{405}{He encontrado algo en lo que estarÃ©is muy interesado.}{}{5}{in 5202, lf5 0}{485}{ }
 {406}{Ya me he preparado para venderos el diario de Bates.}{}{5}{in 5202, lf5 1}{490}{ }
 {414}{Ahora mismo nada.}{}{5}{}{0}{ }
-{415}{Si no supiera que eso está más allá de tu alcance, pensaría que tratas de provocarme. De acuerdo, yo no soy Bates, estúpido. Bates es ligeramente más listo que tú, mientras que yo poseo una de las más grandes mentes de nuestra época.}{Si no supiera que eso está más allá de tu alcance, pensaría que tratas de provocarme. De acuerdo, yo no soy Bates, estúpida.}{}{}{}{ }
-{417}{¿Trabajo? ¿Entrar en casa de Bate?}{}{-4}{qu1041 0}{350}{ }
-{418}{Máquina hacer BUUM.}{}{-4}{gf1019 1, qb1041 3}{440}{qu1041 4 }
-{419}{Bates listo. ¿Tú estúpido?}{}{-4}{}{423}{ }
-{420}{¿Tú querer comprar libro?}{}{-4}{in 5202}{535}{ }
+{415}{Si no supiera que eso estÃ¡ mÃ¡s allÃ¡ de tu alcance, pensarÃ­a que tratas de provocarme. De acuerdo, yo no soy Bates, estÃºpido. Bates es ligeramente mÃ¡s listo que tÃº, mientras que yo poseo una de las mÃ¡s grandes mentes de nuestra Ã©poca.}{Si no supiera que eso estÃ¡ mÃ¡s allÃ¡ de tu alcance, pensarÃ­a que tratas de provocarme. De acuerdo, yo no soy Bates, estÃºpida.}{}{}{}{ }
+{417}{Â¿Trabajo? Â¿Entrar en casa de Bate?}{}{-4}{qu1041 0}{350}{ }
+{418}{MÃ¡quina hacer BUUM.}{}{-4}{gf1019 1, qb1041 3}{440}{qu1041 4 }
+{419}{Bates listo. Â¿TÃº estÃºpido?}{}{-4}{}{423}{ }
+{420}{Â¿TÃº querer comprar libro?}{}{-4}{in 5202}{535}{ }
 {422}{Bof.}{}{-4}{}{0}{ }
-{423}{Urrrgh. Eso es muy... gracioso. Menos mal que soy lo suficientemente sofisticado para no sentirme molesto por tus necios comentarios. Lo has puesto al revés, simplón. Appleby listo, Bates estúpido.}{Urrrgh. Eso es muy... gracioso. Menos mal que soy lo suficientemente sofisticado para no sentirme molesto por tus necios comentarios. Lo has puesto al revés, simplona. Appleby listo, Bates estúpido.}{}{}{}{ }
+{423}{Urrrgh. Eso es muy... gracioso. Menos mal que soy lo suficientemente sofisticado para no sentirme molesto por tus necios comentarios. Lo has puesto al revÃ©s, simplÃ³n. Appleby listo, Bates estÃºpido.}{Urrrgh. Eso es muy... gracioso. Menos mal que soy lo suficientemente sofisticado para no sentirme molesto por tus necios comentarios. Lo has puesto al revÃ©s, simplona. Appleby listo, Bates estÃºpido.}{}{}{}{ }
 {424}{Jaja. Bates hacer un ruido gracioso.}{}{-4}{}{430}{ }
-{426}{¿Trabajo? ¿Entrar en casa Bate?}{}{-4}{qu1041 0}{350}{ }
-{429}{A-diós.}{}{-4}{}{0}{ }
-{430}{No. Una vez más. Yo soy APPLEBY. A mí no se me menosprecia. Yo soy una persona de respeto. Comprendo que tu limitada inteligencia encuentre todo esto muy gracioso, pero yo estoy muy por encima de esas insignificantes emociones.}{No. Una vez más. Yo soy APPLEBY. A mí no se me menosprecia. Yo soy una persona de respeto. Comprendo que tu limitada inteligencia encuentre todo esto muy gracioso, pero yo estoy muy por encima de esas insignificantes emociones.}{}{}{}{ }
-{431}{Mí gustar Bates. Ser el chico más listo del mundo.}{}{-4}{}{434}{ }
-{433}{A-diós.}{}{-4}{}{0}{ }
-{434}{SI DICES UNA SOLA PALABRA MÁS ACERCA DE BATES TE VOY A MAT... no. Mantendré mi dignidad. Tú eres un bobo. No puedo rebajarme a tu nivel. Está por debajo de mí.}{SI DICES UNA SOLA PALABRA MÁS ACERCA DE BATES TE VOY A MAT... no. Mantendré mi dignidad. Tú eres una boba. No puedo rebajarme a tu nivel. Está por debajo de mí.}{}{}{}{ }
+{426}{Â¿Trabajo? Â¿Entrar en casa Bate?}{}{-4}{qu1041 0}{350}{ }
+{429}{A-diÃ³s.}{}{-4}{}{0}{ }
+{430}{No. Una vez mÃ¡s. Yo soy APPLEBY. A mÃ­ no se me menosprecia. Yo soy una persona de respeto. Comprendo que tu limitada inteligencia encuentre todo esto muy gracioso, pero yo estoy muy por encima de esas insignificantes emociones.}{No. Una vez mÃ¡s. Yo soy APPLEBY. A mÃ­ no se me menosprecia. Yo soy una persona de respeto. Comprendo que tu limitada inteligencia encuentre todo esto muy gracioso, pero yo estoy muy por encima de esas insignificantes emociones.}{}{}{}{ }
+{431}{MÃ­ gustar Bates. Ser el chico mÃ¡s listo del mundo.}{}{-4}{}{434}{ }
+{433}{A-diÃ³s.}{}{-4}{}{0}{ }
+{434}{SI DICES UNA SOLA PALABRA MÃS ACERCA DE BATES TE VOY A MAT... no. MantendrÃ© mi dignidad. TÃº eres un bobo. No puedo rebajarme a tu nivel. EstÃ¡ por debajo de mÃ­.}{SI DICES UNA SOLA PALABRA MÃS ACERCA DE BATES TE VOY A MAT... no. MantendrÃ© mi dignidad. TÃº eres una boba. No puedo rebajarme a tu nivel. EstÃ¡ por debajo de mÃ­.}{}{}{}{ }
 {435}{Bates Bates Bates Bates Bates Bates Bates Bates. Ji Ji.}{}{-4}{}{0}{fl 436 ,co}
-{436}{¡AAAAAAAHHHHHHHH! ¡MUERE ESTÚPIDO IGNORANTE!}{¡AAAAAAAHHHHHHHH! ¡MUERE ESTÚPIDA IGNORANTE!}{}{}{}{ }
-{437}{Eso sería el... ejem ...negocio del prototipo, ¿verdad?}{Eso sería el... ejem ...negocio del prototipo, ¿verdad?}{}{}{}{ }
+{436}{Â¡AAAAAAAHHHHHHHH! Â¡MUERE ESTÃšPIDO IGNORANTE!}{Â¡AAAAAAAHHHHHHHH! Â¡MUERE ESTÃšPIDA IGNORANTE!}{}{}{}{ }
+{437}{Eso serÃ­a el... ejem ...negocio del prototipo, Â¿verdad?}{Eso serÃ­a el... ejem ...negocio del prototipo, Â¿verdad?}{}{}{}{ }
 {438}{Y:}{}{5}{}{440}{qu1041 4 }
-{440}{Ji ji ji. Tendréis que disculpar mi regocijo, éste es un momento dulce para mí. 300 piezas de oro para vos, satisfacción para mí.}{Ji ji ji. Tendréis que disculpar mi regocijo, éste es un momento dulce para mí. 300 piezas de oro para vos, satisfacción para mí.}{}{}{}{$$300 }
-{441}{Ahora que he hecho vuestro trabajo, ¿me introduciréis en la casa de Bates?}{}{5}{lf3 0, in -2805}{450}{ }
-{442}{¿Ahora me introduciréis en la casa de Bates?}{}{5}{lf3 1, in  -2805}{450}{ }
-{443}{¿Mí en casa de Bates?}{}{-4}{in -2805}{450}{ }
-{444}{¿Mí en casa de Bates?}{}{-4}{ni -2805}{661}{ }
-{445}{Ahora que he hecho vuestro trabajo, ¿me introduciréis en la casa de Bates?}{1}{5}{lf3 0, ni -2805}{661}{ }
-{446}{¿Ahora me introduciréis en la casa de Bates?}{1}{5}{lf3 1, ni -2805}{661}{ }
-{447}{Ahora que he hecho vuestro trabajo, ¿me introduciréis en la casa de Bates?}{0}{5}{lf3 0, ni -2818}{661}{ }
-{448}{¿Ahora me introduciréis en la casa de Bates?}{0}{5}{lf3 1, ni -2818}{661}{ }
-{449}{Gracias, buenos días.}{}{5}{}{0}{ }
-{450}{Sin ninguna duda, amigo mío. (Ji ji ji. Si pudiera ver tan sólo la cara de Gilbert.) Oh, perdonadme. Aquí tenéis algunas ropas de sirviente. Decidle a los guardias de la puerta que sois el nuevo sustituto.}{Sin ninguna duda, amiga mía. (Ji ji ji. Si pudiera ver tan sólo la cara de Gilbert.) Oh, perdonadme. Aquí tenéis algunas ropas de sirvienta. Decidle a los guardias de la puerta que sois la nueva sustituta.}{}{}{}{lf4 1 }
-{451}{¿Sus tituir?}{1}{-4}{ra-2, ra-5, ra-6 ra-8}{480}{ in -2805 }
+{440}{Ji ji ji. TendrÃ©is que disculpar mi regocijo, Ã©ste es un momento dulce para mÃ­. 300 piezas de oro para vos, satisfacciÃ³n para mÃ­.}{Ji ji ji. TendrÃ©is que disculpar mi regocijo, Ã©ste es un momento dulce para mÃ­. 300 piezas de oro para vos, satisfacciÃ³n para mÃ­.}{}{}{}{$$300 }
+{441}{Ahora que he hecho vuestro trabajo, Â¿me introducirÃ©is en la casa de Bates?}{}{5}{lf3 0, in -2805}{450}{ }
+{442}{Â¿Ahora me introducirÃ©is en la casa de Bates?}{}{5}{lf3 1, in  -2805}{450}{ }
+{443}{Â¿MÃ­ en casa de Bates?}{}{-4}{in -2805}{450}{ }
+{444}{Â¿MÃ­ en casa de Bates?}{}{-4}{ni -2805}{661}{ }
+{445}{Ahora que he hecho vuestro trabajo, Â¿me introducirÃ©is en la casa de Bates?}{1}{5}{lf3 0, ni -2805}{661}{ }
+{446}{Â¿Ahora me introducirÃ©is en la casa de Bates?}{1}{5}{lf3 1, ni -2805}{661}{ }
+{447}{Ahora que he hecho vuestro trabajo, Â¿me introducirÃ©is en la casa de Bates?}{0}{5}{lf3 0, ni -2818}{661}{ }
+{448}{Â¿Ahora me introducirÃ©is en la casa de Bates?}{0}{5}{lf3 1, ni -2818}{661}{ }
+{449}{Gracias, buenos dÃ­as.}{}{5}{}{0}{ }
+{450}{Sin ninguna duda, amigo mÃ­o. (Ji ji ji. Si pudiera ver tan sÃ³lo la cara de Gilbert.) Oh, perdonadme. AquÃ­ tenÃ©is algunas ropas de sirviente. Decidle a los guardias de la puerta que sois el nuevo sustituto.}{Sin ninguna duda, amiga mÃ­a. (Ji ji ji. Si pudiera ver tan sÃ³lo la cara de Gilbert.) Oh, perdonadme. AquÃ­ tenÃ©is algunas ropas de sirvienta. Decidle a los guardias de la puerta que sois la nueva sustituta.}{}{}{}{lf4 1 }
+{451}{Â¿Sus tituir?}{1}{-4}{ra-2, ra-5, ra-6 ra-8}{480}{ in -2805 }
 {452}{A:}{0}{5}{ra-2, ra-5, ra-6 ra-8}{470}{lf4 1, in -2818 }
 {453}{A:}{1}{5}{ra-2, ra-5, ra-6 ra-8}{470}{lf4 1, in -2805 }
-{454}{Éstas son ropas de humano, no puedo llevarlas.}{}{5}{ra8}{700}{in -2805 }
-{455}{Éstas son ropas de humano, no puedo llevarlas.}{}{5}{ra-1, ra-3, ra-4, ra-7, ra-8}{700}{in -2805 }
-{456}{¿Sus tituir?}{}{-4}{ra8}{480}{in-2822 }
-{457}{¿Sus tituir?}{}{-4}{ra-1, ra-3, ra-4, ra-7, ra-8}{480}{in-2823 }
-{458}{¿Sus tituir?}{0}{-4}{ra-2, ra-5, ra-6 ra-8}{480}{ in -2818 }
-{460}{Bien, ¿entonces por qué me molestáis? Mi tiempo es excesivamente valioso.}{Bien, ¿entonces por qué me molestáis? Mi tiempo es excesivamente valioso.}{}{}{}{ }
+{454}{Ã‰stas son ropas de humano, no puedo llevarlas.}{}{5}{ra8}{700}{in -2805 }
+{455}{Ã‰stas son ropas de humano, no puedo llevarlas.}{}{5}{ra-1, ra-3, ra-4, ra-7, ra-8}{700}{in -2805 }
+{456}{Â¿Sus tituir?}{}{-4}{ra8}{480}{in-2822 }
+{457}{Â¿Sus tituir?}{}{-4}{ra-1, ra-3, ra-4, ra-7, ra-8}{480}{in-2823 }
+{458}{Â¿Sus tituir?}{0}{-4}{ra-2, ra-5, ra-6 ra-8}{480}{ in -2818 }
+{460}{Bien, Â¿entonces por quÃ© me molestÃ¡is? Mi tiempo es excesivamente valioso.}{Bien, Â¿entonces por quÃ© me molestÃ¡is? Mi tiempo es excesivamente valioso.}{}{}{}{ }
 {461}{S:}{}{5}{}{0}{ }
-{470}{Mientras estéis en el interior del domicilio de Bates, os estaría enormemente agradecido si pudierais "encontrar" algún tipo de prueba incriminatoria que me ayude a humillar y desenmascarar a ese fraude que es Bates.}{Mientras estéis en el interior del domicilio de Bates, os estaría enormemente agradecido si pudierais "encontrar" algún tipo de prueba incriminatoria que me ayude a humillar y desenmascarar a ese fraude que es Bates.}{}{}{}{qu1039 1 }
+{470}{Mientras estÃ©is en el interior del domicilio de Bates, os estarÃ­a enormemente agradecido si pudierais "encontrar" algÃºn tipo de prueba incriminatoria que me ayude a humillar y desenmascarar a ese fraude que es Bates.}{Mientras estÃ©is en el interior del domicilio de Bates, os estarÃ­a enormemente agradecido si pudierais "encontrar" algÃºn tipo de prueba incriminatoria que me ayude a humillar y desenmascarar a ese fraude que es Bates.}{}{}{}{qu1039 1 }
 {471}{Consideradla "encontrada" [Verdad]}{}{5}{}{0}{qu1039 2 }
 {472}{Consideradla "encontrada" [Mentira]}{}{5}{}{0}{ }
-{479}{Un vulgar robo es algo inferior para mí. Yo prefiero la destrucción. Adiós.}{}{5}{}{0}{ }
-{480}{Por la emoción, había olvidado lo estúpido que eras. PONTE LAS ROPAS, ENTRA POR LA PUERTA PRINCIPAL.}{Por la emoción, había olvidado lo estúpida que eras. PONTE LAS ROPAS, ENTRA POR LA PUERTA PRINCIPAL.}{}{}{}{ }
-{481}{Ajà.}{}{-4}{}{0}{qu1039 2 }
-{485}{Oh, eso parece fascinante. Os lo ruego, ¿qué tenéis que pueda despertar mi interés?}{Oh, eso parece fascinante. Os lo ruego, ¿qué tenéis que pueda despertar mi interés?}{}{}{}{ }
+{479}{Un vulgar robo es algo inferior para mÃ­. Yo prefiero la destrucciÃ³n. AdiÃ³s.}{}{5}{}{0}{ }
+{480}{Por la emociÃ³n, habÃ­a olvidado lo estÃºpido que eras. PONTE LAS ROPAS, ENTRA POR LA PUERTA PRINCIPAL.}{Por la emociÃ³n, habÃ­a olvidado lo estÃºpida que eras. PONTE LAS ROPAS, ENTRA POR LA PUERTA PRINCIPAL.}{}{}{}{ }
+{481}{AjÃ .}{}{-4}{}{0}{qu1039 2 }
+{485}{Oh, eso parece fascinante. Os lo ruego, Â¿quÃ© tenÃ©is que pueda despertar mi interÃ©s?}{Oh, eso parece fascinante. Os lo ruego, Â¿quÃ© tenÃ©is que pueda despertar mi interÃ©s?}{}{}{}{ }
 {486}{Tengo el diario de Bates. Habla sobre su vida entre los enanos.}{}{5}{}{490}{ }
-{490}{¡Al fin ha llegado mi día! ¡Por fin reivindicado! Entregadme el libro, por favor.}{Al fin ha llegado mi día! ¡Por fin reivindicado! Entregadme el libro, por favor.}{}{}{}{ }
+{490}{Â¡Al fin ha llegado mi dÃ­a! Â¡Por fin reivindicado! Entregadme el libro, por favor.}{Al fin ha llegado mi dÃ­a! Â¡Por fin reivindicado! Entregadme el libro, por favor.}{}{}{}{ }
 {491}{No tan deprisa. Creo que esto bien vale algunas monedas...}{}{5}{qa1039 1, gf2706 1}{500}{ }
-{492}{Antes necesito leerlo. Os lo volveré a traer cuando termine.}{}{5}{lf5 0, gf2706 0}{0}{lf5 1, fl 690}
-{493}{Un objeto de este tipo no resulta barato, amigo mío.}{}{5}{qu1039 0, gf2706 1}{500}{ }
-{500}{Os daré 500 monedas por el diario. Por favor, entregádmelo.}{Os daré 500 monedas por el diario. Por favor, entregádmelo.}{}{}{}{ }
-{501}{Aquí está. [Le das el diario.]}{}{5}{}{-15}{$$500, qu1039 4, in 5202, gf2094 1, rp1011, fp }
-{502}{Eso no es mucho por el diario personal de Bates, ¿verdad?}{}{5}{ha 11}{510}{ }
-{503}{Eso no es mucho por el diario personal de Bates, ¿verdad?}{}{5}{ha -10}{525}{ }
-{509}{Esto me da mala espina. Tendré que pensarlo.}{}{5}{}{525}{ }
-{510}{Tenéis toda la razón. Aumentaré mi oferta a 700. ¡Ahora dadme ese libro!}{Tenéis toda la razón. Aumentaré mi oferta a 700. ¡Ahora dadme ese libro!}{}{}{}{ }
-{511}{Aquí está. [Le das el diario.]}{}{5}{}{-15}{$$700, qu1039 4, in 5202, gf2094 1, rp1011, fp }
+{492}{Antes necesito leerlo. Os lo volverÃ© a traer cuando termine.}{}{5}{lf5 0, gf2706 0}{0}{lf5 1, fl 690}
+{493}{Un objeto de este tipo no resulta barato, amigo mÃ­o.}{}{5}{qu1039 0, gf2706 1}{500}{ }
+{500}{Os darÃ© 500 monedas por el diario. Por favor, entregÃ¡dmelo.}{Os darÃ© 500 monedas por el diario. Por favor, entregÃ¡dmelo.}{}{}{}{ }
+{501}{AquÃ­ estÃ¡. [Le das el diario.]}{}{5}{}{-15}{$$500, qu1039 4, in 5202, gf2094 1, rp1011, fp }
+{502}{Eso no es mucho por el diario personal de Bates, Â¿verdad?}{}{5}{ha 11}{510}{ }
+{503}{Eso no es mucho por el diario personal de Bates, Â¿verdad?}{}{5}{ha -10}{525}{ }
+{509}{Esto me da mala espina. TendrÃ© que pensarlo.}{}{5}{}{525}{ }
+{510}{TenÃ©is toda la razÃ³n. AumentarÃ© mi oferta a 700. Â¡Ahora dadme ese libro!}{TenÃ©is toda la razÃ³n. AumentarÃ© mi oferta a 700. Â¡Ahora dadme ese libro!}{}{}{}{ }
+{511}{AquÃ­ estÃ¡. [Le das el diario.]}{}{5}{}{-15}{$$700, qu1039 4, in 5202, gf2094 1, rp1011, fp }
 {512}{La vida de un hombre vale mas que eso.}{}{5}{}{515}{ }
-{514}{Esto me da mala espina. Tendré que pensarlo..}{}{5}{}{515}{ }
-{515}{700 es mi última oferta. Entregadmelo, o me veré forzado a cogerlo.}{700 es mi última oferta. Entregadmelo, o me veré forzado a cogerlo.}{}{}{}{ }
-{516}{Vale, vale, aquí está. [Le das el diario.]}{}{5}{}{-15}{$$700, qu1039 4, in 5202, gf2094 1, rp1011, fp }
-{519}{Esto me da mala espina. Tendré que pensarlo.}{}{5}{}{530}{ }
-{520}{¡Tengo muchas ganas de vender esto a la prensa! ¡Ja! Esta todo aquí, cómo robó la máquina a los infelices enanos...}{¡Tengo muchas ganas de vender esto a la prensa! ¡Ja! Esta todo aquí, cómo robó la máquina a los infelices enanos...}{}{}{}{ }
-{521}{Os dejaré con vuestros babeos, buenos días.}{}{5}{}{0}{ }
+{514}{Esto me da mala espina. TendrÃ© que pensarlo..}{}{5}{}{515}{ }
+{515}{700 es mi Ãºltima oferta. Entregadmelo, o me verÃ© forzado a cogerlo.}{700 es mi Ãºltima oferta. Entregadmelo, o me verÃ© forzado a cogerlo.}{}{}{}{ }
+{516}{Vale, vale, aquÃ­ estÃ¡. [Le das el diario.]}{}{5}{}{-15}{$$700, qu1039 4, in 5202, gf2094 1, rp1011, fp }
+{519}{Esto me da mala espina. TendrÃ© que pensarlo.}{}{5}{}{530}{ }
+{520}{Â¡Tengo muchas ganas de vender esto a la prensa! Â¡Ja! Esta todo aquÃ­, cÃ³mo robÃ³ la mÃ¡quina a los infelices enanos...}{Â¡Tengo muchas ganas de vender esto a la prensa! Â¡Ja! Esta todo aquÃ­, cÃ³mo robÃ³ la mÃ¡quina a los infelices enanos...}{}{}{}{ }
+{521}{Os dejarÃ© con vuestros babeos, buenos dÃ­as.}{}{5}{}{0}{ }
 {524}{E:}{}{-4}{}{0}{ }
-{525}{[Empieza a gritarte, perdiendo cualquier indicio de compostura que pudiera haber tenido alguna vez.] ¡ESTO NO ES UNA NEGOCIACIÓN! [Se detiene, tratando de controlarse.] Disculpadme. Mis emociones me han dominado por un momento. 500 monedas es lo que recibiréis por traerme el libro. O sino puedo simplemente arrebatároslo.}{[Empieza a gritarte, perdiendo cualquier indicio de compostura que pudiera haber tenido alguna vez.] ¡ESTO NO ES UNA NEGOCIACIÓN! [Se detiene, tratando de controlarse.] Disculpadme. Mis emociones me han dominado por un momento. 500 monedas es lo que recibiréis por traerme el libro. O sino puedo simplemente arrebatároslo.}{}{}{}{ }
-{526}{Vale, vale. Aquí está. [Le das el diario.]}{}{5}{}{-15}{$$500, qu1039 4, in 5202, gf2094 1, rp1011, fp }
-{529}{Me gustaría ver como lo intentáis, viejo. No hay trato.}{}{5}{}{0}{fl 660 ,co}
-{530}{[Empieza a gritarte, perdiendo cualquier indicio de compostura que pudiera haber tenido alguna vez.] ¡ESTO NO eS UNA NeGOCIACIÓN! [Se detiene, tratando de controlarse.] Disculpadme. Mis emociones me han dominado por un momento. 700 monedas es lo que recibiréis por traerme el libro. O sino puedo simplemente arrebatároslo.}{[Empieza a gritarte, perdiendo cualquier indicio de compostura que pudiera haber tenido alguna vez.] ¡ESTO NO eS UNA NeGOCIACIÓN! [Se detiene, tratando de controlarse.] Disculpadme. Mis emociones me han dominado por un momento. 700 monedas es lo que recibiréis por traerme el libro. O sino puedo simplemente arrebatároslo.}{}{}{}{ }
-{531}{Vale, vale. Aquí está. [Le das el diario.]}{}{5}{}{-15}{$$700, qu1039 4, in 5202, gf2094 1, rp1011, fp }
-{534}{Me gustaría ver como lo intentáis, viejo. No hay trato.}{}{5}{}{0}{fl 660 ,co}
-{535}{¡Oh, dioses! Oh, err, sí, yo, uh, supongo que podría darte, digamos, 25 monedas por él.}{¡Oh, dioses! Oh, err, sí, yo, uh, supongo que podría darte, digamos, 25 monedas por él.}{}{}{}{ }
-{536}{¡VALE!}{}{-4}{}{-15}{$$25, qu1039 4, in 5202, gf2094 1, rp1011, fp }
-{537}{Querer más.}{}{-4}{}{540}{ }
-{538}{¡Tener que leer lo primero!}{}{-4}{lf5 0, gf2706 0}{0}{lf5 1, fl 690}
-{540}{50 monedas. Ahora dámelo.}{50 monedas. Ahora dámelo.}{}{}{}{ }
+{525}{[Empieza a gritarte, perdiendo cualquier indicio de compostura que pudiera haber tenido alguna vez.] Â¡ESTO NO ES UNA NEGOCIACIÃ“N! [Se detiene, tratando de controlarse.] Disculpadme. Mis emociones me han dominado por un momento. 500 monedas es lo que recibirÃ©is por traerme el libro. O sino puedo simplemente arrebatÃ¡roslo.}{[Empieza a gritarte, perdiendo cualquier indicio de compostura que pudiera haber tenido alguna vez.] Â¡ESTO NO ES UNA NEGOCIACIÃ“N! [Se detiene, tratando de controlarse.] Disculpadme. Mis emociones me han dominado por un momento. 500 monedas es lo que recibirÃ©is por traerme el libro. O sino puedo simplemente arrebatÃ¡roslo.}{}{}{}{ }
+{526}{Vale, vale. AquÃ­ estÃ¡. [Le das el diario.]}{}{5}{}{-15}{$$500, qu1039 4, in 5202, gf2094 1, rp1011, fp }
+{529}{Me gustarÃ­a ver como lo intentÃ¡is, viejo. No hay trato.}{}{5}{}{0}{fl 660 ,co}
+{530}{[Empieza a gritarte, perdiendo cualquier indicio de compostura que pudiera haber tenido alguna vez.] Â¡ESTO NO eS UNA NeGOCIACIÃ“N! [Se detiene, tratando de controlarse.] Disculpadme. Mis emociones me han dominado por un momento. 700 monedas es lo que recibirÃ©is por traerme el libro. O sino puedo simplemente arrebatÃ¡roslo.}{[Empieza a gritarte, perdiendo cualquier indicio de compostura que pudiera haber tenido alguna vez.] Â¡ESTO NO eS UNA NeGOCIACIÃ“N! [Se detiene, tratando de controlarse.] Disculpadme. Mis emociones me han dominado por un momento. 700 monedas es lo que recibirÃ©is por traerme el libro. O sino puedo simplemente arrebatÃ¡roslo.}{}{}{}{ }
+{531}{Vale, vale. AquÃ­ estÃ¡. [Le das el diario.]}{}{5}{}{-15}{$$700, qu1039 4, in 5202, gf2094 1, rp1011, fp }
+{534}{Me gustarÃ­a ver como lo intentÃ¡is, viejo. No hay trato.}{}{5}{}{0}{fl 660 ,co}
+{535}{Â¡Oh, dioses! Oh, err, sÃ­, yo, uh, supongo que podrÃ­a darte, digamos, 25 monedas por Ã©l.}{Â¡Oh, dioses! Oh, err, sÃ­, yo, uh, supongo que podrÃ­a darte, digamos, 25 monedas por Ã©l.}{}{}{}{ }
+{536}{Â¡VALE!}{}{-4}{}{-15}{$$25, qu1039 4, in 5202, gf2094 1, rp1011, fp }
+{537}{Querer mÃ¡s.}{}{-4}{}{540}{ }
+{538}{Â¡Tener que leer lo primero!}{}{-4}{lf5 0, gf2706 0}{0}{lf5 1, fl 690}
+{540}{50 monedas. Ahora dÃ¡melo.}{50 monedas. Ahora dÃ¡melo.}{}{}{}{ }
 {541}{VALE.}{}{-4}{}{-15}{$$50, qu1039 4, in 5202, gf2094 1, rp1011, fp }
 {542}{No.}{}{-4}{}{0}{fl 436 ,co}
-{545}{¿Qué puedo hacer hoy por vos, señor?}{¿Qué puedo hacer hoy por vos, señora?}{}{}{}{ }
+{545}{Â¿QuÃ© puedo hacer hoy por vos, seÃ±or?}{Â¿QuÃ© puedo hacer hoy por vos, seÃ±ora?}{}{}{}{ }
 {546}{E:}{}{5}{lf2 0}{0}{ }
-{547}{Tengo que hablar con vos acerca de ese... acuerdo que teníamos.}{}{5}{lf2 1}{550}{ }
-{550}{Yo no sé nada de ningún acuerdo... Yo... uh... Creo que el Sr. Bates es el mayor... uhm... genio conocido. Yo no os conozco. Marchaos, por favor.}{Yo no sé nada de ningún acuerdo... Yo... uh... Creo que el Sr. Bates es el mayor... uhm... genio conocido. Yo no os conozco. Marchaos, por favor.}{}{}{}{ }
-{551}{¿Qué demonios estáis farfullando? ¡Teníamos un acuerdo comercial!}{}{5}{}{555}{ }
+{547}{Tengo que hablar con vos acerca de ese... acuerdo que tenÃ­amos.}{}{5}{lf2 1}{550}{ }
+{550}{Yo no sÃ© nada de ningÃºn acuerdo... Yo... uh... Creo que el Sr. Bates es el mayor... uhm... genio conocido. Yo no os conozco. Marchaos, por favor.}{Yo no sÃ© nada de ningÃºn acuerdo... Yo... uh... Creo que el Sr. Bates es el mayor... uhm... genio conocido. Yo no os conozco. Marchaos, por favor.}{}{}{}{ }
+{551}{Â¿QuÃ© demonios estÃ¡is farfullando? Â¡TenÃ­amos un acuerdo comercial!}{}{5}{}{555}{ }
 {552}{E:}{}{5}{}{0}{ }
-{555}{OS CONFUNDÍS SEÑOR. Hola, Chukka, por favor, presentadle mis respetos al Sr.Bates.}{OS CONFUNDÍS SEÑORA. Hola, Chukka, por favor, presentadle mis respetos al Sr.Bates.}{}{}{}{ }
+{555}{OS CONFUNDÃS SEÃ‘OR. Hola, Chukka, por favor, presentadle mis respetos al Sr.Bates.}{OS CONFUNDÃS SEÃ‘ORA. Hola, Chukka, por favor, presentadle mis respetos al Sr.Bates.}{}{}{}{ }
 {556}{E:}{}{5}{}{0}{ }
-{560}{¡Ahh, qué glorioso día! ¿Cómo estáis, amigo mío?}{¡Ahh, qué glorioso día! ¿Cómo estáis, amiga mía?}{}{}{}{ }
-{561}{Bates está muerto.}{}{5}{gf1009 1}{565}{ }
+{560}{Â¡Ahh, quÃ© glorioso dÃ­a! Â¿CÃ³mo estÃ¡is, amigo mÃ­o?}{Â¡Ahh, quÃ© glorioso dÃ­a! Â¿CÃ³mo estÃ¡is, amiga mÃ­a?}{}{}{}{ }
+{561}{Bates estÃ¡ muerto.}{}{5}{gf1009 1}{565}{ }
 {564}{Muy bien, gracias.}{}{5}{}{0}{ }
-{565}{¿Y no eso hermoso? No sólo desenmascarado y humillado, ¡sino muerto! ¡Oh, qué bueno que haya llegado a ver este día!}{¿Y no eso hermoso? No sólo desenmascarado y humillado, ¡sino muerto! ¡Oh, qué bueno que haya llegado a ver este día!}{}{}{}{ }
-{566}{Pero a nadie parece importarle. Aún piensan que era un genio.}{}{5}{}{570}{ }
-{567}{Es evidente que estáis disfrutando de verdad. Bien, os dejaré a solas.}{}{5}{}{0}{ }
-{570}{A vuestra estrecha percepción podría parecerle eso, pero yo sé que todos se están riendo de él. Igual que antes solían reírse de mí.}{A vuestra estrecha percepción podría parecerle eso, pero yo sé que todos se están riendo de él. Igual que antes solían reírse de mí.}{}{}{}{ }
+{565}{Â¿Y no eso hermoso? No sÃ³lo desenmascarado y humillado, Â¡sino muerto! Â¡Oh, quÃ© bueno que haya llegado a ver este dÃ­a!}{Â¿Y no eso hermoso? No sÃ³lo desenmascarado y humillado, Â¡sino muerto! Â¡Oh, quÃ© bueno que haya llegado a ver este dÃ­a!}{}{}{}{ }
+{566}{Pero a nadie parece importarle. AÃºn piensan que era un genio.}{}{5}{}{570}{ }
+{567}{Es evidente que estÃ¡is disfrutando de verdad. Bien, os dejarÃ© a solas.}{}{5}{}{0}{ }
+{570}{A vuestra estrecha percepciÃ³n podrÃ­a parecerle eso, pero yo sÃ© que todos se estÃ¡n riendo de Ã©l. Igual que antes solÃ­an reÃ­rse de mÃ­.}{A vuestra estrecha percepciÃ³n podrÃ­a parecerle eso, pero yo sÃ© que todos se estÃ¡n riendo de Ã©l. Igual que antes solÃ­an reÃ­rse de mÃ­.}{}{}{}{ }
 {571}{Me voy a marchar ya.}{}{5}{}{0}{ }
 {572}{Creo que ha llegado el momento de sacaros de dudas.}{}{5}{}{0}{fl 660 ,co}
 {575}{G:}{G:}{}{}{}{ }
-{576}{¿Habéis oído hablar de la muerte de Gilbert Bates?}{}{5}{}{580}{ }
+{576}{Â¿HabÃ©is oÃ­do hablar de la muerte de Gilbert Bates?}{}{5}{}{580}{ }
 {577}{Bates muetto.}{}{-4}{}{580}{ }
 {578}{Buh.}{}{-4}{}{0}{ }
 {579}{E:}{}{5}{}{0}{ }
-{580}{Sí. Tenía que suceder, tarde o temprano. Los fraudes y la charlatanería siempre llevan ahí, justo castigo, digo yo.}{Sí. Tenía que suceder, tarde o temprano. Los fraudes y la charlatanería siempre llevan ahí, justo castigo, digo yo.}{}{}{}{ }
-{581}{¿Tenéis algún trabajo que hacer?}{}{5}{lf2 0}{596}{ }
-{582}{Ya me encargué de ese prototipo de máquina por vos.}{}{5}{gf1019 1, qu1041 2}{616}{qu1041 4 }
-{583}{Aún no he destruido el prototipo de maquina.}{}{5}{gf1019 0, qu1041 2}{616}{qu1041 6 }
-{584}{Tengo algo en lo que podríais estar interesado.}{}{5}{in 5202}{485}{ }
-{585}{Aún no he conseguido una prueba incriminatoria.}{}{5}{qu1039 2, ni 5202}{460}{ }
-{586}{¿Conocéis a Gilbert Bates?}{}{5}{lf1 0}{601}{lf1 1 }
-{589}{¿Tú tener trabajo?}{}{-4}{lf2 0}{645}{ }
-{590}{Yo destrozar máá-quina.}{}{-4}{gf1019 1, qu1041 2}{650}{qu1041 4 }
-{591}{¿Tú querer edte libro?}{}{-4}{in 5202}{535}{ }
-{593}{Yo maté a Gilbert Bates.}{}{5}{lf10 0}{630}{ }
+{580}{SÃ­. TenÃ­a que suceder, tarde o temprano. Los fraudes y la charlatanerÃ­a siempre llevan ahÃ­, justo castigo, digo yo.}{SÃ­. TenÃ­a que suceder, tarde o temprano. Los fraudes y la charlatanerÃ­a siempre llevan ahÃ­, justo castigo, digo yo.}{}{}{}{ }
+{581}{Â¿TenÃ©is algÃºn trabajo que hacer?}{}{5}{lf2 0}{596}{ }
+{582}{Ya me encarguÃ© de ese prototipo de mÃ¡quina por vos.}{}{5}{gf1019 1, qu1041 2}{616}{qu1041 4 }
+{583}{AÃºn no he destruido el prototipo de maquina.}{}{5}{gf1019 0, qu1041 2}{616}{qu1041 6 }
+{584}{Tengo algo en lo que podrÃ­ais estar interesado.}{}{5}{in 5202}{485}{ }
+{585}{AÃºn no he conseguido una prueba incriminatoria.}{}{5}{qu1039 2, ni 5202}{460}{ }
+{586}{Â¿ConocÃ©is a Gilbert Bates?}{}{5}{lf1 0}{601}{lf1 1 }
+{589}{Â¿TÃº tener trabajo?}{}{-4}{lf2 0}{645}{ }
+{590}{Yo destrozar mÃ¡Ã¡-quina.}{}{-4}{gf1019 1, qu1041 2}{650}{qu1041 4 }
+{591}{Â¿TÃº querer edte libro?}{}{-4}{in 5202}{535}{ }
+{593}{Yo matÃ© a Gilbert Bates.}{}{5}{lf10 0}{630}{ }
 {594}{Urf.}{}{-4}{}{0}{ }
 {595}{E:}{}{5}{}{0}{ }
-{596}{Incluso aunque Bates esté muerto, eso parece vacío. ¡Debió desenmascararse que yo puedo tomar mi lugar entre los gigantes intelectuales de nuestra época!}{Incluso aunque Bates esté muerto, eso parece vacío. ¡Debió desenmascararse que yo puedo tomar mi lugar entre los gigantes intelectuales de nuestra época!}{}{}{}{ }
-{597}{Parecéis algo molesto por su recuerdo.}{}{5}{lf1 0}{601}{lf1 1 }
-{598}{¿Qué queréis que haga?}{}{5}{}{606}{ }
+{596}{Incluso aunque Bates estÃ© muerto, eso parece vacÃ­o. Â¡DebiÃ³ desenmascararse que yo puedo tomar mi lugar entre los gigantes intelectuales de nuestra Ã©poca!}{Incluso aunque Bates estÃ© muerto, eso parece vacÃ­o. Â¡DebiÃ³ desenmascararse que yo puedo tomar mi lugar entre los gigantes intelectuales de nuestra Ã©poca!}{}{}{}{ }
+{597}{ParecÃ©is algo molesto por su recuerdo.}{}{5}{lf1 0}{601}{lf1 1 }
+{598}{Â¿QuÃ© querÃ©is que haga?}{}{5}{}{606}{ }
 {600}{E:}{}{5}{}{0}{ }
-{601}{Gilbert Bates es un ladrón corriente, nada más. Lo conozco desde la infancia, hasta que empezó a relacionarse con los enanos. Ellos le dieron la máquina de vapor.  ¡Estoy seguro de ello! ¡Y todo el mundo cree que la inventó él!}{Gilbert Bates es un ladrón corriente, nada más. Lo conozco desde la infancia, hasta que empezó a relacionarse con los enanos. Ellos le dieron la máquina de vapor.  ¡Estoy seguro de ello! ¡Y todo el mundo cree que la inventó él!}{}{}{}{ }
-{602}{¿Qué puede hacerse, ahora que el ya esta muerto?}{}{5}{}{606}{ }
+{601}{Gilbert Bates es un ladrÃ³n corriente, nada mÃ¡s. Lo conozco desde la infancia, hasta que empezÃ³ a relacionarse con los enanos. Ellos le dieron la mÃ¡quina de vapor.  Â¡Estoy seguro de ello! Â¡Y todo el mundo cree que la inventÃ³ Ã©l!}{Gilbert Bates es un ladrÃ³n corriente, nada mÃ¡s. Lo conozco desde la infancia, hasta que empezÃ³ a relacionarse con los enanos. Ellos le dieron la mÃ¡quina de vapor.  Â¡Estoy seguro de ello! Â¡Y todo el mundo cree que la inventÃ³ Ã©l!}{}{}{}{ }
+{602}{Â¿QuÃ© puede hacerse, ahora que el ya esta muerto?}{}{5}{}{606}{ }
 {603}{E:}{}{5}{}{0}{ }
-{606}{Si pudierais entrar en su casa y conseguir alguna prueba para desenmascararle, os lo recompensaría generosamente.}{Si pudierais entrar en su casa y conseguir alguna prueba para desenmascararle, os lo recompensaría generosamente.}{}{}{}{qu1039 1 }
-{607}{Suena bien. Aunque, ¿cómo puedo entrar? Ellos no me quieren allí.}{}{5}{}{611}{ }
-{608}{No me interesa. Buenos días.}{}{5}{}{0}{ }
-{611}{Estoy seguro, no sé. Ése es vuestro problema, no el mío.}{Estoy seguro, no sé. Ése es vuestro problema, no el mío.}{}{}{}{ }
-{612}{Lo intentaré.}{}{5}{}{0}{lf2 1, qu1039 2 }
+{606}{Si pudierais entrar en su casa y conseguir alguna prueba para desenmascararle, os lo recompensarÃ­a generosamente.}{Si pudierais entrar en su casa y conseguir alguna prueba para desenmascararle, os lo recompensarÃ­a generosamente.}{}{}{}{qu1039 1 }
+{607}{Suena bien. Aunque, Â¿cÃ³mo puedo entrar? Ellos no me quieren allÃ­.}{}{5}{}{611}{ }
+{608}{No me interesa. Buenos dÃ­as.}{}{5}{}{0}{ }
+{611}{Estoy seguro, no sÃ©. Ã‰se es vuestro problema, no el mÃ­o.}{Estoy seguro, no sÃ©. Ã‰se es vuestro problema, no el mÃ­o.}{}{}{}{ }
+{612}{Lo intentarÃ©.}{}{5}{}{0}{lf2 1, qu1039 2 }
 {613}{Olvidadlo, entonces.}{}{5}{}{0}{ }
-{616}{Eso no importa, ahora que Bates está muerto. Lo que necesito ya es un modo de desacreditar su recuerdo.}{Eso no importa, ahora que Bates está muerto. Lo que necesito ahora es un modo de desacreditar su recuerdo.}{}{}{}{ }
-{617}{¿Qué puedo hacer para ayudaros?}{}{5}{}{606}{ }
-{618}{¿Qué hay de mi pago por destruir la máquina?}{}{5}{lf7 0}{621}{lf7 1 }
-{620}{Eso es una lástima. Buenos días.}{}{5}{}{0}{ }
-{621}{Aqui tenéis 100 monedas. ¿Estaríais dispuesto a hacer otro trabajo para mí?}{Aqui tenéis 100 monedas. ¿Estaríais dispuesta a hacer otro trabajo para mí?}{}{}{}{$$100 }
-{622}{¿Qué queréis que haga?}{}{5}{}{606}{ }
+{616}{Eso no importa, ahora que Bates estÃ¡ muerto. Lo que necesito ya es un modo de desacreditar su recuerdo.}{Eso no importa, ahora que Bates estÃ¡ muerto. Lo que necesito ahora es un modo de desacreditar su recuerdo.}{}{}{}{ }
+{617}{Â¿QuÃ© puedo hacer para ayudaros?}{}{5}{}{606}{ }
+{618}{Â¿QuÃ© hay de mi pago por destruir la mÃ¡quina?}{}{5}{lf7 0}{621}{lf7 1 }
+{620}{Eso es una lÃ¡stima. Buenos dÃ­as.}{}{5}{}{0}{ }
+{621}{Aqui tenÃ©is 100 monedas. Â¿EstarÃ­ais dispuesto a hacer otro trabajo para mÃ­?}{Aqui tenÃ©is 100 monedas. Â¿EstarÃ­ais dispuesta a hacer otro trabajo para mÃ­?}{}{}{}{$$100 }
+{622}{Â¿QuÃ© querÃ©is que haga?}{}{5}{}{606}{ }
 {623}{F:}{}{5}{}{0}{ }
-{630}{¡Perro! ¡Se suponía que él no iba a morir hasta que tuviera la oportunidad de humillarle! Me habéis robado mi mayor victoria!}{¡Perra! ¡Se suponía que él no iba a morir hasta que tuviera la oportunidad de humillarle! Me habéis robado mi mayor victoria!}{}{}{}{ }
-{631}{Os hice un favor. Deberíais pagármelo.}{}{5}{}{633}{ }
+{630}{Â¡Perro! Â¡Se suponÃ­a que Ã©l no iba a morir hasta que tuviera la oportunidad de humillarle! Me habÃ©is robado mi mayor victoria!}{Â¡Perra! Â¡Se suponÃ­a que Ã©l no iba a morir hasta que tuviera la oportunidad de humillarle! Me habÃ©is robado mi mayor victoria!}{}{}{}{ }
+{631}{Os hice un favor. DeberÃ­ais pagÃ¡rmelo.}{}{5}{}{633}{ }
 {632}{S:}{}{5}{}{0}{ }
-{633}{¿Qué...? ¿Qué queréis decir? No voy a pagaros por eso.}{¿Qué...? ¿Qué queréis decir? No voy a pagaros por eso.}{}{}{}{ }
-{634}{Lo que le ha pasado a él podría pasaros a vos...}{}{5}{}{640}{ }
+{633}{Â¿QuÃ©...? Â¿QuÃ© querÃ©is decir? No voy a pagaros por eso.}{Â¿QuÃ©...? Â¿QuÃ© querÃ©is decir? No voy a pagaros por eso.}{}{}{}{ }
+{634}{Lo que le ha pasado a Ã©l podrÃ­a pasaros a vos...}{}{5}{}{640}{ }
 {635}{F:}{}{5}{}{0}{ }
-{640}{Ése es un excelente argumento. Aquí tenéis 200 monedas para vos, señor.}{Ése es un excelente argumento. Aquí tenéis 200 monedas para vos, señora.}{}{}{}{$$200, lf10 1 }
-{641}{¿Hay algo más que necesitéis que se haga?}{}{5}{qu1039 0}{606}{ }
+{640}{Ã‰se es un excelente argumento. AquÃ­ tenÃ©is 200 monedas para vos, seÃ±or.}{Ã‰se es un excelente argumento. AquÃ­ tenÃ©is 200 monedas para vos, seÃ±ora.}{}{}{}{$$200, lf10 1 }
+{641}{Â¿Hay algo mÃ¡s que necesitÃ©is que se haga?}{}{5}{qu1039 0}{606}{ }
 {644}{A:}{}{5}{}{0}{ }
-{645}{¿Para ti, mi atontado amigo? Bien, Si pudieras encontrar algunos pedazos de papel con algo escrito en la casa de Bates, podría pagarte algo.}{¿Para ti, mi atontada amiga? Bien, Si pudieras encontrar algunos pedazos de papel con algo escrito en la casa de Bates, podría pagarte algo.}{}{}{}{ }
+{645}{Â¿Para ti, mi atontado amigo? Bien, Si pudieras encontrar algunos pedazos de papel con algo escrito en la casa de Bates, podrÃ­a pagarte algo.}{Â¿Para ti, mi atontada amiga? Bien, Si pudieras encontrar algunos pedazos de papel con algo escrito en la casa de Bates, podrÃ­a pagarte algo.}{}{}{}{ }
 {646}{Fale.}{}{-4}{}{0}{qu1039 2, lf2 1 }
 {647}{No.}{}{-4}{}{0}{ }
-{650}{Eso no es muy importante ahora. Bueno vale, aquí tienes 50 monedas por las molestias.}{Eso no es muy importante ahora. Bueno vale, aquí tienes 50 monedas por las molestias.}{}{}{}{$$50 }
-{651}{¿Tro... trabajo?}{}{-4}{}{645}{ }
+{650}{Eso no es muy importante ahora. Bueno vale, aquÃ­ tienes 50 monedas por las molestias.}{Eso no es muy importante ahora. Bueno vale, aquÃ­ tienes 50 monedas por las molestias.}{}{}{}{$$50 }
+{651}{Â¿Tro... trabajo?}{}{-4}{}{645}{ }
 {652}{Comprar.}{}{-4}{}{0}{ }
-{660}{¡Puerco ignorante! ¡Pagarás por tu ofensa con tu ilegítima vida!}{¡Zorra ignorante! ¡Pagarás por tu ofensa con tu ilegítima vida!}{}{}{}{ }
-{661}{Sin ninguna duda, amigo mío. (Ji ji ji. Si pudiera ver tan sólo la cara de Gilbert.) Oh, perdonadme. Aquí tenéis algo de ropa de... Mmm, estaba seguro de que tenía ropas de la servidumbre por aquí, en alguna parte...}{Sin ninguna duda, amiga mía. (Ji ji ji. Si pudiera ver tan sólo la cara de Gilbert.) Oh, perdonadme. Aquí tenéis algo de ropa de... Mmm, estaba seguro de que tenía ropas de la servidumbre por aquí, en alguna parte...}{}{}{}{lf4 1 }
-{662}{¿Ropas de la servidumbre? ¿Para que?}{}{5}{}{665}{ }
-{663}{¿Ropas servidombre?}{}{-4}{}{665}{ }
-{665}{Podríais usar las ropas de sirviente para conseguir entrar en la casa de Bates. Si lograseis entrar en el domicilio de Bates, os estaría enormemente agradecido si pudierais "encontrar" algún tipo de prueba incriminatoria que me ayude a humillar y desenmascarar a ese fraude que es Bates.}{Podrias usar las ropas de sirviente para conseguir entrar en la casa de Bates. Si lograseis entrar en el domicilio de Bates, os estaría enormemente agradecido si pudierais "encontrar" algún tipo de prueba incriminatoria que me ayude a humillar y desenmascarar a ese fraude que es Bates.}{}{}{}{qu1039 1 }
+{660}{Â¡Puerco ignorante! Â¡PagarÃ¡s por tu ofensa con tu ilegÃ­tima vida!}{Â¡Zorra ignorante! Â¡PagarÃ¡s por tu ofensa con tu ilegÃ­tima vida!}{}{}{}{ }
+{661}{Sin ninguna duda, amigo mÃ­o. (Ji ji ji. Si pudiera ver tan sÃ³lo la cara de Gilbert.) Oh, perdonadme. AquÃ­ tenÃ©is algo de ropa de... Mmm, estaba seguro de que tenÃ­a ropas de la servidumbre por aquÃ­, en alguna parte...}{Sin ninguna duda, amiga mÃ­a. (Ji ji ji. Si pudiera ver tan sÃ³lo la cara de Gilbert.) Oh, perdonadme. AquÃ­ tenÃ©is algo de ropa de... Mmm, estaba seguro de que tenÃ­a ropas de la servidumbre por aquÃ­, en alguna parte...}{}{}{}{lf4 1 }
+{662}{Â¿Ropas de la servidumbre? Â¿Para que?}{}{5}{}{665}{ }
+{663}{Â¿Ropas servidombre?}{}{-4}{}{665}{ }
+{665}{PodrÃ­ais usar las ropas de sirviente para conseguir entrar en la casa de Bates. Si lograseis entrar en el domicilio de Bates, os estarÃ­a enormemente agradecido si pudierais "encontrar" algÃºn tipo de prueba incriminatoria que me ayude a humillar y desenmascarar a ese fraude que es Bates.}{Podrias usar las ropas de sirviente para conseguir entrar en la casa de Bates. Si lograseis entrar en el domicilio de Bates, os estarÃ­a enormemente agradecido si pudierais "encontrar" algÃºn tipo de prueba incriminatoria que me ayude a humillar y desenmascarar a ese fraude que es Bates.}{}{}{}{qu1039 1 }
 {666}{Consideradla "encontrada" . [Verdad]}{}{5}{}{0}{qu1039 2 }
 {667}{Consideradla "encontrada" . [Mentira]}{}{5}{}{0}{ }
-{668}{¿Si lograse? ¡Me prometisteis que me introduciríais, puerco!}{}{5}{lf9 0}{670}{ }
-{669}{Un vulgar robo es algo inferior para mí. Yo prefiero la destrucción. Adiós.}{}{5}{}{0}{ }
-{670}{Bien, yo err, parece que me tenéis sin saber que decir. Que nunca se diga que Cedric Appleby no es un hombre de palabra, os daré 200 monedas por las molestias, ya que parece que no tengo las ropas de la servidumbre "a mano".}{Bien, yo err, parece que me tenéis sin saber que decir. Que nunca se diga que Cedric Appleby no es un hombre de palabra, os daré 200 monedas por las molestias, ya que parece que no tengo las ropas de la servidumbre "a mano".}{}{}{}{$$200 }
-{671}{Eso es bastante generoso. Volveré con alguna prueba.}{}{5}{}{0}{qu1039 2 }
+{668}{Â¿Si lograse? Â¡Me prometisteis que me introducirÃ­ais, puerco!}{}{5}{lf9 0}{670}{ }
+{669}{Un vulgar robo es algo inferior para mÃ­. Yo prefiero la destrucciÃ³n. AdiÃ³s.}{}{5}{}{0}{ }
+{670}{Bien, yo err, parece que me tenÃ©is sin saber que decir. Que nunca se diga que Cedric Appleby no es un hombre de palabra, os darÃ© 200 monedas por las molestias, ya que parece que no tengo las ropas de la servidumbre "a mano".}{Bien, yo err, parece que me tenÃ©is sin saber que decir. Que nunca se diga que Cedric Appleby no es un hombre de palabra, os darÃ© 200 monedas por las molestias, ya que parece que no tengo las ropas de la servidumbre "a mano".}{}{}{}{$$200 }
+{671}{Eso es bastante generoso. VolverÃ© con alguna prueba.}{}{5}{}{0}{qu1039 2 }
 {672}{A:}{}{5}{}{0}{ }
-{673}{Eso no es suficiente, Cedric. ¡Me tomaré mi pago en SANGRE!}{}{5}{}{0}{fl 660 , co}
-{675}{No deseo hablar con nadie, y aún menos con alguien que se ha asociado con Gilbert Bates.}{No deseo hablar con nadie, y aún menos con alguien que se ha asociado con Gilbert Bates.}{}{}{}{ }
-{676}{Sí, sí. Algún estúpido irrumpió en su casa en un desastroso intento por acabar con su corrompida vida. Los criados de Bates le rompieron el cuello al maldito idiota antes de que pudiera atacar.}{roso intento por acabar con su corrompida vida. Los criados de Bates le rompieron el cuello al maldito idiota antes de que pudiera atacar.}{}{}{}{lf8 1 }
-{677}{Si no le queréis muerto, entonces, ¿cuál es vuestro plan?}{}{5}{}{130}{ }
-{678}{Mucha suerte. Tengo que irme, señor.}{}{5}{}{0}{ }
+{673}{Eso no es suficiente, Cedric. Â¡Me tomarÃ© mi pago en SANGRE!}{}{5}{}{0}{fl 660 , co}
+{675}{No deseo hablar con nadie, y aÃºn menos con alguien que se ha asociado con Gilbert Bates.}{No deseo hablar con nadie, y aÃºn menos con alguien que se ha asociado con Gilbert Bates.}{}{}{}{ }
+{676}{SÃ­, sÃ­. AlgÃºn estÃºpido irrumpiÃ³ en su casa en un desastroso intento por acabar con su corrompida vida. Los criados de Bates le rompieron el cuello al maldito idiota antes de que pudiera atacar.}{roso intento por acabar con su corrompida vida. Los criados de Bates le rompieron el cuello al maldito idiota antes de que pudiera atacar.}{}{}{}{lf8 1 }
+{677}{Si no le querÃ©is muerto, entonces, Â¿cuÃ¡l es vuestro plan?}{}{5}{}{130}{ }
+{678}{Mucha suerte. Tengo que irme, seÃ±or.}{}{5}{}{0}{ }
 {680}{Oh, y tened cuidado con los criados de Bates. Le partieron el cuello a ese reciente aspirante a asesino como si fuera una ramita, sin hacer preguntas. Algo vergonzoso, de verdad. Oh bien, seguid vuestro camino.}{Oh, y tened cuidado con los criados de Bates. Le partieron el cuello a ese reciente aspirante a asesino como si fuera una ramita, sin hacer preguntas. Algo vergonzoso, de verdad. Oh bien, seguid vuestro camino.}{}{}{}{gf1028 1 }
-{681}{Gracias por esa información tan importante. Entonces, me iré.}{}{5}{}{0}{ }
-{690}{¡En efecto! ¡En efecto! Hacedlo, por favor, pero volved en cuanto hayáis terminado, y os pagaré generosamente por ello.}{¡En efecto! ¡En efecto! Hacedlo, por favor, pero volved en cuanto hayáis terminado, y os pagaré generosamente por ello.}{}{}{}{ }
-{691}{Por favor, no me molestéis ahora, estoy evaluando las complejidades de mi nuevo proyecto. Es brillante, en mi opinión Buenos días.}{Por favor, no me molestéis ahora, estoy evaluando las complejidades de mi nuevo proyecto. Es brillante, en mi opinión Buenos días.}{}{}{}{ }
-{700}{Disculpad la metedura de pata, por favor. Aquí tenéis.}{Disculpad la metedura de pata, por favor. Aquí tenéis.}{}{}{}{ }
+{681}{Gracias por esa informaciÃ³n tan importante. Entonces, me irÃ©.}{}{5}{}{0}{ }
+{690}{Â¡En efecto! Â¡En efecto! Hacedlo, por favor, pero volved en cuanto hayÃ¡is terminado, y os pagarÃ© generosamente por ello.}{Â¡En efecto! Â¡En efecto! Hacedlo, por favor, pero volved en cuanto hayÃ¡is terminado, y os pagarÃ© generosamente por ello.}{}{}{}{ }
+{691}{Por favor, no me molestÃ©is ahora, estoy evaluando las complejidades de mi nuevo proyecto. Es brillante, en mi opiniÃ³n Buenos dÃ­as.}{Por favor, no me molestÃ©is ahora, estoy evaluando las complejidades de mi nuevo proyecto. Es brillante, en mi opiniÃ³n Buenos dÃ­as.}{}{}{}{ }
+{700}{Disculpad la metedura de pata, por favor. AquÃ­ tenÃ©is.}{Disculpad la metedura de pata, por favor. AquÃ­ tenÃ©is.}{}{}{}{ }
 {701}{A:}{}{5}{ra 8}{470}{in-2822, lf4 1 }
 {702}{A:}{}{5}{ra-8}{470}{in-2823, lf4 1 }
-{710}{No sé que podría querer de mí un asociado de Bates.  ¡Cedric Appleby sólo es un honrado hombre de negocios!}{No sé que podría querer de mí una asociada de Bates.  ¡Cedric Appleby sólo es un honrado hombre de negocios!}{}{}{}{ }
-{711}{¿De qué estáis hablando?}{}{5}{qu1041 0, lf15 0}{720}{lf15 1 }
-{712}{¿Qué hay del "acuerdo de negocios" que me ofrecisteis?}{}{5}{qa1041 1, qb1041 5, lf15 0}{720}{lf15 1 }
-{719}{Eh... ¿Vale? Buenos días a vos, señor.}{}{5}{}{0}{lf15 1 }
-{720}{Yo no tuve nada que ver con esos saboteadores, ¡os lo aseguro!}{Yo no tuve nada que ver con esos saboteadores, ¡os lo aseguro!}{}{}{}{ }
-{721}{¿Quién dijo nada de saboteadores?}{}{5}{}{0}{fl 725}
-{725}{[De pronto se pone muy nervioso.] ¿Saboteadores? No sé de qué me estáis hablando. Yo... Yo, err, soy un hombre ocupado, debería volver a mi trabajo. Buenos días.}{[De pronto se pone muy nervioso.] ¿Saboteadores? No sé de qué me estáis hablando. Yo... Yo, err, soy un hombre ocupado, debería volver a mi trabajo. Buenos días.}{}{}{}{ }
-{730}{No deseo hablar con nadie, y aún menos con alguien que se ha asociado con Gilbert Bates.}{No deseo hablar con nadie, y aún menos con alguien que se ha asociado con Gilbert Bates.}{}{}{}{ }
-{731}{¿Si? Supongo que tendré que vender el diario del Sr. Bates en alguna otra parte.}{}{5}{qb1039 3, in5202}{740}{ }
-{732}{¿Y qué hay del "acuerdo de negocios" que me ofrecisteis?}{}{5}{qa1041 1, qb1041 5, lf15 0}{720}{lf15 1 }
-{733}{¡Pero yo tener libro del tipo, Bates!}{}{-4}{qb1039 3, in5202}{740}{ }
-{738}{¡Vale! A-diós!}{}{-4}{}{0}{ }
-{739}{Comprendo. Que tengáis un buen día entonces, señor.}{}{5}{}{0}{ }
-{740}{[Sus ojos casi se salen prácticamente de las órbitas.] ¡¿Qué?! ¡He de tenerlo! ¡¡¡Dádmelo!!!}{[Sus ojos casi se salen prácticamente de las órbitas.] ¡¿Qué?! ¡He de tenerlo! ¡¡¡Dádmelo!!!}{}{}{}{ }
-{741}{Creía que ya no queríais hablar conmigo...}{}{5}{}{750}{ }
+{710}{No sÃ© que podrÃ­a querer de mÃ­ un asociado de Bates.  Â¡Cedric Appleby sÃ³lo es un honrado hombre de negocios!}{No sÃ© que podrÃ­a querer de mÃ­ una asociada de Bates.  Â¡Cedric Appleby sÃ³lo es un honrado hombre de negocios!}{}{}{}{ }
+{711}{Â¿De quÃ© estÃ¡is hablando?}{}{5}{qu1041 0, lf15 0}{720}{lf15 1 }
+{712}{Â¿QuÃ© hay del "acuerdo de negocios" que me ofrecisteis?}{}{5}{qa1041 1, qb1041 5, lf15 0}{720}{lf15 1 }
+{719}{Eh... Â¿Vale? Buenos dÃ­as a vos, seÃ±or.}{}{5}{}{0}{lf15 1 }
+{720}{Yo no tuve nada que ver con esos saboteadores, Â¡os lo aseguro!}{Yo no tuve nada que ver con esos saboteadores, Â¡os lo aseguro!}{}{}{}{ }
+{721}{Â¿QuiÃ©n dijo nada de saboteadores?}{}{5}{}{0}{fl 725}
+{725}{[De pronto se pone muy nervioso.] Â¿Saboteadores? No sÃ© de quÃ© me estÃ¡is hablando. Yo... Yo, err, soy un hombre ocupado, deberÃ­a volver a mi trabajo. Buenos dÃ­as.}{[De pronto se pone muy nervioso.] Â¿Saboteadores? No sÃ© de quÃ© me estÃ¡is hablando. Yo... Yo, err, soy un hombre ocupado, deberÃ­a volver a mi trabajo. Buenos dÃ­as.}{}{}{}{ }
+{730}{No deseo hablar con nadie, y aÃºn menos con alguien que se ha asociado con Gilbert Bates.}{No deseo hablar con nadie, y aÃºn menos con alguien que se ha asociado con Gilbert Bates.}{}{}{}{ }
+{731}{Â¿Si? Supongo que tendrÃ© que vender el diario del Sr. Bates en alguna otra parte.}{}{5}{qb1039 3, in5202}{740}{ }
+{732}{Â¿Y quÃ© hay del "acuerdo de negocios" que me ofrecisteis?}{}{5}{qa1041 1, qb1041 5, lf15 0}{720}{lf15 1 }
+{733}{Â¡Pero yo tener libro del tipo, Bates!}{}{-4}{qb1039 3, in5202}{740}{ }
+{738}{Â¡Vale! A-diÃ³s!}{}{-4}{}{0}{ }
+{739}{Comprendo. Que tengÃ¡is un buen dÃ­a entonces, seÃ±or.}{}{5}{}{0}{ }
+{740}{[Sus ojos casi se salen prÃ¡cticamente de las Ã³rbitas.] Â¡Â¿QuÃ©?! Â¡He de tenerlo! Â¡Â¡Â¡DÃ¡dmelo!!!}{[Sus ojos casi se salen prÃ¡cticamente de las Ã³rbitas.] Â¡Â¿QuÃ©?! Â¡He de tenerlo! Â¡Â¡Â¡DÃ¡dmelo!!!}{}{}{}{ }
+{741}{CreÃ­a que ya no querÃ­ais hablar conmigo...}{}{5}{}{750}{ }
 {742}{No tan deprisa. Esto vale unas cuantas monedas.}{}{5}{qa1039 1, gf2706 1}{500}{ }
-{743}{Necesito leerlo antes. Os lo traeré cuando termine.}{}{5}{lf5 0, gf2706 0}{0}{lf5 1, fl 690}
-{744}{Un objeto de este tipo no resulta barato, amigo mío.}{}{5}{qu1039 0, gf2706 1}{500}{ }
-{745}{¡Vale!}{}{-4}{qa1039 1, gf2706 1}{535}{ }
-{746}{¡Tú darme dinero!}{}{-4}{qu1039 0, gf2706 1}{535}{ }
-{747}{¡Pos he de lerlo antes!}{}{-4}{lf5 0, gf2706 0}{0}{lf5 1, fl 690}
-{750}{Mis mayores disculpas, señor. Estaba confundido. [Comienza a sudar mientras se frota las manos frenéticamente]}{Mis mayores disculpas, señora. Estaba confundido. [Comienza a sudar mientras se frota las manos frenéticamente]}{}{}{}{ }
+{743}{Necesito leerlo antes. Os lo traerÃ© cuando termine.}{}{5}{lf5 0, gf2706 0}{0}{lf5 1, fl 690}
+{744}{Un objeto de este tipo no resulta barato, amigo mÃ­o.}{}{5}{qu1039 0, gf2706 1}{500}{ }
+{745}{Â¡Vale!}{}{-4}{qa1039 1, gf2706 1}{535}{ }
+{746}{Â¡TÃº darme dinero!}{}{-4}{qu1039 0, gf2706 1}{535}{ }
+{747}{Â¡Pos he de lerlo antes!}{}{-4}{lf5 0, gf2706 0}{0}{lf5 1, fl 690}
+{750}{Mis mayores disculpas, seÃ±or. Estaba confundido. [Comienza a sudar mientras se frota las manos frenÃ©ticamente]}{Mis mayores disculpas, seÃ±ora. Estaba confundido. [Comienza a sudar mientras se frota las manos frenÃ©ticamente]}{}{}{}{ }
 {751}{No tan deprisa. Esto vale unas cuantas monedas.}{}{5}{qa1039 1, gf2706 1}{500}{ }
-{752}{Necesito leerlo antes. Os lo traeré cuando termine.}{}{5}{lf5 0, gf2706 0}{0}{lf5 1, fl 690}
-{753}{Un objeto de este tipo no resulta barato, amigo mío.}{}{5}{qu1039 0, gf2706 1}{500}{ }
-{754}{Creo que no. No parece que me gustes después de todo, señor.}{}{5}{}{525}{re-10 }
+{752}{Necesito leerlo antes. Os lo traerÃ© cuando termine.}{}{5}{lf5 0, gf2706 0}{0}{lf5 1, fl 690}
+{753}{Un objeto de este tipo no resulta barato, amigo mÃ­o.}{}{5}{qu1039 0, gf2706 1}{500}{ }
+{754}{Creo que no. No parece que me gustes despuÃ©s de todo, seÃ±or.}{}{5}{}{525}{re-10 }
 

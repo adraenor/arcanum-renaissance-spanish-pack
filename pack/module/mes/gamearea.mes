@@ -8,85 +8,85 @@
 //   The WM-#-offset values are used to position the name text in the worldmap.
 //
 
-{0}{0, 0, 0, 0 /Lugar sin importancia/Ésta es una zona desconocida.}
-{1}{90226,84176, 0, 0 /Colinas Cubiertas/Una pequeña ciudad minera.}
+{0}{0, 0, 0, 0 /Lugar sin importancia/Ã‰sta es una zona desconocida.}
+{1}{90226,84176, 0, 0 /Colinas Cubiertas/Una pequeÃ±a ciudad minera.}
 {2}{92960,82592, 0, -5 /Lugar del Accidente/Los restos del dirigible estrellado.}
-{3}{70218,92096, 0, 0 /Raïz Negra/Una ciudad fronteriza.}
+{3}{70218,92096, 0, 0 /RaÃ¯z Negra/Una ciudad fronteriza.}
 {4}{102768, 116894, 0, 5 /Caladon/Un reino feudal floreciente.}
 {5}{79163, 105618, 0, 0 /Dernholm, capital de Cumbria/Un reino feudal en decadencia.}
-{6}{98922, 42009, 0, 0 /Qintarra/Una comunidad élfica importante.}
-{7}{83690, 48174, -5, 15 /Minas Montaóa Negra/El hogar abandonado del Clan Montaña Negra./Radius:-1}
+{6}{98922, 42009, 0, 0 /Qintarra/Una comunidad Ã©lfica importante.}
+{7}{83690, 48174, -5, 15 /Minas MontaÃ³a Negra/El hogar abandonado del Clan MontaÃ±a Negra./Radius:-1}
 {8}{32320, 62472, 0, 0 /Ashbury/Una ciudad en la costa este.}
-{9}{61050, 42562, 0, 0 /Clan Rueda/Una sociedad Enana en lo profundo de las Montañas Grises./Radius:-1}
-{10}{76113, 48162, 0, -10 /Aguastranquilas/Una pequeña ciudad, famosa por sus espadas.}
+{9}{61050, 42562, 0, 0 /Clan Rueda/Una sociedad Enana en lo profundo de las MontaÃ±as Grises./Radius:-1}
+{10}{76113, 48162, 0, -10 /Aguastranquilas/Una pequeÃ±a ciudad, famosa por sus espadas.}
 {11}{28455, 31171, 0, 0 /Tulla/Una misteriosa ciudad de magos en lo profundo de los Yermos de Vendigroth.} //Old Tulla 28319, 31202
-{12}{104172,35969, 0, 0 /Dolor de Halcõn/Tierra Sagrada de los Elfos, al borde del Bosque Trémulo.}
-{13}{112027, 96883, 0, 0 /Roseborough/Una pequeña ciudad cerca del Anillo de Brodgar.}
+{12}{104172,35969, 0, 0 /Dolor de HalcÃµn/Tierra Sagrada de los Elfos, al borde del Bosque TrÃ©mulo.}
+{13}{112027, 96883, 0, 0 /Roseborough/Una pequeÃ±a ciudad cerca del Anillo de Brodgar.}
 {14}{112279,94639, 0, 0 /Ruinas Antiguas/Ruinas Antiguas/Radius:5}//Old Ring of Brodgar
 {15}{22184,41521, 0, 0 /Campamento de Elfos Oscuros/El campamento base de los Elfos Oscuros, cerca de las ruinas de Vendigroth.}
 {16}{96416, 18911, 0, 0 /T'sen-Ang/Hogar de los Elfos Oscuros/Radius:-1}
 {17}{82496, 45629, 0, 0 /Paso de Hardin/Un traicionero paso nevado que lleva al Bosque Centelleante.}
 {18}{96014,92287, 0, 0 /Paso de Gorgoth/Un antiguo paso olvidado que une los reinos de Dernholm y Caladon./Radius:5}
-{19}{20701, 55992, 0, 0 /Isla de la Desesperación/Una colonia penitenciaria.}
+{19}{20701, 55992, 0, 0 /Isla de la DesesperaciÃ³n/Una colonia penitenciaria.}
 {20}{29874,47350, 0, 0 /Entrada a los Yermos/Un puente que conduce a los Yermos de Vendigroth.} // Old Leahbo 29151,48287  
-{21}{62182,65662, 0, 0 /Tarant/La ciudad más grande e industrializada de Arcanum.}
+{21}{62182,65662, 0, 0 /Tarant/La ciudad mÃ¡s grande e industrializada de Arcanum.}
 {22}{19704,37452, 0, 0 /Ruinas de Vendigroth/Los restos de una antigua ciudad./Radius:1}// entrance to ruins: 19689,37487 
 {23}{46198,120881, -60, 10 /Lugar de Descanso de Nasrudin/Lugar donde supuestamente se encuentran los restos de Nasrudin.}//old:46827,120680 
-{24}{43669, 85717, 0, 0 /Cueva de Pete el Përfido/Una cueva encantada./Radius:-1}
+{24}{43669, 85717, 0, 0 /Cueva de Pete el PÃ«rfido/Una cueva encantada./Radius:-1}
 {25}{32602, 71189, 0, 0/Hogar de los Williamson/Una chabola destartalada.}
-{26}{55779, 76127, 0, 0/Vooriden/Un pequeño pueblo justo al sur de Tarant./Radius:20}
+{26}{55779, 76127, 0, 0/Vooriden/Un pequeÃ±o pueblo justo al sur de Tarant./Radius:20}
 {27}{75486, 18380, 0, -10/Simas de Bangelia/El emplazamiento final del Azote Bangeliano.}
 {28}{90818, 70319, 0, 0/Cantera Torin/Una antigua cantera de piedra enana.}//90825, 70292
-{29}{51705, 85747, -80, 10/Tesoro de Pete el Përfido/El emplazamiento final del botín del infame pirata./Radius:-1}
-{30}{45527, 65394, 0, 10/Ruinas Ëlficas/Un lugar que podría albergar tesoros élficos./Radius:1}
-{31}{20526, 53542, 0, 0/Hogar de Maximillian/Un extraño anciano de la Isla de la Desesperación.}
-{32}{22157, 52802, -40, -15/Playa de las Sombras/Un lugar que se dice está repleto de objetos extraños.}
-{33}{17196, 52632, 0, -10/Campamento de Mujeres/Un pequeño poblado habitado sólo por mujeres nómadas.}
-{34}{75497, 20051, 0, 5/Campamento Bedokaan/Un pequeño poblado de criaturas reptilianas situado en las Ciénagas Oscuras./Radius:-1}
+{29}{51705, 85747, -80, 10/Tesoro de Pete el PÃ«rfido/El emplazamiento final del botÃ­n del infame pirata./Radius:-1}
+{30}{45527, 65394, 0, 10/Ruinas Ã‹lficas/Un lugar que podrÃ­a albergar tesoros Ã©lficos./Radius:1}
+{31}{20526, 53542, 0, 0/Hogar de Maximillian/Un extraÃ±o anciano de la Isla de la DesesperaciÃ³n.}
+{32}{22157, 52802, -40, -15/Playa de las Sombras/Un lugar que se dice estÃ¡ repleto de objetos extraÃ±os.}
+{33}{17196, 52632, 0, -10/Campamento de Mujeres/Un pequeÃ±o poblado habitado sÃ³lo por mujeres nÃ³madas.}
+{34}{75497, 20051, 0, 5/Campamento Bedokaan/Un pequeÃ±o poblado de criaturas reptilianas situado en las CiÃ©nagas Oscuras./Radius:-1}
 {35}{77170, 17560, -120, -15/Campamento de Furtivos/El campamento de algunos furtivos cazadores de Bedokaan.}
-{36}{0, 0, 0, 0 /Lugar sin importancia/Ésta es una zona desconocida.}
+{36}{0, 0, 0, 0 /Lugar sin importancia/Ã‰sta es una zona desconocida.}
 {37}{85994, 56686, 0, 0/Clan Cortarroca/El hogar del Clan Cortarroca.}
 {38}{101536, 116144, 0, 0/Lugar misterioso/Descubierto en un cuadro en la pared de la Posada del Hongo.}
-{39}{50845, 15901, 0, 0/Claro de los Rubïes/Un lugar antiguo y sobrecogedor./Radius:-1}
-{40}{88650, 40995, 0, 0/Castillo S'nel N'fa/Unas ruinas plagadas de trampas que se dice albergan el báculo de K'an T'au./Radius:-1}
-{41}{75700, 101216, 0, 0/Guarida de Gyr-Dolours/El último lugar donde se sabe que estuvo la atormentada Lady Druella./Radius:-1}
+{39}{50845, 15901, 0, 0/Claro de los RubÃ¯es/Un lugar antiguo y sobrecogedor./Radius:-1}
+{40}{88650, 40995, 0, 0/Castillo S'nel N'fa/Unas ruinas plagadas de trampas que se dice albergan el bÃ¡culo de K'an T'au./Radius:-1}
+{41}{75700, 101216, 0, 0/Guarida de Gyr-Dolours/El Ãºltimo lugar donde se sabe que estuvo la atormentada Lady Druella./Radius:-1}
 {42}{75470, 93736, 0, 0/Taller de Liam/Taller de Liam Cameron./Radius:3}
-{43}{40699, 76973, 0, 0/Kree/La antaño gran ciudad destruida por la Maldición de Kree./Radius:20}
+{43}{40699, 76973, 0, 0/Kree/La antaÃ±o gran ciudad destruida por la MaldiciÃ³n de Kree./Radius:20}
 {44}{87403, 59823, 0, 0/Pozo de Fuego/El emplazamiento de la Daga de Xerxes.}
-{45}{59131, 108638, 0, 0/Isla de los Medio-ogros/El emplazamiento, según los rumores, del laboratorio de reproducción secreto.}// old: 59028, 108560
-{46}{0, 0, 0, 0/Lugar sin importancia/Ésta es una zona desconocida.}
+{45}{59131, 108638, 0, 0/Isla de los Medio-ogros/El emplazamiento, segÃºn los rumores, del laboratorio de reproducciÃ³n secreto.}// old: 59028, 108560
+{46}{0, 0, 0, 0/Lugar sin importancia/Ã‰sta es una zona desconocida.}
 {47}{78754, 62751, 0, 0/Lugar de encuentro de Vollinger/Lugar de encuentro de Vollinger./Radius:-1}
-{48}{49267, 53559, 0, 0/Guarida de Bellerogrim/Una cueva donde se descubrió al último Dragón de Arcanum.}
+{48}{49267, 53559, 0, 0/Guarida de Bellerogrim/Una cueva donde se descubriÃ³ al Ãºltimo DragÃ³n de Arcanum.}
 {49}{101152, 64478, 0, 0/Avistamiento del Wyvern del Olvido/Supuesta guarida del Wyvern del olvido./Radius:-1}
 {50}{40223, 101945, 0, 0/Desembarcadero de Thanatos/Lugar de embarque para la Isla de la Muerte.}
 {51}{47628, 108786, 0, 0/Poblado de la Tribu Ashlag/Hogar de una tribu primitiva que adora a una deidad misteriosa.}
-{52}{41056, 112926, 0, 0/Guarida del Bogaroth/La supuesta guarida del monstruo que asesinó a toda la tribu Ashlag.}
+{52}{41056, 112926, 0, 0/Guarida del Bogaroth/La supuesta guarida del monstruo que asesinÃ³ a toda la tribu Ashlag.}
 {53}{65824, 84632, 0, 0/Ruinas de Szabo/Unas ruinas antiguas./Radius:1}
 {54}{46112, 120624, 0, 0/Puente de Tierra/Comienzo del sendero que conduce al dios de Thanatos.}
-{55}{63608, 50488, 0, 0/Mazmorra del Estanque del Dragõn/Mazmorra del Estanque del Dragón.}
+{55}{63608, 50488, 0, 0/Mazmorra del Estanque del DragÃµn/Mazmorra del Estanque del DragÃ³n.}
 {56}{49718, 58743, 0, 0/Templo Antiguo/Un templo que se rumorea alberga innumerables riquezas.}
 {57}{96948, 75722, 0, -15/Entrada Secreta al Clan Hierro/La entrada al legendario clan enano./Radius:-1}
 {58}{91902, 39305, 0, 0/K'na Tha/Un lugar de magia antigua que se rumorea alberga la Estrella de Azram./Radius:-1}
 {59}{96319, 113312, 0, 0/Punta Afilada/Los barcos temen estas aguas traicioneras, que hay que cruzar para rodear la punta de Arcanum./Radius:20}
 {60}{31891, 56980, 0, 0/Naufragio Antiguo/Los restos de un antiguo barco pirata./Radius:10}
-{61}{67130, 44393, 0, 0/Cueva sin cartografiar/Nadie sabe qué misterios yacen en esta cueva sin explorar./Radius:10}
+{61}{67130, 44393, 0, 0/Cueva sin cartografiar/Nadie sabe quÃ© misterios yacen en esta cueva sin explorar./Radius:10}
 {62}{99225, 98206, 0, 0/Cueva de los Ladrones/Cueva de los Ladrones/Radius:25}
-{63}{87907,45024, 0, -10/Ceremonia Extraóa/Se oyen cánticos extraños en la cercanía..../Radius:5}
-{64}{84513,11425, 0, 0/Poblado Secreto/Puedes oír aullidos de alegría...../Radius:5}
+{63}{87907,45024, 0, -10/Ceremonia ExtraÃ³a/Se oyen cÃ¡nticos extraÃ±os en la cercanÃ­a..../Radius:5}
+{64}{84513,11425, 0, 0/Poblado Secreto/Puedes oÃ­r aullidos de alegrÃ­a...../Radius:5}
 {65}{53341, 66079, 0, 0/Foso Prohibido/Foso de peligroso aspecto lleno de esqueletos y viudas negras./Radius:10}
-{66}{92830, 84702, 0, 10/Cabaóa de Simon Fahrkus/Cabaña de Simon Fahrkus./Radius:-1}
+{66}{92830, 84702, 0, 10/CabaÃ³a de Simon Fahrkus/CabaÃ±a de Simon Fahrkus./Radius:-1}
 {67}{92896, 83359, -140, 0/Casa de Arbalah/Casa de Arbalah/Radius:-1}
 {68}{78751, 97887, 0, 0/Cueva del lobo/Cueva del lobo/Radius:10}
 {69}{77797, 72805, 0, 0/Altar de Torg/Un viejo altar de piedra./Radius:15}
 {70}{56490, 26977, 0, 0/Altar de Kerlin/Un antiguo altar de oro./Radius:20}
 {71}{104104, 104610, 0, 0/Altar de Bolo/Un erosionado altar de piedra./Radius:20}
 {72}{84586, 53037, 0, 0/Lugar de las Voces Perdidas/Un lugar que aparece en el mapa encontrado en el cofre del Clan Hierro./Radius:-1}
-{73}{30364, 44319, 0, 0/Ruinas misteriosas de los yermos/Un emplazamiento que te indicó Weldo Rubin.}
-{74}{39588, 33621, 0, 0/Estanque Extraóo/Un interesante estanque en el medio de la nada./Radius:25}
-{75}{68876, 32889, 0, 0/Pantano/Un lugar de aspecto maléfico./Radius:25}
+{73}{30364, 44319, 0, 0/Ruinas misteriosas de los yermos/Un emplazamiento que te indicÃ³ Weldo Rubin.}
+{74}{39588, 33621, 0, 0/Estanque ExtraÃ³o/Un interesante estanque en el medio de la nada./Radius:25}
+{75}{68876, 32889, 0, 0/Pantano/Un lugar de aspecto malÃ©fico./Radius:25}
 {76}{104148, 77062, 0, 0/Catedral Destruida/Un lugar de viejas ruinas./Radius:25}
 {77}{108504, 84356, 0, 0/Vieja Laguna/Una laguna remota./Radius:25}
 {78}{87527, 101345, 0, 0/Laberinto Antiguo/Un misterioso laberinto antiguo./Radius:25}
-{79}{103116, 90384, 0, 0/Lugar Frïo/Un lugar siniestro./Radius:25}
-{80}{80738, 30497, 0, 0/Campamento Pequeóo/Un pequeño campamento visible desde la distancia./Radius:25}
-{81}{102113, 56290, 0, 0/Estanque Pequeóo/Oyes gritos y estallidos de látigo./Radius:25}
+{79}{103116, 90384, 0, 0/Lugar FrÃ¯o/Un lugar siniestro./Radius:25}
+{80}{80738, 30497, 0, 0/Campamento PequeÃ³o/Un pequeÃ±o campamento visible desde la distancia./Radius:25}
+{81}{102113, 56290, 0, 0/Estanque PequeÃ³o/Oyes gritos y estallidos de lÃ¡tigo./Radius:25}

@@ -5,124 +5,124 @@
 {4}{Raza}
 {5}{Sexo}
 {6}{Edad}
-{7}{CaracterÌsticas Derivadas}
+{7}{Caracter√≠sticas Derivadas}
 {8}{Resistencias}
 {9}{Base} 
 {10}{Ajus.}
 {11}{Total}
-{12}{DaÒo}
+{12}{Da√±o}
 {13}{Magia}
 {14}{Fuego}
 {15}{Veneno}
 {16}{Electricidad}
-{17}{La caracterÌstica ha alcanzado su valor m·ximo.}
+{17}{La caracter√≠stica ha alcanzado su valor m√°ximo.}
 {18}{No tienes suficientes puntos de personaje.}
-{19}{No puedes reducir esta caracterÌstica por debajo de su ˙ltimo nivel aceptado}
-{20}{La caracterÌstica ha alcanzado su valor mÌnimo.}
-{21}{La habilidad ha alcanzado su valor m·ximo.}
-{22}{Debes aumentar tus caracterÌsticas primero.}
-{23}{No puedes reducir esta habilidad por debajo de su ˙ltimo nivel aceptado.}
+{19}{No puedes reducir esta caracter√≠stica por debajo de su √∫ltimo nivel aceptado}
+{20}{La caracter√≠stica ha alcanzado su valor m√≠nimo.}
+{21}{La habilidad ha alcanzado su valor m√°ximo.}
+{22}{Debes aumentar tus caracter√≠sticas primero.}
+{23}{No puedes reducir esta habilidad por debajo de su √∫ltimo nivel aceptado.}
 {24}{No tienes puntos en esta habilidad.}
-{25}{La habilidad ha alcanzado su valor mÌnimo.}
+{25}{La habilidad ha alcanzado su valor m√≠nimo.}
 {26}{Debes aumentar tu Inteligencia primero.}
 {27}{No puedes revender un hechizo aceptado.}
-{28}{Esta caracterÌstica no puede ser reducida porque el nivel actual es un requisito previo para una habilidad.}
+{28}{Esta caracter√≠stica no puede ser reducida porque el nivel actual es un requisito previo para una habilidad.}
 {29}{Tu Inteligencia no puede ser reducida porque el nivel actual es un requisito previo para un hechizo.}
 {30}{No tienes suficiente nivel para adquirir este hechizo.}
-{31}{Tu Inteligencia no puede ser reducida porque el nivel actual es un requisito previo para una disciplina tÈcnica.}
+{31}{Tu Inteligencia no puede ser reducida porque el nivel actual es un requisito previo para una disciplina t√©cnica.}
 {32}{Debes aumentar tu Fuerza primero.}
 {33}{Debes aumentar tu Destreza primero.}
-{34}{Debes aumentar tu ConstituciÛn primero.}
+{34}{Debes aumentar tu Constituci√≥n primero.}
 {35}{Debes aumentar tu Belleza primero.}
 {36}{Debes aumentar tu Voluntad primero.}
-{37}{Debes aumentar tu PercepciÛn primero.}
+{37}{Debes aumentar tu Percepci√≥n primero.}
 {38}{Debes aumentar tu Carisma primero.}
 {39}{Tu Voluntad no puede ser reducida porque el nivel actual es un requisito previo para el hechizo.}
 {40}{Fatiga}
-{41}{MisiÛn}
+{41}{Misi√≥n}
 {42}{segundo}
 {43}{segundos}
-{44}{Nivel MÌnimo}
+{44}{Nivel M√≠nimo}
 
 {100}{Retrato
 Apariencia del personaje.}
 {101}{Info. Personaje
-Alguna informaciÛn b·sica personal.}
-{102}{AlineamÛmetro
+Alguna informaci√≥n b√°sica personal.}
+{102}{Alineam√≥metro
 Mide el alineamiento del personaje, una medida del bien y el mal.}
 {103}{Puntos Disponibles
 Puntos disponibles a repartir para mejorar el personaje. Se recibe un punto cada vez que el personaje sube de nivel.}
 {104}{Nivel
-Nivel actual del personaje. Los puntos de experiencia obtenidos en el juego permiten ganar niveles y obtener m·s puntos suplementarios para mejorar.}
+Nivel actual del personaje. Los puntos de experiencia obtenidos en el juego permiten ganar niveles y obtener m√°s puntos suplementarios para mejorar.}
 {105}{Experiencia Necesaria
-N˙mero de puntos de experiencia requeridos para alcanzar el prÛximo nivel.}
+N√∫mero de puntos de experiencia requeridos para alcanzar el pr√≥ximo nivel.}
 {106}{Salud
-El daÒo reducir· los puntos de golpe, y cuando estos lleguen a 0 llegar· la muerte. La salud depende de la Fuerza y la Voluntad.}
+El da√±o reducir√° los puntos de golpe, y cuando estos lleguen a 0 llegar√° la muerte. La salud depende de la Fuerza y la Voluntad.}
 {107}{Fatiga
-Provocada por lanzar hechizos, la sobrecarga y algunos daÒos, depende de la ConstituciÛn y la Voluntad. Si llega a cero se pierde el conocimiento.}
-{108}{MagotecnÛmetro
-Esta escala muestra las aptitudes magicotecnolÛgicas. Cuanto m·s alta estÈ la aguja, mayor es la aptitud m·gica y cuanto m·s baja, mayor la tecnolÛgica.}
+Provocada por lanzar hechizos, la sobrecarga y algunos da√±os, depende de la Constituci√≥n y la Voluntad. Si llega a cero se pierde el conocimiento.}
+{108}{Magotecn√≥metro
+Esta escala muestra las aptitudes magicotecnol√≥gicas. Cuanto m√°s alta est√© la aguja, mayor es la aptitud m√°gica y cuanto m√°s baja, mayor la tecnol√≥gica.}
 {109}{Fuerza
-La Fuerza, que representa a tu potencia fÌsica, determina cuanto daÒo puedes producir y absorber. Para utilizar las armas de forma eficaz se requiere un mÌnimo de fuerza.}
-{110}{ConstituciÛn
-La ConstituciÛn, que representa a tu resistencia, determina tu fatiga y tu resistencia a venenos y a algunos hechizos.}
+La Fuerza, que representa a tu potencia f√≠sica, determina cuanto da√±o puedes producir y absorber. Para utilizar las armas de forma eficaz se requiere un m√≠nimo de fuerza.}
+{110}{Constituci√≥n
+La Constituci√≥n, que representa a tu resistencia, determina tu fatiga y tu resistencia a venenos y a algunos hechizos.}
 {111}{Destreza
-La Destreza, que representa a tus facultades de coordinaciÛn, influye sobre m·s habilidades que cualquier otra caracterÌstica.}
+La Destreza, que representa a tus facultades de coordinaci√≥n, influye sobre m√°s habilidades que cualquier otra caracter√≠stica.}
 {112}{Belleza
-La Belleza, que representa a tu apariencia fÌsica, determina la reacciÛn inicial de la gente con tu personaje.}
+La Belleza, que representa a tu apariencia f√≠sica, determina la reacci√≥n inicial de la gente con tu personaje.}
 {113}{Inteligencia
-La Inteligencia, que representa tu poder mental, tiene una incidencia sobre diversas habilidades y limita tus conocimientos en magia y tecnologÌa.}
+La Inteligencia, que representa tu poder mental, tiene una incidencia sobre diversas habilidades y limita tus conocimientos en magia y tecnolog√≠a.}
 {114}{Voluntad
 La Voluntad determina tu capacidad para regatear y para utilizar hechizos y en parte tu resistencia al esfuerzo, a los golpes y a ciertos hechizos.}
-{115}{PercepciÛn
-La PercepciÛn, representa a la habilidad para percibir lo que te rodea, y afecta a la habilidad para utilizar correctamente las armas a distancia.}
+{115}{Percepci√≥n
+La Percepci√≥n, representa a la habilidad para percibir lo que te rodea, y afecta a la habilidad para utilizar correctamente las armas a distancia.}
 {116}{Carisma
-El Carisma, una suma de tu personalidad y de tu encanto, influye sobre tu capacidad para persuadir a la gente y para modificar su reacciÛn inicial ante tu apariencia.}
-{117}{CaracterÌsticas Derivadas
-Son las caracterÌsticas que dependen de las caracterÌsticas b·sicas citadas m·s arriba. TambiÈn pueden ser modificadas igualmente tanto por hechizos como por objetos.}
+El Carisma, una suma de tu personalidad y de tu encanto, influye sobre tu capacidad para persuadir a la gente y para modificar su reacci√≥n inicial ante tu apariencia.}
+{117}{Caracter√≠sticas Derivadas
+Son las caracter√≠sticas que dependen de las caracter√≠sticas b√°sicas citadas m√°s arriba. Tambi√©n pueden ser modificadas igualmente tanto por hechizos como por objetos.}
 {118}{Carga
-Esta caracterÌstica, determinada por la Fuerza, representa la cantidad de equipo que puedes transportar.}
-{119}{BonificaciÛn de DaÒo
-Determinada por la Fuerza, es el daÒo suplementario que inflinges en los combates cuerpo a cuerpo.}
+Esta caracter√≠stica, determinada por la Fuerza, representa la cantidad de equipo que puedes transportar.}
+{119}{Bonificaci√≥n de Da√±o
+Determinada por la Fuerza, es el da√±o suplementario que inflinges en los combates cuerpo a cuerpo.}
 {120}{Ajuste a la Clase de Armadura
-Es una mejora a la CA que hace que el personaje sea m·s difÌcil de golpear. Viene determinado por la Destreza.}
+Es una mejora a la CA que hace que el personaje sea m√°s dif√≠cil de golpear. Viene determinado por la Destreza.}
 {121}{Velocidad
-A mayor Velocidad, m·s r·pido te mueves y m·s ataques puedes hacer. La velocidad se ve afectada por la carga y el arma elegida. Viene determinada por la Destreza.}
-{122}{Ritmo de CuraciÛn
-Representa la rapidez con que se recuperan puntos de golpe y viene determinado por la ConstituciÛn.}
-{123}{PurgaciÛn del Veneno
-Representa la rapidez con que es metabolizado el veneno para reducir sus efectos. Esta caracterÌstica viene determinada por la ConstituciÛn.}
-{124}{Modif. de ReacciÛn
-Es el ajuste a la reacciÛn inicial que tienen otros. Est· basado en la Belleza.}
+A mayor Velocidad, m√°s r√°pido te mueves y m√°s ataques puedes hacer. La velocidad se ve afectada por la carga y el arma elegida. Viene determinada por la Destreza.}
+{122}{Ritmo de Curaci√≥n
+Representa la rapidez con que se recuperan puntos de golpe y viene determinado por la Constituci√≥n.}
+{123}{Purgaci√≥n del Veneno
+Representa la rapidez con que es metabolizado el veneno para reducir sus efectos. Esta caracter√≠stica viene determinada por la Constituci√≥n.}
+{124}{Modif. de Reacci√≥n
+Es el ajuste a la reacci√≥n inicial que tienen otros. Est√° basado en la Belleza.}
 {125}{Seguidores posibles
-Es el m·ximo n˙mero de personas que seguir·n a tu personaje por su capacidad de liderazgo. Est· caracterÌstica se basa en el Carisma.}
+Es el m√°ximo n√∫mero de personas que seguir√°n a tu personaje por su capacidad de liderazgo. Est√° caracter√≠stica se basa en el Carisma.}
 {126}{Resistencias
-Comienzas con cinco tipos de resistencias b·sicas que pueden variar entre 0 y 95%. Los objetos, antecedentes, la raza y la magia pueden modificar estas resistencias.}
-{127}{Resistencia al DaÒo
-Es la resistencia general a los daÒos causados por armas y ataques fÌsicos.}
-{128}{Resistencia M·gica
-Es la resistencia a los hechizos m·gicos y a sus efectos. A diferencia de la aptitud tecnolÛgica, la resistencia m·gica no afecta al uso de objetos o hechizos.}
+Comienzas con cinco tipos de resistencias b√°sicas que pueden variar entre 0 y 95%. Los objetos, antecedentes, la raza y la magia pueden modificar estas resistencias.}
+{127}{Resistencia al Da√±o
+Es la resistencia general a los da√±os causados por armas y ataques f√≠sicos.}
+{128}{Resistencia M√°gica
+Es la resistencia a los hechizos m√°gicos y a sus efectos. A diferencia de la aptitud tecnol√≥gica, la resistencia m√°gica no afecta al uso de objetos o hechizos.}
 {129}{Resistencia al Fuego
-Es la resistencia al daÒo por fuego y a hechizos de fuego.}
+Es la resistencia al da√±o por fuego y a hechizos de fuego.}
 {130}{Resistencia al Veneno
-Es la resistencia al daÒo causado por cualquier tipo de veneno, ya sea natural, artificial o sobrenatural. Puede modificarse por la ConstituciÛn.}
-{131}{Resistencia ElÈctrica
-Es la resistencia al daÒo por electricidad y los rayos provenientes de hechizos o dispositivos tecnolÛgicos.}
+Es la resistencia al da√±o causado por cualquier tipo de veneno, ya sea natural, artificial o sobrenatural. Puede modificarse por la Constituci√≥n.}
+{131}{Resistencia El√©ctrica
+Es la resistencia al da√±o por electricidad y los rayos provenientes de hechizos o dispositivos tecnol√≥gicos.}
 {132}{Habilidades
-Este botÛn abre la pantalla de habilidades. Las habilidades se distribuyen en cuatro grupos : Combate, Hurto, Social y TecnologÌa.}
-{133}{Disciplinas TecnolÛgicas
-Este botÛn abre la pantalla de disciplinas tecnolÛgicas. Hay ocho disciplinas, cada una de ellas dividida en siete grados.}
+Este bot√≥n abre la pantalla de habilidades. Las habilidades se distribuyen en cuatro grupos : Combate, Hurto, Social y Tecnolog√≠a.}
+{133}{Disciplinas Tecnol√≥gicas
+Este bot√≥n abre la pantalla de disciplinas tecnol√≥gicas. Hay ocho disciplinas, cada una de ellas dividida en siete grados.}
 {134}{Escuelas de Magia
-Este botÛn abre la pantalla de las escuelas de magia. Hay 16 escuelas, con 5 hechizos disponibles para cada una de ellas.}
+Este bot√≥n abre la pantalla de las escuelas de magia. Hay 16 escuelas, con 5 hechizos disponibles para cada una de ellas.}
 {135}{Habilidades de Combate
 Habilidades usadas para atacar y defenderse durante el combate.}
 {136}{Habilidades de Robo
-Habilidades usadas sobre todo por ladrones, aunque tienen otros usos no criminales tambiÈn.}
+Habilidades usadas sobre todo por ladrones, aunque tienen otros usos no criminales tambi√©n.}
 {137}{Habilidades Sociales
 Habilidades usadas con la gente o en el terreno social.}
-{138}{Habilidades TecnolÛgicas
-Habilidades que tienen relaciÛn con la tecnologÌa. Adquirir estas habilidades incrementar· tus aptitudes tecnolÛgicas.}
+{138}{Habilidades Tecnol√≥gicas
+Habilidades que tienen relaci√≥n con la tecnolog√≠a. Adquirir estas habilidades incrementar√° tus aptitudes tecnol√≥gicas.}
 {139}{Grado Actual
-Indica tu grado actual y tu nivel de maestrÌa en la disciplina tecnolÛgica seleccionada. El n˙mero de la derecha indica ese nivel y determina quÈ esquemas puedes utilizar.}
+Indica tu grado actual y tu nivel de maestr√≠a en la disciplina tecnol√≥gica seleccionada. El n√∫mero de la derecha indica ese nivel y determina qu√© esquemas puedes utilizar.}
 {140}{Esquemas de Autonivel
-Este botÛn abre la pantalla de los esquemas de Autonivel. Estos esquemas permiten repartir autom·ticamente tus puntos de personaje.}
+Este bot√≥n abre la pantalla de los esquemas de Autonivel. Estos esquemas permiten repartir autom√°ticamente tus puntos de personaje.}
