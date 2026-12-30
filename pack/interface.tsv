@@ -15,6 +15,7 @@
 3x3 fire curtain for 10 sec., damages everyone [Crafting]	3x3 cortina de fuego durante 10 s., daña a todos [Fabricación]
 3x3 smoke veil for 10 sec. stops ranged attacks [Crafting]	3x3 cortina de humo durante 10 s. detiene los ataques a distancia [Fabricación]
 5 to 10 min depending on your PC  ·  About 8 GB on disk	De 5 a 10 min según tu equipo  ·  Unos 8 GB en disco
+5 to 10 min depending on your PC  ·  About 8 GB on disk, plus temporary space	De 5 a 10 min según tu equipo  ·  Unos 8 GB en disco, más espacio temporal
 < Previous	< Anterior
 < Transfer all	< Transferir todo
 @i43@:1-1 @i44@:1-3 @i28@ (free/occupied off hand):6/8 [Crafting]	@i43@:1-1 @i44@:1-3 @i28@ (mano secundaria libre/ocupada):6/8 [Fabricación]
@@ -481,6 +482,7 @@ Borderless fullscreen uses the desktop resolution.	El modo sin bordes usa la res
 Both sectors are safe. Explore the island or return to the menu to replay the tutorial.	Ambos sectores son seguros. Explora la isla o vuelve al menú para repetir el tutorial.
 Both sizes are converted to 256 colors, compatible with the classic game.	Ambos tamaños se convierten a 256 colores, compatibles con el juego clásico.
 Button text	Texto de botones
+Button label size	Tamaño del texto de los botones
 By click	Con un clic
 By coordinates	Por coordenadas
 Camera mode	Modo de cámara
@@ -635,6 +637,7 @@ Graphics	Gráficos
 Grouped — click = to ungroup	Agrupado — pulsa = para separar
 Guard’s mission: the exits are open. Cross to the east and fight the three wolves in turn-based combat.	Misión del guardia. Las salidas están abiertas. Cruza hacia el este y lucha por turnos contra los tres lobos.
 HD maps	Mapas HD
+Clearer local maps	Mapas locales más nítidos
 HD maps are already ready.	Los mapas HD ya están listos.
 HD maps are ready.	Los mapas HD están listos.
 Halves fatigue consumption for 180 sec. [Crafting]	Reduce a la mitad el gasto de fatiga durante 180 s. [Fabricación]
@@ -712,7 +715,11 @@ Makes living targets flee [Quest]	Hace huir a los objetivos vivos [Misión]
 Makes the target invisible to undead unless provoked.	Oculta al objetivo de los no muertos hasta que los provoque.
 Manage languages…	Gestionar idiomas…
 Manual allies	Aliados manuales
+Allies: AI	Aliados: IA
+Allies: you	Aliados: tú
+Log	Diario
 Maps are generated from your installed game files.	Los mapas se generan a partir de los archivos de tu juego.
+Maps of towns and dungeons are made from your installed game files.	Los mapas de ciudades y mazmorras se crean a partir de los archivos de tu juego.
 Maximum fatigue	Fatiga máxima
 Maximum health	Salud máxima
 Menu / journal	Menú / diario
@@ -824,6 +831,7 @@ Restores up to 30pts of Fatigue, MA scaled.	Recupera hasta 30puntos de fatiga, s
 Restores up to 70pts of Fatigue, MA scaled.	Recupera hasta 70puntos de fatiga, según AM.
 Resume	Reanudar
 Resume from Options > Graphics > HD maps.	Reanuda desde Opciones > Gráficos > Mapas HD.
+Resume from Options > Graphics > Clearer local maps.	Reanuda desde Opciones > Gráficos > Mapas locales más nítidos.
 Return to All, then hover over an item. Read its card on the right and scroll through longer descriptions.	Vuelve a Todo y sitúa el puntero sobre un objeto. Lee su ficha a la derecha y desplázate para ver las descripciones largas.
 Return to your inventory. Highlight the potion, open the quick slots [X] and confirm the first slot [A].	Vuelve a tu inventario. Resalta la poción, abre los accesos rápidos [X] y confirma la primera casilla [A].
 Revert	Revertir
@@ -1144,6 +1152,7 @@ unknown	desconocido
 unknown attribute	Atributo desconocido.
 Confirm / Back	Confirmar / Volver
 Generate (about 8 GB)	Generar (unos 8 GB)
+Prepare (about 8 GB)	Preparar (unos 8 GB)
 Generate HD maps?	¿Generar los mapas HD?
 Up/down: row · Left/right: adjust · LB/RB: tabs	Arriba/abajo, fila · Izq./der., ajustar · LB/RB, pestañas
 %s: assign a quick slot. %s: use or transfer. L3: take all loot or end turn. R3: next target. Map: left stick. %s / %s / Start: skip a movie.	%s asigna un acceso rápido. %s usa o transfiere objetos. L3 recoge todo el botín o termina el turno. R3 cambia de objetivo. Mapa con palanca izq. %s / %s / Start para saltar vídeos.
@@ -1213,6 +1222,32 @@ Convert to HD	Convertir a HD
 HD map ready	Mapa HD listo
 Previous party member	Miembro anterior del grupo
 Next party member	Siguiente miembro del grupo
+Item menu · LB/RB: member · LT/RT: filter	Acciones · LB/RB: personaje · LT/RT: filtro
+Item menu · LT/RT: filter	Acciones · LT/RT: filtro
+Give to %s	Dar a %s
+small	pequeña
+medium	mediana
+large	grande
+Requires %s %s (%s has %s).	Se requiere %s %s (%s tiene %s).
+Not during combat.	No se puede en combate.
+%s cannot take this item.	%s no puede llevar este objeto.
+Size: %s. Size worn by %s: %s.	Talla: %s. Talla de %s: %s.
+%s cannot use this item.	%s no puede usar este objeto.
+Low strength	Fuerza insuficiente
+%s: %d. The weapon needs %d. Each missing point takes 5 off the chance to hit. Damage and speed do not change.	%s: %d. El arma requiere %d. Cada punto que falta reduce en 5 la probabilidad de acertar. El daño y la velocidad no cambian.
+Equip	Equipar
+Take off	Quitar
+Read	Leer
+Use	Usar
+Send to	Enviar a
+Drop	Soltar
+Return to your inventory. Highlight the potion and open its menu [X]. Choose Assign quick slot [A], then confirm the first slot [A].	Vuelve al inventario. Selecciona la poción y abre su menú [X]. Elige Asignar acceso [A] y confirma la primera casilla [A].
+%s: item menu or quick slot. %s: use or transfer. L3: take all, end turn or switch member. R3: next target. Inventory: LT/RT filter. Map: [LS]. %s / %s / Start: skip a movie.	%s: menú del objeto o acceso rápido. %s: usar o transferir. L3: recoger todo, terminar turno o cambiar de personaje. R3: siguiente objetivo. Inventario: LT/RT filtra. Mapa: [LS]. %s / %s / Start: saltar vídeo.
+In your inventory, right-click the stack of gold coins. Under Send to, choose the guard. Set the amount and confirm.	En el inventario, haz clic derecho en el montón de monedas de oro. En «Enviar a», elige al guardia. Ajusta la cantidad y confirma.
+Highlight the gold coins and open the item menu with the left face button [X]. Under Send to, select the guard [A]. Set the amount and confirm [A].	Selecciona las monedas de oro y abre su menú con el botón izquierdo [X]. En «Enviar a», elige al guardia [A]. Ajusta la cantidad y confirma [A].
+Highlight the potion and open its menu [X]. Choose Assign quick slot [A], then confirm the first slot [A].	Selecciona la poción y abre su menú [X]. Elige Asignar acceso [A] y confirma la primera casilla [A].
+Subtitles	Subtítulos
+Movies and ending slides.	Cinemáticas y diapositivas finales.
 Character portraits	Retratos de personajes
 Item icons	Iconos de objetos
 Videos	Vídeos
