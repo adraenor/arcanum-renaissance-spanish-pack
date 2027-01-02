@@ -12,6 +12,7 @@
 +70 Poison Level to the target [Crafting]	+70 niveles de veneno al objetivo [Fabricación]
 +70 Poison Level to the target [Quest]	+70 niveles de veneno al objetivo [Misión]
 1pt heal every 4 sec. for 100 sec. [Crafting]	1punto de salud cada 4 s. durante 100 s. [Fabricación]
+227 AI-generated portraits · 100 MB	227 retratos generados por IA · 100 MB
 3x3 fire curtain for 10 sec., damages everyone [Crafting]	3x3 cortina de fuego durante 10 s., daña a todos [Fabricación]
 3x3 smoke veil for 10 sec. stops ranged attacks [Crafting]	3x3 cortina de humo durante 10 s. detiene los ataques a distancia [Fabricación]
 5 to 10 min depending on your PC  ·  About 8 GB on disk	De 5 a 10 min según tu equipo  ·  Unos 8 GB en disco
@@ -498,6 +499,7 @@ Change portrait	Cambiar retrato
 Change without moving	Cambiar sin mover
 Change…	Cambiar…
 Character sheet	Ficha del personaje
+Check the portrait folder.	Comprueba la carpeta de retratos.
 Checking and changing the save directory…	Comprobando y cambiando la carpeta de partidas…
 Checking and preparing…	Comprobando y preparando…
 Choose Note, then By click. Mark the house [A]. Use the on-screen keyboard to name the note and save it.	Elige Nota y luego Por clic. Marca la casa [A]. Usa el teclado en pantalla para darle nombre y guárdala.
@@ -577,7 +579,9 @@ Defaults	Restablecer
 Delete	Eliminar
 Demons consider this meat tasty.	A los demonios les encanta esta carne.
 Detonates all planted plastiques.	Detona todos los explosivos plásticos colocados.
+Disable	Desactivar
 Disabled	Desactivado
+Disabled · Files kept on disk	Desactivados · Archivos conservados
 Discover what makes Arcanum Renaissance different from the base game. Meet the guard and learn to travel and fight together.	Descubre las novedades de Arcanum Renaissance. Conoce al guardia y aprende a viajar y combatir en su compañía.
 Disintegrates targeted objects, opponents and their items.	Desintegra los objetos señalados, enemigos y sus objetos.
 Dismiss	Despedir
@@ -587,15 +591,18 @@ Display mode	Modo de pantalla
 Don’t ask again	No volver a preguntar
 Doubles the target creature's base speed.	Duplica la velocidad base de la criatura.
 Download & select	Descargar y elegir
+Download and enable	Descargar y activar
 Downloading language…	Descargando el idioma…
 Drag the image to frame the face. Use the wheel or buttons to zoom.	Arrastra la imagen para encuadrar la cara. Usa la rueda o los botones para ajustar el zoom.
 Dug ancient burial ground and file cabinets for this.	Hubo que rebuscar en tumbas antiguas y archivadores.
 Each campaign keeps its saves in a separate subdirectory. You can choose to move existing saves.	Cada campaña guarda sus partidas en una subcarpeta distinta. Puedes trasladar las partidas existentes.
 Effects	Efectos
 Electrical resistance	Resistencia eléctrica
+Enable	Activar
 Enable Compare equipment, then hover over the sword given by the guard.	Activa Comparar equipo y pasa el puntero sobre la espada que te dio el guardia.
 Enable Expert	Activar IA experta
 Enabled	Activado
+Enabled · Portraits appear in game	Activados · Se muestran en el juego
 End turn	Fin del turno
 Enemies and automatic allies consider light, obstacles and hazards. They plan their turn or reassess the situation between actions in real time.	Los enemigos y los aliados que controla la IA tienen en cuenta la luz, los obstáculos y los peligros. En combate por turnos planifican sus acciones. En tiempo real, evalúan la situación tras cada acción.
 Enemy AI	IA de los enemigos
@@ -740,6 +747,7 @@ Move up	Mover arriba
 Movement	Movimiento
 Movement / navigation	Movimiento / navegación
 Moves randomly and draws enemy attention [Crafting]	Se mueve al azar y distrae a los enemigos [Fabricación]
+NPC portraits	Retratos de PNJ
 Negative reactions	Reacciones negativas
 New combat AI	Nueva IA de combate
 New location	Nueva ubicación
@@ -900,6 +908,7 @@ The catalogue already contains 999 custom portraits.	El catálogo ya contiene 99
 The catalogue changed or has gaps in its numbering. Check userport.mes and restart the game.	El catálogo ha cambiado o hay saltos en la numeración. Revisa userport.mes y reinicia el juego.
 The exits are open. Plot a route to the house to the east on the map, then click Follow the plotted route.	Las salidas están abiertas. Traza una ruta en el mapa hasta la casa del este y pulsa Seguir la ruta trazada.
 The exits are open. Press right on the directional pad. Mark a route east with the right stick and confirm [A]. Select Follow the plotted route [A].	Las salidas están abiertas. Pulsa derecha en la cruceta. Traza una ruta al este con la palanca derecha y confirma [A]. Elige Seguir la ruta trazada [A].
+The game is set to use original media only.	El juego solo usa los archivos multimedia originales.
 The guard gave you 20 coins. Open trade with him and give him some of your gold. Shift-click transfers the whole stack.	El guardia te dio 20 monedas. Abre el intercambio con él y dale algo de oro. Mayús + clic transfiere la pila entera.
 The guard’s portrait shows his health and fatigue. Click the floor to walk together.	El retrato del guardia muestra su salud y fatiga. Haz clic en el suelo para caminar juntos.
 The portrait will be stored in your next save.	El retrato se incluirá en tu próxima partida guardada.
